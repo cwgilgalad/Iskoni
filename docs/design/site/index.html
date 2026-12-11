@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iskoni design</title>
+<meta name="claude:search" content="The design document for Iskoni, a free web app for learning Old Church Slavonic by reading the oldest Gospel and Psalter manuscripts, with today's service-book text beside them. It sets out the stages, the 30-chapter course, the sources, the architecture and the review process, and links to two mockups. A long, plainly set proposal with tables, a stage timeline and a word-by-word figure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ponomar&display=swap">
+<style>
+/* VOICE   a document for approval: calm and exact, set like a good service book
+   IDEA    a Slavonic service-book page: black text, cinnabar rubrics, a thin red rule as headpiece
+   PICTURE the four stages as one band under the title; later, Matthew 6:9 lined up word by word
+   COLOUR  white ground, near-black ink, cinnabar for rubrics and the current stage; warm black at night
+   TYPE    Gentium Book Plus for English and Greek, Ponomar for Slavonic
+   LAYOUT  one left edge; text about 68 characters wide, tables and figures to 1060px; stages in 4 columns, 2 at 720px, 1 on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1c1a17,#ebe6dd);--soft:light-dark(#5c574f,#a9a196);--line:light-dark(#e3ded5,#36312c);--red:light-dark(#a8321f,#ef8068);--wash:light-dark(#f8f4ee,#1c1916)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Gentium Book Plus","Gentium Plus",Georgia,serif;overflow-x:clip;border-top:4px solid var(--red)}
+.page{max-width:1060px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px,env(safe-area-inset-left,0px)) 40px}
+h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;max-width:24ch;text-wrap:balance}
+h1+p{font-size:19px;max-width:62ch;margin:0}
+@media(min-width:900px){.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:end}.intro h1{margin:0;max-width:none}.intro p{margin:0 0 4px}}
+h2{font-size:clamp(24px,3vw,30px);line-height:1.15;letter-spacing:-.01em;margin:56px 0 14px;padding-top:16px;border-top:1px solid var(--line);text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:34px 0 10px}
+p,li{max-width:68ch}
+li{margin:0 0 6px}
+ul,ol{padding-left:22px}
+a{color:var(--red);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.cu{font-family:"Ponomar","Ponomar Unicode","Gentium Book Plus",serif;font-size:1.1em;line-height:1}
+.toc{margin:30px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
+.toc .scroll{display:flex;gap:2px 20px;margin:0;padding:8px 0}
+.toc a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:8px 0;white-space:nowrap}
+.toc a:hover{color:var(--red);text-decoration:underline}
+@media(min-width:900px){.toc{position:sticky;top:0;z-index:5}}
+.scroll{overflow-x:auto;margin:18px 0 26px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45}
+th{text-align:left;font-weight:700;background:var(--wash);border-bottom:2px solid var(--ink);padding:9px 12px;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:700}
+td p{margin:0}
+pre{background:var(--wash);border:1px solid var(--line);padding:14px 16px;font:14px/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;overflow-x:auto;margin:18px 0 22px}
+code{overflow-wrap:anywhere;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em}
+pre code{font-size:inherit;overflow-wrap:normal}
+figure{margin:0}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin:36px 0 6px}
+.stage{position:relative;border-top:3px solid var(--line);padding-top:16px}
+.stage::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
+.stage.now{border-top-color:var(--red)}
+.stage.now::before{background:var(--red);border-color:var(--red)}
+.sn{margin:4px 0 0;font-size:15px;color:var(--soft)}
+.stage.now .sn{color:var(--red);font-weight:700}
+.sw{margin:0 0 8px;font-size:22px;font-weight:700;line-height:1.2}
+.stage ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.45}
+.verse{margin:24px 0 30px;padding:22px clamp(14px,3vw,28px);background:var(--wash);border:1px solid var(--line)}
+.vlegend{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 16px;font-size:13.5px}
+.vlegend span{white-space:nowrap}
+.vwords{display:flex;flex-wrap:wrap;gap:20px 24px}
+.w{display:flex;flex-direction:column}
+.w span{display:block;white-space:nowrap}
+.ms{color:var(--soft)}
+.rd{color:var(--ink)}
+.td{color:var(--red)}
+.gk,.en{color:var(--soft)}
+.w .ms{font-family:"Ponomar",serif;font-size:17px;line-height:28px}
+.w .rd{font-family:"Ponomar",serif;font-size:26px;line-height:38px}
+.w .td{font-family:"Ponomar",serif;font-size:22px;line-height:34px}
+.w .gk{font-size:16px;font-style:italic;line-height:26px;color:var(--ink)}
+.w .gk.none{font-style:normal;font-size:13px;color:var(--soft)}
+.w .en{font-size:14px;line-height:22px}
+.verse .cu{font:inherit;line-height:inherit}
+.verse figcaption{margin-top:18px;font-size:14.5px;color:var(--soft);max-width:80ch}
+@media(min-width:760px){.verse{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:26px}.vlegend{flex-direction:column;flex-wrap:nowrap;gap:0;margin:0;padding-right:20px;border-right:1px solid var(--line)}.vlegend .ms{line-height:28px}.vlegend .rd{line-height:38px}.vlegend .td{line-height:34px}.vlegend .gk{line-height:26px;color:var(--ink)}.vlegend .en{line-height:22px}.verse figcaption{grid-column:1/-1}}
+footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+@media(max-width:900px){.stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px}}
+@media(max-width:600px){body{font-size:16.5px}.stages{grid-template-columns:minmax(0,1fr);gap:22px}.stage{border-top:0;border-left:3px solid var(--line);padding:0 0 0 18px}.stage.now{border-left-color:var(--red)}.stage::before{top:2px;left:-9px}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 7.4em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.4em;font-size:13px;line-height:1.9;font-weight:400;color:var(--soft)}.stack td:empty{display:none}}
+@media print{.toc{display:none}body{border-top:0}}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="intro"><h1 id="iskoni-a-free-reader-and-course-for-old-church-slavonic">Iskoni: a free reader and course for Old Church Slavonic</h1>
+<p><strong>You approved this design on 11 December 2026.</strong> Next comes a step-by-step build plan, starting with Stage 1. Your answers to the two open questions are recorded near the end.</p></header>
+<figure class="stages" aria-label="The four stages">
+<div class="stage now"><p class="sn">Stage 1</p><p class="sw">First release</p><ul><li>Chapters 1–12: letters and sounds, then nouns and prayer</li><li>The reader: all four Gospels and the Psalter, with grammar and Greek on every word</li><li>Today's text under every verse, with word notes for the Stage 1 readings</li><li>Daily review, dictionary, search, handouts, works offline</li></ul></div>
+<div class="stage"><p class="sn">Stage 2</p><p class="sw">The whole course</p><ul><li>Chapters 13–30: verbs and the Gospel story, then the Psalms</li><li>Today's Gospels and Psalter readable word by word</li><li>The church year: today's Gospel</li><li>Checked meanings for 1,500 words, 95% of the Gospel and Psalter text</li></ul></div>
+<div class="stage"><p class="sn">Stage 3</p><p class="sw">Advanced track</p><ul><li>Sermons and saints' Lives from Codex Suprasliensis</li><li>The Lives of Cyril and Methodius, and Chrabr's On the Letters</li><li>Prayers from the oldest prayer books</li><li>Glagolitic view and manuscript comparison</li></ul></div>
+<div class="stage"><p class="sn">Stage 4</p><p class="sw">Prayer book</p><ul><li>The Creed, morning and evening prayers, and the Divine Liturgy as served today</li><li>Recordings of church reading</li><li>Optional sync between devices, more languages</li></ul></div>
+</figure>
+<nav class="toc" aria-label="Sections"><div class="scroll"><a href="#in-short-read-the-oldest-manuscripts-with-help-on-every-word">In short</a><a href="#decisions-so-far-yours-then-mine">Decisions</a><a href="#why-it-exists-nothing-like-it-is-free">Why</a><a href="#goals-non-goals-and-what-would-make-it-a-failure">Goals</a><a href="#the-texts-scholars-have-already-tagged-every-word">Texts</a><a href="#reading-help-on-every-word-never-in-the-way">Reading</a><a href="#old-and-new-every-difference-has-a-number-a-type-and-a-reason">Old and new</a><a href="#the-course-30-chapters-in-the-classic-order">Course</a><a href="#study-tools-review-exercises-dictionary-and-search">Study tools</a><a href="#for-prayer-catechesis-and-scholarship">Wider use</a><a href="#how-its-built-for-the-builder">How it&#x27;s built</a><a href="#stages-small-and-complete-first-then-outward">Stages</a><a href="#risks-and-what-we-do-about-them">Risks</a><a href="#your-answers-to-the-open-questions">Your answers</a><a href="#left-to-the-builder">Left to the builder</a><a href="#mockups">Mockups</a><a href="#sources">Sources</a></div></nav>
+<main>
+<h2 id="in-short-read-the-oldest-manuscripts-with-help-on-every-word">In short: read the oldest manuscripts, with help on every word</h2>
+<ul>
+<li><strong>What it is.</strong> It’s a free web app for learning Old Church Slavonic, the language of the oldest Slavonic manuscripts, by reading them: the Gospels, the Psalms, prayers and sermons. Every word has a note. A traditional course of about 30 chapters leads you in, and a few minutes of review a day keeps what you’ve learned.</li>
+<li><strong>Old and new together.</strong> Wherever a passage is still read in church, today’s service-book text opens under it, with a note on every word. Each difference between the two is explained.</li>
+<li><strong>Who it’s for.</strong> It’s for priests, laypeople and scholars, and for anyone interested in Orthodox theology, history and liturgy. They’ll use it for prayer, for understanding the tradition, for preparing for catechesis, and for scholarship.</li>
+<li><strong>How it’s built.</strong> It’s a website that runs entirely in your browser, with no accounts, no server, and no ads or tracking. It works offline and installs on a phone like an app. It’s built from free scholarly data, and hosting it costs nothing.</li>
+<li><strong>What comes first.</strong> Stage 1 covers the first 12 chapters (the alphabet, then nouns and prayer, with the Lord’s Prayer and the Beatitudes) and a reader for all four Gospels and the Psalter.</li>
+<li><strong>One rule above the rest.</strong> Every note in the app either comes from the published scholarly data, with its source named, or has been checked by a qualified person. I’ll write first drafts of the lessons and notes. Reviewers check them before anyone else sees them.</li>
+</ul>
+<h2 id="decisions-so-far-yours-then-mine">Decisions so far: yours, then mine</h2>
+<h3 id="what-you-decided">What you decided</h3>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Topic</th>
+<th>Your words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Topic">The texts</td>
+<td data-l="Your words">“I would like to learn the language of the oldest manuscripts, Gospels, psalms, prayers, and sermons, but I would also like the option to see the versions of whichever of these are still used during Orthodox liturgies with an explanation of the difference (like how a guide would describe the difference between Attic Greek/Doric Greek/Koine Greek.”</td>
+</tr>
+<tr class="even">
+<td data-l="Topic">The method</td>
+<td data-l="Your words">“I would also like this app to incorporate the most effective learning tools but with a traditional curriculum otherwise.”</td>
+</tr>
+<tr class="odd">
+<td data-l="Topic">The bar</td>
+<td data-l="Your words">“I would like for this app to be the best free and comprehensive app of its kind available”</td>
+</tr>
+<tr class="even">
+<td data-l="Topic">The people</td>
+<td data-l="Your words">“priests, laymen, and [others] with interests in Orthodox theology, history, and liturgy can use it for a number of purposes, whether it’s for help in prayer, understanding of traditions, preparation for catechesis, and scholarship.”</td>
+</tr>
+<tr class="odd">
+<td data-l="Topic">Today’s texts</td>
+<td data-l="Your words">“Go with 2 for now, 3 for later”: today’s version of the Gospels, the Psalter and the Lord’s Prayer gets a note on every word now. A prayer-book track (the Creed, daily prayers, the Divine Liturgy) comes later.</td>
+</tr>
+<tr class="even">
+<td data-l="Topic">Word help</td>
+<td data-l="Your words">“go with A and offer C per your suggestion”: a pop-up note by the word, with a gloss under every word available as a switch.</td>
+</tr>
+<tr class="odd">
+<td data-l="Topic">Approval</td>
+<td data-l="Your words">“I approve of this design. Continue.” (11 December 2026), with “Public code repository and all else per your recommendations.”</td>
+</tr>
+<tr class="even">
+<td data-l="Topic">Everything proposed so far</td>
+<td data-l="Your words">“yes, I like everything so far” after the reading mockup, and “I like everything you recommend so far. Keep going.” after the course plan. That covers the reading screen, the course, the study tools and the list of things left out, all described below.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="what-i-decided-please-check-these">What I decided (please check these)</h3>
+<p>You left the how to me, so I made these calls. Each one can be changed.</p>
+<ol type="1">
+<li><strong>The app runs in your browser, with no server</strong> (approach A, below).</li>
+<li><strong>Codex Marianus is the main Gospel text.</strong> Codex Zographensis fills its gaps (Matthew 3:11–5:23 and John 1:1–22). It also gives the Lord’s Prayer, as in the mockup, because its abbreviated spellings suit Part I. Elsewhere it’s shown as a second manuscript.</li>
+<li><strong>The course Psalms are 50, 103, 140, 90 and 33</strong>, all heard in services. The Sinai Psalter has no Psalm 1.</li>
+<li><strong>English: traditional by default, modern as a setting.</strong> The traditional translations are the King James Gospels and Brenton’s Psalms (1851). The modern ones are the World English Bible and Brenton’s Psalms updated in 2012. All four are public domain. Traditional English matches most English-speaking Orthodox worship, and its “thou” and “ye” mirror the Slavonic singular and plural.</li>
+<li><strong>Greek: the Patriarchal Text of 1904 for Gospel verses</strong>, the edition the Orthodox Church uses, and Brenton’s Greek Septuagint for the Psalms. The free digital Patriarchal Text has no accents, so the build copies them from the closely related Robinson–Pierpont text where the words agree (about 99% of words). Words left over are shown unaccented and listed for checking. The Greek word behind each Slavonic word comes from the scholarly data.</li>
+<li><strong>Words without a checked meaning still get help.</strong> Until a word’s English meaning is checked, its note shows the Greek word it translates and that word’s meaning from a published Greek dictionary, labeled as such.</li>
+<li><strong>Part I teaches two pronunciations</strong>: the reconstructed sound of the old language, and how the same letters are read in church today.</li>
+<li><strong>Daily review uses FSRS</strong>, the most accurate free scheduling method.</li>
+<li><strong>Licenses:</strong> the app’s code is under GPL-3.0, and our own lessons and notes are under CC BY-SA 4.0. Each data source keeps its own license, in its own files.</li>
+<li><strong>Working name: Iskoni</strong> (<span class="cu" lang="cu">Искони</span>, “in the beginning”). It’s the first word of John’s Gospel in the oldest manuscripts, where today’s books say <span class="cu" lang="cu">Въ</span> <span class="cu" lang="cu">началѣ</span>, so it also stands for the old-and-new comparison.</li>
+<li><strong>Stages, chapters and readings</strong> as set out below.</li>
+<li><strong>“Report a mistake”</strong> opens a pre-filled GitHub issue, with a copyable report for people who don’t use GitHub.</li>
+</ol>
+<h2 id="why-it-exists-nothing-like-it-is-free">Why it exists: nothing like it is free</h2>
+<p>You want to read the oldest Slavonic texts themselves, and to see how the Church still reads them today. Your audience prays from today’s service books, teaches from them, and studies their history. One app can serve all of them, because the same note can answer at two depths: the short answer first, then the scholar’s detail one tap away.</p>
+<p>Nothing like this exists for free. The closest are the University of Texas’s free glossed lessons (static pages), a $3.99 iPad drill app, and paid live courses (one costs about $1,190). None of them lets you read a whole Gospel with help on every word, or set the old text beside today’s.</p>
+<p><strong>What success looks like a year after launch:</strong></p>
+<ul>
+<li>Someone who starts at the alphabet can read a Gospel passage with only occasional help.</li>
+<li>A priest opens today’s Gospel and sees it in both the old and the current text.</li>
+<li>A catechist prints a handout of the Lord’s Prayer with notes.</li>
+<li>A scholar finds every aorist of a verb in the Gospels, with the Greek behind each one.</li>
+</ul>
+<h2 id="goals-non-goals-and-what-would-make-it-a-failure">Goals, non-goals, and what would make it a failure</h2>
+<p><strong>Goals</strong></p>
+<ol type="1">
+<li>Read the oldest manuscripts, with help on every word.</li>
+<li>Beside any old passage still read in church, open today’s liturgical text, readable word by word. Explain each difference the way a Greek course explains Attic, Doric and Koine.</li>
+<li>Teach in the traditional textbook order, using the methods with the strongest evidence: spaced review, recalling answers, frequent words first, and help that fades as you learn.</li>
+<li>Serve prayer, catechesis and scholarship from one app.</li>
+<li>Stay free and become complete: in the end, every word of the scholarly data is readable with notes.</li>
+</ol>
+<p><strong>Not now (later stages)</strong></p>
+<ul>
+<li>The prayer-book track (option 3), recordings, sync between devices, and interface languages other than English.</li>
+<li>A separate grammar course in modern Church Slavonic. Today’s texts are taught through their old counterparts.</li>
+</ul>
+<p><strong>Failures, even if the app works</strong></p>
+<ul>
+<li>Ads, tracking, paywalls or sign-ups.</li>
+<li>Points, streaks or anything else that rewards showing up rather than learning.</li>
+<li>Notes nobody qualified has checked.</li>
+<li>Taking sides between jurisdictions, calendars or traditions. The app describes usage and cites its sources.</li>
+<li>Burying people in detail. The short answer always comes first.</li>
+<li>A polished app that teaches errors. Accuracy outranks features.</li>
+</ul>
+<h2 id="the-texts-scholars-have-already-tagged-every-word">The texts: scholars have already tagged every word</h2>
+<p>Almost all the old texts come from one free scholarly source: the PROIEL and TOROT treebanks, built at the University of Oslo and UiT The Arctic University of Norway. For every word, scholars have recorded its dictionary form, its full grammar, its role in the sentence, and its book, chapter and verse. In the two Gospel manuscripts, about 9 words in 10 are also linked to the Greek word they translate. What the data lacks is English, so the app adds its own meanings and notes.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Text</th>
+<th>Age and script</th>
+<th>Words</th>
+<th>Contents</th>
+<th>Role in the app</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Text">Codex Marianus</td>
+<td data-l="Age and script">about 1000, Glagolitic</td>
+<td data-l="Words">57,556</td>
+<td data-l="Contents">Gospels: Matthew 5:24 to John 21, without John 1:1–22</td>
+<td data-l="Role in the app">Main Gospel text; 52,154 words linked to the Greek</td>
+</tr>
+<tr class="even">
+<td data-l="Text">Codex Zographensis</td>
+<td data-l="Age and script">about 1000, Glagolitic</td>
+<td data-l="Words">11,704</td>
+<td data-l="Contents">Parts of all four Gospels, including Matthew 3:11–5:48, Matthew 6 and John 1:1–23</td>
+<td data-l="Role in the app">Fills Marianus’s gaps; the Lord’s Prayer; second manuscript; 10,454 words linked to the Greek</td>
+</tr>
+<tr class="odd">
+<td data-l="Text">Sinai Psalter (Psalterium Sinaiticum)</td>
+<td data-l="Age and script">11th century, Glagolitic</td>
+<td data-l="Words">30,488</td>
+<td data-l="Contents">Psalms 2–151</td>
+<td data-l="Role in the app">The Psalter</td>
+</tr>
+<tr class="even">
+<td data-l="Text">Codex Suprasliensis</td>
+<td data-l="Age and script">11th century, Cyrillic</td>
+<td data-l="Words">99,194</td>
+<td data-l="Contents">Sermons, mostly John Chrysostom’s for Lent, Holy Week and Pascha, and saints’ Lives for March</td>
+<td data-l="Role in the app">Advanced track; the reader</td>
+</tr>
+<tr class="odd">
+<td data-l="Text">Kiev Missal</td>
+<td data-l="Age and script">10th century, Glagolitic</td>
+<td data-l="Words">1,102</td>
+<td data-l="Contents">Prayers of the Latin-rite Mass in Slavonic</td>
+<td data-l="Role in the app">Advanced track (prayers)</td>
+</tr>
+<tr class="even">
+<td data-l="Text">Euchologium Sinaiticum, excerpt</td>
+<td data-l="Age and script">11th century, Glagolitic</td>
+<td data-l="Words">717</td>
+<td data-l="Contents">Blessings for a vineyard, the grape harvest, new wine, a house and a herd, and prayers at bedtime</td>
+<td data-l="Role in the app">Advanced track (prayers)</td>
+</tr>
+<tr class="odd">
+<td data-l="Text">Lives of Constantine-Cyril and of Methodius</td>
+<td data-l="Age and script">written in the late 800s, known from later copies</td>
+<td data-l="Words">8,925 and 3,087</td>
+<td data-l="Contents">The apostles to the Slavs</td>
+<td data-l="Role in the app">Advanced track (history)</td>
+</tr>
+<tr class="even">
+<td data-l="Text">Chrabr, On the Letters</td>
+<td data-l="Age and script">written about 900, known from later copies</td>
+<td data-l="Words">885</td>
+<td data-l="Contents">A defense of the Slavonic alphabet</td>
+<td data-l="Role in the app">Advanced track (history)</td>
+</tr>
+<tr class="odd">
+<td data-l="Text">Greek New Testament (Tischendorf, 1869)</td>
+<td data-l="Age and script">Greek</td>
+<td data-l="Words">132,366</td>
+<td data-l="Contents">The Greek words the Gospel manuscripts are linked to</td>
+<td data-l="Role in the app">The Greek word in each note</td>
+</tr>
+</tbody>
+</table></div>
+<p>The manuscripts were written in Glagolitic, the first Slavonic alphabet, except Codex Suprasliensis. The editions print them in Cyrillic letters, as textbooks do, and the app does the same. A Glagolitic view comes in Stage 3.</p>
+<p><strong>Today’s texts and the rest come from these free sources:</strong></p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>What it gives</th>
+<th>License</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Source">Ponomar project</td>
+<td data-l="What it gives">The Elizabeth Bible of 1751, the Church Slavonic Bible read in services today, complete, with accents and the Gospel reading divisions (<span class="cu" lang="cu">зачала</span>). Also a table of the daily Gospel and Epistle through the Paschal cycle, and common prayers in Church Slavonic (for Stage 4).</td>
+<td data-l="License">GPL-3.0</td>
+</tr>
+<tr class="even">
+<td data-l="Source">King James Version; World English Bible</td>
+<td data-l="What it gives">Gospel translations, traditional and modern</td>
+<td data-l="License">Public domain (the King James text is under Crown copyright in the UK only)</td>
+</tr>
+<tr class="odd">
+<td data-l="Source">Brenton’s English Septuagint (1851); its 2012 update (LXX2012)</td>
+<td data-l="What it gives">Psalm translations, traditional and modern, numbered like the Slavonic Psalter</td>
+<td data-l="License">Public domain</td>
+</tr>
+<tr class="even">
+<td data-l="Source">Patriarchal Text (Antoniades, 1904/1912)</td>
+<td data-l="What it gives">Greek Gospel verses</td>
+<td data-l="License">Public domain</td>
+</tr>
+<tr class="odd">
+<td data-l="Source">Robinson–Pierpont Byzantine Text (2005)</td>
+<td data-l="What it gives">Accents for the Patriarchal Text, whose free digital text has none</td>
+<td data-l="License">CC0 (public domain)</td>
+</tr>
+<tr class="even">
+<td data-l="Source">Brenton’s Greek Septuagint</td>
+<td data-l="What it gives">Greek Psalm verses</td>
+<td data-l="License">Public domain</td>
+</tr>
+<tr class="odd">
+<td data-l="Source">Dodson’s Greek–English lexicon (2010)</td>
+<td data-l="What it gives">Meanings of Greek words, for words without a checked English meaning</td>
+<td data-l="License">CC0 (public domain)</td>
+</tr>
+<tr class="even">
+<td data-l="Source">Ponomar, Gentium Plus, Noto Sans Glagolitic</td>
+<td data-l="What it gives">Typefaces for Church Slavonic, for English and Greek, and for Glagolitic</td>
+<td data-l="License">SIL Open Font License</td>
+</tr>
+</tbody>
+</table></div>
+<p>Reviewers check meanings against standard dictionaries without copying them. Those are the <span class="cu" lang="cu">Старославянский</span> <span class="cu" lang="cu">словарь</span> (<span class="cu" lang="cu">по</span> <span class="cu" lang="cu">рукописям</span> X–XI <span class="cu" lang="cu">веков</span>), 1994; the Prague Slovník jazyka staroslověnského (online at gorazd.org); Horace Lunt’s Old Church Slavonic Grammar; and <span class="cu" lang="cu">Дьяченко</span>’s <span class="cu" lang="cu">Полный</span> <span class="cu" lang="cu">церковнославянский</span> <span class="cu" lang="cu">словарь</span> (1899).</p>
+<h3 id="what-the-numbers-mean-for-the-course">What the numbers mean for the course</h3>
+<p>These counts come from the scholarly data, and the build recomputes them.</p>
+<ul>
+<li>The Gospels and the Psalter contain 99,748 words, made from 4,206 dictionary words.</li>
+<li>The 884 most common dictionary words make up 90% of that text. The top 1,565 make up 95%, and the top 2,542 make up 98%.</li>
+<li><strong>So the course teaches about 900 words, about 30 per chapter, the most common first.</strong> That’s 9 words in 10 of the Gospels and Psalter. Notes cover the rest, and the words you look up most join your review.</li>
+<li>Verbs in the Gospels: present tense 30%, aorist (the simple past) 25%, participles 21%, imperfect 8%, imperative 6%, infinitive 6%. That’s why the aorist and the participles come early in Part III.</li>
+</ul>
+<h3 id="gaps-the-app-shows-honestly">Gaps the app shows honestly</h3>
+<ul>
+<li>Matthew 1:1–3:10 has no old text in the data. The reader shows today’s text for it, with a note.</li>
+<li>Psalm 1 is missing from the Sinai Psalter.</li>
+<li>Damaged or missing words in a manuscript show as gaps. They’re never filled in silently.</li>
+<li>Only a short excerpt of the oldest prayer book is tagged, and the Kiev Missal is a Latin-rite text. The “prayers” part of your goal is met in two ways: by the Lord’s Prayer and the Psalms in the course, and by the prayer book of Stage 4.</li>
+</ul>
+<h2 id="reading-help-on-every-word-never-in-the-way">Reading: help on every word, never in the way</h2>
+<figure class="verse" aria-label="Matthew 6:9 lined up word by word">
+<div class="vlegend"><span class="ms">Manuscript: Codex Zographensis, about 1000</span><span class="rd">Reading spelling</span><span class="td">Today: Elizabeth Bible, 1751</span><span class="gk">Greek</span><span class="en">English</span></div>
+<div class="vwords">
+<div class="w"><span class="ms"><span class="cu" lang="cu">Ѡ҃че</span></span><span class="rd"><span class="cu" lang="cu">Отьче</span></span><span class="td"><span class="cu" lang="cu">ѻ҆́ч҃е</span></span><span class="gk"><span lang="grc">Πάτερ</span></span><span class="en">Father</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">нашь</span></span><span class="rd"><span class="cu" lang="cu">нашь</span></span><span class="td"><span class="cu" lang="cu">на́шъ</span></span><span class="gk"><span lang="grc">ἡμῶν</span></span><span class="en">our</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">ꙇже</span></span><span class="rd"><span class="cu" lang="cu">иже</span></span><span class="td"><span class="cu" lang="cu">и҆́же</span></span><span class="gk"><span lang="grc">ὁ</span></span><span class="en">who</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">еси</span></span><span class="rd"><span class="cu" lang="cu">еси</span></span><span class="td"><span class="cu" lang="cu">є҆сѝ</span></span><span class="gk none">no word</span><span class="en">art</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">на</span></span><span class="rd"><span class="cu" lang="cu">на</span></span><span class="td"><span class="cu" lang="cu">на</span></span><span class="gk"><span lang="grc">ἐν</span></span><span class="en">in</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">небесехъ</span></span><span class="rd"><span class="cu" lang="cu">небесехъ</span></span><span class="td"><span class="cu" lang="cu">нб҃сѣ́хъ</span></span><span class="gk"><span lang="grc">τοῖς</span> <span lang="grc">οὐρανοῖς</span></span><span class="en">the heavens</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">да</span></span><span class="rd"><span class="cu" lang="cu">да</span></span><span class="td"><span class="cu" lang="cu">да</span></span><span class="gk none">no word</span><span class="en">let</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">с҃титъ</span> <span class="cu" lang="cu">сѧ</span></span><span class="rd"><span class="cu" lang="cu">свѧтитъ</span> <span class="cu" lang="cu">сѧ</span></span><span class="td"><span class="cu" lang="cu">ст҃и́тсѧ</span></span><span class="gk"><span lang="grc">ἁγιασθήτω</span></span><span class="en">be hallowed</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">ꙇмѧ</span></span><span class="rd"><span class="cu" lang="cu">имѧ</span></span><span class="td"><span class="cu" lang="cu">и҆́мѧ</span></span><span class="gk"><span lang="grc">τὸ</span> <span lang="grc">ὄνομά</span></span><span class="en">name</span></div>
+<div class="w"><span class="ms"><span class="cu" lang="cu">твое</span></span><span class="rd"><span class="cu" lang="cu">твое</span></span><span class="td"><span class="cu" lang="cu">твоѐ</span></span><span class="gk"><span lang="grc">σου</span></span><span class="en">thy</span></div>
+</div>
+<figcaption>Matthew 6:9, lined up the way the app links its layers. The data links each Slavonic word to its Greek word. Where Greek has no word (Greek leaves out "art"), the note says so. Two old words can become one in today's text (<span class="cu" lang="cu">свѧтитъ</span> <span class="cu" lang="cu">сѧ</span> → <span class="cu" lang="cu">ст҃и́тсѧ</span>), so the links allow that.</figcaption>
+</figure>
+<p>The reading screen follows the mockup you approved (<a href="mockups/reading-v1.html">open it</a>):</p>
+<ul>
+<li><strong>The passage comes first, in large type.</strong> Words you haven’t learned have a faint dotted underline, and the dots fade as you learn each word.</li>
+<li><strong>Tap a word</strong> (or click it, or select it and press Enter) to open its note beside it. On a phone, the note slides up from the bottom. The short answer comes first: the meaning, the dictionary form, and the grammar in plain words. <strong>More</strong> adds the history of the form, the Greek word, the exact manuscript spelling, the same word in the other manuscript, and the sources.</li>
+<li><strong>Three switches:</strong> reading spelling or manuscript spelling; <strong>Today’s text</strong>, which puts the service-book version under each verse; and <strong>Interlinear</strong>, which prints a short meaning under every word, for prayer and handouts. Words without a checked meaning show their Greek word there instead, marked as such.</li>
+<li><strong>Translations stay hidden</strong> until you ask for them, one verse at a time, so you try each verse yourself first.</li>
+<li><strong>A guide note</strong> with each reading gives one small task tied to the chapter’s grammar.</li>
+<li><strong>Words you tap join your review</strong> automatically. This can be turned off.</li>
+<li>Every word links to its dictionary page, which lists every place it appears.</li>
+</ul>
+<h3 id="reading-spelling-the-scribes-habits-evened-out-nothing-more">Reading spelling: the scribes’ habits evened out, nothing more</h3>
+<p>The editions print each manuscript letter for letter, with the scribes’ abbreviations and spelling habits. Reading spelling evens out those habits for learners:</p>
+<ul>
+<li><strong>Abbreviations are written out.</strong> Words shortened under the titlo (the mark above holy names and common words) appear in full: <span class="cu" lang="cu">Ѡ҃че</span> → <span class="cu" lang="cu">Отьче</span>, <span class="cu" lang="cu">с҃титъ</span> → <span class="cu" lang="cu">свѧтитъ</span>. The full spelling comes from the manuscripts themselves, wherever they write the same word out. For the few they never write in full, a spelling is proposed by rule and shown only after a reviewer checks it; until then the word appears as written.</li>
+<li><strong>One letter per sound.</strong> <span class="cu" lang="cu">ꙇ</span> and <span class="cu" lang="cu">і</span> become <span class="cu" lang="cu">и</span>. Where the Glagolitic letter for both ě and ja was carried into Cyrillic as <span class="cu" lang="cu">ѣ</span>, it becomes <span class="cu" lang="cu">ꙗ</span> when it means ja: <span class="cu" lang="cu">ѣко</span> → <span class="cu" lang="cu">ꙗко</span>. The hooks that mark soft consonants are dropped: <span class="cu" lang="cu">вол҄ѣ</span> → <span class="cu" lang="cu">волꙗ</span>.</li>
+<li><strong>The scribe’s own vowels, endings and word order are kept.</strong> Reading spelling never corrects a manuscript toward a textbook form.</li>
+<li><strong>The manuscript is always one tap away.</strong> Every note shows the manuscript form, and the Manuscript switch shows the whole text exactly as the edition prints it.</li>
+</ul>
+<h3 id="todays-text-word-by-word-option-2">Today’s text, word by word (option 2)</h3>
+<ul>
+<li>Today’s text is the Elizabeth Bible exactly as printed, with its accents and marks, in a traditional church typeface. Abbreviated words such as <span class="cu" lang="cu">бг҃ъ</span> show their written-out form in the note.</li>
+<li>Every word of today’s Gospels and Psalter gets a note too: meaning, dictionary form and grammar. When the word is the same as in the old text, the note says so and links the two.</li>
+<li>Notes for today’s text start by carrying the scholars’ grammar across from the matching old word. Then they’re checked. Words with no old match are tagged by hand.</li>
+</ul>
+<h2 id="old-and-new-every-difference-has-a-number-a-type-and-a-reason">Old and new: every difference has a number, a type and a reason</h2>
+<p>You asked for the differences explained “like how a guide would describe the difference between Attic Greek/Doric Greek/Koine Greek.” So each difference between an old verse and today’s gets a number in the comparison, one of five types, and a short explanation. The explanation links to the part of the story of the language that accounts for it.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>What changed</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Type">Sound and spelling</td>
+<td data-l="What changed">The old nasal vowels and the weak vowels (<span class="cu" lang="cu">ъ</span>, <span class="cu" lang="cu">ь</span>) changed, and some letters merged</td>
+<td data-l="Example"><span class="cu" lang="cu">бѫдетъ</span> → <span class="cu" lang="cu">бꙋ́детъ</span> (Matthew 6:10); <span class="cu" lang="cu">нашь</span> → <span class="cu" lang="cu">на́шъ</span> (Matthew 6:9)</td>
+</tr>
+<tr class="even">
+<td data-l="Type">Marks</td>
+<td data-l="What changed">Accents, breathing marks and abbreviation customs were added in later centuries</td>
+<td data-l="Example"><span class="cu" lang="cu">иже</span> → <span class="cu" lang="cu">и҆́же</span>; <span class="cu" lang="cu">еси</span> → <span class="cu" lang="cu">є҆сѝ</span> (Matthew 6:9)</td>
+</tr>
+<tr class="odd">
+<td data-l="Type">Forms</td>
+<td data-l="What changed">Endings and grammar changed</td>
+<td data-l="Example"><span class="cu" lang="cu">избави</span> <span class="cu" lang="cu">нꙑ</span> → <span class="cu" lang="cu">и҆зба́ви</span> <span class="cu" lang="cu">на́съ</span> (Matthew 6:13); <span class="cu" lang="cu">бѣаше</span> → <span class="cu" lang="cu">бѣ̀</span> (John 1:1)</td>
+</tr>
+<tr class="even">
+<td data-l="Type">Words</td>
+<td data-l="What changed">One word replaced another for the same Greek</td>
+<td data-l="Example"><span class="cu" lang="cu">отъпоусти</span> → <span class="cu" lang="cu">ѡ҆ста́ви</span> for <span lang="grc">ἄφες</span> (Matthew 6:12); <span class="cu" lang="cu">отъ</span> <span class="cu" lang="cu">неприѣзни</span> → <span class="cu" lang="cu">ѿ</span> <span class="cu" lang="cu">лꙋка́вагѡ</span> for <span lang="grc">ἀπὸ</span> <span lang="grc">τοῦ</span> <span lang="grc">πονηροῦ</span> (Matthew 6:13); <span class="cu" lang="cu">Искони</span> → <span class="cu" lang="cu">Въ</span> <span class="cu" lang="cu">нача́лѣ</span> for <span lang="grc">Ἐν</span> <span lang="grc">ἀρχῇ</span> (John 1:1)</td>
+</tr>
+<tr class="odd">
+<td data-l="Type">Text</td>
+<td data-l="What changed">Words were added, left out or reordered, sometimes following a different Greek text</td>
+<td data-l="Example">Found and explained as the build lines up each book</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>One word, three translations.</strong> In the Lord’s Prayer, the rare Greek word <span lang="grc">ἐπιούσιον</span> (“daily”) is rendered three ways. Codex Marianus has <span class="cu" lang="cu">наставъшааго</span> <span class="cu" lang="cu">дьне</span>, “of the coming day”. Codex Zographensis has a form of <span class="cu" lang="cu">настоꙗти</span>, “present”. Today’s text has <span class="cu" lang="cu">насꙋ́щный</span>. A “More” note like this is where scholars and catechists get the most from the app.</p>
+<p><strong>How differences are found.</strong> The build lines up each verse’s old and new words. It detects sound, spelling and mark differences by rule, and flags all other differences for a writer. Every difference note is checked like any other note.</p>
+<p><strong>The story of the language</strong> is a guide chapter, open from the first day. It runs from Constantine-Cyril and Methodius’s mission of 863 and the Glagolitic and Cyrillic alphabets, through the Bulgarian, Serbian and Russian forms of the language and the revision of the service books under Patriarch Nikon in the 1650s, to the Elizabeth Bible of 1751 and the books used today. It describes rather than takes sides: the Old Believers’ books, for example, are explained, not judged.</p>
+<h2 id="the-course-30-chapters-in-the-classic-order">The course: 30 chapters in the classic order</h2>
+<p>Every chapter has the same five steps, as in the chapter mockup (<a href="mockups/chapter-review-v1.html">open it</a>): <strong>lesson, new words</strong> (about 30, most common first), <strong>reading, exercises,</strong> and a <strong>chapter check</strong>. The check shows what to review, and you can move on whether or not you pass it. Anyone who already reads Cyrillic can test out of Part I.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Grammar</th>
+<th>Reading</th>
+<th>Heard in church</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="#"><strong>Part I</strong></td>
+<td data-l="Grammar"><strong>Letters and sounds</strong></td>
+<td data-l="Reading"></td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="even">
+<td data-l="#">1</td>
+<td data-l="Grammar">The alphabet: letters, names and sounds, both the old and the church pronunciation</td>
+<td data-l="Reading">Luke 18:13, “God be merciful to me a sinner”, sounded out</td>
+<td data-l="Heard in church">Root of the Jesus Prayer</td>
+</tr>
+<tr class="odd">
+<td data-l="#">2</td>
+<td data-l="Grammar">Marks and abbreviations: the titlo and the holy names, letters as numbers, Glagolitic shown</td>
+<td data-l="Reading">Matthew 6:9 as the scribe wrote it</td>
+<td data-l="Heard in church">The Lord’s Prayer</td>
+</tr>
+<tr class="even">
+<td data-l="#"><strong>Part II</strong></td>
+<td data-l="Grammar"><strong>Nouns and prayer</strong></td>
+<td data-l="Reading"></td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">3</td>
+<td data-l="Grammar">The vocative: calling on God</td>
+<td data-l="Reading">Matthew 6:9–10 (Zographensis)</td>
+<td data-l="Heard in church">The Lord’s Prayer, at every service</td>
+</tr>
+<tr class="even">
+<td data-l="#">4</td>
+<td data-l="Grammar">Masculine and neuter nouns; nominative and accusative; “to be”</td>
+<td data-l="Reading">Matthew 6:9–10, Luke 11:2</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">5</td>
+<td data-l="Grammar">Feminine nouns; genitive and dative</td>
+<td data-l="Reading">Matthew 6:11–13</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="even">
+<td data-l="#">6</td>
+<td data-l="Grammar">“Thy kingdom come”: <span class="cu" lang="cu">да</span> with the present, and the imperative</td>
+<td data-l="Reading">Matthew 6:9–13 and Luke 11:2–4 side by side</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">7</td>
+<td data-l="Grammar">Pronouns: personal, possessive and relative</td>
+<td data-l="Reading">Luke 18:9–14, the Publican and the Pharisee</td>
+<td data-l="Heard in church">Sunday of the Publican and the Pharisee</td>
+</tr>
+<tr class="even">
+<td data-l="#">8</td>
+<td data-l="Grammar">Locative and instrumental; prepositions</td>
+<td data-l="Reading">Matthew 5:3–12, the Beatitudes (Zographensis)</td>
+<td data-l="Heard in church">Sung at the Divine Liturgy</td>
+</tr>
+<tr class="odd">
+<td data-l="#">9</td>
+<td data-l="Grammar">Soft-stem nouns and i-stems</td>
+<td data-l="Reading">Luke 1:46–55, the Song of the Theotokos</td>
+<td data-l="Heard in church">Matins</td>
+</tr>
+<tr class="even">
+<td data-l="#">10</td>
+<td data-l="Grammar">Nouns like <span class="cu" lang="cu">имѧ</span>, <span class="cu" lang="cu">слово</span>/<span class="cu" lang="cu">словесе</span>, <span class="cu" lang="cu">мати</span>, <span class="cu" lang="cu">сꙑнъ</span></td>
+<td data-l="Reading">Luke 2:8–20, the shepherds</td>
+<td data-l="Heard in church">The Nativity</td>
+</tr>
+<tr class="odd">
+<td data-l="#">11</td>
+<td data-l="Grammar">Adjectives: short and long forms; <span class="cu" lang="cu">сь</span>, <span class="cu" lang="cu">тъ</span>, <span class="cu" lang="cu">онъ</span></td>
+<td data-l="Reading">Luke 2:25–32, the Song of Simeon</td>
+<td data-l="Heard in church">Vespers</td>
+</tr>
+<tr class="even">
+<td data-l="#">12</td>
+<td data-l="Grammar">The dual number; review of Part II</td>
+<td data-l="Reading">John 1:35–42</td>
+<td data-l="Heard in church">Wednesday of Bright Week</td>
+</tr>
+<tr class="odd">
+<td data-l="#"><strong>Part III</strong></td>
+<td data-l="Grammar"><strong>Verbs and the Gospel story</strong></td>
+<td data-l="Reading"></td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="even">
+<td data-l="#">13</td>
+<td data-l="Grammar">The present tense; <span class="cu" lang="cu">бꙑти</span>, <span class="cu" lang="cu">дати</span>, <span class="cu" lang="cu">ꙗсти</span>, <span class="cu" lang="cu">вѣдѣти</span>, <span class="cu" lang="cu">имѣти</span></td>
+<td data-l="Reading">John 1:1–5 (Zographensis)</td>
+<td data-l="Heard in church">Pascha</td>
+</tr>
+<tr class="odd">
+<td data-l="#">14</td>
+<td data-l="Grammar">The imperfect: “In the beginning was the Word”</td>
+<td data-l="Reading">John 1:1–17 (Zographensis)</td>
+<td data-l="Heard in church">The Gospel of the Paschal Liturgy</td>
+</tr>
+<tr class="even">
+<td data-l="#">15</td>
+<td data-l="Grammar">The aorist, simple and sigmatic</td>
+<td data-l="Reading">Luke 15:11–16, the Prodigal Son</td>
+<td data-l="Heard in church">Sunday of the Prodigal Son</td>
+</tr>
+<tr class="odd">
+<td data-l="#">16</td>
+<td data-l="Grammar">More aorists; aspect; verbs of motion</td>
+<td data-l="Reading">Luke 15:17–24</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="even">
+<td data-l="#">17</td>
+<td data-l="Grammar">Active participles</td>
+<td data-l="Reading">Luke 15:25–32</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">18</td>
+<td data-l="Grammar">The dative absolute and participle phrases</td>
+<td data-l="Reading">Luke 24:13–35, the road to Emmaus</td>
+<td data-l="Heard in church">Bright Week</td>
+</tr>
+<tr class="even">
+<td data-l="#">19</td>
+<td data-l="Grammar">Passive participles; participles as nouns</td>
+<td data-l="Reading">John 9:1–38, the man born blind</td>
+<td data-l="Heard in church">Sunday of the Blind Man</td>
+</tr>
+<tr class="odd">
+<td data-l="#">20</td>
+<td data-l="Grammar">Infinitive, supine and future</td>
+<td data-l="Reading">John 11:1–45, the raising of Lazarus</td>
+<td data-l="Heard in church">Lazarus Saturday</td>
+</tr>
+<tr class="even">
+<td data-l="#">21</td>
+<td data-l="Grammar">Perfect, pluperfect and conditional</td>
+<td data-l="Reading">John 4:5–42, the Samaritan woman</td>
+<td data-l="Heard in church">Sunday of the Samaritan Woman</td>
+</tr>
+<tr class="odd">
+<td data-l="#">22</td>
+<td data-l="Grammar">Numbers and time; review of Part III</td>
+<td data-l="Reading">Mark 16:1–8 and John 20:1–18</td>
+<td data-l="Heard in church">Sunday Matins; Sunday of the Myrrhbearers</td>
+</tr>
+<tr class="even">
+<td data-l="#"><strong>Part IV</strong></td>
+<td data-l="Grammar"><strong>Psalms and longer sentences</strong></td>
+<td data-l="Reading"></td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">23</td>
+<td data-l="Grammar">Reading the Psalter: the Greek behind it, psalm numbers, parallel lines</td>
+<td data-l="Reading">Psalm 50:3–11</td>
+<td data-l="Heard in church">Matins, the Hours, Compline</td>
+</tr>
+<tr class="even">
+<td data-l="#">24</td>
+<td data-l="Grammar">Asking in prayer: imperatives and wishes</td>
+<td data-l="Reading">Psalm 50:12–21</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">25</td>
+<td data-l="Grammar">Long sentences: relative clauses and chains of participles</td>
+<td data-l="Reading">Psalm 103:1–18</td>
+<td data-l="Heard in church">The opening psalm of Vespers</td>
+</tr>
+<tr class="even">
+<td data-l="#">26</td>
+<td data-l="Grammar">Building words: prefixes, suffixes and words modeled on Greek</td>
+<td data-l="Reading">Psalm 103:19–35</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="odd">
+<td data-l="#">27</td>
+<td data-l="Grammar">Questions, negation and the genitive after “not”</td>
+<td data-l="Reading">Psalm 140, “Lord, I have cried”</td>
+<td data-l="Heard in church">Every Vespers</td>
+</tr>
+<tr class="even">
+<td data-l="#">28</td>
+<td data-l="Grammar">How the translators followed the Greek</td>
+<td data-l="Reading">Psalm 90</td>
+<td data-l="Heard in church">The Sixth Hour</td>
+</tr>
+<tr class="odd">
+<td data-l="#">29</td>
+<td data-l="Grammar">From the first manuscripts to today’s service books</td>
+<td data-l="Reading">The Lord’s Prayer and John 1:1–5, old beside new</td>
+<td data-l="Heard in church"></td>
+</tr>
+<tr class="even">
+<td data-l="#">30</td>
+<td data-l="Grammar">Final reading and course check</td>
+<td data-l="Reading">Psalm 33, and a Gospel passage of your choice</td>
+<td data-l="Heard in church">End of the Divine Liturgy</td>
+</tr>
+</tbody>
+</table></div>
+<p>Gospel readings come from Codex Marianus unless marked, and the Lord’s Prayer (chapters 2–6) comes from Codex Zographensis. Psalms are numbered as in the Greek and Slavonic Bible: Psalm 50 is Psalm 51 in most English Bibles, and the app shows both numbers. I checked that every reading is complete in the data, verse by verse. The course ends when you can read the Gospels and the Psalter with only occasional help.</p>
+<p><strong>The advanced track (Stage 3)</strong> comes after Chapter 30:</p>
+<ul>
+<li><strong>Sermons:</strong> John Chrysostom’s homilies in Codex Suprasliensis, including those for Palm Sunday, Holy Week and Pascha.</li>
+<li><strong>Saints’ Lives:</strong> the March readings in Codex Suprasliensis, such as the Forty Martyrs of Sebasteia.</li>
+<li><strong>The apostles to the Slavs:</strong> the Lives of Constantine-Cyril and of Methodius, and Chrabr’s On the Letters.</li>
+<li><strong>The oldest prayers:</strong> the blessings of the Euchologium Sinaiticum and the Kiev Missal.</li>
+<li><strong>Glagolitic:</strong> reading the manuscripts’ own alphabet.</li>
+<li><strong>Reading like an editor:</strong> comparing Marianus, Zographensis and the Greek.</li>
+</ul>
+<h2 id="study-tools-review-exercises-dictionary-and-search">Study tools: review, exercises, dictionary and search</h2>
+<ul>
+<li><strong>Daily review</strong> takes a few minutes. It brings back words, forms and short phrases from your readings just before you’d forget them, using the FSRS scheduling method, and mixes chapters together. Each card has two answers, “Missed it” and “Got it”, as in the mockup. A daily limit on new cards (20 by default) keeps it short. Cards show the Slavonic and ask for its meaning or its grammar. There are no English-to-Slavonic cards by default, since exercises practice producing forms.</li>
+<li><strong>Exercises make you come up with the answer yourself,</strong> and every answer, right or wrong, gets an explanation. The kinds are: choose or type a form, name a word’s grammar, find a form in the passage, match the Greek, and translate a phrase (checked against a model answer you compare yourself with). Wrong choices are real mistakes learners make, so each explanation teaches something. Exercises are written as content files, drafted from the data’s tables of forms, and the build checks every answer against the data.</li>
+<li><strong>The dictionary</strong> has a page for every word, with its meanings, its forms as tables, its Greek equivalents, and every place it occurs. Scholars call this a concordance.</li>
+<li><strong>Search</strong> finds a word in any spelling, with or without accents or abbreviations. Typing “<span class="cu" lang="cu">отче</span>” finds <span class="cu" lang="cu">Ѡ҃че</span>, <span class="cu" lang="cu">Отьче</span> and <span class="cu" lang="cu">ѻ҆́ч҃е</span>. You can also search by dictionary word, by grammar (for example, every aorist plural in Luke), by Greek word, or by verse.</li>
+<li><strong>A Slavonic letter keyboard</strong> appears under every answer and search box, for letters such as <span class="cu" lang="cu">ѣ</span>, <span class="cu" lang="cu">ѫ</span>, <span class="cu" lang="cu">ѧ</span>, <span class="cu" lang="cu">ъ</span> and <span class="cu" lang="cu">ꙑ</span>.</li>
+</ul>
+<h2 id="for-prayer-catechesis-and-scholarship">For prayer, catechesis and scholarship</h2>
+<ul>
+<li><strong>The church year (Stage 2).</strong> The home screen opens today’s Gospel in the old and the current text, by the old or the new calendar (a setting). Every passage page lists where it’s read in services.</li>
+<li><strong>Handouts.</strong> Any passage prints cleanly, or saves as a PDF. You choose what goes on it: the old text, today’s text, the interlinear meanings, the translation, or notes.</li>
+<li><strong>For scholars:</strong> every word shows its manuscript, edition and verse, the full grammatical tag from the data, the Greek word, and the other manuscript’s reading. The data itself can be downloaded, since it’s open.</li>
+<li><strong>Settings:</strong> text size, dark mode, church or plain typeface for Slavonic, traditional or modern English, calendar, automatic review of tapped words, and progress export and import.</li>
+<li><strong>Accessibility:</strong> it works with a keyboard and a screen reader, meets WCAG 2.1 AA, respects reduced-motion settings, and works at 320 pixels wide. Slavonic words carry a Latin transliteration for screen readers.</li>
+</ul>
+<h2 id="how-its-built-for-the-builder">How it’s built (for the builder)</h2>
+<h3 id="approaches-considered">Approaches considered</h3>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Approach</th>
+<th>Trade-offs</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Approach"><strong>A. A static website that runs in the browser</strong></td>
+<td data-l="Trade-offs">Free hosting with no upkeep, works offline, installs on phones, holds no one’s personal data. Progress moves between devices only by export and import, until optional sync is added.</td>
+<td data-l="Verdict"><strong>Chosen</strong></td>
+</tr>
+<tr class="even">
+<td data-l="Approach">B. A website with accounts and a server</td>
+<td data-l="Trade-offs">Progress on every device, and teachers could follow a class. But hosting costs and upkeep last for as long as it runs, and it holds emails and passwords. That works against “free” and “no sign-ups”.</td>
+<td data-l="Verdict">Not chosen</td>
+</tr>
+<tr class="odd">
+<td data-l="Approach">C. Separate iPhone and Android apps</td>
+<td data-l="Trade-offs">Two codebases, Apple’s $99 yearly fee, and store reviews, for little gain, since A installs on phones too.</td>
+<td data-l="Verdict">Not chosen</td>
+</tr>
+</tbody>
+</table></div>
+<p>You left the how to me. I chose A because it alone keeps the app free for good with nobody maintaining a server, and it works in church without a signal.</p>
+<h3 id="architecture">Architecture</h3>
+<ul>
+<li><strong>Site:</strong> Astro and TypeScript. The pages are static, and the reader, review and exercises are interactive islands in Preact.</li>
+<li><strong>Data:</strong> static JSON bundles, one per Gospel chapter, psalm or sermon, plus a dictionary index and a search index. They load on demand and are cached.</li>
+<li><strong>Progress:</strong> stored in IndexedDB through Dexie, with export and import as a JSON file that carries a schema version. Progress is keyed by stable IDs (lemma, token and card IDs), never by position, so rebuilding the data never loses it. If a source update ever changes IDs, the build ships a map from old IDs to new ones.</li>
+<li><strong>Review:</strong> scheduled with ts-fsrs, with a target retention of 90%.</li>
+<li><strong>Offline:</strong> a service worker (Workbox) caches the app and every text you’ve opened. “Download for offline” fetches a whole collection.</li>
+<li><strong>Fonts and privacy:</strong> fonts are self-hosted as WOFF2. The app makes no requests to anyone else at run time, and has no analytics and no cookies.</li>
+<li><strong>Installing:</strong> a web app manifest lets it install on a phone’s home screen.</li>
+<li><strong>The church year:</strong> its rules are ported from Ponomar’s code, which GPL-3.0 allows, since the app’s code is GPL-3.0 too.</li>
+<li><strong>Hosting:</strong> GitHub Pages. GitHub Actions runs the data build and the tests, then deploys.</li>
+<li><strong>Targets:</strong> current Chrome, Safari (iOS 16 and later), Firefox and Edge.</li>
+<li><strong>Budgets:</strong> under 250 KB compressed on first visit, not counting fonts; a Gospel chapter under 150 KB; everything offline under about 15 MB. The builder can adjust these.</li>
+</ul>
+<h3 id="data-pipeline-python-run-at-build-time">Data pipeline (Python, run at build time)</h3>
+<ol type="1">
+<li><strong>Fetch pinned sources.</strong> These are the treebanks (syntacticus-treebank-data at commit 525cee4fb40590d7d514376c11acaed1bdd91c15, 26 April 2023), Ponomar (commit b1025b31f88cf2f7d660735224d34316bcadbceb), and the public-domain texts, each checked against a checksum.</li>
+<li><strong>Read the treebank XML, not the Universal Dependencies export.</strong> The XML adds the Greek links (<code>alignment-id</code> on Marianus and Zographensis words, pointing to word IDs in <code>greek-nt.xml</code>), a verse reference on every word (<code>citation-part</code>, for example <code>MATT 5.24</code>, or <code>50.3</code> in the Psalter, where verse 0 is a title), spacing (<code>presentation-after</code>), and the texts missing from the Universal Dependencies export (the Euchologium, the Lives, Chrabr). Skip empty tokens (<code>empty-token-sort</code>). Line up verses by these word-level references, never by sentence: a sentence can span verses.</li>
+<li><strong>Normalize.</strong> Generate reading spelling by rules, a table of abbreviations, and an exceptions list. Build search keys with accents, marks, the weak vowels <span class="cu" lang="cu">ъ</span> and <span class="cu" lang="cu">ь</span>, and letter variants removed, and abbreviations expanded.</li>
+<li><strong>Read the Elizabeth Bible</strong> from Ponomar’s <code>cu/bible/elis/*.text</code> files. Chapters are lines starting <code>#N</code> and verses are lines starting <code>N|</code>. Keep the reading divisions (<code>**(Зача́ло N)**</code>) as data. Keep alternative readings in braces as variants. Psalm verse numbers don’t always match the Sinai Psalter’s: Ponomar numbers Psalm 50’s title as verse 0 and skips verse 2, while the Psalter uses the Septuagint numbering (title 50:1–2, “<span class="cu" lang="cu">Помилоуи</span>” 50:3). Build a verse map for each psalm from text similarity, and check it by hand. Do the same for the English and Greek Psalters, mapping every source to the Septuagint numbering the Sinai Psalter uses. The Gospels need maps too, because Codex Marianus numbers John 1:49–51 as 1:50–52: each manuscript is mapped to the numbering that the Elizabeth Bible, the King James Version, the World English Bible and the Patriarchal Text share (3,779 verses).</li>
+<li><strong>Align old and new.</strong> Within each verse, match words by normalized form, a table pairing old and modern dictionary forms, and word order, allowing one-to-two and two-to-one matches (<span class="cu" lang="cu">свѧтитъ</span> <span class="cu" lang="cu">сѧ</span> → <span class="cu" lang="cu">ст҃и́тсѧ</span>). Carry the grammar across, flag mismatches, and report the share of words matched per book.</li>
+<li><strong>Find and type differences</strong> between old and new (the five types above). Detect sound, spelling and mark differences by rule, and flag the rest for writers.</li>
+<li><strong>Build the dictionary.</strong> Count frequencies and ranks, collect Greek equivalents from the links, list occurrences, and assign course chapters. Greek-based meanings attach to the dictionary word, from its most frequent Greek equivalent in the Gospels, labeled “usually translates …”. That way they also appear in the Psalter, whose words have no Greek links.</li>
+<li><strong>Generate the plain-English grammar</strong> from the treebank’s grammar codes, using templates (for example, “vocative singular of <span class="cu" lang="cu">отьць</span>, ‘father’”).</li>
+<li><strong>Validate.</strong> Check schemas, that every note’s links resolve, that every word in a chapter reading has a note, and that every exercise answer exists in the data. Then emit the bundles and indexes.</li>
+</ol>
+<h3 id="content-model">Content model</h3>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Item">Text</td>
+<td data-l="Holds">ID, title, manuscript, date, edition, license, reference scheme</td>
+</tr>
+<tr class="even">
+<td data-l="Item">Verse</td>
+<td data-l="Holds">Text ID and reference (for example MATT 6.9; for sermons, section and sentence)</td>
+</tr>
+<tr class="odd">
+<td data-l="Item">Old word</td>
+<td data-l="Holds">Source ID, manuscript form, reading form, search key, dictionary-word ID, grammar code, Greek word ID, spacing</td>
+</tr>
+<tr class="even">
+<td data-l="Item">Today’s word</td>
+<td data-l="Holds">ID (book.chapter.verse:position), printed form, search key, dictionary-word ID, grammar code, linked old words, status</td>
+</tr>
+<tr class="odd">
+<td data-l="Item">Dictionary word</td>
+<td data-l="Holds">Old headword, today’s headword, English meaning and its status, Greek equivalents, frequency rank, chapter where taught</td>
+</tr>
+<tr class="even">
+<td data-l="Item">Difference</td>
+<td data-l="Holds">Verse, old words, today’s words, type, note ID</td>
+</tr>
+<tr class="odd">
+<td data-l="Item">Note</td>
+<td data-l="Holds">Short text, More text, sources, status (draft or checked), reviewer, reference consulted, date</td>
+</tr>
+<tr class="even">
+<td data-l="Item">Chapter</td>
+<td data-l="Holds">Lesson, new words, reading references, guide task, exercises, check items</td>
+</tr>
+<tr class="odd">
+<td data-l="Item">Exercise</td>
+<td data-l="Holds">Kind, prompt, answers, explanation for every answer</td>
+</tr>
+<tr class="even">
+<td data-l="Item">Progress (on the device)</td>
+<td data-l="Holds">Words seen, review cards and their FSRS state, chapter progress, settings</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="licenses-each-source-in-its-own-files">Licenses: each source in its own files</h3>
+<pre><code>data/treebank/   CC BY-NC-SA 4.0  old texts, grammar, Greek links, and the grammar carried to today&#39;s words
+data/ponomar/    GPL-3.0          the Elizabeth Bible text, split into words; the lectionary table
+data/public/     public domain    English translations, Greek texts, Greek lexicon
+content/         CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
+app/             GPL-3.0          the code</code></pre>
+<p>The treebank’s license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can’t be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today’s words is derived from the treebank, so it lives under <code>data/treebank/</code> and is keyed by today’s word IDs, while the text itself stays in <code>data/ponomar/</code>. A “Sources and licenses” page credits everything, and the app can never be sold.</p>
+<h3 id="quality-checked-before-shown">Quality: checked before shown</h3>
+<ul>
+<li><strong>Every note shows its source and its status.</strong></li>
+<li><strong>Three statuses.</strong> Grammar, dictionary forms and Greek links come from the published scholarly data and are shown with their source. Our own notes are shown once a reviewer has checked them. Drafts never appear in the public app.</li>
+<li><strong>A review build</strong> of the same app shows drafts, clearly marked, each with a link to the file to correct. This is for reviewers only.</li>
+<li><strong>Statuses live in the content files.</strong> A reviewer marks an item checked by editing its file on GitHub, or by sending a list to the maintainer, who records it.</li>
+<li><strong>The release gate:</strong> a chapter ships only when everything in it is checked. The reader shows whatever is checked so far, plus the Greek-based meanings.</li>
+<li><strong>Reviewers record the reference</strong> they checked against, and never copy from copyrighted dictionaries.</li>
+<li><strong>“Report a mistake”</strong> is on every note.</li>
+<li><strong>Errors in the source data</strong> are corrected in a local corrections file, with a note, and reported to the treebank’s editors.</li>
+<li><strong>Each build reports</strong> counts, the share of old and new words matched, and the share of notes checked.</li>
+</ul>
+<h3 id="tests">Tests</h3>
+<ul>
+<li><strong>Unit tests (Vitest):</strong> reading spelling, search keys, grammar wording, alignment, review scheduling, exercise checking, and the export and import round trip.</li>
+<li><strong>Pipeline tests (pytest):</strong> parsing, verse maps (including Psalm 50’s), and minimum alignment rates.</li>
+<li><strong>End-to-end tests (Playwright):</strong> open a passage, tap a word, use each switch, reveal a translation, do a review session and a chapter check, reload offline, export and import, and do all of it at phone width.</li>
+<li><strong>Accessibility and rendering:</strong> axe accessibility checks, and screenshots showing that titlos, accents and breathing marks sit on their letters in Chromium, WebKit and Firefox.</li>
+</ul>
+<h2 id="stages-small-and-complete-first-then-outward">Stages: small and complete first, then outward</h2>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>What you get</th>
+<th>Done when</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Stage"><strong>1. First release</strong></td>
+<td data-l="What you get">Chapters 1–12. The reader for the four Gospels and the Psalter, with grammar and Greek on every word and checked meanings for the course words. Today’s text under every verse, with word notes and difference notes for the Stage 1 readings. Daily review, dictionary, search by word, handouts, offline use, export and import, the story-of-the-language chapter, and “Report a mistake”.</td>
+<td data-l="Done when">Every item in chapters 1–12 is checked, and the tests pass on a phone and a laptop.</td>
+</tr>
+<tr class="even">
+<td data-l="Stage"><strong>2. The whole course</strong></td>
+<td data-l="What you get">Chapters 13–30. Word notes on today’s text for all the Gospels and the Psalter. Search by grammar and by Greek. The church year. Checked meanings for the 1,500 most common words.</td>
+<td data-l="Done when">Every chapter is checked, and at least 95% of today’s Gospel and Psalter words are matched or tagged.</td>
+</tr>
+<tr class="odd">
+<td data-l="Stage"><strong>3. Advanced track</strong></td>
+<td data-l="What you get">Sermons, saints’ Lives, the Lives of Cyril and Methodius, Chrabr, and the oldest prayers. Glagolitic view and manuscript comparison. Meanings for the remaining words.</td>
+<td data-l="Done when">Each text is released once its notes are checked.</td>
+</tr>
+<tr class="even">
+<td data-l="Stage"><strong>4. Prayer book (option 3)</strong></td>
+<td data-l="What you get">The Creed, morning and evening prayers, and the Divine Liturgy as served today, tagged. Recordings of church reading. Optional sync between devices, and more interface languages.</td>
+<td data-l="Done when">To be planned when Stage 3 is done.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="risks-and-what-we-do-about-them">Risks and what we do about them</h2>
+<div class="scroll"><table class="stack">
+<thead>
+<tr class="header">
+<th>Risk</th>
+<th>Why it matters</th>
+<th>What we do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-l="Risk">Too few reviewers</td>
+<td data-l="Why it matters">The rule against unchecked notes means unchecked content can’t ship</td>
+<td data-l="What we do">Recruit reviewers early; release chapter by chapter; Greek-based meanings fill the gap in the reader</td>
+</tr>
+<tr class="even">
+<td data-l="Risk">Today’s text lines up poorly</td>
+<td data-l="Why it matters">Option 2 depends on carrying grammar across</td>
+<td data-l="What we do">Measure the match rate per book; check Stage 1 readings by hand; tag the rest by hand</td>
+</tr>
+<tr class="odd">
+<td data-l="Risk">License mistakes</td>
+<td data-l="Why it matters">The data can’t be used commercially or relicensed</td>
+<td data-l="What we do">Keep each license in its own files; credit everything; keep the app free</td>
+</tr>
+<tr class="even">
+<td data-l="Risk">Progress lost on iPhones</td>
+<td data-l="Why it matters">Safari can clear a website’s saved data after about a week without a visit</td>
+<td data-l="What we do">Ask the browser for persistent storage; suggest adding the app to the home screen, which keeps the data; remind people to export</td>
+</tr>
+<tr class="odd">
+<td data-l="Risk">Marks drawn badly on some devices</td>
+<td data-l="Why it matters">Titlos and accents can land in the wrong place</td>
+<td data-l="What we do">Self-host the church typeface; screenshot tests; a plain-typeface setting</td>
+</tr>
+<tr class="even">
+<td data-l="Risk">Errors in the source data</td>
+<td data-l="Why it matters">Scholars’ data has occasional errors</td>
+<td data-l="What we do">A local corrections file; report upstream</td>
+</tr>
+<tr class="odd">
+<td data-l="Risk">The theology or history notes take sides</td>
+<td data-l="Why it matters">The audience spans jurisdictions and calendars</td>
+<td data-l="What we do">Describe and cite; a priest reviews these notes</td>
+</tr>
+<tr class="even">
+<td data-l="Risk">The scope keeps growing</td>
+<td data-l="Why it matters">It can delay everything</td>
+<td data-l="What we do">Ship by stages; each stage complete in itself</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="your-answers-to-the-open-questions">Your answers to the open questions</h2>
+<ol type="1">
+<li><strong>Who will check the content?</strong> Your answer: “I have no idea.” So I’ll draft everything for Stage 1, and the app stays a private preview while reviewers are found. They could be a priest who reads Slavonic, a Slavist, or a seminary that teaches Church Slavonic. It goes public only after their check.</li>
+<li><strong>Where should it live?</strong> Your answer: “Public code repository and all else per your recommendations.” So it gets a new public code repository under your GitHub account, with the site at a free github.io address until you choose a domain name. Mistake reports go to that repository’s issues.</li>
+</ol>
+<h2 id="left-to-the-builder">Left to the builder</h2>
+<ul>
+<li>Within the approved mockups, the exact visual design: type sizes, spacing, colors and icons.</li>
+<li>File formats and how bundles are split, the alignment method and its thresholds, and the exact reading-spelling rules, as long as the principles above hold.</li>
+<li>The build and deployment setup, test layout, performance tuning, and the service-worker caching rules.</li>
+<li>Wording of lessons and notes, which reviewers check.</li>
+<li>Which of today’s prayer texts are used in Stage 4, after checking their licenses.</li>
+</ul>
+<h2 id="mockups">Mockups</h2>
+<ul>
+<li><a href="mockups/reading-v1.html">Reading the Lord’s Prayer</a>: the reader, a word note, the old-and-new comparison, and the three kinds of word help.</li>
+<li><a href="mockups/chapter-review-v1.html">A chapter and the daily review</a>: a chapter page, an exercise, and a review card.</li>
+</ul>
+<p>Both are throwaway sketches built from the real data. The English notes in them are my drafts and haven’t been checked.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>PROIEL and TOROT treebanks: <a href="https://torottreebank.github.io">torottreebank.github.io</a> and <a href="https://github.com/syntacticus/syntacticus-treebank-data">github.com/syntacticus/syntacticus-treebank-data</a></li>
+<li>Universal Dependencies, Old Church Slavonic PROIEL: <a href="https://universaldependencies.org/treebanks/cu_proiel">universaldependencies.org/treebanks/cu_proiel</a></li>
+<li>Ponomar project: <a href="https://github.com/typiconman/ponomar">github.com/typiconman/ponomar</a></li>
+<li>Patriarchal Text: <a href="https://byzantinetext.com/study/editions/antoniades/">byzantinetext.com</a> and <a href="https://github.com/byztxt/greektext-antoniades">github.com/byztxt/greektext-antoniades</a></li>
+<li>Robinson–Pierpont Byzantine Text: <a href="https://github.com/byztxt/byzantine-majority-text">github.com/byztxt/byzantine-majority-text</a></li>
+<li>Dodson’s Greek–English lexicon: <a href="https://github.com/biblicalhumanities/Dodson-Greek-Lexicon">github.com/biblicalhumanities/Dodson-Greek-Lexicon</a></li>
+<li>Brenton’s Septuagint and LXX2012: <a href="https://www.ebible.org/eng-Brenton">ebible.org/eng-Brenton</a> and <a href="https://ebible.org/eng-lxx2012/copr.htm">ebible.org/eng-lxx2012</a></li>
+<li>Other courses mentioned: <a href="https://lrc.la.utexas.edu/eieol_toc/ocsol">Old Church Slavonic Online (UT Austin)</a>, <a href="https://apps.apple.com/us/app/id1662379313">LP Old Church Slavonic (App Store)</a>, <a href="https://www.aspirantum.com/courses/old-slavonic-school">Aspirantum’s course</a></li>
+</ul>
+
+</main>
+<footer><p>Design for Iskoni, a free Old Church Slavonic reader and course. Approved on 11 December 2026. The source of this page is a Markdown file kept with the project.</p></footer>
+</div>
+</body>
+</html>

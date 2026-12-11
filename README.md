@@ -1,0 +1,34 @@
+# Iskoni
+
+Iskoni is a free web app for learning Old Church Slavonic, the language of the oldest Slavonic manuscripts, by reading them: the Gospels, the Psalms, prayers and sermons. Every word has a note. A traditional course of about 30 chapters leads you in, and a few minutes of review a day keeps what you've learned. Wherever a passage is still read in church, today's service-book text opens under it, and each difference between the two is explained. It runs entirely in your browser, with no accounts, no server, and no ads or tracking.
+
+The approved design is in [docs/design](docs/design/2026-12-11-iskoni-design.md), and the build plans are in [docs/superpowers/plans](docs/superpowers/plans).
+
+## Building the data
+
+The data pipeline needs Python 3.12 or later.
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install -e "pipeline[dev]"
+.venv/bin/iskoni-data fetch
+.venv/bin/iskoni-data build
+```
+
+`fetch` downloads the pinned sources into `.cache/sources`. `build` writes the data into `build/data/` and a report into `build/reports/`.
+
+## Licenses
+
+Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.
+
+```
+data-src/treebank/    CC BY-NC-SA 4.0  our fixes and abbreviation table for the old texts
+data-src/ponomar/     GPL-3.0          our abbreviation table for today's text
+data-src/public/      public domain    verse maps, stored translation lines, text facts (CC0)
+build/data/treebank/  CC BY-NC-SA 4.0  old texts, grammar, Greek links, and the grammar carried to today's words
+build/data/ponomar/   GPL-3.0          the Elizabeth Bible text, split into words
+build/data/public/    public domain    English translations, Greek texts, Greek lexicon
+content/              CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
+app/                  GPL-3.0          the code
+```
+
+The code is under GPL-3.0 (see [LICENSE](LICENSE)). The treebank's license forbids commercial use, so the app can never be sold.
