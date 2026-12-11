@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iskoni-data"
+version = "0.1.0"
+description = "Build step that turns Iskoni's pinned sources into license-separated JSON bundles"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+dependencies = ["jsonschema>=4.21"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+iskoni-data = "iskoni_data.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+iskoni_data = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["sources: needs the pinned sources (run iskoni-data fetch)"]
+
+[tool.ruff]
+line-length = 100
