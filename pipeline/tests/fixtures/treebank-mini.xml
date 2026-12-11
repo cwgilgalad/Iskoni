@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<proiel export-time="2023-04-26T14:20:43+02:00" schema-version="2.1">
+  <source id="zogr" language="chu" alignment-id="greek-nt">
+    <title>Codex Zographensis</title>
+    <license>CC BY-NC-SA 4.0</license>
+    <div id="1">
+      <sentence id="10" status="reviewed">
+        <token id="3523813" form="Ѡ҃че" citation-part="MATT 6.9" lemma="отьць" part-of-speech="Nb" morphology="-s---mv--i" relation="voc" presentation-after=" " alignment-id="269717"/>
+        <token id="3523814" form="нашь" citation-part="MATT 6.9" lemma="нашь" part-of-speech="Ps" morphology="1s---mv--i" head-id="3523813" relation="atr" presentation-after=". " alignment-id="269718">
+          <slash target-id="3523813" relation="atr"/>
+        </token>
+        <token id="3523899" empty-token-sort="V" relation="pred"/>
+      </sentence>
+    </div>
+  </source>
+  <source id="psal-sin" language="chu">
+    <title>Psalterium Sinaiticum</title>
+    <div id="2">
+      <sentence id="20" status="reviewed">
+        <token id="9" form="Азъ" citation-part="﻿17.1" lemma="азъ" part-of-speech="Pp" morphology="1s---mn--i" relation="sub" presentation-after=" "/>
+      </sentence>
+    </div>
+  </source>
+</proiel>
