@@ -59,6 +59,50 @@ def cmd_refresh_ebible(args: argparse.Namespace) -> int:
     return 0
 
 
+def _fetched(repo: Path, cache: Path, name: str) -> Path:
+    from iskoni_data.sources import load_pins, source_root
+
+    src = load_pins(repo / "sources.toml")[0][name]
+    root = source_root(src, cache)
+    marker = root / ".complete"
+    if not (marker.is_file() and marker.read_text("utf-8").strip() == src.commit
+            and all((root / path).exists() for path in src.paths)):
+        raise SystemExit(f"iskoni-data: {name} is not fetched; run `iskoni-data fetch` first")
+    return root
+
+
+def cmd_abbrev(args: argparse.Namespace) -> int:
+    from collections import Counter
+
+    from iskoni_data.readers.elis import read_elis
+    from iskoni_data.readers.treebank import load_corrections, read_spellings, read_treebank
+    from iskoni_data.sources import ELIS_DIR, OLD_TEXTS, SPELLING_TEXTS
+    from iskoni_data.text.abbrev import AbbrevTable, build_elis_rows, build_old_rows
+
+    repo = find_repo()
+    cache = _cache(repo, args.cache)
+    treebank, ponomar = _fetched(repo, cache, "treebank"), _fetched(repo, cache, "ponomar")
+    corrections = load_corrections(repo / "data-src/treebank/corrections.json")
+    tokens = [t for name in OLD_TEXTS for t in read_treebank(treebank / name, corrections)]
+    more = [s for name in SPELLING_TEXTS for s in read_spellings(treebank / name)]
+    verses = [v for path in sorted((ponomar / ELIS_DIR).glob("*.text"))
+              for v in read_elis(path.read_text("utf-8"), path.stem)]
+    for rows, path in ((build_old_rows(tokens, more), repo / "data-src/treebank/abbreviations.tsv"),
+                       (build_elis_rows(verses), repo / "data-src/ponomar/abbreviations.tsv")):
+        table = AbbrevTable.load(path) if path.exists() else AbbrevTable()
+        table.merge_generated(rows)
+        spellings: Counter[str] = Counter()
+        words: Counter[str] = Counter()
+        for row in table.rows():
+            spellings[row.status] += 1
+            words[row.status] += row.count
+        if args.write:
+            table.save(path)
+        summary = ", ".join(f"{s} {spellings[s]} spellings / {words[s]} words" for s in sorted(spellings))
+        print(f"{path.relative_to(repo)}: {summary}{'' if args.write else ' (not written)'}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="iskoni-data", description=__doc__)
     sub = parser.add_subparsers(dest="command", metavar="COMMAND")
@@ -72,6 +116,11 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--all", action="store_true")
     group.add_argument("names", nargs="*", default=[], metavar="NAME")
     p.set_defaults(run=cmd_refresh_ebible)
+
+    p = sub.add_parser("abbrev", help="generate the abbreviation tables from the pinned sources")
+    p.add_argument("--write", action="store_true", help="write the tables (otherwise just count)")
+    p.add_argument("--cache", default=".cache/sources")
+    p.set_defaults(run=cmd_abbrev)
     return parser
 
 

@@ -103,6 +103,22 @@ def read_treebank(path: Path, corrections: Corrections | None = None) -> Iterato
             el.clear()
 
 
+def read_spellings(path: Path) -> Iterator[tuple[str, str, str]]:
+    """(form, lemma, morph) of every word, for texts cited by something other than verses.
+
+    Codex Suprasliensis is read this way: its full spellings help write out the Gospels' and
+    the Psalter's abbreviations.
+    """
+    for _, el in ET.iterparse(path):
+        if el.tag == "token":
+            a = el.attrib
+            if a.get("empty-token-sort") is None and a.get("form") is not None:
+                yield a["form"], a.get("lemma", ""), a.get("morphology", "")
+            el.clear()
+        elif el.tag == "sentence":
+            el.clear()
+
+
 def read_source_info(path: Path) -> TextInfo:
     """The header fields of the file's first <source>: title, license, editors and so on."""
     depth = 0

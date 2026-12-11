@@ -54,3 +54,15 @@ def test_source_info_reads_header_fields():
     info = read_source_info(FIX)
     assert (info.id, info.title) == ("zogr", "Codex Zographensis")
     assert info.fields["license"] == "CC BY-NC-SA 4.0" and "div" not in info.fields
+
+
+def test_read_spellings_needs_no_verse_citations(tmp_path):
+    from iskoni_data.readers.treebank import read_spellings
+    xml = tmp_path / "supr.xml"
+    xml.write_text(
+        '<proiel><source id="supr"><div><sentence id="1">'
+        '<token id="7" form="глагола" lemma="глаголати" part-of-speech="V-" '
+        'morphology="3saia----i" citation-part="1"/>'
+        '<token id="8" empty-token-sort="P" citation-part="1"/>'
+        '</sentence></div></source></proiel>', "utf-8")
+    assert list(read_spellings(xml)) == [("глагола", "глаголати", "3saia----i")]

@@ -8,6 +8,9 @@ They are derived from the PROIEL and TOROT treebanks
 525cee4fb40590d7d514376c11acaed1bdd91c15), which are under the same license.
 Commercial use is not allowed, and derived work must be shared on the same terms.
 
+abbreviations.tsv draws on Codex Marianus, Codex Zographensis and the Sinai Psalter,
+and on the full spellings of Codex Suprasliensis (torot/supr.xml).
+
 The treebanks ask that work using them cite:
 
   Dag T. T. Haug and Marius L. Jøhndal. 2008. 'Creating a Parallel Treebank of the

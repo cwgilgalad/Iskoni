@@ -65,3 +65,9 @@ def test_unnumbered_zachalo_marker():
     # Three readings in Matthew and Luke are marked **(Заⷱ҇)** with no number.
     v = read_elis("#7\n7| **(Заⷱ҇)** Проси́те\n", "MATT")[0]
     assert v.markers == (ElisMarker("zachalo", None, "Заⷱ҇", 0),)
+
+
+def test_book_end_note_is_not_a_verse():
+    vs = read_elis("#50\n26| И҆ сконча́сѧ.\n"
+                   " Коне́цъ кни́зѣ пе́рвѣй мѡѷсе́овѣ: и҆́мать въ себѣ̀ гла́въ 50\n", "GEN")
+    assert [v.label for v in vs] == ["50.26"]

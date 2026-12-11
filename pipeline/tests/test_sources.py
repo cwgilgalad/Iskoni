@@ -93,3 +93,10 @@ def test_http_get_sends_a_generic_client_name(monkeypatch):
     monkeypatch.setattr(sources.urllib.request, "urlopen", fake_urlopen)
     assert sources.http_get("https://example.org/x.zip") == b"zip"
     assert seen["ua"] and "python-urllib" not in seen["ua"].lower()
+
+
+def test_fetch_git_fetches_again_when_a_path_is_added(tmp_path):
+    src, sha = make_repo(tmp_path)
+    fetch_git(GitSource("t", src.as_uri(), sha, "x", ["a.txt"]), tmp_path / "cache")
+    out = fetch_git(GitSource("t", src.as_uri(), sha, "x", ["a.txt", "b.txt"]), tmp_path / "cache")
+    assert (out / "b.txt").read_text() == "B"

@@ -38,6 +38,12 @@ class SourceMismatch(Exception):
     """A source is missing, or isn't what sources.toml pins."""
 
 
+# Paths inside the pinned sources.
+OLD_TEXTS = ("proiel/marianus.xml", "torot/zogr.xml", "torot/psal-sin.xml")
+SPELLING_TEXTS = ("torot/supr.xml",)          # read only for full spellings
+ELIS_DIR = "Ponomar/languages/cu/bible/elis"
+
+
 def load_pins(path: Path) -> tuple[dict[str, GitSource], dict[str, EbibleSource]]:
     data = tomllib.loads(path.read_text("utf-8"))
     git = {name: GitSource(name, d["url"], d["commit"], d["license"], list(d["paths"]))
@@ -57,10 +63,14 @@ def _git(cwd: Path, *args: str) -> str:
 
 
 def fetch_git(src: GitSource, cache: Path) -> Path:
-    """Check out only `src.paths` at `src.commit` under the cache, once."""
+    """Check out only `src.paths` at `src.commit` under the cache, once.
+
+    A cached copy is fetched again if a path was added to the pin since.
+    """
     root = source_root(src, cache)
     marker = root / ".complete"
-    if marker.is_file() and marker.read_text("utf-8").strip() == src.commit:
+    if (marker.is_file() and marker.read_text("utf-8").strip() == src.commit
+            and all((root / path).exists() for path in src.paths)):
         return root
     if root.exists():
         shutil.rmtree(root)

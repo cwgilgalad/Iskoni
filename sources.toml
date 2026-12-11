@@ -4,8 +4,10 @@
 url = "https://github.com/syntacticus/syntacticus-treebank-data.git"
 commit = "525cee4fb40590d7d514376c11acaed1bdd91c15"
 license = "CC BY-NC-SA 4.0"
+# supr.xml (Codex Suprasliensis) is read only for its full spellings, which write out the
+# abbreviations of the Gospels and the Psalter.
 paths = ["proiel/marianus.xml", "proiel/greek-nt.xml", "torot/zogr.xml", "torot/psal-sin.xml",
-         "proiel/README.md", "torot/README.md"]
+         "torot/supr.xml", "proiel/README.md", "torot/README.md"]
 
 [git.ponomar]
 url = "https://github.com/typiconman/ponomar.git"

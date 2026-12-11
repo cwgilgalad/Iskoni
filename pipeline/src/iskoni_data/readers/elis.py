@@ -108,8 +108,8 @@ def read_elis(text: str, book: str) -> list[ElisVerse]:
     verses: list[ElisVerse] = []
     chapter: int | None = None
     for number, line in enumerate(text.splitlines(), start=1):
-        if not line.strip():
-            continue
+        if not line.strip() or line[0].isspace():
+            continue      # an indented line is a note outside the text: Genesis ends with one
         m = _CHAPTER.match(line)
         if m:
             chapter = int(m.group(1))
