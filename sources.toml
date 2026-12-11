@@ -1,0 +1,69 @@
+# Every source the data build reads, pinned. `iskoni-data fetch` checks each one.
+
+[git.treebank]
+url = "https://github.com/syntacticus/syntacticus-treebank-data.git"
+commit = "525cee4fb40590d7d514376c11acaed1bdd91c15"
+license = "CC BY-NC-SA 4.0"
+paths = ["proiel/marianus.xml", "proiel/greek-nt.xml", "torot/zogr.xml", "torot/psal-sin.xml",
+         "proiel/README.md", "torot/README.md"]
+
+[git.ponomar]
+url = "https://github.com/typiconman/ponomar.git"
+commit = "b1025b31f88cf2f7d660735224d34316bcadbceb"
+license = "GPL-3.0"
+paths = ["Ponomar/languages/cu/bible/elis"]
+
+[git.antoniades]
+url = "https://github.com/byztxt/greektext-antoniades.git"
+commit = "0ed3c1fe2eb5e983a4729e255429a141dabf11ca"
+license = "Public domain"
+paths = ["textonly/unicode/MT.txt", "textonly/unicode/MR.txt", "textonly/unicode/LU.txt",
+         "textonly/unicode/JOH.txt", "README.md"]
+
+[git.rp2005]
+url = "https://github.com/byztxt/byzantine-majority-text.git"
+commit = "ec71074459e13b7ef9c3831fcc804d5e364f2dfc"
+license = "CC0 1.0"
+paths = ["editions/rp2005/csv/accented/no-variants/MAT.csv",
+         "editions/rp2005/csv/accented/no-variants/MAR.csv",
+         "editions/rp2005/csv/accented/no-variants/LUK.csv",
+         "editions/rp2005/csv/accented/no-variants/JOH.csv", "LICENSE"]
+
+[git.dodson]
+url = "https://github.com/biblicalhumanities/Dodson-Greek-Lexicon.git"
+commit = "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc"
+license = "CC0 1.0"
+paths = ["dodson.xml", "LICENSE"]
+
+# eBible.org regenerates its zips, so the repository stores the Gospel and Psalm
+# lines and pins their SHA-256. `iskoni-data refresh-ebible NAME` updates one.
+
+[ebible.kjv]
+id = "eng-kjv2006"
+url = "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip"
+file = "data-src/public/ebible/eng-kjv2006.vpl.txt"
+sha256 = "7deeb993e3a1f67695db41706dd2dd2af9c031edc4437b1f1032f2462edd616d"
+
+[ebible.web]
+id = "eng-web"
+url = "https://ebible.org/Scriptures/eng-web_vpl.zip"
+file = "data-src/public/ebible/eng-web.vpl.txt"
+sha256 = "679e9241fae9f987596966d27e09c3d0eb5ad8019d5848443925311c0534ace6"
+
+[ebible.brenton]
+id = "eng-Brenton"
+url = "https://ebible.org/Scriptures/eng-Brenton_vpl.zip"
+file = "data-src/public/ebible/eng-Brenton.vpl.txt"
+sha256 = "2339ff7abc93c061d068f375b1e4d7ff0a0b6645d2f1dd6b80c962f7c7c63be2"
+
+[ebible.lxx2012]
+id = "eng-lxx2012"
+url = "https://ebible.org/Scriptures/eng-lxx2012_vpl.zip"
+file = "data-src/public/ebible/eng-lxx2012.vpl.txt"
+sha256 = "944c5d58d0e177b015c4566c4945e7a9988febd9113b2dd2d970085d92a65faf"
+
+[ebible.grcbrent]
+id = "grcbrent"
+url = "https://ebible.org/Scriptures/grcbrent_vpl.zip"
+file = "data-src/public/ebible/grcbrent.vpl.txt"
+sha256 = "beb7db99f4d12d33e645d967614804ad84cdbb5dbcdd147990e72eceab71fb3d"

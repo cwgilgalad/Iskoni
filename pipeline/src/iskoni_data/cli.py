@@ -1,12 +1,77 @@
-"""The iskoni-data command. Later tasks add its subcommands."""
+"""The iskoni-data command: fetch the pinned sources and build the data."""
 from __future__ import annotations
 
 import argparse
+import sys
+from pathlib import Path
+
+
+def find_repo(start: Path | None = None) -> Path:
+    """The repository root: the nearest folder upward that holds sources.toml."""
+    here = (start or Path.cwd()).resolve()
+    for folder in (here, *here.parents):
+        if (folder / "sources.toml").is_file():
+            return folder
+    raise SystemExit("iskoni-data: run this inside the Iskoni repository (no sources.toml found)")
+
+
+def _cache(repo: Path, value: str) -> Path:
+    path = Path(value)
+    return path if path.is_absolute() else repo / path
+
+
+def cmd_fetch(args: argparse.Namespace) -> int:
+    from iskoni_data.sources import SourceMismatch, fetch_git, load_pins, verify_ebible
+
+    repo = find_repo()
+    git, ebible = load_pins(repo / "sources.toml")
+    cache = _cache(repo, args.cache)
+    problems = []
+    for src in git.values():
+        try:
+            print(f"{src.name}: {fetch_git(src, cache)}")
+        except SourceMismatch as e:
+            problems.append(str(e))
+    for src in ebible.values():
+        try:
+            verify_ebible(src, repo)
+            print(f"{src.name}: {src.file} ok")
+        except SourceMismatch as e:
+            problems.append(str(e))
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    return 1 if problems else 0
+
+
+def cmd_refresh_ebible(args: argparse.Namespace) -> int:
+    from iskoni_data.sources import load_pins, refresh_ebible
+
+    repo = find_repo()
+    _, ebible = load_pins(repo / "sources.toml")
+    names = list(ebible) if args.all else args.names
+    unknown = [n for n in names if n not in ebible]
+    if unknown or not names:
+        print(f"unknown or missing names: {unknown or '(none given)'}; known: {list(ebible)}",
+              file=sys.stderr)
+        return 2
+    for name in names:
+        print(f"{name} {refresh_ebible(ebible[name], repo)}")
+    return 0
 
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="iskoni-data", description=__doc__)
-    parser.add_subparsers(dest="command", metavar="COMMAND")
+    sub = parser.add_subparsers(dest="command", metavar="COMMAND")
+
+    p = sub.add_parser("fetch", help="fetch the pinned git sources and check the eBible files")
+    p.add_argument("--cache", default=".cache/sources")
+    p.set_defaults(run=cmd_fetch)
+
+    p = sub.add_parser("refresh-ebible", help="store eBible lines again and print their hashes")
+    group = p.add_mutually_exclusive_group(required=True)
+    group.add_argument("--all", action="store_true")
+    group.add_argument("names", nargs="*", default=[], metavar="NAME")
+    p.set_defaults(run=cmd_refresh_ebible)
     return parser
 
 
