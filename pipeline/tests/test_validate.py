@@ -25,12 +25,12 @@ def test_a_migration_must_lead_to_an_id_that_still_exists(tmp_path):
     assert vanished_ids(prev, cur, mig) == ["L2"]
 
 
-def test_match_rates_count_old_words_in_matched_pairs():
+def _one_linked_verse():
+    """MATT 6.9 with five old and three of today's words; Mark read but never linked."""
     from wordkit import new, old
 
     from iskoni_data.align.words import Pair
     from iskoni_data.build import BuildContext, LinkUnit
-    from iskoni_data.validate import match_rates
     olds = [old(i, "а", "а", "а") for i in range(1, 6)]
     news = [new(i, "а") for i in range(1, 4)]
     pairs = [Pair(("zogr:1",), ("MATT.6.9:1",), "same", "rule", 1.0),
@@ -38,11 +38,20 @@ def test_match_rates_count_old_words_in_matched_pairs():
              Pair(("zogr:4",), ("MATT.6.9:3",), "words", "suggested", 0.0),
              Pair(("zogr:5",), (), "text", "suggested", 0.0)]
     here = Path(".")
-    ctx = BuildContext(here, here, here, units=[LinkUnit("MATT 6", ("MATT 6.9",), "zogr", olds,
-                                                         news, pairs)],
-                       primary={"MATT 6.9": "zogr", "MARK 1.1": "marianus"})
+    return BuildContext(here, here, here, units=[LinkUnit("MATT 6", ("MATT 6.9",), "zogr", olds,
+                                                          news, pairs)],
+                        primary={"MATT 6.9": "zogr", "MARK 1.1": "marianus"})
+
+
+def test_match_rates_count_old_words_in_matched_pairs():
+    from iskoni_data.validate import match_rates
     # Mark is read from a manuscript but has no links at all: it scores nothing, not "no score"
-    assert match_rates(ctx) == {"MATT": 0.6, "MARK": 0.0}
+    assert match_rates(_one_linked_verse()) == {"MATT": 0.6, "MARK": 0.0}
+
+
+def test_todays_match_rates_count_todays_words_in_matched_pairs():
+    from iskoni_data.validate import todays_match_rates
+    assert todays_match_rates(_one_linked_verse()) == {"MATT": 2 / 3, "MARK": 0.0}
 
 
 # --- The checks, on a copy of the shared partial build -----------------------------------

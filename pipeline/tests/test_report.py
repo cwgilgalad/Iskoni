@@ -16,7 +16,7 @@ def reported(built, tmp_path):
 
 @pytest.mark.sources
 def test_the_report_counts_words_links_and_differences(reported):
-    from iskoni_data.validate import match_rates
+    from iskoni_data.validate import match_rates, todays_match_rates
     _, ctx, report = reported
     assert report["words"] == {**{ms: len(ctx.tokens[ms]) for ms in ("marianus", "zogr", "psal-sin")},
                                "elis": len(ctx.news), "greek-nt": len(ctx.greek)}
@@ -29,6 +29,8 @@ def test_the_report_counts_words_links_and_differences(reported):
     assert report["greek_links"]["gospels"] == {"linked": both[0], "words": both[1],
                                                 "share": round(both[0] / both[1], 4)}
     assert report["match_rates"] == {b: round(r, 4) for b, r in match_rates(ctx).items()}
+    assert report["todays_match_rates"] == {b: round(r, 4)
+                                            for b, r in todays_match_rates(ctx).items()}
     pairs = [p for u in ctx.units for p in u.pairs]
     differences = report["differences"]
     assert sum(differences["types"].values()) == sum(differences["by"].values()) == len(pairs)
@@ -80,7 +82,8 @@ def test_the_markdown_report_is_for_people(reported):
     assert f"| Codex Marianus | {len(ctx.tokens['marianus']):,} |" in md
     assert (f"| Codex Marianus | {links['linked']:,} | {links['words']:,} "
             f"| {links['share']:.1%} |") in md
-    assert f"| Matthew | {report['match_rates']['MATT']:.1%} | 85% | yes |" in md
+    assert (f"| Matthew | {report['match_rates']['MATT']:.1%} "
+            f"| {report['todays_match_rates']['MATT']:.1%} | 85% | yes |") in md
     assert "## Left for reviewers" in md and "## Problems (1)\n\n- a problem" in md
     gospels = report["verses"]["gospels"]
     assert f"| The Gospels | {gospels['chapters']:,} | {gospels['verses']:,} |" in md
@@ -99,9 +102,10 @@ def test_the_report_marks_a_book_under_its_floor(built, tmp_path, monkeypatch):
     report = build_report(out, ctx, [])
     assert report["below_floor"] == ["MATT"] and report["floors"]["MATT"] == 0.99
     md = render_markdown(report, {})
-    assert f"| Matthew | {report['match_rates']['MATT']:.1%} | 99% | no |" in md
-    assert f"| John | {report['match_rates']['JOHN']:.1%} | 85% | yes |" not in md   # no floor now
-    assert f"| John | {report['match_rates']['JOHN']:.1%} | — | yes |" in md
+    rates, todays = report["match_rates"], report["todays_match_rates"]
+    assert f"| Matthew | {rates['MATT']:.1%} | {todays['MATT']:.1%} | 99% | no |" in md
+    assert f"| John | {rates['JOHN']:.1%} | {todays['JOHN']:.1%} | 85% | yes |" not in md  # no floor
+    assert f"| John | {rates['JOHN']:.1%} | {todays['JOHN']:.1%} | — | yes |" in md
 
 
 def test_shares_of_nothing_are_nothing():

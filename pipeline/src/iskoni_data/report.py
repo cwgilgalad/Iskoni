@@ -57,6 +57,8 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
                               if not len(g.canon) == len(g.src) == 1]
                        for name, vm in ctx.maps.items()},
         "match_rates": {book: round(rate, 4) for book, rate in rates.items()},
+        "todays_match_rates": {book: round(rate, 4)
+                               for book, rate in validate.todays_match_rates(ctx).items()},
         "floors": dict(validate.FLOORS),
         "below_floor": [book for book, floor in validate.FLOORS.items()
                         if book in rates and rates[book] < floor],
@@ -117,12 +119,14 @@ def render_markdown(report: Mapping, titles: Mapping[str, str]) -> str:
         label = "Both manuscripts" if name == "gospels" else titles.get(name, name)
         lines.append(f"| {label} | {x['linked']:,} | {x['words']:,} | {x['share']:.1%} |")
 
-    lines += ["", "## Old words linked to today's text", "",
-              "The share of the read manuscript's words that are in a matched pair.", "",
-              "| Book | Linked | Floor | Meets it |", "|---|---:|---:|---|"]
+    lines += ["", "## Old and today's words linked", "",
+              ("The share of the read manuscript's words, and of today's words in the verses "
+               "linked to it, that are in a matched pair. The floor is for the old words."), "",
+              "| Book | Old words | Today's words | Floor | Meets it |", "|---|---:|---:|---:|---|"]
     for book, rate in report["match_rates"].items():
         floor = report["floors"].get(book)
         lines.append(f"| {BOOK_NAMES[book]} | {rate:.1%} | "
+                     f"{report['todays_match_rates'][book]:.1%} | "
                      f"{'—' if floor is None else f'{floor:.0%}'} | "
                      f"{'no' if book in report['below_floor'] else 'yes'} |")
 

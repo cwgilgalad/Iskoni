@@ -281,12 +281,22 @@ def _budgets(sizes: Mapping[str, int]) -> list[str]:
 def match_rates(ctx: BuildContext) -> dict[str, float]:
     """Book -> the share of the read manuscripts' words that are in a matched pair. A book read
     from a manuscript but with no links at all scores 0."""
+    return _rates(ctx, today=False)
+
+
+def todays_match_rates(ctx: BuildContext) -> dict[str, float]:
+    """Book -> the share of today's words, in verses linked to an old text, that are in a
+    matched pair. A book read from a manuscript but with no links at all scores 0."""
+    return _rates(ctx, today=True)
+
+
+def _rates(ctx: BuildContext, today: bool) -> dict[str, float]:
     linked: Counter[str] = Counter()
     words: Counter[str] = Counter({ref.split()[0]: 0 for ref in ctx.primary})
     for u in ctx.units:
         book = u.chapter.split()[0]
-        words[book] += len(u.olds)
-        linked[book] += sum(len(p.old) for p in u.pairs if p.score >= MATCH)
+        words[book] += len(u.news if today else u.olds)
+        linked[book] += sum(len(p.new if today else p.old) for p in u.pairs if p.score >= MATCH)
     return {book: linked[book] / words[book] if words[book] else 0.0
             for book in sorted(words, key=BOOK_ORDER.index)}
 
