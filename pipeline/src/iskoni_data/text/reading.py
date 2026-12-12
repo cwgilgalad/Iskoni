@@ -40,9 +40,14 @@ def _ja_for_yat(word: str) -> str:
     return "".join(out)
 
 
-def reading_form(form: str, table: AbbrevTable, pos: str = "") -> tuple[str, str]:
-    """(reading form, status); status is plain, numeral, none or the expansion's status."""
-    row = table.lookup(form)
+def reading_form(form: str, table: AbbrevTable, pos: str = "", lemma: str = "",
+                 morph: str = "") -> tuple[str, str]:
+    """(reading form, status); status is plain, numeral, none or the expansion's status.
+
+    An abbreviation is written out by the row for the word's own dictionary word and grammar
+    (lemma, morph), or else by the row for its spelling that names no word.
+    """
+    row = table.lookup(form, lemma, morph)
     if row is not None and row.status == "exception":
         return row.expansion, "exception"
     status = "plain"

@@ -4,13 +4,20 @@ Manuscripts and today's books shorten frequent and holy words under a titlo or w
 superscript letter: ѡ҃че for отьче, г҃ь for господь. A table maps each abbreviated spelling
 to a written-out form, and a status says where that form came from:
 
-- corpus: the most frequent full spelling of the same word in the same books;
+- corpus: the most frequent full spelling of the same word, in the same grammatical form, in
+  the manuscripts;
 - rule: built from the dictionary form by `stem_rule`;
 - draft: written by hand by the builder;
 - checked, exception: confirmed or written by a reviewer.
 
 The public app shows corpus, checked and exception forms. It shows rule and draft forms only
 in the review build, until a reviewer checks them.
+
+One spelling can shorten different words and forms: б҃гви is богови (to God) in MATT 22.21 and
+благослови (he blessed) in MARK 6.41. The manuscripts' table therefore names the dictionary
+word and grammar of each generated row, and a word is written out by the row for its own word
+and grammar. A row that names neither, such as one written by hand, holds for every word its
+spelling shortens.
 
 Today's words have no dictionary forms, so a full spelling that fits an abbreviation's letters
 cannot be shown to be the same word: holy names are almost never printed in full, and the
@@ -21,7 +28,7 @@ from __future__ import annotations
 
 import unicodedata
 from collections import Counter, defaultdict
-from collections.abc import Iterable, Iterator
+from collections.abc import Collection, Iterable, Iterator
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -34,6 +41,7 @@ STATUSES = ("corpus", "rule", "draft", "checked", "exception")
 GENERATED = {"corpus", "rule"}                  # written by `iskoni-data abbrev --write`
 PUBLIC = frozenset({"corpus", "checked", "exception"})   # the statuses the public app shows
 HEADER = ("form", "expansion", "count", "status")
+WORD_HEADER = ("form", "lemma", "morph", "expansion", "count", "status")   # the manuscripts' table
 
 TITLO = "\u0483"
 POKRYTIE = "\u0487"
@@ -169,71 +177,101 @@ class AbbrevRow:
     expansion: str
     count: int
     status: str   # corpus | rule | draft | checked | exception
+    lemma: str = ""   # the dictionary word and grammar the row is for; both empty: every word
+    morph: str = ""
+
+
+Key = tuple[str, str, str]
+
+
+def _key(row: AbbrevRow) -> Key:
+    return table_key(row.form), row.lemma, row.morph
 
 
 class AbbrevTable:
     """Abbreviated spellings and their written-out forms, looked up case-insensitively."""
 
     def __init__(self) -> None:
-        self._rows: dict[str, AbbrevRow] = {}
+        self._rows: dict[Key, AbbrevRow] = {}
 
     @classmethod
     def from_rows(cls, rows: Iterable[AbbrevRow]) -> AbbrevTable:
         table = cls()
         for row in rows:
             _check(row)
-            key = table_key(row.form)
+            key = _key(row)
             if key in table._rows:
-                raise ValueError(f"two rows for the abbreviation {row.form!r}")
+                raise ValueError(f"two rows for the abbreviation {_name(row)}")
             table._rows[key] = row
+        _check_words(table._rows.values())
         return table
 
     @classmethod
     def load(cls, path: Path) -> AbbrevTable:
         lines = path.read_text("utf-8").splitlines()
-        if not lines or tuple(lines[0].split("\t")) != HEADER:
-            raise ValueError(f"{path}: the first line must be {'\t'.join(HEADER)!r}")
+        header = tuple(lines[0].split("\t")) if lines else ()
+        if header not in (HEADER, WORD_HEADER):
+            raise ValueError(f"{path}: the first line must be {'\t'.join(HEADER)!r} "
+                             f"or {'\t'.join(WORD_HEADER)!r}")
         rows = []
         for number, line in enumerate(lines[1:], start=2):
             if not line.strip():
                 continue
-            fields = line.split("\t")
-            if len(fields) != len(HEADER) or not fields[2].isdigit():
-                raise ValueError(f"{path}:{number}: expected form, expansion, count and status, "
-                                 f"separated by tabs; got {line!r}")
-            form, expansion, count, status = fields
-            rows.append(AbbrevRow(form, expansion, int(count), status))
+            values = line.split("\t")
+            if len(values) != len(header) or not values[header.index("count")].isdigit():
+                raise ValueError(f"{path}:{number}: expected {', '.join(header)}, separated by "
+                                 f"tabs; got {line!r}")
+            f = dict(zip(header, values, strict=True))
+            rows.append(AbbrevRow(f["form"], f["expansion"], int(f["count"]), f["status"],
+                                  f.get("lemma", ""), f.get("morph", "")))
         try:
             return cls.from_rows(rows)
         except ValueError as e:
             raise ValueError(f"{path}: {e}") from None
 
     def save(self, path: Path) -> None:
-        lines = ["\t".join(HEADER)]
-        for row in sorted(self._rows.values(), key=lambda r: (r.form, r.expansion)):
-            lines.append(f"{row.form}\t{row.expansion}\t{row.count}\t{row.status}")
+        """Write the table, with the word and grammar columns if any row names a word."""
+        header = WORD_HEADER if any(row.lemma for row in self._rows.values()) else HEADER
+        lines = ["\t".join(header)]
+        for row in sorted(self._rows.values(), key=lambda r: (r.form, r.lemma, r.morph)):
+            f = {"form": row.form, "lemma": row.lemma, "morph": row.morph,
+                 "expansion": row.expansion, "count": str(row.count), "status": row.status}
+            lines.append("\t".join(f[name] for name in header))
         path.write_text("\n".join(lines) + "\n", "utf-8")
 
     def rows(self) -> Iterator[AbbrevRow]:
         return iter(list(self._rows.values()))
 
-    def lookup(self, form: str) -> AbbrevRow | None:
-        return self._rows.get(table_key(form))
+    def lookup(self, form: str, lemma: str = "", morph: str = "") -> AbbrevRow | None:
+        """The row for this spelling of this dictionary word and grammar, else the row for the
+        spelling that names no word."""
+        key = table_key(form)
+        return self._rows.get((key, lemma, morph)) or self._rows.get((key, "", ""))
 
     def merge_generated(self, rows: Iterable[AbbrevRow]) -> None:
         """Take in freshly generated rows.
 
-        Draft, checked and exception rows are never replaced. Generated rows (corpus, rule)
-        are all replaced by the new ones, so a spelling the sources no longer have drops out.
+        Draft, checked and exception rows are never replaced, and one that names no word covers
+        its spelling for every word. Generated rows (corpus, rule) are all replaced by the new
+        ones, so a spelling the sources no longer have drops out.
         """
         kept = {key: row for key, row in self._rows.items() if row.status not in GENERATED}
-        new: dict[str, AbbrevRow] = {}
+        covered = {form for form, lemma, _ in kept if not lemma}
+        new: dict[Key, AbbrevRow] = {}
         for row in rows:
             _check(row)
-            key = table_key(row.form)
-            if key not in kept:
+            key = _key(row)
+            if key in new:
+                raise ValueError(f"two generated rows for the abbreviation {_name(row)}")
+            if key not in kept and key[0] not in covered:
                 new[key] = row
-        self._rows = {**new, **kept}
+        merged = {**new, **kept}
+        _check_words(merged.values())
+        self._rows = merged
+
+
+def _name(row: AbbrevRow) -> str:
+    return f"{row.form!r} of {row.lemma} {row.morph}" if row.lemma else repr(row.form)
 
 
 def _check(row: AbbrevRow) -> None:
@@ -243,8 +281,23 @@ def _check(row: AbbrevRow) -> None:
     for value in (row.form, row.expansion):
         if not value or any(c in value for c in "\t\r\n"):
             raise ValueError(f"empty value, tab or line break in the row for {row.form!r}")
+    if any(c in value for value in (row.lemma, row.morph) for c in "\t\r\n"):
+        raise ValueError(f"tab or line break in the word or grammar of {row.form!r}")
+    if bool(row.lemma) != bool(row.morph):
+        raise ValueError(f"the row for {row.form!r} names a dictionary word or a grammar, "
+                         f"not both")
     if row.count < 0:
         raise ValueError(f"negative count for {row.form!r}")
+
+
+def _check_words(rows: Iterable[AbbrevRow]) -> None:
+    """In a table whose rows name words, every generated row names its word and grammar."""
+    rows = list(rows)
+    if any(row.lemma for row in rows):
+        for row in rows:
+            if row.status in GENERATED and not row.lemma:
+                raise ValueError(f"the {row.status} row for {row.form!r} must name its dictionary "
+                                 f"word and grammar, as the table's other rows do")
 
 
 def _best(votes: Counter[str]) -> str:
@@ -252,69 +305,66 @@ def _best(votes: Counter[str]) -> str:
 
 
 class _FullSpellingsByWord:
-    """Full spellings grouped by dictionary word, and by dictionary word and grammar."""
+    """Full spellings grouped by dictionary word and grammar."""
 
     def __init__(self) -> None:
         self.by_word: dict[tuple[str, str], Counter[str]] = defaultdict(Counter)
-        self.by_lemma: dict[str, Counter[str]] = defaultdict(Counter)
 
     def add(self, form: str, lemma: str, morph: str) -> None:
         self.by_word[lemma, morph][form] += 1
-        self.by_lemma[lemma][form] += 1
 
     def candidates(self, form: str, lemma: str, morph: str) -> list[tuple[str, int]]:
-        found = []
-        if (lemma, morph) in self.by_word:
-            found = candidates(form, self.by_word[lemma, morph])
-        if not found and lemma in self.by_lemma:
-            found = candidates(form, self.by_lemma[lemma])
-        return found
+        spellings = self.by_word.get((lemma, morph))
+        return candidates(form, spellings) if spellings else []
 
 
-def build_old_rows(tokens: Iterable[OldToken],
-                   more: Iterable[tuple[str, str, str]] = ()) -> list[AbbrevRow]:
-    """Rows for the manuscripts' abbreviated spellings.
+def load_shortened(path: Path) -> frozenset[str]:
+    """Spellings the editions write shortened without a titlo (дадовъ for давꙑдовъ), one a
+    line; # starts a comment. They are never taken as a word's full spelling."""
+    found = set()
+    for line in path.read_text("utf-8").splitlines():
+        spelling = line.split("#", 1)[0].strip()
+        if spelling:
+            found.add(table_key(spelling))
+    return frozenset(found)
 
-    Each abbreviated token votes for the most frequent full spelling of its own dictionary
-    word, with the same grammar if there is one (status corpus). The texts' own full
-    spellings come first; `more` gives (form, lemma, morph) of words from other manuscripts
-    of the same language, used when the texts never write the word in full. If no manuscript
-    does, the token votes for the form `stem_rule` builds (status rule). A spelling's row
-    takes the form with the most votes and counts all its tokens. Numerals are not
-    abbreviations.
+
+def build_old_rows(tokens: Iterable[OldToken], more: Iterable[tuple[str, str, str]] = (),
+                   shortened: Collection[str] = frozenset()) -> list[AbbrevRow]:
+    """Rows for the manuscripts' abbreviated spellings: one for each spelling of each
+    dictionary word in each grammatical form.
+
+    A row takes the most frequent full spelling of the same word with the same grammar (status
+    corpus): the texts' own spellings first, then `more`, the (form, lemma, morph) of words in
+    other manuscripts of the same language. A spelling of another grammar is never taken, nor
+    one in `shortened`, which the editions write shortened without a titlo: if no manuscript
+    writes the word out in that grammar, the row takes the form `stem_rule` builds (status
+    rule), for a reviewer to check. Numerals are not abbreviations.
     """
     own, other = _FullSpellingsByWord(), _FullSpellingsByWord()
-    shortened: Counter[tuple[str, str, str, str]] = Counter()
+    abbreviated: Counter[Key] = Counter()
+    poses: dict[Key, Counter[str]] = defaultdict(Counter)
     for t in tokens:
         if t.pos in NUMERAL_POS:
             continue
         key = table_key(t.form)
         if is_abbreviated(key):
-            shortened[key, t.lemma, t.pos, t.morph] += 1
-        else:
+            abbreviated[key, t.lemma, t.morph] += 1
+            poses[key, t.lemma, t.morph][t.pos] += 1
+        elif key not in shortened:
             own.add(key, t.lemma, t.morph)
     for form, lemma, morph in more:
         key = table_key(form)
-        if not is_abbreviated(key):
+        if not is_abbreviated(key) and key not in shortened:
             other.add(key, lemma, morph)
 
-    corpus: dict[str, Counter[str]] = defaultdict(Counter)
-    rule: dict[str, Counter[str]] = defaultdict(Counter)
-    counts: Counter[str] = Counter()
-    for (form, lemma, pos, morph), n in shortened.items():
-        counts[form] += n
+    rows = []
+    for (form, lemma, morph), n in sorted(abbreviated.items()):
         found = own.candidates(form, lemma, morph) or other.candidates(form, lemma, morph)
         if found:
-            corpus[form][found[0][0]] += n
-        elif (built := stem_rule(form, lemma, pos, morph)) is not None:
-            rule[form][built] += n
-
-    rows = []
-    for form in sorted(counts):
-        if corpus[form]:
-            rows.append(AbbrevRow(form, _best(corpus[form]), counts[form], "corpus"))
-        elif rule[form]:
-            rows.append(AbbrevRow(form, _best(rule[form]), counts[form], "rule"))
+            rows.append(AbbrevRow(form, found[0][0], n, "corpus", lemma, morph))
+        elif (built := stem_rule(form, lemma, _best(poses[form, lemma, morph]), morph)) is not None:
+            rows.append(AbbrevRow(form, built, n, "rule", lemma, morph))
     return rows
 
 

@@ -27,3 +27,11 @@ def test_statuses():
 def test_unexpanded_abbreviation_kept_and_flagged():
     assert reading_form("б҃же", T) == ("б҃же", "none")
     assert fold("б҃же") == "бже"            # still findable by its letters
+
+
+def test_reading_form_takes_the_row_of_the_words_own_dictionary_word_and_grammar():
+    t = AbbrevTable.from_rows([AbbrevRow("дх҃ъ", "доухъ", 7, "corpus", "доухъ", "-s---ma--i"),
+                               AbbrevRow("б҃гви", "богови", 1, "corpus", "богъ", "-s---md--i")])
+    assert reading_form("дх҃ъ", t, "Nb", "доухъ", "-s---ma--i") == ("доухъ", "corpus")
+    assert reading_form("б҃гви", t, "Nb", "богъ", "-s---md--i") == ("богови", "corpus")
+    assert reading_form("б҃гви", t, "V-", "благословити", "3saia----i") == ("б҃гви", "none")

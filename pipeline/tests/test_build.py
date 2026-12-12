@@ -42,6 +42,14 @@ def test_lords_prayer_links(built):
 
 
 @pytest.mark.sources
+def test_old_words_are_read_in_their_own_grammar(built):
+    out, _ = built
+    old = load(out, "treebank/old/MATT/3.json")
+    w = next(w for g in old["manuscripts"]["zogr"] for w in g["w"] if w["id"] == "zogr:3522434")
+    # MATT 3.16, the Spirit descending: accusative singular, not the locative plural доусѣхъ
+    assert (w["ms"], w["m"], w["rd"], w.get("rs")) == ("дх҃ъ", "-s---ma--i", "доухъ", "corpus")
+
+@pytest.mark.sources
 def test_no_license_mixing(built):
     out, _ = built
     today = [w["f"] for u in load(out, "ponomar/elis/MATT/6.json")["units"] for w in u["w"]]

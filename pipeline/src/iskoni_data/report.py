@@ -16,9 +16,10 @@ TOP = 50                             # the most frequent spellings still not wri
 BOOK_NAMES = {"MATT": "Matthew", "MARK": "Mark", "LUKE": "Luke", "JOHN": "John", "PS": "Psalms"}
 PARTS = {"gospels": "The Gospels", "psalter": "The Psalter"}
 STATUSES = ("`plain`: not abbreviated. `numeral`: a letter numeral, read as a number. `none`: "
-            "abbreviated and not yet written out. `corpus`: written out as the texts themselves "
-            "write it. `rule` and `draft`: written out by a rule or a first draft, waiting for a "
-            "reviewer. `checked` and `exception`: confirmed or written by a reviewer.")
+            "abbreviated and not yet written out. `corpus`: written out as the manuscripts write "
+            "the same word in the same grammatical form. `rule` and `draft`: written out by a rule "
+            "or a first draft, waiting for a reviewer. `checked` and `exception`: confirmed or "
+            "written by a reviewer.")
 FOUND = {"rule": "Found by rule", "suggested": "Suggested, for a writer to check"}
 
 

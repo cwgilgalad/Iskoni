@@ -203,3 +203,10 @@ def test_the_canon_takes_brentons_verses_where_the_sinai_psalter_has_none(repo_r
     at = ps144.index("PS 144.17")
     assert ps144[at:at + 3] == ["PS 144.17", "PS 144.18", "PS 144.19"]
     assert [label for label, _ in canon["PS 1"]][:2] == ["PS 1.1", "PS 1.2"]
+
+
+@pytest.mark.sources
+def test_old_verse_text_reads_each_word_in_its_own_grammar(repo_root, pinned):
+    pinned("treebank")                            # skip if the sources aren't fetched
+    zogr = dict(load_chapters("gospels", "zogr", repo_root, repo_root / ".cache/sources")["MATT 3"])
+    assert "доухъ" in zogr["MATT 3.16"].split() and "доусѣхъ" not in zogr["MATT 3.16"].split()

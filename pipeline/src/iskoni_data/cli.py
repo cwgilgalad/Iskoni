@@ -77,7 +77,7 @@ def cmd_abbrev(args: argparse.Namespace) -> int:
     from iskoni_data.readers.elis import read_elis
     from iskoni_data.readers.treebank import load_corrections, read_spellings, read_treebank
     from iskoni_data.sources import ELIS_DIR, OLD_TEXTS, SPELLING_TEXTS
-    from iskoni_data.text.abbrev import AbbrevTable, build_elis_rows, build_old_rows
+    from iskoni_data.text.abbrev import AbbrevTable, build_elis_rows, build_old_rows, load_shortened
 
     repo = find_repo()
     cache = _in_repo(repo, args.cache)
@@ -85,9 +85,11 @@ def cmd_abbrev(args: argparse.Namespace) -> int:
     corrections = load_corrections(repo / "data-src/treebank/corrections.json")
     tokens = [t for name in OLD_TEXTS for t in read_treebank(treebank / name, corrections)]
     more = [s for name in SPELLING_TEXTS for s in read_spellings(treebank / name)]
+    shortened = load_shortened(repo / "data-src/treebank/shortened.txt")
     verses = [v for path in sorted((ponomar / ELIS_DIR).glob("*.text"))
               for v in read_elis(path.read_text("utf-8"), path.stem)]
-    for rows, path in ((build_old_rows(tokens, more), repo / "data-src/treebank/abbreviations.tsv"),
+    for rows, path in ((build_old_rows(tokens, more, shortened),
+                        repo / "data-src/treebank/abbreviations.tsv"),
                        (build_elis_rows(verses), repo / "data-src/ponomar/abbreviations.tsv")):
         table = AbbrevTable.load(path) if path.exists() else AbbrevTable()
         table.merge_generated(rows)
@@ -98,7 +100,7 @@ def cmd_abbrev(args: argparse.Namespace) -> int:
             words[row.status] += row.count
         if args.write:
             table.save(path)
-        summary = ", ".join(f"{s} {spellings[s]} spellings / {words[s]} words" for s in sorted(spellings))
+        summary = ", ".join(f"{s} {spellings[s]} rows / {words[s]} words" for s in sorted(spellings))
         print(f"{path.relative_to(repo)}: {summary}{'' if args.write else ' (not written)'}")
     return 0
 

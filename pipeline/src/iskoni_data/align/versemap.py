@@ -277,7 +277,7 @@ def _old_rows(repo: Path, cache: Path, file: str, book_in_label: bool):
     corrections = load_corrections(repo / "data-src/treebank/corrections.json")
     verses: dict[Ref, list[str]] = {}
     for t in read_treebank(_git_root(repo, cache, "treebank") / file, corrections):
-        verses.setdefault(t.ref, []).append(reading_form(t.form, table, t.pos)[0])
+        verses.setdefault(t.ref, []).append(reading_form(t.form, table, t.pos, t.lemma, t.morph)[0])
     for ref, words in verses.items():
         label = str(ref) if book_in_label else f"{ref.chapter}.{ref.verse}"
         yield ref.chapter_key, label, " ".join(words)

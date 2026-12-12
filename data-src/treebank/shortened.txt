@@ -1,0 +1,19 @@
+# Spellings the editions write shortened without a titlo, so that they look like full spellings.
+# `iskoni-data abbrev` never takes one as the full spelling of an abbreviated word, which is
+# written out from the manuscripts' other spellings of the same word and grammar instead. The
+# words themselves are read as written. One spelling a line; after # the full spelling it
+# shortens and where it stands.
+глааше        # глаголааше: MARK 6.4, MARK 6.18 (Zographensis), JOHN 2.21 (Marianus)
+дадовъ        # давꙑдовъ: PS 7.1, PS 67.1
+дадова        # давꙑдова: PS 107.1
+цсарествиѣ    # цѣсарьствиѣ: MATT 13.19 (Marianus)
+издаилвъ      # издраилевъ: MARK 15.32 (Marianus)
+їилвъ         # издраилевъ: PS 70.22
+чловкꙑ        # чловѣкꙑ: JOHN 6.10 (Marianus)
+благоствітъ   # благословествітъ: PS 71.15
+снови         # сꙑнови: PS 44.17
+цѣръсто       # цѣсарьство: PS 21.29
+сномъ         # сꙑномъ: PS 83.1
+глѭтъ         # глаголѭтъ: PS 3.3, PS 4.7
+спніе         # съпасениѥ: PS 84.10, PS 90.16
+члвѣческъ     # чловѣчьскъ: MARK 7.7 (Marianus)

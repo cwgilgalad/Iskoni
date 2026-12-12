@@ -314,7 +314,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
                   for ms, tokens in all_tokens.items()}
     for tokens in ctx.tokens.values():
         for t in tokens:
-            rd, rs = reading_form(t.form, old_table, t.pos)
+            rd, rs = reading_form(t.form, old_table, t.pos, t.lemma, t.morph)
             ctx.olds[t.id] = OldWord(t, rd, rs, fold(rd), mark_key(rd))
     for book, verses in all_elis.items():
         for v in verses:

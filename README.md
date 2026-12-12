@@ -24,7 +24,7 @@ python3 -m venv .venv && .venv/bin/pip install -e "pipeline[dev]"
 Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.
 
 ```
-data-src/treebank/    CC BY-NC-SA 4.0  our fixes and abbreviation table for the old texts
+data-src/treebank/    CC BY-NC-SA 4.0  our fixes, abbreviation table and shortened spellings for the old texts
 data-src/ponomar/     GPL-3.0          our abbreviation table for today's text
 data-src/public/      public domain    verse maps, stored translation lines, text facts (CC0)
 build/data/treebank/  CC BY-NC-SA 4.0  old texts, grammar, Greek links, and the grammar carried to today's words
