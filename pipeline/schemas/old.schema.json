@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Old words of one chapter, by manuscript: data/treebank/old/<BOOK>/<n>.json",
+  "description": "CC BY-NC-SA 4.0. Each manuscript's verse groups, in the order of its verse map, with its words in manuscript order. Optional fields are left out when empty.",
+  "type": "object",
+  "required": ["schema", "chapter", "manuscripts", "primary"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "chapter": {"$ref": "#/$defs/chapter"},
+    "manuscripts": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/manuscript"},
+      "additionalProperties": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/group"}}
+    },
+    "primary": {
+      "description": "Canonical verse -> the manuscript read for it. Verses without one are gaps.",
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/ref"},
+      "additionalProperties": {"$ref": "#/$defs/manuscript"}
+    },
+    "greek": {
+      "description": "The Greek words this chapter's old words are linked to, by Greek token id.",
+      "type": "object",
+      "propertyNames": {"pattern": "^greek-nt:[0-9]+$"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["f", "l", "p", "m"],
+        "additionalProperties": false,
+        "properties": {
+          "f": {"type": "string", "description": "form"},
+          "l": {"type": "string", "description": "lemma"},
+          "p": {"type": "string", "description": "part of speech"},
+          "m": {"type": "string", "description": "morphology, 10 characters"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "chapter": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$"},
+    "ref": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*\\.[0-9]+$"},
+    "manuscript": {"enum": ["marianus", "zogr", "psal-sin"]},
+    "group": {
+      "type": "object",
+      "required": ["refs", "src", "w"],
+      "additionalProperties": false,
+      "properties": {
+        "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"},
+                 "description": "canonical verses; empty when the manuscript's verses have none"},
+        "src": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/ref"},
+                "description": "the manuscript's own verse numbers"},
+        "w": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/word"}}
+      }
+    },
+    "word": {
+      "type": "object",
+      "required": ["id", "ms", "rd", "k", "l", "p", "m"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^(marianus|zogr|psal-sin):[0-9]+$"},
+        "ms": {"type": "string", "minLength": 1, "description": "manuscript form, as the edition prints it"},
+        "rd": {"type": "string", "minLength": 1, "description": "reading form: abbreviations written out, marks dropped"},
+        "rs": {"enum": ["corpus", "rule", "draft", "checked", "exception", "numeral", "none"],
+               "description": "how the reading form was made; left out for a plain word"},
+        "k": {"type": "string", "description": "search key: fold of the reading form"},
+        "l": {"type": "string", "pattern": "^L[0-9a-f]{10}$", "description": "lemma id"},
+        "p": {"type": "string", "description": "part of speech"},
+        "m": {"type": "string", "description": "morphology, 10 characters"},
+        "g": {"type": "string", "pattern": "^greek-nt:[0-9]+$", "description": "linked Greek token"},
+        "b": {"type": "string", "description": "text before the word"},
+        "a": {"type": "string", "description": "text after the word"}
+      }
+    }
+  }
+}

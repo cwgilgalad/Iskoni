@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json",
+  "description": "CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. Optional fields are left out when empty.",
+  "type": "object",
+  "required": ["schema", "chapter", "units"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "chapter": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$"},
+    "units": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/unit"}}
+  },
+  "$defs": {
+    "oldId": {"type": "string", "pattern": "^(marianus|zogr|psal-sin):[0-9]+$"},
+    "newId": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS)\\.[0-9]+\\.[0-9]+:[0-9]+$"},
+    "score": {"type": "number", "minimum": 0, "maximum": 1},
+    "unit": {
+      "type": "object",
+      "required": ["refs", "old", "pairs"],
+      "additionalProperties": false,
+      "properties": {
+        "refs": {"type": "array", "minItems": 1,
+                 "items": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*\\.[0-9]+$"}},
+        "old": {"enum": ["marianus", "zogr", "psal-sin"]},
+        "pairs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/pair"}},
+        "tags": {
+          "description": "today's word id -> the grammar its linked old word carries over",
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/newId"},
+          "additionalProperties": {
+            "type": "object",
+            "required": ["l", "p", "m", "from", "s"],
+            "additionalProperties": false,
+            "properties": {
+              "l": {"type": "string", "pattern": "^L[0-9a-f]{10}$"},
+              "p": {"type": "string"},
+              "m": {"type": "string"},
+              "from": {"$ref": "#/$defs/oldId"},
+              "s": {"$ref": "#/$defs/score"}
+            }
+          }
+        }
+      }
+    },
+    "pair": {
+      "type": "object",
+      "required": ["o", "n", "t", "by", "s"],
+      "additionalProperties": false,
+      "properties": {
+        "o": {"type": "array", "items": {"$ref": "#/$defs/oldId"}},
+        "n": {"type": "array", "items": {"$ref": "#/$defs/newId"}},
+        "t": {"enum": ["same", "marks", "sound", "forms", "words", "text"]},
+        "by": {"enum": ["rule", "suggested"]},
+        "s": {"$ref": "#/$defs/score"}
+      }
+    }
+  }
+}

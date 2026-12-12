@@ -1,0 +1,81 @@
+# Facts about the texts that their files don't give: title, date, script, role and license,
+# as the design's tables state them. The build copies them into build/data/catalog.json (CC0).
+# The treebank texts' credits (editors, annotators, the printed edition) are read from the
+# headers of their XML files.
+
+[texts.marianus]
+title = "Codex Marianus"
+date = "about 1000"
+script = "Glagolitic"
+role = "Main Gospel text"
+license = "CC BY-NC-SA 4.0"
+
+[texts.zogr]
+title = "Codex Zographensis"
+date = "about 1000"
+script = "Glagolitic"
+role = "Fills Marianus's gaps; the Lord's Prayer; second manuscript"
+license = "CC BY-NC-SA 4.0"
+
+[texts.psal-sin]
+title = "Sinai Psalter (Psalterium Sinaiticum)"
+date = "11th century"
+script = "Glagolitic"
+role = "The Psalter"
+license = "CC BY-NC-SA 4.0"
+
+[texts.greek-nt]
+title = "Greek New Testament (Tischendorf, 1869)"
+date = "1869"
+script = "Greek"
+role = "The Greek words the Gospel manuscripts are linked to"
+license = "CC BY-NC-SA 4.0"
+
+[texts.elis]
+title = "Elizabeth Bible"
+date = "1751"
+script = "Cyrillic"
+role = "Today's text: the Church Slavonic Bible read in services"
+license = "GPL-3.0"
+
+[texts.kjv]
+title = "King James Version"
+date = "1611, in the standardized text of 1769"
+script = "Latin"
+role = "Gospel translation, traditional"
+license = "Public domain (under Crown copyright in the UK only)"
+
+[texts.web]
+title = "World English Bible"
+date = "2000, revised since"
+script = "Latin"
+role = "Gospel translation, modern"
+license = "Public domain"
+
+[texts.brenton]
+title = "Brenton's English Septuagint"
+date = "1851"
+script = "Latin"
+role = "Psalm translation, traditional"
+license = "Public domain"
+
+[texts.lxx2012]
+title = "Brenton's English Septuagint, updated (LXX2012)"
+date = "2012"
+script = "Latin"
+role = "Psalm translation, modern"
+license = "Public domain"
+
+[texts.grc-gospels]
+title = "Patriarchal Text (Antoniades)"
+date = "1904/1912"
+script = "Greek"
+role = "Greek Gospel verses; accents copied from the Robinson–Pierpont Byzantine Text (2005, CC0)"
+license = "Public domain"
+
+[texts.grc-psalms]
+title = "Brenton's Greek Septuagint"
+date = "1851"
+script = "Greek"
+role = "Greek Psalm verses"
+license = "Public domain"

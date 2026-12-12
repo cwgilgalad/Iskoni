@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dictionary words: data/treebank/lexicon.json",
+  "description": "CC BY-NC-SA 4.0. One entry per lemma and part of speech of the manuscripts. Optional fields are left out when empty.",
+  "type": "object",
+  "required": ["schema", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "entries": {
+      "type": "object",
+      "propertyNames": {"pattern": "^L[0-9a-f]{10}$"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["lemma", "hw", "p", "freq", "rank"],
+        "additionalProperties": false,
+        "properties": {
+          "lemma": {"type": "string", "minLength": 1, "description": "with its homograph number: миръ#2"},
+          "hw": {"type": "string", "minLength": 1, "description": "headword: the lemma without the number"},
+          "p": {"type": "string", "description": "part of speech"},
+          "freq": {"type": "integer", "minimum": 1},
+          "rank": {"type": "integer", "minimum": 1, "description": "1 = most frequent"},
+          "greek": {
+            "description": "the Greek lemmas its words translate, most frequent first, with counts",
+            "type": "array",
+            "items": {"type": "array", "prefixItems": [{"type": "string"}, {"type": "integer", "minimum": 1}],
+                      "minItems": 2, "maxItems": 2}
+          },
+          "usually": {"type": "string", "description": "the Greek lemma it usually translates"}
+        }
+      }
+    }
+  }
+}

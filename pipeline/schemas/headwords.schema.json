@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Today's headwords: data/ponomar/headwords.json",
+  "description": "GPL-3.0. Lemma id -> the Elizabeth Bible's most frequent spelling of the lemma in its dictionary form, a candidate for a reviewer.",
+  "type": "object",
+  "required": ["schema", "today"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "today": {
+      "type": "object",
+      "propertyNames": {"pattern": "^L[0-9a-f]{10}$"},
+      "additionalProperties": {"type": "string", "minLength": 1}
+    }
+  }
+}

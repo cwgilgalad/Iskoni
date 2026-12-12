@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Translations and Greek verses of one chapter: data/public/text/<BOOK>/<n>.json",
+  "description": "Public domain. Gospel chapters hold kjv, web and grc (the Patriarchal Text); Psalms hold brenton, lxx2012 and grc (Brenton's Greek Septuagint). Each text's verse groups follow its verse map.",
+  "type": "object",
+  "required": ["schema", "chapter", "texts"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "chapter": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$"},
+    "texts": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"enum": ["kjv", "web", "brenton", "lxx2012", "grc"]},
+      "additionalProperties": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/verse"}}
+    }
+  },
+  "$defs": {
+    "verse": {
+      "type": "object",
+      "required": ["refs", "src", "t"],
+      "additionalProperties": false,
+      "properties": {
+        "refs": {"type": "array",
+                 "items": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*\\.[0-9]+$"},
+                 "description": "canonical verses; empty when these verses have none"},
+        "src": {"type": "array", "minItems": 1,
+                "items": {"type": "string", "pattern": "^[0-9]+:[0-9]+[a-z]?$"},
+                "description": "the text's own verse numbers"},
+        "t": {"type": "string"},
+        "ua": {"type": "integer", "minimum": 0,
+               "description": "Patriarchal Text only: words left unaccented, for a reviewer"}
+      }
+    }
+  }
+}

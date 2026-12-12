@@ -1,6 +1,7 @@
 This folder (data-src/ponomar/) and the build output folder build/data/ponomar/
-are licensed under the GNU General Public License, version 3 (GPL-3.0); see the
-LICENSE file at the root of this repository.
+are licensed under the GNU General Public License, version 3 (GPL-3.0). Its full
+text is the LICENSE file at the root of this repository, and it follows this notice
+in build/data/ponomar/LICENSE.txt.
 
 They are derived from the Church Slavonic Elizabeth Bible text published by the
 Ponomar project (https://github.com/typiconman/ponomar, commit

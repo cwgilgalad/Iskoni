@@ -32,3 +32,10 @@ def test_todays_word_id():
     (148, "148"), (150, "150"), (151, None)])
 def test_lxx_to_hebrew(lxx, heb):
     assert lxx_to_hebrew(lxx) == heb
+
+
+def test_canonical_order_puts_books_in_bible_order_and_numbers_by_value():
+    from iskoni_data.refs import canonical_order
+    refs = ["PS 2.1", "MATT 10.1", "JOHN 1.1", "MATT 2.10", "MATT 2.9", "MARK 1.1"]
+    assert sorted(refs, key=canonical_order) == ["MATT 2.9", "MATT 2.10", "MATT 10.1",
+                                                 "MARK 1.1", "JOHN 1.1", "PS 2.1"]

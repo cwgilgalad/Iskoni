@@ -8,6 +8,7 @@ morphology on to today's word.
 from __future__ import annotations
 
 import functools
+from array import array
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass
@@ -24,6 +25,7 @@ MATCH = 0.5             # a group scoring this much is a link, and a link this g
 SKELETON = 0.8          # an abbreviation not written out, its letters in order in the other word
 FORMS_FLOOR = 0.9       # a one-to-one group the forms dictionary vouches for
 FORMS_EVIDENCE = 0.8    # one-to-one links this good are counted for the forms dictionary
+_GROUPS = {move: k for k, move in enumerate(m for m in WORD_MOVES if all(m))}   # moves scored
 
 
 @dataclass(frozen=True)
@@ -62,8 +64,13 @@ class CarriedTag:
     score: float
 
 
+@functools.cache
+def _lemma_id_of(lemma: str, pos: str) -> str:
+    return lemma_id(lemma, pos)
+
+
 def _lemma_id(old: OldWord) -> str:
-    return lemma_id(old.token.lemma, old.token.pos)
+    return _lemma_id_of(old.token.lemma, old.token.pos)
 
 
 @functools.lru_cache(maxsize=1 << 16)
@@ -94,21 +101,50 @@ def _skeleton(olds: Sequence[OldWord], news: Sequence[NewWord], a: str, b: str) 
                for short, long in sides)
 
 
+def _raw_score(olds: Sequence[OldWord], news: Sequence[NewWord]) -> tuple[float, bool]:
+    """(score, whether it came from an abbreviation's letters) for a group of words, before
+    the forms dictionary has its say."""
+    a, b = "".join(o.key for o in olds), "".join(n.key for n in news)
+    if a == b:
+        return 1.0, False
+    if _skeleton(olds, news, a, b):
+        return SKELETON, True
+    longest = max(len(a), len(b))
+    return (1 - _lev(a, b) / longest if longest else 0.0), False
+
+
+def _vouched(old: OldWord, new: NewWord, forms: Mapping[str, str]) -> bool:
+    """Whether the forms dictionary gives today's word the old word's lemma."""
+    found = forms.get(new.key)
+    return found is not None and found == _lemma_id(old)
+
+
 def _score(olds: Sequence[OldWord], news: Sequence[NewWord],
            forms: Mapping[str, str]) -> tuple[float, bool]:
     """(score, whether it came from an abbreviation's letters) for a group of words."""
-    a, b = "".join(o.key for o in olds), "".join(n.key for n in news)
-    skeleton = False
-    if a == b:
-        score = 1.0
-    elif _skeleton(olds, news, a, b):
-        score, skeleton = SKELETON, True
-    else:
-        longest = max(len(a), len(b))
-        score = 1 - _lev(a, b) / longest if longest else 0.0
-    if len(olds) == 1 and len(news) == 1 and forms.get(news[0].key) == _lemma_id(olds[0]):
+    score, skeleton = _raw_score(olds, news)
+    if len(olds) == 1 and len(news) == 1 and _vouched(olds[0], news[0], forms):
         score = max(score, FORMS_FLOOR)
     return score, skeleton
+
+
+class GroupScores:
+    """The raw scores of a verse's word groups, each computed once: the second pass, which
+    only adds the forms dictionary, reads them again instead of computing them."""
+
+    def __init__(self, olds: Sequence[OldWord], news: Sequence[NewWord]) -> None:
+        self.olds, self.news = olds, news
+        self._width = len(news) + 1
+        size = (len(olds) + 1) * self._width * len(_GROUPS)
+        self._score = array("d", [-1.0]) * size        # -1: not computed yet
+        self._skeleton = bytearray(size)
+
+    def raw(self, ra: range, rb: range) -> tuple[float, bool]:
+        k = (ra.stop * self._width + rb.stop) * len(_GROUPS) + _GROUPS[(len(ra), len(rb))]
+        if self._score[k] < 0:
+            self._score[k], self._skeleton[k] = _raw_score(self.olds[ra.start:ra.stop],
+                                                           self.news[rb.start:rb.stop])
+        return self._score[k], bool(self._skeleton[k])
 
 
 def word_score(olds: Sequence[OldWord], news: Sequence[NewWord], forms: Mapping[str, str]) -> float:
@@ -116,11 +152,26 @@ def word_score(olds: Sequence[OldWord], news: Sequence[NewWord], forms: Mapping[
     return _score(olds, news, forms)[0]
 
 
-def align_verse(olds: Sequence[OldWord], news: Sequence[NewWord],
-                forms: Mapping[str, str]) -> list[Pair]:
-    """A verse's links in order: matched groups, and the unmatched words between them."""
+def align_verse(olds: Sequence[OldWord], news: Sequence[NewWord], forms: Mapping[str, str],
+                scores: GroupScores | None = None) -> list[Pair]:
+    """A verse's links in order: matched groups, and the unmatched words between them.
+
+    `scores` keeps the verse's group scores from one pass to the next.
+    """
+    if scores is None:
+        scores = GroupScores(olds, news)
+    elif scores.olds is not olds or scores.news is not news:
+        raise ValueError("the group scores are for other words")
+
+    def group(ra: range, rb: range) -> tuple[float, bool]:
+        s, skeleton = scores.raw(ra, rb)
+        if (forms and len(ra) == 1 and len(rb) == 1
+                and _vouched(olds[ra.start], news[rb.start], forms)):
+            s = max(s, FORMS_FLOOR)
+        return s, skeleton
+
     def score(ra: range, rb: range) -> float:
-        return word_score(olds[ra.start:ra.stop], news[rb.start:rb.stop], forms)
+        return group(ra, rb)[0]
 
     pairs: list[Pair] = []
     loose_old: list[str] = []
@@ -136,7 +187,7 @@ def align_verse(olds: Sequence[OldWord], news: Sequence[NewWord],
     for ia, ib in align(len(olds), len(news), score, WORD_MOVES, SKIP, MERGE):
         group_old, group_new = [olds[i] for i in ia], [news[j] for j in ib]
         if group_old and group_new:
-            s, skeleton = _score(group_old, group_new, forms)
+            s, skeleton = group(range(ia[0], ia[-1] + 1), range(ib[0], ib[-1] + 1))
             if s >= MATCH:
                 flush()
                 kind, by = classify(group_old, group_new, forms, skeleton)

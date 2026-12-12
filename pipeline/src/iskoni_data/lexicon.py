@@ -13,7 +13,7 @@ from iskoni_data.align.words import CarriedTag
 from iskoni_data.ids import lemma_id
 from iskoni_data.readers.public import LexEntry, greek_lookup_key
 from iskoni_data.readers.treebank import GreekToken, OldToken
-from iskoni_data.refs import BOOKS, Ref
+from iskoni_data.refs import canonical_order
 
 __all__ = ["LexiconEntry", "build_lexicon", "coverage", "greek_glosses", "headword", "lemma_id",
            "load_greek_aliases", "occurrences", "todays_headwords"]
@@ -21,7 +21,6 @@ __all__ = ["LexiconEntry", "build_lexicon", "coverage", "greek_glosses", "headwo
 TOP_GREEK = 5
 USUALLY_SHARE, USUALLY_COUNT = 0.5, 2
 COVERAGE_LEVELS = (90, 95, 98)
-_BOOK_INDEX = {book: i for i, book in enumerate(BOOKS)}
 
 
 def headword(lemma: str) -> str:
@@ -88,18 +87,13 @@ def coverage(entries: Mapping[str, LexiconEntry]) -> dict[str, int]:
     return out
 
 
-def _canonical_order(ref: str) -> tuple[int, int, int]:
-    r = Ref.parse(ref)
-    return _BOOK_INDEX[r.book], r.chapter, r.verse
-
-
 def occurrences(items: Iterable[tuple[OldToken, str]]) -> dict[str, list[tuple[str, str]]]:
     """Lemma id -> [(canonical ref, token id)], in canonical order (Gospels, then Psalms);
     within a verse, as given."""
     found: defaultdict[str, list[tuple[str, str]]] = defaultdict(list)
     for t, ref in items:
         found[lemma_id(t.lemma, t.pos)].append((ref, t.id))
-    return {lid: sorted(refs, key=lambda r: _canonical_order(r[0])) for lid, refs in found.items()}
+    return {lid: sorted(refs, key=lambda r: canonical_order(r[0])) for lid, refs in found.items()}
 
 
 def _is_citation_form(pos: str, morph: str) -> bool:

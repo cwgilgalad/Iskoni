@@ -46,6 +46,15 @@ def treebank_ref(citation_part: str, source_id: str) -> Ref | None:
     return None
 
 
+_BOOK_INDEX = {book: i for i, book in enumerate(BOOKS)}
+
+
+def canonical_order(ref: str) -> tuple[int, int, int]:
+    """A sort key for references: the Gospels in order, then the Psalms; numbers by value."""
+    r = Ref.parse(ref)
+    return _BOOK_INDEX[r.book], r.chapter, r.verse
+
+
 def todays_word_id(book: str, chapter: int, verse: int, position: int) -> str:
     """A word of today's text, in Ponomar's own verse numbering: "MATT.6.9:5"."""
     return f"{book}.{chapter}.{verse}:{position}"

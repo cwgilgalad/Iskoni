@@ -58,3 +58,30 @@ def test_forms_dictionary_keeps_keys_with_a_clear_majority():
                (be, on, 0.9), (be, on, 0.9), (other, on, 0.9), (other, on, 0.9),  # он: half
                (be, ize, 1.0), (be, ize, 0.7)]                        # иже: one good link only
     assert build_forms_dict(matched) == {"бе": lemma_id("бꙑти", "V-")}
+
+
+def test_group_scores_are_kept_for_the_second_pass(monkeypatch):
+    from iskoni_data.align import words
+    olds = [old(1, "бѣаше", "бѣаше", "бꙑти", "V-"), old(2, "на", "на", "на", "R-")]
+    news = [new(1, "бѣ̀"), new(2, "на")]
+    forms = {"бе": lemma_id("бꙑти", "V-")}
+    first, second = align_verse(olds, news, {}), align_verse(olds, news, forms)
+    assert [p.type for p in first] == ["words", "same"]
+    assert [p.type for p in second] == ["forms", "same"]
+    computed = []
+    real = words._raw_score
+    monkeypatch.setattr(words, "_raw_score", lambda o, n: computed.append(1) or real(o, n))
+    scores = words.GroupScores(olds, news)
+    assert align_verse(olds, news, {}, scores) == first
+    once = len(computed)
+    assert align_verse(olds, news, forms, scores) == second
+    assert len(computed) == once > 0
+
+
+def test_group_scores_for_other_words_are_refused():
+    import pytest
+
+    from iskoni_data.align.words import GroupScores
+    olds, news = [old(1, "на", "на", "на", "R-")], [new(1, "на")]
+    with pytest.raises(ValueError):
+        align_verse(olds, news, {}, GroupScores(list(olds), news))

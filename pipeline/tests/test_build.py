@@ -1,0 +1,166 @@
+import json
+
+import pytest
+
+from iskoni_data.build import run_build
+from iskoni_data.ids import lemma_id
+
+ONLY = {"MATT 1", "MATT 3", "MATT 5", "MATT 6", "JOHN 1", "PS 1", "PS 11", "PS 50"}
+
+
+@pytest.fixture(scope="session")
+def built(tmp_path_factory, pinned, repo_root):
+    pinned("treebank")                           # skip early if the sources aren't fetched
+    out = tmp_path_factory.mktemp("build")
+    return out, run_build(repo_root, repo_root / ".cache/sources", out, only=ONLY)
+
+
+def load(out, rel):
+    return json.loads((out / "data" / rel).read_text("utf-8"))
+
+
+@pytest.mark.sources
+def test_gap_chapters_have_todays_text_and_gap_flags(built):
+    out, _ = built
+    cat = {c["key"]: c for c in load(out, "catalog.json")["chapters"]}
+    assert cat["MATT 1"]["old"] == [] and len(cat["MATT 1"]["gaps"]) == 25
+    assert cat["MATT 3"]["gaps"] == [f"MATT 3.{v}" for v in range(1, 11)]
+    assert cat["MATT 5"]["old"] == ["marianus", "zogr"] and cat["MATT 5"]["gaps"] == []
+    assert cat["PS 1"]["old"] == [] and cat["PS 1"]["files"]["old"] is False
+    assert cat["PS 11"]["old"] == ["psal-sin"] and cat["PS 11"]["gaps"] == []
+    assert not (out / "data/treebank/old/MATT/1.json").exists()
+    assert len(load(out, "ponomar/elis/MATT/1.json")["units"]) == 25
+    assert load(out, "public/text/PS/11.json")["texts"]["brenton"][0]["refs"] == ["PS 11.1"]
+
+
+@pytest.mark.sources
+def test_lords_prayer_links(built):
+    out, _ = built
+    unit = next(u for u in load(out, "treebank/links/MATT/6.json")["units"]
+                if u["refs"] == ["MATT 6.9"])
+    assert unit["old"] == "zogr"
+    pairs = {(tuple(p["o"]), tuple(p["n"])): p["t"] for p in unit["pairs"]}
+    assert pairs[(("zogr:3523813",), ("MATT.6.9:5",))] == "sound"       # Ѡ҃че → ѻ҆́ч҃е
+    assert pairs[(("zogr:3523814",), ("MATT.6.9:6",))] == "sound"       # нашь → на́шъ
+    assert pairs[(("zogr:3523815",), ("MATT.6.9:7",))] == "marks"       # ꙇже → и҆́же
+    assert pairs[(("zogr:3523808",), ("MATT.6.9:1",))] == "words"       # тако → Си́це
+    tag = unit["tags"]["MATT.6.9:5"]
+    assert (tag["l"], tag["m"], tag["from"]) == (lemma_id("отьць", "Nb"), "-s---mv--i",
+                                                 "zogr:3523813")
+
+
+@pytest.mark.sources
+def test_no_license_mixing(built):
+    out, _ = built
+    today = [w["f"] for u in load(out, "ponomar/elis/MATT/6.json")["units"] for w in u["w"]]
+    # today's spellings carry accents; the treebank never does
+    accented = [f for f in today if "́" in f and len(f) > 4][:20]
+    assert len(accented) == 20
+    for p in (out / "data/treebank").rglob("*.json"):
+        text = p.read_text("utf-8")
+        assert not any(f in text for f in accented), p
+    for p in (out / "data/ponomar").rglob("*.json"):
+        assert "Ѡ҃че" not in p.read_text("utf-8"), p
+
+
+@pytest.mark.sources
+def test_every_word_once(built):
+    out, ctx = built
+    seen = [w["id"] for p in (out / "data/ponomar/elis").rglob("*.json")
+            for u in json.loads(p.read_text("utf-8"))["units"] for w in u["w"]]
+    assert len(seen) == len(set(seen)) == ctx.counts["elis_words"]
+
+
+@pytest.mark.sources
+def test_license_files_travel_with_the_data(built, repo_root):
+    out, _ = built
+    data = out / "data"
+    assert (data / "treebank/LICENSE.txt").read_text("utf-8") == \
+        (repo_root / "data-src/treebank/LICENSE.txt").read_text("utf-8")
+    gpl = (data / "ponomar/LICENSE.txt").read_text("utf-8")
+    assert gpl.startswith((repo_root / "data-src/ponomar/LICENSE.txt").read_text("utf-8"))
+    assert gpl.endswith((repo_root / "LICENSE").read_text("utf-8"))
+    assert "public domain" in (data / "public/README.txt").read_text("utf-8")
+
+
+def test_read_manuscript_per_verse():
+    from iskoni_data.align.versemap import VerseGroup as G
+    from iskoni_data.build import _primary
+    groups = {"marianus": [G(("MATT 6.8",), ("MATT 6.8",)), G(("MATT 6.9",), ("MATT 6.9",)),
+                           G(("MATT 6.10",), ())],
+              "zogr": [G(("MATT 6.8",), ("MATT 6.8",)), G(("MATT 6.9",), ("MATT 6.9",)),
+                       G(("MATT 6.11", "MATT 6.12"), ("MATT 6.11",))]}
+    canon = ["MATT 6.8", "MATT 6.9", "MATT 6.10", "MATT 6.11", "MATT 6.12", "MATT 6.13"]
+    assert _primary("MATT 6", canon, groups) == {
+        "MATT 6.8": "marianus", "MATT 6.9": "zogr", "MATT 6.11": "zogr", "MATT 6.12": "zogr"}
+    psalter = {"psal-sin": [G(("PS 11.1",), ("PS 11.1",))]}
+    assert _primary("PS 11", ["PS 11.1", "PS 11.2"], psalter) == {"PS 11.1": "psal-sin"}
+
+
+def test_linking_units_join_groups_that_share_a_verse():
+    from wordkit import new, old
+
+    from iskoni_data.align.versemap import VerseGroup as G
+    from iskoni_data.build import _link_units
+    o1, o2, o3 = old(1, "а", "а", "а"), old(2, "б", "б", "б"), old(3, "в", "в", "в")
+    n1, n2, n3 = new(1, "а"), new(2, "б"), new(3, "в")
+    primary = {"MATT 6.1": "marianus", "MATT 6.2": "marianus", "MATT 6.3": "marianus"}
+    ms = {"marianus": [G(("MATT 6.1", "MATT 6.2"), ("MATT 6.1",)), G(("MATT 6.3",), ("MATT 6.3",))],
+          "zogr": [G(("MATT 6.3", "MATT 6.4"), ("MATT 6.3",))]}     # not read: joins nothing
+    words = {"marianus": {"MATT 6.1": [o1, o2], "MATT 6.3": [o3]},
+             "zogr": {"MATT 6.3": [old(4, "в", "в", "в")]}}
+    today = [G((f"MATT 6.{v}",), (f"6.{v}",)) for v in (1, 2, 3, 4)]
+    news = {"6.1": [n1], "6.2": [n2], "6.3": [n3], "6.4": [new(4, "г")]}
+    units = _link_units("MATT 6", primary, ms, words, today, news)
+    assert [(u.refs, u.old, u.olds, u.news) for u in units] == [
+        (("MATT 6.1", "MATT 6.2"), "marianus", [o1, o2], [n1, n2]),
+        (("MATT 6.3",), "marianus", [o3], [n3])]
+    mixed = {**primary, "MATT 6.2": "zogr"}
+    with pytest.raises(ValueError):
+        _link_units("MATT 6", mixed, {**ms, "zogr": [G(("MATT 6.2",), ("MATT 6.2",))]},
+                    {**words, "zogr": {"MATT 6.2": [o2]}}, today, news)
+
+
+def test_a_group_without_canonical_verses_is_found_at_the_verse_before_it():
+    from iskoni_data.align.versemap import VerseGroup as G
+    from iskoni_data.build import _anchors
+    groups = [G((), ("31.0",)), G(("PS 31.1", "PS 31.2"), ("31.1",)), G((), ("31.2",)),
+              G(("PS 31.3",), ("31.3",))]
+    assert _anchors(groups, ["PS 31.1", "PS 31.2", "PS 31.3"]) == [
+        "PS 31.1", "PS 31.1", "PS 31.1", "PS 31.3"]
+
+
+def test_psalm_texts_are_read_by_their_own_labels_across_chapters():
+    from iskoni_data.align.versemap import VerseGroup as G
+    from iskoni_data.align.versemap import VerseMap
+    from iskoni_data.build import _public_texts
+    maps = {"brenton": VerseMap("brenton", "psalter", {"PS 113": [G(("PS 113.9",), ("113.9",))]}),
+            "grcbrent": VerseMap("grcbrent", "psalter", {"PS 113": [G(("PS 113.9",), ("113.9",))]}),
+            "lxx2012": VerseMap("lxx2012", "psalter",
+                                {"PS 113": [G(("PS 113.9",), ("114.1",)), G(("PS 113.10",), ())]})}
+    ebible = {"brenton": {"PS 113.9": "When Israel"}, "grcbrent": {"PS 113.9": "Ἐν ἐξόδῳ"},
+              "lxx2012": {"PS 114.1": "When Israel went", "PS 113.9": "wrong verse"}}
+    texts = _public_texts("PS 113", maps, ebible, {})
+    assert texts["lxx2012"] == [{"refs": ["PS 113.9"], "src": ["114:1"], "t": "When Israel went"}]
+    assert texts["grc"] == [{"refs": ["PS 113.9"], "src": ["113:9"], "t": "Ἐν ἐξόδῳ"}]
+
+
+@pytest.mark.sources
+def test_old_words_name_the_read_manuscript_and_the_linked_greek(built):
+    out, _ = built
+    old = load(out, "treebank/old/MATT/6.json")
+    assert old["primary"]["MATT 6.8"] == "marianus" and old["primary"]["MATT 6.9"] == "zogr"
+    word = next(w for g in old["manuscripts"]["zogr"] for w in g["w"] if w["id"] == "zogr:3523813")
+    assert (word["ms"], word["rd"], word["rs"], word["k"]) == ("Ѡ҃че", "Отьче", "corpus", "отче")
+    assert word["l"] == lemma_id("отьць", "Nb") and old["greek"][word["g"]]["l"] == "πατήρ"
+
+
+@pytest.mark.sources
+def test_search_finds_the_word_and_the_verse(built):
+    out, _ = built
+    father = lemma_id("отьць", "Nb")
+    keys = load(out, "treebank/search/о.json")["keys"]
+    assert father in keys["отче"] and father in keys["оче"] and father in keys["отц"]
+    assert "MATT 6.9" in load(out, "ponomar/search/о.json")["keys"]["отче"]
+    occ = load(out, f"treebank/occ/{father[1:3]}.json")["occ"][father]
+    assert ["MATT 6.9", "zogr:3523813"] in occ

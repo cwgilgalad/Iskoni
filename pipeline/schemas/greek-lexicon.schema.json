@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Meanings of Greek words: data/public/greek-lexicon.json",
+  "description": "Public domain (Dodson's Greek-English lexicon, CC0). Greek lemma, as the treebank spells it, -> Dodson's brief meaning and Strong's number.",
+  "type": "object",
+  "required": ["schema", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "entries": {
+      "type": "object",
+      "propertyNames": {"minLength": 1},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["brief"],
+        "additionalProperties": false,
+        "properties": {
+          "brief": {"type": "string", "minLength": 1},
+          "strongs": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}
