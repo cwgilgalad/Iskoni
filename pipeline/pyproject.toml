@@ -24,6 +24,7 @@ iskoni_data = ["schemas/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tests"]
 markers = ["sources: needs the pinned sources (run iskoni-data fetch)"]
 
 [tool.ruff]
