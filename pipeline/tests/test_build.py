@@ -35,6 +35,7 @@ def test_lords_prayer_links(built):
     assert pairs[(("zogr:3523814",), ("MATT.6.9:6",))] == "sound"       # нашь → на́шъ
     assert pairs[(("zogr:3523815",), ("MATT.6.9:7",))] == "marks"       # ꙇже → и҆́же
     assert pairs[(("zogr:3523808",), ("MATT.6.9:1",))] == "words"       # тако → Си́це
+    assert pairs[(("zogr:3523820", "zogr:3523821"), ("MATT.6.9:12",))] == "sound"  # с҃титъ сѧ → ст҃и́тсѧ
     tag = unit["tags"]["MATT.6.9:5"]
     assert (tag["l"], tag["m"], tag["from"], tag["t"]) == (lemma_id("отьць", "Nb"), "-s---mv--i",
                                                            "zogr:3523813", "sound")
@@ -152,9 +153,23 @@ def test_search_finds_the_word_and_the_verse(built):
     father = lemma_id("отьць", "Nb")
     keys = load(out, "treebank/search/о.json")["keys"]
     assert father in keys["отче"] and father in keys["оче"] and father in keys["отц"]
-    assert "MATT 6.9" in load(out, "ponomar/search/о.json")["keys"]["отче"]
+    # today's ѻ҆́ч҃е is found by its letters; ѻ҆́тче is only a proposal until a reviewer checks it
+    assert "MATT 6.9" in load(out, "ponomar/search/о.json")["keys"]["оче"]
     occ = load(out, f"treebank/occ/{father[1:3]}.json")["occ"][father]
     assert ["MATT 6.9", "zogr:3523813"] in occ
+
+
+@pytest.mark.sources
+def test_todays_search_and_headwords_use_no_unreviewed_written_out_form(built):
+    from iskoni_data.text.abbrev import PUBLIC
+    out, ctx = built
+    keys = load(out, "ponomar/search/с.json")["keys"]
+    assert "MATT 6.9" in keys["стится"]                       # ст҃и́тсѧ, by its printed letters
+    assert "MATT 6.9" not in keys.get("стыдится", [])         # not by the rule's wrong guess
+    proposed = {n.expanded for n in ctx.news.values() if n.expanded and n.es not in PUBLIC}
+    printed = {n.word.form for n in ctx.news.values() if n.es == "plain"}
+    headwords = set(load(out, "ponomar/headwords.json")["today"].values())
+    assert proposed - printed and not headwords & (proposed - printed)
 
 
 @pytest.fixture(scope="session")

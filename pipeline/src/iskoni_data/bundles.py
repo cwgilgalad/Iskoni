@@ -17,6 +17,7 @@ from iskoni_data.ids import lemma_id
 from iskoni_data.lexicon import LexiconEntry
 from iskoni_data.readers.elis import ElisVerse
 from iskoni_data.readers.treebank import GreekToken
+from iskoni_data.text.fold import fold
 
 SCHEMA_VERSION = 1
 SCHEMAS = Path("pipeline/schemas")      # under the repository root
@@ -86,7 +87,7 @@ def old_word(w: OldWord) -> dict:
 
 def todays_word(n: NewWord) -> dict:
     w = n.word
-    return _with({"id": w.id, "f": w.form, "k": n.key},
+    return _with({"id": w.id, "f": w.form, "k": fold(n.shown)},
                  e=n.expanded, es=None if n.es == "plain" else n.es, b=w.before, a=w.after)
 
 

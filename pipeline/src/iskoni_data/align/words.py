@@ -18,6 +18,7 @@ from iskoni_data.align.dp import align
 from iskoni_data.ids import lemma_id
 from iskoni_data.readers.elis import ElisWord
 from iskoni_data.readers.treebank import OldToken
+from iskoni_data.text.abbrev import PUBLIC
 
 WORD_MOVES = ((1, 1), (1, 0), (0, 1), (2, 1), (1, 2))
 SKIP, MERGE = 0.55, 0.05
@@ -44,6 +45,12 @@ class NewWord:
     es: str                 # its status, as for OldWord.rs
     key: str                # fold of `expanded` when there is one, otherwise of the printed form
     mark: str               # mark_key of the same
+
+    @property
+    def shown(self) -> str:
+        """The word as the public app shows it: written out only in a form the corpus or a
+        reviewer gives, otherwise as printed. Linking uses `key`, from every status."""
+        return self.expanded if self.expanded and self.es in PUBLIC else self.word.form
 
 
 @dataclass(frozen=True)

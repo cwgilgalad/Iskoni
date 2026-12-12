@@ -100,3 +100,13 @@ def test_inlining_replaces_references_everywhere_and_refuses_keywords_beside_one
     assert _inline(schema, defs) == {"anyOf": [defs["id"], {"type": "null"}]}
     with pytest.raises(ValueError):
         _inline({"$ref": "#/$defs/id", "minLength": 2}, defs)
+
+
+def test_todays_word_is_found_by_a_written_out_form_only_once_it_is_public():
+    # A proposed written-out form (rule, draft) is kept for reviewers, but the word's key is
+    # its printed letters until the corpus or a reviewer gives the form.
+    abbr = ElisWord("MATT.6.9:12", "ст҃и́тсѧ", "", " ")
+    proposed = todays_word(NewWord(abbr, "стыди́тсѧ", "rule", "стыдится", "стыдитсѧ"))
+    assert (proposed["e"], proposed["es"], proposed["k"]) == ("стыди́тсѧ", "rule", "стится")
+    checked = todays_word(NewWord(abbr, "свѧти́тсѧ", "checked", "святится", "свѧтитсѧ"))
+    assert checked["k"] == "святится"

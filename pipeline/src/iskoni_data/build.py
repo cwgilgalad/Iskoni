@@ -75,7 +75,7 @@ from iskoni_data.readers.treebank import (
 from iskoni_data.refs import BOOKS, canonical_order, lxx_to_hebrew
 from iskoni_data.search import SearchIndex, ponomar_index, treebank_index
 from iskoni_data.sources import ELIS_DIR, load_pins, source_root, verify_ebible
-from iskoni_data.text.abbrev import AbbrevTable
+from iskoni_data.text.abbrev import AbbrevTable, is_abbreviated
 from iskoni_data.text.fold import fold, mark_key
 from iskoni_data.text.reading import expand_todays, reading_form
 
@@ -399,8 +399,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
             for g, a in zip(groups, _anchors(groups, canon[chapter]), strict=True):
                 anchor.update(((ms, label), a) for label in g.src)
     ctx.occurrences = occurrences((t, anchor[(t.source, str(t.ref))]) for t in every_token)
-    ctx.headwords = todays_headwords(ctx.tags, {i: n.expanded or n.word.form
-                                                for i, n in ctx.news.items()}, ctx.lexicon)
+    shown = {i: n.shown for i, n in ctx.news.items() if not is_abbreviated(n.shown)}
+    ctx.headwords = todays_headwords(ctx.tags, shown, ctx.lexicon)
     ctx.glosses, ctx.greek_missing = greek_glosses(ctx.lexicon, dodson, aliases)
 
     # 8. The bundles and search keys.
@@ -434,8 +434,10 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
             if g.src:
                 unit_verses = [verses[label] for label in g.src]
                 units.append(bundles.elis_unit(g.canon, unit_verses, ctx.news))
-                ponomar_words += [(ctx.news[w.id].expanded or w.form, a)
-                                  for v in unit_verses for w in v.words]
+                # today's words are found by their printed letters, and by a written-out
+                # form once it is public: a proposed one may be another word
+                ponomar_words += [(spelling, a) for v in unit_verses for w in v.words
+                                  for spelling in dict.fromkeys((w.form, ctx.news[w.id].shown))]
         writer.write(f"ponomar/elis/{name}", "elis", {"chapter": chapter, "units": units})
         writer.write(f"public/text/{name}", "public",
                      {"chapter": chapter,

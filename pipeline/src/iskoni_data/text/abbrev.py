@@ -32,6 +32,7 @@ from iskoni_data.text.fold import SUPERSCRIPTS, mark_key
 NUMERAL_POS = {"Ma", "Mo"}
 STATUSES = ("corpus", "rule", "draft", "checked", "exception")
 GENERATED = {"corpus", "rule"}                  # written by `iskoni-data abbrev --write`
+PUBLIC = frozenset({"corpus", "checked", "exception"})   # the statuses the public app shows
 HEADER = ("form", "expansion", "count", "status")
 
 TITLO = "\u0483"

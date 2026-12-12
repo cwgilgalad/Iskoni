@@ -61,7 +61,7 @@
         "e": {"type": "string", "minLength": 1, "description": "an abbreviation written out, accents kept"},
         "es": {"enum": ["corpus", "rule", "draft", "checked", "exception", "none"],
                "description": "how e was made; none: abbreviated and not written out; left out for a plain word"},
-        "k": {"type": "string", "description": "search key: fold of e, or of f"},
+        "k": {"type": "string", "description": "search key: fold of e when es is one the public app shows (corpus, checked, exception), otherwise of f"},
         "b": {"type": "string", "description": "text before the word"},
         "a": {"type": "string", "description": "text after the word"}
       }
