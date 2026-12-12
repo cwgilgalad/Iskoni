@@ -16,26 +16,35 @@ class PlainVerse:
     chapter: int
     verse: int
     text: str
+    suffix: str = ""     # the letter of a verse an edition adds after another: Psalm 115:4a
 
 
 VPL_BOOKS = {"MAT": "MATT", "MAR": "MARK", "LUK": "LUKE", "JOH": "JOHN", "PSA": "PS"}
 ANT_FILES = {"MATT": "MT", "MARK": "MR", "LUKE": "LU", "JOHN": "JOH"}
 RP_FILES = {"MATT": "MAT", "MARK": "MAR", "LUKE": "LUK", "JOHN": "JOH"}
 
-_VPL = re.compile(r"^(\S+) (\d+):(\d+) (.*)$")
+_VPL = re.compile(r"^(\S+) (\d+):(\d+)([a-z]?) (.*)$")
 _ANT_MARKER = re.compile(r"(?<!\d)(\d+):(\d+)(?!\d)")
 _SPACES = re.compile(r"\s+")
 _TEI = "{http://www.crosswire.org/2008/TEIOSIS/namespace}"
 
 
 def read_vpl(path: Path) -> list[PlainVerse]:
-    """Verse-per-line text; the text is kept as is (KJV's [supplied] words included)."""
+    """Verse-per-line text; the text is kept as is (KJV's [supplied] words included).
+
+    Lines of other books are skipped; a line of one of these books that is not a verse is an
+    error, so that no verse is dropped unseen. Brenton numbers two added verses 115:4a and
+    144:13a; they keep their letter in `suffix`.
+    """
     verses = []
-    for line in path.read_text("utf-8").splitlines():
+    for number, line in enumerate(path.read_text("utf-8").splitlines(), start=1):
+        if line.split(" ", 1)[0] not in VPL_BOOKS:
+            continue
         m = _VPL.match(line)
-        if m and m.group(1) in VPL_BOOKS:
-            verses.append(PlainVerse(VPL_BOOKS[m.group(1)], int(m.group(2)), int(m.group(3)),
-                                     m.group(4)))
+        if not m:
+            raise ValueError(f"{path.name} line {number}: not a verse line: {line[:60]!r}")
+        verses.append(PlainVerse(VPL_BOOKS[m.group(1)], int(m.group(2)), int(m.group(3)),
+                                 m.group(5), m.group(4)))
     return verses
 
 

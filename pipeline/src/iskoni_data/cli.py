@@ -103,6 +103,32 @@ def cmd_abbrev(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_maps(args: argparse.Namespace) -> int:
+    from iskoni_data.align.versemap import MAPS, VerseMap, build_maps, is_plain, write_report
+
+    repo = find_repo()
+    cache = _cache(repo, args.cache)
+    for name in ("treebank", "ponomar", "antoniades"):
+        _fetched(repo, cache, name)
+    folder = repo / "data-src/public/maps"
+    old = {name: VerseMap.load(folder / collection / f"{name}.json")
+           for collection, names in MAPS.items() for name in names
+           if (folder / collection / f"{name}.json").exists()}
+    maps = build_maps(repo, cache, old)
+    report = repo / "build/reports/verse-maps.md"
+    listed = write_report(maps, repo, cache, report)
+    for vm in maps:
+        groups = [g for gs in vm.groups.values() for g in gs]
+        path = folder / vm.collection / f"{vm.source}.json"
+        if args.write:
+            vm.save(path)
+        print(f"{path.relative_to(repo)}: {len(vm.groups)} chapters, {len(groups)} groups, "
+              f"{sum(not is_plain(g) for g in groups)} to check, {len(vm.checked)} chapters checked"
+              f"{'' if args.write else ' (not written)'}")
+    print(f"{report.relative_to(repo)}: {listed} groups listed")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="iskoni-data", description=__doc__)
     sub = parser.add_subparsers(dest="command", metavar="COMMAND")
@@ -121,6 +147,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--write", action="store_true", help="write the tables (otherwise just count)")
     p.add_argument("--cache", default=".cache/sources")
     p.set_defaults(run=cmd_abbrev)
+
+    p = sub.add_parser("maps", help="generate the verse maps from the pinned sources")
+    p.add_argument("--write", action="store_true", help="write the maps (otherwise just count)")
+    p.add_argument("--cache", default=".cache/sources")
+    p.set_defaults(run=cmd_maps)
     return parser
 
 

@@ -26,6 +26,29 @@ def test_vpl_keeps_only_known_books(tmp_path):
     assert vs[0].text == "After this manner [was]"
 
 
+def test_vpl_keeps_lettered_verses(tmp_path):
+    p = tmp_path / "x.txt"
+    p.write_text("PSA 115:4 I will take the cup\nPSA 115:4a I will pay my vows\nPSA 115:6 Precious\n",
+                 "utf-8")
+    vs = read_vpl(p)
+    assert [(v.chapter, v.verse, v.suffix) for v in vs] == [(115, 4, ""), (115, 4, "a"), (115, 6, "")]
+    assert vs[1].text == "I will pay my vows"
+
+
+def test_vpl_line_it_cannot_read_is_an_error(tmp_path):
+    p = tmp_path / "x.txt"
+    p.write_text("PSA 115:4 I will take the cup\nPSA 115 broken\n", "utf-8")
+    with pytest.raises(ValueError, match="line 2"):
+        read_vpl(p)
+
+
+def test_brentons_lettered_verses_are_read(repo_root):
+    for name in ("eng-Brenton", "grcbrent"):
+        vs = read_vpl(repo_root / f"data-src/public/ebible/{name}.vpl.txt")
+        assert [(v.chapter, v.verse, v.suffix) for v in vs if v.suffix] == [(115, 4, "a"),
+                                                                            (144, 13, "a")]
+
+
 def test_rp_csv_drops_pilcrow():
     vs = read_rp_csv('chapter,verse,text\n1,2,¶Ἀβραὰμ ἐγέννησεν\n', "MATT")
     assert vs[0].text == "Ἀβραὰμ ἐγέννησεν"
