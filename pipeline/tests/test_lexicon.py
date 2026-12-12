@@ -1,0 +1,142 @@
+import hashlib
+
+import pytest
+
+from iskoni_data.align.words import CarriedTag
+from iskoni_data.lexicon import (
+    LexiconEntry,
+    build_lexicon,
+    coverage,
+    greek_glosses,
+    headword,
+    lemma_id,
+    load_greek_aliases,
+    occurrences,
+    todays_headwords,
+)
+from iskoni_data.readers.public import LexEntry, read_dodson
+from iskoni_data.readers.treebank import GreekToken, OldToken
+from iskoni_data.refs import Ref
+
+
+def tok(i, lemma, pos="Nb", g=None):
+    return OldToken(f"zogr:{i}", "zogr", lemma, lemma, pos, "-s---mn--i", Ref("MATT", 6, 9),
+                    "MATT 6.9", "", " ", g)
+
+
+def test_lemma_id_is_the_sha256_rule():
+    assert lemma_id("отьць", "Nb") == "L" + hashlib.sha256("отьць|Nb".encode()).hexdigest()[:10]
+
+
+def test_homographs_and_parts_of_speech_differ():
+    assert lemma_id("миръ#1", "Nb") != lemma_id("миръ#2", "Nb")
+    assert lemma_id("да", "Df") != lemma_id("да", "G-") and headword("миръ#2") == "миръ"
+
+
+def test_collision_raises(monkeypatch):
+    import iskoni_data.lexicon as lx
+    monkeypatch.setattr(lx, "lemma_id", lambda lemma, pos: "L0000000000")
+    with pytest.raises(ValueError, match="lemma id collision"):
+        build_lexicon([tok(1, "а"), tok(2, "б")], {})
+
+
+def test_usually_translates():
+    g = {f"greek-nt:{i}": GreekToken(f"greek-nt:{i}", "πάτερ", "πατήρ", "Nb", "-s---mv--i")
+         for i in (1, 2, 3)}
+    e = build_lexicon([tok(i, "отьць", g=f"greek-nt:{i}") for i in (1, 2, 3)] + [tok(4, "и", "C-")], g)
+    assert e[lemma_id("отьць", "Nb")].usually == "πατήρ" and e[lemma_id("отьць", "Nb")].rank == 1
+
+
+@pytest.mark.sources
+def test_real_coverage_close_to_the_design(pinned):
+    from iskoni_data.readers.treebank import read_treebank
+    root = pinned("treebank")
+    toks = [t for f in ("proiel/marianus.xml", "torot/zogr.xml", "torot/psal-sin.xml")
+            for t in read_treebank(root / f)]
+    c = coverage(build_lexicon(toks, {}))
+    assert c["tokens"] == 99748 and 4150 <= c["lemmas"] <= 4260
+    assert 860 <= c["lemmas_for_90"] <= 910 and 1530 <= c["lemmas_for_95"] <= 1600
+    assert 2490 <= c["lemmas_for_98"] <= 2600
+
+
+def test_usually_needs_two_links_and_half_of_them():
+    def greek(lemmas):
+        g = {f"greek-nt:{i}": GreekToken(f"greek-nt:{i}", lemma, lemma, "Nb", "-s---mn--i")
+             for i, lemma in enumerate(lemmas)}
+        return [tok(i, "слово", g=f"greek-nt:{i}") for i in range(len(lemmas))], g
+    for lemmas, usually in ((["λόγος"], None), (["λόγος", "ῥῆμα", "ῥῆμα", "λόγος", "λόγος"], "λόγος"),
+                            (["λόγος", "λόγος", "ῥῆμα", "ῥῆμα", "φωνή"], None)):
+        toks, g = greek(lemmas)
+        assert build_lexicon(toks, g)[lemma_id("слово", "Nb")].usually == usually, lemmas
+    toks, g = greek(["α", "β", "γ", "δ", "ε", "ζ", "ζ"])
+    assert build_lexicon(toks, g)[lemma_id("слово", "Nb")].greek == [
+        ("ζ", 2), ("α", 1), ("β", 1), ("γ", 1), ("δ", 1)]
+
+
+def test_occurrences_are_in_canonical_order():
+    def at(i, lemma, ref):
+        return tok(i, lemma), ref
+    items = [at(1, "отьць", "PS 50.3"), at(2, "отьць", "JOHN 1.1"), at(4, "отьць", "MATT 6.9"),
+             at(3, "отьць", "MATT 6.9"), at(5, "и", "LUKE 1.1")]
+    occ = occurrences(items)
+    assert occ[lemma_id("отьць", "Nb")] == [("MATT 6.9", "zogr:4"), ("MATT 6.9", "zogr:3"),
+                                           ("JOHN 1.1", "zogr:2"), ("PS 50.3", "zogr:1")]
+    assert occ[lemma_id("и", "Nb")] == [("LUKE 1.1", "zogr:5")]
+
+
+def test_todays_headword_is_the_most_frequent_citation_form():
+    father, be, good, and_ = (lemma_id(*k) for k in (("отьць", "Nb"), ("бꙑти", "V-"),
+                                                      ("благъ", "A-"), ("и", "C-")))
+    well = lemma_id("добрѣ", "Df")
+    entries = {lid: None for lid in (father, be, good, and_, well)}
+    rows = [("w1", father, "Nb", "-s---mn--i", "ѻ҆те́цъ"), ("w2", father, "Nb", "-s---mn--i", "ѻ҆те́цъ"),
+            ("w3", father, "Nb", "-s---mv--i", "ѻ҆́тче"), ("w4", father, "Nb", "-s---mv--i", "ѻ҆́тче"),
+            ("w5", father, "Nb", "-s---mv--i", "ѻ҆́тче"), ("w6", father, "Nb", "-s---mn--i", "Ѻ҆те́цъ"),
+            ("w7", be, "V-", "3spia----i", "є҆́сть"), ("w17", be, "V-", "3spia----i", "є҆́сть"),
+            ("w8", be, "V-", "--pna----i", "бы́ти"),
+            ("w9", good, "A-", "-s---fn--i", "блага̀"), ("w10", good, "A-", "-s---fn--i", "блага̀"),
+            ("w11", good, "A-", "-s---mn--i", "бла́гъ"), ("w12", and_, "C-", "---------n", "и҆"),
+            ("w13", lemma_id("иное", "Nb"), "Nb", "-s---nn--i", "и҆́но"),
+            ("w14", well, "Df", "-------c-i", "лꙋ́чше"), ("w15", well, "Df", "-------c-i", "лꙋ́чше"),
+            ("w16", well, "Df", "-------p-i", "добрѣ̀")]
+    tags = {w: CarriedTag(lid, pos, morph, "zogr:1", 1.0) for w, lid, pos, morph, _ in rows}
+    news = {w: form for w, *_, form in rows}
+    assert todays_headwords(tags, news, entries) == {father: "ѻ҆те́цъ", be: "бы́ти", good: "бла́гъ",
+                                                     and_: "и҆", well: "добрѣ̀"}
+
+
+def test_greek_glosses_match_exactly_then_without_accents():
+    dodson = {hw: LexEntry(hw, n, brief) for hw, n, brief in (
+        ("πατήρ", "3962", "father"), ("λόγος", "3056", "a word"), ("ἤ", "2228", "or"),
+        ("ἦ", "2229", "truly"))}
+    entries = {"L1": LexiconEntry("L1", "отьць", "отьць", "Nb", 3, 1, [("πατήρ", 2), ("λογος", 1)], None),
+               "L2": LexiconEntry("L2", "ли", "ли", "C-", 2, 2, [("η", 2), ("ξξξ", 1)], "η")}
+    glosses, missing = greek_glosses(entries, dodson)
+    assert glosses == {"πατήρ": {"brief": "father", "strongs": "3962"},
+                       "λογος": {"brief": "a word", "strongs": "3056"}}
+    assert missing == ["η", "ξξξ"]
+
+
+def test_greek_glosses_follow_hand_written_aliases():
+    dodson = {hw: LexEntry(hw, n, brief) for hw, n, brief in (
+        ("γίνομαι", "1096", "I come into being"), ("τις", "5100", "any one"), ("τίς", "5101", "who"))}
+    entries = {"L1": LexiconEntry("L1", "бꙑти", "бꙑти", "V-", 3, 1, [("γίγνομαι", 2), ("τὶς", 1)],
+                                  "γίγνομαι")}
+    glosses, missing = greek_glosses(entries, dodson, {"γίγνομαι": "γίνομαι", "τὶς": "τις"})
+    assert glosses == {"γίγνομαι": {"brief": "I come into being", "strongs": "1096"},
+                       "τὶς": {"brief": "any one", "strongs": "5100"}} and missing == []
+    with pytest.raises(ValueError, match="not in Dodson"):
+        greek_glosses(entries, dodson, {"γίγνομαι": "γίγνεσθαι"})
+
+
+def test_greek_aliases_file_is_read(tmp_path):
+    path = tmp_path / "aliases.tsv"
+    path.write_text("# comment\ntreebank_lemma\tdodson_headword\nγίγνομαι\tγίνομαι\n\nτὶς\tτις\n", "utf-8")
+    assert load_greek_aliases(path) == {"γίγνομαι": "γίνομαι", "τὶς": "τις"}
+
+
+@pytest.mark.sources
+def test_greek_aliases_point_at_dodson_headwords(repo_root, pinned):
+    aliases = load_greek_aliases(repo_root / "data-src/public/greek-aliases.tsv")
+    dodson = read_dodson(pinned("dodson") / "dodson.xml")
+    assert len(aliases) == 46 and [a for a, hw in aliases.items() if hw not in dodson] == []
