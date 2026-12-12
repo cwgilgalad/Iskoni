@@ -36,8 +36,8 @@ def test_lords_prayer_links(built):
     assert pairs[(("zogr:3523815",), ("MATT.6.9:7",))] == "marks"       # ꙇже → и҆́же
     assert pairs[(("zogr:3523808",), ("MATT.6.9:1",))] == "words"       # тако → Си́це
     tag = unit["tags"]["MATT.6.9:5"]
-    assert (tag["l"], tag["m"], tag["from"]) == (lemma_id("отьць", "Nb"), "-s---mv--i",
-                                                 "zogr:3523813")
+    assert (tag["l"], tag["m"], tag["from"], tag["t"]) == (lemma_id("отьць", "Nb"), "-s---mv--i",
+                                                           "zogr:3523813", "sound")
 
 
 @pytest.mark.sources

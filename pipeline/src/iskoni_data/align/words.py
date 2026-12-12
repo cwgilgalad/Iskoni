@@ -62,6 +62,7 @@ class CarriedTag:
     morph: str
     source: str             # the old token id the grammar comes from
     score: float
+    type: str               # the type of the pair it came from: forms and words pairs carry a guess
 
 
 @functools.cache
@@ -237,5 +238,5 @@ def carry_grammar(pairs: list[Pair], olds: Mapping[str, OldWord],
         else:
             continue
         t = giver.token
-        tags[taker.word.id] = CarriedTag(_lemma_id(giver), t.pos, t.morph, t.id, p.score)
+        tags[taker.word.id] = CarriedTag(_lemma_id(giver), t.pos, t.morph, t.id, p.score, p.type)
     return tags

@@ -117,7 +117,7 @@ def pair(p: Pair) -> dict:
 
 def tag(t: CarriedTag) -> dict:
     return {"l": t.lemma_id, "p": t.pos, "m": t.morph, "from": t.source,
-            "s": round(t.score, SCORE_DIGITS)}
+            "s": round(t.score, SCORE_DIGITS), "t": t.type}
 
 
 def lexicon_entry(e: LexiconEntry) -> dict:

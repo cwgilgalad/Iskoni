@@ -99,7 +99,7 @@ def test_todays_headword_is_the_most_frequent_citation_form():
             ("w13", lemma_id("иное", "Nb"), "Nb", "-s---nn--i", "и҆́но"),
             ("w14", well, "Df", "-------c-i", "лꙋ́чше"), ("w15", well, "Df", "-------c-i", "лꙋ́чше"),
             ("w16", well, "Df", "-------p-i", "добрѣ̀")]
-    tags = {w: CarriedTag(lid, pos, morph, "zogr:1", 1.0) for w, lid, pos, morph, _ in rows}
+    tags = {w: CarriedTag(lid, pos, morph, "zogr:1", 1.0, "same") for w, lid, pos, morph, _ in rows}
     news = {w: form for w, *_, form in rows}
     assert todays_headwords(tags, news, entries) == {father: "ѻ҆те́цъ", be: "бы́ти", good: "бла́гъ",
                                                      and_: "и҆", well: "добрѣ̀"}

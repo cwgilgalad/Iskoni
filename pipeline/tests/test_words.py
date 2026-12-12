@@ -85,3 +85,14 @@ def test_group_scores_for_other_words_are_refused():
     olds, news = [old(1, "на", "на", "на", "R-")], [new(1, "на")]
     with pytest.raises(ValueError):
         align_verse(olds, news, {}, GroupScores(list(olds), news))
+
+
+def test_a_carried_tag_names_the_kind_of_pair_it_came_from():
+    # бѣаше (imperfect) and бѣ̀ (aorist) are two forms of one word: the grammar carried over is
+    # the old word's, a guess the app must flag. A marks pair carries grammar that fits.
+    olds = [old(1, "бѣаше", "бѣаше", "бꙑти", "V-", "3siia----i"),
+            old(2, "оубо", "оубо", "оубо", "Df")]
+    news = [new(1, "бѣ̀"), new(2, "ᲂу҆̀бо")]
+    pairs = align_verse(olds, news, {"бе": lemma_id("бꙑти", "V-")})
+    tags = carry_grammar(pairs, {o.token.id: o for o in olds}, {n.word.id: n for n in news})
+    assert {w: t.type for w, t in tags.items()} == {"MATT.6.9:1": "forms", "MATT.6.9:2": "marks"}

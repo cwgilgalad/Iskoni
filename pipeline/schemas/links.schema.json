@@ -24,19 +24,21 @@
         "old": {"enum": ["marianus", "zogr", "psal-sin"]},
         "pairs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/pair"}},
         "tags": {
-          "description": "today's word id -> the grammar its linked old word carries over",
+          "description": "today's word id -> the grammar its linked old word carries over. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says",
           "type": "object",
           "propertyNames": {"$ref": "#/$defs/newId"},
           "additionalProperties": {
             "type": "object",
-            "required": ["l", "p", "m", "from", "s"],
+            "required": ["l", "p", "m", "from", "s", "t"],
             "additionalProperties": false,
             "properties": {
               "l": {"type": "string", "pattern": "^L[0-9a-f]{10}$"},
               "p": {"type": "string"},
               "m": {"type": "string"},
               "from": {"$ref": "#/$defs/oldId"},
-              "s": {"$ref": "#/$defs/score"}
+              "s": {"$ref": "#/$defs/score"},
+              "t": {"enum": ["same", "marks", "sound", "forms", "words"],
+                    "description": "the type of the pair the grammar came from; forms (another form of the word) and words (another word) mean the grammar carried over is a guess to flag"}
             }
           }
         }
