@@ -180,6 +180,18 @@ def full_build(tmp_path_factory, pinned, repo_root):
 
 
 @pytest.mark.sources
+def test_verses_the_sinai_psalter_lacks_are_gaps_with_todays_text(full_build):
+    out, _ = full_build
+    cat = {c["key"]: c for c in load(out, "catalog.json")["chapters"]}
+    assert cat["PS 67"]["verses"] == 36 and cat["PS 67"]["gaps"] == [f"PS 67.{v}" for v in range(20, 37)]
+    assert cat["PS 144"]["gaps"] == ["PS 144.18"]
+    units = {tuple(u["src"]): u["refs"] for u in load(out, "ponomar/elis/PS/67.json")["units"]}
+    assert units[("67.35",)] == ["PS 67.36"]          # "Wonderful is God in his saints"
+    units = {tuple(u["src"]): u["refs"] for u in load(out, "ponomar/elis/PS/144.json")["units"]}
+    assert units[("144.18",)] == ["PS 144.18"]        # "The Lord is near to all who call upon him"
+
+
+@pytest.mark.sources
 def test_alignment_floors(full_build):
     from iskoni_data.validate import FLOORS, match_rates
     rates = match_rates(full_build[1])

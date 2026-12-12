@@ -161,3 +161,45 @@ def test_every_source_verse_in_exactly_one_group(repo_root, pinned):
                 canon, src = verse_labels(coll, name, chapter, repo_root,
                                           repo_root / ".cache/sources")
                 assert check_complete(groups, canon, src) == [], (name, chapter)
+
+
+# Psalter groups with a verse on one side only: titles or a colophon that one text has and the
+# other doesn't. Any other such group is a verse placed under no number, or a number left empty.
+ONE_SIDED = {"ponomar": {"PS 2.0", "PS 36.0", "115.0"},
+             **{name: {"PS 2.0", "71.20"} for name in ("brenton", "grcbrent", "lxx2012")}}
+
+
+def test_psalter_groups_with_a_verse_on_one_side_only_are_the_known_ones(repo_root):
+    for name, known in ONE_SIDED.items():
+        found = {label for groups in maps(repo_root, "psalter", name).groups.values()
+                 for g in groups if not g.canon or not g.src for label in g.canon + g.src}
+        assert found == known, name
+
+
+def test_ponomar_titles_are_placed_with_the_verses_that_hold_them(repo_root):
+    canon_of = {g.src: g.canon for groups in maps(repo_root, "psalter", "ponomar").groups.values()
+                for g in groups}
+    for psalm in (31, 94, 95, 136):               # the Sinai Psalter opens verse 1 with the title
+        assert canon_of[(f"{psalm}.0", f"{psalm}.1")] == (f"PS {psalm}.1",)
+    assert canon_of[("59.0",)] == ("PS 59.1", "PS 59.2")     # its title fills 59.1 and 59.2
+
+
+def test_verses_the_sinai_psalter_lacks_are_numbered_as_brenton_numbers_them(repo_root):
+    by_map = {name: {g.src: g.canon for groups in maps(repo_root, "psalter", name).groups.values()
+                     for g in groups} for name in ONE_SIDED}
+    for name in ("brenton", "grcbrent"):
+        assert by_map[name][("67.36",)] == ("PS 67.36",) and by_map[name][("144.18",)] == ("PS 144.18",)
+    for name in ("ponomar", "lxx2012"):           # they number Psalm 67's title, or its first verse, 67.1
+        assert by_map[name][("67.19",)] == ("PS 67.20",) and by_map[name][("67.35",)] == ("PS 67.36",)
+        assert by_map[name][("144.18",)] == ("PS 144.18",)
+
+
+@pytest.mark.sources
+def test_the_canon_takes_brentons_verses_where_the_sinai_psalter_has_none(repo_root):
+    canon = load_chapters("psalter", "canon", repo_root, repo_root / ".cache/sources")
+    ps67 = [label for label, _ in canon["PS 67"]]
+    assert ps67[-18:] == [f"PS 67.{v}" for v in range(19, 37)]
+    ps144 = [label for label, _ in canon["PS 144"]]
+    at = ps144.index("PS 144.17")
+    assert ps144[at:at + 3] == ["PS 144.17", "PS 144.18", "PS 144.19"]
+    assert [label for label, _ in canon["PS 1"]][:2] == ["PS 1.1", "PS 1.2"]

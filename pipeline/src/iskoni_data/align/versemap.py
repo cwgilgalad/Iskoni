@@ -4,8 +4,9 @@ Gospels: the numbering the Elizabeth Bible, the King James Version, the World En
 and the Patriarchal Text share. Codex Marianus and Codex Zographensis are mapped to it by how
 alike their Slavonic is to the Elizabeth Bible's, with a bonus where the verse numbers agree.
 
-Psalter: the Septuagint numbering of the Sinai Psalter, and Brenton's for Psalm 1, which the
-Sinai Psalter lacks. Ponomar is mapped by how alike its Slavonic is (no number bonus: its
+Psalter: the Septuagint numbering of the Sinai Psalter, and Brenton's for the verses the Sinai
+Psalter lacks (Psalm 1, 67:20-36 and 144:18), so that every verse of the other Psalters has a
+number and the missing ones show as gaps. Ponomar is mapped by how alike its Slavonic is (no number bonus: its
 titles are verse 0), Brenton by verse length with the bonus, Brenton's Greek takes Brenton's
 map, and LXX2012 is mapped to Brenton by shared English words, then through Brenton's map.
 
@@ -36,6 +37,9 @@ MAPS = {"gospels": ("marianus", "zogr"), "psalter": ("ponomar", "brenton", "grcb
 GOSPEL_TEXTS = {"marianus": "proiel/marianus.xml", "zogr": "torot/zogr.xml"}
 PSALTER_TEXT = "torot/psal-sin.xml"
 PSALM_1 = "PS 1"
+# Verses the Sinai Psalter lacks; the canon takes Brenton's numbers for them (None: all of them).
+SINAI_LACKS: dict[str, range | None] = {PSALM_1: None, "PS 67": range(20, 37),
+                                        "PS 144": range(18, 19)}
 # eBible's LXX2012 divides Psalms 113-115 as the Hebrew does: its 114 is Brenton's 113.9-26 and
 # its 115 holds Brenton's 114 and 115. Those verses keep their own labels and are read into
 # Brenton's psalm, so that they are mapped against the verses they translate.
@@ -279,16 +283,14 @@ def _old_rows(repo: Path, cache: Path, file: str, book_in_label: bool):
         yield ref.chapter_key, label, " ".join(words)
 
 
-def _vpl_rows(repo: Path, name: str, canonical: bool, only: str | None = None):
+def _vpl_rows(repo: Path, name: str, canonical: bool):
     placed = PLACED_VERSES.get(name, {})
     for v in _ebible(repo, name):
         if v.book != "PS":
             continue
         chapter = f"PS {placed.get((v.chapter, v.verse), v.chapter)}"
-        if only is None or chapter == only:
-            label = f"{v.chapter}.{v.verse}{v.suffix}"
-            label = f"PS {label}" if canonical else label
-            yield chapter, label, v.text
+        label = f"{v.chapter}.{v.verse}{v.suffix}"
+        yield chapter, f"PS {label}" if canonical else label, v.text
 
 
 @functools.cache
@@ -305,15 +307,36 @@ def load_chapters(collection: str, source: str, repo: Path, cache: Path) -> dict
     if collection == "gospels" and source in GOSPEL_TEXTS:
         return _by_chapter(_old_rows(repo, cache, GOSPEL_TEXTS[source], book_in_label=True))
     if collection == "psalter" and source == "canon":
-        rows = list(_vpl_rows(repo, "brenton", canonical=True, only=PSALM_1))
-        rows += [(chapter, f"PS {label}", text) for chapter, label, text
+        sinai = [(chapter, f"PS {label}", text) for chapter, label, text
                  in _old_rows(repo, cache, PSALTER_TEXT, book_in_label=False)]
-        return _by_chapter(rows)
+        return _with_lacking_verses(_by_chapter(sinai), _vpl_rows(repo, "brenton", canonical=True))
     if collection == "psalter" and source == "ponomar":
         return _by_chapter(_todays_rows(repo, cache, "PS", canonical=False))
     if collection == "psalter" and source in ("brenton", "grcbrent", "lxx2012"):
         return _by_chapter(_vpl_rows(repo, source, canonical=False))
     raise ValueError(f"no verse map source {collection}/{source}")
+
+
+def _with_lacking_verses(chapters: dict[str, list[Item]],
+                         brenton: Iterable[tuple[str, str, str]]) -> dict[str, list[Item]]:
+    """The Sinai Psalter's chapters, with Brenton's verses for those it lacks put in verse
+    order; a psalm it lacks altogether comes first, as Psalm 1 does."""
+    out = {chapter: list(items) for chapter, items in chapters.items()}
+    lacking: dict[str, list[Item]] = {}
+    for chapter, label, text in brenton:
+        verses = SINAI_LACKS.get(chapter, ())
+        if verses is None or verse_number(label) in verses:
+            lacking.setdefault(chapter, []).append((label, text))
+    for chapter, items in lacking.items():
+        if chapter not in out:
+            out = {chapter: items, **out}
+            continue
+        for label, text in items:
+            here = out[chapter]
+            at = next((i for i, (other, _) in enumerate(here)
+                       if verse_number(other) > verse_number(label)), len(here))
+            here.insert(at, (label, text))
+    return out
 
 
 def verse_labels(collection: str, source: str, chapter: str, repo: Path,
