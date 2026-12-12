@@ -15,7 +15,7 @@ from __future__ import annotations
 import shutil
 import tomllib
 from collections import defaultdict
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -117,6 +117,7 @@ class BuildContext:
     """What the build read, made and wrote, for the checks and the report."""
     repo: Path
     out: Path
+    cache: Path                                                  # the fetched sources
     chapters: list[str] = field(default_factory=list)            # canonical order
     texts: dict[str, dict] = field(default_factory=dict)         # catalog facts by text id
     tokens: dict[str, list[OldToken]] = field(default_factory=dict)   # by manuscript
@@ -179,8 +180,9 @@ def _texts(repo: Path, infos: Mapping[str, Mapping[str, str]]) -> dict[str, dict
 
 # --- Lining up --------------------------------------------------------------------------
 
-def _check_maps(maps: Mapping[str, VerseMap], chapters: Iterable[str], repo: Path,
-                cache: Path) -> None:
+def map_problems(maps: Mapping[str, VerseMap], chapters: Sequence[str], repo: Path,
+                 cache: Path) -> list[str]:
+    """What is wrong with the verse maps in these chapters; [] when they fit the sources."""
     problems = []
     for collection, names in MAPS.items():
         for name in names:
@@ -196,6 +198,12 @@ def _check_maps(maps: Mapping[str, VerseMap], chapters: Iterable[str], repo: Pat
                 problems += [f"{name} {chapter}: {p}" for p in check_complete(groups, canon, src)]
                 problems += [f"{name} {chapter}: {c} is not a canonical verse"
                              for g in groups for c in g.canon if c not in known]
+    return problems
+
+
+def _check_maps(maps: Mapping[str, VerseMap], chapters: Sequence[str], repo: Path,
+                cache: Path) -> None:
+    problems = map_problems(maps, chapters, repo, cache)
     if problems:
         raise ValueError("verse maps don't fit the sources:\n" + "\n".join(problems))
 
@@ -263,7 +271,7 @@ def _link_units(chapter: str, primary: Mapping[str, str],
 
 def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) -> BuildContext:
     """Build out/data/ from the pinned sources; `only` limits it to some chapters."""
-    ctx = BuildContext(repo, out)
+    ctx = BuildContext(repo, out, cache)
 
     # 1. Read the sources.
     roots = _fetched_roots(repo, cache)

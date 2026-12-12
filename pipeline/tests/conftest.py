@@ -25,3 +25,16 @@ def pinned(repo_root):
         return root
 
     return get
+
+
+ONLY = {"MATT 1", "MATT 3", "MATT 5", "MATT 6", "JOHN 1", "PS 1", "PS 11", "PS 50"}
+
+
+@pytest.fixture(scope="session")
+def built(tmp_path_factory, pinned, repo_root):
+    """A build of the chapters in ONLY, shared by the tests that need one."""
+    from iskoni_data.build import run_build
+
+    pinned("treebank")                           # skip early if the sources aren't fetched
+    out = tmp_path_factory.mktemp("build")
+    return out, run_build(repo_root, repo_root / ".cache/sources", out, only=ONLY)

@@ -15,3 +15,30 @@ jobs:
       - run: pip install -e "pipeline[dev]"
       - run: ruff check pipeline
       - run: pytest pipeline -m "not sources"
+
+  build:
+    needs: unit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: .cache/sources
+          key: sources-${{ hashFiles('sources.toml') }}
+      - run: pip install -e "pipeline[dev]"
+      - run: iskoni-data fetch
+      - run: pytest pipeline
+      - run: iskoni-data build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iskoni-data
+          path: build/
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-report
+          path: build/reports/
+          if-no-files-found: ignore

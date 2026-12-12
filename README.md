@@ -14,7 +14,10 @@ python3 -m venv .venv && .venv/bin/pip install -e "pipeline[dev]"
 .venv/bin/iskoni-data build
 ```
 
-`fetch` downloads the pinned sources into `.cache/sources`. `build` writes the data into `build/data/` and a report into `build/reports/`.
+`fetch` downloads the pinned sources into `.cache/sources`. `build` writes the data into `build/data/`, checks it, and writes a report and an ID manifest into `build/reports/`. It exits with status 1 if a check fails.
+
+- `build --only "MATT 6,PS 50"` builds just those chapters, for a quick look.
+- `build --previous OLD/id-manifest.json` also checks that every dictionary word of an earlier build keeps its id, or that `data-src/public/id-migrations.json` moves the id to a new one, so that learners' saved words carry over.
 
 ## Licenses
 

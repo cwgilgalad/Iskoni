@@ -4,6 +4,8 @@ Everything in this folder, and in the build output folder `build/data/public/`, 
 
 Our own work here (verse maps, text facts and other tables) is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
+`id-migrations.json` moves the id of a dictionary word that a new build no longer has to the id that replaced it (`{"old id": "new id"}`), so that saved words carry over. `iskoni-data build --previous` checks it.
+
 The texts it uses:
 
 | Text | Source | License |

@@ -5,15 +5,6 @@ import pytest
 from iskoni_data.build import run_build
 from iskoni_data.ids import lemma_id
 
-ONLY = {"MATT 1", "MATT 3", "MATT 5", "MATT 6", "JOHN 1", "PS 1", "PS 11", "PS 50"}
-
-
-@pytest.fixture(scope="session")
-def built(tmp_path_factory, pinned, repo_root):
-    pinned("treebank")                           # skip early if the sources aren't fetched
-    out = tmp_path_factory.mktemp("build")
-    return out, run_build(repo_root, repo_root / ".cache/sources", out, only=ONLY)
-
 
 def load(out, rel):
     return json.loads((out / "data" / rel).read_text("utf-8"))
@@ -164,3 +155,81 @@ def test_search_finds_the_word_and_the_verse(built):
     assert "MATT 6.9" in load(out, "ponomar/search/о.json")["keys"]["отче"]
     occ = load(out, f"treebank/occ/{father[1:3]}.json")["occ"][father]
     assert ["MATT 6.9", "zogr:3523813"] in occ
+
+
+@pytest.fixture(scope="session")
+def full_build(tmp_path_factory, pinned, repo_root):
+    pinned("treebank")
+    out = tmp_path_factory.mktemp("full")
+    return out, run_build(repo_root, repo_root / ".cache/sources", out)   # one full build, shared
+
+
+@pytest.mark.sources
+def test_alignment_floors(full_build):
+    from iskoni_data.validate import FLOORS, match_rates
+    rates = match_rates(full_build[1])
+    assert all(rates[b] >= floor for b, floor in FLOORS.items()), rates
+
+
+@pytest.mark.sources
+def test_full_build_validates(full_build):
+    from iskoni_data.validate import validate_tree
+    out, ctx = full_build
+    assert validate_tree(out, ctx) == []
+
+
+@pytest.mark.sources
+def test_build_command_checks_the_build_and_compares_ids(pinned, repo_root, tmp_path, monkeypatch,
+                                                         capsys):
+    from iskoni_data.cli import main
+    pinned("treebank")
+    monkeypatch.chdir(repo_root)
+    out = tmp_path / "build"
+    assert main(["build", "--only", "MATT 6", "--out", str(out)]) == 0
+    assert capsys.readouterr().out.splitlines()[-1] == "0 problems"
+    assert (out / "reports/build-report.md").is_file()
+    manifest = out / "reports/id-manifest.json"
+    ids = json.loads(manifest.read_text("utf-8"))
+    ids["lemmas"].append("L0000000000")          # a lemma id that has since vanished
+    manifest.write_text(json.dumps(ids), "utf-8")
+    # the previous manifest is read before this build replaces it
+    assert main(["build", "--only", "MATT 6", "--out", str(out), "--previous", str(manifest)]) == 1
+    assert capsys.readouterr().out.splitlines()[-2:] == [
+        ("lemma id L0000000000 vanished, and data-src/public/id-migrations.json doesn't move "
+         "it to an id this build has"), "1 problem"]
+
+
+def test_build_command_stops_early_without_sources_or_a_previous_manifest(repo_root, tmp_path,
+                                                                          monkeypatch):
+    from iskoni_data.cli import main
+    monkeypatch.chdir(repo_root)
+    with pytest.raises(SystemExit, match="no previous manifest"):
+        main(["build", "--out", str(tmp_path / "out"), "--previous", str(tmp_path / "none.json")])
+    with pytest.raises(SystemExit, match="not fetched"):
+        main(["build", "--cache", str(tmp_path / "empty"), "--out", str(tmp_path / "out")])
+
+
+def test_build_command_clears_only_a_data_folder_it_wrote(repo_root, tmp_path, monkeypatch):
+    from iskoni_data.cli import main
+    monkeypatch.chdir(repo_root)
+    mine = tmp_path / "mine"
+    (mine / "data").mkdir(parents=True)
+    (mine / "data/notes.txt").write_text("someone's own", "utf-8")
+    with pytest.raises(SystemExit, match="isn't an Iskoni build"):
+        main(["build", "--cache", str(tmp_path / "empty"), "--out", str(mine)])
+    assert (mine / "data/notes.txt").read_text("utf-8") == "someone's own"
+
+
+def test_build_command_reads_chapter_keys_separated_by_commas(repo_root, monkeypatch):
+    import iskoni_data.build
+    from iskoni_data.cli import main
+    asked = []
+
+    def stop(repo, cache, out, only=None):
+        asked.append(only)
+        raise ValueError("stopped here")
+    monkeypatch.setattr(iskoni_data.build, "run_build", stop)
+    monkeypatch.chdir(repo_root)
+    with pytest.raises(SystemExit, match="stopped here"):
+        main(["build", "--only", "MATT 6, PS 50,"])
+    assert asked == [{"MATT 6", "PS 50"}]

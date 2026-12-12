@@ -15,7 +15,7 @@ def find_repo(start: Path | None = None) -> Path:
     raise SystemExit("iskoni-data: run this inside the Iskoni repository (no sources.toml found)")
 
 
-def _cache(repo: Path, value: str) -> Path:
+def _in_repo(repo: Path, value: str) -> Path:
     path = Path(value)
     return path if path.is_absolute() else repo / path
 
@@ -25,7 +25,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
 
     repo = find_repo()
     git, ebible = load_pins(repo / "sources.toml")
-    cache = _cache(repo, args.cache)
+    cache = _in_repo(repo, args.cache)
     problems = []
     for src in git.values():
         try:
@@ -80,7 +80,7 @@ def cmd_abbrev(args: argparse.Namespace) -> int:
     from iskoni_data.text.abbrev import AbbrevTable, build_elis_rows, build_old_rows
 
     repo = find_repo()
-    cache = _cache(repo, args.cache)
+    cache = _in_repo(repo, args.cache)
     treebank, ponomar = _fetched(repo, cache, "treebank"), _fetched(repo, cache, "ponomar")
     corrections = load_corrections(repo / "data-src/treebank/corrections.json")
     tokens = [t for name in OLD_TEXTS for t in read_treebank(treebank / name, corrections)]
@@ -107,7 +107,7 @@ def cmd_maps(args: argparse.Namespace) -> int:
     from iskoni_data.align.versemap import MAPS, VerseMap, build_maps, is_plain, write_report
 
     repo = find_repo()
-    cache = _cache(repo, args.cache)
+    cache = _in_repo(repo, args.cache)
     for name in ("treebank", "ponomar", "antoniades"):
         _fetched(repo, cache, name)
     folder = repo / "data-src/public/maps"
@@ -127,6 +127,46 @@ def cmd_maps(args: argparse.Namespace) -> int:
               f"{'' if args.write else ' (not written)'}")
     print(f"{report.relative_to(repo)}: {listed} groups listed")
     return 0
+
+
+MIGRATIONS = "data-src/public/id-migrations.json"
+
+
+def cmd_build(args: argparse.Namespace) -> int:
+    from iskoni_data.build import run_build
+    from iskoni_data.report import write_report
+    from iskoni_data.validate import validate_tree, vanished_ids, write_manifest
+
+    repo = find_repo()
+    cache, out = _in_repo(repo, args.cache), _in_repo(repo, args.out)
+    previous = None
+    if args.previous:
+        path = Path(args.previous)
+        if not path.is_file():
+            raise SystemExit(f"iskoni-data: no previous manifest at {path}")
+        previous = path.read_bytes()        # read now: this build may write over that very file
+    data = out / "data"            # the build clears it first: only if an earlier build wrote it
+    if data.is_dir() and any(data.iterdir()) and not (data / "catalog.json").is_file():
+        raise SystemExit(f"iskoni-data: {data} isn't an Iskoni build; move it away or choose "
+                         "another --out")
+    only = {key.strip() for key in args.only.split(",") if key.strip()} if args.only else None
+    try:
+        ctx = run_build(repo, cache, out, only)
+    except (FileNotFoundError, ValueError) as e:        # not fetched, maps that don't fit, ...
+        raise SystemExit(f"iskoni-data: {e}") from e
+    problems = validate_tree(out, ctx)
+    manifest = write_manifest(out, ctx)
+    if previous is not None:
+        kept = manifest.with_name("id-manifest.previous.json")
+        kept.write_bytes(previous)
+        problems += [f"lemma id {lid} vanished, and {MIGRATIONS} doesn't move it to an id this "
+                     "build has" for lid in vanished_ids(kept, manifest, repo / MIGRATIONS)]
+    write_report(out, ctx, problems)
+    print(f"report: {out / 'reports/build-report.md'}")
+    for problem in problems:
+        print(problem)
+    print(f"{len(problems)} problem{'' if len(problems) == 1 else 's'}")
+    return 1 if problems else 0
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -152,6 +192,17 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--write", action="store_true", help="write the maps (otherwise just count)")
     p.add_argument("--cache", default=".cache/sources")
     p.set_defaults(run=cmd_maps)
+
+    p = sub.add_parser("build", help="build the data, check it, and write the report and the "
+                                     "ID manifest")
+    p.add_argument("--only", metavar="KEYS",
+                   help="build only these chapters, separated by commas: 'MATT 6,PS 50'")
+    p.add_argument("--previous", metavar="MANIFEST",
+                   help="a previous build's id-manifest.json: every lemma id it has must be in "
+                        f"this build, or moved to one by {MIGRATIONS}")
+    p.add_argument("--cache", default=".cache/sources")
+    p.add_argument("--out", default="build", help="the output folder (default: build)")
+    p.set_defaults(run=cmd_build)
     return parser
 
 
