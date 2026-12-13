@@ -19,7 +19,8 @@ def test_the_report_counts_words_links_and_differences(reported):
     from iskoni_data.validate import match_rates, todays_match_rates
     _, ctx, report = reported
     assert report["words"] == {**{ms: len(ctx.tokens[ms]) for ms in ("marianus", "zogr", "psal-sin")},
-                               "elis": len(ctx.news), "greek-nt": len(ctx.greek)}
+                               "elis": len(ctx.news)}
+    assert report["greek_words_linked"] == len(ctx.greek)      # not the edition's own word count
     links = {ms: (sum(t.greek_id is not None for t in ctx.tokens[ms]), len(ctx.tokens[ms]))
              for ms in ("marianus", "zogr")}
     linked, words = links["marianus"]
@@ -91,6 +92,9 @@ def test_the_markdown_report_is_for_people(reported):
     assert (f"Found by rule: {by['rule']:,}. Suggested, for a writer to check: "
             f"{by['suggested']:,}.") in md
     assert "`numeral`: " in md                   # every status in the tables is explained
+    assert "| Greek New Testament (Tischendorf, 1869) |" not in md     # it is not read in full
+    assert (f"{report['greek_words_linked']:,} words of the Greek New Testament (Tischendorf, "
+            f"1869) are linked to a manuscript word.") in md
 
 
 @pytest.mark.sources

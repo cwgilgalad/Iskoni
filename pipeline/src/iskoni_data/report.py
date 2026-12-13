@@ -48,7 +48,8 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
         "verses": {part: {"chapters": len(chapters),
                           "verses": sum(len(ctx.canon[c]) for c in chapters)}
                    for part, chapters in parts.items()},
-        "words": {**words, "elis": len(ctx.news), "greek-nt": len(ctx.greek)},
+        "words": {**words, "elis": len(ctx.news)},
+        "greek_words_linked": len(ctx.greek),   # read_greek reads only the words a manuscript links to
         "greek_links": links,
         "reading": _statuses((w.token.form, w.rs) for w in ctx.olds.values()),
         "todays": _statuses((n.word.form, n.es) for n in ctx.news.values()),
@@ -119,6 +120,9 @@ def render_markdown(report: Mapping, titles: Mapping[str, str]) -> str:
     for name, x in report["greek_links"].items():
         label = "Both manuscripts" if name == "gospels" else titles.get(name, name)
         lines.append(f"| {label} | {x['linked']:,} | {x['words']:,} | {x['share']:.1%} |")
+    lines += ["", (f"{report['greek_words_linked']:,} words of the "
+                   f"{titles.get('greek-nt', 'Greek New Testament')} are linked to a manuscript "
+                   "word.")]
 
     lines += ["", "## Old and today's words linked", "",
               ("The share of the read manuscript's words, and of today's words in the verses "
