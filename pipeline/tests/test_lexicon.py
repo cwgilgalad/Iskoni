@@ -144,8 +144,20 @@ def test_greek_aliases_file_is_read(tmp_path):
     assert load_greek_aliases(path) == {"γίγνομαι": "γίνομαι", "τὶς": "τις"}
 
 
+def test_the_greek_aliases_live_under_the_treebank_notice(repo_root):
+    """Their left column is the Greek treebank's lemmas, so they go where its license holds."""
+    assert not (repo_root / "data-src/public/greek-aliases.tsv").exists()
+    path = repo_root / "data-src/treebank/greek-aliases.tsv"
+    text = path.read_text("utf-8")
+    assert load_greek_aliases(path)["γίγνομαι"] == "γίνομαι"
+    assert "CC BY-SA" not in text and "LICENSE.txt" in text      # no license of its own
+    notice = (repo_root / "data-src/treebank/LICENSE.txt").read_text("utf-8")
+    assert all(s in notice for s in ("greek-aliases.tsv", "proiel/greek-nt.xml",
+                                     "Dodson-Greek-Lexicon", "CC0"))
+
+
 @pytest.mark.sources
 def test_greek_aliases_point_at_dodson_headwords(repo_root, pinned):
-    aliases = load_greek_aliases(repo_root / "data-src/public/greek-aliases.tsv")
+    aliases = load_greek_aliases(repo_root / "data-src/treebank/greek-aliases.tsv")
     dodson = read_dodson(pinned("dodson") / "dodson.xml")
     assert len(aliases) == 46 and [a for a, hw in aliases.items() if hw not in dodson] == []

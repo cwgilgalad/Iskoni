@@ -17,6 +17,5 @@ The texts it uses:
 | Brenton's Greek Septuagint (grcbrent) | [ebible.org](https://ebible.org/grcbrent/) | Public domain |
 | Patriarchal Text (Antoniades, 1904/1912) | [byztxt/greektext-antoniades](https://github.com/byztxt/greektext-antoniades) | "Public Domain. Copy freely." |
 | Robinson–Pierpont Byzantine Text (RP2005), used only to copy accents | [byztxt/byzantine-majority-text](https://github.com/byztxt/byzantine-majority-text) | CC0 1.0 |
-| Dodson's Greek–English lexicon | [biblicalhumanities/Dodson-Greek-Lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) | CC0 1.0 |
 
 The `ebible/` folder stores only the Gospel and Psalm lines of the eBible texts. `sources.toml` pins their SHA-256 hashes, and `iskoni-data refresh-ebible NAME` stores them again when eBible.org updates a text.

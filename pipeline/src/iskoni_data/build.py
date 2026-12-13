@@ -295,7 +295,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     rp = {book: read_rp_csv((roots["rp2005"] / RP_DIR / f"{f}.csv").read_text("utf-8"), book)
           for book, f in RP_FILES.items()}
     dodson = read_dodson(roots["dodson"] / "dodson.xml")
-    aliases = load_greek_aliases(repo / "data-src/public/greek-aliases.tsv")
+    aliases = load_greek_aliases(repo / "data-src/treebank/greek-aliases.tsv")
 
     canon = {**{c: _canon_labels("gospels", c, repo, cache)
                 for c in load_chapters("gospels", "canon", repo, cache)},

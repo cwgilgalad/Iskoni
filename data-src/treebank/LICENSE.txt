@@ -13,9 +13,11 @@ and on the full spellings of Codex Suprasliensis (torot/supr.xml).
 
 greek-lexicon.json gives the meanings of the Greek words of the PROIEL treebank's
 Greek New Testament (Tischendorf's text of 1869, proiel/greek-nt.xml), under the
-lemmas that treebank gives them. The meanings and Strong's numbers are from Dodson's
-Greek-English lexicon (https://github.com/biblicalhumanities/Dodson-Greek-Lexicon),
-which is in the public domain (CC0 1.0).
+lemmas that treebank gives them; greek-aliases.tsv pairs those of its lemmas that
+Dodson's lexicon spells differently with Dodson's headwords. The meanings, Strong's
+numbers and headwords are from Dodson's Greek-English lexicon
+(https://github.com/biblicalhumanities/Dodson-Greek-Lexicon), which is in the public
+domain (CC0 1.0).
 
 links/ and headwords.json also draw on today's Church Slavonic text: the Elizabeth Bible
 published by the Ponomar project (https://github.com/typiconman/ponomar, commit

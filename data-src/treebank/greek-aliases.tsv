@@ -1,7 +1,8 @@
 # Greek lemmas as the PROIEL Greek New Testament spells them, and the Dodson headword that
 # gives their meaning, where the two spell a word differently (classical and New Testament
 # spellings, active and deponent lemmas, the enclitic τις, names). Read by greek_glosses after
-# an exact match fails. Each row was checked against Dodson's meaning. Own content, CC BY-SA 4.0.
+# an exact match fails. Each row was checked against Dodson's meaning. The lemmas are the
+# treebank's, so the table is under this folder's license and credits (see LICENSE.txt).
 treebank_lemma	dodson_headword
 ὑμεῖς	σύ
 γίγνομαι	γίνομαι
