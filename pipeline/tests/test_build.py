@@ -92,6 +92,17 @@ def test_todays_headwords_point_at_todays_words(built):
 
 
 @pytest.mark.sources
+def test_greek_meanings_live_with_the_treebank_that_names_the_words(built):
+    out, _ = built
+    assert not (out / "data/public/greek-lexicon.json").exists()
+    entries = load(out, "treebank/greek-lexicon.json")["entries"]
+    assert entries["πατήρ"] == {"brief": "father, Father, ancestor", "strongs": "3962"}
+    credit = (out / "data/treebank/LICENSE.txt").read_text("utf-8")
+    assert all(s in credit for s in ("greek-lexicon.json", "proiel/greek-nt.xml",
+                                     "Dodson-Greek-Lexicon", "CC0"))
+
+
+@pytest.mark.sources
 def test_every_word_once(built):
     out, ctx = built
     seen = [w["id"] for p in (out / "data/ponomar/elis").rglob("*.json")

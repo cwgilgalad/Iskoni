@@ -328,9 +328,9 @@ You left the how to me. I chose A because it alone keeps the app free for good w
 ### Licenses: each source in its own files
 
 ```
-data/treebank/   CC BY-NC-SA 4.0  old texts, grammar, Greek links, and the grammar carried to today's words
+data/treebank/   CC BY-NC-SA 4.0  old texts, grammar, Greek links and meanings, and the grammar carried to today's words
 data/ponomar/    GPL-3.0          the Elizabeth Bible text, split into words; the lectionary table
-data/public/     public domain    English translations, Greek texts, Greek lexicon
+data/public/     public domain    English translations, Greek texts
 content/         CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
 app/             GPL-3.0          the code
 ```

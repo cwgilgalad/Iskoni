@@ -32,7 +32,8 @@ CHAPTER_FOLDERS = {"treebank/old": "old", "treebank/links": "links", "ponomar/el
 SHARD_FOLDERS = {"treebank/occ": "occurrences", "treebank/search": "search",
                  "ponomar/search": "search"}
 FIXED_FILES = {"catalog.json": "catalog", "treebank/lexicon.json": "lexicon",
-               "treebank/headwords.json": "headwords", "public/greek-lexicon.json": "greek-lexicon"}
+               "treebank/headwords.json": "headwords",
+               "treebank/greek-lexicon.json": "greek-lexicon"}
 MANIFEST = "reports/id-manifest.json"
 SHOWN = 5                            # ids a problem shows before saying how many more there are
 PER_FILE = 20                        # problems listed for one file before the rest are counted

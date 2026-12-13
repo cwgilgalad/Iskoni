@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Meanings of Greek words: data/public/greek-lexicon.json",
-  "description": "Public domain (Dodson's Greek-English lexicon, CC0). Greek lemma, as the treebank spells it, -> Dodson's brief meaning and Strong's number.",
+  "title": "Meanings of Greek words: data/treebank/greek-lexicon.json",
+  "description": "CC BY-NC-SA 4.0. Greek lemma, as the PROIEL treebank's Greek New Testament (proiel/greek-nt.xml) gives it, -> the brief meaning and Strong's number of Dodson's Greek-English lexicon (CC0).",
   "type": "object",
   "required": ["schema", "entries"],
   "additionalProperties": false,

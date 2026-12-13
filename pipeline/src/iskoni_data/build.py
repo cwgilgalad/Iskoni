@@ -3,9 +3,9 @@ write the license-separated bundles under out/data/.
 
     data/treebank/     CC BY-NC-SA 4.0  old words, links and carried grammar, the dictionary,
                                         today's headwords, occurrences, search keys to
-                                        dictionary words
+                                        dictionary words, Greek meanings
     data/ponomar/      GPL-3.0          today's words, search keys to verses
-    data/public/       public domain    translations, Greek verses, Greek meanings
+    data/public/       public domain    translations, Greek verses
     data/catalog.json  CC0              the texts, and what each chapter holds
 
 No file mixes two licenses: nothing derived from the treebank goes in data/ponomar/, and the
@@ -468,7 +468,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
         writer.write(f"treebank/search/{shard}.json", "search", {"keys": keys})
     for shard, keys in sorted(ponomar_index(ponomar_words).shards(canonical_order).items()):
         writer.write(f"ponomar/search/{shard}.json", "search", {"keys": keys})
-    writer.write("public/greek-lexicon.json", "greek-lexicon",
+    writer.write("treebank/greek-lexicon.json", "greek-lexicon",
                  {"entries": {g: {k: v for k, v in gloss.items() if v}
                               for g, gloss in ctx.glosses.items()}})
     writer.write("catalog.json", "catalog", {"texts": ctx.texts, "chapters": catalog_chapters})

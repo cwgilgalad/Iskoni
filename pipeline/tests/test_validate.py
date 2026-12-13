@@ -193,9 +193,9 @@ def test_the_catalog_lists_the_chapter_bundles_there_are(tree):
     out, ctx = tree
     (out / "data/treebank/links/MATT/5.json").unlink()
     shutil.copy(out / "data/treebank/old/MATT/5.json", out / "data/treebank/old/MATT/1.json")
-    (out / "data/public/greek-lexicon.json").unlink()
+    (out / "data/treebank/greek-lexicon.json").unlink()
     problems = check(out, ctx)
-    assert "public/greek-lexicon.json is missing" in problems
+    assert "treebank/greek-lexicon.json is missing" in problems
     assert "catalog.json: MATT 5's links bundle isn't there" in problems
     assert "treebank/old/MATT/1.json isn't listed in catalog.json" in problems
 

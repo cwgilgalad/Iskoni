@@ -777,9 +777,9 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-si
 </tbody>
 </table></div>
 <h3 id="licenses-each-source-in-its-own-files">Licenses: each source in its own files</h3>
-<pre><code>data/treebank/   CC BY-NC-SA 4.0  old texts, grammar, Greek links, and the grammar carried to today&#39;s words
+<pre><code>data/treebank/   CC BY-NC-SA 4.0  old texts, grammar, Greek links and meanings, and the grammar carried to today&#39;s words
 data/ponomar/    GPL-3.0          the Elizabeth Bible text, split into words; the lectionary table
-data/public/     public domain    English translations, Greek texts, Greek lexicon
+data/public/     public domain    English translations, Greek texts
 content/         CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
 app/             GPL-3.0          the code</code></pre>
 <p>The treebank’s license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can’t be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today’s words and the list of today’s headwords are derived from the treebank, so they live under <code>data/treebank/</code> and name today’s words by ID only, while the text itself stays in <code>data/ponomar/</code>. A “Sources and licenses” page credits everything, and the app can never be sold.</p>

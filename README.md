@@ -27,9 +27,9 @@ Each source keeps its own license, in its own files. No file mixes material unde
 data-src/treebank/    CC BY-NC-SA 4.0  our fixes, abbreviation table and shortened spellings for the old texts
 data-src/ponomar/     GPL-3.0          our abbreviation table for today's text
 data-src/public/      public domain    verse maps, stored translation lines, text facts (CC0)
-build/data/treebank/  CC BY-NC-SA 4.0  old texts, grammar, Greek links, and the grammar carried to today's words
+build/data/treebank/  CC BY-NC-SA 4.0  old texts, grammar, Greek links and meanings, and the grammar carried to today's words
 build/data/ponomar/   GPL-3.0          the Elizabeth Bible text, split into words
-build/data/public/    public domain    English translations, Greek texts, Greek lexicon
+build/data/public/    public domain    English translations, Greek texts
 content/              CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
 app/                  GPL-3.0          the code
 ```
