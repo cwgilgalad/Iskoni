@@ -25,6 +25,16 @@ def test_a_migration_must_lead_to_an_id_that_still_exists(tmp_path):
     assert vanished_ids(prev, cur, mig) == ["L2"]
 
 
+def test_vanished_word_ids_need_a_migration_too(tmp_path):
+    from iskoni_data.validate import vanished_word_ids
+    prev, cur, mig = tmp_path / "prev.json", tmp_path / "cur.json", tmp_path / "mig.json"
+    prev.write_text(json.dumps({"lemmas": [], "words": {"zogr": ["zogr:1", "zogr:2"],
+                                                        "elis": ["e1"]}}))
+    cur.write_text(json.dumps({"lemmas": [], "words": {"zogr": ["zogr:2", "zogr:3"], "elis": []}}))
+    mig.write_text(json.dumps({"zogr:1": "zogr:3"}))
+    assert vanished_word_ids(prev, cur, mig) == ["e1"]
+
+
 def _one_linked_verse():
     """MATT 6.9 with five old and three of today's words; Mark read but never linked."""
     from wordkit import new, old
@@ -248,17 +258,15 @@ def load(out, rel):
 
 
 @pytest.mark.sources
-def test_the_manifest_lists_lemmas_and_hashes_the_word_ids(tree):
-    import hashlib
-
+def test_the_manifest_lists_lemmas_word_ids_and_its_chapters(tree):
     from iskoni_data.validate import write_manifest
     out, ctx = tree
-    path = write_manifest(out, ctx)
+    path = write_manifest(out, ctx, {"MATT 6", "JOHN 1"})
     assert path == out / "reports/id-manifest.json"
     manifest = json.loads(path.read_text("utf-8"))
+    assert manifest["only"] == ["JOHN 1", "MATT 6"]
     assert manifest["lemmas"] == sorted(ctx.lexicon)
-    zogr = sorted(t.id for t in ctx.tokens["zogr"])
-    assert manifest["words"]["zogr"] == {
-        "count": len(zogr), "sha256": hashlib.sha256("\n".join(zogr).encode("utf-8")).hexdigest()}
+    assert manifest["words"]["zogr"] == sorted(t.id for t in ctx.tokens["zogr"])
     assert sorted(manifest["words"]) == ["elis", "marianus", "psal-sin", "zogr"]
-    assert manifest["words"]["elis"]["count"] == len(ctx.news)
+    assert manifest["words"]["elis"] == sorted(ctx.news)
+    assert json.loads(write_manifest(out, ctx).read_text("utf-8"))["only"] is None  # every chapter

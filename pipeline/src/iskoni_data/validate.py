@@ -12,11 +12,10 @@
 from __future__ import annotations
 
 import gzip
-import hashlib
 import json
 import re
 from collections import Counter, defaultdict
-from collections.abc import Iterable, Iterator, Mapping
+from collections.abc import Collection, Iterable, Iterator, Mapping
 from pathlib import Path
 
 from iskoni_data.align.versemap import BOOK_ORDER, chapter_order
@@ -309,15 +308,14 @@ def _floors(ctx: BuildContext) -> list[str]:
 
 # --- The ID manifest --------------------------------------------------------------------
 
-def write_manifest(out: Path, ctx: BuildContext) -> Path:
-    """out/reports/id-manifest.json: every lemma id, and for each source the number of its word
-    ids and a SHA-256 over them, sorted and one per line."""
+def write_manifest(out: Path, ctx: BuildContext, only: Collection[str] | None = None) -> Path:
+    """out/reports/id-manifest.json: the chapters built (`only`, or null for every chapter),
+    every lemma id, and every word id of each source, sorted. Saved progress is keyed by these
+    ids, so a later build compares its own with them (vanished_ids, vanished_word_ids)."""
     words = {ms: sorted(t.id for t in ctx.tokens.get(ms, ())) for ms in MANUSCRIPTS}
     words["elis"] = sorted(ctx.news)
-    manifest = {"lemmas": sorted(ctx.lexicon),
-                "words": {name: {"count": len(ids),
-                                 "sha256": hashlib.sha256("\n".join(ids).encode("utf-8")).hexdigest()}
-                          for name, ids in words.items()}}
+    manifest = {"only": None if only is None else sorted(only),
+                "lemmas": sorted(ctx.lexicon), "words": words}
     path = out / MANIFEST
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", "utf-8")
@@ -331,3 +329,13 @@ def vanished_ids(previous: Path, current: Path, migrations: Path) -> list[str]:
     now = set(json.loads(current.read_text("utf-8"))["lemmas"])
     moved = json.loads(migrations.read_text("utf-8"))
     return sorted(lid for lid in set(before) if lid not in now and moved.get(lid) not in now)
+
+
+def vanished_word_ids(previous: Path, current: Path, migrations: Path) -> list[str]:
+    """Word ids of the previous manifest that the current one lacks, unless a migration moves
+    them to a word id the current one has."""
+    before = json.loads(previous.read_text("utf-8"))["words"]
+    now = {i for ids in json.loads(current.read_text("utf-8"))["words"].values() for i in ids}
+    moved = json.loads(migrations.read_text("utf-8"))
+    return sorted(i for ids in before.values() for i in ids
+                  if i not in now and moved.get(i) not in now)

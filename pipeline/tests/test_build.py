@@ -237,12 +237,28 @@ def test_build_command_checks_the_build_and_compares_ids(pinned, repo_root, tmp_
     manifest = out / "reports/id-manifest.json"
     ids = json.loads(manifest.read_text("utf-8"))
     ids["lemmas"].append("L0000000000")          # a lemma id that has since vanished
+    ids["words"]["zogr"].append("zogr:0")        # and a word id
     manifest.write_text(json.dumps(ids), "utf-8")
     # the previous manifest is read before this build replaces it
     assert main(["build", "--only", "MATT 6", "--out", str(out), "--previous", str(manifest)]) == 1
-    assert capsys.readouterr().out.splitlines()[-2:] == [
+    assert capsys.readouterr().out.splitlines()[-3:] == [
         ("lemma id L0000000000 vanished, and data-src/public/id-migrations.json doesn't move "
-         "it to an id this build has"), "1 problem"]
+         "it to an id this build has"),
+        ("word id zogr:0 vanished, and data-src/public/id-migrations.json doesn't move "
+         "it to an id this build has"), "2 problems"]
+
+
+def test_build_command_refuses_to_compare_builds_of_other_chapters(repo_root, tmp_path,
+                                                                   monkeypatch):
+    from iskoni_data.cli import main
+    monkeypatch.chdir(repo_root)
+    previous = tmp_path / "id-manifest.json"
+    previous.write_text(json.dumps({"only": ["MATT 6"], "lemmas": [], "words": {}}), "utf-8")
+    out = str(tmp_path / "out")
+    with pytest.raises(SystemExit, match="MATT 6.*JOHN 1"):        # before anything is built
+        main(["build", "--only", "JOHN 1", "--out", out, "--previous", str(previous)])
+    with pytest.raises(SystemExit, match="MATT 6.*every chapter"):
+        main(["build", "--out", out, "--previous", str(previous)])
 
 
 def test_build_command_stops_early_without_sources_or_a_previous_manifest(repo_root, tmp_path,
@@ -279,3 +295,13 @@ def test_build_command_reads_chapter_keys_separated_by_commas(repo_root, monkeyp
     with pytest.raises(SystemExit, match="stopped here"):
         main(["build", "--only", "MATT 6, PS 50,"])
     assert asked == [{"MATT 6", "PS 50"}]
+
+
+def test_build_command_refuses_a_manifest_without_word_ids(repo_root, tmp_path, monkeypatch):
+    from iskoni_data.cli import main
+    monkeypatch.chdir(repo_root)
+    older = tmp_path / "id-manifest.json"         # from a build that kept only a count and a hash
+    older.write_text(json.dumps({"only": ["PS 1"], "lemmas": [],
+                                 "words": {"zogr": {"count": 1, "sha256": "0" * 64}}}), "utf-8")
+    with pytest.raises(SystemExit, match="keeps no word ids"):
+        main(["build", "--only", "PS 1", "--out", str(tmp_path / "out"), "--previous", str(older)])

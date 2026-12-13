@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
+from collections.abc import Iterable
 from pathlib import Path
 
 
@@ -137,38 +139,61 @@ MIGRATIONS = "data-src/public/id-migrations.json"
 def cmd_build(args: argparse.Namespace) -> int:
     from iskoni_data.build import run_build
     from iskoni_data.report import write_report
-    from iskoni_data.validate import validate_tree, vanished_ids, write_manifest
+    from iskoni_data.validate import (
+        validate_tree,
+        vanished_ids,
+        vanished_word_ids,
+        write_manifest,
+    )
 
     repo = find_repo()
     cache, out = _in_repo(repo, args.cache), _in_repo(repo, args.out)
+    only = {key.strip() for key in args.only.split(",") if key.strip()} if args.only else None
     previous = None
     if args.previous:
         path = Path(args.previous)
         if not path.is_file():
             raise SystemExit(f"iskoni-data: no previous manifest at {path}")
         previous = path.read_bytes()        # read now: this build may write over that very file
+        _check_comparable(json.loads(previous), only, path)
     data = out / "data"            # the build clears it first: only if an earlier build wrote it
     if data.is_dir() and any(data.iterdir()) and not (data / "catalog.json").is_file():
         raise SystemExit(f"iskoni-data: {data} isn't an Iskoni build; move it away or choose "
                          "another --out")
-    only = {key.strip() for key in args.only.split(",") if key.strip()} if args.only else None
     try:
         ctx = run_build(repo, cache, out, only)
     except (FileNotFoundError, ValueError) as e:        # not fetched, maps that don't fit, ...
         raise SystemExit(f"iskoni-data: {e}") from e
     problems = validate_tree(out, ctx)
-    manifest = write_manifest(out, ctx)
+    manifest = write_manifest(out, ctx, only)
     if previous is not None:
         kept = manifest.with_name("id-manifest.previous.json")
         kept.write_bytes(previous)
         problems += [f"lemma id {lid} vanished, and {MIGRATIONS} doesn't move it to an id this "
                      "build has" for lid in vanished_ids(kept, manifest, repo / MIGRATIONS)]
+        problems += [f"word id {wid} vanished, and {MIGRATIONS} doesn't move it to an id this "
+                     "build has" for wid in vanished_word_ids(kept, manifest, repo / MIGRATIONS)]
     write_report(out, ctx, problems)
     print(f"report: {out / 'reports/build-report.md'}")
     for problem in problems:
         print(problem)
     print(f"{len(problems)} problem{'' if len(problems) == 1 else 's'}")
     return 1 if problems else 0
+
+
+def _check_comparable(previous: dict, only: set[str] | None, path: Path) -> None:
+    """Stop before building if this build's ids can't be compared with the previous manifest's:
+    a build of some chapters has only their ids."""
+    def chapters(keys: Iterable[str] | None) -> str:
+        return "every chapter" if keys is None else ", ".join(sorted(keys))
+    before = previous.get("only")
+    if (None if before is None else set(before)) != only:
+        raise SystemExit(f"iskoni-data: {path} is from a build of {chapters(before)}, and this "
+                         f"build is of {chapters(only)}; ids can be compared only between builds "
+                         "of the same chapters")
+    if not all(isinstance(ids, list) for ids in previous["words"].values()):
+        raise SystemExit(f"iskoni-data: {path} keeps no word ids (an older build kept only a "
+                         "count and a hash); make it again with this version")
 
 
 def build_parser() -> argparse.ArgumentParser:
