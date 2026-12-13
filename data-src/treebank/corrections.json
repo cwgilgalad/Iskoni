@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "token": "psal-sin:3575393",
+  "field": "lemma",
+  "from": "FIXME",
+  "to": "коньць",
+  "note": "PS 7.7 въ коньціхъ врагъ твоіхъ, Greek ἐν τοῖς πέρασι τῶν ἐχθρῶν: the treebank's placeholder lemma",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3578470",
+  "field": "lemma",
+  "from": "FIXME",
+  "to": "иночѧдъ",
+  "note": "PS 21.21 іночѩдѫѭ моѭ, Greek τὴν μονογενῆ μου: the treebank's placeholder, tagged as at PS 34.17 (їночѩдѫѭ, the same phrase)",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3578470",
+  "field": "pos",
+  "from": "Nb",
+  "to": "A-",
+  "note": "PS 21.21 іночѩдѫѭ моѭ, Greek τὴν μονογενῆ μου: the treebank's placeholder, tagged as at PS 34.17 (їночѩдѫѭ, the same phrase)",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3578470",
+  "field": "morph",
+  "from": "-s---fa--i",
+  "to": "-s---fapwi",
+  "note": "PS 21.21 іночѩдѫѭ моѭ, Greek τὴν μονογενῆ μου: the treebank's placeholder, tagged as at PS 34.17 (їночѩдѫѭ, the same phrase)",
+  "reported": ""
+ }
+]

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import xml.etree.ElementTree as ET
 from collections.abc import Iterator
 from dataclasses import dataclass, field
@@ -10,6 +11,14 @@ from pathlib import Path
 from iskoni_data.refs import Ref, treebank_ref
 
 FIELDS = ("form", "lemma", "pos", "morph", "citation")
+# Latin letters that look like Cyrillic ones. A few digitized words carry them (Zographensis's
+# "xлѣби" in MATT 4.3, the lemma "нeдѫжьнъ" beside "недѫжьнъ"), which breaks their keys,
+# search, dictionary entries and difference types.
+LOOKALIKES = str.maketrans(
+    "aceiopsxyABCEHIKMOPSTXY",
+    "\u0430\u0441\u0435\u0456\u043e\u0440\u0455\u0445\u0443"
+    "\u0410\u0412\u0421\u0415\u041d\u0406\u041a\u041c\u041e\u0420\u0405\u0422\u0425\u0423")
+CYRILLIC = re.compile("[\u0400-\u052F\u2DE0-\u2DFF\uA640-\uA69F]")
 
 
 @dataclass(frozen=True)
@@ -78,6 +87,12 @@ def load_corrections(path: Path) -> Corrections:
     return corrections
 
 
+def cyrillic(text: str) -> str:
+    """`text` with its Latin look-alikes read as the Cyrillic letters they stand for, if it has a
+    Cyrillic letter; a string with none, such as the placeholder lemma FIXME, is left as it is."""
+    return text.translate(LOOKALIKES) if CYRILLIC.search(text) else text
+
+
 def _clean(citation: str) -> str:
     return citation.replace("﻿", "").strip()
 
@@ -99,6 +114,7 @@ def read_treebank(path: Path, corrections: Corrections | None = None) -> Iterato
                           "citation": _clean(a.get("citation-part", ""))}
                 if corrections is not None:
                     corrections.apply(token_id, values)
+                values["form"], values["lemma"] = cyrillic(values["form"]), cyrillic(values["lemma"])
                 ref = treebank_ref(values["citation"], source)
                 if ref is None:
                     raise ValueError(f"{token_id}: citation-part {values['citation']!r} "
@@ -123,7 +139,7 @@ def read_spellings(path: Path) -> Iterator[tuple[str, str, str]]:
         if el.tag == "token":
             a = el.attrib
             if a.get("empty-token-sort") is None and a.get("form") is not None:
-                yield a["form"], a.get("lemma", ""), a.get("morphology", "")
+                yield cyrillic(a["form"]), cyrillic(a.get("lemma", "")), a.get("morphology", "")
             el.clear()
         elif el.tag == "sentence":
             el.clear()

@@ -1,8 +1,14 @@
+import re
 from pathlib import Path
 
 import pytest
 
-from iskoni_data.readers.treebank import load_corrections, read_greek, read_treebank
+from iskoni_data.readers.treebank import (
+    load_corrections,
+    read_greek,
+    read_spellings,
+    read_treebank,
+)
 from iskoni_data.refs import Ref
 
 FIX = Path(__file__).parent / "fixtures" / "treebank-mini.xml"
@@ -37,6 +43,37 @@ def test_corrections_name_the_ones_no_word_used(tmp_path):
     corrections = load_corrections(path)
     list(read_treebank(FIX, corrections))
     assert corrections.unused() == ["zogr:0 form (no such word)"]
+
+
+# Latin x, c and e (written here as \x78, \x63, \x65) inside Cyrillic words, as in Zographensis
+# MATT 4.3, the Sinai Psalter's PS 144.10 and Marianus's lemma of недѫжьнъ; FIXME has no
+# Cyrillic letter, so it is left as it is.
+MIXED = [("\x78лѣби", "хлѣбъ"), ("І\x63повѣдѩтъ", "н\x65дѫжьнъ"), ("Вѣхъ", "FIXME")]
+READ = [("хлѣби", "хлѣбъ"), ("Ісповѣдѩтъ", "недѫжьнъ"), ("Вѣхъ", "FIXME")]
+
+
+def test_latin_look_alikes_in_cyrillic_words_are_read_as_cyrillic(tmp_path):
+    tokens = "".join(f'<token id="{n}" form="{form}" lemma="{lemma}" citation-part="MATT 4.3" '
+                     'part-of-speech="Nb" morphology="-p---ma--i"/>'
+                     for n, (form, lemma) in enumerate(MIXED, 1))
+    path = tmp_path / "t.xml"
+    path.write_text('<proiel><source id="zogr"><div id="1"><sentence id="1">'
+                    f'{tokens}</sentence></div></source></proiel>', "utf-8")
+    assert [(t.form, t.lemma) for t in read_treebank(path)] == READ
+    assert [(form, lemma) for form, lemma, _ in read_spellings(path)] == READ
+
+
+LATIN, CYRILLIC = re.compile("[A-Za-z]"), re.compile("[Ѐ-ԯⷠ-ⷿꙀ-ꚟ]")
+
+
+@pytest.mark.sources
+def test_no_word_of_the_old_texts_mixes_latin_and_cyrillic_letters(pinned):
+    root = pinned("treebank")
+    words = [(t.id, t.form, t.lemma) for name in ("proiel/marianus.xml", "torot/zogr.xml",
+                                                  "torot/psal-sin.xml")
+             for t in read_treebank(root / name)]
+    words += [("supr", form, lemma) for form, lemma, _ in read_spellings(root / "torot/supr.xml")]
+    assert [w for w in words if any(LATIN.search(s) and CYRILLIC.search(s) for s in w[1:])] == []
 
 
 @pytest.mark.sources
@@ -77,3 +114,15 @@ def test_read_spellings_needs_no_verse_citations(tmp_path):
         '<token id="8" empty-token-sort="P" citation-part="1"/>'
         '</sentence></div></source></proiel>', "utf-8")
     assert list(read_spellings(xml)) == [("глагола", "глаголати", "3saia----i")]
+
+
+@pytest.mark.sources
+def test_placeholder_lemmas_are_corrected_where_the_word_is_clear(pinned, repo_root):
+    root = pinned("treebank")
+    corrections = load_corrections(repo_root / "data-src/treebank/corrections.json")
+    words = {t.id: t for t in read_treebank(root / "torot/psal-sin.xml", corrections)}
+    assert words["psal-sin:3575393"].lemma == "коньць"                     # PS 7.7, πέρασι
+    w = words["psal-sin:3578470"]                                           # PS 21.21, μονογενῆ
+    assert (w.lemma, w.pos, w.morph) == ("иночѧдъ", "A-", "-s---fapwi")     # as at PS 34.17
+    # Вѣхъ (PS 24.19) and Сѩтъ (PS 35.2) are unclear readings, left for a reviewer
+    assert sorted(t.citation for t in words.values() if t.lemma == "FIXME") == ["24.19", "35.2"]

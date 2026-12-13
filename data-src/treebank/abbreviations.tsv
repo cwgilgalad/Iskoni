@@ -229,7 +229,7 @@ form	lemma	morph	expansion	count	status
 възгл҃ѭтъ	възглаголати	3ppia----i	възглаголѭтъ	1	corpus
 възг҃ласитъ	възгласити	3spia----i	възгласитъ	1	rule
 възг҃лѭтъ	възглаголати	3ppia----i	възглаголѭтъ	1	corpus
-въцр҃и	въцѣсарити	3saia----i	въцѣcарі	1	corpus
+въцр҃и	въцѣсарити	3saia----i	въцѣсарі	1	corpus
 вьзг҃летъ	възглаголати	3spia----i	възглаголаьзглетъ	1	rule
 вьзг҃лѭтъ	възглаголати	3ppia----i	възглаголаьзглѭтъ	1	rule
 вьцр҃і	въцѣсарити	3saia----i	въцѣсариьцрі	1	rule
@@ -550,7 +550,7 @@ form	lemma	morph	expansion	count	status
 дш҃ѫ	доуша	-s---fa--i	доушѫ	41	corpus
 дш҃ѭ	доуша	-s---fa--i	доушѭ	3	rule
 діѣпсал҃ма	диѣпсалъмъ	---------n	діѣпъсалма	1	corpus
-діѣп҃cалма	диѣпсалъмъ	---------n	диѣпсалъмcалма	1	rule
+діѣп҃салма	диѣпсалъмъ	---------n	діѣпъсалма	1	corpus
 д҃ава	давꙑдовъ	-s---ogpsi	давꙑдова	1	rule
 д҃авда	давꙑдъ	-s---mg--i	давꙑда	3	corpus
 д҃авдва	давꙑдовъ	-s---ogpsi	давꙑдовдва	2	rule
@@ -740,8 +740,8 @@ form	lemma	morph	expansion	count	status
 м҃цѧ	мѣсѧць	-p---ma--i	мсцѧ	1	corpus
 мⷬ҇нѣ	матерьнь	-s---ogpsi	матерьнѣ	1	rule
 наоуⷱ҇тъ	наоучити	3spia----i	наоучитъ	1	corpus
-нбx҃ъ	небо	-p---nl--i	небесеxъ	1	corpus
 нбс҃а	небо	-p---nn--i	небеса	1	corpus
+нбх҃ъ	небо	-p---nl--i	небесехъ	1	corpus
 нб҃а	небо	-p---na--i	неба	3	corpus
 нб҃а	небо	-s---ng--i	неба	1	rule
 нб҃есі	небо	-s---ng--i	небесі	1	corpus
@@ -964,7 +964,7 @@ form	lemma	morph	expansion	count	status
 сн҃ове	сънъ	-p---mn--i	сънове	1	rule
 сн҃ове	сꙑнъ#1	-p---mn--i	сꙑнове	3	corpus
 сн҃ови	сꙑнъ#1	-p---mn--i	сꙑнови	1	rule
-сн҃овъ	сꙑнъ#1	-p---mg--i	сꙑновъ	6	corpus
+сн҃овъ	сꙑнъ#1	-p---mg--i	сꙑновъ	7	corpus
 сн҃ові	сꙑнъ#1	-p---mn--i	сꙑнові	3	rule
 сн҃ові	сꙑнъ#1	-s---md--i	сꙑнови	2	corpus
 сн҃омъ	сꙑнъ#1	-p---md--i	съіномъ	7	corpus
@@ -1001,7 +1001,7 @@ form	lemma	morph	expansion	count	status
 сп҃етъ	съпасти#1	3spia----i	съпасетъ	7	corpus
 сп҃еші	съпасти#1	2spia----i	сь҆пасеши	2	corpus
 сп҃ие	съпасениѥ	-s---na--i	съпасение	1	corpus
-сп҃лъ	съпаситель	-s---mn--i	съпасителъ	1	rule
+сп҃лъ	съпаситель	-s---mn--i	съпасителъ	2	rule
 сп҃лю	съпаситель	-s---mv--i	съпасителю	2	rule
 сп҃лі	съпасти#1	-pspamn-si	съпаслі	1	rule
 сп҃неі	съпасениѥ	-p---ng--i	съпасениѥеі	1	rule
@@ -1050,7 +1050,7 @@ form	lemma	morph	expansion	count	status
 ср҃дцемь	срьдьце	-s---ni--i	сръдьцемь	1	corpus
 ср҃дці	срьдьце	-s---nl--i	сръдъці	4	corpus
 ср҃ца	срьдьце	-s---ng--i	сръдъца	4	corpus
-ср҃це	срьдьце	-s---na--i	сръдьце	2	corpus
+ср҃це	срьдьце	-s---na--i	сръдьце	3	corpus
 ср҃це	срьдьце	-s---nn--i	сръдьце	7	corpus
 ср҃цемь	срьдьце	-s---ni--i	сръдьцемь	7	corpus
 ср҃цемьмь	срьдьце	-s---ni--i	срьдьцемьмь	1	rule
@@ -1064,7 +1064,7 @@ form	lemma	morph	expansion	count	status
 ст҃аѣ	свѧтъ	-s---fnpwi	свѧтаѣ	1	rule
 ст҃илъ	свѧтитель	-s---mn--i	свѧтителилъ	1	rule
 ст҃мъ	свѧтъ	-s---olpwi	свѧтмъ	1	rule
-ст҃ое	свѧтъ	-s---napwi	свѧтое	3	rule
+ст҃ое	свѧтъ	-s---napwi	свѧтое	4	rule
 ст҃оумоу	свѧтъ	-s---ndpwi	свѧтоумоу	1	rule
 ст҃ъ	свѧтъ	-s---mnpsi	свѩтъ	1	corpus
 ст҃ъіни	свѧтꙑни	-s---fn--i	свѧтꙑнъіни	1	rule
