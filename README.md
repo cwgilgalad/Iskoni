@@ -34,4 +34,6 @@ content/              CC BY-SA 4.0     our lessons, notes, meanings, exercises, 
 app/                  GPL-3.0          the code
 ```
 
+Whatever is derived from the treebanks stays under their license, even where it concerns today's text: the grammar carried to today's words and the list of today's headwords live in `build/data/treebank/` and name today's words by id only, copying none of their text. Nothing derived from the treebanks goes in `build/data/ponomar/`.
+
 The code is under GPL-3.0 (see [LICENSE](LICENSE)). The treebank's license forbids commercial use, so the app can never be sold.

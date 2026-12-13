@@ -32,7 +32,7 @@ CHAPTER_FOLDERS = {"treebank/old": "old", "treebank/links": "links", "ponomar/el
 SHARD_FOLDERS = {"treebank/occ": "occurrences", "treebank/search": "search",
                  "ponomar/search": "search"}
 FIXED_FILES = {"catalog.json": "catalog", "treebank/lexicon.json": "lexicon",
-               "ponomar/headwords.json": "headwords", "public/greek-lexicon.json": "greek-lexicon"}
+               "treebank/headwords.json": "headwords", "public/greek-lexicon.json": "greek-lexicon"}
 MANIFEST = "reports/id-manifest.json"
 SHOWN = 5                            # ids a problem shows before saying how many more there are
 PER_FILE = 20                        # problems listed for one file before the rest are counted
@@ -142,8 +142,8 @@ def _references(bodies: Mapping[str, dict]) -> list[str]:
         elif folder == "treebank/links":
             found = _link_references(rel, body, chapter, old_ids[chapter], new_ids[chapter],
                                      lexicon)
-        elif rel == "ponomar/headwords.json":
-            found = _lemmas(rel, body["today"], lexicon)
+        elif rel == "treebank/headwords.json":
+            found = _headword_references(rel, body["today"], lexicon, new_ids)
         elif rel.startswith("treebank/occ/"):
             found = _lemmas(rel, body["occ"], lexicon)
         elif rel.startswith("treebank/search/"):
@@ -187,6 +187,20 @@ def _link_references(rel: str, body: Mapping, chapter: str, olds: set[str], news
             if tag["l"] not in lexicon:
                 problems.append(f"{rel}: the tag on {word} names lemma {tag['l']}, "
                                 "which isn't in the dictionary")
+    return problems
+
+
+def _headword_references(rel: str, today: Mapping[str, str], lexicon: set[str],
+                         news: Mapping[str, set[str]]) -> list[str]:
+    """Each lemma is in the dictionary, and points at a word that the chapter file its id
+    names has: the app finds the word there."""
+    problems = _lemmas(rel, today, lexicon)
+    for lid, word in sorted(today.items()):
+        book, number, _ = word.split(".", 2)
+        chapter = f"{book} {number}"
+        if word not in news.get(chapter, ()):
+            problems.append(f"{rel}: lemma {lid} points at today's word {word}, "
+                            f"which isn't in {chapter}'s today's words")
     return problems
 
 

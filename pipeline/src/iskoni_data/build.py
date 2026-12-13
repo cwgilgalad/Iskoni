@@ -2,13 +2,15 @@
 write the license-separated bundles under out/data/.
 
     data/treebank/     CC BY-NC-SA 4.0  old words, links and carried grammar, the dictionary,
-                                        occurrences, search keys to dictionary words
-    data/ponomar/      GPL-3.0          today's words, today's headwords, search keys to verses
+                                        today's headwords, occurrences, search keys to
+                                        dictionary words
+    data/ponomar/      GPL-3.0          today's words, search keys to verses
     data/public/       public domain    translations, Greek verses, Greek meanings
     data/catalog.json  CC0              the texts, and what each chapter holds
 
-No file mixes two licenses: links name today's words by id only, and today's headwords name
-dictionary words by lemma id only.
+No file mixes two licenses: nothing derived from the treebank goes in data/ponomar/, and the
+files of data/treebank/ that concern today's text (links, carried grammar, today's headwords)
+name its words by id only.
 """
 from __future__ import annotations
 
@@ -133,7 +135,7 @@ class BuildContext:
     forms: dict[str, str] = field(default_factory=dict)
     lexicon: dict[str, LexiconEntry] = field(default_factory=dict)
     occurrences: dict[str, list[tuple[str, str]]] = field(default_factory=dict)
-    headwords: dict[str, str] = field(default_factory=dict)      # lemma id -> today's headword
+    headwords: dict[str, str] = field(default_factory=dict)      # lemma id -> today's word id
     glosses: dict[str, dict] = field(default_factory=dict)
     greek_missing: list[str] = field(default_factory=list)
     unaccented: list[tuple[str, str]] = field(default_factory=list)   # (verse, Greek word)
@@ -453,6 +455,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
     writer.write("treebank/lexicon.json", "lexicon",
                  {"entries": {i: bundles.lexicon_entry(e) for i, e in ctx.lexicon.items()}})
+    writer.write("treebank/headwords.json", "headwords", {"today": ctx.headwords})
     shards: dict[str, dict[str, list[list[str]]]] = defaultdict(dict)
     for lid, found in ctx.occurrences.items():
         shards[bundles.occurrence_shard(lid)][lid] = [list(x) for x in found]
@@ -463,7 +466,6 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
                                {i: e.hw for i, e in ctx.lexicon.items()})
     for shard, keys in sorted(old_index.shards().items()):
         writer.write(f"treebank/search/{shard}.json", "search", {"keys": keys})
-    writer.write("ponomar/headwords.json", "headwords", {"today": ctx.headwords})
     for shard, keys in sorted(ponomar_index(ponomar_words).shards(canonical_order).items()):
         writer.write(f"ponomar/search/{shard}.json", "search", {"keys": keys})
     writer.write("public/greek-lexicon.json", "greek-lexicon",

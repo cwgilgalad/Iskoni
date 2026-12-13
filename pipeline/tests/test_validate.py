@@ -135,8 +135,10 @@ def test_a_missing_catalog_is_reported(tree):
 
 @pytest.mark.sources
 def test_every_named_id_resolves(tree):
+    from iskoni_data.ids import lemma_id
     out, ctx = tree
     rel = "treebank/old/MATT/6.json"
+    name = lemma_id("имѧ", "Nb")              # a headword of the chapters built
 
     def old_words(body):
         first, second = body["manuscripts"]["zogr"][0]["w"][:2]
@@ -151,11 +153,18 @@ def test_every_named_id_resolves(tree):
         tag["from"], tag["l"] = "zogr:0", NONE
         tags["MATT.6.0:1"] = tags.pop(word)
     edit(out, "treebank/links/MATT/6.json", links)
-    edit(out, "ponomar/headwords.json", lambda body: body["today"].update({NONE: "х"}))
+
+    def headwords(body):
+        today = body["today"]
+        today[NONE] = today[name]             # a word that is there, for a lemma that isn't
+        today[name] = "MATT.6.0:2"
+    edit(out, "treebank/headwords.json", headwords)
     first, second = [w["id"] for w in load(out, rel)["manuscripts"]["zogr"][0]["w"][:2]]
-    lk = "treebank/links/MATT/6.json"
+    lk, hw = "treebank/links/MATT/6.json", "treebank/headwords.json"
     assert check(out, ctx) == [
-        f"ponomar/headwords.json: lemma {NONE} isn't in the dictionary",
+        f"{hw}: lemma {NONE} isn't in the dictionary",
+        (f"{hw}: lemma {name} points at today's word MATT.6.0:2, "
+         "which isn't in MATT 6's today's words"),
         f"{lk}: a pair names old word zogr:0, which isn't in MATT 6's old words",
         f"{lk}: a pair names today's word MATT.6.0:0, which isn't in MATT 6's today's words",
         f"{lk}: a tag is on today's word MATT.6.0:1, which isn't in MATT 6's today's words",

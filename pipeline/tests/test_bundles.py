@@ -16,18 +16,20 @@ def writer(tmp_path, repo_root):
 
 
 def test_writer_validates_and_writes_compact_sorted_json(writer, tmp_path):
-    path = writer.write("ponomar/headwords.json", "headwords",
-                        {"today": {"L1123456789": "бг҃ъ", "L0123456789": "оте́цъ"}})
-    assert path == tmp_path / "ponomar/headwords.json"
+    path = writer.write("treebank/headwords.json", "headwords",
+                        {"today": {"L1123456789": "MATT.6.9:2", "L0123456789": "PS.50.0:3"}})
+    assert path == tmp_path / "treebank/headwords.json"
     assert path.read_text("utf-8") == \
-        '{"schema":1,"today":{"L0123456789":"оте́цъ","L1123456789":"бг҃ъ"}}'
+        '{"schema":1,"today":{"L0123456789":"PS.50.0:3","L1123456789":"MATT.6.9:2"}}'
     assert writer.written == [path]
 
 
-def test_writer_refuses_a_bundle_its_schema_rejects(writer, tmp_path):
+@pytest.mark.parametrize("today", [{"not-an-id": "MATT.6.9:2"},
+                                   {"L0123456789": "оте́цъ"}])     # a spelling, not a pointer
+def test_writer_refuses_a_bundle_its_schema_rejects(writer, tmp_path, today):
     with pytest.raises(jsonschema.ValidationError):
-        writer.write("ponomar/headwords.json", "headwords", {"today": {"not-an-id": "x"}})
-    assert not (tmp_path / "ponomar/headwords.json").exists()
+        writer.write("treebank/headwords.json", "headwords", {"today": today})
+    assert not (tmp_path / "treebank/headwords.json").exists()
 
 
 def token(form="Ѡ҃че", greek_id="greek-nt:269717", before="", after=" "):

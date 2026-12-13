@@ -39,3 +39,10 @@ def test_canonical_order_puts_books_in_bible_order_and_numbers_by_value():
     refs = ["PS 2.1", "MATT 10.1", "JOHN 1.1", "MATT 2.10", "MATT 2.9", "MARK 1.1"]
     assert sorted(refs, key=canonical_order) == ["MATT 2.9", "MATT 2.10", "MATT 10.1",
                                                  "MARK 1.1", "JOHN 1.1", "PS 2.1"]
+
+
+def test_todays_word_order_puts_books_in_bible_order_and_numbers_by_value():
+    from iskoni_data.refs import todays_word_order
+    ids = ["PS.1.1:2", "MARK.1.1:1", "MATT.10.1:1", "MATT.9.10:1", "MATT.9.9:10", "MATT.9.9:9"]
+    assert sorted(ids, key=todays_word_order) == ["MATT.9.9:9", "MATT.9.9:10", "MATT.9.10:1",
+                                                  "MATT.10.1:1", "MARK.1.1:1", "PS.1.1:2"]

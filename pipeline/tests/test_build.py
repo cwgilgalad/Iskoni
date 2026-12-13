@@ -1,4 +1,5 @@
 import json
+import re
 
 import pytest
 
@@ -72,8 +73,22 @@ def test_no_license_mixing(built):
     for p in (out / "data/treebank").rglob("*.json"):
         text = p.read_text("utf-8")
         assert not any(f in text for f in accented), p
+    # nothing derived from the treebank goes in the GPL folder: no old spelling, no lemma id
+    lemma = re.compile(r'"L[0-9a-f]{10}"')
     for p in (out / "data/ponomar").rglob("*.json"):
-        assert "Ѡ҃че" not in p.read_text("utf-8"), p
+        text = p.read_text("utf-8")
+        assert "Ѡ҃че" not in text and not lemma.search(text), p
+
+
+@pytest.mark.sources
+def test_todays_headwords_point_at_todays_words(built):
+    out, _ = built
+    assert not (out / "data/ponomar/headwords.json").exists()
+    heads = load(out, "treebank/headwords.json")["today"]
+    words = {w["id"]: w for p in (out / "data/ponomar/elis").rglob("*.json")
+             for u in json.loads(p.read_text("utf-8"))["units"] for w in u["w"]}
+    assert heads and set(heads.values()) <= set(words)
+    assert words[heads[lemma_id("имѧ", "Nb")]]["f"] == "\u0438\u0486\u0301\u043c\u0467"  # и҆́мѧ
 
 
 @pytest.mark.sources
@@ -200,7 +215,7 @@ def test_todays_search_and_headwords_use_no_unreviewed_written_out_form(built):
     assert "MATT 6.9" not in keys.get("стыдится", [])         # not by the rule's wrong guess
     proposed = {n.expanded for n in ctx.news.values() if n.expanded and n.es not in PUBLIC}
     printed = {n.word.form for n in ctx.news.values() if n.es == "plain"}
-    headwords = set(load(out, "ponomar/headwords.json")["today"].values())
+    headwords = {ctx.news[w].shown for w in load(out, "treebank/headwords.json")["today"].values()}
     assert proposed - printed and not headwords & (proposed - printed)
 
 

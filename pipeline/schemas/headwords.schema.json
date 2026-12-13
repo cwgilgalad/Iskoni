@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Today's headwords: data/ponomar/headwords.json",
-  "description": "GPL-3.0. Lemma id -> the Elizabeth Bible's most frequent spelling of the lemma in its dictionary form, a candidate for a reviewer.",
+  "title": "Today's headwords: data/treebank/headwords.json",
+  "description": "CC BY-NC-SA 4.0. Lemma id -> the word of the Elizabeth Bible, by id, that shows the lemma in its dictionary form as the text most often spells it: the first such word in Bible order. The app shows that word as data/ponomar/elis gives it (its e where es is corpus, checked or exception, otherwise its f). Today's words are named by id only, so the list copies none of the GPL text. A candidate for a reviewer.",
   "type": "object",
   "required": ["schema", "today"],
   "additionalProperties": false,
@@ -10,7 +10,8 @@
     "today": {
       "type": "object",
       "propertyNames": {"pattern": "^L[0-9a-f]{10}$"},
-      "additionalProperties": {"type": "string", "minLength": 1}
+      "additionalProperties": {"type": "string",
+                               "pattern": "^(MATT|MARK|LUKE|JOHN|PS)\\.[0-9]+\\.[0-9]+:[0-9]+$"}
     }
   }
 }

@@ -13,7 +13,7 @@ from iskoni_data.align.words import CarriedTag
 from iskoni_data.ids import lemma_id
 from iskoni_data.readers.public import LexEntry, greek_lookup_key
 from iskoni_data.readers.treebank import GreekToken, OldToken
-from iskoni_data.refs import canonical_order
+from iskoni_data.refs import canonical_order, todays_word_order
 
 __all__ = ["LexiconEntry", "build_lexicon", "coverage", "greek_glosses", "headword", "lemma_id",
            "load_greek_aliases", "occurrences", "todays_headwords"]
@@ -113,13 +113,18 @@ def _is_citation_form(pos: str, morph: str) -> bool:
 
 def todays_headwords(tags: Mapping[str, CarriedTag], news: Mapping[str, str],
                      entries: Mapping[str, LexiconEntry]) -> dict[str, str]:
-    """Lemma id -> today's printed (written-out) form of the lemma: the most frequent form
-    among today's words that carry the lemma in its citation form."""
+    """Lemma id -> the first word of today's text, in canonical order, that shows the lemma's
+    most frequent form among today's words that carry the lemma in its citation form.
+
+    `news` is today's word id -> the form it shows. The list points at a word rather than copy
+    its spelling: it is derived from the treebank, so it may not hold the GPL text."""
     votes: defaultdict[str, Counter[str]] = defaultdict(Counter)
-    for word_id, tag in tags.items():
+    first: dict[tuple[str, str], str] = {}
+    for word_id, tag in sorted(tags.items(), key=lambda kv: todays_word_order(kv[0])):
         if tag.lemma_id in entries and word_id in news and _is_citation_form(tag.pos, tag.morph):
             votes[tag.lemma_id][news[word_id]] += 1
-    return {lid: min(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0]
+            first.setdefault((tag.lemma_id, news[word_id]), word_id)
+    return {lid: first[lid, min(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0]]
             for lid, counts in votes.items()}
 
 

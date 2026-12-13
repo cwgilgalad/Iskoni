@@ -84,25 +84,34 @@ def test_occurrences_are_in_canonical_order():
     assert occ[lemma_id("и", "Nb")] == [("LUKE 1.1", "zogr:5")]
 
 
-def test_todays_headword_is_the_most_frequent_citation_form():
+def test_todays_headword_points_at_the_first_word_with_the_most_frequent_citation_form():
+    """A pointer to a word of today's text, not its spelling: the headword list is derived
+    from the treebank, so it may not copy the GPL text."""
     father, be, good, and_ = (lemma_id(*k) for k in (("отьць", "Nb"), ("бꙑти", "V-"),
                                                       ("благъ", "A-"), ("и", "C-")))
     well = lemma_id("добрѣ", "Df")
     entries = {lid: None for lid in (father, be, good, and_, well)}
-    rows = [("w1", father, "Nb", "-s---mn--i", "ѻ҆те́цъ"), ("w2", father, "Nb", "-s---mn--i", "ѻ҆те́цъ"),
-            ("w3", father, "Nb", "-s---mv--i", "ѻ҆́тче"), ("w4", father, "Nb", "-s---mv--i", "ѻ҆́тче"),
-            ("w5", father, "Nb", "-s---mv--i", "ѻ҆́тче"), ("w6", father, "Nb", "-s---mn--i", "Ѻ҆те́цъ"),
-            ("w7", be, "V-", "3spia----i", "є҆́сть"), ("w17", be, "V-", "3spia----i", "є҆́сть"),
-            ("w8", be, "V-", "--pna----i", "бы́ти"),
-            ("w9", good, "A-", "-s---fn--i", "блага̀"), ("w10", good, "A-", "-s---fn--i", "блага̀"),
-            ("w11", good, "A-", "-s---mn--i", "бла́гъ"), ("w12", and_, "C-", "---------n", "и҆"),
-            ("w13", lemma_id("иное", "Nb"), "Nb", "-s---nn--i", "и҆́но"),
-            ("w14", well, "Df", "-------c-i", "лꙋ́чше"), ("w15", well, "Df", "-------c-i", "лꙋ́чше"),
-            ("w16", well, "Df", "-------p-i", "добрѣ̀")]
+    # the later word comes first in each pair, and later words sort first as strings
+    rows = [("MARK.1.1:1", father, "Nb", "-s---mn--i", "ѻ҆те́цъ"),
+            ("MATT.28.20:5", father, "Nb", "-s---mn--i", "ѻ҆те́цъ"),
+            ("MATT.6.9:2", father, "Nb", "-s---mv--i", "ѻ҆́тче"),
+            ("MATT.6.9:3", father, "Nb", "-s---mv--i", "ѻ҆́тче"),
+            ("MATT.6.9:4", father, "Nb", "-s---mv--i", "ѻ҆́тче"),
+            ("MATT.1.1:1", father, "Nb", "-s---mn--i", "Ѻ҆те́цъ"),       # first, but outvoted
+            ("MATT.2.1:1", be, "V-", "3spia----i", "є҆́сть"), ("MATT.2.1:2", be, "V-", "3spia----i", "є҆́сть"),
+            ("MATT.2.2:1", be, "V-", "--pna----i", "бы́ти"),
+            ("LUKE.1.1:1", good, "A-", "-s---fn--i", "блага̀"), ("LUKE.1.1:2", good, "A-", "-s---fn--i", "блага̀"),
+            ("LUKE.10.3:2", good, "A-", "-s---mn--i", "бла́гъ"),
+            ("LUKE.9.50:1", good, "A-", "-s---mn--i", "бла́гъ"),
+            ("PS.1.1:10", and_, "C-", "---------n", "и҆"), ("PS.1.1:9", and_, "C-", "---------n", "и҆"),
+            ("MATT.3.1:1", lemma_id("иное", "Nb"), "Nb", "-s---nn--i", "и҆́но"),
+            ("JOHN.1.1:1", well, "Df", "-------c-i", "лꙋ́чше"), ("JOHN.1.1:2", well, "Df", "-------c-i", "лꙋ́чше"),
+            ("JOHN.1.10:1", well, "Df", "-------p-i", "добрѣ̀"), ("JOHN.1.9:3", well, "Df", "-------p-i", "добрѣ̀")]
     tags = {w: CarriedTag(lid, pos, morph, "zogr:1", 1.0, "same") for w, lid, pos, morph, _ in rows}
     news = {w: form for w, *_, form in rows}
-    assert todays_headwords(tags, news, entries) == {father: "ѻ҆те́цъ", be: "бы́ти", good: "бла́гъ",
-                                                     and_: "и҆", well: "добрѣ̀"}
+    assert todays_headwords(tags, news, entries) == {
+        father: "MATT.28.20:5", be: "MATT.2.2:1", good: "LUKE.9.50:1", and_: "PS.1.1:9",
+        well: "JOHN.1.9:3"}
 
 
 def test_greek_glosses_match_exactly_then_without_accents():

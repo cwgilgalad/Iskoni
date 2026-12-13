@@ -60,6 +60,13 @@ def todays_word_id(book: str, chapter: int, verse: int, position: int) -> str:
     return f"{book}.{chapter}.{verse}:{position}"
 
 
+def todays_word_order(word_id: str) -> tuple[int, int, int, int]:
+    """A sort key for today's word ids: the Gospels in order, then the Psalms; numbers by value."""
+    book, chapter, rest = word_id.split(".")
+    verse, position = rest.split(":")
+    return _BOOK_INDEX[book], int(chapter), int(verse), int(position)
+
+
 def lxx_to_hebrew(psalm: int) -> str | None:
     """The Hebrew (and English) number of a Greek and Slavonic psalm number."""
     if 1 <= psalm <= 8 or 148 <= psalm <= 150:
