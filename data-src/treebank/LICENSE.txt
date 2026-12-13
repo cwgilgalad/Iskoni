@@ -17,6 +17,14 @@ lemmas that treebank gives them. The meanings and Strong's numbers are from Dods
 Greek-English lexicon (https://github.com/biblicalhumanities/Dodson-Greek-Lexicon),
 which is in the public domain (CC0 1.0).
 
+links/ and headwords.json also draw on today's Church Slavonic text: the Elizabeth Bible
+published by the Ponomar project (https://github.com/typiconman/ponomar, commit
+b1025b31f88cf2f7d660735224d34316bcadbceb, GPL-3.0). links/ pairs the old words of the
+treebanks above with the words of that text, and types the difference within each pair;
+headwords.json picks the word of that text that shows each dictionary word in its
+dictionary form. Both name the Elizabeth Bible's words by id only and hold none of its
+text, which build/data/ponomar/ keeps under the GPL.
+
 The treebanks ask that work using them cite:
 
   Dag T. T. Haug and Marius L. Jøhndal. 2008. 'Creating a Parallel Treebank of the

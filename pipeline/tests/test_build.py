@@ -122,6 +122,15 @@ def test_license_files_travel_with_the_data(built, repo_root):
     assert "public domain" in (data / "public/README.txt").read_text("utf-8")
 
 
+def test_the_links_credit_both_texts_they_compare(repo_root):
+    from iskoni_data.sources import load_pins
+    git, _ = load_pins(repo_root / "sources.toml")
+    notice = (repo_root / "data-src/treebank/LICENSE.txt").read_text("utf-8")
+    assert "links/" in notice and "headwords.json" in notice
+    for name in ("treebank", "ponomar"):                # each text, at the commit it is pinned to
+        assert git[name].url.removesuffix(".git") in notice and git[name].commit in notice
+
+
 def test_read_manuscript_per_verse():
     from iskoni_data.align.versemap import VerseGroup as G
     from iskoni_data.build import _primary
