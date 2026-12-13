@@ -55,8 +55,12 @@ def mark_key(form: str) -> str:
 
 
 def fold(form: str) -> str:
+    return fold_keeping_jers(form).replace("ъ", "").replace("ь", "")
+
+
+def fold_keeping_jers(form: str) -> str:
+    """`fold` with ъ and ь kept, for the changes that speak a jer as a vowel."""
     s = mark_key(form)
     s = "".join(("в" if i and s[i - 1] in "ае" else "и") if c == "ѵ" else c
                 for i, c in enumerate(s))
-    s = s.translate(_SOUND_TABLE).replace("шт", "щ")
-    return s.replace("ъ", "").replace("ь", "")
+    return s.translate(_SOUND_TABLE).replace("шт", "щ")
