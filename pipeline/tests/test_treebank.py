@@ -28,6 +28,17 @@ def test_correction_applied_and_stale_correction_raises(tmp_path):
         list(read_treebank(FIX, load_corrections(good)))
 
 
+def test_corrections_name_the_ones_no_word_used(tmp_path):
+    path = tmp_path / "c.json"
+    path.write_text('[{"token": "zogr:3523814", "field": "lemma", "from": "нашь", "to": "нашь#1",'
+                    ' "note": "test", "reported": ""},'
+                    ' {"token": "zogr:0", "field": "form", "from": "а", "to": "б",'
+                    ' "note": "no such word", "reported": ""}]', "utf-8")
+    corrections = load_corrections(path)
+    list(read_treebank(FIX, corrections))
+    assert corrections.unused() == ["zogr:0 form (no such word)"]
+
+
 @pytest.mark.sources
 def test_real_counts(pinned):
     root = pinned("treebank")

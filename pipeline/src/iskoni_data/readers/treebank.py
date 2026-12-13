@@ -47,15 +47,25 @@ class TextInfo:
 class Corrections:
     """Fixes to treebank data, by token ID; see data-src/treebank/corrections.json."""
     by_token: dict[str, list[dict[str, str]]] = field(default_factory=dict)
+    used: set[str] = field(default_factory=set)      # token IDs a reader has met
 
     def apply(self, token_id: str, values: dict[str, str]) -> None:
-        for fix in self.by_token.get(token_id, ()):
+        fixes = self.by_token.get(token_id, ())
+        if fixes:
+            self.used.add(token_id)
+        for fix in fixes:
             name = fix["field"]
             if values[name] != fix["from"]:
                 raise ValueError(
                     f"stale correction for {token_id} {name}: expected {fix['from']!r}, "
                     f"the source now has {values[name]!r} ({fix.get('note', '')})")
             values[name] = fix["to"]
+
+    def unused(self) -> list[str]:
+        """The corrections for words no reader has met: "token field (note)", in file order."""
+        return [f"{token} {fix['field']} ({fix.get('note', '')})"
+                for token, fixes in self.by_token.items() if token not in self.used
+                for fix in fixes]
 
 
 def load_corrections(path: Path) -> Corrections:

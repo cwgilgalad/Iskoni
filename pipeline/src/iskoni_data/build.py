@@ -279,6 +279,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     treebank = roots["treebank"]
     all_tokens = {ms: list(read_treebank(treebank / f, corrections))
                   for ms, f in TREEBANK_FILES.items()}
+    if unused := corrections.unused():           # every file is read whole, whatever `only` is
+        raise ValueError("corrections for words the treebank doesn't have:\n" + "\n".join(unused))
     infos = {ms: read_source_info(treebank / f).fields
              for ms, f in {**TREEBANK_FILES, "greek-nt": GREEK_FILE}.items()}
     ctx.texts = _texts(repo, infos)

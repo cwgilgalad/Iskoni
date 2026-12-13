@@ -97,6 +97,17 @@ def test_read_manuscript_per_verse():
     assert _primary("PS 11", ["PS 11.1", "PS 11.2"], psalter) == {"PS 11.1": "psal-sin"}
 
 
+@pytest.mark.sources
+def test_the_build_stops_on_a_correction_no_word_used(pinned, repo_root, tmp_path, monkeypatch):
+    from iskoni_data import build
+    from iskoni_data.readers.treebank import Corrections
+    pinned("treebank")
+    fix = {"token": "zogr:0", "field": "lemma", "from": "а", "to": "б", "note": "no such word"}
+    monkeypatch.setattr(build, "load_corrections", lambda path: Corrections({"zogr:0": [fix]}))
+    with pytest.raises(ValueError, match="zogr:0 lemma"):
+        build.run_build(repo_root, repo_root / ".cache/sources", tmp_path / "out", only={"PS 1"})
+
+
 def test_linking_units_join_groups_that_share_a_verse():
     from wordkit import new, old
 
