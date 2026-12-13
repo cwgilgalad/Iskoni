@@ -68,9 +68,10 @@ def test_other_manuscripts_fill_in_after_the_texts_own_spellings():
     toks = [tok(1, "г҃ла", "глаголати", "V-", "3saia----i"),
             tok(2, "ѡ҃че", "отьць", "Nb", "-s---mv--i"), tok(3, "отьче", "отьць", "Nb", "-s---mv--i")]
     more = [("глагола", "глаголати", "3saia----i")] + [("отче", "отьць", "-s---mv--i")] * 3
-    rows = {r.form: r for r in build_old_rows(toks, more)}
-    assert (rows["г҃ла"].expansion, rows["г҃ла"].status) == ("глагола", "corpus")
-    assert rows["ѡ҃че"].expansion == "отьче"          # the text's own spelling comes first
+    rows = {r.form: r for r in build_old_rows(toks, {"supr": more})}
+    assert (rows["г҃ла"].expansion, rows["г҃ла"].status, rows["г҃ла"].source) == (
+        "глагола", "corpus", "supr")                   # the row names the text it took it from
+    assert (rows["ѡ҃че"].expansion, rows["ѡ҃че"].source) == ("отьче", "")   # its own comes first
 
 
 def test_todays_rows_are_proposals_with_the_fewest_letters_added():
@@ -152,8 +153,8 @@ def test_old_rows_take_the_same_grammar_from_other_manuscripts_before_other_gram
     # of the word is the locative plural, Suprasliensis has the accusative singular
     toks = [tok(1, "дх҃ъ", "доухъ", "Nb", "-s---ma--i"), tok(2, "доусѣхъ", "доухъ", "Nb", "-p---ml--i")]
     more = [("доухъ", "доухъ", "-s---ma--i")]
-    assert build_old_rows(toks, more) == [
-        AbbrevRow("дх҃ъ", "доухъ", 1, "corpus", "доухъ", "-s---ma--i")]
+    assert build_old_rows(toks, {"supr": more}) == [
+        AbbrevRow("дх҃ъ", "доухъ", 1, "corpus", "доухъ", "-s---ma--i", "supr")]
 
 
 def test_old_rows_never_take_a_spelling_of_another_grammar():
@@ -179,8 +180,21 @@ def test_old_rows_never_take_a_spelling_shortened_without_a_titlo():
     # MATT 12.23 "the son of David": the edition writes дадовъ, shortened, with no titlo
     toks = [tok(1, "да҃въ", "давꙑдовъ", "A-", "-s---mnpsi"), tok(2, "дадовъ", "давꙑдовъ", "A-", "-s---mnpsi")]
     more = [("дауидовъ", "давꙑдовъ", "-s---mnpsi")]
-    assert [(r.expansion, r.status) for r in build_old_rows(toks, more, frozenset({"дадовъ"}))] == [
-        ("дауидовъ", "corpus")]
+    rows = build_old_rows(toks, {"supr": more}, frozenset({"дадовъ"}))
+    assert [(r.expansion, r.status) for r in rows] == [("дауидовъ", "corpus")]
+
+
+def test_the_old_table_keeps_the_text_a_spelling_was_taken_from(tmp_path):
+    t = AbbrevTable.from_rows([
+        AbbrevRow("дх҃ъ", "доухъ", 1, "corpus", "доухъ", "-s---ma--i", "supr"),
+        AbbrevRow("ѡ҃че", "отьче", 2, "corpus", "отьць", "-s---mv--i")])
+    t.save(tmp_path / "a.tsv")
+    assert (tmp_path / "a.tsv").read_text("utf-8").splitlines()[:2] == [
+        "form\tlemma\tmorph\texpansion\tsource\tcount\tstatus",
+        "дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\tsupr\t1\tcorpus"]
+    loaded = AbbrevTable.load(tmp_path / "a.tsv")
+    assert loaded.lookup("дх҃ъ", "доухъ", "-s---ma--i").source == "supr"
+    assert loaded.lookup("ѡ҃че", "отьць", "-s---mv--i").source == ""
 
 
 def test_load_shortened_reads_one_spelling_a_line(tmp_path):
@@ -201,8 +215,8 @@ def test_old_table_rows_name_their_word_and_grammar(tmp_path):
                                AbbrevRow("х҃ъ", "христосъ", 5, "draft")])
     t.save(tmp_path / "a.tsv")
     lines = (tmp_path / "a.tsv").read_text("utf-8").splitlines()
-    assert lines[0] == "form\tlemma\tmorph\texpansion\tcount\tstatus"
-    assert "сн҃ове\tсънъ\t-p---mn--i\tсънове\t1\tcorpus" in lines
+    assert lines[0] == "form\tlemma\tmorph\texpansion\tsource\tcount\tstatus"
+    assert "сн҃ове\tсънъ\t-p---mn--i\tсънове\t\t1\tcorpus" in lines
     t = AbbrevTable.load(tmp_path / "a.tsv")
     assert t.lookup("Сн҃ове", "сънъ", "-p---mn--i").expansion == "сънове"
     assert t.lookup("сн҃ове", "сꙑнъ#1", "-p---mn--i").expansion == "сꙑнове"
@@ -224,16 +238,16 @@ def test_a_hand_written_row_for_a_spelling_covers_its_generated_rows():
 
 def test_load_rejects_half_a_word_and_generated_rows_without_one(tmp_path):
     p = tmp_path / "a.tsv"
-    head = "form\tlemma\tmorph\texpansion\tcount\tstatus\n"
-    p.write_text(head + "дх҃ъ\tдоухъ\t\tдоухъ\t1\tcorpus\n", "utf-8")
+    head = "form\tlemma\tmorph\texpansion\tsource\tcount\tstatus\n"
+    p.write_text(head + "дх҃ъ\tдоухъ\t\tдоухъ\t\t1\tcorpus\n", "utf-8")
     with pytest.raises(ValueError, match="not both"):
         AbbrevTable.load(p)
-    p.write_text(head + "дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\t1\tcorpus\n"
-                 "дх҃ъ\t\t\tдоусѣхъ\t14\tcorpus\n", "utf-8")
+    p.write_text(head + "дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\t\t1\tcorpus\n"
+                 "дх҃ъ\t\t\tдоусѣхъ\t\t14\tcorpus\n", "utf-8")
     with pytest.raises(ValueError, match="word and grammar"):
         AbbrevTable.load(p)
-    p.write_text(head + "дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\t1\tcorpus\n"
-                 "Дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\t2\trule\n", "utf-8")
+    p.write_text(head + "дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\t\t1\tcorpus\n"
+                 "Дх҃ъ\tдоухъ\t-s---ma--i\tдоухъ\t\t2\trule\n", "utf-8")
     with pytest.raises(ValueError, match="two rows"):
         AbbrevTable.load(p)
 
@@ -263,7 +277,7 @@ def test_the_old_tables_generated_rows_are_what_the_sources_give(repo_root, pinn
     treebank = pinned("treebank")
     corrections = load_corrections(repo_root / "data-src/treebank/corrections.json")
     tokens = [t for name in OLD_TEXTS for t in read_treebank(treebank / name, corrections)]
-    more = [s for name in SPELLING_TEXTS for s in read_spellings(treebank / name)]
+    more = {text: list(read_spellings(treebank / path)) for text, path in SPELLING_TEXTS.items()}
     shortened = load_shortened(repo_root / "data-src/treebank/shortened.txt")
     table = AbbrevTable.load(repo_root / "data-src/treebank/abbreviations.tsv")
     committed = {astuple(r) for r in table.rows()}

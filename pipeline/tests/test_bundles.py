@@ -40,7 +40,12 @@ def test_old_word_leaves_out_empty_fields():
     assert w == {"id": "zogr:3523813", "ms": "Ѡ҃че", "rd": "Отьче", "rs": "corpus", "k": "отче",
                  "l": w["l"], "p": "Nb", "m": "-s---mv--i", "g": "greek-nt:269717", "a": " "}
     plain = old_word(OldWord(token("нашь", None, "", ""), "нашь", "plain", "наш", "нашь"))
-    assert not {"rs", "g", "b", "a"} & set(plain)
+    assert not {"rs", "rsrc", "g", "b", "a"} & set(plain)
+
+
+def test_old_word_names_the_text_its_reading_spelling_was_taken_from():
+    w = old_word(OldWord(token("дх҃ъ"), "доухъ", "corpus", "доух", "доухъ", "supr"))
+    assert (w["rs"], w["rsrc"]) == ("corpus", "supr")
 
 
 def test_todays_word_keeps_the_written_out_form_only_for_abbreviations():

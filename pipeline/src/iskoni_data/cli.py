@@ -86,7 +86,7 @@ def cmd_abbrev(args: argparse.Namespace) -> int:
     treebank, ponomar = _fetched(repo, cache, "treebank"), _fetched(repo, cache, "ponomar")
     corrections = load_corrections(repo / "data-src/treebank/corrections.json")
     tokens = [t for name in OLD_TEXTS for t in read_treebank(treebank / name, corrections)]
-    more = [s for name in SPELLING_TEXTS for s in read_spellings(treebank / name)]
+    more = {text: list(read_spellings(treebank / path)) for text, path in SPELLING_TEXTS.items()}
     shortened = load_shortened(repo / "data-src/treebank/shortened.txt")
     verses = [v for path in sorted((ponomar / ELIS_DIR).glob("*.text"))
               for v in read_elis(path.read_text("utf-8"), path.stem)]

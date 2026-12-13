@@ -24,6 +24,13 @@ script = "Glagolitic"
 role = "The Psalter"
 license = "CC BY-NC-SA 4.0"
 
+[texts.supr]
+title = "Codex Suprasliensis"
+date = "11th century"
+script = "Cyrillic"
+role = "Full spellings that write out the manuscripts' abbreviations"
+license = "CC BY-NC-SA 4.0"
+
 [texts.greek-nt]
 title = "Greek New Testament (Tischendorf, 1869)"
 date = "1869"

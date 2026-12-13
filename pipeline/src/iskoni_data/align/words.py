@@ -36,6 +36,7 @@ class OldWord:
     rs: str             # its status: "plain", "none" (abbreviated, not written out), or the expansion's
     key: str            # fold(rd)
     mark: str           # mark_key(rd)
+    source: str = ""    # the text rd's spelling was taken from, if not the manuscripts': supr
 
 
 @dataclass(frozen=True)

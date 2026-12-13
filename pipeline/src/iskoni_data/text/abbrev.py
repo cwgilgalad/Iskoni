@@ -5,7 +5,7 @@ superscript letter: ѡ҃че for отьче, г҃ь for господь. A table 
 to a written-out form, and a status says where that form came from:
 
 - corpus: the most frequent full spelling of the same word, in the same grammatical form, in
-  the manuscripts;
+  the manuscripts, or else in Codex Suprasliensis, which the row then names as its source;
 - rule: built from the dictionary form by `stem_rule`;
 - draft: written by hand by the builder;
 - checked, exception: confirmed or written by a reviewer.
@@ -29,7 +29,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from collections import Counter, defaultdict
-from collections.abc import Collection, Iterable, Iterator
+from collections.abc import Collection, Iterable, Iterator, Mapping
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -42,7 +42,7 @@ STATUSES = ("corpus", "rule", "draft", "checked", "exception")
 GENERATED = {"corpus", "rule"}                  # written by `iskoni-data abbrev --write`
 PUBLIC = frozenset({"corpus", "checked", "exception"})   # the statuses the public app shows
 HEADER = ("form", "expansion", "count", "status")
-WORD_HEADER = ("form", "lemma", "morph", "expansion", "count", "status")   # the manuscripts' table
+WORD_HEADER = ("form", "lemma", "morph", "expansion", "source", "count", "status")  # manuscripts'
 
 TITLO = "\u0483"
 POKRYTIE = "\u0487"
@@ -203,6 +203,7 @@ class AbbrevRow:
     status: str   # corpus | rule | draft | checked | exception
     lemma: str = ""   # the dictionary word and grammar the row is for; both empty: every word
     morph: str = ""
+    source: str = ""  # the text the expansion was taken from, if not the manuscripts': supr
 
 
 Key = tuple[str, str, str]
@@ -247,7 +248,7 @@ class AbbrevTable:
                                  f"tabs; got {line!r}")
             f = dict(zip(header, values, strict=True))
             rows.append(AbbrevRow(f["form"], f["expansion"], int(f["count"]), f["status"],
-                                  f.get("lemma", ""), f.get("morph", "")))
+                                  f.get("lemma", ""), f.get("morph", ""), f.get("source", "")))
         try:
             return cls.from_rows(rows)
         except ValueError as e:
@@ -259,7 +260,8 @@ class AbbrevTable:
         lines = ["\t".join(header)]
         for row in sorted(self._rows.values(), key=lambda r: (r.form, r.lemma, r.morph)):
             f = {"form": row.form, "lemma": row.lemma, "morph": row.morph,
-                 "expansion": row.expansion, "count": str(row.count), "status": row.status}
+                 "expansion": row.expansion, "count": str(row.count), "status": row.status,
+                 "source": row.source}
             lines.append("\t".join(f[name] for name in header))
         path.write_text("\n".join(lines) + "\n", "utf-8")
 
@@ -353,19 +355,22 @@ def load_shortened(path: Path) -> frozenset[str]:
     return frozenset(found)
 
 
-def build_old_rows(tokens: Iterable[OldToken], more: Iterable[tuple[str, str, str]] = (),
+def build_old_rows(tokens: Iterable[OldToken],
+                   more: Mapping[str, Iterable[tuple[str, str, str]]] | None = None,
                    shortened: Collection[str] = frozenset()) -> list[AbbrevRow]:
     """Rows for the manuscripts' abbreviated spellings: one for each spelling of each
     dictionary word in each grammatical form.
 
     A row takes the most frequent full spelling of the same word with the same grammar (status
-    corpus): the texts' own spellings first, then `more`, the (form, lemma, morph) of words in
-    other manuscripts of the same language. A spelling of another grammar is never taken, nor
+    corpus): the texts' own spellings first, then those of each text in `more`, in turn, which
+    maps a text id to the (form, lemma, morph) of its words; a row taken from one of those
+    names it as its source. A spelling of another grammar is never taken, nor
     one in `shortened`, which the editions write shortened without a titlo: if no manuscript
     writes the word out in that grammar, the row takes the form `stem_rule` builds (status
     rule), for a reviewer to check. Numerals are not abbreviations.
     """
-    own, other = _FullSpellingsByWord(), _FullSpellingsByWord()
+    own = _FullSpellingsByWord()
+    others = {text: _FullSpellingsByWord() for text in more or {}}
     abbreviated: Counter[Key] = Counter()
     poses: dict[Key, Counter[str]] = defaultdict(Counter)
     for t in tokens:
@@ -377,18 +382,22 @@ def build_old_rows(tokens: Iterable[OldToken], more: Iterable[tuple[str, str, st
             poses[key, t.lemma, t.morph][t.pos] += 1
         elif key not in shortened:
             own.add(key, t.lemma, t.morph)
-    for form, lemma, morph in more:
-        key = table_key(form)
-        if not is_abbreviated(key) and key not in shortened:
-            other.add(key, lemma, morph)
+    for text, spellings in (more or {}).items():
+        for form, lemma, morph in spellings:
+            key = table_key(form)
+            if not is_abbreviated(key) and key not in shortened:
+                others[text].add(key, lemma, morph)
 
     rows = []
     for (form, lemma, morph), n in sorted(abbreviated.items()):
-        found = own.candidates(form, lemma, morph) or other.candidates(form, lemma, morph)
-        if found:
-            rows.append(AbbrevRow(form, found[0][0], n, "corpus", lemma, morph))
-        elif (built := stem_rule(form, lemma, _best(poses[form, lemma, morph]), morph)) is not None:
-            rows.append(AbbrevRow(form, built, n, "rule", lemma, morph))
+        for source, full in (("", own), *others.items()):
+            if found := full.candidates(form, lemma, morph):
+                rows.append(AbbrevRow(form, found[0][0], n, "corpus", lemma, morph, source))
+                break
+        else:
+            pos = _best(poses[form, lemma, morph])
+            if (built := stem_rule(form, lemma, pos, morph)) is not None:
+                rows.append(AbbrevRow(form, built, n, "rule", lemma, morph))
     return rows
 
 

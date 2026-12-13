@@ -74,8 +74,8 @@ from iskoni_data.readers.treebank import (
 )
 from iskoni_data.refs import BOOKS, canonical_order, lxx_to_hebrew
 from iskoni_data.search import SearchIndex, ponomar_index, treebank_index
-from iskoni_data.sources import ELIS_DIR, load_pins, source_root, verify_ebible
-from iskoni_data.text.abbrev import AbbrevTable, is_abbreviated
+from iskoni_data.sources import ELIS_DIR, SPELLING_TEXTS, load_pins, source_root, verify_ebible
+from iskoni_data.text.abbrev import STATUSES, AbbrevTable, is_abbreviated
 from iskoni_data.text.fold import fold, mark_key
 from iskoni_data.text.reading import expand_todays, reading_form
 
@@ -282,7 +282,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     if unused := corrections.unused():           # every file is read whole, whatever `only` is
         raise ValueError("corrections for words the treebank doesn't have:\n" + "\n".join(unused))
     infos = {ms: read_source_info(treebank / f).fields
-             for ms, f in {**TREEBANK_FILES, "greek-nt": GREEK_FILE}.items()}
+             for ms, f in {**TREEBANK_FILES, "greek-nt": GREEK_FILE, **SPELLING_TEXTS}.items()}
     ctx.texts = _texts(repo, infos)
     elis_dir = roots["ponomar"] / ELIS_DIR
     all_elis = {book: read_elis((elis_dir / f"{stem}.text").read_text("utf-8"), book)
@@ -317,7 +317,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     for tokens in ctx.tokens.values():
         for t in tokens:
             rd, rs = reading_form(t.form, old_table, t.pos, t.lemma, t.morph)
-            ctx.olds[t.id] = OldWord(t, rd, rs, fold(rd), mark_key(rd))
+            row = old_table.lookup(t.form, t.lemma, t.morph) if rs in STATUSES else None
+            ctx.olds[t.id] = OldWord(t, rd, rs, fold(rd), mark_key(rd), row.source if row else "")
     for book, verses in all_elis.items():
         for v in verses:
             chapter = f"{book} {v.chapter}"

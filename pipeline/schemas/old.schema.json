@@ -63,6 +63,8 @@
         "rd": {"type": "string", "minLength": 1, "description": "reading form: abbreviations written out, marks dropped"},
         "rs": {"enum": ["corpus", "rule", "draft", "checked", "exception", "numeral", "none"],
                "description": "how the reading form was made; left out for a plain word"},
+        "rsrc": {"enum": ["supr"],
+                 "description": "the text whose spelling the reading form takes, a key of the catalog's texts; left out when it is the manuscripts' own"},
         "k": {"type": "string", "description": "search key: fold of the reading form"},
         "l": {"type": "string", "pattern": "^L[0-9a-f]{10}$", "description": "lemma id"},
         "p": {"type": "string", "description": "part of speech"},

@@ -82,7 +82,8 @@ def old_word(w: OldWord) -> dict:
     t = w.token
     return _with({"id": t.id, "ms": t.form, "rd": w.rd, "k": w.key,
                   "l": lemma_id(t.lemma, t.pos), "p": t.pos, "m": t.morph},
-                 rs=None if w.rs == "plain" else w.rs, g=t.greek_id, b=t.before, a=t.after)
+                 rs=None if w.rs == "plain" else w.rs, rsrc=w.source, g=t.greek_id,
+                 b=t.before, a=t.after)
 
 
 def todays_word(n: NewWord) -> dict:

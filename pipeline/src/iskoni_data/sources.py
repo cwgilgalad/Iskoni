@@ -40,7 +40,7 @@ class SourceMismatch(Exception):
 
 # Paths inside the pinned sources.
 OLD_TEXTS = ("proiel/marianus.xml", "torot/zogr.xml", "torot/psal-sin.xml")
-SPELLING_TEXTS = ("torot/supr.xml",)          # read only for full spellings
+SPELLING_TEXTS = {"supr": "torot/supr.xml"}    # text id -> path; read only for full spellings
 ELIS_DIR = "Ponomar/languages/cu/bible/elis"
 
 
