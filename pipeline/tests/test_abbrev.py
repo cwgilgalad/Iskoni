@@ -106,6 +106,24 @@ def test_stem_rule_keeps_the_manuscript_letters_of_the_ending():
     assert stem_rule("с҃нꙑ", "сꙑнъ#1", "Nb", "-p---ma--i") == "сꙑнꙑ"         # not сꙑны
 
 
+def test_stem_rule_does_not_jump_over_consonants_the_abbreviation_writes_later():
+    assert stem_rule("бл҃агте", "благословити", "V-", "2ppma----i") == "благословите"
+    assert stem_rule("д҃авдва", "давꙑдовъ", "A-", "-s---ogpsi") == "давꙑдова"
+    assert stem_rule("ц҃срствии", "цѣсарьствиѥ", "Nb", "-s---nl--i") == "цѣсарьствии"
+    # a vowel may begin the ending, as the manuscripts write these out
+    assert stem_rule("г҃лааше", "глаголати", "V-", "3siia----i") == "глаголааше"
+    assert stem_rule("и҃соу", "исоусъ", "Ne", "-s---md--i") == "исоусоу"
+
+
+def test_stem_rule_builds_nothing_when_the_ending_cannot_be_placed():
+    # ꙉ where the dictionary writes г: л, и, е are left over though евангел still has them
+    assert stem_rule("е҃внꙉлие", "евангелиѥ", "Nb", "-s---na--i") is None
+
+
+def test_stem_rule_leaves_out_the_letters_a_dictionary_form_marks_optional():
+    assert stem_rule("х҃ва", "христ(ос)овъ", "A-", "-p---napsi") == "христова"
+
+
 def test_candidates_skip_spellings_with_editorial_brackets():
     got = candidates("ѩз҃коу", Counter({"ѩ(з)ъікоу": 3, "ѩзꙑкоу": 1, "[ѩзꙑкоу]": 2}))
     assert got == [("ѩзꙑкоу", 1)]

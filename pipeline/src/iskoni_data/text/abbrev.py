@@ -26,6 +26,7 @@ proposals, with status rule, until a reviewer checks them.
 """
 from __future__ import annotations
 
+import re
 import unicodedata
 from collections import Counter, defaultdict
 from collections.abc import Collection, Iterable, Iterator
@@ -47,7 +48,8 @@ TITLO = "\u0483"
 POKRYTIE = "\u0487"
 EDITION_TITLOS = "\ua66f\u0346"   # the Suprasliensis edition's titlo: vzmet, bridge above
 _ABBREVIATION_MARKS = frozenset({TITLO, POKRYTIE, *EDITION_TITLOS, *SUPERSCRIPTS})
-_ENDING_LETTERS = "ъьаꙗоеиꙑѫѧ"
+_ENDING_LETTERS = "ъьаꙗоеѥиꙑѫѧ"     # the letters a dictionary form ends in
+_VOWELS = frozenset("".join(mark_key(c) for c in _ENDING_LETTERS + "ѣоуюѭѩ"))
 _SUPERSCRIPT_LETTERS = str.maketrans(SUPERSCRIPTS)
 _EDITORIAL = "()[]{}"      # an editor's restoration, not the scribe's spelling
 
@@ -133,14 +135,33 @@ def _is_citation_form(pos: str, morph: str) -> bool:
     return morph[6:7] == "n" and morph[1:2] == "s"       # nominative singular
 
 
+def _match(k: str, m: str, leftmost: bool) -> tuple[int, int]:
+    """How many of the letters of `k` match `m` in order, from k[0] at m[0], each next letter
+    at its first (or last) place after the one before, and the index in `m` of the last match."""
+    at = 0
+    for i in range(1, len(k)):
+        found = m.find(k[i], at + 1) if leftmost else m.rfind(k[i], at + 1)
+        if found < 0:
+            return i, at
+        at = found
+    return len(k), at
+
+
 def stem_rule(abbr: str, lemma: str, pos: str, morph: str) -> str | None:
     """Write out a word the manuscripts never spell in full, from its dictionary form.
 
     The abbreviation's first letter must be the stem's; its other letters are matched in the
     stem as far right as possible, and what is left over is the ending, kept in the letters
-    the abbreviation writes it in (оу, ꙑ).
+    the abbreviation writes it in (оу, ꙑ). Where matching so far right jumps over consonants
+    that the abbreviation writes later, they are the stem's, and the letters are matched as far
+    left as possible instead: бл҃агте is благословите, its л not the second л of благослови.
+
+    Nothing is built when a letter left over is one the stem still has after the last letter
+    matched: the abbreviation spells the stem otherwise than the dictionary (е҃внꙉлие writes ꙉ
+    where евангелиѥ has г), and its ending cannot be placed. Letters the dictionary form marks
+    optional are left out: христ(ос)овъ is христовъ.
     """
-    word = unicodedata.normalize("NFC", lemma.split("#", 1)[0]).lower()
+    word = re.sub(r"\(.*?\)", "", unicodedata.normalize("NFC", lemma.split("#", 1)[0]).lower())
     if pos.startswith("V"):
         stem = word.removesuffix("ти")
     else:
@@ -148,12 +169,15 @@ def stem_rule(abbr: str, lemma: str, pos: str, morph: str) -> str | None:
     k, m = mark_key(abbr), mark_key(stem)
     if not k or not m or k[0] != m[0]:
         return None
-    at = 0
-    for i in range(1, len(k)):
-        at = m.rfind(k[i], at + 1)
-        if at < 0:
-            return stem + _written_ending(abbr, k[i:])
-    return word if _is_citation_form(pos, morph) else None
+    j, at = _match(k, m, leftmost=False)
+    j_left, at_left = _match(k, m, leftmost=True)
+    if not set(k[j:j_left]) <= _VOWELS:     # a vowel there may begin the ending, as in г҃лааше
+        j, at = j_left, at_left
+    if j == len(k):
+        return word if _is_citation_form(pos, morph) else None
+    if any(c in m[at + 1:] for c in k[j:]):
+        return None
+    return stem + _written_ending(abbr, k[j:])
 
 
 def _written_ending(abbr: str, ending: str) -> str:
