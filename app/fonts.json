@@ -1,0 +1,50 @@
+{
+  "about": "The typefaces, pinned to google/fonts at one commit by URL and sha256. scripts/fonts.mjs builds public/fonts and src/styles/fonts.css from them; tests/unit/fonts.test.ts checks that they show every letter and mark in the data.",
+  "fonts": [
+    {
+      "family": "Iskoni Old",
+      "file": "Monomakh",
+      "roles": ["old"],
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/monomakh/Monomakh-Regular.ttf",
+      "sha256": "c0d38d79252b758a61adb31101f202450ff11305a675481525ecdcc294b800bf",
+      "license": {
+        "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/monomakh/OFL.txt",
+        "sha256": "0d9772ec97faa4f7d638f5e948d73122a1dccfc5fe6a1f5b930a4f4f74001baa"
+      }
+    },
+    {
+      "family": "Iskoni Today",
+      "file": "Ponomar",
+      "roles": ["today"],
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ponomar/Ponomar-Regular.ttf",
+      "sha256": "c3f7aa32d64fa80e3b53357f057ca31ced4249fae3ba5fcab8cddb39b64c68a0",
+      "license": {
+        "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/ponomar/OFL.txt",
+        "sha256": "37307a13a67f427671ecccf513453525348a165c9973baba7678076884043d88"
+      }
+    },
+    {
+      "family": "Iskoni Plain",
+      "file": "NotoSerif",
+      "roles": ["old", "today"],
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserif/NotoSerif%5Bwdth,wght%5D.ttf",
+      "sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+      "axes": { "wght": 400, "wdth": 100 },
+      "license": {
+        "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserif/OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      }
+    }
+  ],
+  "gentium": {
+    "family": "Gentium Plus",
+    "package": "@fontsource/gentium-plus",
+    "subsets": ["latin", "latin-ext", "greek", "greek-ext"],
+    "styles": [
+      { "weight": 400, "style": "normal" },
+      { "weight": 400, "style": "italic" },
+      { "weight": 700, "style": "normal" }
+    ]
+  },
+  "fallback": []
+}

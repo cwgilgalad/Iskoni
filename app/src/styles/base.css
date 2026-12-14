@@ -50,6 +50,10 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Slavonic text is set in today's church type unless a screen says otherwise; Greek in Gentium Plus. */
+:lang(cu) { font-family: var(--font-today); }
+:lang(grc) { font-family: var(--serif); }
+
 /* Room for an iPhone's notch and home bar (viewport-fit=cover). */
 header.site, main, footer.site {
   padding-left: max(var(--gap), env(safe-area-inset-left));

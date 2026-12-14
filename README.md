@@ -33,6 +33,8 @@ npm run build     # writes the site to dist/ and checks that no code file carrie
 npm run e2e       # end-to-end tests against the built site
 ```
 
+The fonts in `app/public/fonts` are committed. `npm run fonts` rebuilds them from the files pinned in `app/fonts.json`, subset to the letters the data uses; run it after `npm run data`, and only when a pin or the data's letters change (it downloads the pinned files, so behind a proxy run it with `NODE_USE_ENV_PROXY=1`).
+
 ## Licenses
 
 Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.

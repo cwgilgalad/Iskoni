@@ -61,9 +61,10 @@ jobs:
           cache: npm
           cache-dependency-path: app/package-lock.json
       - run: npm ci
+      - run: npm run data
       - run: npm run check
       - run: npm test
-      - run: npm run data && npm run build
+      - run: npm run build
       - uses: actions/upload-artifact@v4
         with:
           name: iskoni-site
