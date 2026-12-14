@@ -125,8 +125,10 @@ def test_placeholder_lemmas_are_corrected_where_the_word_is_clear(pinned, repo_r
     assert words["psal-sin:3575393"].lemma == "коньць"                     # PS 7.7, πέρασι
     w = words["psal-sin:3578470"]                                           # PS 21.21, μονογενῆ
     assert (w.lemma, w.pos, w.morph) == ("иночѧдъ", "A-", "-s---fapwi")     # as at PS 34.17
-    # Вѣхъ (PS 24.19) and Сѩтъ (PS 35.2) aren't settled yet: kept, with notes saying what's known
-    assert sorted(t.citation for t in words.values() if t.lemma == "FIXME") == ["24.19", "35.2"]
+    w = words["psal-sin:3581514"]                                           # PS 35.2 Сѩтъ, φησίν
+    assert (w.lemma, w.morph) == ("сѧти", "3spia----i")                     # sęti, 3sg sętъ (LOVe)
+    # Вѣхъ (PS 24.19) is struck out in the manuscript: kept, with a note saying so
+    assert sorted(t.citation for t in words.values() if t.lemma == "FIXME") == ["24.19"]
 
 
 @pytest.mark.sources
