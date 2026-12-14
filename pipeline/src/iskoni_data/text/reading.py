@@ -1,7 +1,8 @@
 """Reading spelling: the manuscript text with abbreviations written out, made easy to read.
 
 The reading form evens out what only the scribe's hand distinguishes: ꙇ and і are written и,
-ѣ standing for ja is written ꙗ, and the marks are dropped. The manuscript form stays the
+ѣ standing for ja is written ꙗ, and the marks are dropped. ⱕ, the Glagolitic letter the
+Suprasliensis edition writes for ѧ, comes in only with spellings borrowed from it, and is written ѧ. The manuscript form stays the
 record; the reading form is what the learner reads and what words are compared by.
 """
 from __future__ import annotations
@@ -10,7 +11,8 @@ import unicodedata
 
 from iskoni_data.text.abbrev import NUMERAL_POS, AbbrevTable, is_abbreviated
 
-_I_LETTERS = str.maketrans({"ꙇ": "и", "і": "и", "ї": "и", "Ꙇ": "И", "І": "И", "Ї": "И"})
+_ONE_LETTER_PER_SOUND = str.maketrans({"ꙇ": "и", "і": "и", "ї": "и", "Ꙇ": "И", "І": "И", "Ї": "И",
+                                        "ⱕ": "ѧ", "Ⱕ": "Ѧ"})
 _BEFORE_JA = set("аеєиіїꙇоѡѻꙋуюꙗѧѩѫѭъьꙑѣ")   # after these, ѣ stands for ja
 SOFTNESS = "҄"
 
@@ -58,7 +60,7 @@ def reading_form(form: str, table: AbbrevTable, pos: str = "", lemma: str = "",
         if row is None:
             return form, "none"
         word, status = _match_case(row.expansion, word), row.status
-    word = _ja_for_yat(word.translate(_I_LETTERS))
+    word = _ja_for_yat(word.translate(_ONE_LETTER_PER_SOUND))
     word = "".join(c for c in unicodedata.normalize("NFD", word) if not _is_mark(c))
     return unicodedata.normalize("NFC", word), status
 

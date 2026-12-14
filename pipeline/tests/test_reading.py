@@ -35,3 +35,12 @@ def test_reading_form_takes_the_row_of_the_words_own_dictionary_word_and_grammar
     assert reading_form("дх҃ъ", t, "Nb", "доухъ", "-s---ma--i") == ("доухъ", "corpus")
     assert reading_form("б҃гви", t, "Nb", "богъ", "-s---md--i") == ("богови", "corpus")
     assert reading_form("б҃гви", t, "V-", "благословити", "3saia----i") == ("б҃гви", "none")
+
+
+def test_a_spelling_borrowed_from_suprasliensis_writes_its_little_yus_as_little_yus():
+    # The Suprasliensis edition writes ѧ in some words as ⱕ, a Glagolitic letter ("сⱕ", "имⱕ").
+    # Borrowed into a reading form it would show a letter no Cyrillic font has.
+    t = AbbrevTable.from_rows([AbbrevRow("с҃тааго", "свⱕтааго", 2, "corpus", source="supr"),
+                               AbbrevRow("с҃тꙑи", "Ⱕ", 1, "corpus", source="supr")])
+    assert reading_form("с҃тааго", t) == ("свѧтааго", "corpus")
+    assert reading_form("с҃тꙑи", t) == ("Ѧ", "corpus")
