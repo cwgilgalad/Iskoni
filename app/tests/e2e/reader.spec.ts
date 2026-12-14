@@ -161,7 +161,8 @@ test("an unknown chapter in the address says so", async ({ page }) => {
 test("the passage is one tab stop and the arrow keys move word by word", async ({ page }) => {
   await page.goto("read/?c=MATT.6");
   const first = words(page, "Matthew 6:1").first();
-  await page.getByRole("combobox", { name: "Read from" }).focus();
+  // the control just before the passage
+  await page.getByRole("link", { name: "Make a handout" }).focus();
   await page.keyboard.press("Tab");
   await expect(first).toBeFocused();
   await page.keyboard.press("ArrowRight");
