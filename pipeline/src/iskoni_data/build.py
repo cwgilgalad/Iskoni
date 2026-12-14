@@ -515,7 +515,7 @@ def _old_bundle(chapter: str, groups: Mapping[str, Sequence[VerseGroup]],
             words = [w for label in g.src for w in ms_words[ms].get(label, ())]
             if words:
                 records.append({"refs": list(g.canon), "src": list(g.src),
-                                "w": [bundles.old_word(w) for w in words]})
+                                "w": bundles.spaced([bundles.old_word(w) for w in words])})
                 linked.update(w.token.greek_id for w in words if w.token.greek_id)
         manuscripts[ms] = records
     body = {"chapter": chapter, "manuscripts": manuscripts,

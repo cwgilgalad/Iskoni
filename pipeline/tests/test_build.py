@@ -245,6 +245,14 @@ def test_todays_search_and_headwords_use_no_unreviewed_written_out_form(built):
     assert proposed - printed and not headwords & (proposed - printed)
 
 
+@pytest.mark.sources
+def test_a_sentence_that_ends_inside_a_verse_is_set_apart_from_the_next(built):
+    out, _ = built
+    groups = load(out, "treebank/old/MATT/6.json")["manuscripts"]["marianus"]
+    words = next(g["w"] for g in groups if g["refs"] == ["MATT 6.9"])
+    assert [(w["ms"], w.get("a")) for w in words[3:6]] == [("вꙑ", " "), ("сѧ", ". "), ("Ѡ҅тьче", " ")]
+
+
 @pytest.fixture(scope="session")
 def full_build(tmp_path_factory, pinned, repo_root):
     pinned("treebank")

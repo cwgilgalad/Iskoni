@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 from collections.abc import Mapping, Sequence
+from itertools import pairwise
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
@@ -78,6 +79,23 @@ def _with(record: dict, **optional: object) -> dict:
     return record
 
 
+# Text after a word that joins it to the next: a hyphen alone, or an opening bracket
+_HYPHEN = "-"
+_OPENING = ("(", "[")
+
+
+def spaced(words: list[dict]) -> list[dict]:
+    """The words of one verse group, each set apart from the next. The treebank gives a
+    sentence's last word no space after it, and today's text none after a verse's last word, so
+    such a word gets one, unless a hyphen or an opening bracket joins it to the next word."""
+    for word, following in pairwise(words):
+        after = word.get("a", "")
+        joined = after == _HYPHEN or after.endswith(_OPENING)
+        if not (after[-1:].isspace() or following.get("b", "")[:1].isspace() or joined):
+            word["a"] = after + " "
+    return words
+
+
 def old_word(w: OldWord) -> dict:
     t = w.token
     return _with({"id": t.id, "ms": t.form, "rd": w.rd, "k": w.key,
@@ -108,7 +126,7 @@ def elis_unit(refs: Sequence[str], verses: Sequence[ElisVerse],
                           text=m.text if m.kind == "other" else None) for m in v.markers]
         variants += [{"text": x.text, "at": offset + x.at} for x in v.variants]
         words += [todays_word(news[w.id]) for w in v.words]
-    return _with({"refs": list(refs), "src": [v.label for v in verses], "w": words},
+    return _with({"refs": list(refs), "src": [v.label for v in verses], "w": spaced(words)},
                  markers=markers, variants=variants)
 
 

@@ -4,7 +4,7 @@ import jsonschema
 import pytest
 
 from iskoni_data.align.words import NewWord, OldWord
-from iskoni_data.bundles import BundleWriter, elis_unit, old_word, todays_word
+from iskoni_data.bundles import BundleWriter, elis_unit, old_word, spaced, todays_word
 from iskoni_data.readers.elis import ElisMarker, ElisVariant, ElisVerse, ElisWord
 from iskoni_data.readers.treebank import OldToken
 from iskoni_data.refs import Ref
@@ -80,6 +80,22 @@ def test_elis_unit_counts_markers_and_variants_across_its_verses():
     assert unit["variants"] == [{"text": "е", "at": 5}]
     lone = elis_unit(["PS 50.3"], [verse(3, ["ж"])], {**news, "PS.50.3:1": news["PS.50.0:1"]})
     assert not {"markers", "variants"} & set(lone)
+
+
+def test_words_of_a_group_are_set_apart_unless_something_joins_them():
+    # the treebank gives a sentence's last word no space after it, and a verse can end without one
+    words = [{"id": "1", "a": "."}, {"id": "2"}, {"id": "3", "a": "-"}, {"id": "4", "a": " ("},
+             {"id": "5", "a": ","}, {"id": "6", "b": " ["}, {"id": "7", "a": "."}]
+    assert [w.get("a") for w in spaced(words)] == [". ", " ", "-", " (", ",", " ", "."]
+    # a mark that ends in a dash isn't a hyphen: the Psalter ends verses with ":.-"
+    assert [w.get("a") for w in spaced([{"id": "1", "a": ":.-"}, {"id": "2"}])] == [":.- ", None]
+
+
+def test_elis_unit_sets_its_verses_apart():
+    v0 = ElisVerse("PS", 129, 0, "129.0", (ElisWord("PS.129.0:1", "степе́ней", "", ","),), (), ())
+    v1 = ElisVerse("PS", 129, 1, "129.1", (ElisWord("PS.129.1:1", "И҆з̾", "", " "),), (), ())
+    news = {w.id: NewWord(w, None, "plain", w.form, w.form) for v in (v0, v1) for w in v.words}
+    assert [w["a"] for w in elis_unit(["PS 129.1"], [v0, v1], news)["w"]] == [", ", " "]
 
 
 def test_written_json_round_trips(writer):
