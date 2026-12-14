@@ -45,7 +45,7 @@
 4. **The passage is one Tab stop.** The arrow keys move between words and Enter opens a note, so the Psalter's longest psalm isn't 2,700 Tab presses.
 5. **Settings live in `localStorage`.** They must be read before the first paint, so dark mode doesn't flash. Plan 3's export includes them. Nothing is stored in cookies.
 6. **The pipeline gains one output:** `data/treebank/forms/<xx>.json`, the forms of each dictionary word with counts, for the dictionary's tables of forms (Task 4).
-7. **"Report a mistake"** opens a prefilled issue at https://github.com/cwgilgalad/Iskoni and offers the same report to copy. No contact address is published until you choose one.
+7. **"Report a mistake"** opens a prefilled issue at https://github.com/cwgilgalad/Iskoni and offers the same report to copy. Reports go to GitHub issues only, with no email address (your choice, 14 December 2026).
 
 ## Global Constraints
 
@@ -78,7 +78,7 @@
 
 ## Review Focus
 
-1. **Dictionary forms the treebank leaves as placeholders.** Сѩтъ (PS 35.2) and Вѣхъ (PS 24.19) have the lemma `FIXME`. A reader expects "dictionary form not settled yet", never "FIXME", in notes, handouts and dictionary pages, and search never lists the placeholder. Tests: Task 5 `a placeholder dictionary form is not settled`, Task 7 `a word with an unsettled dictionary form says so`, Task 9 `search never lists a placeholder`.
+1. **Dictionary forms the treebank leaves as placeholders.** Вѣхъ (PS 24.19), a word struck out in the Sinai Psalter, has the lemma `FIXME` (Сѩтъ, PS 35.2, is now filed under сѧти). A reader expects "dictionary form not settled yet", never "FIXME", in notes, handouts and dictionary pages, and search never lists the placeholder. Tests: Task 5 `a placeholder dictionary form is not settled`, Task 7 `a word with an unsettled dictionary form says so`, Task 9 `search never lists a placeholder`.
 2. **Verses grouped or numbered differently in different layers.** Today's text joins PS 50.1–2 (the title) into one unit, and Matthew 1 has no old text at all. Two lines have no canonical number: the Alleluia that opens Psalm 115 in today's text, and Psalm 71's closing line ("The hymns of David the son of Jessæ are ended") in the three Psalm translations. A reader expects each verse once, in order, with nothing dropped. Tests: Task 5's rows tests, including `a line with no canonical number keeps its place`.
 3. **Greek words without a Dodson meaning** (470 linked words) and Greek homographs (`εἰμί#1`). A reader expects the Greek word alone, or its meaning found without the number, never "undefined". Tests: Task 5 `a Greek lemma with a homograph number finds its meaning` and `a Greek word Dodson lacks shows without a meaning`.
 4. **Data that can't be fetched**, offline and not downloaded or a missing file. A reader expects a plain message with a way to retry, never a blank page or a spinner that never stops. Tests: Task 3 `a failed fetch says what failed` and Task 12 `an unsaved chapter offline shows the message, not a blank page`.
@@ -604,7 +604,7 @@ test("More adds the Greek, the manuscript spelling, the full tag and the sources
 test("Enter opens the note and Escape returns focus to the word", ...)
 test("Report a mistake links to a prefilled issue", ...)            // href holds "zogr%3A3523813"
 test("on a phone the note slides up from the bottom", ...)         // 375×667: the note's bottom = 667
-test("a word with an unsettled dictionary form says so", ...)       // PS 35.2 Сѩтъ and PS 24.19 Вѣхъ
+test("a word with an unsettled dictionary form says so", ...)       // PS 24.19 Вѣхъ
 test("today's word note shows the printed word and its source", ...)
      // MATT.6.9:5 "ѻ҆́ч҃е": no written-out form (its expansion was made by rule); "Elizabeth Bible, 1751";
      // "A full note on this word will appear once it has been checked."
@@ -660,7 +660,7 @@ export function formTables(pos: string, rows: [string, string, number][], wd: Wo
 test("the dictionary page for отьць", ...)   // "отьць", "noun", "335 times · the 41st most common word",
                                             // "πατήρ 303", the vocative singular cell holds "Отьче"
 test("occurrences open the verse in the reader", ...)   // expand "Matthew 6" -> verse 9 -> reader at v=9
-test("a placeholder's page says its dictionary form is not settled", ...)   // word/?l=Lcc52fd28c8
+test("a placeholder's page says its dictionary form is not settled", ...)   // word/?l=Lfb30db639a
 test("an unknown word id says so", ...)                 // word/?l=L0000000000 -> "No such dictionary word"
 ```
 
@@ -738,7 +738,7 @@ test("a handout of the Lord's Prayer has the chosen parts and the credits", ...)
      // print media: verses 9–13 only; parts follow the checkboxes; credits name "Codex Zographensis",
      // "CC BY-NC-SA 4.0", "Elizabeth Bible, 1751 (Ponomar project, GPL-3.0)", "Dodson (CC0)"
 test("the word list holds each word of the passage once", ...)     // with "dictionary form not settled yet"
-                                                                    // for PS 35.2's Сѩтъ
+                                                                    // for PS 24.19's Вѣхъ
 test("the handout prints to PDF", ...)                             // Chromium: page.pdf() of MATT 6.9–13 with
                                                                     // parts=old,today,tr is 1 A4 page
 test("a handout range past the chapter's end is cut to the chapter", ...)   // MATT 6, from=30&to=99: verses
