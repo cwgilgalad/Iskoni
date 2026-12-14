@@ -70,6 +70,7 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
         "greek_missing": ctx.greek_missing,
         "chapter_sizes": validate.chapter_sizes(sizes),
         "total_size": sum(sizes.values()),
+        "forms_size": sum(n for rel, n in sizes.items() if rel.startswith("treebank/forms/")),
         "budgets": {"chapter": validate.CHAPTER_BUDGET, "total": validate.TOTAL_BUDGET},
         "problems": list(problems),
     }
@@ -178,7 +179,8 @@ def render_markdown(report: Mapping, titles: Mapping[str, str]) -> str:
               (f"All data: {report['total_size'] / 2**20:.2f} MB gzipped "
                f"(budget {report['budgets']['total'] / 2**20:.0f} MB). "
                f"Largest chapter: {largest[0]}, {largest[1] / 1024:.1f} KB "
-               f"(budget {report['budgets']['chapter'] / 1024:.0f} KB)."), "",
+               f"(budget {report['budgets']['chapter'] / 1024:.0f} KB). "
+               f"The forms of dictionary words: {report['forms_size'] / 1024:.1f} KB gzipped."), "",
               "| Chapter | KB gzipped |", "|---|---:|"]
     lines += [f"| {chapter} | {n / 1024:.1f} |" for chapter, n in sizes.items()]
     return "\n".join(lines) + "\n"

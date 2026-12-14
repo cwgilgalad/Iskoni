@@ -122,6 +122,19 @@ export interface ElisChapter {
 }
 
 /**
+ * Forms of dictionary words: data/treebank/forms/<xx>.json. CC BY-NC-SA 4.0. Lemma id -> [spelling, morphology, count], for the dictionary's tables of forms. The spelling is the one the public app shows in reading spelling. Rows are sorted by morphology, then count (most first), then spelling. A shard holds the lemma ids whose characters 2-3 are xx.
+ */
+export interface FormsShard {
+  schema: 1;
+  forms: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: [string, string, number][];
+  };
+}
+
+/**
  * Meanings of Greek words: data/treebank/greek-lexicon.json. CC BY-NC-SA 4.0. Greek lemma, as the PROIEL treebank's Greek New Testament (proiel/greek-nt.xml) gives it, -> the brief meaning and Strong's number of Dodson's Greek-English lexicon (CC0).
  */
 export interface GreekLexicon {

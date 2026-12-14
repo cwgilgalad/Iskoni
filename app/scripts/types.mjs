@@ -13,6 +13,7 @@ const SCHEMAS = join(APP, "../pipeline/schemas");
 const NAMES = {
   catalog: "Catalog",
   elis: "ElisChapter",
+  forms: "FormsShard",
   "greek-lexicon": "GreekLexicon",
   headwords: "Headwords",
   lexicon: "Lexicon",

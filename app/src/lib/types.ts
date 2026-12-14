@@ -3,6 +3,7 @@
 import type {
   Catalog,
   ElisChapter,
+  FormsShard,
   GreekLexicon,
   Headwords,
   Lexicon,
@@ -16,6 +17,7 @@ import type {
 export type {
   Catalog,
   ElisChapter,
+  FormsShard,
   GreekLexicon,
   Headwords,
   Lexicon,

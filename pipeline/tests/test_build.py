@@ -11,6 +11,12 @@ def load(out, rel):
     return json.loads((out / "data" / rel).read_text("utf-8"))
 
 
+def forms_of(built, lemma):
+    """The rows of one dictionary word's forms, read from its shard."""
+    out, _ = built
+    return load(out, f"treebank/forms/{lemma[1:3]}.json")["forms"][lemma]
+
+
 @pytest.mark.sources
 def test_gap_chapters_have_todays_text_and_gap_flags(built):
     out, _ = built
@@ -353,3 +359,21 @@ def test_build_command_refuses_a_manifest_without_word_ids(repo_root, tmp_path, 
                                  "words": {"zogr": {"count": 1, "sha256": "0" * 64}}}), "utf-8")
     with pytest.raises(SystemExit, match="keeps no word ids"):
         main(["build", "--only", "PS 1", "--out", str(tmp_path / "out"), "--previous", str(older)])
+
+
+@pytest.mark.sources
+def test_forms_count_every_word_of_each_dictionary_word(built):
+    out, _ = built
+    forms = {k: v for shard in out.glob("data/treebank/forms/*.json")
+             for k, v in json.loads(shard.read_text("utf-8"))["forms"].items()}
+    lexicon = load(out, "treebank/lexicon.json")["entries"]
+    assert set(forms) == set(lexicon)
+    assert all(sum(n for _, _, n in rows) == lexicon[k]["freq"] for k, rows in forms.items())
+
+
+@pytest.mark.sources
+def test_forms_show_the_public_spelling(built):
+    # Marianus writes к҃рщаѭ in John 1, and its reading form крьщаѭ was made by rule, so the row
+    # shows the word as written
+    rows = forms_of(built, lemma_id("крьщати", "V-"))
+    assert any(s == "к҃рщаѭ" for s, _, _ in rows)

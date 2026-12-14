@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Forms of dictionary words: data/treebank/forms/<xx>.json",
+  "description": "CC BY-NC-SA 4.0. Lemma id -> [spelling, morphology, count], for the dictionary's tables of forms. The spelling is the one the public app shows in reading spelling. Rows are sorted by morphology, then count (most first), then spelling. A shard holds the lemma ids whose characters 2-3 are xx.",
+  "type": "object",
+  "required": ["schema", "forms"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "forms": {
+      "type": "object",
+      "propertyNames": {"pattern": "^L[0-9a-f]{10}$"},
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "array",
+          "prefixItems": [
+            {"type": "string", "minLength": 1, "description": "spelling"},
+            {"type": "string", "description": "morphology, 10 characters"},
+            {"type": "integer", "minimum": 1, "description": "how many times"}
+          ],
+          "minItems": 3,
+          "maxItems": 3
+        }
+      }
+    }
+  }
+}

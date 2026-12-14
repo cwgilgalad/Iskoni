@@ -73,6 +73,8 @@ def test_the_report_gives_each_chapters_size_and_the_total(reported):
     assert list(report["chapter_sizes"]) == ctx.chapters
     assert report["chapter_sizes"]["MATT 6"] == sum(sizes[f"{folder}/MATT/6.json"]
                                                     for folder in validate.CHAPTER_FOLDERS)
+    forms = sum(n for rel, n in sizes.items() if rel.startswith("treebank/forms/"))
+    assert forms > 0 and report["forms_size"] == forms
 
 
 @pytest.mark.sources
@@ -92,6 +94,8 @@ def test_the_markdown_report_is_for_people(reported):
     assert (f"Found by rule: {by['rule']:,}. Suggested, for a writer to check: "
             f"{by['suggested']:,}.") in md
     assert "`numeral`: " in md                   # every status in the tables is explained
+    assert (f"The forms of dictionary words: {report['forms_size'] / 1024:.1f} KB gzipped."
+            in md)
     assert "| Greek New Testament (Tischendorf, 1869) |" not in md     # it is not read in full
     assert (f"{report['greek_words_linked']:,} words of the Greek New Testament (Tischendorf, "
             f"1869) are linked to a manuscript word.") in md

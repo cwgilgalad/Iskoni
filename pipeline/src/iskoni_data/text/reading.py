@@ -9,12 +9,15 @@ from __future__ import annotations
 
 import unicodedata
 
-from iskoni_data.text.abbrev import NUMERAL_POS, AbbrevTable, is_abbreviated
+from iskoni_data.text.abbrev import NUMERAL_POS, PUBLIC, AbbrevTable, is_abbreviated
 
 _ONE_LETTER_PER_SOUND = str.maketrans({"ꙇ": "и", "і": "и", "ї": "и", "Ꙇ": "И", "І": "И", "Ї": "И",
                                         "ⱕ": "ѧ", "Ⱕ": "Ѧ"})
 _BEFORE_JA = set("аеєиіїꙇоѡѻꙋуюꙗѧѩѫѭъьꙑѣ")   # after these, ѣ stands for ja
 SOFTNESS = "҄"
+# Reading forms the public app shows: the scribe's own word evened out, a numeral, an
+# abbreviation left as written, and expansions that are reviewed
+_SHOWN_AS_READ = frozenset({"plain", "numeral", "none"}) | PUBLIC
 
 
 def _is_mark(c: str) -> bool:
@@ -63,6 +66,16 @@ def reading_form(form: str, table: AbbrevTable, pos: str = "", lemma: str = "",
     word = _ja_for_yat(word.translate(_ONE_LETTER_PER_SOUND))
     word = "".join(c for c in unicodedata.normalize("NFD", word) if not _is_mark(c))
     return unicodedata.normalize("NFC", word), status
+
+
+def shown_reading(ms: str, rd: str, rs: str | None) -> str:
+    """The spelling the public app shows for an old word in reading spelling: its reading form,
+    unless that writes out an abbreviation by a rule or a draft. Drafts never appear in the
+    public app, so those words show as the manuscript writes them.
+
+    `rs` is absent when the bundles leave it out, which they do for "plain".
+    """
+    return rd if rs is None or rs in _SHOWN_AS_READ else ms
 
 
 def expand_todays(form: str, table: AbbrevTable) -> tuple[str | None, str]:

@@ -29,8 +29,8 @@ TOTAL_BUDGET = 15 * 1024 * 1024      # gzip bytes, all of out/data
 # Each chapter's bundles: folder -> its schema, which is also its key in the catalog's "files".
 CHAPTER_FOLDERS = {"treebank/old": "old", "treebank/links": "links", "ponomar/elis": "elis",
                    "public/text": "public"}
-SHARD_FOLDERS = {"treebank/occ": "occurrences", "treebank/search": "search",
-                 "ponomar/search": "search"}
+SHARD_FOLDERS = {"treebank/occ": "occurrences", "treebank/forms": "forms",
+                 "treebank/search": "search", "ponomar/search": "search"}
 FIXED_FILES = {"catalog.json": "catalog", "treebank/lexicon.json": "lexicon",
                "treebank/headwords.json": "headwords",
                "treebank/greek-lexicon.json": "greek-lexicon"}
@@ -147,6 +147,8 @@ def _references(bodies: Mapping[str, dict]) -> list[str]:
             found = _headword_references(rel, body["today"], lexicon, new_ids)
         elif rel.startswith("treebank/occ/"):
             found = _lemmas(rel, body["occ"], lexicon)
+        elif rel.startswith("treebank/forms/"):
+            found = _lemmas(rel, body["forms"], lexicon)
         elif rel.startswith("treebank/search/"):
             found = _lemmas(rel, (lid for lids in body["keys"].values() for lid in lids), lexicon)
         else:

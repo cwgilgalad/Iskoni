@@ -16,8 +16,8 @@ from __future__ import annotations
 
 import shutil
 import tomllib
-from collections import defaultdict
-from collections.abc import Mapping, Sequence
+from collections import Counter, defaultdict
+from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -79,7 +79,7 @@ from iskoni_data.search import SearchIndex, ponomar_index, treebank_index
 from iskoni_data.sources import ELIS_DIR, SPELLING_TEXTS, load_pins, source_root, verify_ebible
 from iskoni_data.text.abbrev import STATUSES, AbbrevTable, is_abbreviated
 from iskoni_data.text.fold import fold, mark_key
-from iskoni_data.text.reading import expand_todays, reading_form
+from iskoni_data.text.reading import expand_todays, reading_form, shown_reading
 
 GOSPELS = BOOK_ORDER[:4]
 GOSPEL_MANUSCRIPTS = tuple(GOSPEL_TEXTS)          # marianus, then zogr: the order they are read
@@ -404,6 +404,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
             for g, a in zip(groups, _anchors(groups, canon[chapter]), strict=True):
                 anchor.update(((ms, label), a) for label in g.src)
     ctx.occurrences = occurrences((t, anchor[(t.source, str(t.ref))]) for t in every_token)
+    word_forms = _word_forms(ctx.olds[t.id] for t in every_token)
     shown = {i: n.shown for i, n in ctx.news.items() if not is_abbreviated(n.shown)}
     ctx.headwords = todays_headwords(ctx.tags, shown, ctx.lexicon)
     ctx.glosses, ctx.greek_missing = greek_glosses(ctx.lexicon, dodson, aliases)
@@ -461,6 +462,11 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
         shards[bundles.occurrence_shard(lid)][lid] = [list(x) for x in found]
     for shard, occ in sorted(shards.items()):
         writer.write(f"treebank/occ/{shard}.json", "occurrences", {"occ": occ})
+    form_shards: dict[str, dict[str, list[list]]] = defaultdict(dict)
+    for lid, rows in word_forms.items():
+        form_shards[bundles.occurrence_shard(lid)][lid] = rows
+    for shard, forms in sorted(form_shards.items()):
+        writer.write(f"treebank/forms/{shard}.json", "forms", {"forms": forms})
     old_index = treebank_index(((w.token.form, w.rd, lemma_id(w.token.lemma, w.token.pos))
                                 for w in ctx.olds.values()),
                                {i: e.hw for i, e in ctx.lexicon.items()})
@@ -484,6 +490,19 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
 
 # --- Bundle bodies ----------------------------------------------------------------------
+
+def _word_forms(words: Iterable[OldWord]) -> dict[str, list[list]]:
+    """Lemma id -> [[spelling, morphology, count]] over the given words, for the dictionary's
+    tables of forms: by morphology, then count (most first), then spelling. The spelling is the
+    one the public app shows in reading spelling."""
+    counts: dict[str, Counter[tuple[str, str]]] = defaultdict(Counter)
+    for w in words:
+        t = w.token
+        counts[lemma_id(t.lemma, t.pos)][shown_reading(t.form, w.rd, w.rs), t.morph] += 1
+    return {lid: [[spelling, morph, n] for (spelling, morph), n
+                  in sorted(c.items(), key=lambda row: (row[0][1], -row[1], row[0][0]))]
+            for lid, c in counts.items()}
+
 
 def _old_bundle(chapter: str, groups: Mapping[str, Sequence[VerseGroup]],
                 ms_words: Mapping[str, Mapping[str, list[OldWord]]], ctx: BuildContext,

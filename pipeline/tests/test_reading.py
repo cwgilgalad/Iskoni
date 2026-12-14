@@ -1,8 +1,10 @@
+import json
+
 import pytest
 
 from iskoni_data.text.abbrev import AbbrevRow, AbbrevTable
 from iskoni_data.text.fold import fold
-from iskoni_data.text.reading import reading_form
+from iskoni_data.text.reading import reading_form, shown_reading
 
 T = AbbrevTable.from_rows([AbbrevRow("ѡ҃че", "отьче", 30, "corpus"),
                            AbbrevRow("с҃титъ", "свѧтитъ", 3, "corpus"),
@@ -44,3 +46,12 @@ def test_a_spelling_borrowed_from_suprasliensis_writes_its_little_yus_as_little_
                                AbbrevRow("с҃тꙑи", "Ⱕ", 1, "corpus", source="supr")])
     assert reading_form("с҃тааго", t) == ("свѧтааго", "corpus")
     assert reading_form("с҃тꙑи", t) == ("Ѧ", "corpus")
+
+
+def test_shown_reading_matches_the_shared_vectors(repo_root):
+    cases = json.loads((repo_root / "pipeline/tests/vectors/shown.json").read_text("utf-8"))["old"]
+    reading = [case for case in cases if case["spelling"] == "reading"]
+    assert reading
+    for case in reading:
+        w = case["word"]
+        assert shown_reading(w["ms"], w["rd"], w.get("rs")) == case["shown"], case

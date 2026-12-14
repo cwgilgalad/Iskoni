@@ -189,6 +189,30 @@ def test_search_keys_and_occurrences_name_dictionary_words(tree):
 
 
 @pytest.mark.sources
+def test_forms_name_dictionary_words(tree):
+    from iskoni_data.ids import lemma_id
+    out, ctx = tree
+    father = lemma_id("отьць", "Nb")
+    shard = father[1:3]
+    unknown = f"L{shard}00000000"
+    edit(out, f"treebank/forms/{shard}.json",
+         lambda body: body["forms"].update({unknown: body["forms"][father]}))
+    assert check(out, ctx) == [f"treebank/forms/{shard}.json: lemma {unknown} isn't in the dictionary"]
+
+
+@pytest.mark.sources
+def test_forms_are_checked_against_their_schema(tree):
+    from iskoni_data.ids import lemma_id
+    out, ctx = tree
+    father = lemma_id("отьць", "Nb")
+    edit(out, f"treebank/forms/{father[1:3]}.json",
+         lambda body: body["forms"][father][0].__setitem__(2, 0))
+    problems = check(out, ctx)
+    assert len(problems) == 1 and problems[0].startswith(f"treebank/forms/{father[1:3]}.json: ")
+    assert "minimum of 1" in problems[0]
+
+
+@pytest.mark.sources
 def test_the_catalog_lists_the_chapter_bundles_there_are(tree):
     out, ctx = tree
     (out / "data/treebank/links/MATT/5.json").unlink()
