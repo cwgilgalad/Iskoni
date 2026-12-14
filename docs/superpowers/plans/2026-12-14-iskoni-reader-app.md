@@ -30,6 +30,7 @@
 - **Plan 4:** checked meanings, word and difference notes, carried grammar on today's words, today's headwords, guide notes, the story chapter, and the review build.
 - **Stage 2:** the church year, and search by grammar and by Greek.
 - **Stage 3:** Glagolitic.
+- **Later: an iOS app**, which you'd like to make of this app (14 December 2026). No iOS work is in these plans. The likely way is to wrap this same web app in a native shell (Capacitor, for example), so there is one codebase. Before it starts, check whether Apple's terms fit the GPL-3.0 parts (the app's code and Ponomar's text) and the terms of CC BY-NC-SA 4.0, and budget Apple's $99 yearly fee. Meanwhile the installable web app already works on iPhones.
 
 **No release.** No deployment, no tag and no announcement. CI builds the site as an artifact, which is the private preview ("It goes public only after their check"). The GitHub Pages workflow can be run only by hand, and this plan doesn't run it.
 
@@ -68,6 +69,10 @@
 - **Psalms.** "Psalm 50 is Psalm 51 in most English Bibles, and the app shows both numbers": `Psalm 50 (51)`, from the catalog's `hebrew`. Verse 0 is a psalm's title in every layer, so it is labeled "Title".
 - **Gaps.** "Matthew 1:1–3:10 has no old text in the data. The reader shows today's text for it, with a note." "Damaged or missing words in a manuscript show as gaps. They're never filled in silently."
 - **Paths.** The base path comes from `ISKONI_BASE` (default `/`), and every internal URL is built from `import.meta.env.BASE_URL`. In URLs, chapter keys write the space as a dot: `MATT 6` becomes `MATT.6`.
+- **Room for an iOS app later**, at no cost now:
+  - The app works without its service worker; offline use is an addition.
+  - Data and content are fetched only with URLs from `dataUrl`, relative to the base path, so a native shell could bundle the files.
+  - Pages respect the iPhone's safe areas: `viewport-fit=cover`, and padding from `env(safe-area-inset-*)`.
 - **Versions** are pinned exactly in `app/package-lock.json`. CI uses Node 22.
 - **Commits** end with the attribution lines this session supplies.
 
@@ -156,7 +161,8 @@ The patterns are: lemma ids `\bL[0-9a-f]{10}\b`, old ids `\b(marianus|zogr|psal-
 - [ ] **Step 3: Scaffold the app.**
   - Install every dependency in the Tech Stack with `npm install --save-exact`, in `app/`.
   - `astro.config.mjs`: `output: "static"`, `base: process.env.ISKONI_BASE ?? "/"`, `trailingSlash: "always"`, the Preact integration.
-  - `Base.astro`: `<html lang="en">`, `<script src={base + "boot.js"}>` in the head, the manifest link, the theme colour, a "Skip to the text" link, a header (wordmark `Искони`, Read, Search, Settings) and a footer ("Sources and licenses").
+  - `Base.astro`: `<html lang="en">`, the viewport meta with `viewport-fit=cover`, `<script src={base + "boot.js"}>` in the head, the manifest link, the theme colour, a "Skip to the text" link, a header (wordmark `Искони`, Read, Search, Settings) and a footer ("Sources and licenses").
+  - `base.css`: the palette as custom properties for light and dark, and padding from `env(safe-area-inset-*)`.
   - `content/LICENSE.txt` names CC BY-SA 4.0.
   - `link-data.mjs` copies the data and `content/`, and writes `public/version.json`.
   - `playwright.config.ts` builds and previews the site as its web server, with the two projects above.
