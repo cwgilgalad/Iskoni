@@ -1,0 +1,11 @@
+---
+// Search: a shell. The query is named in the address (search/?q=отче), and the island fetches what
+// it searches at run time, so no page holds any data.
+import Base from "../layouts/Base.astro";
+import Search from "../islands/Search";
+import "../styles/search.css";
+---
+<Base title="Search">
+  <Search client:load />
+  <noscript><p>Search needs JavaScript to look words up.</p></noscript>
+</Base>

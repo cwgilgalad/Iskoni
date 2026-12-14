@@ -114,8 +114,12 @@ export function ordinal(n: number): string {
 
 /** "335 times · the 41st most common word" */
 export function frequency(freq: number, rank: number): string {
-  const times = freq === 1 ? "once" : freq === 2 ? "twice" : `${freq} times`;
-  return `${times} · ${rank === 1 ? "the most common word" : `the ${ordinal(rank)} most common word`}`;
+  return `${times(freq)} · ${rank === 1 ? "the most common word" : `the ${ordinal(rank)} most common word`}`;
+}
+
+/** "once", "twice", "335 times". */
+export function times(n: number): string {
+  return n === 1 ? "once" : n === 2 ? "twice" : `${n} times`;
 }
 
 /** A word's occurrences grouped by chapter, the chapters in the catalog's order and each group in verse order. */

@@ -1,0 +1,60 @@
+/* Search: the box, the letter keyboard and the three kinds of result. */
+.search-form label { display: block; font-weight: bold; }
+.search-form .hint { margin: 0.1rem 0 0.6rem; }
+/* typed in today's letters, so set like the sentence around it */
+.search-form .hint .typed { font-family: inherit; }
+.search-form .box { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: stretch; }
+.search-form input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  appearance: none;
+  /* Gentium for most letters; the plain Slavonic face for the old letters it lacks */
+  font: inherit;
+  font-family: "Gentium Plus", "Iskoni Plain", Georgia, serif;
+  font-size: 1.15rem;
+  padding: 0.45rem 0.6rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--soft);
+  border-radius: 6px;
+}
+.letters-toggle, .more-verses {
+  font: inherit;
+  padding: 0.45rem 0.75rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.letters-toggle[aria-expanded="true"] { border-color: var(--soft); background: var(--hl); }
+
+.letters { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.6rem; }
+.letters button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 4.15rem;
+  min-height: 3.6rem;
+  padding: 0.25rem 0.15rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* the letter shows above its name, which screen readers say first */
+.letters .letter { order: -1; font-family: var(--font-plain); font-size: 1.5rem; line-height: 1.15; }
+.letters .name { font-size: 0.72rem; line-height: 1.15; color: var(--soft); text-align: center; }
+
+.search-status { min-height: 1.5em; margin: 0.9rem 0 0; color: var(--soft); }
+
+.results h2 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
+.results h3 { font-size: 1rem; font-weight: normal; color: var(--soft); margin: 0.8rem 0 0.25rem; }
+.results p { margin: 0.3rem 0; }
+ul.hits { list-style: none; margin: 0; padding: 0; }
+ul.hits li { padding: 0.15rem 0; }
+ul.hits .cu { font-family: var(--font-old); font-size: 1.3rem; }
+ul.refs { list-style: none; margin: 0.4rem 0 0.6rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; }
