@@ -1,3 +1,4 @@
+import json
 import re
 from pathlib import Path
 
@@ -124,5 +125,18 @@ def test_placeholder_lemmas_are_corrected_where_the_word_is_clear(pinned, repo_r
     assert words["psal-sin:3575393"].lemma == "коньць"                     # PS 7.7, πέρασι
     w = words["psal-sin:3578470"]                                           # PS 21.21, μονογενῆ
     assert (w.lemma, w.pos, w.morph) == ("иночѧдъ", "A-", "-s---fapwi")     # as at PS 34.17
-    # Вѣхъ (PS 24.19) and Сѩтъ (PS 35.2) are unclear readings, left for a reviewer
+    # Вѣхъ (PS 24.19) and Сѩтъ (PS 35.2) aren't settled yet: kept, with notes saying what's known
     assert sorted(t.citation for t in words.values() if t.lemma == "FIXME") == ["24.19", "35.2"]
+
+
+@pytest.mark.sources
+def test_placeholder_lemmas_left_in_place_say_why(pinned, repo_root):
+    from iskoni_data.sources import OLD_TEXTS
+
+    path = repo_root / "data-src/treebank/corrections.json"
+    kept = {fix["token"]: fix["note"] for fix in json.loads(path.read_text("utf-8"))
+            if fix["field"] == "lemma" and fix["from"] == fix["to"] == "FIXME"}
+    root = pinned("treebank")
+    left = sorted(t.id for name in OLD_TEXTS
+                  for t in read_treebank(root / name, load_corrections(path)) if t.lemma == "FIXME")
+    assert left == sorted(kept) and all(kept.values())

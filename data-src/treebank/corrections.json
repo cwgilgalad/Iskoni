@@ -30,5 +30,21 @@
   "to": "-s---fapwi",
   "note": "PS 21.21 іночѩдѫѭ моѭ, Greek τὴν μονογενῆ μου: the treebank's placeholder, tagged as at PS 34.17 (їночѩдѫѭ, the same phrase)",
   "reported": ""
+ },
+ {
+  "token": "psal-sin:3579105",
+  "field": "lemma",
+  "from": "FIXME",
+  "to": "FIXME",
+  "note": "PS 24.19 Віждъ врагъі моѩ Вѣхъ...ѣко оуможішѩ сѩ, Greek Ἴδε τοὺς ἐχθρούς μου, ὅτι ἐπληθύνθησαν: kept as the treebank's placeholder until a dictionary settles its form. The Greek has no word for it, and the treebank's text has '...' after it. Not yet checked in SJS, Cejtlin or Sreznevsky.",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3581514",
+  "field": "lemma",
+  "from": "FIXME",
+  "to": "FIXME",
+  "note": "PS 35.2 Сѩтъ законопрѣстѫпънїкъ, Greek Φησὶν ὁ παράνομος: kept as the treebank's placeholder until a dictionary settles its form. It renders φησίν 'says'. Search results (the page not read) show the LMU Lexicon of Old Church Slavonic Verbs giving 3sg sętъ for φησί under the root seN-. Not yet checked in SJS, Cejtlin or Sreznevsky. Its tag, 3rd plural, may need to be 3rd singular, like φησίν and its subject.",
+  "reported": ""
  }
 ]

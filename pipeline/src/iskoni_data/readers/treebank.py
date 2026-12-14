@@ -54,7 +54,9 @@ class TextInfo:
 
 @dataclass
 class Corrections:
-    """Fixes to treebank data, by token ID; see data-src/treebank/corrections.json."""
+    """Fixes to treebank data, by token ID; see data-src/treebank/corrections.json. An entry
+    whose "to" is its "from" changes nothing: it keeps a value on purpose, its note saying why,
+    and like any entry it stops the build if the source's value changes."""
     by_token: dict[str, list[dict[str, str]]] = field(default_factory=dict)
     used: set[str] = field(default_factory=set)      # token IDs a reader has met
 
