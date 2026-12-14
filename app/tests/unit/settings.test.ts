@@ -1,0 +1,62 @@
+import { expect, test } from "vitest";
+import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
+import { DEFAULTS, readSettings, settingsAttributes, writeSettings } from "../../src/lib/settings";
+import { store } from "./helpers";
+
+test("broken or older saved settings fall back to the defaults", () => {
+  expect(readSettings(store("{not json"))).toEqual(DEFAULTS);
+  expect(readSettings(store('{"v":0,"theme":"dark"}'))).toEqual(DEFAULTS);
+  expect(readSettings(store('{"v":1,"theme":"dark","size":"huge"}'))).toEqual({ ...DEFAULTS, theme: "dark" });
+});
+
+test("the defaults are medium size, the system's theme, church type, traditional English and reading spelling", () => {
+  expect(DEFAULTS).toEqual({ v: 1, size: "m", theme: "system", face: "church", english: "traditional",
+    spelling: "reading", today: false, interlinear: false });
+  expect(readSettings(store(null))).toEqual(DEFAULTS);
+  expect(readSettings(store("null"))).toEqual(DEFAULTS);
+  expect(readSettings(store("[1]"))).toEqual(DEFAULTS);
+});
+
+test("saved settings are read back as they were written", () => {
+  const s = store(null);
+  const mine = { ...DEFAULTS, size: "xl", theme: "dark", face: "plain", english: "modern", spelling: "manuscript",
+    today: true, interlinear: true, last: "MATT.6" } as const;
+  writeSettings(mine, s);
+  expect([...s.saved.keys()]).toEqual(["iskoni.settings"]);
+  expect(readSettings(s)).toEqual(mine);
+});
+
+test("a storage that refuses writes doesn't break the app", () => {
+  const full = { setItem: () => { throw new Error("QuotaExceededError"); } };
+  expect(() => writeSettings(DEFAULTS, full)).not.toThrow();
+});
+
+test("settings become the page's attributes", () => {
+  expect(settingsAttributes({ ...DEFAULTS, size: "l", theme: "dark", face: "plain" }))
+    .toEqual({ "data-size": "l", "data-theme": "dark", "data-face": "plain" });
+});
+
+// public/boot.js runs before the first paint, without imports. It must set what settingsAttributes sets.
+function boot(saved: string | null, storageThrows = false): Record<string, string> {
+  const attributes: Record<string, string> = {};
+  const localStorage = {
+    getItem: (key: string) => {
+      if (storageThrows) throw new Error("SecurityError");
+      return key === "iskoni.settings" ? saved : null;
+    },
+  };
+  const document = { documentElement: { setAttribute: (name: string, value: string) => { attributes[name] = value; } } };
+  runInNewContext(readFileSync(new URL("../../public/boot.js", import.meta.url), "utf8"), { localStorage, document });
+  return attributes;
+}
+
+test("boot.js sets the same attributes as the app", () => {
+  const cases = [null, "{not json", '{"v":0,"theme":"dark"}', '{"v":1,"theme":"dark","size":"huge"}',
+    '{"v":1,"size":"xl","theme":"light","face":"plain"}', '{"v":1,"size":"s","theme":"system","face":"church"}',
+    '{"v":1,"face":"fancy","theme":7}'];
+  for (const saved of cases) {
+    expect(boot(saved), String(saved)).toEqual(settingsAttributes(readSettings(store(saved))));
+  }
+  expect(boot('{"v":1,"theme":"dark"}', true)).toEqual(settingsAttributes(DEFAULTS));
+});

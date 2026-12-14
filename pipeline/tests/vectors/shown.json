@@ -1,0 +1,25 @@
+{
+  "about": "What the public app shows for a word, by its status. Drafts never appear: an old word made by rule or still a draft shows its manuscript form, and today's word shows its written-out form only when that is public. The pipeline (Python) and the app (TypeScript) both pass these cases. A today case without 'shown' shows no written-out form.",
+  "old": [
+    {"word": {"ms": "ꙇже", "rd": "иже"}, "spelling": "reading", "shown": "иже"},
+    {"word": {"ms": "и҃съ", "rd": "исоусъ", "rs": "corpus"}, "spelling": "reading", "shown": "исоусъ"},
+    {"word": {"ms": "б҃ъ", "rd": "богъ", "rs": "checked"}, "spelling": "reading", "shown": "богъ"},
+    {"word": {"ms": "г҃ла", "rd": "глагола", "rs": "exception"}, "spelling": "reading", "shown": "глагола"},
+    {"word": {"ms": "р҃", "rd": "р҃", "rs": "numeral"}, "spelling": "reading", "shown": "р҃"},
+    {"word": {"ms": "б҃же", "rd": "б҃же", "rs": "none"}, "spelling": "reading", "shown": "б҃же"},
+    {"word": {"ms": "и҃с", "rd": "исоусъ", "rs": "rule"}, "spelling": "reading", "shown": "и҃с"},
+    {"word": {"ms": "ст҃ꙑи", "rd": "свѧтꙑи", "rs": "draft"}, "spelling": "reading", "shown": "ст҃ꙑи"},
+    {"word": {"ms": "Ѡ҃че", "rd": "Отьче", "rs": "corpus"}, "spelling": "manuscript", "shown": "Ѡ҃че"},
+    {"word": {"ms": "ꙇже", "rd": "иже"}, "spelling": "manuscript", "shown": "ꙇже"},
+    {"word": {"ms": "и҃с", "rd": "исоусъ", "rs": "rule"}, "spelling": "manuscript", "shown": "и҃с"}
+  ],
+  "today": [
+    {"word": {"f": "на́шъ"}},
+    {"word": {"f": "бг҃ъ", "e": "бо́гъ", "es": "corpus"}, "shown": "бо́гъ"},
+    {"word": {"f": "бг҃ъ", "e": "бо́гъ", "es": "checked"}, "shown": "бо́гъ"},
+    {"word": {"f": "і҆и҃съ", "e": "і҆исꙋ́съ", "es": "exception"}, "shown": "і҆исꙋ́съ"},
+    {"word": {"f": "бг҃ъ", "e": "бо́гъ", "es": "rule"}},
+    {"word": {"f": "бг҃ъ", "e": "бо́гъ", "es": "draft"}},
+    {"word": {"f": "ѻ҆́ч҃е", "es": "none"}}
+  ]
+}

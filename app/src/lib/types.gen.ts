@@ -1,0 +1,385 @@
+// Written by scripts/types.mjs from pipeline/schemas. Do not edit.
+/**
+ * What the data holds: data/catalog.json. CC0. The texts with their facts and credits, and every chapter built: its verse count, the manuscripts with words in it, the verses without old text, and which bundle files exist.
+ */
+export interface Catalog {
+  schema: 1;
+  texts: {
+    [k: string]: {
+      title: string;
+      date: string;
+      script: string;
+      role: string;
+      license: string;
+      /**
+       * header fields of the treebank file: editors, annotators, the printed edition
+       */
+      credits?: {
+        [k: string]: string;
+      };
+    };
+  };
+  /**
+   * @minItems 1
+   */
+  chapters: {
+    key: string;
+    /**
+     * a psalm's Hebrew (and English) number
+     */
+    hebrew?: string;
+    /**
+     * canonical verses
+     */
+    verses: number;
+    /**
+     * manuscripts with words in the chapter
+     */
+    old: ("marianus" | "zogr" | "psal-sin")[];
+    /**
+     * canonical verses no manuscript gives
+     */
+    gaps: string[];
+    files: {
+      old: boolean;
+      links: boolean;
+      elis: boolean;
+      public: boolean;
+    };
+  }[];
+}
+
+/**
+ * Today's words of one chapter: data/ponomar/elis/<BOOK>/<n>.json. GPL-3.0. The Elizabeth Bible, one unit per group of its verse map, in order. Optional fields are left out when empty.
+ */
+export interface ElisChapter {
+  schema: 1;
+  chapter: string;
+  /**
+   * @minItems 1
+   */
+  units: {
+    /**
+     * canonical verses; empty when these verses have none
+     */
+    refs: string[];
+    /**
+     * the Elizabeth Bible's own verse numbers
+     *
+     * @minItems 1
+     */
+    src: string[];
+    w: {
+      id: string;
+      /**
+       * the form as printed, accents and marks kept
+       */
+      f: string;
+      /**
+       * an abbreviation written out, accents kept
+       */
+      e?: string;
+      /**
+       * how e was made; none: abbreviated and not written out; left out for a plain word
+       */
+      es?: "corpus" | "rule" | "draft" | "checked" | "exception" | "none";
+      /**
+       * search key: fold of e when es is one the public app shows (corpus, checked, exception), otherwise of f
+       */
+      k: string;
+      /**
+       * text before the word
+       */
+      b?: string;
+      /**
+       * text after the word
+       */
+      a?: string;
+    }[];
+    markers?: {
+      kind: "zachalo" | "other";
+      /**
+       * the reading's number
+       */
+      n?: number;
+      /**
+       * a marker that is not a reading division
+       */
+      text?: string;
+      /**
+       * index of the next word in w
+       */
+      at: number;
+    }[];
+    variants?: {
+      text: string;
+      /**
+       * number of words in w before it
+       */
+      at: number;
+    }[];
+  }[];
+}
+
+/**
+ * Meanings of Greek words: data/treebank/greek-lexicon.json. CC BY-NC-SA 4.0. Greek lemma, as the PROIEL treebank's Greek New Testament (proiel/greek-nt.xml) gives it, -> the brief meaning and Strong's number of Dodson's Greek-English lexicon (CC0).
+ */
+export interface GreekLexicon {
+  schema: 1;
+  entries: {
+    [k: string]: {
+      brief: string;
+      strongs?: string;
+    };
+  };
+}
+
+/**
+ * Today's headwords: data/treebank/headwords.json. CC BY-NC-SA 4.0. Lemma id -> the word of the Elizabeth Bible, by id, that shows the lemma in its dictionary form as the text most often spells it: the first such word in Bible order. The app shows that word as data/ponomar/elis gives it (its e where es is corpus, checked or exception, otherwise its f). Today's words are named by id only, so the list copies none of the GPL text. A candidate for a reviewer.
+ */
+export interface Headwords {
+  schema: 1;
+  today: {
+    [k: string]: string;
+  };
+}
+
+/**
+ * Dictionary words: data/treebank/lexicon.json. CC BY-NC-SA 4.0. One entry per lemma and part of speech of the manuscripts. Optional fields are left out when empty.
+ */
+export interface Lexicon {
+  schema: 1;
+  entries: {
+    [k: string]: {
+      /**
+       * with its homograph number: миръ#2
+       */
+      lemma: string;
+      /**
+       * headword: the lemma without the number
+       */
+      hw: string;
+      /**
+       * part of speech
+       */
+      p: string;
+      freq: number;
+      /**
+       * 1 = most frequent
+       */
+      rank: number;
+      /**
+       * the Greek lemmas its words translate, most frequent first, with counts
+       */
+      greek?: [string, number][];
+      /**
+       * the Greek lemma it usually translates
+       */
+      usually?: string;
+    };
+  };
+}
+
+/**
+ * Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json. CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. Optional fields are left out when empty.
+ */
+export interface LinksChapter {
+  schema: 1;
+  chapter: string;
+  /**
+   * @minItems 1
+   */
+  units: {
+    /**
+     * @minItems 1
+     */
+    refs: string[];
+    old: "marianus" | "zogr" | "psal-sin";
+    /**
+     * @minItems 1
+     */
+    pairs: {
+      o: string[];
+      n: string[];
+      t: "same" | "marks" | "sound" | "forms" | "words" | "text";
+      by: "rule" | "suggested";
+      s: number;
+    }[];
+    /**
+     * today's word id -> the grammar its linked old word carries over. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says
+     */
+    tags?: {
+      [k: string]: {
+        l: string;
+        p: string;
+        m: string;
+        from: string;
+        s: number;
+        /**
+         * the type of the pair the grammar came from; forms (another form of the word) and words (another word) mean the grammar carried over is a guess to flag
+         */
+        t: "same" | "marks" | "sound" | "forms" | "words";
+      };
+    };
+  }[];
+}
+
+/**
+ * Occurrences of dictionary words: data/treebank/occ/<xx>.json. CC BY-NC-SA 4.0. Lemma id -> [canonical verse, old token id], in canonical order. A shard holds the lemma ids whose characters 2-3 are xx.
+ */
+export interface Occurrences {
+  schema: 1;
+  occ: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: [string, string][];
+  };
+}
+
+/**
+ * Old words of one chapter, by manuscript: data/treebank/old/<BOOK>/<n>.json. CC BY-NC-SA 4.0. Each manuscript's verse groups, in the order of its verse map, with its words in manuscript order. Optional fields are left out when empty.
+ */
+export interface OldChapter {
+  schema: 1;
+  chapter: string;
+  manuscripts: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: {
+      /**
+       * canonical verses; empty when the manuscript's verses have none
+       */
+      refs: string[];
+      /**
+       * the manuscript's own verse numbers
+       *
+       * @minItems 1
+       */
+      src: string[];
+      /**
+       * @minItems 1
+       */
+      w: {
+        id: string;
+        /**
+         * manuscript form, as the edition prints it
+         */
+        ms: string;
+        /**
+         * reading form: abbreviations written out, marks dropped
+         */
+        rd: string;
+        /**
+         * how the reading form was made; left out for a plain word
+         */
+        rs?: "corpus" | "rule" | "draft" | "checked" | "exception" | "numeral" | "none";
+        /**
+         * the text whose spelling the reading form takes, a key of the catalog's texts; left out when it is the manuscripts' own
+         */
+        rsrc?: "supr";
+        /**
+         * search key: fold of the reading form
+         */
+        k: string;
+        /**
+         * lemma id
+         */
+        l: string;
+        /**
+         * part of speech
+         */
+        p: string;
+        /**
+         * morphology, 10 characters
+         */
+        m: string;
+        /**
+         * linked Greek token
+         */
+        g?: string;
+        /**
+         * text before the word
+         */
+        b?: string;
+        /**
+         * text after the word
+         */
+        a?: string;
+      }[];
+    }[];
+  };
+  /**
+   * Canonical verse -> the manuscript read for it. Verses without one are gaps.
+   */
+  primary: {
+    [k: string]: "marianus" | "zogr" | "psal-sin";
+  };
+  /**
+   * The Greek words this chapter's old words are linked to, by Greek token id.
+   */
+  greek?: {
+    [k: string]: {
+      /**
+       * form
+       */
+      f: string;
+      /**
+       * lemma
+       */
+      l: string;
+      /**
+       * part of speech
+       */
+      p: string;
+      /**
+       * morphology, 10 characters
+       */
+      m: string;
+    };
+  };
+}
+
+/**
+ * Translations and Greek verses of one chapter: data/public/text/<BOOK>/<n>.json. Public domain. Gospel chapters hold kjv, web and grc (the Patriarchal Text); Psalms hold brenton, lxx2012 and grc (Brenton's Greek Septuagint). Each text's verse groups follow its verse map.
+ */
+export interface PublicChapter {
+  schema: 1;
+  chapter: string;
+  texts: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: {
+      /**
+       * canonical verses; empty when these verses have none
+       */
+      refs: string[];
+      /**
+       * the text's own verse numbers
+       *
+       * @minItems 1
+       */
+      src: string[];
+      t: string;
+      /**
+       * Patriarchal Text only: words left unaccented, for a reviewer
+       */
+      ua?: number;
+    }[];
+  };
+}
+
+/**
+ * Search keys: data/treebank/search/<s>.json and data/ponomar/search/<s>.json. A folded search key -> lemma ids (treebank) or canonical verses (ponomar), sorted, each once. A shard holds the keys whose first character is s, or that start outside а-я (shard _).
+ */
+export interface SearchShard {
+  schema: 1;
+  keys: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: string[];
+  };
+}

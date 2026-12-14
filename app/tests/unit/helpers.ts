@@ -1,4 +1,5 @@
-import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
+import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { vi } from "vitest";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 
@@ -11,4 +12,26 @@ export function tmpDir(files: Record<string, string>): string {
     writeFileSync(path, text);
   }
   return root;
+}
+
+/** A test vector file shared with the pipeline: pipeline/tests/vectors/<name>. */
+export function vectors(name: string): any {
+  return JSON.parse(readFileSync(new URL(`../../../pipeline/tests/vectors/${name}`, import.meta.url), "utf8"));
+}
+
+/** A storage holding one saved settings value (or none), that remembers what is written to it. */
+export function store(saved: string | null): Pick<Storage, "getItem" | "setItem"> & { saved: Map<string, string> } {
+  const items = new Map<string, string>();
+  if (saved !== null) items.set("iskoni.settings", saved);
+  return { saved: items, getItem: (key) => items.get(key) ?? null, setItem: (key, value) => void items.set(key, value) };
+}
+
+/** Replaces fetch with one that answers every request with `status` (and `body`), counting the calls. */
+export function mockFetch(status: number, body: unknown = {}): { calls: string[] } {
+  const calls: string[] = [];
+  vi.stubGlobal("fetch", async (url: string) => {
+    calls.push(String(url));
+    return new Response(JSON.stringify(body), { status });
+  });
+  return { calls };
 }
