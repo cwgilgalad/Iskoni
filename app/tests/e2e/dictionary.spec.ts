@@ -1,0 +1,80 @@
+// Dictionary pages, against the built site with the real data (npm run data first).
+import { expect, test, type Locator, type Page } from "@playwright/test";
+
+const PATER_LEMMA = "πατήρ"; // πατήρ
+
+// What a sighted reader sees: the text without what is there only for screen readers
+const seen = (l: Locator) =>
+  l.evaluate((el) => {
+    const copy = el.cloneNode(true) as HTMLElement;
+    copy.querySelectorAll(".visually-hidden").forEach((x) => x.remove());
+    return (copy.textContent ?? "").replace(/\s+/g, " ").trim();
+  });
+const exactly = (text: string) => new RegExp(`^${text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`);
+const group = (page: Page, chapter: string) =>
+  page.locator("details.occ").filter({ has: page.locator("summary .ch", { hasText: exactly(chapter) }) });
+
+test("the dictionary page for отьць", async ({ page }) => {
+  await page.goto("word/?l=L18ab257755");
+  const h1 = page.getByRole("heading", { level: 1 });
+  expect(await seen(h1)).toBe("отьць");
+  await expect(page).toHaveTitle("отьць · Iskoni");
+  await expect(page.locator(".pos")).toHaveText("noun");
+  await expect(page.locator(".freq")).toHaveText("335 times · the 41st most common word");
+  // the Greek-based meaning, labeled, then the Greek equivalents with counts and meanings
+  await expect(page.locator(".meaning")).toContainText(`Usually translates Greek ${PATER_LEMMA}: father, Father, ancestor`);
+  await expect(page.locator(".meaning .src")).toHaveText("Dodson's Greek–English lexicon, not yet checked");
+  await expect(page.locator(".greek-list li").first()).toContainText(`${PATER_LEMMA} 303`);
+  await expect(page.locator(".greek-list li").first()).toContainText("father, Father, ancestor");
+  // the forms: the vocative singular cell holds Отьче
+  const table = page.locator("table.forms").first();
+  await expect(table.locator("caption")).toHaveText("noun");
+  await expect(table.locator("thead th")).toHaveText(["singular", "dual", "plural"]);
+  const vocative = table.locator("tbody tr").nth(6);
+  await expect(vocative.locator("th")).toHaveText("vocative");
+  expect(await seen(vocative.locator("td").first())).toContain("Отьче 4");
+  // occurrences, grouped by chapter with counts, in canonical order
+  const first = page.locator("details.occ summary").first();
+  await expect(first.locator(".ch")).toHaveText("Matthew 4");
+  await expect(group(page, "Matthew 6").locator("summary .n")).toHaveText("23");
+  await expect(page.getByRole("link", { name: "Report a mistake" })).toHaveAttribute("href", /L18ab257755/);
+});
+
+test("occurrences open the verse in the reader", async ({ page }) => {
+  await page.goto("word/?l=L18ab257755");
+  const matt6 = group(page, "Matthew 6");
+  await matt6.locator("summary").click();
+  const v9 = matt6.getByRole("link", { name: "Matthew 6:9", exact: true }).first();
+  await expect(v9).toBeVisible();
+  // each verse's words, with the word marked
+  const item = matt6.locator("li").filter({ has: page.getByRole("link", { name: "Matthew 6:9", exact: true }) }).first();
+  expect(await seen(item.locator("mark").first())).toMatch(/^(Отьче|Ѡтьче)$/);
+  await v9.click();
+  await expect(page).toHaveURL(/read\/\?c=MATT\.6&v=9(&|$)/);
+  await expect(page.getByRole("group", { name: "Matthew 6:9", exact: true })).toHaveClass(/\bhl\b/);
+});
+
+test("a placeholder's page says its dictionary form is not settled", async ({ page }) => {
+  await page.goto("word/?l=Lfb30db639a");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Dictionary form not settled yet");
+  await expect(page.locator("table.forms")).toContainText("Вѣхъ");
+  await expect(group(page, "Psalm 24 (25)").locator("summary .n")).toHaveText("1");
+  await expect(page.locator("main")).not.toContainText("FIXME");
+  await expect(page).not.toHaveTitle(/FIXME/);
+});
+
+test("an unknown word id says so", async ({ page }) => {
+  for (const address of ["word/?l=L0000000000", "word/?l=nonsense", "word/"]) {
+    await page.goto(address);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("No such dictionary word");
+    await expect(page).toHaveTitle("No such dictionary word · Iskoni");
+    await expect(page.getByRole("link", { name: "Search the dictionary" })).toHaveAttribute("href", /search\/$/);
+  }
+});
+
+test("a word's page fits 320 pixels without sideways scrolling", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto("word/?l=L2c3ee644a1");
+  await expect(page.locator("table.forms").first()).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

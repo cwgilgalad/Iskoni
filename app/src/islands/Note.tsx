@@ -3,17 +3,15 @@
 // or a tap outside closes it, and focus goes back to the word. It ends with "Report a mistake".
 import type { ComponentChildren, RefObject } from "preact";
 import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
-import { loadVersion, reportText, reportUrl, type Report, type Version } from "../lib/report";
 import Cu from "./Cu";
-
-export type NoteReport = Omit<Report, "app" | "data">;
+import ReportLinks, { type PageReport } from "./ReportLinks";
 
 type Props = {
   wordId: string; // the word's data-id in the passage
   kind: "old" | "today"; // which typeface its Slavonic takes
   within: RefObject<HTMLElement | null>; // the positioned element the note is placed in
   form: string; // the word as shown, which names the note
-  report: NoteReport;
+  report: PageReport;
   onClose: (returnFocus: boolean) => void;
   children: ComponentChildren;
 };
@@ -106,41 +104,6 @@ export default function Note({ wordId, kind, within, form, report, onClose, chil
       </div>
       {children}
       <ReportLinks report={report} />
-    </div>
-  );
-}
-
-function ReportLinks({ report }: { report: NoteReport }) {
-  const [version, setVersion] = useState<Version>();
-  const [copied, setCopied] = useState<"yes" | "no">();
-  useEffect(() => {
-    let live = true;
-    loadVersion().then((v) => live && setVersion(v));
-    return () => {
-      live = false;
-    };
-  }, []);
-  const full: Report = { ...report, app: version?.app ?? "unknown", data: version?.data ?? "unknown" };
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(reportText(full));
-      setCopied("yes");
-    } catch {
-      setCopied("no");
-    }
-  };
-  return (
-    <div class="report">
-      <a href={reportUrl(full)} target="_blank" rel="noopener noreferrer">
-        Report a mistake
-      </a>
-      <button type="button" class="copy" onClick={copy}>
-        Copy the report
-      </button>
-      <span class="soft" role="status">
-        {copied === "yes" ? "Copied." : copied === "no" ? "Couldn't copy. Select the report below and copy it." : ""}
-      </span>
-      {copied === "no" && <textarea readOnly rows={7} aria-label="The report" value={reportText(full)} />}
     </div>
   );
 }

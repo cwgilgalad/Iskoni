@@ -1,0 +1,11 @@
+---
+// A dictionary word's page: a shell. The word is named in the address (word/?l=L18ab257755), and the
+// island fetches it at run time, so no page holds any data.
+import Base from "../layouts/Base.astro";
+import Dictionary from "../islands/Dictionary";
+import "../styles/dictionary.css";
+---
+<Base title="Dictionary">
+  <Dictionary client:load />
+  <noscript><p>The dictionary needs JavaScript to load the word.</p></noscript>
+</Base>

@@ -81,7 +81,7 @@ export type Part = { text: string; lang?: "cu" | "grc" };
 
 /**
  * The note's meaning line: "Greek πάτερ (πατήρ): father, Father, ancestor" for a linked word (the
- * lemma only where it differs from the form), "usually translates Greek ἐλεέω: I pity, have mercy on"
+ * lemma only where it differs from the form), "Usually translates Greek ἐλεέω: I pity, have mercy on"
  * otherwise, the Greek alone without a meaning, and "No meaning yet." with no Greek at all.
  */
 export function meaningParts(f: GreekFact | undefined): Part[] {
@@ -89,7 +89,7 @@ export function meaningParts(f: GreekFact | undefined): Part[] {
   const parts: Part[] =
     f.how === "linked" && f.form
       ? [{ text: "Greek " }, { text: f.form, lang: "grc" }]
-      : [{ text: "usually translates Greek " }, { text: f.lemma, lang: "grc" }];
+      : [{ text: "Usually translates Greek " }, { text: f.lemma, lang: "grc" }];
   if (f.how === "linked" && f.form && f.form.normalize("NFC") !== f.lemma.normalize("NFC")) {
     parts.push({ text: " (" }, { text: f.lemma, lang: "grc" }, { text: ")" });
   }

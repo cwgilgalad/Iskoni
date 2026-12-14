@@ -137,3 +137,9 @@ a { color: var(--red); text-underline-offset: 0.15em; }
     scroll-behavior: auto !important;
   }
 }
+
+/* "Report a mistake" and "Copy the report", at the end of every note and dictionary page */
+.report { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font-size: 0.85rem; }
+.report a { color: var(--red); }
+.report .copy { padding: 0; border: 0; background: none; font: inherit; color: var(--red); cursor: pointer; }
+.report textarea { flex-basis: 100%; font: inherit; font-size: 0.8rem; }

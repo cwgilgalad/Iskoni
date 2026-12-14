@@ -38,7 +38,7 @@
 .note .src, .note .grammar, .note .dict { color: var(--soft); }
 .note .src { font-size: 0.8rem; }
 .note .dict a { color: inherit; }
-.note .more, .note .copy {
+.note .more {
   margin-top: 8px; padding: 0; border: 0; background: none;
   font: inherit; font-size: 0.85rem; color: var(--red); cursor: pointer;
 }
@@ -49,10 +49,4 @@
 .note .detail ul { margin: 2px 0 0; padding-left: 1.1rem; }
 .note .lab { margin-right: 4px; color: var(--soft); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
 .note code { font-size: 0.85rem; }
-.note .report {
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px;
-  margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 0.85rem;
-}
-.note .report a { color: var(--red); }
-.note .report .copy { margin: 0; }
-.note .report textarea { flex-basis: 100%; font: inherit; font-size: 0.8rem; }
+.note .report { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }

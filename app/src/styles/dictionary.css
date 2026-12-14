@@ -1,0 +1,31 @@
+/* A dictionary word's page */
+.dictionary h1 { font-size: 1.4rem; font-weight: 600; margin: 0.25rem 0 0.25rem; }
+.dictionary h1.headword { font-family: var(--font-old); font-size: 2.1rem; font-weight: normal; }
+.dictionary h1 sup { font-family: var(--serif); font-size: 0.45em; margin-left: 0.1em; }
+.dictionary .pos { margin: 0; color: var(--soft); }
+.dictionary .freq { margin: 0.1rem 0 1rem; color: var(--soft); font-size: 0.9rem; }
+.dictionary h2 { font-size: 1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
+.dictionary [lang="grc"] { font-family: var(--serif); }
+.dictionary .meaning p { margin: 0; }
+.dictionary .meaning .src { color: var(--soft); font-size: 0.8rem; margin-top: 0.1rem; }
+.dictionary .n { color: var(--soft); font-size: 0.85em; font-variant-numeric: tabular-nums; }
+.greek-list { list-style: none; margin: 0; padding: 0; }
+.greek-list li { margin: 0.2rem 0; }
+.greek-list .gloss { color: var(--soft); }
+
+.table-wrap { position: relative; max-width: 100%; overflow-x: auto; margin: 0 0 1rem; }
+table.forms { border-collapse: collapse; font-size: 0.95rem; }
+table.forms caption { text-align: left; font-weight: 600; padding: 0 0 0.35rem; }
+table.forms th, table.forms td { padding: 0.3rem 0.65rem 0.3rem 0; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+table.forms thead th, table.forms tbody th { color: var(--soft); font-weight: normal; font-size: 0.85rem; white-space: nowrap; }
+table.forms .f { display: block; white-space: nowrap; }
+table.forms .cu, .occ-text { font-family: var(--font-old); }
+table.forms .cu { font-size: 1.1em; }
+
+details.occ { border-bottom: 1px solid var(--line); }
+details.occ summary { cursor: pointer; padding: 0.45rem 0; }
+details.occ ul { list-style: none; margin: 0 0 0.75rem; padding: 0; }
+details.occ li { margin: 0.6rem 0; }
+.occ-text { margin: 0.15rem 0 0; font-size: 1.2rem; line-height: 1.6; overflow-wrap: anywhere; }
+.occ-text mark { background: var(--sel); color: inherit; border-radius: 3px; padding: 0 2px; }
+.page-report { margin-top: 2rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }

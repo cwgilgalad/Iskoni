@@ -119,7 +119,7 @@ test("the meaning line names the lemma only where it differs from the form", () 
   expect(text(meaningParts({ form: PATER, lemma: PATER_LEMMA, brief, how: "linked" }))).toBe(`Greek ${PATER} (${PATER_LEMMA}): ${brief}`);
   expect(text(meaningParts({ form: PATER_LEMMA, lemma: PATER_LEMMA, brief, how: "linked" }))).toBe(`Greek ${PATER_LEMMA}: ${brief}`);
   expect(text(meaningParts({ lemma: ELEEO, brief: "I pity, have mercy on", how: "usually" }))).toBe(
-    `usually translates Greek ${ELEEO}: I pity, have mercy on`,
+    `Usually translates Greek ${ELEEO}: I pity, have mercy on`,
   );
   // without a meaning, the Greek alone; with no Greek at all, says so
   expect(text(meaningParts({ form: BOANERGES, lemma: BOANERGES, how: "linked" }))).toBe(`Greek ${BOANERGES}`);
