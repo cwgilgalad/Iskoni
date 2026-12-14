@@ -1,0 +1,40 @@
+---
+// The frame of every page. Pages hold no data: each one's island fetches what it shows.
+import "../styles/base.css";
+
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title === "Iskoni" ? title : `${title} · Iskoni`}</title>
+    <meta name="description" content="Read the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word." />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)" />
+    <link rel="manifest" href={`${base}manifest.webmanifest`} />
+    <script is:inline src={`${base}boot.js`}></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the text</a>
+    <header class="site">
+      <a class="mark" href={base} lang="cu">Искони</a>
+      <nav aria-label="Main">
+        <a href={base}>Read</a>
+        <a href={`${base}search/`}>Search</a>
+        <a href={`${base}settings/`}>Settings</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site">
+      <a href={`${base}sources/`}>Sources and licenses</a>
+    </footer>
+  </body>
+</html>

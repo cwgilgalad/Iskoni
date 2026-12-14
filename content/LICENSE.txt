@@ -1,0 +1,8 @@
+This folder (content/) holds Iskoni's own lessons, notes, meanings, exercises and grammar
+wording. It is licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You may share and adapt it, also commercially, as long as you give credit and share your
+adaptations under the same license. It holds no text from the treebanks, from Ponomar or from
+any other source.

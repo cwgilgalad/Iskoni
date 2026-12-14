@@ -1,0 +1,129 @@
+/* The mockups' palette, by role. Dark mode keeps the roles and swaps the values. */
+:root {
+  --ink: #1d1b18;
+  --soft: #6b665e;
+  --line: #e6e1d8;
+  --paper: #fbfaf7;
+  --card: #ffffff;
+  --red: #a33a2a;
+  --hl: #f3ead9;
+  --serif: "Gentium Plus", Georgia, "Times New Roman", serif;
+  --gap: 1rem;
+  color-scheme: light;
+}
+html[data-theme="dark"] {
+  --ink: #ece7de;
+  --soft: #a59e92;
+  --line: #3a362f;
+  --paper: #171512;
+  --card: #211e1a;
+  --red: #e0826f;
+  --hl: #3a2f22;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    --ink: #ece7de;
+    --soft: #a59e92;
+    --line: #3a362f;
+    --paper: #171512;
+    --card: #211e1a;
+    --red: #e0826f;
+    --hl: #3a2f22;
+    color-scheme: dark;
+  }
+}
+
+/* Text size, from the settings (data-size on <html>). */
+html { font-size: 100%; }
+html[data-size="s"] { font-size: 93.75%; }
+html[data-size="l"] { font-size: 112.5%; }
+html[data-size="xl"] { font-size: 125%; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Room for an iPhone's notch and home bar (viewport-fit=cover). */
+header.site, main, footer.site {
+  padding-left: max(var(--gap), env(safe-area-inset-left));
+  padding-right: max(var(--gap), env(safe-area-inset-right));
+}
+header.site { padding-top: max(0.75rem, env(safe-area-inset-top)); }
+footer.site { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+
+main {
+  display: block;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  outline: none;
+}
+
+header.site {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+header.site .mark {
+  color: var(--red);
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+header.site nav { display: flex; gap: 1rem; }
+header.site nav a, footer.site a { color: var(--ink); }
+
+footer.site {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+
+a { color: var(--red); text-underline-offset: 0.15em; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+.skip {
+  position: absolute;
+  left: 0.5rem;
+  top: -3rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  z-index: 10;
+}
+.skip:focus { top: 0.5rem; }
+
+.soft { color: var(--soft); }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

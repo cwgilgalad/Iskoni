@@ -19,6 +19,20 @@ python3 -m venv .venv && .venv/bin/pip install -e "pipeline[dev]"
 - `build --only "MATT 6,PS 50"` builds just those chapters, for a quick look.
 - `build --previous OLD/id-manifest.json` also checks that every dictionary word of an earlier build keeps its id, or that `data-src/public/id-migrations.json` moves the id to a new one, so that learners' saved words carry over.
 
+## Running the app
+
+The app in `app/` is a static website that reads the data in the browser. It needs Node 22.23.4 or later, and the data built as above.
+
+```sh
+cd app
+npm ci
+npm run data      # copies build/data and content/ into public/ (ISKONI_DATA names another data folder)
+npm run dev       # serves the app at http://localhost:4321/
+npm test          # unit tests
+npm run build     # writes the site to dist/ and checks that no code file carries data
+npm run e2e       # end-to-end tests against the built site
+```
+
 ## Licenses
 
 Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.
@@ -32,6 +46,7 @@ build/data/ponomar/   GPL-3.0          the Elizabeth Bible text, split into word
 build/data/public/    public domain    English translations, Greek texts
 content/              CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
 app/                  GPL-3.0          the code
+app/public/fonts/     SIL OFL 1.1      the typefaces, each with its license text
 ```
 
 Whatever is derived from the treebanks stays under their license, even where it concerns today's text: the grammar carried to today's words and the list of today's headwords live in `build/data/treebank/` and name today's words by id only, copying none of their text. Nothing derived from the treebanks goes in `build/data/ponomar/`.
