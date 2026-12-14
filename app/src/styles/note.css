@@ -1,0 +1,58 @@
+/* The word note: a popover next to the word above 640 pixels, a sheet at the bottom of the screen at
+   640 or below, as in the mockup */
+.reader { position: relative; }
+
+.note {
+  position: absolute; z-index: 20;
+  width: min(340px, calc(100% - 24px));
+  background: var(--card); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(40 30 10 / 0.14);
+  padding: 12px 14px; font-size: 0.9rem; line-height: 1.45;
+}
+.note.sheet {
+  position: fixed; left: 0; right: 0; top: auto; bottom: 0; width: auto;
+  max-height: 65vh; overflow: auto; overscroll-behavior: contain;
+  border-radius: 16px 16px 0 0; border-bottom: 0;
+  box-shadow: 0 -8px 24px rgb(40 30 10 / 0.18);
+  padding: 12px max(14px, env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .note.sheet { animation: note-rise 0.18s ease-out; }
+}
+@keyframes note-rise { from { transform: translateY(100%); } }
+
+.note .head { display: flex; align-items: baseline; gap: 8px; }
+.note .form { margin: 0; font-size: 1.45rem; font-weight: normal; line-height: 1.3; overflow-wrap: anywhere; }
+.note.old .cu { font-family: var(--font-old); }
+.note.today .cu { font-family: var(--font-today); }
+.note .cu { font-size: 1.15em; }
+.note .form .cu { font-size: inherit; }
+.note .x {
+  margin-left: auto; padding: 0 4px; border: 0; background: none;
+  font: inherit; font-size: 1.4rem; line-height: 1; color: var(--soft); cursor: pointer;
+}
+.note p { margin: 4px 0 0; }
+.note .gloss { font-weight: 600; }
+.note [lang="grc"] { font-family: var(--serif); }
+.note .src, .note .grammar, .note .dict { color: var(--soft); }
+.note .src { font-size: 0.8rem; }
+.note .dict a { color: inherit; }
+.note .more, .note .copy {
+  margin-top: 8px; padding: 0; border: 0; background: none;
+  font: inherit; font-size: 0.85rem; color: var(--red); cursor: pointer;
+}
+.note .more::after { content: " ▾"; }
+.note .more[aria-expanded="true"]::after { content: " ▴"; }
+.note .detail { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 0.85rem; }
+.note .detail .line { margin: 0 0 6px; }
+.note .detail ul { margin: 2px 0 0; padding-left: 1.1rem; }
+.note .lab { margin-right: 4px; color: var(--soft); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.note code { font-size: 0.85rem; }
+.note .report {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px;
+  margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 0.85rem;
+}
+.note .report a { color: var(--red); }
+.note .report .copy { margin: 0; }
+.note .report textarea { flex-basis: 100%; font: inherit; font-size: 0.8rem; }

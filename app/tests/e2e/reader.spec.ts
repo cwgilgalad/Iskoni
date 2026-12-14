@@ -138,8 +138,9 @@ test("Psalm 118 shows all 176 verses and a note opens in the last", async ({ pag
   await expect(page.locator(".row")).toHaveCount(176);
   const word = words(page, "Psalm 118:176").first();
   await word.click();
-  // Task 7 opens the note; here the word is marked as the one chosen
   await expect(word).toHaveClass(/\bsel\b/);
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect(page.getByRole("dialog")).toBeInViewport();
 });
 
 test("the edition's brackets print as they are", async ({ page }) => {

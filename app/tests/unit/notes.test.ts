@@ -1,5 +1,7 @@
 import { expect, test } from "vitest";
-import { greekFact, headword, interlinearGreek, otherManuscript } from "../../src/lib/notes";
+import {
+  editionOf, greekFact, headword, interlinearGreek, meaningParts, otherManuscript, ownNumbers, readingSource, type Part,
+} from "../../src/lib/notes";
 import type { GreekLexicon, Lexicon, OldChapter, OldWord } from "../../src/lib/types";
 import { wording } from "./helpers";
 
@@ -107,4 +109,63 @@ test("Interlinear gives a word's linked Greek, or the Greek its dictionary word 
   // быти has no usual Greek here, and the Psalter has no links at all
   expect(interlinearGreek(word("zogr:10", undefined, BE), ch, lex)).toBeUndefined();
   expect(interlinearGreek(word("psal-sin:1"), { ...ch, greek: undefined }, lex)).toEqual({ text: PATER_LEMMA, how: "usually" });
+});
+
+const ELEEO = "\u1f10\u03bb\u03b5\u03ad\u03c9"; // ἐλεέω
+const text = (parts: Part[]) => parts.map((p) => p.text).join("");
+
+test("the meaning line names the lemma only where it differs from the form", () => {
+  const brief = "father, Father, ancestor";
+  expect(text(meaningParts({ form: PATER, lemma: PATER_LEMMA, brief, how: "linked" }))).toBe(`Greek ${PATER} (${PATER_LEMMA}): ${brief}`);
+  expect(text(meaningParts({ form: PATER_LEMMA, lemma: PATER_LEMMA, brief, how: "linked" }))).toBe(`Greek ${PATER_LEMMA}: ${brief}`);
+  expect(text(meaningParts({ lemma: ELEEO, brief: "I pity, have mercy on", how: "usually" }))).toBe(
+    `usually translates Greek ${ELEEO}: I pity, have mercy on`,
+  );
+  // without a meaning, the Greek alone; with no Greek at all, says so
+  expect(text(meaningParts({ form: BOANERGES, lemma: BOANERGES, how: "linked" }))).toBe(`Greek ${BOANERGES}`);
+  expect(text(meaningParts(undefined))).toBe("No meaning yet.");
+  // the Greek is marked as Greek, and only the Greek
+  const parts = meaningParts({ form: PATER, lemma: PATER_LEMMA, brief, how: "linked" });
+  expect(parts.filter((p) => p.lang === "grc").map((p) => p.text)).toEqual([PATER, PATER_LEMMA]);
+});
+
+test("a manuscript's edition is named from the catalog's credits", () => {
+  const jagic = { "printed-text-editor": "Vatroslav Jagi\u0107", "printed-text-place": "Berlin", "printed-text-date": "1883" };
+  expect(editionOf(jagic)).toBe("Vatroslav Jagi\u0107 (Berlin, 1883)");
+  expect(editionOf({ "printed-text-editor": "S.N. Sever\u2019janov" })).toBe("S.N. Sever\u2019janov");
+  expect(editionOf({ annotator: "Andrea Di Manno (253 sentences)" })).toBeUndefined();
+  expect(editionOf(undefined)).toBeUndefined();
+});
+
+test("a manuscript's own verse numbers show only where they differ", () => {
+  const w = [word("marianus:1")];
+  expect(ownNumbers({ refs: ["MATT 10.30", "MATT 10.31"], src: ["MATT 10.30"], w })).toBe("10:30");
+  expect(ownNumbers({ refs: [], src: ["PS 71.20"], w })).toBe("71:20");
+  expect(ownNumbers({ refs: ["MATT 6.9"], src: ["MATT 6.9"], w })).toBeUndefined();
+});
+
+test("a note says where the reading spelling comes from and whether it is checked", () => {
+  const titleOf = (id: string) => (id === "supr" ? "Codex Suprasliensis" : id);
+  const w = (ms: string, rd: string, rs?: OldWord["rs"], rsrc?: OldWord["rsrc"]) =>
+    ({ ms, rd, ...(rs ? { rs } : {}), ...(rsrc ? { rsrc } : {}) });
+  const reading = (x: ReturnType<typeof w>) => readingSource(x, "reading", titleOf);
+  expect(reading(w("\u0460\u0483\u0447\u0435", "\u041e\u0442\u044c\u0447\u0435", "corpus"))).toBe(
+    "the abbreviation written out as the manuscripts spell the word in full",
+  );
+  expect(reading(w("\u0433\u0483\u044c", "\u0433\u043e\u0441\u043f\u043e\u0434\u044c", "corpus", "supr"))).toBe(
+    "the abbreviation written out as Codex Suprasliensis spells the word in full",
+  );
+  expect(reading(w("x\u0483", "xx", "checked"))).toBe("the abbreviation written out by hand and checked");
+  expect(reading(w("x\u0483", "xx", "exception"))).toBe("the abbreviation written out by hand and checked");
+  for (const rs of ["rule", "draft"] as const) {
+    expect(reading(w("x\u0483", "xx", rs))).toBe("the manuscript's spelling, since the abbreviation's written-out form hasn't been checked yet");
+  }
+  expect(reading(w("\ua646\u0485", "\u0418"))).toBe("the manuscript's word in standard letters, without its marks");
+  expect(reading(w("\u0440\u0483", "\u0440\u0483", "numeral"))).toBe("a number, written with letters");
+  expect(reading(w("\u0434\u0483\u0441\u0445\u044c", "\u0434\u0483\u0441\u0445\u044c", "none"))).toBe(
+    "an abbreviation left as the manuscript writes it",
+  );
+  // nothing to say for a plain word, or where the manuscript's spelling was asked for
+  expect(reading(w("\u043d\u0430", "\u043d\u0430"))).toBeUndefined();
+  expect(readingSource(w("\u0460\u0483\u0447\u0435", "\u041e\u0442\u044c\u0447\u0435", "corpus"), "manuscript", titleOf)).toBeUndefined();
 });

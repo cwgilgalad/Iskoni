@@ -1,7 +1,7 @@
 // The facts a word's note shows: its dictionary form, the Greek it translates, and the same word
 // in the other manuscript.
 import { describe, type Wording } from "./grammar";
-import type { GreekLexicon, Lexicon, LexiconEntry, Manuscript, OldChapter, OldWord } from "./types";
+import type { GreekLexicon, Lexicon, LexiconEntry, Manuscript, OldChapter, OldGroup, OldWord } from "./types";
 
 export type Headword = { text: string; homograph?: string; settled: boolean };
 
@@ -74,4 +74,69 @@ export function otherManuscript(w: OldWord, ch: OldChapter, ms: Manuscript): { m
     }
   }
   return undefined;
+}
+
+/** A piece of a note's text, marked with its language where it isn't English. */
+export type Part = { text: string; lang?: "cu" | "grc" };
+
+/**
+ * The note's meaning line: "Greek πάτερ (πατήρ): father, Father, ancestor" for a linked word (the
+ * lemma only where it differs from the form), "usually translates Greek ἐλεέω: I pity, have mercy on"
+ * otherwise, the Greek alone without a meaning, and "No meaning yet." with no Greek at all.
+ */
+export function meaningParts(f: GreekFact | undefined): Part[] {
+  if (!f) return [{ text: "No meaning yet." }];
+  const parts: Part[] =
+    f.how === "linked" && f.form
+      ? [{ text: "Greek " }, { text: f.form, lang: "grc" }]
+      : [{ text: "usually translates Greek " }, { text: f.lemma, lang: "grc" }];
+  if (f.how === "linked" && f.form && f.form.normalize("NFC") !== f.lemma.normalize("NFC")) {
+    parts.push({ text: " (" }, { text: f.lemma, lang: "grc" }, { text: ")" });
+  }
+  if (f.brief) parts.push({ text: `: ${f.brief}` });
+  return parts;
+}
+
+/** The printed edition a manuscript's electronic text follows, from the catalog's credits: "Vatroslav Jagić (Berlin, 1883)". */
+export function editionOf(credits: Readonly<Record<string, string>> | undefined): string | undefined {
+  const editor = credits?.["printed-text-editor"];
+  if (!editor) return undefined;
+  const where = [credits["printed-text-place"], credits["printed-text-date"]].filter(Boolean).join(", ");
+  return where ? `${editor} (${where})` : editor;
+}
+
+/** A manuscript's own numbers for a group of verses ("10:30"), where they differ from the canonical ones. */
+export function ownNumbers(g: OldGroup): string | undefined {
+  if (g.src.join(" ") === g.refs.join(" ")) return undefined;
+  return g.src.map((s) => s.slice(s.indexOf(" ") + 1).replace(".", ":")).join(", ");
+}
+
+/**
+ * Where the reading spelling of a word comes from, and whether it is checked, for the note's sources.
+ * Nothing for a plain word, or when the manuscript's spelling is the one asked for.
+ */
+export function readingSource(
+  w: Pick<OldWord, "ms" | "rd" | "rs" | "rsrc">,
+  spelling: "reading" | "manuscript",
+  titleOf: (id: string) => string,
+): string | undefined {
+  if (spelling !== "reading") return undefined;
+  switch (w.rs) {
+    case "corpus":
+      return w.rsrc
+        ? `the abbreviation written out as ${titleOf(w.rsrc)} spells the word in full`
+        : "the abbreviation written out as the manuscripts spell the word in full";
+    case "checked":
+    case "exception":
+      return "the abbreviation written out by hand and checked";
+    case "rule":
+    case "draft":
+      return "the manuscript's spelling, since the abbreviation's written-out form hasn't been checked yet";
+    case "numeral":
+      return "a number, written with letters";
+    case "none":
+      return "an abbreviation left as the manuscript writes it";
+    default:
+      return w.rd === w.ms ? undefined : "the manuscript's word in standard letters, without its marks";
+  }
 }

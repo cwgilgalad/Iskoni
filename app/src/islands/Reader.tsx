@@ -2,16 +2,22 @@
 // (read/?c=MATT.6&v=9&ms=marianus&today=1). It loads the catalog and the chapter's files at run
 // time, lines the layers up into rows, and keeps one word of the passage in the Tab order: the arrow
 // keys move between words, so the longest psalm isn't thousands of Tab presses.
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
-import { chapterFiles, getJson, loadCatalog, loadLexicon } from "../lib/data";
-import { chapterLabel, pageUrl, readParams, readUrl, toParam, type ReadParams } from "../lib/refs";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
+import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
+import { loadWording } from "../lib/grammar";
+import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
+import { oldShown } from "../lib/shown";
 import { DEFAULTS, readSettings, writeSettings, type Settings } from "../lib/settings";
 import type { Catalog, CatalogChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
 import ChapterNav from "./ChapterNav";
 import DataError from "./DataError";
+import Note from "./Note";
 import Row, { type WordTarget } from "./Row";
 import Switches from "./Switches";
+import TodayNote from "./TodayNote";
+import { useLazy } from "./useLazy";
+import WordNote from "./WordNote";
 
 type Loaded = { catalog: Catalog; chapter: CatalogChapter; layers: Layers };
 type State =
@@ -33,11 +39,9 @@ export default function Reader() {
   const [settings, setSettings] = useState<Settings>(DEFAULTS);
   const [state, setState] = useState<State>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
-  const [lex, setLex] = useState<Lexicon>();
-  const [lexError, setLexError] = useState<unknown>();
-  const [lexAttempt, setLexAttempt] = useState(0);
-  const [selected, setSelected] = useState<string>();
+  const [note, setNote] = useState<{ target: WordTarget; row: RowData }>();
   const saved = useRef<Settings>(DEFAULTS);
+  const section = useRef<HTMLElement>(null);
   const passage = useRef<HTMLDivElement>(null);
   const current = useRef<HTMLElement | null>(null);
   const scrolled = useRef(false);
@@ -92,19 +96,12 @@ export default function Reader() {
     else if (state.status === "missing") document.title = "No such chapter · Iskoni";
   }, [state]);
 
-  // Interlinear needs the dictionary for the Greek a word usually translates
-  useEffect(() => {
-    if (!settings.interlinear || lex || !data?.layers.old) return;
-    let live = true;
-    setLexError(undefined);
-    loadLexicon().then(
-      (l) => live && setLex(l),
-      (e) => live && setLexError(e),
-    );
-    return () => {
-      live = false;
-    };
-  }, [settings.interlinear, lex, data, lexAttempt]);
+  // The dictionary is loaded when Interlinear needs the Greek a word usually translates, or a note
+  // on an old word opens; the Greek lexicon and our grammar wording, when such a note opens
+  const oldNote = note?.target.kind === "old";
+  const lexicon = useLazy<Lexicon>(loadLexicon, (settings.interlinear && !!data?.layers.old) || oldNote);
+  const greekLexicon = useLazy(loadGreekLexicon, oldNote);
+  const wording = useLazy(loadWording, oldNote);
 
   const rows = useMemo(
     () => (data ? buildRows(data.chapter, data.layers, { ms: params?.ms, english: settings.english }) : []),
@@ -179,8 +176,15 @@ export default function Reader() {
     }
   };
 
-  // Task 7 opens the word's note; here the word is marked as the one chosen
-  const onOpen = (target: WordTarget, _row: RowData) => setSelected(target.word.id);
+  const onOpen = (target: WordTarget, row: RowData) => setNote({ target, row });
+  const open = useRef(note);
+  open.current = note;
+  // Escape and the close button send focus back to the word, as does a tap outside on nothing that takes focus
+  const closeNote = useCallback((returnFocus: boolean) => {
+    const id = open.current?.target.word.id;
+    setNote(undefined);
+    if (returnFocus && id) passage.current?.querySelector<HTMLElement>(`[data-id="${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
+  }, []);
 
   const replaceAddress = (p: ReadParams) => {
     if (p.chapter) history.replaceState(history.state, "", readUrl({ chapter: p.chapter, verse: p.verse, ms: p.ms, today: p.today }));
@@ -229,7 +233,7 @@ export default function Reader() {
   let lastMs: Manuscript | undefined;
 
   return (
-    <section class="reader">
+    <section class="reader" ref={section}>
       <h1>{chapterLabel(chapter)}</h1>
       <Switches
         spelling={settings.spelling}
@@ -246,8 +250,8 @@ export default function Reader() {
           usually translates, where the word isn't linked to the Greek text.
         </p>
       )}
-      {settings.interlinear && lexError !== undefined && (
-        <DataError error={lexError} onRetry={() => setLexAttempt((a) => a + 1)} offlineText={OFFLINE_LEXICON} />
+      {settings.interlinear && !oldNote && lexicon.error !== undefined && (
+        <DataError error={lexicon.error} onRetry={lexicon.retry} offlineText={OFFLINE_LEXICON} />
       )}
       <div class="passage" ref={passage} onKeyDown={onKeyDown} onFocusIn={onFocusIn}>
         {rows.map((row, index) => {
@@ -276,16 +280,50 @@ export default function Reader() {
               showToday={showToday}
               interlinear={settings.interlinear}
               old={layers.old}
-              lex={lex}
+              lex={lexicon.value}
               englishTitle={titleOf(englishText(chapter.key, settings.english))}
               greekTitle={titleOf(chapter.key.startsWith("PS ") ? "grc-psalms" : "grc-gospels")}
               highlight={index === highlight}
-              selected={selected}
+              selected={note?.target.word.id}
               onOpen={onOpen}
             />
           );
         })}
       </div>
+      {note && (
+        <Note
+          key={note.target.word.id}
+          wordId={note.target.word.id}
+          kind={note.target.kind}
+          within={section}
+          form={note.target.kind === "old" ? oldShown(note.target.word, settings.spelling) : note.target.word.f}
+          report={{
+            what: note.target.kind === "old" ? "word note" : "today's word note",
+            where: rowName(chapter.key, note.row.label),
+            ids: [note.target.word.id],
+            shown: note.target.kind === "old" ? oldShown(note.target.word, settings.spelling) : note.target.word.f,
+            page: new URL(readUrl({ chapter: chapter.key, verse: note.row.refs.length ? verseOf(note.row.refs[0]) : undefined, ms }), location.href).href,
+          }}
+          onClose={closeNote}
+        >
+          {note.target.kind === "old" && layers.old ? (
+            <WordNote
+              word={note.target.word}
+              ms={note.target.ms}
+              row={note.row}
+              chapter={chapter.key}
+              old={layers.old}
+              texts={texts}
+              spelling={settings.spelling}
+              lex={lexicon}
+              glex={greekLexicon}
+              wording={wording}
+            />
+          ) : note.target.kind === "today" ? (
+            <TodayNote word={note.target.word} texts={texts} />
+          ) : null}
+        </Note>
+      )}
       <ChapterNav chapters={catalog.chapters} chapter={chapter.key} />
     </section>
   );
