@@ -1,5 +1,6 @@
 // Chapter keys ("MATT 6"), verse references ("MATT 6.9"), their labels, and references typed in search.
 // In URLs a chapter key writes its space as a dot: "MATT.6". A Psalm's number is the Septuagint's.
+import type { Manuscript } from "./types";
 
 export const BOOKS = ["MATT", "MARK", "LUKE", "JOHN", "PS"] as const;
 type Book = (typeof BOOKS)[number];
@@ -47,4 +48,57 @@ export function parseRefQuery(q: string): { chapter: string; verse?: number } | 
   const chapter = Number(m[2]);
   if (!book || chapter < 1) return null;
   return m[3] === undefined ? { chapter: `${book} ${chapter}` } : { chapter: `${book} ${chapter}`, verse: Number(m[3]) };
+}
+
+const BASE = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+/** A page of the site, from its base path: pageUrl("search/"). */
+export function pageUrl(path: string): string {
+  return `${BASE}${path}`;
+}
+
+const MANUSCRIPTS: readonly string[] = ["marianus", "zogr", "psal-sin"];
+
+export type ReadParams = { chapter: string | null; verse?: number; ms?: Manuscript; today: boolean };
+
+/** The reader's address: read/?c=MATT.6&v=9&ms=marianus&today=1, each part only when given. */
+export function readUrl(p: { chapter: string; verse?: number; ms?: Manuscript; today?: boolean }): string {
+  const q = new URLSearchParams({ c: toParam(p.chapter) });
+  if (p.verse !== undefined) q.set("v", String(p.verse));
+  if (p.ms) q.set("ms", p.ms);
+  if (p.today) q.set("today", "1");
+  return pageUrl(`read/?${q}`);
+}
+
+/** What the reader's address asks for; a part that names nothing real is left out. */
+export function readParams(search: string): ReadParams {
+  const q = new URLSearchParams(search);
+  const out: ReadParams = { chapter: fromParam(q.get("c") ?? ""), today: q.get("today") === "1" };
+  const v = q.get("v");
+  if (v !== null && /^(0|[1-9][0-9]*)$/.test(v)) out.verse = Number(v);
+  const ms = q.get("ms");
+  if (ms && MANUSCRIPTS.includes(ms)) out.ms = ms as Manuscript;
+  return out;
+}
+
+/** A row's name for screen readers: "Matthew 6:9", "Psalm 3, title", "Psalm 9, title and verse 1". */
+export function rowName(chapter: string, label: string): string {
+  const [book, n] = chapter.split(" ");
+  const name = `${NAMES[book as Book] ?? book} ${n}`;
+  if (label === "Title") return `${name}, title`;
+  if (label.startsWith("Title, ")) {
+    const rest = label.slice("Title, ".length);
+    return `${name}, title and ${rest.includes("–") ? "verses" : "verse"} ${rest}`;
+  }
+  return `${name}:${label}`;
+}
+
+/** The chapters before and after one, in the catalog's order, across books. */
+export function adjacentChapters<T extends { key: string }>(chapters: readonly T[], key: string): { prev?: T; next?: T } {
+  const i = chapters.findIndex((c) => c.key === key);
+  const out: { prev?: T; next?: T } = {};
+  if (i < 0) return out;
+  if (i > 0) out.prev = chapters[i - 1];
+  if (i < chapters.length - 1) out.next = chapters[i + 1];
+  return out;
 }

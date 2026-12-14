@@ -52,6 +52,17 @@ export function greekFact(w: OldWord, ch: OldChapter, lex: Lexicon, glex: GreekL
   return { lemma, ...meaning(glex, lemma), how: "usually" };
 }
 
+/**
+ * What Interlinear prints under an old word: the Greek word it is linked to, or else the Greek its
+ * dictionary word usually translates (only once the lexicon has loaded).
+ */
+export function interlinearGreek(w: OldWord, ch: OldChapter, lex: Lexicon | undefined): { text: string; how: "linked" | "usually" } | undefined {
+  const linked = w.g ? ch.greek?.[w.g] : undefined;
+  if (linked) return { text: linked.f, how: "linked" };
+  const usually = lex?.entries[w.l]?.usually;
+  return usually ? { text: greekKey(usually), how: "usually" } : undefined;
+}
+
 /** The word of another manuscript linked to the same Greek word, if there is one. */
 export function otherManuscript(w: OldWord, ch: OldChapter, ms: Manuscript): { ms: Manuscript; word: OldWord } | undefined {
   if (!w.g) return undefined;

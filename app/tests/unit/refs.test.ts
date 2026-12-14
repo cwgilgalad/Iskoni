@@ -1,5 +1,16 @@
 import { expect, test } from "vitest";
-import { BOOKS, chapterLabel, fromParam, parseRefQuery, refLabel, toParam } from "../../src/lib/refs";
+import {
+  adjacentChapters,
+  BOOKS,
+  chapterLabel,
+  fromParam,
+  parseRefQuery,
+  readParams,
+  readUrl,
+  refLabel,
+  rowName,
+  toParam,
+} from "../../src/lib/refs";
 
 test("references read and print both ways", () => {
   expect(fromParam(toParam("MATT 6"))).toBe("MATT 6");
@@ -40,4 +51,37 @@ test("a typed reference may use any of the books' names and abbreviations", () =
   expect(parseRefQuery("Mt 0")).toBeNull();
   expect(parseRefQuery("Mt")).toBeNull();
   expect(parseRefQuery("Ин 1 1")).toBeNull();
+});
+
+test("the reader's address names the chapter, then the verse, manuscript and today's text when given", () => {
+  expect(readUrl({ chapter: "MATT 6" })).toBe("/read/?c=MATT.6");
+  expect(readUrl({ chapter: "MATT 6", verse: 9, ms: "marianus", today: true })).toBe("/read/?c=MATT.6&v=9&ms=marianus&today=1");
+  expect(readUrl({ chapter: "PS 3", verse: 0 })).toBe("/read/?c=PS.3&v=0");
+  expect(readParams("?c=MATT.6&v=9&ms=marianus&today=1")).toEqual({ chapter: "MATT 6", verse: 9, ms: "marianus", today: true });
+  expect(readParams("?c=PS.50")).toEqual({ chapter: "PS 50", today: false });
+  expect(readParams("?c=PS.3&v=0")).toEqual({ chapter: "PS 3", verse: 0, today: false });
+});
+
+test("an address leaves out what it doesn't name properly", () => {
+  expect(readParams("")).toEqual({ chapter: null, today: false });
+  expect(readParams("?c=matt.6")).toEqual({ chapter: null, today: false });
+  // a well-formed chapter the catalog lacks is the reader's to refuse
+  expect(readParams("?c=MATT.99")).toEqual({ chapter: "MATT 99", today: false });
+  expect(readParams("?c=MATT.6&v=x&ms=sinai&today=yes")).toEqual({ chapter: "MATT 6", today: false });
+  expect(readParams("?c=MATT.6&v=09&ms=")).toEqual({ chapter: "MATT 6", today: false });
+});
+
+test("a row is named by its chapter and verses, for screen readers", () => {
+  expect(rowName("MATT 6", "9")).toBe("Matthew 6:9");
+  expect(rowName("PS 50", "1–2")).toBe("Psalm 50:1–2");
+  expect(rowName("PS 3", "Title")).toBe("Psalm 3, title");
+  expect(rowName("PS 9", "Title, 1")).toBe("Psalm 9, title and verse 1");
+});
+
+test("the chapters before and after a chapter run on across books", () => {
+  const chapters = [{ key: "MATT 28" }, { key: "MARK 1" }, { key: "MARK 2" }];
+  expect(adjacentChapters(chapters, "MARK 1")).toEqual({ prev: chapters[0], next: chapters[2] });
+  expect(adjacentChapters(chapters, "MATT 28")).toEqual({ next: chapters[1] });
+  expect(adjacentChapters(chapters, "MARK 2")).toEqual({ prev: chapters[1] });
+  expect(adjacentChapters(chapters, "LUKE 1")).toEqual({});
 });

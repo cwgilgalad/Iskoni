@@ -1,0 +1,292 @@
+// The reading screen: a chapter of the Gospels or the Psalter, named in the address
+// (read/?c=MATT.6&v=9&ms=marianus&today=1). It loads the catalog and the chapter's files at run
+// time, lines the layers up into rows, and keeps one word of the passage in the Tab order: the arrow
+// keys move between words, so the longest psalm isn't thousands of Tab presses.
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
+import { chapterFiles, getJson, loadCatalog, loadLexicon } from "../lib/data";
+import { chapterLabel, pageUrl, readParams, readUrl, toParam, type ReadParams } from "../lib/refs";
+import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
+import { DEFAULTS, readSettings, writeSettings, type Settings } from "../lib/settings";
+import type { Catalog, CatalogChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
+import ChapterNav from "./ChapterNav";
+import DataError from "./DataError";
+import Row, { type WordTarget } from "./Row";
+import Switches from "./Switches";
+
+type Loaded = { catalog: Catalog; chapter: CatalogChapter; layers: Layers };
+type State =
+  | { status: "loading" }
+  | { status: "missing" }
+  | { status: "failed"; error: unknown }
+  | { status: "ready"; data: Loaded };
+
+// The passage's stops for the arrow keys: its words, its "Show translation" buttons and its links
+const ITEMS = "button.w, button.reveal, a[href]";
+
+const OFFLINE_LEXICON =
+  "The dictionary isn't saved for offline reading yet, so Interlinear can't show the Greek a word usually translates. Connect to the internet, or download the Gospels or the Psalter for offline reading.";
+
+const verseOf = (ref: string) => Number(ref.slice(ref.lastIndexOf(".") + 1));
+
+export default function Reader() {
+  const [params, setParams] = useState<ReadParams | null>(null);
+  const [settings, setSettings] = useState<Settings>(DEFAULTS);
+  const [state, setState] = useState<State>({ status: "loading" });
+  const [attempt, setAttempt] = useState(0);
+  const [lex, setLex] = useState<Lexicon>();
+  const [lexError, setLexError] = useState<unknown>();
+  const [lexAttempt, setLexAttempt] = useState(0);
+  const [selected, setSelected] = useState<string>();
+  const saved = useRef<Settings>(DEFAULTS);
+  const passage = useRef<HTMLDivElement>(null);
+  const current = useRef<HTMLElement | null>(null);
+  const scrolled = useRef(false);
+
+  // The address and the settings are read in the browser, once
+  useEffect(() => {
+    saved.current = readSettings(localStorage);
+    setSettings(saved.current);
+    setParams(readParams(location.search));
+  }, []);
+
+  const save = (patch: Partial<Settings>) => {
+    saved.current = { ...saved.current, ...patch };
+    writeSettings(saved.current, localStorage);
+    setSettings(saved.current);
+  };
+
+  useEffect(() => {
+    if (!params) return;
+    let live = true;
+    setState({ status: "loading" });
+    (async () => {
+      try {
+        const catalog = await loadCatalog();
+        const chapter = catalog.chapters.find((c) => c.key === params.chapter);
+        if (!chapter) {
+          if (live) setState({ status: "missing" });
+          return;
+        }
+        const files = chapterFiles(chapter);
+        const [old, elis, pub] = await Promise.all([
+          files.old ? getJson<OldChapter>(files.old) : undefined,
+          files.elis ? getJson<ElisChapter>(files.elis) : undefined,
+          files.public ? getJson<PublicChapter>(files.public) : undefined,
+        ]);
+        if (!live) return;
+        setState({ status: "ready", data: { catalog, chapter, layers: { old, elis, pub } } });
+        save({ last: toParam(chapter.key) }); // for "Continue reading"
+      } catch (error) {
+        if (live) setState({ status: "failed", error });
+      }
+    })();
+    return () => {
+      live = false;
+    };
+  }, [params === null, params?.chapter, attempt]);
+
+  const data = state.status === "ready" ? state.data : undefined;
+
+  useEffect(() => {
+    if (data) document.title = `${chapterLabel(data.chapter)} · Iskoni`;
+    else if (state.status === "missing") document.title = "No such chapter · Iskoni";
+  }, [state]);
+
+  // Interlinear needs the dictionary for the Greek a word usually translates
+  useEffect(() => {
+    if (!settings.interlinear || lex || !data?.layers.old) return;
+    let live = true;
+    setLexError(undefined);
+    loadLexicon().then(
+      (l) => live && setLex(l),
+      (e) => live && setLexError(e),
+    );
+    return () => {
+      live = false;
+    };
+  }, [settings.interlinear, lex, data, lexAttempt]);
+
+  const rows = useMemo(
+    () => (data ? buildRows(data.chapter, data.layers, { ms: params?.ms, english: settings.english }) : []),
+    [data, params?.ms, settings.english],
+  );
+
+  const highlight = useMemo(() => {
+    if (!data || params?.verse === undefined) return -1;
+    const ref = `${data.chapter.key}.${params.verse}`;
+    return rows.findIndex((r) => r.refs.includes(ref));
+  }, [data, rows, params?.verse]);
+
+  // v scrolls to its verse, once
+  useEffect(() => {
+    if (!data || scrolled.current) return;
+    scrolled.current = true;
+    if (highlight >= 0) document.getElementById(`r${highlight}`)?.scrollIntoView({ block: "center" });
+  }, [data, highlight]);
+
+  // One stop of the passage is in the Tab order: the one last used, or else the highlighted verse's first
+  const makeCurrent = (el: HTMLElement) => {
+    const was = current.current;
+    if (was && was !== el) was.tabIndex = -1;
+    el.tabIndex = 0;
+    current.current = el;
+  };
+  useLayoutEffect(() => {
+    const root = passage.current;
+    if (!root) return;
+    const was = current.current;
+    if (was && root.contains(was)) {
+      was.tabIndex = 0;
+      return;
+    }
+    // re-rendered (Interlinear wraps each word anew): find the same word again
+    const id = was?.dataset.id;
+    const start =
+      (id ? root.querySelector<HTMLElement>(`[data-id="${CSS.escape(id)}"]`) : null) ??
+      (highlight >= 0 ? document.getElementById(`r${highlight}`)?.querySelector<HTMLElement>(ITEMS) : null) ??
+      root.querySelector<HTMLElement>(ITEMS);
+    if (start) makeCurrent(start);
+  });
+
+  const onFocusIn = (e: FocusEvent) => {
+    const stop = (e.target as HTMLElement).closest<HTMLElement>(ITEMS);
+    if (stop && passage.current?.contains(stop)) makeCurrent(stop);
+  };
+
+  const onKeyDown = (e: KeyboardEvent) => {
+    const root = passage.current;
+    const from = e.target as HTMLElement;
+    if (!root || e.altKey || e.ctrlKey || e.metaKey || !from.matches(ITEMS)) return;
+    const stops = Array.from(root.querySelectorAll<HTMLElement>(ITEMS));
+    const i = stops.indexOf(from);
+    let to: HTMLElement | null | undefined;
+    if (e.key === "ArrowRight") to = stops[i + 1];
+    else if (e.key === "ArrowLeft") to = stops[i - 1];
+    else if (e.key === "Home") to = stops[0];
+    else if (e.key === "End") to = stops[stops.length - 1];
+    else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      // to the first stop of the next or previous verse
+      const rowEls = Array.from(root.querySelectorAll<HTMLElement>(".row"));
+      const step = e.key === "ArrowDown" ? 1 : -1;
+      for (let k = rowEls.indexOf(from.closest<HTMLElement>(".row")!) + step; !to && k >= 0 && k < rowEls.length; k += step) {
+        to = rowEls[k].querySelector<HTMLElement>(ITEMS);
+      }
+    } else return;
+    e.preventDefault();
+    if (to) {
+      makeCurrent(to);
+      to.focus();
+    }
+  };
+
+  // Task 7 opens the word's note; here the word is marked as the one chosen
+  const onOpen = (target: WordTarget, _row: RowData) => setSelected(target.word.id);
+
+  const replaceAddress = (p: ReadParams) => {
+    if (p.chapter) history.replaceState(history.state, "", readUrl({ chapter: p.chapter, verse: p.verse, ms: p.ms, today: p.today }));
+  };
+  const showToday = settings.today || !!params?.today;
+  const change = (patch: Partial<Settings>) => {
+    save(patch);
+    // switching Today's text off overrides an address that asked for it
+    if (patch.today === false && params?.today) {
+      const next = { ...params, today: false };
+      setParams(next);
+      replaceAddress(next);
+    }
+  };
+  const chooseMs = (ms: Manuscript | undefined) => {
+    if (!params) return;
+    const next = { ...params, ms };
+    setParams(next);
+    replaceAddress(next);
+  };
+
+  if (state.status === "loading") return <p class="soft" aria-live="polite">Loading…</p>;
+  if (state.status === "missing") {
+    return (
+      <section class="reader">
+        <h1>No such chapter</h1>
+        <p>
+          This address doesn't name a chapter of the Gospels or the Psalter. <a href={pageUrl("")}>Choose one on the home page</a>.
+        </p>
+      </section>
+    );
+  }
+  if (state.status === "failed") {
+    return (
+      <section class="reader">
+        <h1>{params?.chapter ? chapterLabel({ key: params.chapter }) : "Reading"}</h1>
+        <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} />
+      </section>
+    );
+  }
+
+  const { catalog, chapter, layers } = state.data;
+  const texts = catalog.texts;
+  const titleOf = (id: string) => texts[id]?.title ?? id;
+  const ms = params?.ms && chapter.old.includes(params.ms) ? params.ms : undefined;
+  let lastMs: Manuscript | undefined;
+
+  return (
+    <section class="reader">
+      <h1>{chapterLabel(chapter)}</h1>
+      <Switches
+        spelling={settings.spelling}
+        today={showToday}
+        interlinear={settings.interlinear}
+        onChange={change}
+        manuscripts={chapter.old.map((id) => ({ id, title: titleOf(id) }))}
+        ms={ms}
+        onMs={chooseMs}
+      />
+      {settings.interlinear && layers.old && (
+        <p class="legend">
+          Under each word, the Greek word it translates. <span class="approx">≈</span> marks the Greek its dictionary word
+          usually translates, where the word isn't linked to the Greek text.
+        </p>
+      )}
+      {settings.interlinear && lexError !== undefined && (
+        <DataError error={lexError} onRetry={() => setLexAttempt((a) => a + 1)} offlineText={OFFLINE_LEXICON} />
+      )}
+      <div class="passage" ref={passage} onKeyDown={onKeyDown} onFocusIn={onFocusIn}>
+        {rows.map((row, index) => {
+          let source: string | undefined;
+          if (row.old && row.old.ms !== lastMs) {
+            lastMs = row.old.ms;
+            source = `${titleOf(lastMs)}, ${texts[lastMs]?.date ?? ""}`;
+          }
+          const lacking =
+            row.lacks && row.old
+              ? {
+                  title: titleOf(row.lacks),
+                  other: titleOf(row.old.ms),
+                  href: readUrl({ chapter: chapter.key, verse: verseOf(row.refs[0]), ms: row.old.ms }),
+                }
+              : undefined;
+          return (
+            <Row
+              key={row.refs.length ? row.refs.join(" ") : `own ${index} ${row.label}`}
+              chapter={chapter.key}
+              row={row}
+              index={index}
+              source={source}
+              lacking={lacking}
+              spelling={settings.spelling}
+              showToday={showToday}
+              interlinear={settings.interlinear}
+              old={layers.old}
+              lex={lex}
+              englishTitle={titleOf(englishText(chapter.key, settings.english))}
+              greekTitle={titleOf(chapter.key.startsWith("PS ") ? "grc-psalms" : "grc-gospels")}
+              highlight={index === highlight}
+              selected={selected}
+              onOpen={onOpen}
+            />
+          );
+        })}
+      </div>
+      <ChapterNav chapters={catalog.chapters} chapter={chapter.key} />
+    </section>
+  );
+}

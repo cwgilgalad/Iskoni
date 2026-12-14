@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { greekFact, headword, otherManuscript } from "../../src/lib/notes";
+import { greekFact, headword, interlinearGreek, otherManuscript } from "../../src/lib/notes";
 import type { GreekLexicon, Lexicon, OldChapter, OldWord } from "../../src/lib/types";
 import { wording } from "./helpers";
 
@@ -97,4 +97,14 @@ test("the other manuscript's word is the one linked to the same Greek word", () 
   expect(otherManuscript(ch.manuscripts.zogr[0].w[1], ch, "zogr")).toEqual({ ms: "marianus", word: linked });
   expect(otherManuscript(unlinked, ch, "marianus")).toBeUndefined();
   expect(otherManuscript(ch.manuscripts.zogr[0].w[0], ch, "zogr")).toBeUndefined();
+});
+
+test("Interlinear gives a word's linked Greek, or the Greek its dictionary word usually translates", () => {
+  expect(interlinearGreek(word("zogr:8", "greek-nt:1"), ch, lex)).toEqual({ text: PATER, how: "linked" });
+  expect(interlinearGreek(word("marianus:2"), ch, lex)).toEqual({ text: PATER_LEMMA, how: "usually" });
+  // a link to a Greek word the chapter doesn't hold falls back to the usual Greek
+  expect(interlinearGreek(word("zogr:9", "greek-nt:99"), ch, lex)).toEqual({ text: PATER_LEMMA, how: "usually" });
+  // быти has no usual Greek here, and the Psalter has no links at all
+  expect(interlinearGreek(word("zogr:10", undefined, BE), ch, lex)).toBeUndefined();
+  expect(interlinearGreek(word("psal-sin:1"), { ...ch, greek: undefined }, lex)).toEqual({ text: PATER_LEMMA, how: "usually" });
 });

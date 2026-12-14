@@ -1,0 +1,67 @@
+/* The reading screen, after the approved mockup (docs/design/site/mockups/reading-v1.html). */
+.reader h1 { font-size: 1.4rem; font-weight: 600; margin: 0.25rem 0 0.75rem; }
+
+/* The switches */
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 1.25rem; font-size: 0.85rem; color: var(--soft); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.seg button, .tog {
+  font: inherit; min-height: 2rem; padding: 0.25rem 0.75rem; border: 0; background: none; color: var(--soft); cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.tog { border: 1px solid var(--line); border-radius: 999px; }
+.tog[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); }
+.pick { display: inline-flex; align-items: center; gap: 0.4rem; }
+.pick select {
+  font: inherit; min-height: 2rem; max-width: 100%; padding: 0.2rem 0.4rem;
+  border: 1px solid var(--line); border-radius: 0.5rem; background: var(--card); color: var(--ink);
+}
+.legend { margin: -0.5rem 0 1.25rem; font-size: 0.85rem; color: var(--soft); }
+
+/* The rows: the verse label in its own column, then the verse */
+.row { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); column-gap: 0.5rem; margin: 0 0 1.1rem; }
+.vn { padding-top: 0.75rem; color: var(--red); font-size: 0.8rem; line-height: 1.3; text-align: right; overflow-wrap: anywhere; }
+.vn.own { color: var(--soft); }
+.vt { min-width: 0; }
+.row.hl > .vt { background: var(--hl); box-shadow: 0 0 0 0.4rem var(--hl); border-radius: 0.25rem; }
+
+.source { margin: 0.5rem 0 0; font-size: 0.72rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--soft); }
+.lacks, .gap-note { margin: 0.6rem 0 0.2rem; font-size: 0.85rem; color: var(--soft); }
+
+p.old { margin: 0; font-family: var(--font-old); font-size: clamp(1.3rem, 1rem + 1.6vw, 1.7rem); line-height: 1.75; overflow-wrap: anywhere; }
+
+/* A word: a faint dotted underline, since no word counts as learned yet */
+.passage .w {
+  font: inherit; color: inherit; margin: 0; padding: 0 1px; border: 0; border-radius: 4px; cursor: pointer;
+  max-width: 100%; text-align: inherit; overflow-wrap: anywhere;
+  background-color: transparent;
+  background-image: linear-gradient(to right, var(--dots) 45%, transparent 45%);
+  background-size: 5px 1px; background-repeat: repeat-x; background-position: 0 92%;
+}
+.passage .w:hover { background-color: var(--hl); }
+.passage .w.sel { background-color: var(--sel); }
+
+/* Interlinear: the Greek under each word */
+.il { display: inline-flex; flex-direction: column; align-items: center; max-width: 100%; margin: 0 0 0.3rem; vertical-align: top; }
+.il .gk { font-family: var(--serif); font-size: 0.85rem; line-height: 1.2; color: var(--soft); overflow-wrap: anywhere; }
+
+.reveal {
+  font: inherit; font-size: 0.8rem; padding: 0.3rem 0; border: 0; background: none; color: var(--soft); cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.tr { margin: 0.1rem 0 0.3rem; font-size: 0.95rem; color: var(--soft); overflow-wrap: anywhere; }
+.tr p { margin: 0 0 0.4rem; }
+.tr .label { display: block; font-size: 0.72rem; letter-spacing: 0.07em; text-transform: uppercase; }
+
+.today { margin: 0.4rem 0 0; }
+.today .label { margin: 0; font-size: 0.8rem; color: var(--soft); }
+.today .text { margin: 0; font-family: var(--font-today); font-size: clamp(1.15rem, 0.95rem + 1.2vw, 1.35rem); line-height: 1.7; overflow-wrap: anywhere; }
+
+.chapters { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin: 2rem 0 0; }
+
+.data-error { margin: 0 0 1.25rem; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: 0.75rem; background: var(--card); }
+.data-error p { margin: 0 0 0.5rem; }
+.data-error code { overflow-wrap: anywhere; }
+.data-error button {
+  font: inherit; min-height: 2rem; padding: 0.25rem 0.9rem; border: 1px solid var(--ink); border-radius: 999px;
+  background: none; color: var(--ink); cursor: pointer;
+}

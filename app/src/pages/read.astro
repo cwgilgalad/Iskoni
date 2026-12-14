@@ -1,0 +1,11 @@
+---
+// The reading screen: a shell. The chapter is named in the address (read/?c=MATT.6&v=9), and the
+// island fetches it at run time, so no page holds any text.
+import Base from "../layouts/Base.astro";
+import Reader from "../islands/Reader";
+import "../styles/reader.css";
+---
+<Base title="Read">
+  <Reader client:load />
+  <noscript><p>The reader needs JavaScript to load the text.</p></noscript>
+</Base>

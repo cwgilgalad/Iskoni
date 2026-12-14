@@ -7,6 +7,8 @@
   --card: #ffffff;
   --red: #a33a2a;
   --hl: #f3ead9;
+  --sel: #ecdcc0;
+  --dots: #bdb6a8;
   --serif: "Gentium Plus", Georgia, "Times New Roman", serif;
   --gap: 1rem;
   color-scheme: light;
@@ -19,6 +21,8 @@ html[data-theme="dark"] {
   --card: #211e1a;
   --red: #e0826f;
   --hl: #3a2f22;
+  --sel: #4d3d28;
+  --dots: #5f594f;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -30,6 +34,8 @@ html[data-theme="dark"] {
     --card: #211e1a;
     --red: #e0826f;
     --hl: #3a2f22;
+    --sel: #4d3d28;
+    --dots: #5f594f;
     color-scheme: dark;
   }
 }

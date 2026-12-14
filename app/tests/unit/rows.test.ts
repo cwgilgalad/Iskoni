@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { buildRows, type Layers } from "../../src/lib/rows";
+import { buildRows, srcLabel, type Layers } from "../../src/lib/rows";
 import type {
   Catalog,
   CatalogChapter,
@@ -280,4 +280,12 @@ describe.skipIf(!hasData)("with the data", () => {
       }
     }
   });
+});
+
+test("a line's own verse number reads like a row's label", () => {
+  expect(srcLabel(["118.0", "118.1"])).toBe("Title, 1");
+  expect(srcLabel(["50.0"])).toBe("Title");
+  expect(srcLabel(["71:20"])).toBe("20");
+  expect(srcLabel(["MATT 6.9"])).toBe("9");
+  expect(srcLabel(["50:1", "50:2"])).toBe("1–2");
 });

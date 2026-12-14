@@ -13,7 +13,9 @@ export default defineConfig({
   reporter: process.env.CI ? [["list"], ["html", { open: "never" }]] : "list",
   use: { baseURL: `http://127.0.0.1:${port}${base}` },
   webServer: {
-    command: `npm run build && npx astro preview --port ${port} --host 127.0.0.1`,
+    // --ignore-lock keeps the server in the foreground, where Playwright can stop it: Astro moves
+    // `astro preview` into the background when it thinks a coding agent runs it
+    command: `npm run build && npx astro preview --port ${port} --host 127.0.0.1 --ignore-lock`,
     url: `http://127.0.0.1:${port}${base}`,
     reuseExistingServer: !process.env.CI,
     timeout: 240_000,

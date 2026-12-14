@@ -36,19 +36,18 @@ export function englishText(chapter: string, english: English): string {
 const verseOf = (ref: string) => Number(ref.slice(ref.lastIndexOf(".") + 1));
 
 /** "3", "1–2", "Title" for verse 0, "Title, 1" for a title joined to its first verse. */
-function refsLabel(refs: string[]): string {
-  const verses = refs.map(verseOf);
-  const title = verses[0] === 0;
+function label(verses: string[]): string {
+  const title = verses[0] === "0";
   const rest = title ? verses.slice(1) : verses;
-  const range = rest.length === 0 ? "" : rest.length === 1 ? `${rest[0]}` : `${rest[0]}–${rest[rest.length - 1]}`;
+  const range = rest.length === 0 ? "" : rest.length === 1 ? rest[0] : `${rest[0]}–${rest[rest.length - 1]}`;
   return [title ? "Title" : "", range].filter(Boolean).join(", ");
 }
 
-/** A line's own verse number, from its layer's numbering ("71:20", "115.0", "PS 71.20"). */
-function srcLabel(src: string[]): string {
-  const own = src.map((s) => s.split(/[.:]/).pop() ?? s);
-  const first = own[0] === "0" ? "Title" : own[0];
-  return own.length > 1 ? `${first}–${own[own.length - 1]}` : first;
+const refsLabel = (refs: string[]) => label(refs.map((r) => String(verseOf(r))));
+
+/** A line's own verse number, from its layer's numbering ("71:20", "115.0", "MATT 6.9"), read as a row's label is. */
+export function srcLabel(src: string[]): string {
+  return label(src.map((s) => s.split(/[.:]/).pop() ?? s));
 }
 
 function emptyRow(refs: string[], label: string): Row {
