@@ -764,8 +764,8 @@ test("a handout range past the chapter's end is cut to the chapter", ...)   // M
   - End-to-end:
 
 ```ts
-test("the home page lists the Gospels and the Psalter", ...)    // 89 Gospel chapters, Psalms 1–151;
-                                                                 // Psalm 1 marked "not in the Sinai Psalter"
+test("the home page offers the five books, and a book opens its chapters", ...)   // opening each shows 89
+                     // Gospel chapters in all and Psalms 1–151; Psalm 1 marked "not in the Sinai Psalter"
 test("continue reading returns to the last chapter", ...)
 test("settings change the page at once and persist", ...)       // dark: html[data-theme=dark]; plain face; size xl
 test("the sources page credits every text in the catalog", ...)  // all 12 catalog texts' titles and licenses;
@@ -774,13 +774,14 @@ test("the sources page credits every text in the catalog", ...)  // all 12 catal
 
 - [ ] **Step 2: Run them.** Expected: FAIL.
 - [ ] **Step 3: Implement.**
-  - **Home:** a chapter grid per book, the Psalter's 151 psalms, "Continue reading", a search box that goes to `search/`, and Task 12's offline panel.
+  - **Home**, kept sparse: "Continue reading" (once there is a last chapter), a search box that goes to `search/`, and the five books (Matthew, Mark, Luke, John, Psalms). Each book is a disclosure button that shows its chapter grid in place. Nothing else.
   - **Settings:**
     - text size (4)
     - theme (system, light, dark)
     - Slavonic typeface (church, plain)
     - English (traditional, modern)
     - the defaults for the switches
+    - "Read offline", Task 12's offline panel
 
     Each change applies at once.
   - **Sources:**
