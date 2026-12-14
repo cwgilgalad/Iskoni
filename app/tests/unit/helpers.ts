@@ -1,7 +1,23 @@
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { vi } from "vitest";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+/** The data the site serves, copied into public/data by `npm run data`; tests that need it skip without it. */
+export const DATA = fileURLToPath(new URL("../../public/data/", import.meta.url));
+export const hasData = existsSync(`${DATA}catalog.json`);
+
+/** A data file, as the site serves it, or undefined if there is none. */
+export function readData<T>(rel: string): T | undefined {
+  const path = `${DATA}${rel}`;
+  return existsSync(path) ? (JSON.parse(readFileSync(path, "utf8")) as T) : undefined;
+}
+
+/** Our grammar wording, content/grammar/wording.json. */
+export function wording(): any {
+  return JSON.parse(readFileSync(new URL("../../../content/grammar/wording.json", import.meta.url), "utf8"));
+}
 
 /** A new temporary folder holding the given files (relative path -> text). */
 export function tmpDir(files: Record<string, string>): string {

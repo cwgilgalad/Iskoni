@@ -1,0 +1,59 @@
+{
+  "pos": {
+    "A-": "adjective",
+    "C-": "conjunction",
+    "Df": "adverb",
+    "Dq": "relative adverb",
+    "Du": "interrogative adverb",
+    "F-": "foreign word",
+    "G-": "subordinating conjunction",
+    "I-": "interjection",
+    "Ma": "numeral",
+    "Mo": "ordinal numeral",
+    "N-": "infinitive marker",
+    "Nb": "noun",
+    "Ne": "proper noun",
+    "Pc": "reciprocal pronoun",
+    "Pd": "demonstrative pronoun",
+    "Pi": "interrogative pronoun",
+    "Pk": "reflexive pronoun",
+    "Pp": "personal pronoun",
+    "Pr": "relative pronoun",
+    "Ps": "possessive pronoun",
+    "Pt": "reflexive possessive pronoun",
+    "Px": "indefinite pronoun",
+    "Py": "quantifier",
+    "R-": "preposition",
+    "S-": "article",
+    "V-": "verb",
+    "X-": "unclassified word"
+  },
+  "values": {
+    "person": {"1": "1st person", "2": "2nd person", "3": "3rd person", "x": "uncertain person"},
+    "number": {"s": "singular", "d": "dual", "p": "plural", "x": "uncertain number"},
+    "tense": {
+      "p": "present", "i": "imperfect", "r": "perfect", "s": "resultative", "a": "aorist", "u": "past",
+      "l": "pluperfect", "f": "future", "t": "future perfect", "x": "uncertain tense"
+    },
+    "mood": {
+      "i": "indicative", "s": "subjunctive", "m": "imperative", "o": "optative", "n": "infinitive",
+      "p": "participle", "d": "gerund", "g": "gerundive", "u": "supine", "x": "uncertain mood",
+      "y": "unspecified mood", "e": "indicative or subjunctive", "f": "indicative or imperative",
+      "h": "subjunctive or imperative", "t": "finite"
+    },
+    "voice": {"a": "active", "m": "middle", "p": "passive", "e": "middle or passive", "x": "uncertain voice"},
+    "gender": {
+      "m": "masculine", "f": "feminine", "n": "neuter", "p": "masculine or feminine", "o": "masculine or neuter",
+      "r": "feminine or neuter", "q": "masculine, feminine or neuter", "x": "uncertain gender"
+    },
+    "case": {
+      "n": "nominative", "a": "accusative", "o": "oblique", "g": "genitive", "c": "genitive or dative",
+      "e": "accusative or dative", "d": "dative", "b": "ablative", "i": "instrumental", "l": "locative",
+      "v": "vocative", "x": "uncertain case", "z": "no case"
+    },
+    "degree": {"p": "positive", "c": "comparative", "s": "superlative", "x": "uncertain degree", "z": "no degree"},
+    "strength": {"w": "long form", "s": "short form", "t": "long or short form"},
+    "inflection": {"n": "uninflected", "i": "inflected"}
+  },
+  "genderless": ["Nb", "Ne", "Pp", "Pk"]
+}
