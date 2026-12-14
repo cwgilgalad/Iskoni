@@ -38,7 +38,7 @@ type Props = {
 };
 
 /** The text after a word, as what clings to it (punctuation) and the space that follows. */
-function trailing(after = ""): [string, string] {
+export function trailing(after = ""): [string, string] {
   const m = /^(.*?)(\s*)$/su.exec(after)!;
   return [m[1], m[2]];
 }

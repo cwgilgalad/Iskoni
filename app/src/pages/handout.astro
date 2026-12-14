@@ -1,0 +1,12 @@
+---
+// A handout: a shell. The passage and its parts are named in the address
+// (handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes), and the island fetches them at run
+// time, so no page holds any data.
+import Base from "../layouts/Base.astro";
+import Handout from "../islands/Handout";
+import "../styles/print.css";
+---
+<Base title="Handout">
+  <Handout client:load />
+  <noscript><p>Handouts need JavaScript to load the passage.</p></noscript>
+</Base>

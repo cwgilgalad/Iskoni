@@ -1,0 +1,97 @@
+/* Handouts: on screen the choices come first; in print only the passage and its credits. */
+.handout { position: relative; }
+.handout h1 { margin-bottom: 0.75rem; }
+
+.handout-controls {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.handout-controls p { margin: 0 0 0.6rem; }
+.handout-controls fieldset { margin: 0 0 0.7rem; padding: 0; border: 0; min-width: 0; }
+.handout-controls legend { padding: 0; margin: 0 0 0.25rem; font-weight: bold; }
+.handout-controls label { display: inline-block; margin: 0 1rem 0.3rem 0; white-space: nowrap; }
+.handout-controls input[type="number"] {
+  width: 4.5rem;
+  font: inherit;
+  padding: 0.2rem 0.35rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--soft);
+  border-radius: 4px;
+}
+.handout-controls input[type="checkbox"] { accent-color: var(--red); }
+.handout-controls .print {
+  font: inherit;
+  padding: 0.45rem 0.9rem;
+  color: var(--paper);
+  background: var(--ink);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.handout .key { margin: 0 0 0.5rem; font-size: 0.85rem; color: var(--soft); }
+.hverses { margin-top: 1rem; }
+.hv { display: grid; grid-template-columns: 2rem minmax(0, 1fr); column-gap: 0.5rem; margin: 0 0 0.9rem; break-inside: avoid; }
+.hv .vn { padding-top: 0.45rem; color: var(--red); font-size: 0.8rem; text-align: right; }
+.hv .vn.own { color: var(--soft); }
+.hv .vt { min-width: 0; }
+.hv p { margin: 0; }
+.hv p.old, .handout p.old [lang="cu"] { font-family: var(--font-old); }
+.hv p.old { font-size: 1.35rem; line-height: 1.6; overflow-wrap: anywhere; }
+.hv p.today, .handout p.today [lang="cu"] { font-family: var(--font-today); }
+.hv p.today { margin-top: 0.15rem; font-size: 1.15rem; line-height: 1.55; overflow-wrap: anywhere; }
+.hv p.tr { margin-top: 0.2rem; font-size: 0.95rem; line-height: 1.45; }
+.hv .gap-note { font-size: 0.85rem; color: var(--soft); }
+.handout .il { display: inline-flex; flex-direction: column; align-items: center; max-width: 100%; margin: 0 0 0.2rem; vertical-align: top; }
+.handout .il .gk { font-family: var(--serif); font-size: 0.8rem; line-height: 1.2; color: var(--soft); overflow-wrap: anywhere; }
+
+.wordlist h2, .credits h2 { font-size: 1rem; margin: 1.5rem 0 0.4rem; }
+.wordlist .table-wrap { position: relative; max-width: 100%; overflow-x: auto; }
+.wordlist table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.wordlist th, .wordlist td { padding: 0.25rem 0.6rem 0.25rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.wordlist th { font-weight: normal; color: var(--soft); }
+.wordlist td [lang="cu"] { font-family: var(--font-old); font-size: 1.1rem; }
+.wordlist p { font-size: 0.8rem; }
+
+.credits { margin-top: 1.5rem; padding-top: 0.25rem; border-top: 1px solid var(--line); font-size: 0.8rem; color: var(--soft); }
+.credits h2 { margin-top: 0.5rem; }
+.credits ul { margin: 0 0 0.4rem; padding-left: 1.1rem; }
+.credits p { margin: 0; }
+.credits .address { overflow-wrap: anywhere; }
+
+@page { margin: 15mm; }
+
+@media print {
+  /* paper is light whatever the screen's theme: the selector outweighs the dark theme's */
+  :root:root:root {
+    --ink: #1d1b18;
+    --soft: #4f4b45;
+    --line: #cfc9bd;
+    --paper: #ffffff;
+    --card: #ffffff;
+    --red: #a33a2a;
+    color-scheme: light;
+  }
+  header.site, footer.site, .skip, .handout-controls { display: none !important; }
+  body { background: #fff; }
+  main { max-width: none; padding: 0; }
+  .handout h1 { font-size: 16pt; margin: 0 0 4pt; }
+  .handout .key { font-size: 8.5pt; margin-bottom: 3pt; }
+  .hverses { margin-top: 6pt; }
+  .hv { margin-bottom: 6pt; }
+  .hv .vn { font-size: 8pt; padding-top: 3pt; }
+  .hv p.old { font-size: 13pt; line-height: 1.45; }
+  .hv p.today { font-size: 11.5pt; line-height: 1.4; }
+  .hv p.tr { font-size: 9.5pt; line-height: 1.35; }
+  .handout .il .gk { font-size: 7.5pt; }
+  .wordlist table { font-size: 8.5pt; }
+  .wordlist td [lang="cu"] { font-size: 10pt; }
+  .wordlist tr { break-inside: avoid; }
+  .wordlist h2, .credits h2 { font-size: 10pt; margin: 8pt 0 3pt; }
+  .credits { break-inside: avoid; font-size: 7.5pt; margin-top: 10pt; }
+  .handout a { color: inherit; text-decoration: none; }
+}

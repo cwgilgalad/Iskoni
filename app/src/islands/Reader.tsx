@@ -5,6 +5,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording } from "../lib/grammar";
+import { handoutUrl, type Part } from "../lib/handout";
 import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
@@ -244,6 +245,19 @@ export default function Reader() {
         ms={ms}
         onMs={chooseMs}
       />
+      <p class="make-handout">
+        <a
+          href={handoutUrl({
+            chapter: chapter.key,
+            from: params?.verse,
+            to: params?.verse,
+            parts: ["old", ...(showToday ? ["today" as Part] : []), ...(settings.interlinear ? ["il" as Part] : [])],
+            ms,
+          })}
+        >
+          Make a handout
+        </a>
+      </p>
       {settings.interlinear && layers.old && (
         <p class="legend">
           Under each word, the Greek word it translates. <span class="approx">≈</span> marks the Greek its dictionary word

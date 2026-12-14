@@ -65,3 +65,6 @@ p.old { margin: 0; font-family: var(--font-old); font-size: clamp(1.3rem, 1rem +
   font: inherit; min-height: 2rem; padding: 0.25rem 0.9rem; border: 1px solid var(--ink); border-radius: 999px;
   background: none; color: var(--ink); cursor: pointer;
 }
+
+/* The way to a handout of this chapter, or of the verse in the address. */
+.make-handout { margin: -0.5rem 0 1rem; font-size: 0.9rem; }
