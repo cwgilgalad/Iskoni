@@ -19,7 +19,14 @@ const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL :
     <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)" />
     <link rel="manifest" href={`${base}manifest.webmanifest`} />
+    <link rel="icon" type="image/png" href={`${base}icons/192.png`} />
+    <link rel="apple-touch-icon" href={`${base}icons/apple-180.png`} />
     <script is:inline src={`${base}boot.js`}></script>
+    <script>
+      // Offline reading: the service worker, in the built site only. The app works without it.
+      import { registerOffline } from "../lib/offline";
+      registerOffline();
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to the text</a>

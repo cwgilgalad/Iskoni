@@ -44,7 +44,7 @@ const PART_NAMES: Readonly<Record<Part, string>> = {
 };
 
 const OFFLINE_WORDS =
-  "The dictionary isn't saved for offline use yet, so the word list can't be made. Connect to the internet, or download the Gospels or the Psalter for offline reading.";
+  "The dictionary isn't saved on this device yet, so the word list can't be made. Connect to the internet and try again.";
 
 /** A verse number typed in a box: nothing for an empty box, which means the chapter's end. */
 const typedVerse = (value: string): number | undefined => (/^\d{1,4}$/.test(value.trim()) ? Number(value) : undefined);

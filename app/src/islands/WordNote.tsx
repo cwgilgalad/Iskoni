@@ -15,7 +15,7 @@ import DataError from "./DataError";
 import type { Lazy } from "./useLazy";
 
 export const OFFLINE_NOTE =
-  "The dictionary isn't saved for offline reading yet, so this note can't be shown. Connect to the internet, or download the Gospels or the Psalter for offline reading.";
+  "The dictionary isn't saved on this device yet, so this note can't be shown. Connect to the internet and try again.";
 
 type Props = {
   word: OldWord;

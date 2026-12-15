@@ -28,7 +28,8 @@ import { useLazy } from "./useLazy";
 /** How many verses of today's text a search lists before "Show all". */
 const FIRST_VERSES = 100;
 
-const OFFLINE_SEARCH = "Search needs a file that isn't saved for offline use. Connect to the internet and try again.";
+const OFFLINE_SEARCH =
+  "Search needs a file that isn't saved for offline use. Connect to the internet and try again, or download the dictionary and search for offline reading.";
 
 type Shards = { letter: string; words: SearchShard; verses: SearchShard };
 

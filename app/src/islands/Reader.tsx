@@ -31,7 +31,7 @@ type State =
 const ITEMS = "button.w, button.reveal, a[href]";
 
 const OFFLINE_LEXICON =
-  "The dictionary isn't saved for offline reading yet, so Interlinear can't show the Greek a word usually translates. Connect to the internet, or download the Gospels or the Psalter for offline reading.";
+  "The dictionary isn't saved on this device yet, so Interlinear can't show the Greek a word usually translates. Connect to the internet and try again.";
 
 const verseOf = (ref: string) => Number(ref.slice(ref.lastIndexOf(".") + 1));
 

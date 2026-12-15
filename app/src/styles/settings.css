@@ -12,3 +12,25 @@
 .settings .sample { font-size: 1.35rem; line-height: 1.2; }
 .settings .sample.church { font-family: "Iskoni Old", "Iskoni Plain", serif; }
 .settings .sample.plain { font-family: var(--font-plain); }
+
+/* Read offline: each collection with its size, what is saved of it, and its download. */
+.offline { margin: 2rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.offline h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.offline > p { margin: 0 0 0.75rem; }
+.offline .collections { margin: 0 0 0.5rem; padding: 0; list-style: none; }
+.offline .collections li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.75rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.offline .collections li:focus { outline: none; }
+.offline .collections li:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.offline .what { font-weight: bold; }
+.offline .state { flex: 1 1 10rem; font-size: 0.9rem; }
+.offline button {
+  font: inherit; min-height: 2.25rem; padding: 0.25rem 0.9rem; border: 1px solid var(--ink); border-radius: 999px;
+  background: none; color: var(--ink); cursor: pointer;
+}
+.offline button[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+.offline .note { font-size: 0.85rem; }
+.offline .progress { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.75rem; margin: 0.75rem 0 0; }
+.offline progress { flex: 1 1 12rem; height: 0.6rem; accent-color: var(--red); }
+.offline .done:empty { margin: 0; }
+.offline .failed { margin: 0.75rem 0 0; padding: 0.75rem 1rem; border: 1px solid var(--red); border-radius: 0.75rem; background: var(--card); }
+.offline .failed p { margin: 0 0 0.5rem; }

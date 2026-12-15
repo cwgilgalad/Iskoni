@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Iskoni",
+  "short_name": "Iskoni",
+  "description": "Read the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#a33a2a",
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/apple-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

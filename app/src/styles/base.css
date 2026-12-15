@@ -141,6 +141,15 @@ a { color: var(--red); text-underline-offset: 0.15em; }
   }
 }
 
+/* What a screen shows when a file it needs can't be loaded, and its Try again */
+.data-error { margin: 0 0 1.25rem; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: 0.75rem; background: var(--card); }
+.data-error p { margin: 0 0 0.5rem; }
+.data-error code { overflow-wrap: anywhere; }
+.data-error button {
+  font: inherit; min-height: 2rem; padding: 0.25rem 0.9rem; border: 1px solid var(--ink); border-radius: 999px;
+  background: none; color: var(--ink); cursor: pointer;
+}
+
 /* "Report a mistake" and "Copy the report", at the end of every note and dictionary page */
 .report { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font-size: 0.85rem; }
 .report a { color: var(--red); }

@@ -3,6 +3,7 @@
 // paint.
 import { useEffect, useState } from "preact/hooks";
 import { DEFAULTS, readSettings, settingsAttributes, writeSettings, type Settings as Saved } from "../lib/settings";
+import OfflinePanel from "./OfflinePanel";
 
 type Option = { value: string; label: string; hint?: string; sample?: string };
 
@@ -81,6 +82,7 @@ export default function Settings() {
   };
 
   return (
+    <>
     <form class="settings" onSubmit={(e) => e.preventDefault()}>
       <p class="soft">Saved on this device only, and used at once.</p>
       <Choice legend="Text size" name="size" options={SIZES} value={s.size} onPick={(v) => change({ size: v as Saved["size"] })} />
@@ -113,5 +115,7 @@ export default function Settings() {
         </div>
       </fieldset>
     </form>
+    <OfflinePanel />
+    </>
   );
 }

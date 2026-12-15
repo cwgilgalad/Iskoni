@@ -16,6 +16,8 @@ import Occurrences from "./Occurrences";
 import ReportLinks from "./ReportLinks";
 
 const LEMMA_ID = /^L[0-9a-f]{10}$/;
+const OFFLINE_WORD =
+  "This word's page isn't saved for offline reading yet. Connect to the internet to open it, or download the dictionary and search for offline reading.";
 
 type Loaded = {
   id: string;
@@ -103,7 +105,7 @@ export default function Dictionary() {
     return (
       <article class="dictionary">
         <h1>Dictionary</h1>
-        <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} />
+        <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} offlineText={OFFLINE_WORD} />
       </article>
     );
   }

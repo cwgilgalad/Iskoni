@@ -11,7 +11,9 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["list"], ["html", { open: "never" }]] : "list",
-  use: { baseURL: `http://127.0.0.1:${port}${base}` },
+  // The app works without its service worker, and every spec but offline.spec.ts runs it without
+  // one: a page route then sees every request, and no test waits on another's cache
+  use: { baseURL: `http://127.0.0.1:${port}${base}`, serviceWorkers: "block" },
   webServer: {
     // --ignore-lock keeps the server in the foreground, where Playwright can stop it: Astro moves
     // `astro preview` into the background when it thinks a coding agent runs it
