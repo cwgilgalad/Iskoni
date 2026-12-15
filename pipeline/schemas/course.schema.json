@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "The words each chapter teaches: data/treebank/course.json",
+  "description": "CC BY-NC-SA 4.0. Chapter number -> the dictionary words it teaches, worked out from the treebank: the words of its readings that no earlier chapter taught, most common first, at most 30, leaving out names; from chapter 3 on, filled to 30 with the most common words not yet taught. A word of the readings names the first word of it there, by chapter and id; a word that fills the chapter names only its lemma.",
+  "type": "object",
+  "required": ["schema", "chapters"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "chapters": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[1-9][0-9]*$"},
+      "additionalProperties": {
+        "type": "array",
+        "maxItems": 30,
+        "items": {
+          "type": "object",
+          "required": ["l"],
+          "additionalProperties": false,
+          "properties": {
+            "l": {"type": "string", "pattern": "^L[0-9a-f]{10}$"},
+            "c": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$",
+                  "description": "the chapter whose old bundle has the word"},
+            "t": {"type": "string", "pattern": "^(marianus|zogr|psal-sin):[0-9]+$",
+                  "description": "the first word of the lemma in the chapter's readings"}
+          },
+          "dependentRequired": {"c": ["t"], "t": ["c"]}
+        }
+      }
+    }
+  }
+}

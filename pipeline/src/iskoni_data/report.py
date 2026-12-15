@@ -6,11 +6,13 @@ from __future__ import annotations
 
 import json
 from collections import Counter, defaultdict
-from collections.abc import Iterable, Mapping
+from collections.abc import Iterable, Mapping, Sequence
 from pathlib import Path
 
 from iskoni_data import validate
 from iskoni_data.build import GOSPEL_MANUSCRIPTS, MANUSCRIPTS, BuildContext
+from iskoni_data.course import OutlineChapter
+from iskoni_data.lexicon import LexiconEntry
 
 TOP = 50                             # the most frequent spellings still not written out
 BOOK_NAMES = {"MATT": "Matthew", "MARK": "Mark", "LUKE": "Luke", "JOHN": "John", "PS": "Psalms"}
@@ -67,6 +69,7 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
         "differences": {"types": _counted(p.type for p in pairs),
                         "by": _counted(p.by for p in pairs)},
         "coverage": ctx.coverage,
+        "course": course_summary(ctx.outline, ctx.course, ctx.lexicon),
         "greek_missing": ctx.greek_missing,
         "chapter_sizes": validate.chapter_sizes(sizes),
         "total_size": sum(sizes.values()),
@@ -74,6 +77,22 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
         "budgets": {"chapter": validate.CHAPTER_BUDGET, "total": validate.TOTAL_BUDGET},
         "problems": list(problems),
     }
+
+
+def course_summary(outline: Sequence[OutlineChapter], course: Mapping[int, list[dict]],
+                   lexicon: Mapping[str, LexiconEntry]) -> dict:
+    """How many words the first stage's chapters and all the chapters teach, and their share of
+    the old words of the Gospels and the Psalter."""
+    total = sum(e.freq for e in lexicon.values())
+
+    def part(numbers: Sequence[int]) -> dict:
+        lemmas = {e["l"] for n in numbers for e in course.get(n, ())}
+        tokens = sum(lexicon[lid].freq for lid in lemmas if lid in lexicon)
+        return {"chapters": f"{min(numbers)}–{max(numbers)}" if numbers else "",
+                "words": len(lemmas), "share": round(tokens / total, 4) if total else 0.0}
+
+    return {"stage 1": part([c.n for c in outline if c.stage == 1]),
+            "all": part([c.n for c in outline])}
 
 
 def _share(linked: int, words: int) -> dict:
@@ -146,6 +165,12 @@ def render_markdown(report: Mapping, titles: Mapping[str, str]) -> str:
               (f"{c['lemmas']:,} dictionary words over {c['tokens']:,} old words. The most "
                f"frequent {c['lemmas_for_90']:,} cover 90% of the text, {c['lemmas_for_95']:,} "
                f"cover 95%, and {c['lemmas_for_98']:,} cover 98%.")]
+
+    first, every = report["course"]["stage 1"], report["course"]["all"]
+    lines += ["", "## Course words", "",
+              (f"Chapters {first['chapters']} teach {first['words']:,} dictionary words, covering "
+               f"{first['share']:.1%} of the Gospel and Psalter words; chapters "
+               f"{every['chapters']} teach {every['words']:,}, covering {every['share']:.1%}.")]
 
     lines += ["", "## Left for reviewers", ""]
     for title, key in (("Abbreviations in the old texts", "reading"),

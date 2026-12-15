@@ -3,7 +3,8 @@ write the license-separated bundles under out/data/.
 
     data/treebank/     CC BY-NC-SA 4.0  old words, links and carried grammar, the dictionary,
                                         today's headwords, occurrences, search keys to
-                                        dictionary words, Greek meanings
+                                        dictionary words, Greek meanings, the words each
+                                        chapter of the course teaches
     data/ponomar/      GPL-3.0          today's words, search keys to verses
     data/public/       public domain    translations, Greek verses
     data/catalog.json  CC0              the texts, and what each chapter holds
@@ -45,6 +46,14 @@ from iskoni_data.align.words import (
     align_verse,
     build_forms_dict,
     carry_grammar,
+)
+from iskoni_data.course import (
+    OutlineChapter,
+    Reading,
+    course_words,
+    load_outline,
+    reading_words,
+    words_by_reading,
 )
 from iskoni_data.greek_accents import accent_verse, build_accent_lexicon, render
 from iskoni_data.ids import lemma_id
@@ -131,12 +140,16 @@ class BuildContext:
     canon: dict[str, list[str]] = field(default_factory=dict)    # chapter -> canonical verses
     primary: dict[str, str] = field(default_factory=dict)        # verse -> manuscript read
     gaps: dict[str, list[str]] = field(default_factory=dict)     # chapter -> verses without old text
+    groups: dict[str, dict[str, list[VerseGroup]]] = field(default_factory=dict)  # chapter -> ms ->
+    ms_words: dict[str, dict[str, list[OldWord]]] = field(default_factory=dict)   # ms -> label ->
     units: list[LinkUnit] = field(default_factory=list)
     forms: dict[str, str] = field(default_factory=dict)
     lexicon: dict[str, LexiconEntry] = field(default_factory=dict)
     occurrences: dict[str, list[tuple[str, str]]] = field(default_factory=dict)
     headwords: dict[str, str] = field(default_factory=dict)      # lemma id -> today's word id
     glosses: dict[str, dict] = field(default_factory=dict)
+    outline: list[OutlineChapter] = field(default_factory=list)
+    course: dict[int, list[dict]] = field(default_factory=dict)  # chapter -> the words it teaches
     greek_missing: list[str] = field(default_factory=list)
     unaccented: list[tuple[str, str]] = field(default_factory=list)   # (verse, Greek word)
     coverage: dict[str, int] = field(default_factory=dict)
@@ -146,6 +159,11 @@ class BuildContext:
     @property
     def tags(self) -> dict[str, CarriedTag]:
         return {word: tag for u in self.units for word, tag in u.tags.items()}
+
+    def reading_words(self, r: Reading) -> tuple[list[OldWord], list[str]]:
+        """A course reading's words in its manuscript, and its verses that have none."""
+        return reading_words(r, self.groups.get(r.chapter, {}).get(r.ms, ()),
+                             self.ms_words.get(r.ms, {}), self.canon.get(r.chapter, ()))
 
 
 # --- Reading ----------------------------------------------------------------------------
@@ -343,6 +361,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
     # 4. By chapter.
     ms_words: dict[str, dict[str, list[OldWord]]] = {ms: defaultdict(list) for ms in MANUSCRIPTS}
+    ctx.ms_words = ms_words
     ms_labels: dict[str, dict[str, dict[str, None]]] = {ms: defaultdict(dict) for ms in MANUSCRIPTS}
     for ms, tokens in ctx.tokens.items():
         for t in tokens:
@@ -360,6 +379,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
             elis_groups[chapter] = [VerseGroup((f"{chapter.split()[0]} {v.label}",), (v.label,))
                                     for v in ctx.elis[chapter]]
         chapter_groups[chapter] = {ms: g for ms, g in groups.items() if ms_labels[ms].get(chapter)}
+        ctx.groups[chapter] = chapter_groups[chapter]
         primary = _primary(chapter, canon[chapter], chapter_groups[chapter])
         ctx.primary.update(primary)
         ctx.gaps[chapter] = [r for r in canon[chapter] if r not in primary]
@@ -409,7 +429,13 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     ctx.headwords = todays_headwords(ctx.tags, shown, ctx.lexicon)
     ctx.glosses, ctx.greek_missing = greek_glosses(ctx.lexicon, dodson, aliases)
 
-    # 8. The bundles and search keys.
+    # 8. The words each chapter of the course teaches, from its readings: a partial build reads
+    # only the readings of its chapters.
+    ctx.outline = load_outline(repo)
+    read = words_by_reading(ctx.outline, ctx.reading_words, None if only is None else built)
+    ctx.course = course_words(ctx.outline, lambda r: read.get(r, []), ctx.lexicon)
+
+    # 9. The bundles and search keys.
     data = out / "data"
     if data.exists():
         shutil.rmtree(data)
@@ -457,6 +483,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     writer.write("treebank/lexicon.json", "lexicon",
                  {"entries": {i: bundles.lexicon_entry(e) for i, e in ctx.lexicon.items()}})
     writer.write("treebank/headwords.json", "headwords", {"today": ctx.headwords})
+    writer.write("treebank/course.json", "course",
+                 {"chapters": {str(n): words for n, words in ctx.course.items()}})
     shards: dict[str, dict[str, list[list[str]]]] = defaultdict(dict)
     for lid, found in ctx.occurrences.items():
         shards[bundles.occurrence_shard(lid)][lid] = [list(x) for x in found]
@@ -479,7 +507,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
                               for g, gloss in ctx.glosses.items()}})
     writer.write("catalog.json", "catalog", {"texts": ctx.texts, "chapters": catalog_chapters})
 
-    # 9. The license files.
+    # 10. The license files.
     for rel, sources in LICENSE_FILES.items():
         (data / rel).write_text("\n".join((repo / f).read_text("utf-8") for f in sources), "utf-8")
         writer.written.append(data / rel)

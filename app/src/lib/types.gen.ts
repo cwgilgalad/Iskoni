@@ -976,6 +976,29 @@ export interface CourseOutline {
 }
 
 /**
+ * The words each chapter teaches: data/treebank/course.json. CC BY-NC-SA 4.0. Chapter number -> the dictionary words it teaches, worked out from the treebank: the words of its readings that no earlier chapter taught, most common first, at most 30, leaving out names; from chapter 3 on, filled to 30 with the most common words not yet taught. A word of the readings names the first word of it there, by chapter and id; a word that fills the chapter names only its lemma.
+ */
+export interface CourseWords {
+  schema: 1;
+  chapters: {
+    /**
+     * @maxItems 30
+     */
+    [k: string]: {
+      l: string;
+      /**
+       * the chapter whose old bundle has the word
+       */
+      c?: string;
+      /**
+       * the first word of the lemma in the chapter's readings
+       */
+      t?: string;
+    }[];
+  };
+}
+
+/**
  * Today's words of one chapter: data/ponomar/elis/<BOOK>/<n>.json. GPL-3.0. The Elizabeth Bible, one unit per group of its verse map, in order. Optional fields are left out when empty.
  */
 export interface ElisChapter {

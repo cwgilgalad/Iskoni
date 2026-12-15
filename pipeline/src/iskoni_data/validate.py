@@ -2,8 +2,9 @@
 
 `validate_tree` checks the written tree against what the build read:
 - every file against its schema;
-- every id a bundle names: Greek words in their bundle, lemma ids in the dictionary, and linked
-  words in the same chapter's old and Elizabeth bundles;
+- every id a bundle names: Greek words in their bundle, lemma ids in the dictionary, linked
+  words in the same chapter's old and Elizabeth bundles, and the course's words in the old
+  bundles of their chapters, each taught once;
 - the fixed files are there, and the catalog lists exactly the chapter bundles there are;
 - every old word of the three manuscripts, and every one of today's words, is written once;
 - the verse maps fit the sources;
@@ -33,7 +34,8 @@ SHARD_FOLDERS = {"treebank/occ": "occurrences", "treebank/forms": "forms",
                  "treebank/search": "search", "ponomar/search": "search"}
 FIXED_FILES = {"catalog.json": "catalog", "treebank/lexicon.json": "lexicon",
                "treebank/headwords.json": "headwords",
-               "treebank/greek-lexicon.json": "greek-lexicon"}
+               "treebank/greek-lexicon.json": "greek-lexicon",
+               "treebank/course.json": "course"}
 MANIFEST = "reports/id-manifest.json"
 SHOWN = 5                            # ids a problem shows before saying how many more there are
 PER_FILE = 20                        # problems listed for one file before the rest are counted
@@ -127,11 +129,13 @@ def _todays_words(body: Mapping) -> Iterator[dict]:
 def _references(bodies: Mapping[str, dict]) -> list[str]:
     lexicon = set(bodies.get("treebank/lexicon.json", {}).get("entries", {}))
     old_ids: dict[str, set[str]] = defaultdict(set)      # chapter -> its old words
+    old_lemmas: dict[str, dict[str, str]] = defaultdict(dict)    # chapter -> old word -> lemma
     new_ids: dict[str, set[str]] = defaultdict(set)      # chapter -> its words of today
     for rel, body in bodies.items():
         folder, chapter = _chapter_file(rel) or ("", "")
         if folder == "treebank/old":
             old_ids[chapter].update(w["id"] for w in _old_words(body))
+            old_lemmas[chapter].update((w["id"], w["l"]) for w in _old_words(body))
         elif folder == "ponomar/elis":
             new_ids[chapter].update(w["id"] for w in _todays_words(body))
     problems = []
@@ -145,6 +149,8 @@ def _references(bodies: Mapping[str, dict]) -> list[str]:
                                      lexicon)
         elif rel == "treebank/headwords.json":
             found = _headword_references(rel, body["today"], lexicon, new_ids)
+        elif rel == "treebank/course.json":
+            found = course_references(rel, body, lexicon, old_lemmas)
         elif rel.startswith("treebank/occ/"):
             found = _lemmas(rel, body["occ"], lexicon)
         elif rel.startswith("treebank/forms/"):
@@ -204,6 +210,28 @@ def _headword_references(rel: str, today: Mapping[str, str], lexicon: set[str],
         if word not in news.get(chapter, ()):
             problems.append(f"{rel}: lemma {lid} points at today's word {word}, "
                             f"which isn't in {chapter}'s today's words")
+    return problems
+
+
+def course_references(rel: str, body: Mapping, lexicon: Collection[str],
+                      old_lemmas: Mapping[str, Mapping[str, str]]) -> list[str]:
+    """Each word a chapter teaches is in the dictionary and taught once, and a word of its
+    readings names an old word of that lemma in its chapter's old bundle."""
+    problems = []
+    taught: dict[str, str] = {}
+    for n in sorted(body["chapters"], key=int):
+        for e in body["chapters"][n]:
+            lid = e["l"]
+            if lid not in lexicon:
+                problems.append(f"{rel}: chapter {n} teaches lemma {lid}, "
+                                "which isn't in the dictionary")
+            if "t" in e and old_lemmas.get(e["c"], {}).get(e["t"]) != lid:
+                problems.append(f"{rel}: chapter {n} names old word {e['t']}, which isn't a word "
+                                f"of lemma {lid} in {e['c']}'s old words")
+            if lid in taught:
+                problems.append(f"{rel}: chapter {n} teaches lemma {lid} again: "
+                                f"chapter {taught[lid]} teaches it")
+            taught.setdefault(lid, n)
     return problems
 
 
