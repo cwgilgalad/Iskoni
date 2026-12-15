@@ -1,0 +1,61 @@
+/* The course and a chapter's page, after the approved mockup (docs/design/site/mockups/chapter-review-v1.html): calm
+   lists, the steps with their dots, and the lesson's tables and examples. Slavonic is set in the old type. */
+.course [lang="cu"], .chapter [lang="cu"] { font-family: var(--font-old); }
+
+.course .continue { margin: 0 0 1.25rem; font-size: 1.1rem; }
+.course h2 { margin: 1.5rem 0 0.5rem; font-size: 1.1rem; }
+.chapters { list-style: none; margin: 0; padding: 0; }
+.chapters li { padding: 0.5rem 0; border-top: 1px solid var(--line); }
+.chapters li:first-child { border-top: 0; }
+
+.chapter { overflow-wrap: anywhere; }
+.chapter .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; margin: 0 0 0.5rem; font-size: 0.9rem; }
+.chapter h1 { margin: 0 0 0.25rem; }
+.chapter .church { margin: 0 0 1rem; color: var(--soft); }
+
+.steps { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.steps li { display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0; border-top: 1px solid var(--line); }
+.steps li:first-child { border-top: 0; }
+.steps .dot {
+  display: inline-flex; flex: 0 0 1.4rem; align-items: center; justify-content: center; width: 1.4rem; height: 1.4rem;
+  border: 1.5px solid var(--line); border-radius: 50%; font-size: 0.75rem;
+}
+.steps li.done .dot { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.steps li.now .dot { border-color: var(--red); color: var(--red); }
+.steps a { font-weight: 600; color: var(--ink); }
+.steps a[aria-current="step"] { color: var(--red); }
+.steps .line { display: block; color: var(--soft); font-size: 0.9rem; }
+
+.step h2 { margin: 0 0 0.75rem; font-size: 1.2rem; }
+.chapter .primary {
+  font: inherit; min-height: 2.75rem; padding: 0.5rem 1.4rem; border: 1px solid var(--ink); border-radius: 10px;
+  background: var(--ink); color: var(--paper); cursor: pointer;
+}
+.chapter .primary:disabled { opacity: 0.6; cursor: default; }
+.chapter .said { margin: 0.5rem 0 0; }
+
+.lesson h3 { margin: 1.25rem 0 0.5rem; font-size: 1.05rem; }
+.lesson h3:first-child { margin-top: 0; }
+.lesson table { width: 100%; margin: 0 0 1rem; border-collapse: collapse; }
+.lesson caption { padding-bottom: 0.25rem; color: var(--soft); font-size: 0.9rem; text-align: left; }
+.lesson th {
+  padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); color: var(--soft); font-size: 0.8rem; font-weight: 600;
+  letter-spacing: 0.06em; text-align: left; text-transform: uppercase;
+}
+.lesson td { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.lesson .status { font-size: 0.9rem; }
+
+.example { margin: 0 0 1rem; padding: 0.75rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.example .ref { margin: 0 0 0.25rem; font-size: 0.9rem; }
+.example .text { margin: 0 0 0.5rem; font-size: 1.25rem; line-height: 1.7; }
+.example .vn { margin-right: 0.2em; color: var(--soft); font-size: 0.6em; }
+.example mark { padding: 0 2px; border-radius: 4px; background: var(--hl); color: inherit; }
+.example figcaption { font-size: 0.95rem; }
+
+.words { list-style: none; margin: 0 0 1rem; padding: 0; }
+.words li { padding: 0.4rem 0; border-top: 1px solid var(--line); }
+.words li:first-child { border-top: 0; }
+.words .hw { font-size: 1.2rem; }
+.words .pos { font-size: 0.9rem; }
+
+.readings { margin: 0 0 1rem; padding-left: 1.2rem; }

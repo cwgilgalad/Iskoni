@@ -1,0 +1,75 @@
+import { readFileSync } from "node:fs";
+import { expect, test } from "vitest";
+import { groupsInRange, inline, nextChapter, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
+import { chapterUrl } from "../../src/lib/refs";
+import type { Catalog, CourseOutline, OldChapter } from "../../src/lib/types";
+import { hasData, readData } from "./helpers";
+
+const OUTLINE: CourseOutline = JSON.parse(readFileSync(new URL("../../../content/course/outline.json", import.meta.url), "utf8"));
+
+/** The catalog's chapters as the labels need them: psalms carry the number most English Bibles give them. */
+const CATALOG = {
+  chapters: [{ key: "MATT 6" }, { key: "LUKE 18" }, { key: "PS 50", hebrew: "51" }, { key: "PS 140", hebrew: "141" }],
+} as unknown as Catalog;
+
+test("reading labels", () => {
+  expect(readingLabel({ chapter: "MATT 6", from: 9, to: 10, ms: "zogr" }, CATALOG)).toBe("Matthew 6:9–10");
+  expect(readingLabel({ chapter: "LUKE 18", from: 13, to: 13, ms: "marianus" }, CATALOG)).toBe("Luke 18:13");
+  expect(readingLabel({ chapter: "PS 50", from: 3, to: 11, ms: "psal-sin" }, CATALOG)).toBe("Psalm 50 (51):3–11");
+  expect(readingLabel({ chapter: "PS 140", ms: "psal-sin" }, CATALOG)).toBe("Psalm 140 (141)");
+});
+
+test("chapter addresses name the step shown", () => {
+  expect(chapterUrl(3)).toBe("/chapter/?n=3");
+  expect(chapterUrl(3, "lesson")).toBe("/chapter/?n=3&s=lesson");
+});
+
+test("inline markup: emphasis, links, and Slavonic and Greek tagged", () => {
+  expect(inline("*Vocative*: Отьче [Matthew 6:9](read:MATT.6.9@zogr) πάτερ")).toEqual([
+    { text: "Vocative", em: true },
+    { text: ": " },
+    { text: "Отьче", lang: "cu" },
+    { text: " " },
+    { text: "Matthew 6:9", href: "/read/?c=MATT.6&v=9&ms=zogr" },
+    { text: " " },
+    { text: "πάτερ", lang: "grc" },
+  ]);
+  // strong; word and chapter links; Slavonic words with the spaces between them, an ending, and a word with its marks
+  expect(inline("**Отьче нашь**, from [отьць](word:L18ab257755); see [chapter 3](chapter:3). -е, ѻ҆́ч҃е")).toEqual([
+    { text: "Отьче нашь", lang: "cu", strong: true },
+    { text: ", from " },
+    { text: "отьць", lang: "cu", href: "/word/?l=L18ab257755" },
+    { text: "; see " },
+    { text: "chapter 3", href: "/chapter/?n=3" },
+    { text: ". -" },
+    { text: "е", lang: "cu" },
+    { text: ", " },
+    { text: "ѻ҆́ч҃е", lang: "cu" },
+  ]);
+  // a whole chapter's reading, in its usual manuscript; a link of an unknown kind is left as its text
+  expect(inline("[Psalm 140](read:PS.140)")).toEqual([{ text: "Psalm 140", href: "/read/?c=PS.140" }]);
+  expect(inline("[a page](https://example.com)")).toEqual([{ text: "a page" }]);
+  expect(inline("plain")).toEqual([{ text: "plain" }]);
+});
+
+test("steps done and the next chapter", () => {
+  expect(STEPS).toEqual(["lesson", "words", "reading", "exercises", "check"]);
+  expect([...stepsDone({ n: 1, lesson: 1, words: 2 })]).toEqual(["lesson", "words"]);
+  expect(stepsDone(undefined).size).toBe(0);
+  const all = { n: 1, lesson: 1, words: 1, reading: 1, exercises: { at: 1, right: 5, of: 6 }, check: { at: 1, right: 4, of: 10 } };
+  expect(stepsDone(all).size).toBe(5);
+  expect(nextChapter(OUTLINE, [])).toBe(1);
+  expect(nextChapter(OUTLINE, [{ n: 1, lesson: 1 }])).toBe(1);
+  expect(nextChapter(OUTLINE, [all])).toBe(2);
+  expect(nextChapter(OUTLINE, [{ ...all, n: 2 }])).toBe(1);
+  // with chapters 1–12 done, the next chapters come later
+  expect(nextChapter(OUTLINE, Array.from({ length: 12 }, (_, i) => ({ ...all, n: i + 1 })))).toBeUndefined();
+});
+
+test.skipIf(!hasData)("a range's groups", () => {
+  const ch = readData<OldChapter>("treebank/old/MATT/6.json")!;
+  expect(groupsInRange(ch, "zogr", 9, 10).map((g) => g.refs)).toEqual([["MATT 6.9"], ["MATT 6.10"]]);
+  expect(groupsInRange(ch, "zogr", 9).map((g) => g.refs)).toEqual([["MATT 6.9"]]);
+  expect(groupsInRange(ch, "zogr")).toHaveLength(ch.manuscripts.zogr.length);
+  expect(groupsInRange(ch, "psal-sin", 9, 10)).toEqual([]);
+});

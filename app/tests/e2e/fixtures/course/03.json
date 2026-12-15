@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "n": 3,
+  "lesson": {
+    "status": "ai-checked",
+    "blocks": [
+      {"h": "Calling on God"},
+      {"p": "The *vocative* is the form for calling on someone. The Lord's Prayer opens with one: Отьче, \"Father\", where the Greek has πάτερ."},
+      {"table": {
+        "caption": "The vocative's endings",
+        "head": ["Noun", "Vocative", "Ending"],
+        "rows": [
+          ["рабъ, servant", "рабе", "-е"],
+          ["богъ, God", "боже", "-е"],
+          ["отьць, father", "отьче", "-е"],
+          ["жена, woman", "жено", "-о"],
+          ["господь, Lord", "господи", "-и"],
+          ["оучитель, teacher", "оучителю", "-ю"]
+        ]
+      }},
+      {"p": "Before the ending -е, г becomes ж and ц becomes ч: богъ gives боже, and отьць gives отьче."},
+      {"example": {"c": "MATT 6", "from": 9, "to": 9, "ms": "zogr", "mark": ["zogr:3523813", "zogr:3523814"]},
+       "note": "**Отьче нашь**: нашь, \"our\", is vocative too, agreeing with Отьче, from [отьць](word:L18ab257755). Read the verse in [Matthew 6:9](read:MATT.6.9@zogr)."},
+      {"ul": [
+        "Hard masculine nouns, like рабъ and богъ, take -е.",
+        "Soft masculine nouns, like оучитель, take -ю.",
+        "Feminine nouns in -а, like жена, take -о."
+      ]}
+    ]
+  },
+  "forms": [{"c": "MATT 6", "t": "zogr:3523813"}, {"c": "MATT 6", "t": "zogr:3523814"}],
+  "exercises": [],
+  "check": []
+}

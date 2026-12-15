@@ -1,0 +1,11 @@
+---
+// A chapter of the course: a shell. The chapter and the step shown are named in the address (chapter/?n=3&s=lesson),
+// and the island fetches the chapter's outline, words and file at run time, so the page holds no course text.
+import Base from "../layouts/Base.astro";
+import Chapter from "../islands/Chapter";
+import "../styles/course.css";
+---
+<Base title="Chapter">
+  <Chapter client:load />
+  <noscript><p>A chapter needs JavaScript, to load its lesson and read your progress on this device.</p></noscript>
+</Base>

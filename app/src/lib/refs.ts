@@ -1,5 +1,6 @@
 // Chapter keys ("MATT 6"), verse references ("MATT 6.9"), their labels, and references typed in search.
 // In URLs a chapter key writes its space as a dot: "MATT.6". A Psalm's number is the Septuagint's.
+import type { Step } from "./course";
 import type { Manuscript } from "./types";
 import { STANDALONE, standalonePath } from "./standalone";
 
@@ -65,6 +66,11 @@ const MANUSCRIPTS: readonly string[] = ["marianus", "zogr", "psal-sin"];
 export type ReadParams = { chapter: string | null; verse?: number; ms?: Manuscript; today: boolean };
 
 /** The reader's address: read/?c=MATT.6&v=9&ms=marianus&today=1, each part only when given. */
+/** A chapter of the course, and the step shown: "chapter/?n=3&s=lesson". */
+export function chapterUrl(n: number, step?: Step): string {
+  return pageUrl(`chapter/?n=${n}${step ? `&s=${step}` : ""}`);
+}
+
 export function readUrl(p: { chapter: string; verse?: number; ms?: Manuscript; today?: boolean }): string {
   const q = new URLSearchParams({ c: toParam(p.chapter) });
   if (p.verse !== undefined) q.set("v", String(p.verse));

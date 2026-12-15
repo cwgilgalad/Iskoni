@@ -7,7 +7,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { cardFace, type Face } from "../lib/cards";
 import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
-import { UNSETTLED, type Headword, type Part } from "../lib/notes";
+import type { Part } from "../lib/notes";
 import { openProgress, PAGE_ONLY, type Progress, type StoredCard } from "../lib/progress";
 import { pageUrl } from "../lib/refs";
 import { durationLabel, grade, intervalLabel, minutesFor, nextDue, nextInSession, preview, todaysQueue } from "../lib/schedule";
@@ -15,6 +15,7 @@ import { readSettings, settingsStore, type Settings } from "../lib/settings";
 import type { Catalog, CourseOutline, GreekLexicon, Lexicon, OldChapter } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
+import Head from "./Head";
 import ReportLinks from "./ReportLinks";
 
 const OFFLINE_REVIEW =
@@ -36,16 +37,6 @@ type Phase =
 
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 const parts = (ps: Part[]) => ps.map((p, i) => (p.lang ? <span key={i} lang={p.lang}>{p.text}</span> : p.text));
-
-function Head({ hw }: { hw: Headword }) {
-  if (!hw.settled) return <>{UNSETTLED}</>;
-  return (
-    <>
-      <Cu text={hw.text} />
-      {hw.homograph && <sup>{hw.homograph}</sup>}
-    </>
-  );
-}
 
 export default function Review() {
   const [phase, setPhase] = useState<Phase>({ at: "loading" });

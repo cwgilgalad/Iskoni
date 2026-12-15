@@ -4,6 +4,7 @@ import type {
   Catalog,
   CourseChapter,
   CourseOutline,
+  CourseWords,
   ElisChapter,
   FormsShard,
   GreekLexicon,
@@ -20,6 +21,7 @@ export type {
   Catalog,
   CourseChapter,
   CourseOutline,
+  CourseWords,
   ElisChapter,
   FormsShard,
   GreekLexicon,
@@ -50,6 +52,8 @@ export type GreekMeaning = GreekLexicon["entries"][string];
 
 export type OutlineChapter = CourseOutline["chapters"][number];
 export type Reading = OutlineChapter["readings"][number];
+/** A word a chapter teaches: its lemma, and where in the chapter's readings it first comes, if it does. */
+export type CourseWord = CourseWords["chapters"][string][number];
 export type Status = CourseChapter["lesson"]["status"];
 export type Checked = NonNullable<CourseChapter["lesson"]["checked"]>;
 export type LessonBlock = CourseChapter["lesson"]["blocks"][number];

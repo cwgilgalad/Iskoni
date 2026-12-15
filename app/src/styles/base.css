@@ -99,7 +99,7 @@ header.site .mark {
   font-size: 1.4rem;
   text-decoration: none;
 }
-header.site nav { display: flex; gap: 1rem; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
 header.site nav a, footer.site a { color: var(--ink); }
 
 footer.site {

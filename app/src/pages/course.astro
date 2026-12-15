@@ -1,0 +1,12 @@
+---
+// The course: a shell. The island fetches the outline (content/course/outline.json) and reads the learner's progress
+// on this device, so the page holds no course text.
+import Base from "../layouts/Base.astro";
+import Course from "../islands/Course";
+import "../styles/course.css";
+---
+<Base title="The course">
+  <h1>The course</h1>
+  <Course client:load />
+  <noscript><p>The course needs JavaScript, to load its chapters and read your progress on this device.</p></noscript>
+</Base>
