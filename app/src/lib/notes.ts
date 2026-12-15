@@ -40,7 +40,8 @@ export function greekText(lemma: string): string {
   return lemma.split("#", 1)[0].trim().normalize("NFC");
 }
 
-function meaning(glex: GreekLexicon, lemma: string): Pick<GreekFact, "brief" | "strongs"> {
+/** Dodson's meaning of a Greek lemma, keyed as greekKey gives it, if the lexicon has one. */
+export function greekMeaning(glex: GreekLexicon, lemma: string): Pick<GreekFact, "brief" | "strongs"> {
   const m = glex.entries[lemma];
   if (!m) return {};
   return m.strongs ? { brief: m.brief, strongs: m.strongs } : { brief: m.brief };
@@ -53,11 +54,11 @@ function meaning(glex: GreekLexicon, lemma: string): Pick<GreekFact, "brief" | "
 export function greekFact(w: OldWord, ch: OldChapter, lex: Lexicon, glex: GreekLexicon, wd: Wording): GreekFact | undefined {
   const linked = w.g ? ch.greek?.[w.g] : undefined;
   if (linked) {
-    return { form: linked.f, lemma: greekText(linked.l), ...meaning(glex, greekKey(linked.l)), grammar: describe(linked.p, linked.m, wd), how: "linked" };
+    return { form: linked.f, lemma: greekText(linked.l), ...greekMeaning(glex, greekKey(linked.l)), grammar: describe(linked.p, linked.m, wd), how: "linked" };
   }
   const usually = lex.entries[w.l]?.usually;
   if (!usually) return undefined;
-  return { lemma: greekText(usually), ...meaning(glex, greekKey(usually)), how: "usually" };
+  return { lemma: greekText(usually), ...greekMeaning(glex, greekKey(usually)), how: "usually" };
 }
 
 /**
