@@ -24,7 +24,7 @@ import {
 import { greekFact, headword, interlinearGreek, UNSETTLED } from "../lib/notes";
 import { chapterLabel, pageUrl, readUrl, rowName } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
-import { DEFAULTS, readSettings, type Settings } from "../lib/settings";
+import { DEFAULTS, readSettings, settingsStore, type Settings } from "../lib/settings";
 import { oldShown } from "../lib/shown";
 import type { Catalog, CatalogChapter, ElisChapter, GreekLexicon, Lexicon, OldChapter, OldWord, PublicChapter } from "../lib/types";
 import Cu from "./Cu";
@@ -58,7 +58,7 @@ export default function Handout() {
 
   // The address and the settings are read in the browser, once
   useEffect(() => {
-    setSettings(readSettings(localStorage));
+    setSettings(readSettings(settingsStore()));
     setParams(handoutParams(location.search));
   }, []);
 

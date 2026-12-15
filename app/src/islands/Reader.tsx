@@ -9,7 +9,7 @@ import { handoutUrl, type Part } from "../lib/handout";
 import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
-import { DEFAULTS, readSettings, writeSettings, type Settings } from "../lib/settings";
+import { DEFAULTS, readSettings, settingsStore, writeSettings, type Settings } from "../lib/settings";
 import type { Catalog, CatalogChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
 import ChapterNav from "./ChapterNav";
 import DataError from "./DataError";
@@ -49,14 +49,14 @@ export default function Reader() {
 
   // The address and the settings are read in the browser, once
   useEffect(() => {
-    saved.current = readSettings(localStorage);
+    saved.current = readSettings(settingsStore());
     setSettings(saved.current);
     setParams(readParams(location.search));
   }, []);
 
   const save = (patch: Partial<Settings>) => {
     saved.current = { ...saved.current, ...patch };
-    writeSettings(saved.current, localStorage);
+    writeSettings(saved.current, settingsStore());
     setSettings(saved.current);
   };
 

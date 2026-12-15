@@ -84,3 +84,19 @@ test.describe("at 320 pixels wide", () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   });
 });
+
+test("the sources page links the license notices of the code the app includes", async ({ page, request }) => {
+  await page.goto("sources/");
+  const link = page.getByRole("link", { name: "the licenses of the code it includes" });
+  const response = await request.get(new URL((await link.getAttribute("href"))!, page.url()).href);
+  expect(response.status()).toBe(200);
+  const text = await response.text();
+  // the pages' scripts, the loader Astro writes into each page, and the service worker
+  for (const name of [
+    "preact", "@preact/signals", "@preact/signals-core", "@astrojs/preact", "@astrojs/preact-renderer", "vite", "astro",
+    "workbox-core", "workbox-precaching", "workbox-routing", "workbox-strategies",
+  ]) {
+    expect(text).toMatch(new RegExp(`^Package: ${name} \\S+ \\(MIT\\)$`, "m"));
+  }
+  expect(text).toContain("The above copyright notice and this permission notice shall be included");
+});

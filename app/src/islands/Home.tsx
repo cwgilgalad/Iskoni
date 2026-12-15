@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import { loadCatalog } from "../lib/data";
 import { books, chapterName, noOldNote, type Book } from "../lib/home";
 import { chapterLabel, fromParam, pageUrl, readUrl } from "../lib/refs";
-import { readSettings } from "../lib/settings";
+import { readSettings, settingsStore } from "../lib/settings";
 import DataError from "./DataError";
 import Keyboard from "./Keyboard";
 import { useLazy } from "./useLazy";
@@ -20,7 +20,7 @@ export default function Home() {
   const toggle = useRef<HTMLButtonElement>(null);
 
   // the saved settings exist only in the browser: read after the first render, as the server rendered it
-  useEffect(() => setLast(readSettings(localStorage).last), []);
+  useEffect(() => setLast(readSettings(settingsStore()).last), []);
 
   const chapters = catalog.value?.chapters ?? [];
   const lastKey = last ? fromParam(last) : null;

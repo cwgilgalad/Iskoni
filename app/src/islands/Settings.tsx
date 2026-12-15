@@ -2,7 +2,7 @@
 // once: the attributes on <html> change here, and boot.js sets them on every page before the first
 // paint.
 import { useEffect, useState } from "preact/hooks";
-import { DEFAULTS, readSettings, settingsAttributes, writeSettings, type Settings as Saved } from "../lib/settings";
+import { DEFAULTS, readSettings, settingsAttributes, settingsStore, writeSettings, type Settings as Saved } from "../lib/settings";
 import OfflinePanel from "./OfflinePanel";
 
 type Option = { value: string; label: string; hint?: string; sample?: string };
@@ -71,12 +71,12 @@ function Choice({ legend, name, options, value, onPick }: ChoiceProps) {
 export default function Settings() {
   const [s, setS] = useState<Saved>(DEFAULTS);
   // the saved settings exist only in the browser: read after the first render, as the server rendered it
-  useEffect(() => setS(readSettings(localStorage)), []);
+  useEffect(() => setS(readSettings(settingsStore())), []);
 
   const change = (patch: Partial<Saved>) => {
     // read again first, so what the reader saved meanwhile (the last chapter) is kept
-    const next: Saved = { ...readSettings(localStorage), ...patch };
-    writeSettings(next, localStorage);
+    const next: Saved = { ...readSettings(settingsStore()), ...patch };
+    writeSettings(next, settingsStore());
     for (const [name, value] of Object.entries(settingsAttributes(next))) document.documentElement.setAttribute(name, value);
     setS(next);
   };

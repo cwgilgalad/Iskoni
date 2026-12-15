@@ -62,3 +62,32 @@ test.describe("at 320 pixels wide", () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   });
 });
+
+test("where the browser refuses storage, every page still works and a choice lasts for the visit", async ({ page }) => {
+  // Blocking all cookies for a site makes reading localStorage throw, in Chrome and Firefox alike
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "localStorage", {
+      configurable: true,
+      get() {
+        throw new DOMException("Access is denied for this document.", "SecurityError");
+      },
+    });
+  });
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("./");
+  await expect(page.getByRole("button", { name: "Matthew" })).toBeVisible();
+  await page.goto("read/?c=MATT.6&v=9");
+  await expect(page.getByRole("group", { name: "Matthew 6:9", exact: true }).locator("button.w").nth(5)).toHaveText("Отьче");
+  const today = page.getByRole("button", { name: "Today's text" });
+  await today.click();
+  await expect(today).toHaveAttribute("aria-pressed", "true");
+  await page.goto("word/?l=L18ab257755");
+  await expect(page.locator(".freq")).toHaveText("335 times · the 41st most common word");
+  await page.goto("handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes");
+  await expect(page.locator(".wordlist")).toBeVisible();
+  await page.goto("settings/");
+  await page.getByRole("radio", { name: "Dark" }).check();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  expect(errors).toEqual([]);
+});

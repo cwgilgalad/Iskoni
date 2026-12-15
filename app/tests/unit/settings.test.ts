@@ -1,7 +1,7 @@
 import { expect, test } from "vitest";
 import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
-import { DEFAULTS, readSettings, settingsAttributes, writeSettings } from "../../src/lib/settings";
+import { DEFAULTS, readSettings, settingsAttributes, settingsStore, writeSettings } from "../../src/lib/settings";
 import { store } from "./helpers";
 
 test("broken or older saved settings fall back to the defaults", () => {
@@ -59,4 +59,32 @@ test("boot.js sets the same attributes as the app", () => {
     expect(boot(saved), String(saved)).toEqual(settingsAttributes(readSettings(store(saved))));
   }
   expect(boot('{"v":1,"theme":"dark"}', true)).toEqual(settingsAttributes(DEFAULTS));
+});
+
+/** Runs `fn` with globalThis.localStorage defined as `local` says, then puts back what was there. */
+function withLocalStorage(local: PropertyDescriptor, fn: () => void) {
+  const own = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+  Object.defineProperty(globalThis, "localStorage", { configurable: true, ...local });
+  try {
+    fn();
+  } finally {
+    if (own) Object.defineProperty(globalThis, "localStorage", own);
+    else delete (globalThis as { localStorage?: Storage }).localStorage;
+  }
+}
+
+test("the settings are kept in localStorage where the browser allows it", () => {
+  const local = store('{"v":1,"theme":"dark"}');
+  withLocalStorage({ value: local }, () => expect(settingsStore()).toBe(local));
+});
+
+test("where the browser refuses storage, the settings last for the visit", () => {
+  // blocking all cookies for a site makes reading localStorage throw
+  const refused = () => {
+    throw new DOMException("Access is denied for this document.", "SecurityError");
+  };
+  withLocalStorage({ get: refused }, () => {
+    writeSettings({ ...DEFAULTS, theme: "dark" }, settingsStore());
+    expect(readSettings(settingsStore()).theme).toBe("dark");
+  });
 });

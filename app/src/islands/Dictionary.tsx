@@ -7,7 +7,7 @@ import { formTables, frequency } from "../lib/forms";
 import { loadWording, type Wording } from "../lib/grammar";
 import { greekKey, headword, UNSETTLED } from "../lib/notes";
 import { pageUrl } from "../lib/refs";
-import { DEFAULTS, readSettings } from "../lib/settings";
+import { DEFAULTS, readSettings, settingsStore } from "../lib/settings";
 import type { Catalog, FormsShard, GreekLexicon, LexiconEntry, Occurrences as OccurrencesFile } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
@@ -40,7 +40,7 @@ export default function Dictionary() {
 
   // The address and the spelling setting are read in the browser, once
   useEffect(() => {
-    setSpelling(readSettings(localStorage).spelling);
+    setSpelling(readSettings(settingsStore()).spelling);
     const l = new URLSearchParams(location.search).get("l");
     setId(l && LEMMA_ID.test(l) ? l : null);
   }, []);

@@ -1,5 +1,6 @@
-// The reader's settings, kept in localStorage under "iskoni.settings" (no cookies). public/boot.js
-// repeats readSettings and settingsAttributes without imports, to apply them before the first paint.
+// The reader's settings, kept in localStorage under "iskoni.settings" (no cookies), or in memory where the
+// browser refuses storage. public/boot.js repeats readSettings and settingsAttributes without imports, to
+// apply them before the first paint.
 export type Settings = {
   v: 1;
   size: "s" | "m" | "l" | "xl";
@@ -52,6 +53,23 @@ export function readSettings(store: Pick<Storage, "getItem">): Settings {
   if (typeof s.interlinear === "boolean") out.interlinear = s.interlinear;
   if (typeof s.last === "string") out.last = s.last;
   return out;
+}
+
+// Where the browser refuses storage (all cookies blocked for the site), reading localStorage throws.
+// The settings are then kept here, and last until the page closes.
+const memory = new Map<string, string>();
+const inMemory: Pick<Storage, "getItem" | "setItem"> = {
+  getItem: (key) => memory.get(key) ?? null,
+  setItem: (key, value) => void memory.set(key, String(value)),
+};
+
+/** Where the settings are kept: localStorage, or memory where the browser refuses it. */
+export function settingsStore(): Pick<Storage, "getItem" | "setItem"> {
+  try {
+    return globalThis.localStorage ?? inMemory;
+  } catch {
+    return inMemory;
+  }
 }
 
 export function writeSettings(s: Settings, store: Pick<Storage, "setItem">): void {
