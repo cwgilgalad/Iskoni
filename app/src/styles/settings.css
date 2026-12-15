@@ -8,6 +8,10 @@
 .settings .option { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.55rem; margin: 0 0 0.45rem; }
 .settings .option input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--red); transform: translateY(0.15em); }
 .settings .option label { cursor: pointer; }
+.settings .option select {
+  font: inherit; min-height: 2rem; padding: 0.2rem 0.4rem;
+  border: 1px solid var(--line); border-radius: 0.5rem; background: var(--card); color: var(--ink);
+}
 .settings .hint { flex-basis: 100%; padding-left: 1.7rem; font-size: 0.85rem; }
 .settings .sample { font-size: 1.35rem; line-height: 1.2; }
 .settings .sample.church { font-family: "Iskoni Old", "Iskoni Plain", serif; }

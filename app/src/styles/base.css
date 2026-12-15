@@ -9,6 +9,7 @@
   --hl: #f3ead9;
   --sel: #ecdcc0;
   --dots: #bdb6a8;
+  --dots-lrn: #d5d0c8; /* half the dots' contrast with the paper: 1.47 to 1, where theirs is 1.93 */
   --serif: "Gentium Plus", Georgia, "Times New Roman", serif;
   --gap: 1rem;
   color-scheme: light;
@@ -23,6 +24,7 @@ html[data-theme="dark"] {
   --hl: #3a2f22;
   --sel: #4d3d28;
   --dots: #5f594f;
+  --dots-lrn: #46413a; /* 1.80 to 1, where the dots' is 2.63 */
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -36,6 +38,7 @@ html[data-theme="dark"] {
     --hl: #3a2f22;
     --sel: #4d3d28;
     --dots: #5f594f;
+    --dots-lrn: #46413a;
     color-scheme: dark;
   }
 }

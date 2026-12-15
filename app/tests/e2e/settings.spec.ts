@@ -77,6 +77,19 @@ test("English chooses the translation", async ({ page }) => {
   await expect(verse).toContainText("Our Father in heaven, may your name be kept holy.");
 });
 
+test("the review settings are kept", async ({ page }) => {
+  await page.goto("settings/");
+  const tapped = page.getByRole("checkbox", { name: "Add words I tap to my review" });
+  const perDay = page.getByRole("combobox", { name: "New cards a day" });
+  await expect(tapped).toBeChecked();
+  await expect(perDay).toHaveValue("20");
+  await tapped.uncheck();
+  await perDay.selectOption("30");
+  await page.reload();
+  await expect(tapped).not.toBeChecked();
+  await expect(perDay).toHaveValue("30");
+});
+
 test.describe("at 320 pixels wide", () => {
   test.use({ viewport: { width: 320, height: 640 } });
   test("the settings page fits", async ({ page }) => {

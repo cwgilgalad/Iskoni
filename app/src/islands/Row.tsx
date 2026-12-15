@@ -3,6 +3,7 @@
 // "Show translation", then today's line when Today's text is on.
 import { Fragment } from "preact";
 import { useState } from "preact/hooks";
+import type { Level } from "../lib/levels";
 import { interlinearGreek } from "../lib/notes";
 import { rowName } from "../lib/refs";
 import { srcLabel, type Row as RowData } from "../lib/rows";
@@ -34,6 +35,8 @@ type Props = {
   greekTitle: string;
   highlight: boolean;
   selected?: string;
+  /** How well the learner knows each dictionary word they have a word card for, by lemma id. */
+  levels?: ReadonlyMap<string, Level>;
   onOpen: (target: WordTarget, row: RowData) => void;
 };
 
@@ -56,7 +59,7 @@ export default function Row(p: Props) {
 
   const oldWord = (w: OldWord, ms: Manuscript) => {
     const button = (
-      <Word id={w.id} text={oldShown(w, p.spelling)} selected={p.selected === w.id}
+      <Word id={w.id} text={oldShown(w, p.spelling)} selected={p.selected === w.id} level={p.levels?.get(w.l)}
         onOpen={() => p.onOpen({ kind: "old", word: w, ms }, row)} />
     );
     if (!p.interlinear) return <>{w.b}{button}{w.a}</>;

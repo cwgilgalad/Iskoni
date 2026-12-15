@@ -12,7 +12,7 @@ test("broken or older saved settings fall back to the defaults", () => {
 
 test("the defaults are medium size, the system's theme, church type, traditional English and reading spelling", () => {
   expect(DEFAULTS).toEqual({ v: 1, size: "m", theme: "system", face: "church", english: "traditional",
-    spelling: "reading", today: false, interlinear: false });
+    spelling: "reading", today: false, interlinear: false, tapped: true, newPerDay: 20 });
   expect(readSettings(store(null))).toEqual(DEFAULTS);
   expect(readSettings(store("null"))).toEqual(DEFAULTS);
   expect(readSettings(store("[1]"))).toEqual(DEFAULTS);
@@ -21,10 +21,31 @@ test("the defaults are medium size, the system's theme, church type, traditional
 test("saved settings are read back as they were written", () => {
   const s = store(null);
   const mine = { ...DEFAULTS, size: "xl", theme: "dark", face: "plain", english: "modern", spelling: "manuscript",
-    today: true, interlinear: true, last: "MATT.6" } as const;
+    today: true, interlinear: true, last: "MATT.6", tapped: false, newPerDay: 50 } as const;
   writeSettings(mine, s);
   expect([...s.saved.keys()]).toEqual(["iskoni.settings"]);
   expect(readSettings(s)).toEqual(mine);
+});
+
+test("tapped and new cards a day default to on and 20", () => {
+  expect(DEFAULTS.tapped).toBe(true);
+  expect(DEFAULTS.newPerDay).toBe(20);
+  expect(readSettings(store('{"v":1,"tapped":"no","newPerDay":"30"}'))).toEqual(DEFAULTS);
+  expect(readSettings(store('{"v":1,"tapped":false,"newPerDay":10}'))).toEqual({ ...DEFAULTS, tapped: false, newPerDay: 10 });
+});
+
+test("new cards a day other than 10, 20, 30 or 50 is the default", () => {
+  for (const n of [10, 20, 30, 50]) expect(readSettings(store(`{"v":1,"newPerDay":${n}}`)).newPerDay).toBe(n);
+  for (const other of ["0", "15", "-10", "30.5", "100", "1e9", "null", "true", "[30]"]) {
+    expect(readSettings(store(`{"v":1,"newPerDay":${other}}`)).newPerDay, other).toBe(20);
+  }
+});
+
+test("settings saved before Plan 3 read with the new defaults", () => {
+  const before = '{"v":1,"size":"l","theme":"dark","face":"plain","english":"modern","spelling":"manuscript",' +
+    '"today":true,"interlinear":true,"last":"LUKE.2"}';
+  expect(readSettings(store(before))).toEqual({ v: 1, size: "l", theme: "dark", face: "plain", english: "modern",
+    spelling: "manuscript", today: true, interlinear: true, last: "LUKE.2", tapped: true, newPerDay: 20 });
 });
 
 test("a storage that refuses writes doesn't break the app", () => {

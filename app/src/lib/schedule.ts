@@ -2,6 +2,7 @@
 // "Got it" as Good. Also the day's queue (cards due, and new cards up to a limit per review day,
 // which starts at 4 a.m.), the next card of a session, and how well a word is known.
 import { Rating, fsrs, generatorParameters, type Card } from "ts-fsrs";
+import type { Level } from "./levels";
 import type { StoredCard } from "./progress";
 
 export const PARAMS = generatorParameters({ request_retention: 0.9, enable_fuzz: false });
@@ -105,7 +106,7 @@ export function nextInSession(left: StoredCard[], now: number): StoredCard | und
 }
 
 /** How well a word is known: new until reviewed, known once FSRS gives it 21 days, else learning. */
-export function level(card: StoredCard | undefined): "new" | "learning" | "known" {
+export function level(card: StoredCard | undefined): Level {
   if (!card || card.state === NEW) return "new";
   return card.state === REVIEW && card.stability >= KNOWN_STABILITY ? "known" : "learning";
 }

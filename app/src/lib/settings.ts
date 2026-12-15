@@ -1,6 +1,6 @@
-// The reader's settings, kept in localStorage under "iskoni.settings" (no cookies), or in memory where the
-// browser refuses storage. public/boot.js repeats readSettings and settingsAttributes without imports, to
-// apply them before the first paint.
+// The settings, kept in localStorage under "iskoni.settings" (no cookies), or in memory where the browser
+// refuses storage. public/boot.js repeats readSettings and settingsAttributes without imports, to apply
+// them before the first paint; the review settings don't change the first paint, so it leaves them out.
 export type Settings = {
   v: 1;
   size: "s" | "m" | "l" | "xl";
@@ -10,6 +10,10 @@ export type Settings = {
   spelling: "reading" | "manuscript";
   today: boolean;
   interlinear: boolean;
+  /** Whether a word opened on the reading screen joins the daily review. */
+  tapped: boolean;
+  /** How many new cards a review day brings in. */
+  newPerDay: 10 | 20 | 30 | 50;
   last?: string;
 };
 
@@ -24,7 +28,11 @@ export const DEFAULTS: Settings = Object.freeze({
   spelling: "reading",
   today: false,
   interlinear: false,
+  tapped: true,
+  newPerDay: 20,
 });
+
+export const NEW_PER_DAY: readonly Settings["newPerDay"][] = [10, 20, 30, 50];
 
 const CHOICES = {
   size: ["s", "m", "l", "xl"],
@@ -51,6 +59,8 @@ export function readSettings(store: Pick<Storage, "getItem">): Settings {
   }
   if (typeof s.today === "boolean") out.today = s.today;
   if (typeof s.interlinear === "boolean") out.interlinear = s.interlinear;
+  if (typeof s.tapped === "boolean") out.tapped = s.tapped;
+  if (NEW_PER_DAY.includes(s.newPerDay as Settings["newPerDay"])) out.newPerDay = s.newPerDay as Settings["newPerDay"];
   if (typeof s.last === "string") out.last = s.last;
   return out;
 }

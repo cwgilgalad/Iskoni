@@ -2,7 +2,7 @@
 // once: the attributes on <html> change here, and boot.js sets them on every page before the first
 // paint.
 import { useEffect, useState } from "preact/hooks";
-import { DEFAULTS, readSettings, settingsAttributes, settingsStore, writeSettings, type Settings as Saved } from "../lib/settings";
+import { DEFAULTS, NEW_PER_DAY, readSettings, settingsAttributes, settingsStore, writeSettings, type Settings as Saved } from "../lib/settings";
 import OfflinePanel from "./OfflinePanel";
 
 type Option = { value: string; label: string; hint?: string; sample?: string };
@@ -111,6 +111,30 @@ export default function Settings() {
           <label for="interlinear">Interlinear</label>
           <span id="interlinear-hint" class="hint soft">
             The Greek word each old word translates, under it.
+          </span>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Daily review</legend>
+        <div class="option">
+          <label for="new-per-day">New cards a day</label>
+          <select
+            id="new-per-day"
+            value={String(s.newPerDay)}
+            onChange={(e) => change({ newPerDay: Number(e.currentTarget.value) as Saved["newPerDay"] })}
+          >
+            {NEW_PER_DAY.map((n) => (
+              <option key={n} value={String(n)}>
+                {n}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div class="option">
+          <input type="checkbox" id="tapped" checked={s.tapped} onChange={(e) => change({ tapped: e.currentTarget.checked })} aria-describedby="tapped-hint" />
+          <label for="tapped">Add words I tap to my review</label>
+          <span id="tapped-hint" class="hint soft">
+            A word you open on the reading screen comes back in your daily review. Names are left out.
           </span>
         </div>
       </fieldset>

@@ -29,7 +29,7 @@
 
 p.old { margin: 0; font-family: var(--font-old); font-size: clamp(1.3rem, 1rem + 1.6vw, 1.7rem); line-height: 1.75; overflow-wrap: anywhere; }
 
-/* A word: a faint dotted underline, since no word counts as learned yet */
+/* A word: a faint dotted underline while it is new to you, fainter while you learn it, and none once you know it */
 .passage .w {
   font: inherit; color: inherit; margin: 0; padding: 0 1px; border: 0; border-radius: 4px; cursor: pointer;
   max-width: 100%; text-align: inherit; overflow-wrap: anywhere;
@@ -37,6 +37,8 @@ p.old { margin: 0; font-family: var(--font-old); font-size: clamp(1.3rem, 1rem +
   background-image: linear-gradient(to right, var(--dots) 45%, transparent 45%);
   background-size: 5px 1px; background-repeat: repeat-x; background-position: 0 92%;
 }
+.passage .w.lrn { background-image: linear-gradient(to right, var(--dots-lrn) 45%, transparent 45%); }
+.passage .w.kn { background-image: none; }
 .passage .w:hover { background-color: var(--hl); }
 .passage .w.sel { background-color: var(--sel); }
 

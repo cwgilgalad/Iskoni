@@ -1,11 +1,14 @@
 // The reading screen: a chapter of the Gospels or the Psalter, named in the address
 // (read/?c=MATT.6&v=9&ms=marianus&today=1). It loads the catalog and the chapter's files at run
 // time, lines the layers up into rows, and keeps one word of the passage in the Tab order: the arrow
-// keys move between words, so the longest psalm isn't thousands of Tab presses.
+// keys move between words, so the longest psalm isn't thousands of Tab presses. The learner's progress
+// is loaded after the passage, by dynamic import: it draws each old word by how well they know it, and
+// an old word they open joins their review.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording } from "../lib/grammar";
 import { handoutUrl, type Part } from "../lib/handout";
+import type { Level } from "../lib/levels";
 import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
@@ -46,12 +49,29 @@ export default function Reader() {
   const passage = useRef<HTMLDivElement>(null);
   const current = useRef<HTMLElement | null>(null);
   const scrolled = useRef(false);
+  const [levels, setLevels] = useState<ReadonlyMap<string, Level>>();
+  const taps = useRef<Promise<void>>(Promise.resolve());
 
   // The address and the settings are read in the browser, once
   useEffect(() => {
     saved.current = readSettings(settingsStore());
     setSettings(saved.current);
     setParams(readParams(location.search));
+  }, []);
+
+  // The learner's word cards, read once: each old word is drawn by how well its dictionary word is known
+  useEffect(() => {
+    let live = true;
+    (async () => {
+      const [{ openProgress }, { level }] = await Promise.all([import("../lib/progress"), import("../lib/schedule")]);
+      const cards = await (await openProgress()).cards();
+      if (live) setLevels(new Map(cards.filter((c) => c.kind === "w").map((c) => [c.lemma, level(c)])));
+    })().catch(() => {
+      // progress can't be read: every word is drawn as new
+    });
+    return () => {
+      live = false;
+    };
   }, []);
 
   const save = (patch: Partial<Settings>) => {
@@ -177,7 +197,31 @@ export default function Reader() {
     }
   };
 
-  const onOpen = (target: WordTarget, row: RowData) => setNote({ target, row });
+  // An old word opened joins the review as its dictionary word, once, while the setting is on. The card
+  // on the device decides "once", and the saves run one after another, so a tap never resets a card.
+  const addTapped = (target: WordTarget, chapterKey: string) => {
+    if (target.kind !== "old" || !settings.tapped) return;
+    const { word, ms } = target;
+    taps.current = taps.current
+      .then(async () => {
+        const [{ openProgress }, { cardForTap }, lex] = await Promise.all([
+          import("../lib/progress"),
+          import("../lib/cards"),
+          loadLexicon(),
+        ]);
+        const progress = await openProgress();
+        const had = await progress.card(`w:${word.l}`);
+        const card = cardForTap(word, chapterKey, ms, lex, (id) => id === had?.id, Date.now());
+        if (card) await progress.putCards([card]);
+      })
+      .catch(() => {
+        // the dictionary isn't saved on this device yet, or storage is refused: the word isn't added
+      });
+  };
+  const onOpen = (target: WordTarget, row: RowData) => {
+    setNote({ target, row });
+    if (data) addTapped(target, data.chapter.key);
+  };
   const open = useRef(note);
   open.current = note;
   // Escape and the close button send focus back to the word, as does a tap outside on nothing that takes focus
@@ -299,6 +343,7 @@ export default function Reader() {
               greekTitle={titleOf(chapter.key.startsWith("PS ") ? "grc-psalms" : "grc-gospels")}
               highlight={index === highlight}
               selected={note?.target.word.id}
+              levels={levels}
               onOpen={onOpen}
             />
           );

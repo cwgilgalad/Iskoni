@@ -190,6 +190,105 @@ test("the passage is one tab stop and the arrow keys move word by word", async (
   await expect(words(page, "Matthew 6:2").first()).toBeFocused();
 });
 
+/** The review cards kept on the device, by id: read from IndexedDB, where the reader saves them. */
+const cards = (page: Page) =>
+  page.evaluate(
+    () =>
+      new Promise<Record<string, { kind: string; lemma: string; from: string; ctx?: unknown; reps: number }>>((done, fail) => {
+        const open = indexedDB.open("iskoni");
+        open.onerror = () => fail(open.error);
+        open.onsuccess = () => {
+          const db = open.result;
+          if (!db.objectStoreNames.contains("cards")) {
+            db.close();
+            return done({});
+          }
+          const all = db.transaction("cards").objectStore("cards").getAll();
+          all.onerror = () => fail(all.error);
+          all.onsuccess = () => {
+            db.close();
+            done(Object.fromEntries(all.result.map((c) => [c.id, c])));
+          };
+        };
+      }),
+  );
+
+test("a word you open joins your review, once, unless the setting is off", async ({ page }) => {
+  await page.goto("settings/");
+  await page.getByRole("checkbox", { name: "Add words I tap to my review" }).uncheck();
+  await page.goto("read/?c=MATT.6&v=9");
+  await words(page, "Matthew 6:9").nth(6).click(); // нашь, with the setting off
+  // a card waits for the dictionary, as the note does: once the note has it, a card would follow at once
+  await expect(page.getByRole("dialog").getByRole("button", { name: "More" })).toBeVisible();
+  await page.waitForTimeout(500);
+  expect(await cards(page)).toEqual({});
+  await page.goto("settings/");
+  await page.getByRole("checkbox", { name: "Add words I tap to my review" }).check();
+  await page.goto("read/?c=MATT.6&v=9");
+  const otche = words(page, "Matthew 6:9").nth(5);
+  await otche.click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect.poll(async () => Object.keys(await cards(page))).toEqual(["w:L18ab257755"]);
+  const card = (await cards(page))["w:L18ab257755"];
+  expect(card).toMatchObject({ kind: "w", lemma: "L18ab257755", from: "tap", reps: 0,
+    ctx: { c: "MATT 6", t: "zogr:3523813", ms: "zogr" } });
+  // opening it again, on this visit or the next, adds nothing and changes nothing
+  await page.keyboard.press("Escape");
+  await otche.click();
+  await page.reload();
+  await otche.click();
+  await expect(page.getByRole("dialog").getByRole("button", { name: "More" })).toBeVisible();
+  await page.waitForTimeout(500);
+  expect(await cards(page)).toEqual({ "w:L18ab257755": card });
+  // the word looks as it did: a card never reviewed is still new
+  await expect(otche).toHaveClass("w sel");
+});
+
+/** Puts cards on the device, as if reviewed on another visit; false until the reader has made the store. */
+const putCards = (page: Page, list: object[]) =>
+  page.evaluate(
+    (list) =>
+      new Promise<boolean>((done, fail) => {
+        const open = indexedDB.open("iskoni");
+        open.onerror = () => fail(open.error);
+        open.onsuccess = () => {
+          const db = open.result;
+          if (!db.objectStoreNames.contains("cards")) {
+            db.close();
+            return done(false);
+          }
+          const tx = db.transaction("cards", "readwrite");
+          for (const c of list) tx.objectStore("cards").put(c);
+          tx.oncomplete = () => {
+            db.close();
+            done(true);
+          };
+          tx.onerror = () => fail(tx.error);
+        };
+      }),
+    list,
+  );
+
+test("the dots fade as you learn a word, and are gone once you know it", async ({ page }) => {
+  await page.goto("read/?c=MATT.6&v=9");
+  const v9 = words(page, "Matthew 6:9");
+  await expect(v9.nth(5)).toHaveText("Отьче");
+  const now = Date.now();
+  const reviewed = { kind: "w", from: "tap", added: now - 864e5 * 60, due: now + 864e5 * 30, elapsed_days: 0, scheduled_days: 30,
+    learning_steps: 0, reps: 4, lapses: 0, last_review: now - 864e5, difficulty: 5 };
+  const learning = { ...reviewed, id: "w:L18ab257755", lemma: "L18ab257755", state: 2, stability: 6 }; // Отьче
+  const known = { ...reviewed, id: "w:Ld9ea5f9060", lemma: "Ld9ea5f9060", state: 2, stability: 40 }; // нашь
+  await expect.poll(() => putCards(page, [learning, known])).toBe(true);
+  await page.reload();
+  await expect(v9.nth(5)).toHaveClass("w lrn");
+  await expect(v9.nth(6)).toHaveClass("w kn");
+  await expect(v9.nth(4)).toHaveClass("w"); // вꙑ, new to you
+  const dots = (i: number) => v9.nth(i).evaluate((el) => getComputedStyle(el).backgroundImage);
+  expect(await dots(4)).toContain("rgb(189, 182, 168)");
+  expect(await dots(5)).toContain("rgb(213, 208, 200)"); // half the contrast
+  expect(await dots(6)).toBe("none");
+});
+
 test.describe("at 320 pixels wide", () => {
   test.use({ viewport: { width: 320, height: 640 } });
 
