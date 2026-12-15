@@ -176,7 +176,7 @@ The reading screen follows the mockup you approved ([open it](mockups/reading-v1
 The editions print each manuscript letter for letter, with the scribes' abbreviations and spelling habits. Reading spelling evens out those habits for learners:
 
 - **Abbreviations are written out.** Words shortened under the titlo (the mark above holy names and common words) appear in full: Ѡ҃че → Отьче, с҃титъ → свѧтитъ. The full spelling comes from the manuscripts themselves, wherever they write the same word out. For the few they never write in full, a spelling is proposed by rule and shown only after a reviewer checks it; until then the word appears as written.
-- **One letter per sound.** ꙇ and і become и. Where the Glagolitic letter for both ě and ja was carried into Cyrillic as ѣ, it becomes ꙗ when it means ja: ѣко → ꙗко. The hooks that mark soft consonants are dropped: вол҄ѣ → волꙗ.
+- **One letter per sound.** ꙇ and і become и, and ꙙ (closed little yus) becomes ѧ. Where the Glagolitic letter for both ě and ja was carried into Cyrillic as ѣ, it becomes ꙗ when it means ja: ѣко → ꙗко. The hooks that mark soft consonants are dropped: вол҄ѣ → волꙗ.
 - **The scribe's own vowels, endings and word order are kept.** Reading spelling never corrects a manuscript toward a textbook form.
 - **The manuscript is always one tap away.** Every note shows the manuscript form, and the Manuscript switch shows the whole text exactly as the edition prints it.
 

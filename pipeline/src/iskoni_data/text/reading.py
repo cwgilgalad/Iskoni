@@ -1,9 +1,10 @@
 """Reading spelling: the manuscript text with abbreviations written out, made easy to read.
 
 The reading form evens out what only the scribe's hand distinguishes: ꙇ and і are written и,
-ѣ standing for ja is written ꙗ, and the marks are dropped. ⱕ, the Glagolitic letter the
-Suprasliensis edition writes for ѧ, comes in only with spellings borrowed from it, and is written ѧ. The manuscript form stays the
-record; the reading form is what the learner reads and what words are compared by.
+ꙙ (closed little yus) is written ѧ, ѣ standing for ja is written ꙗ, and the marks are dropped.
+ⱕ, the Glagolitic letter the Suprasliensis edition writes for ѧ, comes in only with spellings
+borrowed from it, and is written ѧ. The manuscript form stays the record; the reading form is
+what the learner reads and what words are compared by.
 """
 from __future__ import annotations
 
@@ -12,7 +13,7 @@ import unicodedata
 from iskoni_data.text.abbrev import NUMERAL_POS, PUBLIC, AbbrevTable, is_abbreviated
 
 _ONE_LETTER_PER_SOUND = str.maketrans({"ꙇ": "и", "і": "и", "ї": "и", "Ꙇ": "И", "І": "И", "Ї": "И",
-                                        "ⱕ": "ѧ", "Ⱕ": "Ѧ"})
+                                        "ꙙ": "ѧ", "Ꙙ": "Ѧ", "ⱕ": "ѧ", "Ⱕ": "Ѧ"})
 _BEFORE_JA = set("аеєиіїꙇоѡѻꙋуюꙗѧѩѫѭъьꙑѣ")   # after these, ѣ stands for ja
 SOFTNESS = "҄"
 # Reading forms the public app shows: the scribe's own word evened out, a numeral, an

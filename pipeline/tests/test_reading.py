@@ -48,6 +48,16 @@ def test_a_spelling_borrowed_from_suprasliensis_writes_its_little_yus_as_little_
     assert reading_form("с҃тꙑи", t) == ("Ѧ", "corpus")
 
 
+def test_closed_little_yus_is_written_as_little_yus():
+    # ꙙ is a way of writing ѧ, in the scribes' own words and in spellings borrowed from the
+    # Suprasliensis edition: "holy" would otherwise read свꙙтꙑ beside the manuscripts' свѧтитъ.
+    t = AbbrevTable.from_rows([AbbrevRow("с҃тꙑ", "свꙙтꙑ", 6, "corpus", source="supr")])
+    assert reading_form("с҃тꙑ", t) == ("свѧтꙑ", "corpus")
+    assert reading_form("горꙙ", t) == ("горѧ", "plain")
+    assert reading_form("ѣдꙙи", t) == ("ꙗдѧи", "plain")
+    assert reading_form("Ꙙзꙑкъ", t) == ("Ѧзꙑкъ", "plain")
+
+
 def test_shown_reading_matches_the_shared_vectors(repo_root):
     cases = json.loads((repo_root / "pipeline/tests/vectors/shown.json").read_text("utf-8"))["old"]
     reading = [case for case in cases if case["spelling"] == "reading"]
