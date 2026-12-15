@@ -73,6 +73,12 @@ test("where the browser refuses storage, every page still works and a choice las
       },
     });
   });
+  // The report links' versions arrive late, as on a slow connection: the word page still has that
+  // request out when the test has seen what it came for
+  await page.route("**/version.json", async (route) => {
+    await new Promise((done) => setTimeout(done, 1500));
+    await route.continue().catch(() => {});
+  });
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("./");
