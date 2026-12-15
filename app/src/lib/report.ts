@@ -2,6 +2,7 @@
 // the app and the data, so a report can be matched to what the reader saw. Reports go to GitHub
 // issues only; the same text can be copied instead.
 import { pageUrl } from "./refs";
+import { readByScript, STANDALONE } from "./standalone";
 
 export const REPO = "https://github.com/cwgilgalad/Iskoni";
 
@@ -31,8 +32,8 @@ let version: Promise<Version> | undefined;
 
 /** The app's and the data's versions (public/version.json), fetched once; "unknown" if they can't be read. */
 export function loadVersion(): Promise<Version> {
-  version ??= fetch(pageUrl("version.json"))
-    .then((r): Promise<Partial<Version>> | Partial<Version> => (r.ok ? r.json() : {}))
+  version ??= (STANDALONE ? (readByScript("version.json") as Promise<Partial<Version>>) : fetch(pageUrl("version.json"))
+    .then((r): Promise<Partial<Version>> | Partial<Version> => (r.ok ? r.json() : {})))
     .then((v) => ({ app: v.app ?? UNKNOWN.app, data: v.data ?? UNKNOWN.data }))
     .catch(() => UNKNOWN);
   return version;

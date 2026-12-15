@@ -4,6 +4,7 @@
 import { dataCacheName, type DataFile } from "./cache";
 import { chapterFiles, DataError, dataUrl } from "./data";
 import { pageUrl } from "./refs";
+import { STANDALONE } from "./standalone";
 import type { Catalog } from "./types";
 
 export type CollectionName = "gospels" | "psalter" | "dictionary";
@@ -104,7 +105,7 @@ export async function saveFiles(paths: string[], onEach?: () => void): Promise<S
  * it keeps them too: the first chapter anyone opens opens again offline.
  */
 export function registerOffline(): void {
-  if (!import.meta.env.PROD || !("serviceWorker" in navigator)) return;
+  if (STANDALONE || !import.meta.env.PROD || !("serviceWorker" in navigator)) return;
   const sw = navigator.serviceWorker;
   if (!sw.controller) {
     sw.addEventListener(

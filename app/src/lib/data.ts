@@ -1,6 +1,7 @@
 // Every data and content file reaches the browser through here, by fetch, at run time: no page or
 // script carries the data itself, so no file mixes licenses. URLs are relative to the site's base
 // path, so the same files could be bundled into a native app later.
+import { readByScript, STANDALONE } from "./standalone";
 import type { Catalog, CatalogChapter, GreekLexicon, Lexicon } from "./types";
 
 /** A file that couldn't be loaded: which one, and whether the reader seems to be offline. */
@@ -18,7 +19,7 @@ export class DataError extends Error {
   }
 }
 
-const BASE = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const BASE = STANDALONE ? "" : import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 
 export function dataUrl(path: string, root: "data" | "content" = "data"): string {
   return `${BASE}${root}/${path}`;
@@ -27,6 +28,7 @@ export function dataUrl(path: string, root: "data" | "content" = "data"): string
 const isOffline = () => typeof navigator !== "undefined" && navigator.onLine === false;
 
 async function load(url: string, path: string): Promise<unknown> {
+  if (STANDALONE) return readByScript(url).catch(() => Promise.reject(new DataError(path, false)));
   let response: Response;
   try {
     response = await fetch(url);

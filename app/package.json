@@ -15,10 +15,12 @@
     "icons": "node scripts/icons.mjs",
     "dev": "astro dev",
     "build": "node scripts/zips.mjs && astro build && node scripts/sw.mjs && node scripts/check-licenses.mjs dist",
+    "standalone": "node scripts/zips.mjs && node scripts/standalone.mjs",
     "preview": "astro preview",
     "check": "astro check && tsc -p tsconfig.sw.json",
     "test": "vitest run",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "e2e:standalone": "playwright test -c playwright.standalone.config.ts"
   },
   "dependencies": {
     "@astrojs/preact": "6.1.7",

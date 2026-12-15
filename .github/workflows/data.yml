@@ -69,11 +69,20 @@ jobs:
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: PW_ALL=1 npm run e2e -- --trace off
       - run: node scripts/budget.mjs dist
+      # the copy that opens from its folder, as a release attaches it, tested with its pages opened as files
+      - run: npm run standalone
+      - run: PW_ALL=1 npm run e2e:standalone -- --trace off
       - if: always()
         uses: actions/upload-artifact@v7
         with:
           name: playwright-report
           path: app/playwright-report/
+          if-no-files-found: ignore
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-standalone
+          path: app/playwright-report-standalone/
           if-no-files-found: ignore
       - if: always()
         uses: actions/upload-artifact@v7
@@ -86,3 +95,7 @@ jobs:
         with:
           name: iskoni-site
           path: app/dist/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: iskoni-standalone
+          path: app/standalone/*.zip

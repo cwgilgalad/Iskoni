@@ -3,6 +3,7 @@
 import { useEffect, useState } from "preact/hooks";
 import { loadCatalog } from "../lib/data";
 import { collections, formatSize, keptPaths, loadDataFiles, saveFiles, type Collection, type CollectionName } from "../lib/offline";
+import { STANDALONE } from "../lib/standalone";
 import DataError from "./DataError";
 
 const ORDER: CollectionName[] = ["gospels", "psalter", "dictionary"];
@@ -20,6 +21,20 @@ type Running = { name: CollectionName; done: number; total: number };
 type Failed = { name: CollectionName; failed: number; full: boolean };
 
 export default function OfflinePanel() {
+  return STANDALONE ? <Whole /> : <Downloads />;
+}
+
+/** In the copy that opens from its folder, everything is on the device already. */
+function Whole() {
+  return (
+    <section class="offline" id="offline" aria-labelledby="offline-heading">
+      <h2 id="offline-heading">Read offline</h2>
+      <p>This copy of Iskoni is on your device, whole: every text, the dictionary and search work without the internet.</p>
+    </section>
+  );
+}
+
+function Downloads() {
   const [supported, setSupported] = useState<boolean>();
   const [loaded, setLoaded] = useState<Loaded>();
   const [error, setError] = useState<unknown>();

@@ -1,5 +1,6 @@
 node_modules/
 dist/
+/standalone/
 .astro/
 public/data/
 public/content/
@@ -7,3 +8,4 @@ public/version.json
 public/downloads/
 test-results/
 playwright-report/
+playwright-report-standalone/

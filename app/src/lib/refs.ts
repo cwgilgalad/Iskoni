@@ -1,6 +1,7 @@
 // Chapter keys ("MATT 6"), verse references ("MATT 6.9"), their labels, and references typed in search.
 // In URLs a chapter key writes its space as a dot: "MATT.6". A Psalm's number is the Septuagint's.
 import type { Manuscript } from "./types";
+import { STANDALONE, standalonePath } from "./standalone";
 
 export const BOOKS = ["MATT", "MARK", "LUKE", "JOHN", "PS"] as const;
 type Book = (typeof BOOKS)[number];
@@ -51,11 +52,12 @@ export function parseRefQuery(q: string): { chapter: string; verse?: number } | 
   return m[3] === undefined ? { chapter: `${book} ${chapter}` } : { chapter: `${book} ${chapter}`, verse: Number(m[3]) };
 }
 
-const BASE = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+// The copy that opens from its folder names its paths from the page, all its pages being side by side
+const BASE = STANDALONE ? "" : import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 
-/** A page of the site, from its base path: pageUrl("search/"). */
+/** A page or file of the site, from its base path: pageUrl("search/"), or "search.html" in the copy that opens from its folder. */
 export function pageUrl(path: string): string {
-  return `${BASE}${path}`;
+  return STANDALONE ? standalonePath(path) : `${BASE}${path}`;
 }
 
 const MANUSCRIPTS: readonly string[] = ["marianus", "zogr", "psal-sin"];

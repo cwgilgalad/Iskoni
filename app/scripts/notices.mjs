@@ -6,7 +6,8 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 
-const HEAD = `Iskoni includes code from the projects below, in its pages and its service worker. Each is
+const SITE = "in its pages and its service worker";
+const head = (where) => `Iskoni includes code from the projects below, ${where}. Each is
 under the license that follows its name. Iskoni itself is free software under the GNU General
 Public License, version 3: https://github.com/cwgilgalad/Iskoni
 `;
@@ -34,14 +35,17 @@ function section(dir) {
   return [`${MARK}${pkg.name} ${pkg.version} (${license})`, readFileSync(join(dir, file), "utf8").split(BUNDLED)[0].trim()];
 }
 
-function render(sections) {
+function render(sections, where = SITE) {
   const heads = [...sections.keys()].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
-  return HEAD + heads.map((head) => `\n${head}\n\n${sections.get(head)}\n`).join("");
+  return head(where) + heads.map((head) => `\n${head}\n\n${sections.get(head)}\n`).join("");
 }
 
-/** The notices file for the packages in `dirs`: each package once, in name order, with its license file in full. */
-export function noticeText(dirs) {
-  return render(new Map([...dirs].map(section)));
+/**
+ * The notices file for the packages in `dirs`: each package once, in name order, with its license
+ * file in full. `where` says where Iskoni includes them, as the site's file does by default.
+ */
+export function noticeText(dirs, where = SITE) {
+  return render(new Map([...dirs].map(section)), where);
 }
 
 /** Adds the notices of the packages in `dirs` to the notices file `file`, keeping those it already gives. */
