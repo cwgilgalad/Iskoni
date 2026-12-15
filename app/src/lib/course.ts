@@ -82,17 +82,37 @@ function scripts(text: string, style: Style): Inline[] {
   return out;
 }
 
-/** Where a lesson's link goes: read:MATT.6.9@zogr, read:PS.140, word:L18ab257755 or chapter:3; nowhere otherwise. */
-function target(link: string): string | undefined {
-  const read = /^read:([A-Z]+)\.([1-9]\d*)(?:\.(\d+))?(?:@(marianus|zogr|psal-sin))?$/.exec(link);
+/** Where a lesson's link points: verses of a reading, a dictionary word, or a chapter of the course. */
+export type Link =
+  | { kind: "read"; chapter: string; verse?: number; ms?: Manuscript }
+  | { kind: "word"; l: string }
+  | { kind: "chapter"; n: number };
+
+/** A link's target read: read:MATT.6.9@zogr, read:PS.140, word:L18ab257755 or chapter:3; undefined for anything else. */
+export function parseLink(to: string): Link | undefined {
+  const read = /^read:([A-Z]+)\.([1-9]\d*)(?:\.(\d+))?(?:@(marianus|zogr|psal-sin))?$/.exec(to);
   if (read) {
     const [, book, chapter, verse, ms] = read;
-    return readUrl({ chapter: `${book} ${chapter}`, ...(verse ? { verse: Number(verse) } : {}), ...(ms ? { ms: ms as Manuscript } : {}) });
+    return { kind: "read", chapter: `${book} ${chapter}`, ...(verse ? { verse: Number(verse) } : {}), ...(ms ? { ms: ms as Manuscript } : {}) };
   }
-  const word = /^word:(L[0-9a-f]{10})$/.exec(link);
-  if (word) return pageUrl(`word/?l=${word[1]}`);
-  const chapter = /^chapter:([1-9]\d*)$/.exec(link);
-  return chapter ? chapterUrl(Number(chapter[1])) : undefined;
+  const word = /^word:(L[0-9a-f]{10})$/.exec(to);
+  if (word) return { kind: "word", l: word[1] };
+  const chapter = /^chapter:([1-9]\d*)$/.exec(to);
+  return chapter ? { kind: "chapter", n: Number(chapter[1]) } : undefined;
+}
+
+/** Where a lesson's link goes on the site; nowhere for a target parseLink doesn't know. */
+function target(to: string): string | undefined {
+  const link = parseLink(to);
+  if (!link) return undefined;
+  if (link.kind === "word") return pageUrl(`word/?l=${link.l}`);
+  if (link.kind === "chapter") return chapterUrl(link.n);
+  return readUrl({ chapter: link.chapter, ...(link.verse !== undefined ? { verse: link.verse } : {}), ...(link.ms ? { ms: link.ms } : {}) });
+}
+
+/** The targets of a lesson text's links, as written. A link inside *em* or **strong** is no link, and isn't listed. */
+export function linkTargets(text: string): string[] {
+  return [...text.matchAll(MARKUP)].flatMap((m) => (m[4] !== undefined ? [m[4]] : []));
 }
 
 /**

@@ -3,6 +3,7 @@
   "n": 3,
   "lesson": {
     "status": "ai-checked",
+    "checked": {"by": "ai", "refs": ["A test fixture: no real check was made"], "date": "2026-12-15"},
     "blocks": [
       {"h": "Calling on God"},
       {"p": "The *vocative* is the form for calling on someone. The Lord's Prayer opens with one: Отьче, \"Father\", where the Greek has πάτερ."},

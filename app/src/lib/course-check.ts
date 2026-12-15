@@ -1,0 +1,290 @@
+// The build's check of our course content against the data. A course file names data only by id, so this makes sure
+// every id is real, every passage holds the words it marks, and every form, Greek word or grammar label an exercise
+// calls right is right in the data, and every one it calls wrong is wrong. It also keeps each item's status honest:
+// an item says no more about its checking than its record shows. tests/unit/course-content.test.ts runs it on every
+// course file, on every `npm test`.
+import { findWord } from "./cards";
+import { groupsInRange, linkTargets, parseLink, type Link } from "./course";
+import { fold, markKey } from "./fold";
+import { describe, FIELDS, type Wording } from "./grammar";
+import { greekText } from "./notes";
+import type {
+  Catalog,
+  CourseChapter,
+  CourseOutline,
+  Exercise,
+  Grammar,
+  LessonBlock,
+  Lexicon,
+  Manuscript,
+  OldChapter,
+  OldWord,
+  Passage,
+  Status,
+  Checked,
+} from "./types";
+
+/** What the check reads: the dictionary, our grammar wording, the catalog, the outline, old chapters and forms. */
+export type CheckData = {
+  lexicon: Lexicon;
+  wording: Wording;
+  catalog: Catalog;
+  outline: CourseOutline;
+  chapter(c: string): OldChapter | undefined;
+  forms(lemma: string): [string, string, number][] | undefined;
+};
+
+type Field = (typeof FIELDS)[number];
+type Say = (what: string) => void;
+
+/** Whether a word's morphology has every grammar word named: {"case": "vocative"} fits "-s---mv--i". */
+export function fitsGrammar(morph: string, g: Grammar, wd: Wording): boolean {
+  return Object.entries(g).every(([field, word]) => {
+    const at = FIELDS.indexOf(field as Field);
+    return at >= 0 && wd.values[field]?.[morph[at]] === word;
+  });
+}
+
+const msOf = (t: string) => t.slice(0, t.indexOf(":")) as Manuscript;
+const span = (p: Passage) => (p.to === undefined || p.to === p.from ? `${p.c}:${p.from}` : `${p.c}:${p.from}–${p.to}`);
+const said = (g: Grammar) => Object.values(g).join(" ");
+const named = (w: OldWord) => `${w.rd} (${w.id})`;
+const isEnding = (text: string) => text.trimStart().startsWith("-");
+
+/** A lesson block's texts that may hold links: its heading, paragraph, list items, table or example note. */
+function blockTexts(b: LessonBlock): string[] {
+  if ("h" in b) return [b.h];
+  if ("p" in b) return [b.p];
+  if ("ul" in b) return b.ul;
+  if ("table" in b) return [...(b.table.caption ? [b.table.caption] : []), ...b.table.head, ...b.table.rows.flat()];
+  return b.note ? [b.note] : [];
+}
+
+/** An exercise's texts that may hold links: its prompt and every explanation. */
+function exerciseTexts(e: Exercise): string[] {
+  const texts = [e.prompt];
+  if ("why" in e) texts.push(e.why);
+  if ("other" in e) texts.push(e.other);
+  if ("options" in e) texts.push(...e.options.map((o) => o.why));
+  if ("wrong" in e && e.wrong) texts.push(...e.wrong.map((w) => w.why));
+  return texts;
+}
+
+/**
+ * Every problem with a chapter file, each as "chapter 3, <item>: <what is wrong>", where the item is "file", "lesson",
+ * "forms" or an exercise's id. None means the file is right as far as the data can tell.
+ */
+export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
+  const out: string[] = [];
+  const at = (item: string): Say => (what) => void out.push(`chapter ${ch.n}, ${item}: ${what}`);
+  const wd = d.wording;
+  const items = [...ch.exercises, ...ch.check];
+
+  const lemma = (l: string, say: Say) => {
+    const known = Object.hasOwn(d.lexicon.entries, l);
+    if (!known) say(`${l} isn't in the lexicon`);
+    return known;
+  };
+
+  /** A word of a chapter, found by its token id in the manuscript the id names. */
+  const token = (c: string, t: string, say: Say): OldWord | undefined => {
+    const old = d.chapter(c);
+    if (!old) return void say(`${c} isn't in the data`);
+    const found = findWord(old, msOf(t), t);
+    if (!found) return void say(`${t} isn't a word of ${c} in ${msOf(t)}`);
+    return found.words[found.at];
+  };
+
+  /** A word of a passage, by its token id: reported when it isn't one. */
+  const within = (t: string, p: Passage, old: OldChapter, words: OldWord[], say: Say): OldWord | undefined => {
+    const w = words.find((x) => x.id === t);
+    if (!w) say(findWord(old, p.ms, t) ? `${t} is outside ${span(p)}` : `${t} isn't a word of ${p.c} in ${p.ms}`);
+    return w;
+  };
+
+  /** A passage's words, its marks checked; undefined when the passage isn't in the data. */
+  const passage = (p: Passage, say: Say): { old: OldChapter; words: OldWord[] } | undefined => {
+    const old = d.chapter(p.c);
+    if (!old) return void say(`${p.c} isn't in the data`);
+    const words = groupsInRange(old, p.ms, p.from, p.to).flatMap((g) => g.w);
+    if (!words.length) return void say(`${span(p)} has no verses in ${p.ms}`);
+    for (const t of p.mark ?? []) within(t, p, old, words, say);
+    return { old, words };
+  };
+
+  /** Whether a reading link's chapter, verse and manuscript are in the data. */
+  const readable = (link: Extract<Link, { kind: "read" }>): boolean => {
+    const entry = d.catalog.chapters.find((c) => c.key === link.chapter);
+    if (!entry || (link.verse !== undefined && link.verse > entry.verses)) return false;
+    if (!link.ms) return true;
+    if (!entry.old.includes(link.ms)) return false;
+    const old = d.chapter(link.chapter);
+    return link.verse === undefined || (!!old && groupsInRange(old, link.ms, link.verse).length > 0);
+  };
+
+  const links = (texts: string[], say: Say) => {
+    for (const to of texts.flatMap(linkTargets)) {
+      const link = parseLink(to);
+      if (!link) say(`the link ${to} goes nowhere`);
+      else if (link.kind === "word") lemma(link.l, say);
+      else if (link.kind === "chapter") {
+        if (!d.outline.chapters.some((c) => c.n === link.n)) say(`the link ${to} names no chapter of the course`);
+      } else if (!readable(link)) say(`the link ${to} names a passage that isn't in the data`);
+    }
+  };
+
+  /** "A note never claims more checking than its record shows." */
+  const record = (it: { status: Status; checked?: Checked }, say: Say) => {
+    if (it.status === "checked" && it.checked?.by !== "specialist") say(`says "checked" but has no specialist's record`);
+    if (it.status === "ai-checked" && it.checked?.by !== "ai") say(`says "ai-checked" but has no record of the AI check`);
+  };
+
+  /** Grammar words that are ours: content/grammar/wording.json's words for each position. */
+  const ours = (g: Grammar, say: Say) => {
+    for (const [field, word] of Object.entries(g)) {
+      if (!Object.values(wd.values[field] ?? {}).includes(word)) say(`"${word}" isn't one of our words for ${field}`);
+    }
+  };
+
+  const oneRight = (options: { right?: true }[], say: Say) => {
+    const right = options.filter((o) => o.right).length;
+    if (right !== 1) say(`needs exactly one right option, not ${right}`);
+  };
+
+  /** The one word a passage marks, if it marks exactly one and it is one of the passage's words. */
+  const marked = (p: Passage, words: OldWord[] | undefined, say: Say): OldWord | undefined => {
+    const marks = p.mark ?? [];
+    if (marks.length !== 1) return void say(`needs one word marked, not ${marks.length}`);
+    return words?.find((w) => w.id === marks[0]);
+  };
+
+  /**
+   * Forms and endings an exercise calls right or wrong, against the attested forms of its word with its grammar: a
+   * right form is one of them and a right ending ends one; a wrong form is none of them and a wrong ending ends none.
+   */
+  const attested = (e: { about?: { l: string; grammar?: Grammar } }, say: Say) => {
+    const about = e.about;
+    if (!about || !lemma(about.l, say) || !about.grammar) return undefined;
+    const g = about.grammar;
+    ours(g, say);
+    const forms = (d.forms(about.l) ?? []).filter(([, m]) => fitsGrammar(m, g, wd)).map(([s]) => ({ s, key: markKey(s) }));
+    const of = `of ${d.lexicon.entries[about.l].lemma} that is ${said(g)}`;
+    const match = (text: string) => {
+      const key = markKey(text);
+      if (!key) return undefined;
+      return (isEnding(text) ? forms.find((f) => f.key.endsWith(key)) : forms.find((f) => f.key === key))?.s;
+    };
+    return {
+      right(text: string, noun: string) {
+        if (match(text) === undefined) {
+          say(isEnding(text) ? `the ${noun} ${text} ends no attested form ${of}` : `the ${noun} ${text} isn't an attested form ${of}`);
+        }
+      },
+      wrong(text: string, noun: string) {
+        const m = match(text);
+        if (m !== undefined) {
+          say(isEnding(text) ? `the ${noun} ${text} ends ${m}, an attested form ${of}` : `the ${noun} ${text} is an attested form ${of}`);
+        }
+      },
+    };
+  };
+
+  const exercise = (e: Exercise, say: Say) => {
+    record(e, say);
+    links(exerciseTexts(e), say);
+    const shown = e.show ? passage(e.show, say) : undefined;
+
+    if (e.kind === "choose") {
+      oneRight(e.options, say);
+      const forms = attested(e, say);
+      for (const o of e.options) {
+        if (o.right) forms?.right(o.text, "right option");
+        else forms?.wrong(o.text, "wrong option");
+      }
+    } else if (e.kind === "type") {
+      const forms = attested(e, say);
+      const [first, ...others] = e.answers;
+      forms?.right(first, "answer");
+      for (const a of others) if (fold(a) !== fold(first)) say(`the answer ${a} isn't another spelling of ${first}`);
+      for (const w of e.wrong ?? []) forms?.wrong(w.text, "wrong answer");
+    } else if (e.kind === "grammar") {
+      for (const o of e.options) {
+        ours(o.grammar, say);
+        for (const word of Object.values(o.grammar)) {
+          if (!o.text.toLowerCase().includes(word.toLowerCase())) say(`the option "${o.text}" doesn't say "${word}", which its grammar names`);
+        }
+      }
+      const w = marked(e.show, shown?.words, say);
+      oneRight(e.options, say);
+      if (w) {
+        for (const o of e.options) {
+          const fits = fitsGrammar(w.m, o.grammar, wd);
+          if (o.right && !fits) say(`the right option "${o.text}" doesn't fit ${named(w)}: ${describe(w.p, w.m, wd)}`);
+          if (!o.right && fits) say(`the wrong option "${o.text}" fits ${named(w)}`);
+        }
+      }
+    } else if (e.kind === "find") {
+      const answers = shown ? e.answers.map((t) => within(t, e.show, shown.old, shown.words, say)) : [];
+      for (const { t } of e.wrong ?? []) {
+        if (shown) within(t, e.show, shown.old, shown.words, say);
+        if (e.answers.includes(t)) say(`${t} is an answer and also listed as wrong`);
+      }
+      const g = e.grammar;
+      if (g && shown) {
+        ours(g, say);
+        for (const w of answers) if (w && !fitsGrammar(w.m, g, wd)) say(`the answer ${named(w)} isn't ${said(g)}`);
+        for (const w of shown.words) {
+          if (!e.answers.includes(w.id) && fitsGrammar(w.m, g, wd)) say(`${named(w)} is ${said(g)} too, but isn't an answer`);
+        }
+      }
+    } else if (e.kind === "greek") {
+      const w = marked(e.show, shown?.words, say);
+      oneRight(e.options, say);
+      const linked = w?.g ? d.chapter(e.show.c)?.greek?.[w.g] : undefined;
+      if (w && !linked) say(`${named(w)} isn't linked to a Greek word`);
+      if (w && linked) {
+        const greek = [...new Set([linked.f.normalize("NFC"), greekText(linked.l)])];
+        const is = greek.length === 1 ? `isn't ${greek[0]}` : `is neither ${greek.join(" nor ")}`;
+        for (const o of e.options) {
+          const right = greek.includes(o.text.normalize("NFC"));
+          if (o.right && !right) say(`the right option ${o.text} ${is}, the Greek of ${named(w)}`);
+          if (!o.right && right) say(`the wrong option ${o.text} is the Greek of ${named(w)}`);
+        }
+      }
+    }
+
+    const review = e.review;
+    if (review && "l" in review) lemma(review.l, say);
+    else if (review) {
+      const w = token(review.c, review.t, say);
+      if (w && !Object.hasOwn(d.lexicon.entries, w.l)) say(`the dictionary word of ${review.t} isn't in the lexicon`);
+    }
+  };
+
+  // The file: its chapter is one of the outline's, and its ids are used once.
+  const own = d.outline.chapters.find((c) => c.n === ch.n);
+  if (!own) at("file")(`the outline has no chapter ${ch.n}`);
+  const seen = new Set<string>();
+  const twice = new Set<string>();
+  for (const e of items) (seen.has(e.id) ? twice : seen).add(e.id);
+  for (const id of twice) at(id)("this id is used more than once");
+
+  // The lesson: its record, its links and its examples.
+  const lesson = at("lesson");
+  record(ch.lesson, lesson);
+  links(ch.lesson.blocks.flatMap(blockTexts), lesson);
+  for (const b of ch.lesson.blocks) if ("example" in b) passage(b.example, lesson);
+
+  // The forms the reading adds to review: words of the chapter's reading.
+  const forms = at("forms");
+  for (const f of ch.forms ?? []) {
+    const w = token(f.c, f.t, forms);
+    const old = d.chapter(f.c);
+    const read = (r: { chapter: string; from?: number; to?: number; ms: Manuscript }) =>
+      r.chapter === f.c && r.ms === msOf(f.t) && !!old && groupsInRange(old, r.ms, r.from, r.to).some((g) => g.w.some((x) => x.id === f.t));
+    if (w && own && !own.readings.some(read)) forms(`${f.t} is outside this chapter's reading`);
+  }
+
+  for (const e of items) exercise(e, at(e.id));
+  return out;
+}
