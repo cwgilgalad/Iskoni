@@ -90,7 +90,7 @@ describe("the verses of a handout", () => {
     expect(passageLabel(matt6, { from: 9, to: 9 }, { first: 1, last: 34 })).toBe("Matthew 6:9");
     expect(passageLabel(matt6, { from: 1, to: 34 }, { first: 1, last: 34 })).toBe("Matthew 6");
     const ps3 = { key: "PS 3", hebrew: "3" };
-    expect(passageLabel(ps3, { from: 0, to: 9 }, { first: 0, last: 9 })).toBe("Psalm 3 (3)");
+    expect(passageLabel(ps3, { from: 0, to: 9 }, { first: 0, last: 9 })).toBe("Psalm 3");
     expect(passageLabel(ps3, { from: 0, to: 4 }, { first: 0, last: 9 })).toBe("Psalm 3, title and verses 1–4");
     expect(passageLabel(ps3, { from: 0, to: 1 }, { first: 0, last: 9 })).toBe("Psalm 3, title and verse 1");
     expect(passageLabel(ps3, { from: 0, to: 0 }, { first: 0, last: 9 })).toBe("Psalm 3, title");
