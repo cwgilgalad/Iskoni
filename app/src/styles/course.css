@@ -27,11 +27,17 @@
 .steps .line { display: block; color: var(--soft); font-size: 0.9rem; }
 
 .step h2 { margin: 0 0 0.75rem; font-size: 1.2rem; }
-.chapter .primary {
+.chapter .primary, .course .primary {
   font: inherit; min-height: 2.75rem; padding: 0.5rem 1.4rem; border: 1px solid var(--ink); border-radius: 10px;
   background: var(--ink); color: var(--paper); cursor: pointer;
 }
 .chapter .primary:disabled { opacity: 0.6; cursor: default; }
+.chapter .secondary, .course .secondary {
+  font: inherit; min-height: 2.75rem; padding: 0.45rem 1rem; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--ink); cursor: pointer;
+}
+.chapter .secondary:disabled { opacity: 0.6; cursor: default; }
+.course .link { padding: 0; border: 0; background: none; font: inherit; color: var(--red); text-decoration: underline; text-underline-offset: 0.15em; cursor: pointer; }
 .chapter .said { margin: 0.5rem 0 0; }
 
 .lesson h3 { margin: 1.25rem 0 0.5rem; font-size: 1.05rem; }
@@ -59,3 +65,46 @@
 .words .pos { font-size: 0.9rem; }
 
 .readings { margin: 0 0 1rem; padding-left: 1.2rem; }
+
+/* Exercises and the check, after the mockup: the prompt, the verses, options as buttons (the right one green, a wrong
+   pick red), and the explanation below in the same colours. Focus moved to a prompt, a result or the model answer
+   shows no ring: those are places to read from, not controls. */
+.exercise [tabindex="-1"]:focus, .chapter .result:focus, .course .result:focus, .testing h2:focus { outline: none; }
+.exercise .q { margin: 0 0 0.75rem; }
+.exercise .count { margin: 0 0 0.2rem; color: var(--soft); font-size: 0.9rem; }
+.exercise .prompt { margin: 0; font-size: 1.05rem; }
+.exercise .opts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 0.75rem; }
+.exercise .opt {
+  font: inherit; min-width: 4rem; min-height: 2.75rem; padding: 0.35rem 0.9rem; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--ink); cursor: pointer;
+}
+.exercise .opt [lang="cu"] { font-size: 1.3rem; }
+.exercise .opt:disabled, .exercise .word:disabled { cursor: default; }
+.exercise .opt.right, .exercise .word.right { border-color: var(--ok); background: var(--ok-bg); }
+.exercise .opt.wrong, .exercise .word.wrong { border-color: var(--red); background: var(--no-bg); }
+.exercise .word {
+  margin: 0; padding: 0 0.1em; border: 1px solid transparent; border-radius: 6px; background: none; color: inherit; font: inherit;
+  line-height: inherit; text-decoration: underline dotted var(--soft); text-underline-offset: 0.3em; cursor: pointer;
+}
+.exercise .word:disabled { text-decoration: none; }
+.exercise .word:hover:enabled { background: var(--hl); }
+.exercise .typed, .exercise .translate { margin: 0 0 0.75rem; }
+.exercise label { display: block; margin: 0 0 0.25rem; font-weight: 600; }
+.exercise .typed .box { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: stretch; }
+.exercise .typed input, .exercise .translate textarea {
+  font: inherit; padding: 0.45rem 0.6rem; color: var(--ink); background: var(--card); border: 1px solid var(--soft); border-radius: 6px;
+}
+/* Gentium for most letters; the plain Slavonic face for the old letters it lacks, as in search */
+.exercise .typed input { flex: 1 1 10rem; min-width: 0; font-family: "Gentium Plus", "Iskoni Plain", Georgia, serif; font-size: 1.15rem; }
+.exercise .translate textarea { display: block; box-sizing: border-box; width: 100%; margin: 0 0 0.5rem; }
+.exercise .model { margin: 0 0 0.75rem; padding: 0.6rem 0.75rem; border-left: 3px solid var(--line); }
+.exercise .fb:not(:empty) { margin: 0 0 0.75rem; padding: 0.6rem 0.75rem; border-radius: 10px; }
+.exercise .fb.right { background: var(--ok-bg); border-left: 3px solid var(--ok); }
+.exercise .fb.wrong { background: var(--no-bg); border-left: 3px solid var(--red); }
+.exercise .status { margin: 0 0 0.5rem; font-size: 0.9rem; }
+.exercise .go, .exercises-end .go, .check-end .go, .testing .go { margin: 0.75rem 0; }
+.chapter .result, .course .result { font-size: 1.1rem; }
+.missed { margin: 0 0 0.75rem; padding-left: 1.2rem; }
+.missed li { padding: 0.15rem 0; }
+.missed [lang="cu"] { font-size: 1.2rem; }
+.course .test-out { margin: 0 0 0.5rem; }

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { cardFace, cardForTap, contextLine, findWord, formCard, lemmaMeaning, wordCard } from "../../src/lib/cards";
+import { cardFace, cardForTap, contextLine, courseWordCard, findWord, formCard, lemmaMeaning, wordCard } from "../../src/lib/cards";
 import { describe } from "../../src/lib/grammar";
 import type { CourseOutline, GreekLexicon, Lexicon, OldChapter, OldWord } from "../../src/lib/types";
 import { hasData, readData, wording } from "./helpers";
@@ -32,6 +32,12 @@ test("cards are named by their word, and start new", () => {
   expect(w).not.toHaveProperty("ctx");
   const f = formCard(VOCATIVE, FATHER, { from: "check", chapter: 3 }, NOW);
   expect(f).toMatchObject({ id: "f:zogr:3523813", kind: "f", lemma: FATHER, ctx: VOCATIVE, from: "check", chapter: 3 });
+});
+
+test("a chapter's word card remembers the line where the word first comes, and how it was added", () => {
+  expect(courseWordCard({ l: FATHER, c: "MATT 6", t: "zogr:3523813" }, 3, "test", NOW)).toMatchObject({
+    id: `w:${FATHER}`, kind: "w", from: "test", chapter: 3, ctx: VOCATIVE, added: NOW, state: 0 });
+  expect(courseWordCard({ l: FATHER }, 1, "words", NOW)).not.toHaveProperty("ctx");
 });
 
 test.skipIf(!hasData)("a word card asks what Отьче's dictionary word means, and marks Отьче in its line", () => {

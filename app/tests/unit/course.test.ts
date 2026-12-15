@@ -66,6 +66,12 @@ test("steps done and the next chapter", () => {
   expect(nextChapter(OUTLINE, Array.from({ length: 12 }, (_, i) => ({ ...all, n: i + 1 })))).toBeUndefined();
 });
 
+test("a chapter tested out has all its steps done, and the course goes on after it", () => {
+  expect(stepsDone({ n: 1, out: 5 }).size).toBe(5);
+  expect(stepsDone({ n: 1, lesson: 1, out: 5 }).size).toBe(5);
+  expect(nextChapter(OUTLINE, [{ n: 1, out: 5 }, { n: 2, out: 5 }])).toBe(3);
+});
+
 test.skipIf(!hasData)("a range's groups", () => {
   const ch = readData<OldChapter>("treebank/old/MATT/6.json")!;
   expect(groupsInRange(ch, "zogr", 9, 10).map((g) => g.refs)).toEqual([["MATT 6.9"], ["MATT 6.10"]]);

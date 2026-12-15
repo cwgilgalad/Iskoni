@@ -2,17 +2,20 @@
 // its part, title and church use, its five steps with those done marked, and the step shown, which the address names,
 // so Back works. The chapter's own file (content/course/NN.json) holds its lesson, exercises and check; while it isn't
 // written those steps say so, and the new words and the reading, which come from the data and the outline, work all
-// the same.
-import { useEffect, useState } from "preact/hooks";
+// the same. A chapter the learner tested out of has every step done; each step still opens, to be done for itself.
+import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { findWord, formCard } from "../lib/cards";
 import { loadChapter, loadCourseWords, loadOutline, plainText, readingLabel, STEPS, stepsDone, type Step } from "../lib/course";
 import { chapterFiles, getJson, loadCatalog } from "../lib/data";
-import { openProgress, PAGE_ONLY, type ChapterProgress, type Progress, type StoredCard } from "../lib/progress";
+import { score } from "../lib/exercise";
+import { openProgress, PAGE_ONLY, type ChapterProgress, type Done, type Progress, type StoredCard } from "../lib/progress";
 import { chapterUrl, pageUrl, readUrl } from "../lib/refs";
 import { readSettings, settingsStore, type Settings } from "../lib/settings";
-import { stepNote } from "../lib/status";
-import type { Catalog, CourseChapter, CourseOutline, CourseWord, Manuscript, OldChapter, OutlineChapter } from "../lib/types";
+import { isShown, stepNote } from "../lib/status";
+import type { Catalog, CourseChapter, CourseOutline, CourseWord, Exercise, Manuscript, OldChapter, OutlineChapter } from "../lib/types";
+import Check from "./Check";
 import DataError from "./DataError";
+import { Series } from "./Exercise";
 import Inline from "./Inline";
 import Lesson from "./Lesson";
 import Words from "./Words";
@@ -26,6 +29,8 @@ const NAMES: Readonly<Record<Step, string>> = {
 };
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 const OFFLINE_LESSON = "This lesson isn't saved on this device yet. Connect to the internet to open it.";
+const OFFLINE_EXERCISES = "This chapter's exercises aren't saved on this device yet. Connect to the internet to open them.";
+const OFFLINE_CHECK = "This chapter's check isn't saved on this device yet. Connect to the internet to open it.";
 const OFFLINE_FORMS =
   "This chapter's file isn't saved on this device yet, so its reading can't add its forms to your review. Connect to the internet and try again.";
 
@@ -126,22 +131,41 @@ export default function Chapter() {
   const now = STEPS.find((s) => !done.has(s));
   const shown = step ?? first;
 
+  // A step's own record says what it shows, so a chapter tested out of still offers each step to be done for itself
   /** Marks a step done, on the device. */
   const mark = async (s: "lesson" | "words" | "reading") => {
     const next = { ...cp, [s]: Date.now() };
     await progress.putChapter(next);
     setCp(next);
   };
+  /** Keeps the score of the exercises or the check, on the device. */
+  const record = async (s: "exercises" | "check", d: Done) => {
+    const next = { ...cp, [s]: d };
+    await progress.putChapter(next);
+    setCp(next);
+  };
 
   const fileReady = file.status === "ready" ? file.file : undefined;
   const lessonShown = fileReady?.lesson && stepNote([fileReady.lesson]);
+  const exercises = fileReady ? fileReady.exercises.filter((e) => isShown(e)) : [];
+  const checks = fileReady ? fileReady.check.filter((e) => isShown(e)) : [];
+  /** A step's line from its file: what it holds, or that it is loading, couldn't be loaded, or is being written. */
+  const fileLine = (holds: string | undefined) =>
+    file.status === "loading" ? "…" : file.status === "failed" ? "Couldn't be loaded" : (holds ?? "Being written");
+  /** A scored step's line: its last score, or that the learner tested out of it. */
+  const scored = (d: Done | undefined, otherwise: string) =>
+    d ? `${d.right} of ${d.of} right` : cp.out !== undefined ? "Tested out" : otherwise;
   const lines: Record<Step, string> = {
-    lesson: file.status === "loading" ? "…" : file.status === "failed" ? "Couldn't be loaded" : (lessonShown ?? "Being written"),
+    lesson: fileLine(lessonShown),
     words: `${count(words.length, "word", "words")}, the most common first`,
     reading: chapter.readings.map((r) => readingLabel(r, catalog)).join(" and "),
-    exercises: "Being written",
-    check: "Being written",
+    exercises: scored(
+      cp.exercises,
+      fileLine(exercises.length === 1 ? "1 exercise, explained" : exercises.length ? `${exercises.length} exercises, each explained` : undefined),
+    ),
+    check: scored(cp.check, fileLine(checks.length ? `${count(checks.length, "question", "questions")}; you can move on either way` : undefined)),
   };
+  const later = outline.chapters.find((c) => c.n === n + 1 && c.stage === 1)?.n;
 
   const header = (
     <>
@@ -209,11 +233,11 @@ export default function Chapter() {
               title={plainText(chapter.title)}
               catalog={catalog}
               spelling={settings.spelling}
-              done={done.has("lesson")}
+              done={cp.lesson !== undefined}
               onDone={() => void mark("lesson")}
             />
           ))}
-        {shown === "words" && <Words n={n} words={words} progress={progress} done={done.has("words")} onDone={() => mark("words")} />}
+        {shown === "words" && <Words n={n} words={words} progress={progress} done={cp.words !== undefined} onDone={() => mark("words")} />}
         {shown === "reading" && (
           <Reading
             n={n}
@@ -222,13 +246,116 @@ export default function Chapter() {
             file={file}
             onRetry={() => setFileAttempt((a) => a + 1)}
             progress={progress}
-            done={done.has("reading")}
+            done={cp.reading !== undefined}
             onDone={() => mark("reading")}
           />
         )}
-        {shown === "exercises" && <p>This chapter's exercises are being written.</p>}
-        {shown === "check" && <p>This chapter's check is being written.</p>}
+        {(shown === "exercises" || shown === "check") &&
+          (file.status === "loading" ? (
+            <p class="soft">Loading…</p>
+          ) : file.status === "failed" ? (
+            <DataError
+              error={file.error}
+              onRetry={() => setFileAttempt((a) => a + 1)}
+              offlineText={shown === "check" ? OFFLINE_CHECK : OFFLINE_EXERCISES}
+            />
+          ) : shown === "exercises" ? (
+            exercises.length ? (
+              <Exercises
+                n={n}
+                items={exercises}
+                catalog={catalog}
+                spelling={settings.spelling}
+                done={cp.exercises}
+                onDone={(d) => record("exercises", d)}
+              />
+            ) : (
+              <p>This chapter's exercises are being written.</p>
+            )
+          ) : checks.length ? (
+            <Check
+              n={n}
+              items={checks}
+              next={later}
+              catalog={catalog}
+              spelling={settings.spelling}
+              progress={progress}
+              done={cp.check}
+              onDone={(d) => record("check", d)}
+            />
+          ) : (
+            <p>This chapter's check is being written.</p>
+          ))}
       </section>
+    </div>
+  );
+}
+
+type ExercisesProps = {
+  n: number;
+  items: Exercise[];
+  catalog: Catalog;
+  spelling: Settings["spelling"];
+  done: Done | undefined;
+  onDone: (d: Done) => Promise<void>;
+};
+
+/** The exercises: asked at once until they are done, then the score, the way on, and "Do them again". */
+function Exercises({ n, items, catalog, spelling, done, onDone }: ExercisesProps) {
+  const [asking, setAsking] = useState<{ run: number; focus: boolean } | undefined>(done ? undefined : { run: 1, focus: false });
+  const [result, setResult] = useState<{ d: Done; saved: boolean }>();
+  const runs = useRef(1);
+  const shown = useRef<HTMLParagraphElement>(null);
+  const ended = result?.d;
+  useLayoutEffect(() => {
+    if (ended) shown.current?.focus();
+  }, [ended]);
+
+  const again = () => {
+    setResult(undefined);
+    setAsking({ run: ++runs.current, focus: true });
+  };
+  const end = (results: boolean[]) => {
+    const d: Done = { at: Date.now(), ...score(results) };
+    setAsking(undefined);
+    setResult({ d, saved: true });
+    onDone(d).catch(() => setResult((r) => (r?.d === d ? { d, saved: false } : r)));
+  };
+
+  if (asking) {
+    return (
+      <Series
+        key={asking.run}
+        items={items.map((item) => ({ item, n }))}
+        noun="Exercise"
+        part="exercises"
+        catalog={catalog}
+        spelling={spelling}
+        focus={asking.focus}
+        onEnd={end}
+      />
+    );
+  }
+  return (
+    <div class="exercises-end">
+      {result ? (
+        <p class="result" tabIndex={-1} ref={shown}>
+          You got {result.d.right} of {result.d.of} right.
+        </p>
+      ) : (
+        done && (
+          <p>
+            You did these: {done.right} of {done.of} right.
+          </p>
+        )
+      )}
+      {result && !result.saved && <p>Your result couldn't be saved on this device.</p>}
+      <p class="go">
+        <a href={chapterUrl(n, "check")}>Go on to the chapter check</a>
+      </p>
+      <button type="button" class="secondary" onClick={again}>
+        Do them again
+      </button>
     </div>
   );
 }

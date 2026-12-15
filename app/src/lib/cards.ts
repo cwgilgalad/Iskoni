@@ -9,7 +9,7 @@ import type { CardContext, From, StoredCard } from "./progress";
 import { chapterLabel, refLabel } from "./refs";
 import { blankState } from "./schedule";
 import { oldShown } from "./shown";
-import type { CourseOutline, GreekLexicon, Lexicon, Manuscript, OldChapter, OldWord, OutlineChapter } from "./types";
+import type { CourseOutline, CourseWord, GreekLexicon, Lexicon, Manuscript, OldChapter, OldWord, OutlineChapter } from "./types";
 
 /** The part of speech of names, which are never carded. */
 const NAME = "Ne";
@@ -21,6 +21,12 @@ const optional = <K extends string, V>(key: K, value: V | undefined) =>
 export function wordCard(lemma: string, o: { ctx?: CardContext; from: From; chapter?: number }, now: number): StoredCard {
   return { id: `w:${lemma}`, kind: "w", lemma, ...optional("ctx", o.ctx), from: o.from, ...optional("chapter", o.chapter),
     added: now, ...blankState(now) };
+}
+
+/** The card a word a chapter teaches makes: it remembers the line of the chapter's reading where the word first comes. */
+export function courseWordCard(w: CourseWord, n: number, from: From, now: number): StoredCard {
+  const ctx = w.c && w.t ? { ctx: { c: w.c, t: w.t, ms: w.t.slice(0, w.t.indexOf(":")) as Manuscript } } : {};
+  return wordCard(w.l, { ...ctx, from, chapter: n }, now);
 }
 
 /** A card asking what form a word in its line is: "f:<token id>". */

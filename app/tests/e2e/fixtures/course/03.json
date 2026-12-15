@@ -1,35 +1,664 @@
 {
-  "schema": 1,
-  "n": 3,
-  "lesson": {
-    "status": "ai-checked",
-    "checked": {"by": "ai", "refs": ["A test fixture: no real check was made"], "date": "2026-12-15"},
-    "blocks": [
-      {"h": "Calling on God"},
-      {"p": "The *vocative* is the form for calling on someone. The Lord's Prayer opens with one: Отьче, \"Father\", where the Greek has πάτερ."},
-      {"table": {
-        "caption": "The vocative's endings",
-        "head": ["Noun", "Vocative", "Ending"],
-        "rows": [
-          ["рабъ, servant", "рабе", "-е"],
-          ["богъ, God", "боже", "-е"],
-          ["отьць, father", "отьче", "-е"],
-          ["жена, woman", "жено", "-о"],
-          ["господь, Lord", "господи", "-и"],
-          ["оучитель, teacher", "оучителю", "-ю"]
-        ]
-      }},
-      {"p": "Before the ending -е, г becomes ж and ц becomes ч: богъ gives боже, and отьць gives отьче."},
-      {"example": {"c": "MATT 6", "from": 9, "to": 9, "ms": "zogr", "mark": ["zogr:3523813", "zogr:3523814"]},
-       "note": "**Отьче нашь**: нашь, \"our\", is vocative too, agreeing with Отьче, from [отьць](word:L18ab257755). Read the verse in [Matthew 6:9](read:MATT.6.9@zogr)."},
-      {"ul": [
-        "Hard masculine nouns, like рабъ and богъ, take -е.",
-        "Soft masculine nouns, like оучитель, take -ю.",
-        "Feminine nouns in -а, like жена, take -о."
-      ]}
-    ]
+ "schema": 1,
+ "n": 3,
+ "lesson": {
+  "status": "ai-checked",
+  "checked": {
+   "by": "ai",
+   "refs": [
+    "A test fixture: no real check was made"
+   ],
+   "date": "2026-12-15"
   },
-  "forms": [{"c": "MATT 6", "t": "zogr:3523813"}, {"c": "MATT 6", "t": "zogr:3523814"}],
-  "exercises": [],
-  "check": []
+  "blocks": [
+   {
+    "h": "Calling on God"
+   },
+   {
+    "p": "The *vocative* is the form for calling on someone. The Lord's Prayer opens with one: Отьче, \"Father\", where the Greek has πάτερ."
+   },
+   {
+    "table": {
+     "caption": "The vocative's endings",
+     "head": [
+      "Noun",
+      "Vocative",
+      "Ending"
+     ],
+     "rows": [
+      [
+       "рабъ, servant",
+       "рабе",
+       "-е"
+      ],
+      [
+       "богъ, God",
+       "боже",
+       "-е"
+      ],
+      [
+       "отьць, father",
+       "отьче",
+       "-е"
+      ],
+      [
+       "жена, woman",
+       "жено",
+       "-о"
+      ],
+      [
+       "господь, Lord",
+       "господи",
+       "-и"
+      ],
+      [
+       "оучитель, teacher",
+       "оучителю",
+       "-ю"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Before the ending -е, г becomes ж and ц becomes ч: богъ gives боже, and отьць gives отьче."
+   },
+   {
+    "example": {
+     "c": "MATT 6",
+     "from": 9,
+     "to": 9,
+     "ms": "zogr",
+     "mark": [
+      "zogr:3523813",
+      "zogr:3523814"
+     ]
+    },
+    "note": "**Отьче нашь**: нашь, \"our\", is vocative too, agreeing with Отьче, from [отьць](word:L18ab257755). Read the verse in [Matthew 6:9](read:MATT.6.9@zogr)."
+   },
+   {
+    "ul": [
+     "Hard masculine nouns, like рабъ and богъ, take -е.",
+     "Soft masculine nouns, like оучитель, take -ю.",
+     "Feminine nouns in -а, like жена, take -о."
+    ]
+   }
+  ]
+ },
+ "forms": [
+  {
+   "c": "MATT 6",
+   "t": "zogr:3523813"
+  },
+  {
+   "c": "MATT 6",
+   "t": "zogr:3523814"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "vocative-of-lord",
+   "kind": "choose",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Make the vocative of господь, \"Lord\":",
+   "about": {
+    "l": "Lab8811847c",
+    "grammar": {
+     "case": "vocative",
+     "number": "singular"
+    }
+   },
+   "options": [
+    {
+     "text": "-е",
+     "why": "-е is the vocative ending of nouns like рабъ and богъ: рабе, боже. господь belongs to another class, whose vocative ends in -и: господи."
+    },
+    {
+     "text": "-и",
+     "right": true,
+     "why": "господь takes -и: господи, as in Господи, помилоуи."
+    },
+    {
+     "text": "-о",
+     "why": "-о is for nouns like жена: жено. господь takes -и: господи."
+    }
+   ]
+  },
+  {
+   "id": "type-father",
+   "kind": "type",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Type the vocative of отьць, \"father\".",
+   "about": {
+    "l": "L18ab257755",
+    "grammar": {
+     "case": "vocative",
+     "number": "singular"
+    }
+   },
+   "answers": [
+    "отьче",
+    "отче"
+   ],
+   "why": "Before the ending -е, ц becomes ч: отьче.",
+   "wrong": [
+    {
+     "text": "отьце",
+     "why": "Close: before the ending -е, ц becomes ч, so the form is отьче."
+    },
+    {
+     "text": "отьць",
+     "why": "That is the nominative, the form for naming. Calling on someone takes the vocative: отьче."
+    }
+   ],
+   "other": "The vocative of отьць ends in -е, and ц becomes ч before it: отьче."
+  },
+  {
+   "id": "form-of-ours",
+   "kind": "grammar",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "What form is the marked word?",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr",
+    "mark": [
+     "zogr:3523814"
+    ]
+   },
+   "options": [
+    {
+     "text": "vocative singular",
+     "grammar": {
+      "case": "vocative",
+      "number": "singular"
+     },
+     "right": true,
+     "why": "нашь agrees with Отьче, which calls on the Father."
+    },
+    {
+     "text": "nominative singular",
+     "grammar": {
+      "case": "nominative",
+      "number": "singular"
+     },
+     "why": "The words call on the Father, so they are vocative; the nominative looks the same here."
+    },
+    {
+     "text": "accusative singular",
+     "grammar": {
+      "case": "accusative",
+      "number": "singular"
+     },
+     "why": "Nothing here is the object of a verb: the words call on the Father."
+    }
+   ]
+  },
+  {
+   "id": "find-vocative",
+   "kind": "find",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Tap a word in the vocative.",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr"
+   },
+   "answers": [
+    "zogr:3523813",
+    "zogr:3523814"
+   ],
+   "grammar": {
+    "case": "vocative"
+   },
+   "why": "Отьче нашь, \"our Father\": both words call on Him.",
+   "wrong": [
+    {
+     "t": "zogr:3523812",
+     "why": "вꙑ, \"you\", is nominative: it names the ones who pray."
+    }
+   ],
+   "other": "Look for the words that call on the Father."
+  },
+  {
+   "id": "greek-of-father",
+   "kind": "greek",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Which Greek word does the marked word translate?",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr",
+    "mark": [
+     "zogr:3523813"
+    ]
+   },
+   "options": [
+    {
+     "text": "πάτερ",
+     "right": true,
+     "why": "πάτερ is the Greek vocative of πατήρ, as Отьче is of отьць."
+    },
+    {
+     "text": "πατρός",
+     "why": "πατρός is the genitive, \"of the father\"."
+    },
+    {
+     "text": "πατέρα",
+     "why": "πατέρα is the accusative."
+    }
+   ]
+  },
+  {
+   "id": "translate-verse",
+   "kind": "translate",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Translate the verse into English.",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr"
+   },
+   "model": "So pray ye: Our Father, who art in heaven, hallowed be thy name.",
+   "why": "Отьче нашь, \"our Father\", calls on Him; иже еси на небесехъ is \"who art in heaven\"."
+  }
+ ],
+ "check": [
+  {
+   "id": "check-vocative-of-lord",
+   "kind": "choose",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "The vocative of господь:",
+   "about": {
+    "l": "Lab8811847c",
+    "grammar": {
+     "case": "vocative",
+     "number": "singular"
+    }
+   },
+   "options": [
+    {
+     "text": "господи",
+     "right": true,
+     "why": "господь takes -и."
+    },
+    {
+     "text": "господе",
+     "why": "-е is for nouns like богъ; господь takes -и: господи."
+    },
+    {
+     "text": "господь",
+     "why": "That is the nominative; the vocative is господи."
+    }
+   ],
+   "review": {
+    "l": "Lab8811847c"
+   }
+  },
+  {
+   "id": "check-vocative-of-god",
+   "kind": "choose",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "The vocative of богъ:",
+   "about": {
+    "l": "L8ec9f1516d",
+    "grammar": {
+     "case": "vocative",
+     "number": "singular"
+    }
+   },
+   "options": [
+    {
+     "text": "боже",
+     "right": true,
+     "why": "богъ takes -е, and г becomes ж before it."
+    },
+    {
+     "text": "боге",
+     "why": "Before -е, г becomes ж: боже."
+    },
+    {
+     "text": "богоу",
+     "why": "-оу is for nouns like сꙑнъ; богъ takes -е: боже."
+    }
+   ],
+   "review": {
+    "l": "L8ec9f1516d"
+   }
+  },
+  {
+   "id": "check-type-father",
+   "kind": "type",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Type the vocative of отьць.",
+   "about": {
+    "l": "L18ab257755",
+    "grammar": {
+     "case": "vocative",
+     "number": "singular"
+    }
+   },
+   "answers": [
+    "отьче"
+   ],
+   "why": "Before -е, ц becomes ч.",
+   "wrong": [
+    {
+     "text": "отьце",
+     "why": "Before -е, ц becomes ч: отьче."
+    }
+   ],
+   "other": "The vocative of отьць is отьче.",
+   "review": {
+    "l": "L18ab257755"
+   }
+  },
+  {
+   "id": "check-form-of-father",
+   "kind": "grammar",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "What form is the marked word?",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr",
+    "mark": [
+     "zogr:3523813"
+    ]
+   },
+   "options": [
+    {
+     "text": "vocative singular",
+     "grammar": {
+      "case": "vocative",
+      "number": "singular"
+     },
+     "right": true,
+     "why": "It calls on the Father."
+    },
+    {
+     "text": "nominative singular",
+     "grammar": {
+      "case": "nominative",
+      "number": "singular"
+     },
+     "why": "The nominative is отьць; Отьче calls."
+    }
+   ],
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523813"
+   }
+  },
+  {
+   "id": "check-form-of-heavens",
+   "kind": "grammar",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "What form is the marked word?",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr",
+    "mark": [
+     "zogr:3523818"
+    ]
+   },
+   "options": [
+    {
+     "text": "locative plural",
+     "grammar": {
+      "case": "locative",
+      "number": "plural"
+     },
+     "right": true,
+     "why": "на небесехъ: \"in the heavens\", where something is."
+    },
+    {
+     "text": "genitive plural",
+     "grammar": {
+      "case": "genitive",
+      "number": "plural"
+     },
+     "why": "After на, place takes the locative: небесехъ."
+    }
+   ],
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523818"
+   }
+  },
+  {
+   "id": "check-find-vocative",
+   "kind": "find",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Tap a word in the vocative.",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr"
+   },
+   "answers": [
+    "zogr:3523813",
+    "zogr:3523814"
+   ],
+   "grammar": {
+    "case": "vocative"
+   },
+   "why": "Отьче нашь calls on the Father.",
+   "other": "Look for the words that call.",
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523814"
+   }
+  },
+  {
+   "id": "check-greek-of-father",
+   "kind": "greek",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Which Greek word does the marked word translate?",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr",
+    "mark": [
+     "zogr:3523813"
+    ]
+   },
+   "options": [
+    {
+     "text": "πάτερ",
+     "right": true,
+     "why": "The Greek vocative of πατήρ."
+    },
+    {
+     "text": "πατρός",
+     "why": "πατρός is the genitive."
+    }
+   ],
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523813"
+   }
+  },
+  {
+   "id": "check-greek-of-name",
+   "kind": "greek",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Which Greek word does the marked word translate?",
+   "show": {
+    "c": "MATT 6",
+    "from": 9,
+    "ms": "zogr",
+    "mark": [
+     "zogr:3523822"
+    ]
+   },
+   "options": [
+    {
+     "text": "ὄνομα",
+     "right": true,
+     "why": "ὄνομα, \"name\"."
+    },
+    {
+     "text": "ὀνόματος",
+     "why": "ὀνόματος is the genitive, \"of the name\"."
+    }
+   ],
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523822"
+   }
+  },
+  {
+   "id": "check-meaning-of-father",
+   "kind": "choose",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "What does отьць mean?",
+   "options": [
+    {
+     "text": "father",
+     "right": true,
+     "why": "отьць is \"father\"."
+    },
+    {
+     "text": "son",
+     "why": "\"Son\" is сꙑнъ."
+    },
+    {
+     "text": "lord",
+     "why": "\"Lord\" is господь."
+    }
+   ],
+   "review": {
+    "l": "L18ab257755"
+   }
+  },
+  {
+   "id": "check-translate-kingdom",
+   "kind": "translate",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "Translate: да придетъ цѣсарествие твое.",
+   "show": {
+    "c": "MATT 6",
+    "from": 10,
+    "ms": "zogr"
+   },
+   "model": "Thy kingdom come.",
+   "why": "да with the present makes a wish: да придетъ, \"may it come\"; цѣсарествие is \"kingdom\".",
+   "review": {
+    "l": "L2ff61ca21c"
+   }
+  }
+ ]
 }

@@ -1,0 +1,32 @@
+/* The letter keyboard (Keyboard.tsx) and the button that opens it, wherever a box takes Slavonic: search, the home
+   page's search, and a typed answer in the course. */
+.letters-toggle {
+  font: inherit;
+  padding: 0.45rem 0.75rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.letters-toggle[aria-expanded="true"] { border-color: var(--soft); background: var(--hl); }
+
+.letters { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.6rem; }
+.letters button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 4.15rem;
+  min-height: 3.6rem;
+  padding: 0.25rem 0.15rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* the letter shows above its name, which screen readers say first */
+.letters .letter { order: -1; font-family: var(--font-plain); font-size: 1.5rem; line-height: 1.15; }
+.letters .name { font-size: 0.72rem; line-height: 1.15; color: var(--soft); text-align: center; }

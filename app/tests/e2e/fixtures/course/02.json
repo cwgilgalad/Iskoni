@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "n": 2,
+ "lesson": {
+  "status": "ai-checked",
+  "checked": {
+   "by": "ai",
+   "refs": [
+    "A test fixture: no real check was made"
+   ],
+   "date": "2026-12-15"
+  },
+  "blocks": [
+   {
+    "p": "Marks and abbreviations."
+   }
+  ]
+ },
+ "exercises": [],
+ "check": [
+  {
+   "id": "check-titlo-father",
+   "kind": "choose",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "What does Ѡ҃че stand for?",
+   "options": [
+    {
+     "text": "Отьче",
+     "right": true,
+     "why": "Under the titlo, Ѡ҃че is Отьче, \"Father\"."
+    },
+    {
+     "text": "Отьць",
+     "why": "Отьць is the nominative; the ending -че shows the vocative."
+    }
+   ],
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523813"
+   }
+  },
+  {
+   "id": "check-titlo-hallowed",
+   "kind": "choose",
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "A test fixture: no real check was made"
+    ],
+    "date": "2026-12-15"
+   },
+   "prompt": "What does с҃титъ stand for?",
+   "options": [
+    {
+     "text": "свѧтитъ",
+     "right": true,
+     "why": "с҃титъ is свѧтитъ: да свѧтитъ сѧ, \"hallowed be\"."
+    },
+    {
+     "text": "спаситъ",
+     "why": "спаситъ means \"will save\"."
+    },
+    {
+     "text": "сътворитъ",
+     "why": "сътворитъ means \"will make\"."
+    }
+   ],
+   "review": {
+    "c": "MATT 6",
+    "t": "zogr:3523820"
+   }
+  }
+ ]
+}

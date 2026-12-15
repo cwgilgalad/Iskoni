@@ -2,13 +2,13 @@
 // part of speech and the Greek it usually translates. "Add these N words to my review" adds a word card for each word
 // not yet in the review, and marks the step done.
 import { useEffect, useState } from "preact/hooks";
-import { lemmaMeaning, wordCard } from "../lib/cards";
+import { courseWordCard, lemmaMeaning } from "../lib/cards";
 import { loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
 import { headword } from "../lib/notes";
-import type { Progress, StoredCard } from "../lib/progress";
+import type { Progress } from "../lib/progress";
 import { pageUrl } from "../lib/refs";
-import type { CourseWord, GreekLexicon, Lexicon, Manuscript } from "../lib/types";
+import type { CourseWord, GreekLexicon, Lexicon } from "../lib/types";
 import DataError from "./DataError";
 import Head from "./Head";
 
@@ -21,12 +21,6 @@ type State = { status: "loading" } | { status: "failed"; error: unknown } | { st
 type Props = { n: number; words: CourseWord[]; progress: Progress; done: boolean; onDone: () => Promise<void> };
 
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
-
-/** The card a chapter's word makes: it remembers the line of the reading where the word first comes, if it does. */
-function cardOf(w: CourseWord, n: number, now: number): StoredCard {
-  const ctx = w.c && w.t ? { ctx: { c: w.c, t: w.t, ms: w.t.slice(0, w.t.indexOf(":")) as Manuscript } } : {};
-  return wordCard(w.l, { ...ctx, from: "words", chapter: n }, now);
-}
 
 export default function Words({ n, words, progress, done, onDone }: Props) {
   const [state, setState] = useState<State>({ status: "loading" });
@@ -56,7 +50,7 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
     try {
       const have = new Set((await progress.cards()).map((c) => c.id));
       const now = Date.now();
-      const fresh = words.filter((w) => !have.has(`w:${w.l}`)).map((w) => cardOf(w, n, now));
+      const fresh = words.filter((w) => !have.has(`w:${w.l}`)).map((w) => courseWordCard(w, n, "words", now));
       await progress.putCards(fresh);
       await onDone();
       setState({ status: "ready", data: { ...state.data, had: new Set([...have, ...fresh.map((c) => c.id)]) } });

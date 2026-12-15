@@ -32,8 +32,19 @@ export type StoredCard = {
 };
 /** An exercise set or check finished: when, and how many of how many were right. */
 export type Done = { at: number; right: number; of: number };
-/** A chapter's steps, each with when it was done. */
-export type ChapterProgress = { n: number; lesson?: number; words?: number; reading?: number; exercises?: Done; check?: Done };
+/**
+ * A chapter's steps, each with when it was done, and when the learner tested out of the chapter's part, which counts
+ * every step as done without a record of its own.
+ */
+export type ChapterProgress = {
+  n: number;
+  lesson?: number;
+  words?: number;
+  reading?: number;
+  exercises?: Done;
+  check?: Done;
+  out?: number;
+};
 
 export interface Progress {
   /** "device" while progress is saved on the device; "page" when it lasts only while the page is open. */

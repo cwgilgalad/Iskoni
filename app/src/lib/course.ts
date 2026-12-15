@@ -25,9 +25,9 @@ export async function loadChapter(n: number): Promise<CourseChapter | null> {
   }
 }
 
-/** The steps of a chapter the learner has done. */
+/** The steps of a chapter the learner has done: all of them once they have tested out of its part. */
 export function stepsDone(p?: ChapterProgress): Set<Step> {
-  return new Set(p ? STEPS.filter((s) => p[s] !== undefined) : []);
+  return new Set(p ? STEPS.filter((s) => p.out !== undefined || p[s] !== undefined) : []);
 }
 
 /** The first chapter of those written so far (stage 1) with a step not done. */

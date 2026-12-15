@@ -10,6 +10,9 @@
   --sel: #ecdcc0;
   --dots: #bdb6a8;
   --dots-lrn: #d5d0c8; /* half the dots' contrast with the paper: 1.47 to 1, where theirs is 1.93 */
+  --ok: #2f7a4a;   /* a right answer's border; the wrong one's is --red */
+  --ok-bg: #eef6f0;
+  --no-bg: #fbf1ee;
   --serif: "Gentium Plus", Georgia, "Times New Roman", serif;
   --gap: 1rem;
   color-scheme: light;
@@ -25,6 +28,9 @@ html[data-theme="dark"] {
   --sel: #4d3d28;
   --dots: #5f594f;
   --dots-lrn: #46413a; /* 1.80 to 1, where the dots' is 2.63 */
+  --ok: #7cc293;
+  --ok-bg: #1d2a21;
+  --no-bg: #2f1f1b;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -39,6 +45,9 @@ html[data-theme="dark"] {
     --sel: #4d3d28;
     --dots: #5f594f;
     --dots-lrn: #46413a;
+    --ok: #7cc293;
+    --ok-bg: #1d2a21;
+    --no-bg: #2f1f1b;
     color-scheme: dark;
   }
 }
