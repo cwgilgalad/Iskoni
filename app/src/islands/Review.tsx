@@ -1,0 +1,328 @@
+// The daily review: the cards due today and today's new cards, one at a time, after the approved mockup
+// (docs/design/site/mockups/chapter-review-v1.html). Each answer is saved before the next card shows, so the learner
+// can stop at any card. A card's chapter is loaded when the card comes up, once per chapter. A card that can't be
+// shown (its word is gone from the data, or a form card's chapter can't be fetched) is skipped and kept.
+import { Fragment } from "preact";
+import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
+import { cardFace, type Face } from "../lib/cards";
+import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
+import { loadWording, type Wording } from "../lib/grammar";
+import { UNSETTLED, type Headword, type Part } from "../lib/notes";
+import { openProgress, PAGE_ONLY, type Progress, type StoredCard } from "../lib/progress";
+import { pageUrl } from "../lib/refs";
+import { durationLabel, grade, intervalLabel, minutesFor, nextDue, nextInSession, preview, todaysQueue } from "../lib/schedule";
+import { readSettings, settingsStore, type Settings } from "../lib/settings";
+import type { Catalog, CourseOutline, GreekLexicon, Lexicon, OldChapter } from "../lib/types";
+import Cu from "./Cu";
+import DataError from "./DataError";
+import ReportLinks from "./ReportLinks";
+
+const OFFLINE_REVIEW =
+  "The dictionary isn't saved on this device yet, so your review can't be shown. Connect to the internet and try again.";
+
+/** Without the outline, a card's source doesn't name the chapter whose reading it came from. */
+const NO_OUTLINE: CourseOutline = { schema: 1, parts: [], chapters: [] };
+
+type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; catalog: Catalog; outline: CourseOutline; settings: Settings };
+/** Today's session: the cards still in it, the cards shown so far, and how many it has. */
+type Session = { left: StoredCard[]; seen: Set<string>; total: number };
+type Phase =
+  | { at: "loading" }
+  | { at: "failed"; error: unknown }
+  | { at: "start"; count: number; next?: number; stopped: boolean }
+  // `answer` holds when each answer would bring the card back, once the answer is shown
+  | { at: "card"; card: StoredCard; face: Face; seen: number; total: number; answer?: { missed: string; got: string } }
+  | { at: "done"; next?: number };
+
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+const parts = (ps: Part[]) => ps.map((p, i) => (p.lang ? <span key={i} lang={p.lang}>{p.text}</span> : p.text));
+
+function Head({ hw }: { hw: Headword }) {
+  if (!hw.settled) return <>{UNSETTLED}</>;
+  return (
+    <>
+      <Cu text={hw.text} />
+      {hw.homograph && <sup>{hw.homograph}</sup>}
+    </>
+  );
+}
+
+export default function Review() {
+  const [phase, setPhase] = useState<Phase>({ at: "loading" });
+  const [attempt, setAttempt] = useState(0);
+  const [focusKey, setFocusKey] = useState(0);
+  const store = useRef<Progress | undefined>(undefined);
+  const data = useRef<Data | undefined>(undefined);
+  const session = useRef<Session>({ left: [], seen: new Set(), total: 0 });
+  const busy = useRef(false);
+  const askRef = useRef<HTMLParagraphElement>(null);
+  const ansRef = useRef<HTMLDivElement>(null);
+  const endRef = useRef<HTMLParagraphElement>(null);
+
+  /** Whether a card's word is still in the data: a card whose word is gone is kept, and left out. */
+  const known = (c: StoredCard) => !!data.current?.lex.entries[c.lemma];
+
+  /** Before the start: today's cards, counted, and when the next card is due if there are none. */
+  const startPhase = (cards: StoredCard[], stopped: boolean): Phase => {
+    const now = Date.now();
+    if (!data.current) return { at: "start", count: 0, stopped };
+    const { due, fresh } = todaysQueue(cards, now, data.current.settings.newPerDay, known);
+    session.current = { left: [...due, ...fresh], seen: new Set(), total: due.length + fresh.length };
+    return { at: "start", count: due.length + fresh.length, next: nextDue(cards, now, known), stopped };
+  };
+
+  // The cards on the device, and what their faces need when there are any
+  useEffect(() => {
+    let live = true;
+    setPhase({ at: "loading" });
+    (async () => {
+      const progress = await openProgress();
+      store.current = progress;
+      const cards = await progress.cards();
+      if (cards.length) {
+        const [lex, glex, wd, catalog, outline] = await Promise.all([
+          loadLexicon(),
+          loadGreekLexicon(),
+          loadWording(),
+          loadCatalog(),
+          getJson<CourseOutline>("course/outline.json", "content").catch(() => NO_OUTLINE),
+        ]);
+        data.current = { lex, glex, wd, catalog, outline, settings: readSettings(settingsStore()) };
+      }
+      if (live) setPhase(startPhase(cards, false));
+    })().catch((error) => live && setPhase({ at: "failed", error }));
+    return () => {
+      live = false;
+    };
+  }, [attempt]);
+
+  /** The old words of a chapter, fetched once; none when they can't be. */
+  const chapterOf = async (key: string): Promise<OldChapter | undefined> => {
+    const c = data.current!.catalog.chapters.find((x) => x.key === key);
+    const path = c && chapterFiles(c).old;
+    return path ? getJson<OldChapter>(path).catch(() => undefined) : undefined;
+  };
+
+  /** Shows the session's next card that has a face, or the end. */
+  const advance = async () => {
+    const s = session.current;
+    const d = data.current!;
+    for (;;) {
+      const now = Date.now();
+      const card = nextInSession(s.left, now);
+      if (!card) {
+        setPhase({ at: "done", next: nextDue(await store.current!.cards(), now, known) });
+        break;
+      }
+      const chapter = card.ctx ? await chapterOf(card.ctx.c) : undefined;
+      const face = cardFace(card, { lex: d.lex, glex: d.glex, wd: d.wd, outline: d.outline, chapter, spelling: d.settings.spelling });
+      if (face) {
+        s.seen.add(card.id);
+        setPhase({ at: "card", card, face, seen: s.seen.size, total: s.total });
+        break;
+      }
+      // a card without a face is skipped, kept, and left out of the count
+      s.left = s.left.filter((c) => c !== card);
+      s.total -= 1;
+    }
+    setFocusKey((k) => k + 1);
+  };
+
+  const start = () => {
+    if (busy.current) return;
+    busy.current = true;
+    advance()
+      .catch((error) => setPhase({ at: "failed", error }))
+      .finally(() => (busy.current = false));
+  };
+
+  const reveal = () => {
+    if (phase.at !== "card" || phase.answer) return;
+    const now = Date.now();
+    const p = preview(phase.card, now);
+    setPhase({ ...phase, answer: { missed: intervalLabel(now, p.missed), got: intervalLabel(now, p.got) } });
+    setFocusKey((k) => k + 1);
+  };
+
+  const answer = async (got: boolean) => {
+    if (phase.at !== "card" || !phase.answer || busy.current) return;
+    busy.current = true;
+    try {
+      const graded = grade(phase.card, got, Date.now());
+      await store.current!.putCards([graded]); // saved before the next card shows
+      session.current.left = session.current.left.map((c) => (c.id === graded.id ? graded : c));
+      await advance();
+    } catch (error) {
+      setPhase({ at: "failed", error });
+    } finally {
+      busy.current = false;
+    }
+  };
+
+  const stop = async () => {
+    if (busy.current) return;
+    setPhase(startPhase(await store.current!.cards(), true));
+    setFocusKey((k) => k + 1);
+  };
+
+  // Focus moves to the new card's question, to the answer once shown, and to what the end or a stop says, as soon
+  // as it is drawn
+  useLayoutEffect(() => {
+    if (!focusKey) return;
+    const el = phase.at === "card" ? (phase.answer ? ansRef.current : askRef.current) : endRef.current;
+    el?.focus();
+  }, [focusKey]);
+
+  // The keys: Space or Enter shows the answer (where focus isn't on a control of its own), 1 is "Missed it", 2 "Got it".
+  // The listener reads the latest render, so a key pressed as soon as the answer shows counts.
+  const latest = useRef({ phase, reveal, answer });
+  latest.current = { phase, reveal, answer };
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const { phase, reveal, answer } = latest.current;
+      if (phase.at !== "card" || e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+      const on = e.target instanceof Element ? e.target : null;
+      if (on?.closest("input, textarea, select, [contenteditable]")) return;
+      if (!phase.answer) {
+        if ((e.key === " " || e.key === "Enter") && !on?.closest("button, a")) {
+          e.preventDefault();
+          reveal();
+        }
+      } else if (e.key === "1" || e.key === "2") {
+        e.preventDefault();
+        void answer(e.key === "2");
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+
+  if (phase.at === "loading") return <p class="soft" aria-live="polite">Loading…</p>;
+  if (phase.at === "failed") {
+    return <DataError error={phase.error} onRetry={() => setAttempt((a) => a + 1)} offlineText={OFFLINE_REVIEW} />;
+  }
+  const kept = store.current?.kept === "page" && <p class="soft">{PAGE_ONLY}</p>;
+
+  if (phase.at === "start") {
+    return (
+      <div class="review">
+        {kept}
+        {phase.stopped && (
+          <p class="stopped" tabIndex={-1} ref={endRef}>
+            Stopped. Every answer so far is saved.
+          </p>
+        )}
+        {phase.count > 0 ? (
+          <>
+            <p class="count soft">
+              {plural(phase.count, "card")} today · about {plural(minutesFor(phase.count), "minute")}
+            </p>
+            <button type="button" class="primary" onClick={start}>
+              Start
+            </button>
+          </>
+        ) : (
+          <>
+            <p>Nothing to review today.</p>
+            {phase.next !== undefined && <p class="soft">The next card is due in {durationLabel(Date.now(), phase.next)}.</p>}
+            <p class="soft">
+              Words join your review when you finish a chapter's New words step in <a href={pageUrl("course/")}>the course</a>, or
+              tap words while <a href={pageUrl("")}>reading</a>.
+            </p>
+          </>
+        )}
+      </div>
+    );
+  }
+
+  if (phase.at === "done") {
+    return (
+      <div class="review">
+        {kept}
+        <p class="done" tabIndex={-1} ref={endRef}>
+          Done for today.
+        </p>
+        {phase.next !== undefined && <p class="soft">The next card is due in {durationLabel(Date.now(), phase.next)}.</p>}
+      </div>
+    );
+  }
+
+  const { card, face, answer: labels } = phase;
+  const marked = face.line?.find((p) => p.marked)?.text;
+  return (
+    <div class="review">
+      {kept}
+      <div class="rbar">
+        <span class="soft">
+          {phase.seen} of {phase.total}
+        </span>
+        <button type="button" class="quiet" onClick={() => void stop()}>
+          Stop for now
+        </button>
+      </div>
+      <div class="rcard">
+        {card.kind === "w" && (
+          <p class="hw">
+            <Head hw={face.headword} />
+          </p>
+        )}
+        {face.line && (
+          <p class="ctx">
+            {face.line.map((p, i) => (
+              <Fragment key={i}>
+                {i > 0 && " "}
+                {p.marked ? (
+                  <mark>
+                    <Cu text={p.text} />
+                  </mark>
+                ) : p.text === "…" ? (
+                  "…"
+                ) : (
+                  <Cu text={p.text} />
+                )}
+              </Fragment>
+            ))}
+          </p>
+        )}
+        <p class="ask" tabIndex={-1} ref={askRef}>
+          {face.ask}
+        </p>
+        {!labels ? (
+          <button type="button" class="primary" aria-keyshortcuts="Space Enter" onClick={reveal}>
+            Show answer
+          </button>
+        ) : (
+          <div class="ans" tabIndex={-1} ref={ansRef}>
+            <p class="meaning">{parts(face.meaning)}</p>
+            {face.label && <p class="src">{face.label}</p>}
+            {face.grammar && <p class="grammar">{face.grammar}</p>}
+            {card.kind === "f" && (
+              <p class="dict">
+                from <Head hw={face.headword} />
+              </p>
+            )}
+            {face.source && <p class="src">{face.source}</p>}
+            <div class="grade">
+              <button type="button" aria-keyshortcuts="1" onClick={() => void answer(false)}>
+                Missed it <small>{labels.missed}</small>
+              </button>
+              <button type="button" aria-keyshortcuts="2" onClick={() => void answer(true)}>
+                Got it <small>{labels.got}</small>
+              </button>
+            </div>
+            <ReportLinks
+              report={{
+                what: "review card",
+                where: "Daily review",
+                ids: [card.lemma, ...(card.ctx ? [card.ctx.t] : [])],
+                shown: marked ?? face.headword.text,
+                page: location.href,
+              }}
+            />
+          </div>
+        )}
+      </div>
+      <p class="keys soft">Keys: Space shows the answer, 1 is Missed it, 2 is Got it.</p>
+    </div>
+  );
+}

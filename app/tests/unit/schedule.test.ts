@@ -1,7 +1,8 @@
 import { expect, test } from "vitest";
 import type { StoredCard } from "../../src/lib/progress";
 import {
-  PARAMS, blankState, dayStart, grade, intervalLabel, level, minutesFor, nextInSession, preview, todaysQueue,
+  PARAMS, blankState, dayStart, durationLabel, grade, intervalLabel, level, minutesFor, nextDue, nextInSession, preview,
+  todaysQueue,
 } from "../../src/lib/schedule";
 
 const MINUTE = 60_000;
@@ -112,6 +113,28 @@ test("interval labels", () => {
   expect(intervalLabel(NOW, NOW + 10_000)).toBe("again in 1 minute");     // never below 1
   expect(intervalLabel(NOW, NOW + 90 * MINUTE)).toBe("again in 2 hours");  // rounded to the nearest
   expect(intervalLabel(NOW, NOW + 3 * 365 * DAY)).toBe("again in 3 years");
+});
+
+test("a duration reads without \"again\"", () => {
+  expect(durationLabel(NOW, NOW + 10 * MINUTE)).toBe("10 minutes");
+  expect(durationLabel(NOW, NOW + 2 * DAY)).toBe("2 days");
+  expect(durationLabel(NOW, NOW + 30 * 1000)).toBe("1 minute");
+  expect(intervalLabel(NOW, NOW + 2 * DAY)).toBe(`again in ${durationLabel(NOW, NOW + 2 * DAY)}`);
+});
+
+test("the next card due is the earliest one reviewed before, or new cards on the next review day", () => {
+  const later = card("w:L1", { state: 2, due: NOW + 3 * HOUR });
+  const sooner = card("w:L2", { state: 1, due: NOW + 20 * MINUTE });
+  const overdue = card("w:L3", { state: 2, due: NOW - HOUR }); // in today's queue already, so not "next"
+  expect(nextDue([later, sooner, overdue], NOW)).toBe(NOW + 20 * MINUTE);
+  // a new card past today's limit comes on the next review day, at 4 a.m.
+  expect(nextDue([card("w:L4")], NOW)).toBe(at(16, 4));
+  expect(nextDue([card("w:L4")], at(16, 3))).toBe(at(16, 4));
+  expect(nextDue([later, card("w:L4")], NOW)).toBe(NOW + 3 * HOUR);
+  expect(nextDue([card("w:L4", { state: 2, due: at(17, 9) }), card("w:L5")], NOW)).toBe(at(16, 4));
+  // cards whose data is gone, and no cards at all, have no next
+  expect(nextDue([later], NOW, () => false)).toBeUndefined();
+  expect(nextDue([], NOW)).toBeUndefined();
 });
 
 test("about 6 minutes for 12 cards, and at least 1", () => {

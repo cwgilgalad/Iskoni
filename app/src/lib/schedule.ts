@@ -64,12 +64,17 @@ const UNITS: readonly (readonly [name: string, size: number, below: number])[] =
   ["year", 365 * DAY, Infinity],
 ];
 
-/** "again in 10 minutes": how long until `due`, in the largest fitting unit, rounded, never below 1. */
-export function intervalLabel(now: number, due: number): string {
+/** "10 minutes": how long until `due`, in the largest fitting unit, rounded, never below 1. */
+export function durationLabel(now: number, due: number): string {
   const ms = Math.max(0, due - now);
   const [unit, size] = UNITS.find(([, , below]) => ms < below)!;
   const n = Math.max(1, Math.round(ms / size));
-  return `again in ${n} ${unit}${n === 1 ? "" : "s"}`;
+  return `${n} ${unit}${n === 1 ? "" : "s"}`;
+}
+
+/** "again in 10 minutes", under an answer. */
+export function intervalLabel(now: number, due: number): string {
+  return `again in ${durationLabel(now, due)}`;
 }
 
 /** When the review day that `now` falls in began: the latest 4:00, local time, at or before it. */
@@ -95,6 +100,18 @@ export function todaysQueue(cards: StoredCard[], now: number, newPerDay: number,
   const fresh = usable.filter((c) => c.state === NEW).sort((a, b) => a.added - b.added || byId(a, b))
     .slice(0, Math.max(0, newPerDay - begun));
   return { due, fresh };
+}
+
+/**
+ * When the next card comes due after today's review: the earliest card reviewed before and due after `now`, or the
+ * next review day's start for new cards past today's limit, whichever is sooner. None without cards. `known` as for
+ * todaysQueue.
+ */
+export function nextDue(cards: StoredCard[], now: number, known: (c: StoredCard) => boolean = () => true): number | undefined {
+  const usable = cards.filter(known);
+  const times = usable.filter((c) => c.state !== NEW && c.due > now).map((c) => c.due);
+  if (usable.some((c) => c.state === NEW)) times.push(dayStart(now + DAY));
+  return times.length ? Math.min(...times) : undefined;
 }
 
 /** The session's next card: the first due by now; failing that, the earliest due within 20 minutes. */

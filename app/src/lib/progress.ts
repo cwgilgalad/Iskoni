@@ -56,6 +56,8 @@ export type ProgressEnv = {
 
 const DATABASE = "iskoni";
 export const STORAGE_KEY = "iskoni.progress";
+/** What a page that shows progress says while it lasts only for the page. */
+export const PAGE_ONLY = "This browser isn't letting Iskoni save your progress, so it lasts only while this page is open.";
 /** Where progress saved in localStorage that can't be read is set aside, rather than written over. */
 const UNREAD = "iskoni.progress.unread";
 

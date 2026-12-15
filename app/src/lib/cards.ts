@@ -3,7 +3,7 @@
 // chapter can be fetched. Making cards, and what each card shows.
 import { describe, type Wording } from "./grammar";
 import {
-  greekFact, greekKey, greekMeaning, greekText, headword, meaningParts, type GreekFact, type Headword, type Part,
+  DODSON, greekFact, greekKey, greekMeaning, greekText, headword, meaningParts, type GreekFact, type Headword, type Part,
 } from "./notes";
 import type { CardContext, From, StoredCard } from "./progress";
 import { chapterLabel, refLabel } from "./refs";
@@ -66,6 +66,8 @@ export type Face = {
   headword: Headword;
   line?: { text: string; marked: boolean }[];
   meaning: Part[];
+  /** The meaning's source and status, where it has one: Dodson's lexicon, not yet checked. */
+  label?: string;
   grammar?: string;
   source: string;
 };
@@ -91,6 +93,7 @@ export function cardFace(card: StoredCard, d: { lex: Lexicon; glex: GreekLexicon
     meaning: meaningParts(meaning),
     source: sourceOf(card, at?.ref, d.outline),
   };
+  if (meaning?.brief) face.label = DODSON;
   if (at) face.line = contextLine(at.words, at.at, (x) => oldShown(x, d.spelling));
   if (card.kind === "f" && w) face.grammar = describe(w.p, w.m, d.wd);
   return face;

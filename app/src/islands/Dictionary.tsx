@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "preact/hooks";
 import { getJson, loadCatalog, loadGreekLexicon, loadLexicon, shardOf } from "../lib/data";
 import { formTables, frequency } from "../lib/forms";
 import { loadWording, type Wording } from "../lib/grammar";
-import { greekKey, greekText, headword, UNSETTLED } from "../lib/notes";
+import { DODSON, greekKey, greekText, headword, UNSETTLED } from "../lib/notes";
 import { pageUrl } from "../lib/refs";
 import { DEFAULTS, readSettings, settingsStore } from "../lib/settings";
 import type { Catalog, FormsShard, GreekLexicon, LexiconEntry, Occurrences as OccurrencesFile } from "../lib/types";
@@ -138,7 +138,7 @@ export default function Dictionary() {
             Usually translates Greek <span lang="grc">{greekText(usually)}</span>
             {brief(usually) && `: ${brief(usually)}`}
           </p>
-          {brief(usually) && <p class="src">Dodson's Greek–English lexicon, not yet checked</p>}
+          {brief(usually) && <p class="src">{DODSON}</p>}
         </div>
       )}
       {greek.length > 0 && (

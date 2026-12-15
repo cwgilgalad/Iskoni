@@ -4,7 +4,7 @@
 import { useState } from "preact/hooks";
 import { describe, type Wording } from "../lib/grammar";
 import {
-  editionOf, greekFact, headword, meaningParts, otherManuscript, ownNumbers, readingSource, UNSETTLED, type Part,
+  DODSON, editionOf, greekFact, headword, meaningParts, otherManuscript, ownNumbers, readingSource, UNSETTLED, type Part,
 } from "../lib/notes";
 import { pageUrl, rowName } from "../lib/refs";
 import type { Row } from "../lib/rows";
@@ -61,7 +61,7 @@ export default function WordNote(p: Props) {
   return (
     <>
       <p class="gloss">{parts(meaningParts(fact))}</p>
-      {fact?.brief && <p class="src">Dodson's Greek–English lexicon, not yet checked</p>}
+      {fact?.brief && <p class="src">{DODSON}</p>}
       <p class="dict">
         {hw.settled ? (
           <>

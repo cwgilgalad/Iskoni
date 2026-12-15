@@ -6,6 +6,7 @@ import type { CourseOutline, GreekLexicon, Lexicon, OldChapter, OldWord } from "
 import { hasData, readData, wording } from "./helpers";
 
 const NOW = new Date(2026, 11, 15, 10).getTime();
+const DODSON = "Dodson's Greek–English lexicon, not yet checked";
 const OUTLINE: CourseOutline = JSON.parse(readFileSync(new URL("../../../content/course/outline.json", import.meta.url), "utf8"));
 const FATHER = "L18ab257755";                                          // отьць
 const VOCATIVE = { c: "MATT 6", t: "zogr:3523813", ms: "zogr" } as const;   // Отьче, MATT 6:9
@@ -53,6 +54,7 @@ test.skipIf(!hasData)("a form card gives the grammar in plain words", () => {
     { lex, glex, wd: wording(), outline: OUTLINE, chapter: ch, spelling: "reading" })!;
   expect(face.ask).toBe("What form is this?");
   expect(face.grammar).toBe(describe("Nb", "-s---mv--i", wording()));
+  expect(face.label).toBe(DODSON);
   expect(face.line!.find((p) => p.marked)!.text).toBe("Отьче");
 });
 
@@ -114,7 +116,15 @@ test.skipIf(!hasData)("a word card's meaning is the Greek its word usually trans
   const face = cardFace(wordCard(FATHER, { from: "words", chapter: 2 }, NOW), { lex, glex, wd: wording(), outline: OUTLINE,
     spelling: "reading" })!;
   expect(face.meaning.slice(0, 2)).toEqual([{ text: "Usually translates Greek " }, { text: "πατήρ", lang: "grc" }]);
+  expect(face.label).toBe(DODSON);
   expect(lemmaMeaning("L0000000000", lex, glex)).toBeUndefined();
+});
+
+test("a meaning without Dodson's lexicon has no label", () => {
+  const d = { lex: tiny, glex: { schema: 1, entries: {} } as GreekLexicon, wd: wording(), outline: OUTLINE, spelling: "reading" as const };
+  const face = cardFace(wordCard("L0000000001", { from: "words", chapter: 2 }, NOW), d)!;
+  expect(face.meaning).toEqual([{ text: "No meaning yet." }]);
+  expect(face).not.toHaveProperty("label");
 });
 
 test("a tap on a name adds nothing, and a word is carded once", () => {

@@ -1,0 +1,11 @@
+---
+// The daily review: a shell. The island reads the learner's cards on this device and shows them one at a time.
+import Base from "../layouts/Base.astro";
+import Review from "../islands/Review";
+import "../styles/review.css";
+---
+<Base title="Daily review">
+  <h1>Daily review</h1>
+  <Review client:load />
+  <noscript><p>The review needs JavaScript, to read your progress on this device.</p></noscript>
+</Base>

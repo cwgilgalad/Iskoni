@@ -1,5 +1,6 @@
 // The reading screen, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
+import { cards, putCards } from "./idb";
 
 const BASE = (process.env.ISKONI_BASE ?? "/").replace(/\/?$/, "/");
 
@@ -190,29 +191,6 @@ test("the passage is one tab stop and the arrow keys move word by word", async (
   await expect(words(page, "Matthew 6:2").first()).toBeFocused();
 });
 
-/** The review cards kept on the device, by id: read from IndexedDB, where the reader saves them. */
-const cards = (page: Page) =>
-  page.evaluate(
-    () =>
-      new Promise<Record<string, { kind: string; lemma: string; from: string; ctx?: unknown; reps: number }>>((done, fail) => {
-        const open = indexedDB.open("iskoni");
-        open.onerror = () => fail(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          if (!db.objectStoreNames.contains("cards")) {
-            db.close();
-            return done({});
-          }
-          const all = db.transaction("cards").objectStore("cards").getAll();
-          all.onerror = () => fail(all.error);
-          all.onsuccess = () => {
-            db.close();
-            done(Object.fromEntries(all.result.map((c) => [c.id, c])));
-          };
-        };
-      }),
-  );
-
 test("a word you open joins your review, once, unless the setting is off", async ({ page }) => {
   await page.goto("settings/");
   await page.getByRole("checkbox", { name: "Add words I tap to my review" }).uncheck();
@@ -243,31 +221,6 @@ test("a word you open joins your review, once, unless the setting is off", async
   // the word looks as it did: a card never reviewed is still new
   await expect(otche).toHaveClass("w sel");
 });
-
-/** Puts cards on the device, as if reviewed on another visit; false until the reader has made the store. */
-const putCards = (page: Page, list: object[]) =>
-  page.evaluate(
-    (list) =>
-      new Promise<boolean>((done, fail) => {
-        const open = indexedDB.open("iskoni");
-        open.onerror = () => fail(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          if (!db.objectStoreNames.contains("cards")) {
-            db.close();
-            return done(false);
-          }
-          const tx = db.transaction("cards", "readwrite");
-          for (const c of list) tx.objectStore("cards").put(c);
-          tx.oncomplete = () => {
-            db.close();
-            done(true);
-          };
-          tx.onerror = () => fail(tx.error);
-        };
-      }),
-    list,
-  );
 
 test("the dots fade as you learn a word, and are gone once you know it", async ({ page }) => {
   await page.goto("read/?c=MATT.6&v=9");

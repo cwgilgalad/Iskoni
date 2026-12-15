@@ -8,6 +8,8 @@ export type Headword = { text: string; homograph?: string; settled: boolean };
 // The treebank's placeholder for a dictionary form its editors haven't settled
 const PLACEHOLDER = "FIXME";
 export const UNSETTLED = "dictionary form not settled yet";
+/** The label of a meaning from Dodson's lexicon, on word notes and review cards. */
+export const DODSON = "Dodson's Greek–English lexicon, not yet checked";
 
 /** A dictionary word's headword, with its homograph number apart ("свѣтъ#1" is свѣтъ¹). */
 export function headword(e: LexiconEntry | undefined): Headword {

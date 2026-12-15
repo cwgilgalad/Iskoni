@@ -1,0 +1,40 @@
+/* The daily review, after the approved mockup (docs/design/site/mockups/chapter-review-v1.html): one card at a time,
+   the counts in the soft colour. */
+.review .count { margin: 0 0 1rem; }
+.review .primary {
+  font: inherit; min-height: 2.75rem; padding: 0.5rem 1.4rem; border: 1px solid var(--ink); border-radius: 10px;
+  background: var(--ink); color: var(--paper); cursor: pointer;
+}
+.review .stopped, .review .done { margin: 0 0 0.75rem; }
+.review [tabindex="-1"]:focus { outline: none; }
+
+.rbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.25rem 1rem; margin: 0 0 0.75rem; font-size: 0.9rem; }
+.rbar .quiet {
+  font: inherit; min-height: 2.75rem; padding: 0 0.25rem; border: 0; background: none; color: var(--soft); cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+
+.rcard {
+  max-width: 32.5rem; margin: 0 auto; padding: 1.25rem 1rem; text-align: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow-wrap: anywhere;
+}
+.rcard [lang="cu"] { font-family: var(--font-old); }
+.rcard .hw { margin: 0.25rem 0; font-size: clamp(1.6rem, 1.2rem + 2vw, 2.1rem); line-height: 1.3; }
+.rcard .ctx { margin: 0.25rem 0 0.5rem; font-size: clamp(1.3rem, 1rem + 1.6vw, 1.7rem); line-height: 1.6; }
+.rcard mark { background: var(--hl); color: inherit; border-radius: 4px; padding: 0 3px; }
+.rcard .ask { margin: 0 0 1rem; color: var(--soft); font-size: 0.95rem; }
+.rcard .ans { margin-top: 0.5rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.rcard .ans p { margin: 0 0 0.3rem; }
+.rcard .src { color: var(--soft); font-size: 0.85rem; }
+.rcard .report { justify-content: center; }
+
+.grade { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 1rem 0 0.9rem; }
+.grade button {
+  font: inherit; min-width: 8.5rem; min-height: 2.75rem; padding: 0.45rem 1rem; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--ink); cursor: pointer;
+}
+.grade small { display: block; color: var(--soft); font-size: 0.8rem; }
+
+/* The keys, for those with a keyboard and a mouse */
+.review .keys { display: none; margin: 1rem 0 0; text-align: center; font-size: 0.8rem; }
+@media (hover: hover) and (pointer: fine) { .review .keys { display: block; } }
