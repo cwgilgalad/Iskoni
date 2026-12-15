@@ -35,6 +35,15 @@ def test_correction_applied_and_stale_correction_raises(tmp_path):
         list(read_treebank(FIX, load_corrections(good)))
 
 
+def test_a_correction_to_an_empty_form_drops_the_word(tmp_path):
+    path = tmp_path / "c.json"
+    path.write_text('[{"token": "zogr:3523814", "field": "form", "from": "нашь", "to": "",'
+                    ' "note": "a later hand", "reported": ""}]', "utf-8")
+    corrections = load_corrections(path)
+    assert [t.id for t in read_treebank(FIX, corrections)] == ["zogr:3523813", "psal-sin:9"]
+    assert corrections.unused() == []
+
+
 def test_corrections_name_the_ones_no_word_used(tmp_path):
     path = tmp_path / "c.json"
     path.write_text('[{"token": "zogr:3523814", "field": "lemma", "from": "нашь", "to": "нашь#1",'
@@ -161,3 +170,13 @@ def test_placeholder_lemmas_left_in_place_say_why(pinned, repo_root):
     left = sorted(t.id for name in OLD_TEXTS
                   for t in read_treebank(root / name, load_corrections(path)) if t.lemma == "FIXME")
     assert left == sorted(kept) and all(kept.values())
+
+
+@pytest.mark.sources
+def test_porfirys_note_of_1850_is_not_read_as_psalm_137(pinned, repo_root):
+    root = pinned("treebank")
+    corrections = load_corrections(repo_root / "data-src/treebank/corrections.json")
+    verse = [t.form for t in read_treebank(root / "torot/psal-sin.xml", corrections)
+             if t.citation == "137.8"]
+    assert verse[-4:] == ["рѫкоу", "твоею", "не", "прѣзьри"]   # the psalm's last words
+    assert corrections.unused() == []

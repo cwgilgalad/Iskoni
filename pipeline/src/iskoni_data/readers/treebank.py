@@ -56,7 +56,8 @@ class TextInfo:
 class Corrections:
     """Fixes to treebank data, by token ID; see data-src/treebank/corrections.json. An entry
     whose "to" is its "from" changes nothing: it keeps a value on purpose, its note saying why,
-    and like any entry it stops the build if the source's value changes."""
+    and like any entry it stops the build if the source's value changes. A form corrected to ""
+    drops the word, for text that isn't the manuscript's, such as a later reader's note."""
     by_token: dict[str, list[dict[str, str]]] = field(default_factory=dict)
     used: set[str] = field(default_factory=set)      # token IDs a reader has met
 
@@ -107,7 +108,8 @@ def _clean(citation: str) -> str:
 
 
 def read_treebank(path: Path, corrections: Corrections | None = None) -> Iterator[OldToken]:
-    """Every word of every <source> in the file, in document order. Empty tokens are skipped."""
+    """Every word of every <source> in the file, in document order. Empty tokens, and words a
+    correction drops, are skipped."""
     source = prefix = None
     for event, el in ET.iterparse(path, events=("start", "end")):
         if event == "start":
@@ -123,6 +125,9 @@ def read_treebank(path: Path, corrections: Corrections | None = None) -> Iterato
                           "citation": _clean(a.get("citation-part", ""))}
                 if corrections is not None:
                     corrections.apply(token_id, values)
+                if not values["form"]:
+                    el.clear()
+                    continue
                 values["form"], values["lemma"] = cyrillic(values["form"]), cyrillic(values["lemma"])
                 ref = treebank_ref(values["citation"], source)
                 if ref is None:
