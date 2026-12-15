@@ -1,4 +1,27 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page, type Request } from "@playwright/test";
+
+/**
+ * Watches the page's requests, and gives back a wait for the page to have had none out for half a
+ * second. Leaving a page cancels the requests it still has out, and WebKit logs each fetch it
+ * cancels as a script error ("Fetch API cannot load … due to access control checks"), which
+ * Playwright reports as a page error: so a test that counts page errors lets each page finish first.
+ */
+function quietness(page: Page): () => Promise<void> {
+  const out = new Set<Request>();
+  let last = Date.now();
+  const start = (r: Request) => {
+    out.add(r);
+    last = Date.now();
+  };
+  const end = (r: Request) => {
+    out.delete(r);
+    last = Date.now();
+  };
+  page.on("request", start);
+  page.on("requestfinished", end);
+  page.on("requestfailed", end);
+  return () => expect.poll(() => out.size === 0 && Date.now() - last >= 500, { intervals: [100], timeout: 10_000 }).toBe(true);
+}
 
 /** The typeface the passage's first word is drawn in. */
 const face = (page: Page) => page.locator(".passage button.w").first().evaluate((el) => getComputedStyle(el).fontFamily);
@@ -81,17 +104,22 @@ test("where the browser refuses storage, every page still works and a choice las
   });
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
+  const quiet = quietness(page);
   await page.goto("./");
   await expect(page.getByRole("button", { name: "Matthew" })).toBeVisible();
+  await quiet();
   await page.goto("read/?c=MATT.6&v=9");
   await expect(page.getByRole("group", { name: "Matthew 6:9", exact: true }).locator("button.w").nth(5)).toHaveText("Отьче");
   const today = page.getByRole("button", { name: "Today's text" });
   await today.click();
   await expect(today).toHaveAttribute("aria-pressed", "true");
+  await quiet();
   await page.goto("word/?l=L18ab257755");
   await expect(page.locator(".freq")).toHaveText("335 times · the 41st most common word");
+  await quiet();
   await page.goto("handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes");
   await expect(page.locator(".wordlist")).toBeVisible();
+  await quiet();
   await page.goto("settings/");
   await page.getByRole("radio", { name: "Dark" }).check();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
