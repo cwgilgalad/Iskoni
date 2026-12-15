@@ -26,9 +26,10 @@ test("opens Matthew 6 at verse 9 from Zographensis", async ({ page }) => {
   // v scrolls to the verse and highlights it
   await expect(v9).toHaveClass(/\bhl\b/);
   await expect(v9).toBeInViewport();
-  // each word is a button in Slavonic that names itself in Latin letters for screen readers
+  // each word is a button in Slavonic whose name is the word as shown, then in Latin letters for
+  // screen readers: a person using speech input can say what they see (WCAG 2.5.3)
   await expect(otche).toHaveAttribute("lang", "cu");
-  await expect(otche).toHaveAttribute("aria-label", "otĭče");
+  await expect(otche).toHaveAccessibleName("Отьче (otĭče)");
   await expect(otche).toHaveAttribute("data-id", "zogr:3523813");
   // "Continue reading" remembers the chapter
   expect((await saved(page)).last).toBe("MATT.6");

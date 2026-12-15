@@ -78,3 +78,23 @@ test("a word's page fits 320 pixels without sideways scrolling", async ({ page }
   await expect(page.locator("table.forms").first()).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test("a table of forms wider than the screen can be scrolled from the keyboard", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto("word/?l=L2ce5d15f97"); // глаголати
+  const wrap = (caption: string) => page.locator(".table-wrap").filter({ has: page.locator("caption", { hasText: exactly(caption) }) });
+  // the imperfect is wider than the screen: its frame takes the focus, named by its caption
+  const imperfect = wrap("imperfect");
+  await expect(imperfect).toHaveAttribute("tabindex", "0");
+  await expect(imperfect).toHaveAttribute("role", "group");
+  await expect(imperfect).toHaveAccessibleName("imperfect");
+  await imperfect.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect.poll(() => imperfect.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+  // the imperative fits, so it is not a stop on the way
+  await expect(wrap("imperative")).not.toHaveAttribute("tabindex");
+  await expect(wrap("imperative")).not.toHaveAttribute("role");
+  // on a wide screen every table fits
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await expect(imperfect).not.toHaveAttribute("tabindex");
+});

@@ -29,11 +29,25 @@ npm ci
 npm run data      # copies build/data and content/ into public/ (ISKONI_DATA names another data folder)
 npm run dev       # serves the app at http://localhost:4321/
 npm test          # unit tests
+npm run check     # type checks
 npm run build     # writes the site to dist/ and checks that no code file carries data
-npm run e2e       # end-to-end tests against the built site
+npm run e2e       # end-to-end tests against the built site, in Chromium, at desktop and phone width
+node scripts/budget.mjs dist   # the first visit under 250 KB and everything offline under 15 MB, compressed
 ```
 
-The fonts in `app/public/fonts` are committed. `npm run fonts` rebuilds them from the files pinned in `app/fonts.json`, subset to the letters the data uses; run it after `npm run data`, and only when a pin or the data's letters change (it downloads the pinned files, so behind a proxy run it with `NODE_USE_ENV_PROXY=1`).
+The end-to-end tests include accessibility checks (axe, WCAG 2.1 AA, light and dark), marks drawn on their letters in each Slavonic typeface, no requests to anyone else, and reduced motion. `PW_ALL=1 npm run e2e` runs them in Firefox, WebKit and WebKit as an iPhone too, as CI does; install those browsers once with `npx playwright install firefox webkit`.
+
+The fonts in `app/public/fonts` are committed. `npm run fonts` rebuilds them from the files pinned in `app/fonts.json`, subset to the letters the data uses; run it after `npm run data`, and only when a pin or the data's letters change (it downloads the pinned files, so behind a proxy run it with `NODE_USE_ENV_PROXY=1`). The app icons in `app/public/icons` are committed too; `npm run icons` draws them again.
+
+### The private preview
+
+Every CI run builds the site, runs all the checks above in the three engines, and keeps the site as the `iskoni-site` artifact (Actions, the run, Artifacts). It isn't put on the web, though anyone who can see the repository's Actions runs can download it. To look at it, unzip it and serve the folder at the root of a local address, for example:
+
+```sh
+npx serve iskoni-site        # or: python3 -m http.server -d iskoni-site 8000
+```
+
+The `pages` workflow publishes the site on GitHub Pages. It runs only by hand, once the repository's Pages settings name GitHub Actions as the source.
 
 ## Licenses
 

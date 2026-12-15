@@ -29,6 +29,7 @@ import { oldShown } from "../lib/shown";
 import type { Catalog, CatalogChapter, ElisChapter, GreekLexicon, Lexicon, OldChapter, OldWord, PublicChapter } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
+import TableWrap from "./TableWrap";
 import { GAP_NOTE, trailing } from "./Row";
 import { useLazy, type Lazy } from "./useLazy";
 
@@ -337,7 +338,7 @@ function WordList({ rows, spelling, old, lex, glex, wd }: WordListProps) {
         <p class="soft">Loading the word list…</p>
       ) : (
         <>
-          <div class="table-wrap">
+          <TableWrap labelledBy="wordlist-title">
             <table>
               <thead>
                 <tr>
@@ -373,7 +374,7 @@ function WordList({ rows, spelling, old, lex, glex, wd }: WordListProps) {
                 })}
               </tbody>
             </table>
-          </div>
+          </TableWrap>
           <p class="soft">
             Meanings: Dodson's Greek–English lexicon, not yet checked. ≈ marks the Greek the dictionary word usually translates, where the word
             isn't linked to the Greek text.

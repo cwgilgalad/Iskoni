@@ -152,3 +152,20 @@ test.describe("at 320 pixels wide", () => {
     expect(overflow).toBe(0);
   });
 });
+
+test("a word list wider than the screen can be scrolled from the keyboard", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto(LORDS_PRAYER);
+  await expect(page.locator(".wordlist tbody tr").first()).toBeVisible();
+  const wrap = page.locator(".wordlist .table-wrap");
+  await expect(wrap).toHaveAttribute("tabindex", "0");
+  await expect(wrap).toHaveAttribute("role", "group");
+  await expect(wrap).toHaveAccessibleName("Words");
+  await wrap.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect.poll(() => wrap.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+  // on a wide screen it fits, and is not a stop on the way
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await expect(wrap).not.toHaveAttribute("tabindex");
+  await expect(wrap).not.toHaveAttribute("role");
+});

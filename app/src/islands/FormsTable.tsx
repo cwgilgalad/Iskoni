@@ -1,14 +1,17 @@
 // One table of a dictionary word's forms: each cell lists the spellings found, the commonest first,
 // each with how often it occurs. A table wider than the screen scrolls on its own.
+import { useId } from "preact/hooks";
 import type { FormTable } from "../lib/forms";
 import Cu from "./Cu";
+import TableWrap from "./TableWrap";
 
 export default function FormsTable({ table }: { table: FormTable }) {
   const headed = table.cols.some(Boolean);
+  const caption = useId();
   return (
-    <div class="table-wrap">
+    <TableWrap labelledBy={caption}>
       <table class="forms">
-        <caption>{table.title}</caption>
+        <caption id={caption}>{table.title}</caption>
         {headed && (
           <thead>
             <tr>
@@ -36,6 +39,6 @@ export default function FormsTable({ table }: { table: FormTable }) {
           ))}
         </tbody>
       </table>
-    </div>
+    </TableWrap>
   );
 }
