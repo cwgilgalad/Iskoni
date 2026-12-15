@@ -64,6 +64,21 @@ def test_latin_look_alikes_in_cyrillic_words_are_read_as_cyrillic(tmp_path):
     assert [(form, lemma) for form, lemma, _ in read_spellings(path)] == READ
 
 
+# Zographensis marks where a reading starts with з҃ач, five times with a Latin a (\x61 here); the
+# text around a word is cleaned word by word, so a Latin word beside it (Mt, made up) is kept.
+def test_latin_look_alikes_in_the_text_around_words_are_read_as_cyrillic(tmp_path):
+    path = tmp_path / "t.xml"
+    path.write_text('<proiel><source id="zogr"><div id="1"><sentence id="1">'
+                    '<token id="1" form="зълоба" lemma="злоба" citation-part="MATT 6.34" '
+                    'part-of-speech="Nb" morphology="-s---fn--i" presentation-before="Mt "'
+                    ' presentation-after=". к҃он. з҃\x61ч. "/>'
+                    '<token id="2" form="ѥго" lemma="и" citation-part="MATT 6.34" '
+                    'part-of-speech="Pp" morphology="3s---mg--i" presentation-after=" ⁘ з҃\x61ч Mt ⁘"/>'
+                    '</sentence></div></source></proiel>', "utf-8")
+    assert [(t.before, t.after) for t in read_treebank(path)] == [
+        ("Mt ", ". к҃он. з҃ач. "), ("", " ⁘ з҃ач Mt ⁘")]
+
+
 LATIN, CYRILLIC = re.compile("[A-Za-z]"), re.compile("[Ѐ-ԯⷠ-ⷿꙀ-ꚟ]")
 
 
@@ -75,6 +90,10 @@ def test_no_word_of_the_old_texts_mixes_latin_and_cyrillic_letters(pinned):
              for t in read_treebank(root / name)]
     words += [("supr", form, lemma) for form, lemma, _ in read_spellings(root / "torot/supr.xml")]
     assert [w for w in words if any(LATIN.search(s) and CYRILLIC.search(s) for s in w[1:])] == []
+    # nor any word in the text around them
+    around = [(t.id, word) for name in ("proiel/marianus.xml", "torot/zogr.xml", "torot/psal-sin.xml")
+              for t in read_treebank(root / name) for word in f"{t.before} {t.after}".split()]
+    assert [w for w in around if LATIN.search(w[1]) and CYRILLIC.search(w[1])] == []
 
 
 @pytest.mark.sources

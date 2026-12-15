@@ -95,6 +95,13 @@ def cyrillic(text: str) -> str:
     return text.translate(LOOKALIKES) if CYRILLIC.search(text) else text
 
 
+def cyrillic_words(text: str) -> str:
+    """`text` with each of its words read as `cyrillic` reads one, for the text around a word:
+    Zographensis's mark "з҃ач" is sometimes written with a Latin a, and a Latin word beside it
+    keeps its letters."""
+    return re.sub(r"\S+", lambda m: cyrillic(m.group()), text)
+
+
 def _clean(citation: str) -> str:
     return citation.replace("﻿", "").strip()
 
@@ -124,7 +131,8 @@ def read_treebank(path: Path, corrections: Corrections | None = None) -> Iterato
                 link = a.get("alignment-id")
                 yield OldToken(token_id, source, values["form"], values["lemma"], values["pos"],
                                values["morph"], ref, values["citation"],
-                               a.get("presentation-before", ""), a.get("presentation-after", ""),
+                               cyrillic_words(a.get("presentation-before", "")),
+                               cyrillic_words(a.get("presentation-after", "")),
                                f"{prefix}:{link}" if prefix and link else None)
             el.clear()
         elif el.tag == "sentence":
