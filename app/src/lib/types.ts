@@ -2,6 +2,8 @@
 // (types.gen.ts, by scripts/types.mjs); the shapes inside them are named here.
 import type {
   Catalog,
+  CourseChapter,
+  CourseOutline,
   ElisChapter,
   FormsShard,
   GreekLexicon,
@@ -16,6 +18,8 @@ import type {
 
 export type {
   Catalog,
+  CourseChapter,
+  CourseOutline,
   ElisChapter,
   FormsShard,
   GreekLexicon,
@@ -43,3 +47,17 @@ export type PublicVerse = PublicChapter["texts"][string][number];
 
 export type LexiconEntry = Lexicon["entries"][string];
 export type GreekMeaning = GreekLexicon["entries"][string];
+
+export type OutlineChapter = CourseOutline["chapters"][number];
+export type Reading = OutlineChapter["readings"][number];
+export type Status = CourseChapter["lesson"]["status"];
+export type Checked = NonNullable<CourseChapter["lesson"]["checked"]>;
+export type LessonBlock = CourseChapter["lesson"]["blocks"][number];
+export type Exercise = CourseChapter["exercises"][number];
+export type ExerciseKind = Exercise["kind"];
+export type Passage = NonNullable<Exercise["show"]>;
+export type ReviewRef = NonNullable<Exercise["review"]>;
+/** A check item: an exercise that says what joins review when it is missed. */
+export type CheckItem = Exercise & { review: ReviewRef };
+/** Grammar in our words, by the names of the morphology's positions: {"case": "vocative"}. */
+export type Grammar = NonNullable<Extract<Exercise, { kind: "find" }>["grammar"]>;

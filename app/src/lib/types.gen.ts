@@ -50,6 +50,932 @@ export interface Catalog {
 }
 
 /**
+ * One chapter of the course: content/course/NN.json. CC BY-SA 4.0, ours. A chapter's lesson, the forms its reading adds to review, its exercises and its check. Each lesson, exercise and check item carries its status: drafts show only in the review build. Data is named by id only: lemma ids, token ids and chapter keys.
+ */
+export interface CourseChapter {
+  schema: 1;
+  n: number;
+  lesson: {
+    status: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+    };
+    /**
+     * @minItems 1
+     */
+    blocks: (
+      | {
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          h: string;
+        }
+      | {
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          p: string;
+        }
+      | {
+          /**
+           * @minItems 1
+           *
+           * Items: text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          ul: string[];
+        }
+      | {
+          table: {
+            /**
+             * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+             */
+            caption?: string;
+            /**
+             * @minItems 1
+             */
+            head: string[];
+            /**
+             * @minItems 1
+             */
+            rows: string[][];
+          };
+        }
+      | {
+          /**
+           * verses of a manuscript, some words marked
+           */
+          example: {
+            c: string;
+            from: number;
+            to?: number;
+            ms: "marianus" | "zogr" | "psal-sin";
+            /**
+             * @minItems 1
+             */
+            mark?: string[];
+          };
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          note?: string;
+        }
+    )[];
+  };
+  /**
+   * words of the reading that join review as form cards when the reading is marked read
+   */
+  forms?: {
+    c: string;
+    t: string;
+  }[];
+  exercises: (
+    | {
+        id: string;
+        kind: "choose";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show?: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * the dictionary word an exercise asks about, and the form it asks for
+         */
+        about?: {
+          l: string;
+          /**
+           * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+           */
+          grammar?: {
+            [k: string]: string;
+          };
+        };
+        /**
+         * @minItems 2
+         */
+        options: {
+          text: string;
+          right?: true;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+      }
+    | {
+        id: string;
+        kind: "type";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show?: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * the dictionary word an exercise asks about, and the form it asks for
+         */
+        about?: {
+          l: string;
+          /**
+           * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+           */
+          grammar?: {
+            [k: string]: string;
+          };
+        };
+        /**
+         * the first is the form checked against the data; the rest are other spellings of it
+         *
+         * @minItems 1
+         */
+        answers: string[];
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        why: string;
+        wrong?: {
+          text: string;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        other: string;
+      }
+    | {
+        id: string;
+        kind: "grammar";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * @minItems 2
+         */
+        options: {
+          text: string;
+          /**
+           * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+           */
+          grammar: {
+            [k: string]: string;
+          };
+          right?: true;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+      }
+    | {
+        id: string;
+        kind: "find";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * @minItems 1
+         */
+        answers: string[];
+        /**
+         * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+         */
+        grammar?: {
+          [k: string]: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        why: string;
+        wrong?: {
+          t: string;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        other: string;
+      }
+    | {
+        id: string;
+        kind: "greek";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * @minItems 2
+         */
+        options: {
+          text: string;
+          right?: true;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+      }
+    | {
+        id: string;
+        kind: "translate";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * the model translation to compare with
+         */
+        model: string;
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        why: string;
+      }
+  )[];
+  check: ((
+    | {
+        id: string;
+        kind: "choose";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show?: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * the dictionary word an exercise asks about, and the form it asks for
+         */
+        about?: {
+          l: string;
+          /**
+           * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+           */
+          grammar?: {
+            [k: string]: string;
+          };
+        };
+        /**
+         * @minItems 2
+         */
+        options: {
+          text: string;
+          right?: true;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+      }
+    | {
+        id: string;
+        kind: "type";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show?: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * the dictionary word an exercise asks about, and the form it asks for
+         */
+        about?: {
+          l: string;
+          /**
+           * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+           */
+          grammar?: {
+            [k: string]: string;
+          };
+        };
+        /**
+         * the first is the form checked against the data; the rest are other spellings of it
+         *
+         * @minItems 1
+         */
+        answers: string[];
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        why: string;
+        wrong?: {
+          text: string;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        other: string;
+      }
+    | {
+        id: string;
+        kind: "grammar";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * @minItems 2
+         */
+        options: {
+          text: string;
+          /**
+           * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+           */
+          grammar: {
+            [k: string]: string;
+          };
+          right?: true;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+      }
+    | {
+        id: string;
+        kind: "find";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * @minItems 1
+         */
+        answers: string[];
+        /**
+         * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+         */
+        grammar?: {
+          [k: string]: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        why: string;
+        wrong?: {
+          t: string;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        other: string;
+      }
+    | {
+        id: string;
+        kind: "greek";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * @minItems 2
+         */
+        options: {
+          text: string;
+          right?: true;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          why: string;
+        }[];
+      }
+    | {
+        id: string;
+        kind: "translate";
+        status: "draft" | "ai-checked" | "checked";
+        /**
+         * who checked the item, when, and against what
+         */
+        checked?: {
+          by: "ai" | "specialist";
+          name?: string;
+          /**
+           * @minItems 1
+           */
+          refs: string[];
+          date: string;
+        };
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        prompt: string;
+        /**
+         * verses of a manuscript, some words marked
+         */
+        show: {
+          c: string;
+          from: number;
+          to?: number;
+          ms: "marianus" | "zogr" | "psal-sin";
+          /**
+           * @minItems 1
+           */
+          mark?: string[];
+        };
+        /**
+         * what joins review when a check item is missed: a dictionary word, or a word of a reading
+         */
+        review?:
+          | {
+              l: string;
+            }
+          | {
+              c: string;
+              t: string;
+            };
+        /**
+         * the model translation to compare with
+         */
+        model: string;
+        /**
+         * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+         */
+        why: string;
+      }
+  ) & {
+    [k: string]: unknown;
+  })[];
+}
+
+/**
+ * The course's chapters: content/course/outline.json. CC BY-SA 4.0, ours. The 30 chapters in order, from the approved design's course table: each chapter's part, stage, title, readings and where it is heard in church.
+ */
+export interface CourseOutline {
+  schema: 1;
+  /**
+   * @minItems 1
+   */
+  parts: {
+    n: number;
+    title: string;
+  }[];
+  /**
+   * @minItems 1
+   */
+  chapters: {
+    n: number;
+    part: number;
+    /**
+     * 1: the first release; 2: the whole course
+     */
+    stage: 1 | 2;
+    /**
+     * the grammar the chapter teaches
+     */
+    title: string;
+    /**
+     * @minItems 1
+     */
+    readings: {
+      chapter: string;
+      /**
+       * the first verse, in the reader's numbering; with to, or neither for the whole chapter
+       */
+      from?: number;
+      /**
+       * the last verse
+       */
+      to?: number;
+      ms: "marianus" | "zogr" | "psal-sin";
+      /**
+       * what the passage is: "the Beatitudes"
+       */
+      name?: string;
+    }[];
+    /**
+     * where the reading is heard in church
+     */
+    church?: string;
+    /**
+     * said of the readings together: "side by side"
+     */
+    note?: string;
+  }[];
+}
+
+/**
  * Today's words of one chapter: data/ponomar/elis/<BOOK>/<n>.json. GPL-3.0. The Elizabeth Bible, one unit per group of its verse map, in order. Optional fields are left out when empty.
  */
 export interface ElisChapter {

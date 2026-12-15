@@ -102,7 +102,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-si
 <li><strong>Who it’s for.</strong> It’s for priests, laypeople and scholars, and for anyone interested in Orthodox theology, history and liturgy. They’ll use it for prayer, for understanding the tradition, for preparing for catechesis, and for scholarship.</li>
 <li><strong>How it’s built.</strong> It’s a website that runs entirely in your browser, with no accounts, no server, and no ads or tracking. It works offline and installs on a phone like an app. It’s built from free scholarly data, and hosting it costs nothing.</li>
 <li><strong>What comes first.</strong> Stage 1 covers the first 12 chapters (the alphabet, then nouns and prayer, with the Lord’s Prayer and the Beatitudes) and a reader for all four Gospels and the Psalter.</li>
-<li><strong>One rule above the rest.</strong> Every note in the app either comes from the published scholarly data, with its source named, or has been checked by a qualified person. I’ll write first drafts of the lessons and notes. Reviewers check them before anyone else sees them.</li>
+<li><strong>One rule above the rest.</strong> Every note in the app either comes from the published scholarly data, with its source named, or has passed two checks: the build checks every Slavonic form and grammar label in it against that data, and a second AI checks it against published grammars and dictionaries. I write the first drafts of the lessons and notes. Until a specialist checks them, they say “Not yet checked by a specialist”, and every note has “Report a mistake”.</li>
 </ul>
 <h2 id="decisions-so-far-yours-then-mine">Decisions so far: yours, then mine</h2>
 <h3 id="what-you-decided">What you decided</h3>
@@ -145,6 +145,10 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-si
 <tr class="even">
 <td data-l="Topic">Everything proposed so far</td>
 <td data-l="Your words">“yes, I like everything so far” after the reading mockup, and “I like everything you recommend so far. Keep going.” after the course plan. That covers the reading screen, the course, the study tools and the list of things left out, all described below.</td>
+</tr>
+<tr class="odd">
+<td data-l="Topic">Checking</td>
+<td data-l="Your words">“I have no one to check the content, as I don’t know Church Slavonic. I’m making this app so that I can learn it.” You chose sources plus a second AI check (15 December 2026): the lessons and notes are drafted from the scholarly data, the build checks every form and grammar label in them against it, a second AI checks each chapter against published sources, and the app says “Not yet checked by a specialist” on them until a specialist checks them.</td>
 </tr>
 </tbody>
 </table></div>
@@ -192,7 +196,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-si
 <ul>
 <li>Ads, tracking, paywalls or sign-ups.</li>
 <li>Points, streaks or anything else that rewards showing up rather than learning.</li>
-<li>Notes nobody qualified has checked.</li>
+<li>Notes that haven’t passed the checks, or that hide how they were checked.</li>
 <li>Taking sides between jurisdictions, calendars or traditions. The app describes usage and cites its sources.</li>
 <li>Burying people in detail. The short answer always comes first.</li>
 <li>A polished app that teaches errors. Accuracy outranks features.</li>
@@ -760,7 +764,7 @@ footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--line);font-si
 </tr>
 <tr class="odd">
 <td data-l="Item">Note</td>
-<td data-l="Holds">Short text, More text, sources, status (draft or checked), reviewer, reference consulted, date</td>
+<td data-l="Holds">Short text, More text, sources, status (draft, AI-checked or checked), reviewer, reference consulted, date</td>
 </tr>
 <tr class="even">
 <td data-l="Item">Chapter</td>
@@ -786,10 +790,10 @@ app/             GPL-3.0          the code</code></pre>
 <h3 id="quality-checked-before-shown">Quality: checked before shown</h3>
 <ul>
 <li><strong>Every note shows its source and its status.</strong></li>
-<li><strong>Three statuses.</strong> Grammar, dictionary forms and Greek links come from the published scholarly data and are shown with their source. Our own notes are shown once a reviewer has checked them. Drafts never appear in the public app.</li>
-<li><strong>A review build</strong> of the same app shows drafts, clearly marked, each with a link to the file to correct. This is for reviewers only.</li>
-<li><strong>Statuses live in the content files.</strong> A reviewer marks an item checked by editing its file on GitHub, or by sending a list to the maintainer, who records it.</li>
-<li><strong>The release gate:</strong> a chapter ships only when everything in it is checked. The reader shows whatever is checked so far, plus the Greek-based meanings.</li>
+<li><strong>Three statuses.</strong> Grammar, dictionary forms and Greek links come from the published scholarly data and are shown with their source. Our own lessons, exercises and notes have one of three statuses: draft, AI-checked or checked. A draft becomes AI-checked once the build has checked every Slavonic form and grammar label in it against the data, and a second AI has checked it against published grammars and dictionaries. AI-checked items are shown, saying “Not yet checked by a specialist”. A specialist can then mark an item checked. Drafts never appear in the public app. (You chose this on 15 December 2026, since no specialist is available to check the content.)</li>
+<li><strong>A review build</strong> of the same app shows drafts, clearly marked, each with a link to the file to correct. This is for checking only.</li>
+<li><strong>Statuses live in the content files.</strong> A reviewer (the second AI, or later a specialist) marks an item by editing its file on GitHub, or a specialist sends a list to the maintainer, who records it.</li>
+<li><strong>The release gate:</strong> a chapter ships only when everything in it has passed the checks. The reader shows whatever has passed so far, plus the Greek-based meanings.</li>
 <li><strong>Reviewers record the reference</strong> they checked against, and never copy from copyrighted dictionaries.</li>
 <li><strong>“Report a mistake”</strong> is on every note.</li>
 <li><strong>Errors in the source data</strong> are corrected in a local corrections file, with a note, and reported to the treebank’s editors.</li>
@@ -815,17 +819,17 @@ app/             GPL-3.0          the code</code></pre>
 <tr class="odd">
 <td data-l="Stage"><strong>1. First release</strong></td>
 <td data-l="What you get">Chapters 1–12. The reader for the four Gospels and the Psalter, with grammar and Greek on every word and checked meanings for the course words. Today’s text under every verse, with word notes and difference notes for the Stage 1 readings. Daily review, dictionary, search by word, handouts, offline use, export and import, the story-of-the-language chapter, and “Report a mistake”.</td>
-<td data-l="Done when">Every item in chapters 1–12 is checked, and the tests pass on a phone and a laptop.</td>
+<td data-l="Done when">Every item in chapters 1–12 has passed the checks, and the tests pass on a phone and a laptop.</td>
 </tr>
 <tr class="even">
 <td data-l="Stage"><strong>2. The whole course</strong></td>
 <td data-l="What you get">Chapters 13–30. Word notes on today’s text for all the Gospels and the Psalter. Search by grammar and by Greek. The church year. Checked meanings for the 1,500 most common words.</td>
-<td data-l="Done when">Every chapter is checked, and at least 95% of today’s Gospel and Psalter words are matched or tagged.</td>
+<td data-l="Done when">Every chapter has passed the checks, and at least 95% of today’s Gospel and Psalter words are matched or tagged.</td>
 </tr>
 <tr class="odd">
 <td data-l="Stage"><strong>3. Advanced track</strong></td>
 <td data-l="What you get">Sermons, saints’ Lives, the Lives of Cyril and Methodius, Chrabr, and the oldest prayers. Glagolitic view and manuscript comparison. Meanings for the remaining words.</td>
-<td data-l="Done when">Each text is released once its notes are checked.</td>
+<td data-l="Done when">Each text is released once its notes have passed the checks.</td>
 </tr>
 <tr class="even">
 <td data-l="Stage"><strong>4. Prayer book (option 3)</strong></td>
@@ -845,9 +849,9 @@ app/             GPL-3.0          the code</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td data-l="Risk">Too few reviewers</td>
-<td data-l="Why it matters">The rule against unchecked notes means unchecked content can’t ship</td>
-<td data-l="What we do">Recruit reviewers early; release chapter by chapter; Greek-based meanings fill the gap in the reader</td>
+<td data-l="Risk">No specialist to check the content</td>
+<td data-l="Why it matters">Content that nobody checks could teach errors</td>
+<td data-l="What we do">The build checks every form and grammar label against the data; a second AI checks each chapter against published sources; items say “Not yet checked by a specialist” until one checks them; “Report a mistake” on every note; Greek-based meanings fill the gap in the reader</td>
 </tr>
 <tr class="even">
 <td data-l="Risk">Today’s text lines up poorly</td>
@@ -877,7 +881,7 @@ app/             GPL-3.0          the code</code></pre>
 <tr class="odd">
 <td data-l="Risk">The theology or history notes take sides</td>
 <td data-l="Why it matters">The audience spans jurisdictions and calendars</td>
-<td data-l="What we do">Describe and cite; a priest reviews these notes</td>
+<td data-l="What we do">Describe and cite; the second AI checks these notes for taking sides, and a priest can review them later</td>
 </tr>
 <tr class="even">
 <td data-l="Risk">The scope keeps growing</td>
@@ -888,7 +892,7 @@ app/             GPL-3.0          the code</code></pre>
 </table></div>
 <h2 id="your-answers-to-the-open-questions">Your answers to the open questions</h2>
 <ol type="1">
-<li><strong>Who will check the content?</strong> Your answer: “I have no idea.” So I’ll draft everything for Stage 1, and the app stays a private preview while reviewers are found. They could be a priest who reads Slavonic, a Slavist, or a seminary that teaches Church Slavonic. It goes public only after their check.</li>
+<li><strong>Who will check the content?</strong> Your answer: “I have no idea.” So I’ll draft everything for Stage 1, and the app stays a private preview while reviewers are found. They could be a priest who reads Slavonic, a Slavist, or a seminary that teaches Church Slavonic. It goes public only after their check. Your later answer (15 December 2026): “I have no one to check the content, as I don’t know Church Slavonic. I’m making this app so that I can learn it.” You chose sources plus a second AI check. So the app can go public with content that has passed the build’s checks and the second AI’s, saying “Not yet checked by a specialist”. A specialist can still check it later.</li>
 <li><strong>Where should it live?</strong> Your answer: “Public code repository and all else per your recommendations.” So it gets a new public code repository under your GitHub account, with the site at a free github.io address until you choose a domain name. Mistake reports go to that repository’s issues.</li>
 </ol>
 <h2 id="left-to-the-builder">Left to the builder</h2>

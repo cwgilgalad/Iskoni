@@ -22,7 +22,7 @@ status: Approved 2026-12-11
 - **Who it's for.** It's for priests, laypeople and scholars, and for anyone interested in Orthodox theology, history and liturgy. They'll use it for prayer, for understanding the tradition, for preparing for catechesis, and for scholarship.
 - **How it's built.** It's a website that runs entirely in your browser, with no accounts, no server, and no ads or tracking. It works offline and installs on a phone like an app. It's built from free scholarly data, and hosting it costs nothing.
 - **What comes first.** Stage 1 covers the first 12 chapters (the alphabet, then nouns and prayer, with the Lord's Prayer and the Beatitudes) and a reader for all four Gospels and the Psalter.
-- **One rule above the rest.** Every note in the app either comes from the published scholarly data, with its source named, or has been checked by a qualified person. I'll write first drafts of the lessons and notes. Reviewers check them before anyone else sees them.
+- **One rule above the rest.** Every note in the app either comes from the published scholarly data, with its source named, or has passed two checks: the build checks every Slavonic form and grammar label in it against that data, and a second AI checks it against published grammars and dictionaries. I write the first drafts of the lessons and notes. Until a specialist checks them, they say "Not yet checked by a specialist", and every note has "Report a mistake".
 
 ## Decisions so far: yours, then mine
 
@@ -38,6 +38,7 @@ status: Approved 2026-12-11
 | Word help | "go with A and offer C per your suggestion": a pop-up note by the word, with a gloss under every word available as a switch. |
 | Approval | "I approve of this design. Continue." (11 December 2026), with "Public code repository and all else per your recommendations." |
 | Everything proposed so far | "yes, I like everything so far" after the reading mockup, and "I like everything you recommend so far. Keep going." after the course plan. That covers the reading screen, the course, the study tools and the list of things left out, all described below. |
+| Checking | "I have no one to check the content, as I don't know Church Slavonic. I'm making this app so that I can learn it." You chose sources plus a second AI check (15 December 2026): the lessons and notes are drafted from the scholarly data, the build checks every form and grammar label in them against it, a second AI checks each chapter against published sources, and the app says "Not yet checked by a specialist" on them until a specialist checks them. |
 
 ### What I decided (please check these)
 
@@ -88,7 +89,7 @@ Nothing like this exists for free. The closest are the University of Texas's fre
 
 - Ads, tracking, paywalls or sign-ups.
 - Points, streaks or anything else that rewards showing up rather than learning.
-- Notes nobody qualified has checked.
+- Notes that haven't passed the checks, or that hide how they were checked.
 - Taking sides between jurisdictions, calendars or traditions. The app describes usage and cites its sources.
 - Burying people in detail. The short answer always comes first.
 - A polished app that teaches errors. Accuracy outranks features.
@@ -321,7 +322,7 @@ You left the how to me. I chose A because it alone keeps the app free for good w
 | Today's word | ID (book.chapter.verse:position), printed form, search key, dictionary-word ID, grammar code, linked old words, status |
 | Dictionary word | Old headword, today's headword, English meaning and its status, Greek equivalents, frequency rank, chapter where taught |
 | Difference | Verse, old words, today's words, type, note ID |
-| Note | Short text, More text, sources, status (draft or checked), reviewer, reference consulted, date |
+| Note | Short text, More text, sources, status (draft, AI-checked or checked), reviewer, reference consulted, date |
 | Chapter | Lesson, new words, reading references, guide task, exercises, check items |
 | Exercise | Kind, prompt, answers, explanation for every answer |
 | Progress (on the device) | Words seen, review cards and their FSRS state, chapter progress, settings |
@@ -341,10 +342,10 @@ The treebank's license forbids commercial use and requires derived work to be sh
 ### Quality: checked before shown
 
 - **Every note shows its source and its status.**
-- **Three statuses.** Grammar, dictionary forms and Greek links come from the published scholarly data and are shown with their source. Our own notes are shown once a reviewer has checked them. Drafts never appear in the public app.
-- **A review build** of the same app shows drafts, clearly marked, each with a link to the file to correct. This is for reviewers only.
-- **Statuses live in the content files.** A reviewer marks an item checked by editing its file on GitHub, or by sending a list to the maintainer, who records it.
-- **The release gate:** a chapter ships only when everything in it is checked. The reader shows whatever is checked so far, plus the Greek-based meanings.
+- **Three statuses.** Grammar, dictionary forms and Greek links come from the published scholarly data and are shown with their source. Our own lessons, exercises and notes have one of three statuses: draft, AI-checked or checked. A draft becomes AI-checked once the build has checked every Slavonic form and grammar label in it against the data, and a second AI has checked it against published grammars and dictionaries. AI-checked items are shown, saying "Not yet checked by a specialist". A specialist can then mark an item checked. Drafts never appear in the public app. (You chose this on 15 December 2026, since no specialist is available to check the content.)
+- **A review build** of the same app shows drafts, clearly marked, each with a link to the file to correct. This is for checking only.
+- **Statuses live in the content files.** A reviewer (the second AI, or later a specialist) marks an item by editing its file on GitHub, or a specialist sends a list to the maintainer, who records it.
+- **The release gate:** a chapter ships only when everything in it has passed the checks. The reader shows whatever has passed so far, plus the Greek-based meanings.
 - **Reviewers record the reference** they checked against, and never copy from copyrighted dictionaries.
 - **"Report a mistake"** is on every note.
 - **Errors in the source data** are corrected in a local corrections file, with a note, and reported to the treebank's editors.
@@ -361,27 +362,27 @@ The treebank's license forbids commercial use and requires derived work to be sh
 
 | Stage | What you get | Done when |
 |---|---|---|
-| **1. First release** | Chapters 1–12. The reader for the four Gospels and the Psalter, with grammar and Greek on every word and checked meanings for the course words. Today's text under every verse, with word notes and difference notes for the Stage 1 readings. Daily review, dictionary, search by word, handouts, offline use, export and import, the story-of-the-language chapter, and "Report a mistake". | Every item in chapters 1–12 is checked, and the tests pass on a phone and a laptop. |
-| **2. The whole course** | Chapters 13–30. Word notes on today's text for all the Gospels and the Psalter. Search by grammar and by Greek. The church year. Checked meanings for the 1,500 most common words. | Every chapter is checked, and at least 95% of today's Gospel and Psalter words are matched or tagged. |
-| **3. Advanced track** | Sermons, saints' Lives, the Lives of Cyril and Methodius, Chrabr, and the oldest prayers. Glagolitic view and manuscript comparison. Meanings for the remaining words. | Each text is released once its notes are checked. |
+| **1. First release** | Chapters 1–12. The reader for the four Gospels and the Psalter, with grammar and Greek on every word and checked meanings for the course words. Today's text under every verse, with word notes and difference notes for the Stage 1 readings. Daily review, dictionary, search by word, handouts, offline use, export and import, the story-of-the-language chapter, and "Report a mistake". | Every item in chapters 1–12 has passed the checks, and the tests pass on a phone and a laptop. |
+| **2. The whole course** | Chapters 13–30. Word notes on today's text for all the Gospels and the Psalter. Search by grammar and by Greek. The church year. Checked meanings for the 1,500 most common words. | Every chapter has passed the checks, and at least 95% of today's Gospel and Psalter words are matched or tagged. |
+| **3. Advanced track** | Sermons, saints' Lives, the Lives of Cyril and Methodius, Chrabr, and the oldest prayers. Glagolitic view and manuscript comparison. Meanings for the remaining words. | Each text is released once its notes have passed the checks. |
 | **4. Prayer book (option 3)** | The Creed, morning and evening prayers, and the Divine Liturgy as served today, tagged. Recordings of church reading. Optional sync between devices, and more interface languages. | To be planned when Stage 3 is done. |
 
 ## Risks and what we do about them
 
 | Risk | Why it matters | What we do |
 |---|---|---|
-| Too few reviewers | The rule against unchecked notes means unchecked content can't ship | Recruit reviewers early; release chapter by chapter; Greek-based meanings fill the gap in the reader |
+| No specialist to check the content | Content that nobody checks could teach errors | The build checks every form and grammar label against the data; a second AI checks each chapter against published sources; items say "Not yet checked by a specialist" until one checks them; "Report a mistake" on every note; Greek-based meanings fill the gap in the reader |
 | Today's text lines up poorly | Option 2 depends on carrying grammar across | Measure the match rate per book; check Stage 1 readings by hand; tag the rest by hand |
 | License mistakes | The data can't be used commercially or relicensed | Keep each license in its own files; credit everything; keep the app free |
 | Progress lost on iPhones | Safari can clear a website's saved data after about a week without a visit | Ask the browser for persistent storage; suggest adding the app to the home screen, which keeps the data; remind people to export |
 | Marks drawn badly on some devices | Titlos and accents can land in the wrong place | Self-host the church typeface; screenshot tests; a plain-typeface setting |
 | Errors in the source data | Scholars' data has occasional errors | A local corrections file; report upstream |
-| The theology or history notes take sides | The audience spans jurisdictions and calendars | Describe and cite; a priest reviews these notes |
+| The theology or history notes take sides | The audience spans jurisdictions and calendars | Describe and cite; the second AI checks these notes for taking sides, and a priest can review them later |
 | The scope keeps growing | It can delay everything | Ship by stages; each stage complete in itself |
 
 ## Your answers to the open questions
 
-1. **Who will check the content?** Your answer: "I have no idea." So I'll draft everything for Stage 1, and the app stays a private preview while reviewers are found. They could be a priest who reads Slavonic, a Slavist, or a seminary that teaches Church Slavonic. It goes public only after their check.
+1. **Who will check the content?** Your answer: "I have no idea." So I'll draft everything for Stage 1, and the app stays a private preview while reviewers are found. They could be a priest who reads Slavonic, a Slavist, or a seminary that teaches Church Slavonic. It goes public only after their check. Your later answer (15 December 2026): "I have no one to check the content, as I don't know Church Slavonic. I'm making this app so that I can learn it." You chose sources plus a second AI check. So the app can go public with content that has passed the build's checks and the second AI's, saying "Not yet checked by a specialist". A specialist can still check it later.
 2. **Where should it live?** Your answer: "Public code repository and all else per your recommendations." So it gets a new public code repository under your GitHub account, with the site at a free github.io address until you choose a domain name. Mistake reports go to that repository's issues.
 
 ## Left to the builder
