@@ -1,0 +1,64 @@
+import { expect, test, type Page } from "@playwright/test";
+
+/** The typeface the passage's first word is drawn in. */
+const face = (page: Page) => page.locator(".passage button.w").first().evaluate((el) => getComputedStyle(el).fontFamily);
+
+test("settings change the page at once and persist", async ({ page }) => {
+  await page.goto("read/?c=LUKE.2"); // the last chapter, which changing the settings must keep
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Luke 2");
+  expect(await face(page)).toMatch(/^"?Iskoni Old/);
+  await page.goto("settings/");
+  await expect(page).toHaveTitle("Settings · Iskoni");
+  const html = page.locator("html");
+  await expect(page.getByRole("radio", { name: "Same as this device" })).toBeChecked();
+  await page.getByRole("radio", { name: "Dark" }).check();
+  await expect(html).toHaveAttribute("data-theme", "dark");
+  await page.getByRole("radio", { name: "Plain" }).check();
+  await expect(html).toHaveAttribute("data-face", "plain");
+  await page.getByRole("radio", { name: "Extra large" }).check();
+  await expect(html).toHaveAttribute("data-size", "xl");
+  await page.reload();
+  for (const name of ["Dark", "Plain", "Extra large"]) await expect(page.getByRole("radio", { name })).toBeChecked();
+  await page.goto("./");
+  await expect(html).toHaveAttribute("data-theme", "dark");
+  await expect(html).toHaveAttribute("data-face", "plain");
+  await expect(html).toHaveAttribute("data-size", "xl");
+  await expect(page.getByRole("link", { name: "Continue reading: Luke 2" })).toBeVisible();
+  // the passage takes the plain typeface
+  await page.goto("read/?c=MATT.6");
+  await expect(page.locator(".passage button.w").first()).toBeVisible();
+  expect(await face(page)).toMatch(/^"?Iskoni Plain/);
+});
+
+test("the switches start as the settings say, and the reading screen changes them", async ({ page }) => {
+  await page.goto("settings/");
+  await page.getByRole("radio", { name: "Manuscript" }).check();
+  await page.getByRole("checkbox", { name: "Today's text" }).check();
+  await page.goto("read/?c=MATT.6");
+  await expect(page.getByRole("button", { name: "Manuscript" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("button", { name: "Today's text" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("button", { name: "Interlinear" })).toHaveAttribute("aria-pressed", "false");
+  await page.getByRole("button", { name: "Interlinear" }).click();
+  await page.goto("settings/");
+  await expect(page.getByRole("checkbox", { name: "Interlinear" })).toBeChecked();
+  await expect(page.getByRole("radio", { name: "Manuscript" })).toBeChecked();
+});
+
+test("English chooses the translation", async ({ page }) => {
+  await page.goto("settings/");
+  await expect(page.getByRole("radio", { name: "Traditional" })).toBeChecked();
+  await page.getByRole("radio", { name: "Modern" }).check();
+  await page.goto("read/?c=MATT.6&v=9");
+  const verse = page.getByRole("group", { name: "Matthew 6:9", exact: true });
+  await verse.getByRole("button", { name: "Show translation" }).click();
+  await expect(verse).toContainText("Our Father in heaven, may your name be kept holy.");
+});
+
+test.describe("at 320 pixels wide", () => {
+  test.use({ viewport: { width: 320, height: 640 } });
+  test("the settings page fits", async ({ page }) => {
+    await page.goto("settings/");
+    await expect(page.getByRole("radio", { name: "Dark" })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  });
+});

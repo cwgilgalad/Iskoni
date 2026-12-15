@@ -1,0 +1,11 @@
+---
+// Settings: a shell. The island reads and writes the saved settings in the browser.
+import Base from "../layouts/Base.astro";
+import Settings from "../islands/Settings";
+import "../styles/settings.css";
+---
+<Base title="Settings">
+  <h1>Settings</h1>
+  <Settings client:load />
+  <noscript><p>Settings need JavaScript, to save your choices on this device.</p></noscript>
+</Base>

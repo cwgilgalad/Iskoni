@@ -1,0 +1,116 @@
+---
+// Sources and licenses: everything Iskoni uses, credited. The catalog's texts are listed by the
+// island at run time; the rest of the page is fixed here. The downloads' sizes are read at build
+// time from the zips that scripts/zips.mjs writes before the build.
+import { existsSync, statSync } from "node:fs";
+import { join } from "node:path";
+import Base from "../layouts/Base.astro";
+import Sources from "../islands/Sources";
+import "../styles/sources.css";
+
+const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const size = (name: string) => {
+  const path = join(process.cwd(), "public", "downloads", name);
+  return existsSync(path) ? `zip, ${(statSync(path).size / 1e6).toFixed(1)} MB` : "zip";
+};
+const downloads = [
+  {
+    folder: "treebank",
+    name: "Treebank data",
+    what: "the old texts with every word's grammar and dictionary form, the dictionary and its tables of forms, and the links to the Greek",
+    license: "CC BY-NC-SA 4.0",
+    notice: "LICENSE.txt",
+    noticeName: "treebank license",
+  },
+  {
+    folder: "ponomar",
+    name: "Ponomar data",
+    what: "today's text, the Elizabeth Bible, split into words",
+    license: "GPL-3.0",
+    notice: "LICENSE.txt",
+    noticeName: "Ponomar license",
+  },
+  {
+    folder: "public",
+    name: "Public-domain data",
+    what: "the English translations and the Greek texts",
+    license: "Public domain",
+    notice: "README.txt",
+    noticeName: "public-domain notice",
+  },
+];
+---
+<Base title="Sources and licenses">
+  <article class="sources">
+    <h1>Sources and licenses</h1>
+    <p>
+      Iskoni is free, and it can never be sold: the treebank's license forbids commercial use. Every text, typeface and
+      tool it uses is credited here with its license. Each source keeps its own license in its own files, and your
+      browser puts them together as you read.
+    </p>
+
+    <Sources client:load />
+    <noscript><p>The list of texts needs JavaScript. The catalog, under "Download the data", lists them too.</p></noscript>
+
+    <h2>Other sources</h2>
+    <ul class="list">
+      <li>
+        <a href="https://github.com/syntacticus/syntacticus-treebank-data">The PROIEL and TOROT treebanks</a>, through
+        Syntacticus: the old texts and the Greek New Testament above, with every word's grammar, its dictionary form and
+        its link to the Greek. CC BY-NC-SA 4.0.
+      </li>
+      <li><a href="https://github.com/typiconman/ponomar">The Ponomar project</a>: the Elizabeth Bible. GPL-3.0.</li>
+      <li>
+        <a href="https://ebible.org">eBible.org</a>: the King James Version, the World English Bible, Brenton's English
+        Septuagint and its 2012 update, and Brenton's Greek Septuagint. Public domain.
+      </li>
+      <li>
+        <a href="https://github.com/byztxt/greektext-antoniades">The Patriarchal Text</a> (Antoniades, 1904/1912): the Greek
+        Gospel verses. Public domain.
+      </li>
+      <li>
+        <a href="https://github.com/byztxt/byzantine-majority-text">The Robinson–Pierpont Byzantine Text</a> (2005): accents
+        for the Patriarchal Text, whose free digital text has none. CC0 (public domain).
+      </li>
+      <li>
+        <a href="https://github.com/biblicalhumanities/Dodson-Greek-Lexicon">Dodson's Greek–English lexicon</a> (2010):
+        meanings of Greek words, not yet checked. CC0 (public domain).
+      </li>
+    </ul>
+
+    <h2>Typefaces</h2>
+    <p>All four are under the SIL Open Font License 1.1, and this site serves them itself.</p>
+    <ul class="list">
+      <li>Monomakh, for the old texts, by the Monomakh Project Authors: <a href={`${base}fonts/Monomakh-OFL.txt`}>Monomakh license</a>.</li>
+      <li>Ponomar, for today's text, by the Ponomar Project Authors: <a href={`${base}fonts/Ponomar-OFL.txt`}>Ponomar typeface license</a>.</li>
+      <li>Noto Serif, the plain Slavonic typeface, by the Noto Project Authors: <a href={`${base}fonts/NotoSerif-OFL.txt`}>Noto Serif license</a>.</li>
+      <li>Gentium Plus, for English and Greek, by SIL International: <a href={`${base}fonts/GentiumPlus-OFL.txt`}>Gentium Plus license</a>.</li>
+    </ul>
+
+    <h2>The app and our own work</h2>
+    <ul class="list">
+      <li>
+        The app is free software under the GNU General Public License, version 3 (GPL-3.0). Its source code and the license
+        are at <a href="https://github.com/cwgilgalad/Iskoni">github.com/cwgilgalad/Iskoni</a>.
+      </li>
+      <li>
+        Our own work, for now the grammar in plain words, is under the Creative Commons Attribution-ShareAlike 4.0 license
+        (CC BY-SA 4.0): read the <a href={`${base}content/LICENSE.txt`}>content license</a>.
+      </li>
+    </ul>
+
+    <h2>Download the data</h2>
+    <p>The data is open. Each download holds one folder of it, under one license, with that license inside.</p>
+    <ul class="list downloads">
+      {downloads.map((d) => (
+        <li>
+          <a href={`${base}downloads/iskoni-data-${d.folder}.zip`} download>{d.name}</a> ({size(`iskoni-data-${d.folder}.zip`)}): {d.what}. {d.license}: read the <a href={`${base}data/${d.folder}/${d.notice}`}>{d.noticeName}</a>.
+        </li>
+      ))}
+      <li>
+        <a href={`${base}data/catalog.json`}>The catalog</a> (JSON): which texts and chapters there are, with the texts'
+        credits. Dedicated to the public domain (CC0).
+      </li>
+    </ul>
+  </article>
+</Base>

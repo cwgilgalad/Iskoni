@@ -18,6 +18,9 @@ test("references read and print both ways", () => {
   expect(refLabel("MATT 6.9")).toBe("Matthew 6:9");
   expect(refLabel("PS 71.0")).toBe("Psalm 71, title");
   expect(chapterLabel({ key: "PS 50", hebrew: "51" })).toBe("Psalm 50 (51)");
+  // the second number only where most English Bibles number the psalm otherwise
+  expect(chapterLabel({ key: "PS 3", hebrew: "3" })).toBe("Psalm 3");
+  expect(chapterLabel({ key: "PS 9", hebrew: "9–10" })).toBe("Psalm 9 (9–10)");
   expect(parseRefQuery("Mt 6:9")).toEqual({ chapter: "MATT 6", verse: 9 });
   expect(parseRefQuery("john 1")).toEqual({ chapter: "JOHN 1" });
   expect(parseRefQuery("Пс 50")).toEqual({ chapter: "PS 50" });

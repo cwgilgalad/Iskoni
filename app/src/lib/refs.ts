@@ -37,7 +37,8 @@ export function refLabel(ref: string): string {
 export function chapterLabel(c: { key: string; hebrew?: string }): string {
   const [book, n] = c.key.split(" ");
   const name = `${NAMES[book as Book] ?? book} ${n}`;
-  return c.hebrew ? `${name} (${c.hebrew})` : name;
+  // Psalm 50 (51): the second number where most English Bibles number the psalm otherwise
+  return c.hebrew && c.hebrew !== n ? `${name} (${c.hebrew})` : name;
 }
 
 /** "Mt 6:9" -> {chapter: "MATT 6", verse: 9}; anything that isn't a book and a chapter -> null. */

@@ -4,5 +4,6 @@ dist/
 public/data/
 public/content/
 public/version.json
+public/downloads/
 test-results/
 playwright-report/

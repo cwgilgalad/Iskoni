@@ -1,0 +1,14 @@
+/* Settings: one group of choices after another, each applied at once. */
+.settings > p:first-child { margin-top: 0; }
+.settings fieldset { margin: 0 0 1.4rem; padding: 0; border: 0; min-width: 0; }
+.settings legend { padding: 0; margin: 0 0 0.4rem; font-weight: bold; font-size: 1.05rem; }
+.settings fieldset fieldset { margin: 0.5rem 0 0.75rem; }
+.settings fieldset fieldset legend { font-size: 1rem; }
+.settings .switches > p { margin: 0 0 0.5rem; font-size: 0.9rem; }
+.settings .option { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.55rem; margin: 0 0 0.45rem; }
+.settings .option input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--red); transform: translateY(0.15em); }
+.settings .option label { cursor: pointer; }
+.settings .hint { flex-basis: 100%; padding-left: 1.7rem; font-size: 0.85rem; }
+.settings .sample { font-size: 1.35rem; line-height: 1.2; }
+.settings .sample.church { font-family: "Iskoni Old", "Iskoni Plain", serif; }
+.settings .sample.plain { font-family: var(--font-plain); }

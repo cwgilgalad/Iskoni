@@ -13,7 +13,7 @@
     "fonts": "node scripts/fonts.mjs",
     "types": "node scripts/types.mjs",
     "dev": "astro dev",
-    "build": "astro build && node scripts/check-licenses.mjs dist",
+    "build": "node scripts/zips.mjs && astro build && node scripts/check-licenses.mjs dist",
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",

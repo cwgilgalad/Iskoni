@@ -1,7 +1,13 @@
 ---
+// The home page: a shell. The island reads the catalog at run time.
 import Base from "../layouts/Base.astro";
+import Home from "../islands/Home";
+import "../styles/search.css";
+import "../styles/home.css";
 ---
 <Base title="Iskoni">
   <h1>Iskoni</h1>
-  <p>Read the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word.</p>
+  <p class="lede">Read the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word.</p>
+  <Home client:load />
+  <noscript><p>Reading needs JavaScript, to load the texts.</p></noscript>
 </Base>

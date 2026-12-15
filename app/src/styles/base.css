@@ -46,6 +46,9 @@ html[data-size="s"] { font-size: 93.75%; }
 html[data-size="l"] { font-size: 112.5%; }
 html[data-size="xl"] { font-size: 125%; }
 
+/* The plain Slavonic typeface, from the settings (data-face on <html>), for the old texts and today's. */
+html[data-face="plain"] { --font-old: var(--font-plain); --font-today: var(--font-plain); }
+
 * { box-sizing: border-box; }
 body {
   margin: 0;
