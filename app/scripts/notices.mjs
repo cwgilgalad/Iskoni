@@ -1,6 +1,6 @@
 // The site's licenses.txt: the license notices of other projects' code that the site includes. The
-// MIT License, under which they all are, asks that its notice go with every copy, and minifying drops
-// the comments that carry it. The Vite plugin `notices` writes the file for the packages whose code
+// MIT and Apache licenses, under which they are, ask that their notices go with every copy (Apache's
+// with the package's NOTICE file), and minifying drops the comments that carry them. The Vite plugin `notices` writes the file for the packages whose code
 // the pages' scripts bundle, and for Astro, whose island loader is written into every page;
 // scripts/sw.mjs then adds those bundled into the service worker.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -26,13 +26,17 @@ export function packageDir(id, root) {
   return resolve(root, path.slice(0, at), "node_modules", scope.startsWith("@") ? `${scope}/${name}` : scope);
 }
 
-/** A package's heading and the text of its license file. */
+/** A package's heading, and the text of its license file, then of its NOTICE file if it has one. */
 function section(dir) {
   const pkg = JSON.parse(readFileSync(join(dir, "package.json"), "utf8"));
-  const file = readdirSync(dir).find((f) => /^licen[cs]e(\.(md|txt))?$/i.test(f));
+  const files = readdirSync(dir);
+  const file = files.find((f) => /^licen[cs]e(\.(md|txt))?$/i.test(f));
   if (!file) throw new Error(`${pkg.name} has no license file`);
   const license = typeof pkg.license === "string" ? pkg.license : "license below";
-  return [`${MARK}${pkg.name} ${pkg.version} (${license})`, readFileSync(join(dir, file), "utf8").split(BUNDLED)[0].trim()];
+  const notice = files.find((f) => /^notice(\.(md|txt))?$/i.test(f));
+  const text = readFileSync(join(dir, file), "utf8").split(BUNDLED)[0].trim();
+  return [`${MARK}${pkg.name} ${pkg.version} (${license})`,
+    notice ? `${text}\n\nNOTICE\n\n${readFileSync(join(dir, notice), "utf8").trim()}` : text];
 }
 
 function render(sections, where = SITE) {

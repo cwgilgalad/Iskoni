@@ -52,3 +52,12 @@ test("adding notices keeps those already in the file, each package once", () => 
   ]);
   expect(text).toBe(noticeText([join(NM, "preact"), join(NM, "workbox-core")]));
 });
+
+test("a package's NOTICE file follows its license file, as the Apache License asks", () => {
+  const text: string = noticeText([join(NM, "dexie")]);
+  const license = readFileSync(join(NM, "dexie/LICENSE"), "utf8").trim();
+  const notice = readFileSync(join(NM, "dexie/NOTICE"), "utf8").trim();
+  expect(text).toContain(`Package: dexie ${version("dexie")} (Apache-2.0)\n\n${license}\n\nNOTICE\n\n${notice}\n`);
+  // a package with none has its license file alone
+  expect(noticeText([join(NM, "preact")])).not.toContain("NOTICE");
+});
