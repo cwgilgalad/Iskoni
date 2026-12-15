@@ -59,6 +59,15 @@ def test_real_coverage_close_to_the_design(pinned):
     assert 2490 <= c["lemmas_for_98"] <= 2600
 
 
+def test_a_second_greek_homograph_is_counted_as_its_own_word():
+    lemmas = ["δέω#2", "δέω#2", "δέω#2", "δέω#1"]
+    g = {f"greek-nt:{i}": GreekToken(f"greek-nt:{i}", "ἐδεήθη", lemma, "V-", "3saio----i")
+         for i, lemma in enumerate(lemmas)}
+    e = build_lexicon([tok(i, "молити", "V-", g=f"greek-nt:{i}") for i in range(4)], g)
+    assert e[lemma_id("молити", "V-")].greek == [("δέω#2", 3), ("δέω", 1)]
+    assert e[lemma_id("молити", "V-")].usually == "δέω#2"
+
+
 def test_usually_needs_two_links_and_half_of_them():
     def greek(lemmas):
         g = {f"greek-nt:{i}": GreekToken(f"greek-nt:{i}", lemma, lemma, "Nb", "-s---mn--i")
@@ -138,6 +147,21 @@ def test_greek_glosses_follow_hand_written_aliases():
         greek_glosses(entries, dodson, {"γίγνομαι": "γίγνεσθαι"})
 
 
+def test_a_second_greek_homograph_takes_only_the_meaning_an_alias_names():
+    dodson = {"δέω": LexEntry("δέω", "1210", "I bind"), "δέομαι": LexEntry("δέομαι", "1189", "I beg"),
+              "βάτος": LexEntry("βάτος", "0942", "a bush"), "βάτος#2": LexEntry("βάτος", "0943", "a bath"),
+              "σύνειμι": LexEntry("σύνειμι", "4895", "I am with")}
+    entries = {"L1": LexiconEntry("L1", "молити", "молити", "V-", 5, 1,
+                                  [("δέω#2", 2), ("δέω", 1), ("βάτος#2", 1), ("σύνειμι#2", 1)], None),
+               "L2": LexiconEntry("L2", "кѫпина", "кѫпина", "Nb", 1, 2, [("βατος", 1)], None)}
+    glosses, missing = greek_glosses(entries, dodson, {"δέω#2": "δέομαι", "βάτος#2": "βάτος#2"})
+    assert glosses == {"δέω#2": {"brief": "I beg", "strongs": "1189"},
+                       "δέω": {"brief": "I bind", "strongs": "1210"},
+                       "βάτος#2": {"brief": "a bath", "strongs": "0943"},
+                       "βατος": {"brief": "a bush", "strongs": "0942"}}
+    assert missing == ["σύνειμι#2"]          # not σύνειμι's meaning: no alias names one
+
+
 def test_greek_aliases_file_is_read(tmp_path):
     path = tmp_path / "aliases.tsv"
     path.write_text("# comment\ntreebank_lemma\tdodson_headword\nγίγνομαι\tγίνομαι\n\nτὶς\tτις\n", "utf-8")
@@ -160,4 +184,5 @@ def test_the_greek_aliases_live_under_the_treebank_notice(repo_root):
 def test_greek_aliases_point_at_dodson_headwords(repo_root, pinned):
     aliases = load_greek_aliases(repo_root / "data-src/treebank/greek-aliases.tsv")
     dodson = read_dodson(pinned("dodson") / "dodson.xml")
-    assert len(aliases) == 46 and [a for a, hw in aliases.items() if hw not in dodson] == []
+    assert len(aliases) == 51 and [a for a, hw in aliases.items() if hw not in dodson] == []
+    assert aliases["δέω#2"] == "δέομαι" and dodson[aliases["βάτος#2"]].strongs == "0943"

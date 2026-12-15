@@ -149,22 +149,24 @@ def greek_glosses(entries: Mapping[str, LexiconEntry], dodson: Mapping[str, LexE
 
     A lemma matches its exact NFC headword; else the headword `aliases` gives it, which must
     be in Dodson; else the one headword with the same letters once accents and breathings
-    are dropped.
+    are dropped. A later homograph (δέω#2) matches only through `aliases`: its meaning is
+    another word's than its headword's.
     """
     aliases = aliases or {}
     for lemma, hw in aliases.items():
         if hw not in dodson:
             raise ValueError(f"Greek alias {lemma} -> {hw}: {hw} is not in Dodson")
     by_key: defaultdict[str, list[LexEntry]] = defaultdict(list)
-    for entry in dodson.values():
-        by_key[_accentless(entry.headword)].append(entry)
+    for key, entry in dodson.items():
+        if "#" not in key:
+            by_key[_accentless(entry.headword)].append(entry)
     glosses: dict[str, dict] = {}
     missing: list[str] = []
     for lemma in sorted({g for e in entries.values() for g, _ in e.greek}):
-        found = dodson.get(unicodedata.normalize("NFC", lemma))
+        found = None if "#" in lemma else dodson.get(unicodedata.normalize("NFC", lemma))
         if found is None and lemma in aliases:
             found = dodson[aliases[lemma]]
-        if found is None and len(by_key.get(_accentless(lemma), ())) == 1:
+        if found is None and "#" not in lemma and len(by_key.get(_accentless(lemma), ())) == 1:
             found = by_key[_accentless(lemma)][0]
         if found is None:
             missing.append(lemma)

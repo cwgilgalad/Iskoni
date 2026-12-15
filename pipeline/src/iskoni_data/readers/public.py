@@ -75,7 +75,8 @@ class LexEntry:
 
 
 def read_dodson(path: Path) -> dict[str, LexEntry]:
-    """Dodson's lexicon by NFC headword. Where two entries share a headword, the first is kept."""
+    """Dodson's lexicon by NFC headword. Where entries share a headword, the first is keyed by
+    it and the later ones by it and their place: βάτος (0942, a bush), βάτος#2 (0943, a bath)."""
     entries: dict[str, LexEntry] = {}
     for _, el in ET.iterparse(path, events=("end",)):
         if el.tag != f"{_TEI}entry":
@@ -86,11 +87,18 @@ def read_dodson(path: Path) -> dict[str, LexEntry]:
             headword = unicodedata.normalize("NFC", "".join(orth.itertext()).split(",")[0].strip())
             strongs = el.get("n", "").partition("|")[2].strip()
             text = _SPACES.sub(" ", "".join(brief.itertext())).strip()
-            entries.setdefault(headword, LexEntry(headword, strongs, text))
+            key, n = headword, 1
+            while key in entries:
+                n += 1
+                key = f"{headword}#{n}"
+            entries[key] = LexEntry(headword, strongs, text)
         el.clear()
     return entries
 
 
 def greek_lookup_key(lemma: str) -> str:
-    """A treebank Greek lemma as a lexicon key: homograph number dropped, NFC."""
-    return unicodedata.normalize("NFC", lemma.split("#", 1)[0].strip())
+    """A treebank Greek lemma as a lexicon key, in NFC: a first homograph's number is dropped
+    (εἰμί#1 -> εἰμί), and a later one keeps it, as it is another word (δέω#2, "I beg", is not
+    δέω, "I bind")."""
+    word, _, n = unicodedata.normalize("NFC", lemma.strip()).partition("#")
+    return f"{word}#{n}" if n not in ("", "1") else word

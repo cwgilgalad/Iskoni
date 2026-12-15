@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import {
-  editionOf, greekFact, headword, interlinearGreek, meaningParts, otherManuscript, ownNumbers, readingSource, type Part,
+  editionOf, greekFact, greekKey, greekText, headword, interlinearGreek, meaningParts, otherManuscript, ownNumbers, readingSource, type Part,
 } from "../../src/lib/notes";
 import type { GreekLexicon, Lexicon, OldChapter, OldWord } from "../../src/lib/types";
 import { wording } from "./helpers";
@@ -79,6 +79,25 @@ test("a Greek lemma with a homograph number finds its meaning", () => {
     grammar: "verb · 3rd person singular present",
     how: "linked",
   });
+});
+
+test("a second Greek homograph gets its own meaning, or none, never its namesake's", () => {
+  const DEO = "δέω"; // δέω
+  const PRAY = "L2222222222";
+  const greek = { ...ch.greek, "greek-nt:4": { f: "ἐδεήθη", l: `${DEO}#2`, p: "V-", m: "3saio----i" } };
+  const deo = { ...ch, greek };
+  const lex2: Lexicon = { schema: 1, entries: { [PRAY]: { lemma: "молити", hw: "молити", p: "V-", freq: 9, rank: 135, greek: [[`${DEO}#2`, 9]], usually: `${DEO}#2` } } };
+  const bind = { brief: "I bind", strongs: "1210" };
+  const both: GreekLexicon = { schema: 1, entries: { [DEO]: bind, [`${DEO}#2`]: { brief: "I request, beg", strongs: "1189" } } };
+  expect(greekFact(word("zogr:11", "greek-nt:4", PRAY), deo, lex2, both, wd)).toMatchObject({ lemma: DEO, brief: "I request, beg", strongs: "1189" });
+  expect(greekFact(word("zogr:12", undefined, PRAY), deo, lex2, both, wd)).toEqual({ lemma: DEO, brief: "I request, beg", strongs: "1189", how: "usually" });
+  // where the Greek lexicon has no meaning for the second homograph, the Greek shows alone
+  const onlyBind: GreekLexicon = { schema: 1, entries: { [DEO]: bind } };
+  expect(greekFact(word("zogr:11", "greek-nt:4", PRAY), deo, lex2, onlyBind, wd)!.brief).toBeUndefined();
+  expect(interlinearGreek(word("zogr:12", undefined, PRAY), deo, lex2)).toEqual({ text: DEO, how: "usually" });
+  expect(greekKey(`${DEO}#2`)).toBe(`${DEO}#2`);
+  expect(greekKey(`${EIMI}#1`)).toBe(EIMI);
+  expect(greekText(`${DEO}#2`)).toBe(DEO);
 });
 
 test("a Greek word Dodson lacks shows without a meaning", () => {

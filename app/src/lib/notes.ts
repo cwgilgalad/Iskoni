@@ -25,8 +25,18 @@ export type GreekFact = {
   how: "linked" | "usually";
 };
 
-/** A Greek lemma as the Greek lexicon's key: without the treebank's homograph number, in NFC. */
+/**
+ * A Greek lemma as the Greek lexicon's key, in NFC: a first homograph's number is dropped
+ * (εἰμί#1 is εἰμί), and a later one keeps it, as it is another word (δέω#2, "I beg", is not δέω,
+ * "I bind"). The pipeline keys the lexicon the same way.
+ */
 export function greekKey(lemma: string): string {
+  const [word, n = ""] = lemma.trim().normalize("NFC").split("#", 2);
+  return n === "" || n === "1" ? word : `${word}#${n}`;
+}
+
+/** A Greek lemma as a reader sees it: without the treebank's homograph number, in NFC. */
+export function greekText(lemma: string): string {
   return lemma.split("#", 1)[0].trim().normalize("NFC");
 }
 
@@ -43,13 +53,11 @@ function meaning(glex: GreekLexicon, lemma: string): Pick<GreekFact, "brief" | "
 export function greekFact(w: OldWord, ch: OldChapter, lex: Lexicon, glex: GreekLexicon, wd: Wording): GreekFact | undefined {
   const linked = w.g ? ch.greek?.[w.g] : undefined;
   if (linked) {
-    const lemma = greekKey(linked.l);
-    return { form: linked.f, lemma, ...meaning(glex, lemma), grammar: describe(linked.p, linked.m, wd), how: "linked" };
+    return { form: linked.f, lemma: greekText(linked.l), ...meaning(glex, greekKey(linked.l)), grammar: describe(linked.p, linked.m, wd), how: "linked" };
   }
   const usually = lex.entries[w.l]?.usually;
   if (!usually) return undefined;
-  const lemma = greekKey(usually);
-  return { lemma, ...meaning(glex, lemma), how: "usually" };
+  return { lemma: greekText(usually), ...meaning(glex, greekKey(usually)), how: "usually" };
 }
 
 /**
@@ -60,7 +68,7 @@ export function interlinearGreek(w: OldWord, ch: OldChapter, lex: Lexicon | unde
   const linked = w.g ? ch.greek?.[w.g] : undefined;
   if (linked) return { text: linked.f, how: "linked" };
   const usually = lex?.entries[w.l]?.usually;
-  return usually ? { text: greekKey(usually), how: "usually" } : undefined;
+  return usually ? { text: greekText(usually), how: "usually" } : undefined;
 }
 
 /** The word of another manuscript linked to the same Greek word, if there is one. */

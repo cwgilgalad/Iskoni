@@ -1,6 +1,7 @@
 import pytest
 
 from iskoni_data.readers.public import (
+    LexEntry,
     greek_lookup_key,
     read_antoniades,
     read_dodson,
@@ -55,7 +56,20 @@ def test_rp_csv_drops_pilcrow():
 
 
 def test_greek_lookup_key():
-    assert greek_lookup_key("εἰμί#1") == "εἰμί"
+    assert greek_lookup_key("εἰμί#1") == "εἰμί" and greek_lookup_key("λόγος") == "λόγος"
+    assert greek_lookup_key("δέω#2") == "δέω#2"          # a second homograph is another word
+
+
+def test_dodson_keeps_a_second_entry_with_the_same_headword_numbered(tmp_path):
+    path = tmp_path / "dodson.xml"
+    path.write_text(
+        '<TEI xmlns="http://www.crosswire.org/2008/TEIOSIS/namespace"><text><body>'
+        '<entry n="βάτος | 0942"><orth>βάτος, ου, ὁ, ἡ</orth><def role="brief">a thorn bush</def></entry>'
+        '<entry n="βάτος | 0943"><orth>βάτος, ου, ὁ</orth><def role="brief">a bath</def></entry>'
+        '</body></text></TEI>', "utf-8")
+    lex = read_dodson(path)
+    assert lex["βάτος"] == LexEntry("βάτος", "0942", "a thorn bush")
+    assert lex["βάτος#2"] == LexEntry("βάτος", "0943", "a bath")
 
 
 @pytest.mark.sources
@@ -73,3 +87,4 @@ def test_real_public_texts(pinned, repo_root):
     lex = read_dodson(pinned("dodson") / "dodson.xml")
     assert lex["πατήρ"].brief == "father, Father, ancestor"
     assert lex["οὐρανός"].brief == "the sky, the heaven" and len(lex) > 5000
+    assert lex["βάτος#2"].strongs == "0943"                  # Luke 16:6, the liquid measure

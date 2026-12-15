@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "preact/hooks";
 import { getJson, loadCatalog, loadGreekLexicon, loadLexicon, shardOf } from "../lib/data";
 import { formTables, frequency } from "../lib/forms";
 import { loadWording, type Wording } from "../lib/grammar";
-import { greekKey, headword, UNSETTLED } from "../lib/notes";
+import { greekKey, greekText, headword, UNSETTLED } from "../lib/notes";
 import { pageUrl } from "../lib/refs";
 import { DEFAULTS, readSettings, settingsStore } from "../lib/settings";
 import type { Catalog, FormsShard, GreekLexicon, LexiconEntry, Occurrences as OccurrencesFile } from "../lib/types";
@@ -112,7 +112,7 @@ export default function Dictionary() {
 
   const { entry, catalog, glex, wd, occ } = state.data;
   const head = hw!;
-  const usually = entry.usually ? greekKey(entry.usually) : undefined;
+  const usually = entry.usually;
   const greek = entry.greek ?? [];
   const brief = (lemma: string) => glex.entries[greekKey(lemma)]?.brief;
   return (
@@ -135,7 +135,7 @@ export default function Dictionary() {
       {usually && (
         <div class="meaning">
           <p>
-            Usually translates Greek <span lang="grc">{usually}</span>
+            Usually translates Greek <span lang="grc">{greekText(usually)}</span>
             {brief(usually) && `: ${brief(usually)}`}
           </p>
           {brief(usually) && <p class="src">Dodson's Greek–English lexicon, not yet checked</p>}
@@ -147,7 +147,7 @@ export default function Dictionary() {
           <ul class="greek-list">
             {greek.map(([lemma, n]) => (
               <li>
-                <span lang="grc">{greekKey(lemma)}</span> <span class="n">{n}</span>
+                <span lang="grc">{greekText(lemma)}</span> <span class="n">{n}</span>
                 {brief(lemma) && <span class="gloss"> · {brief(lemma)}</span>}
               </li>
             ))}
