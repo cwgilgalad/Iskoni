@@ -42,6 +42,28 @@ test.describe("with the service worker", () => {
     await expect(page.getByRole("alert")).toHaveCount(0);
   });
 
+  test("the course, a chapter's words and the review work offline after a visit", async ({ page, context }) => {
+    await page.goto("course/");
+    await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toBeVisible();
+    await controlled(page);
+    await context.setOffline(true);
+    await page.reload();
+    await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toBeVisible();
+    await page.goto("chapter/?n=1&s=words");
+    await page.getByRole("button", { name: /^Add these \d+ words to my review$/ }).click();
+    await expect(page.locator(".steps li").nth(1)).toHaveClass(/done/);
+    await page.goto("review/");
+    await expect(page.getByText("20 cards today", { exact: false })).toBeVisible();
+    await page.getByRole("button", { name: "Start" }).click();
+    // a card whose line was never saved shows its word alone
+    await expect(page.locator(".rcard .hw [lang=cu]")).toBeVisible();
+    await page.getByRole("button", { name: "Show answer" }).click();
+    await expect(page.locator(".rcard .meaning")).not.toBeEmpty();
+    await page.getByRole("button", { name: /^Got it/ }).click();
+    await expect(page.locator(".rcard .ask")).toBeVisible();
+    await expect(page.getByRole("alert")).toHaveCount(0);
+  });
+
   test("a downloaded Psalter opens offline", async ({ page, context }) => {
     await page.goto("settings/");
     await controlled(page);

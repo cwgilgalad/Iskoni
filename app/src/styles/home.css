@@ -1,4 +1,5 @@
-/* The home page: Continue reading, the search box (styled by search.css) and the five books. */
+/* The home page: Continue reading, the line about the course, the search box (styled by search.css) and the five
+   books. */
 .lede { margin-top: -0.25rem; color: var(--soft); }
 .continue { margin: 1.25rem 0; }
 .continue a {
@@ -9,6 +10,8 @@
   border-radius: 6px;
   text-decoration: none;
 }
+/* one line about the course, kept a line high while progress is read */
+.course-line { margin: 1.25rem 0; min-height: 1.5em; }
 .home .search-form { margin: 1.25rem 0 1.75rem; }
 .home .search-form .go {
   font: inherit;

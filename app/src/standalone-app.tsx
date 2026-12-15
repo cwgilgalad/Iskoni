@@ -2,15 +2,18 @@
 // app.js). The site's pages bring their island to life with Astro's module loader, which a browser
 // reading files from disk won't run; this does what that loader does, for every island of the page.
 import { h, hydrate, type ComponentType } from "preact";
+import Chapter from "./islands/Chapter";
+import Course from "./islands/Course";
 import Dictionary from "./islands/Dictionary";
 import Handout from "./islands/Handout";
 import Home from "./islands/Home";
 import Reader from "./islands/Reader";
+import Review from "./islands/Review";
 import Search from "./islands/Search";
 import Settings from "./islands/Settings";
 import Sources from "./islands/Sources";
 
-const ISLANDS: Record<string, ComponentType> = { Dictionary, Handout, Home, Reader, Search, Settings, Sources };
+const ISLANDS: Record<string, ComponentType> = { Chapter, Course, Dictionary, Handout, Home, Reader, Review, Search, Settings, Sources };
 
 for (const element of document.querySelectorAll("astro-island")) {
   const name = (JSON.parse(element.getAttribute("opts") ?? "{}") as { name?: string }).name ?? "";

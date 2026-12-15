@@ -57,6 +57,35 @@ The repository holds no built pages: `npm run build` makes them from `app/src`, 
 
 To publish a release, open Releases on GitHub, then Draft a new release; choose a new tag such as `v0.1.0`, give it a title and notes, and select Publish release. The `release` workflow then builds the data and the copy from that tag, checks the copy in Chromium, and attaches it to the release as `iskoni-v0.1.0.zip` (it takes about ten minutes; Actions shows its progress). Nothing is built or published until you publish a release.
 
+## The course and your progress
+
+**Where your progress lives.** Your review cards, the chapter steps you've done and your settings are kept in your browser, on your device, and nowhere else. There are no accounts and no server. If the browser can't keep it, as in some private windows, Settings says so, and your progress lasts only while the page is open. A browser can also clear a site's data. On an iPhone, Safari can clear it after about a week without a visit; adding Iskoni to your Home Screen keeps it. The copy that opens from its folder keeps progress between visits in Chrome and Edge; other browsers may keep it only while the page is open.
+
+**Saving it to a file.** In Settings, under "Your progress", **Save my progress to a file** saves everything in one file, such as `iskoni-progress-2026-12-15.json`. **Load progress from a file**, on this device or another, merges that file with what is already there:
+
+- for each card, the more recent review counts;
+- a chapter step done in either place counts as done;
+- the file's settings are applied.
+
+Once you have 20 cards, the end of a review reminds you to save a file if you haven't saved one for 30 days. It reminds you at most once in 30 days.
+
+**How course content is checked.** The lessons, exercises and checks are ours, in `content/course/` (CC BY-SA 4.0). Each one carries a status:
+
+- `draft`: written, not yet checked. It shows only in the review build, marked "Draft: not checked".
+- `ai-checked`: drafted from the scholarly data, then checked by a second AI against published sources. It shows, marked "Not yet checked by a specialist".
+- `checked`: checked by a specialist. It is marked with their name and their sources, where the record gives them.
+
+Every `npm test`, and so every CI run, checks each course file against its schema and against the data:
+
+- every id it uses is in the data;
+- every passage holds the words it marks;
+- every form, Greek word or grammar label that an exercise calls right is right in the data, and every one it calls wrong is wrong;
+- no item claims more checking than its record shows.
+
+Every lesson, exercise, review card and word note has a **Report a mistake** link, which opens an issue on GitHub.
+
+**The review build.** `PUBLIC_ISKONI_DRAFTS=1 npm run build` builds the site with the drafts showing, for checking them before they are published. `PUBLIC_ISKONI_DRAFTS=1 npm run standalone` does the same for the copy that opens from its folder. The workflows that build the site and the releases don't set it, so drafts never reach them.
+
 ## Licenses
 
 Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.

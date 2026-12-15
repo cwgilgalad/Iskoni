@@ -1,7 +1,7 @@
 // Every data and content file reaches the browser through here, by fetch, at run time: no page or
 // script carries the data itself, so no file mixes licenses. URLs are relative to the site's base
 // path, so the same files could be bundled into a native app later.
-import { readByScript, STANDALONE } from "./standalone";
+import { carries, readByScript, STANDALONE } from "./standalone";
 import type { Catalog, CatalogChapter, GreekLexicon, Lexicon } from "./types";
 
 /** A file that couldn't be loaded: which one, and whether the reader seems to be offline. */
@@ -27,8 +27,12 @@ export function dataUrl(path: string, root: "data" | "content" = "data"): string
 
 const isOffline = () => typeof navigator !== "undefined" && navigator.onLine === false;
 
-async function load(url: string, path: string): Promise<unknown> {
-  if (STANDALONE) return readByScript(url).catch(() => Promise.reject(new DataError(path, false)));
+async function load(url: string, path: string, root: "data" | "content"): Promise<unknown> {
+  if (STANDALONE) {
+    // the copy carries every data file there is, but of our content only what is written so far
+    if (root === "content" && !carries(path)) throw new DataError(path, false);
+    return readByScript(url).catch(() => Promise.reject(new DataError(path, false)));
+  }
   let response: Response;
   try {
     response = await fetch(url);
@@ -50,7 +54,7 @@ export function getJson<T>(path: string, root: "data" | "content" = "data"): Pro
   const url = dataUrl(path, root);
   let pending = loaded.get(url);
   if (!pending) {
-    pending = load(url, path);
+    pending = load(url, path, root);
     loaded.set(url, pending);
     pending.catch(() => loaded.delete(url));
   }

@@ -34,6 +34,41 @@ test("each file is fetched once, but a failure can be retried", async () => {
   expect(retry.calls).toEqual(["/data/treebank/lexicon.json"]);
 });
 
+describe("in the copy that opens from its folder", () => {
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.resetModules();
+  });
+
+  test("it reads only the content files it carries, so it asks for no script that isn't there", async () => {
+    vi.stubEnv("PUBLIC_ISKONI_STANDALONE", "1");
+    vi.stubEnv("PUBLIC_ISKONI_CONTENT", JSON.stringify(["course/outline.json"]));
+    vi.resetModules(); // the modules read the copy's settings as they load
+    // a folder that holds the outline's script and no other: a script that isn't there fails, as in a browser
+    const asked: string[] = [];
+    vi.stubGlobal("document", {
+      createElement: () => ({ remove: () => undefined }),
+      head: {
+        append: (script: { src: string; onerror?: () => void }) => {
+          asked.push(script.src);
+          if (script.src !== "content/course/outline.js") queueMicrotask(() => script.onerror?.());
+        },
+      },
+    });
+    const copy = await import("../../src/lib/data");
+    const missing = await copy.getJson("course/01.json", "content").catch((e) => e);
+    expect(missing).toBeInstanceOf(copy.DataError);
+    expect(missing).toMatchObject({ path: "course/01.json", offline: false });
+    expect(asked).toEqual([]);
+    // a file it carries is read from its script
+    const outline = copy.getJson("course/outline.json", "content");
+    expect(asked).toEqual(["content/course/outline.js"]);
+    (globalThis as unknown as { __iskoniData: (key: string, value: unknown) => void })
+      .__iskoniData("content/course/outline.js", { chapters: [] });
+    expect(await outline).toEqual({ chapters: [] });
+  });
+});
+
 test("files are found under the base path, in the data or our content", () => {
   expect(dataUrl("catalog.json")).toBe("/data/catalog.json");
   expect(dataUrl("grammar/wording.json", "content")).toBe("/content/grammar/wording.json");

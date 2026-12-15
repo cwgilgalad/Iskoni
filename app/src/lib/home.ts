@@ -1,7 +1,10 @@
 // The home page's books and their chapters, from the catalog, and how a chapter with no old text is
-// named: Psalm 1 isn't in the Sinai Psalter, and Matthew 1 and 2 aren't in the old manuscripts.
-import { BOOKS, chapterLabel } from "./refs";
-import type { CatalogChapter } from "./types";
+// named: Psalm 1 isn't in the Sinai Psalter, and Matthew 1 and 2 aren't in the old manuscripts. And its
+// line about the course.
+import { nextChapter } from "./course";
+import type { ChapterProgress } from "./progress";
+import { BOOKS, chapterLabel, chapterUrl, pageUrl } from "./refs";
+import type { CatalogChapter, CourseOutline } from "./types";
 
 export type Book = (typeof BOOKS)[number];
 export type HomeBook = { book: Book; name: string; chapters: CatalogChapter[] };
@@ -35,4 +38,22 @@ export function noOldNote(book: Book, chapters: readonly CatalogChapter[]): stri
   }
   const list = `${missing.slice(0, -1).join(", ")} and ${missing[missing.length - 1]}`;
   return `${NAMES[book]} ${list} aren't in ${missingFrom(book)}: they show today's text only.`;
+}
+
+/** The home page's line about the course: an invitation, or where to go on with how many cards are due today. */
+export type CourseLine = { kind: "newcomer" } | { kind: "going"; go: { text: string; href: string }; due: number };
+
+/**
+ * The line for a learner with these chapters and cards, `due` of them due today: a newcomer is invited; a learner
+ * goes on with the next chapter, or to the course while no chapter is begun, when every chapter written so far is
+ * done, or when the outline couldn't be loaded.
+ */
+export function courseLine(outline: CourseOutline | undefined, chapters: ChapterProgress[], cards: number, due: number): CourseLine {
+  if (!cards && !chapters.length) return { kind: "newcomer" };
+  const next = outline && chapters.length ? nextChapter(outline, chapters) : undefined;
+  const go =
+    next !== undefined
+      ? { text: `Continue with chapter ${next}`, href: chapterUrl(next) }
+      : { text: chapters.length ? "The course" : "Start the course", href: pageUrl("course/") };
+  return { kind: "going", go, due };
 }

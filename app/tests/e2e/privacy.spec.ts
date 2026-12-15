@@ -1,5 +1,6 @@
 // Privacy: "The app makes no requests to anyone else at run time, and has no analytics and no
 // cookies." A visit to every screen, with the service worker at work, asks the site itself alone.
+import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 
 const row = (page: Page, name: string) => page.getByRole("group", { name, exact: true });
@@ -48,4 +49,39 @@ test("the app makes no requests to anyone else", async ({ page, context, baseURL
   expect(elsewhere()).toEqual([]);
   expect(await context.cookies()).toEqual([]);
   expect(await page.evaluate(() => document.cookie)).toBe("");
+});
+
+test.describe("in the course", () => {
+  // Playwright can't serve a test's file to a page a service worker looks after, and chapter 3's file comes from
+  // tests/e2e/fixtures/course/ (the course's own are written in Plan 4); the service worker's own requests are the
+  // test above's
+  test.use({ serviceWorkers: "block" });
+
+  test("an exercise and a review make no requests to anyone else", async ({ page, context, baseURL }) => {
+    const site = new URL(baseURL!).origin;
+    const seen: string[] = [];
+    context.on("request", (request) => void seen.push(request.url()));
+    const chapter = JSON.parse(readFileSync(new URL("./fixtures/course/03.json", import.meta.url), "utf8"));
+    await page.route("**/content/course/03.json", (route) => route.fulfill({ json: chapter }));
+
+    // the course, an exercise answered, a chapter's words, and a review
+    await page.goto("course/");
+    await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toBeVisible();
+    await page.goto("chapter/?n=3&s=exercises");
+    await page.locator(".exercise .opt").first().click();
+    await expect(page.locator(".exercise .fb")).not.toBeEmpty();
+    await page.goto("chapter/?n=1&s=words");
+    await page.getByRole("button", { name: /^Add these \d+ words to my review$/ }).click();
+    await expect(page.locator(".steps li").nth(1)).toHaveClass(/done/);
+    await page.goto("review/");
+    await page.getByRole("button", { name: "Start" }).click();
+    await page.getByRole("button", { name: "Show answer" }).click();
+    await page.getByRole("button", { name: /^Got it/ }).click();
+    await expect(page.locator(".rcard .ask")).toBeVisible();
+
+    expect(seen.length).toBeGreaterThan(10);
+    expect(seen.filter((url) => /^https?:/.test(url) && new URL(url).origin !== site)).toEqual([]);
+    expect(await context.cookies()).toEqual([]);
+    expect(await page.evaluate(() => document.cookie)).toBe("");
+  });
 });

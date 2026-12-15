@@ -6,6 +6,16 @@
 /** True in the copy that opens from its folder. */
 export const STANDALONE = import.meta.env.PUBLIC_ISKONI_STANDALONE === "1";
 
+/**
+ * The files of our content that the copy carries, by their paths under content/, as the build that made it listed
+ * them (a chapter not yet written has no file). The copy asks for no other, as a browser logs a script it can't find
+ * as an error. Empty on the site, which asks the server.
+ */
+const CARRIED: ReadonlySet<string> = new Set(STANDALONE ? JSON.parse(import.meta.env.PUBLIC_ISKONI_CONTENT || "[]") : []);
+
+/** Whether the copy that opens from its folder carries this file of our content ("course/01.json"). */
+export const carries = (path: string): boolean => CARRIED.has(path);
+
 const PAGE = /^([a-z]+\/)?([?#].*)?$/;
 
 /**

@@ -28,6 +28,7 @@ const NAMES: Readonly<Record<Step, string>> = {
   check: "Chapter check",
 };
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
+const OFFLINE_PAGE = "This chapter of the course isn't saved on this device yet. Connect to the internet to open it.";
 const OFFLINE_LESSON = "This lesson isn't saved on this device yet. Connect to the internet to open it.";
 const OFFLINE_EXERCISES = "This chapter's exercises aren't saved on this device yet. Connect to the internet to open them.";
 const OFFLINE_CHECK = "This chapter's check isn't saved on this device yet. Connect to the internet to open it.";
@@ -113,7 +114,9 @@ export default function Chapter() {
 
   if (!address || state.status === "loading") return <p class="soft" aria-live="polite">Loading…</p>;
   const { n, step } = address;
-  if (state.status === "failed") return <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} />;
+  if (state.status === "failed") {
+    return <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} offlineText={OFFLINE_PAGE} />;
+  }
   if (state.status === "missing") {
     return (
       <div class="chapter">

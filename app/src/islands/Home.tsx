@@ -1,8 +1,10 @@
-// The home page, kept sparse: Continue reading (once there is a last chapter), a search box that goes
-// to the search page, and the five books, each a button that shows its chapters in place.
+// The home page, kept sparse: Continue reading (once there is a last chapter), one quiet line about the
+// course, a search box that goes to the search page, and the five books, each a button that shows its
+// chapters in place.
 import { useEffect, useRef, useState } from "preact/hooks";
+import { loadOutline } from "../lib/course";
 import { loadCatalog } from "../lib/data";
-import { books, chapterName, noOldNote, type Book } from "../lib/home";
+import { books, chapterName, courseLine, noOldNote, type Book, type CourseLine } from "../lib/home";
 import { chapterLabel, fromParam, pageUrl, readUrl } from "../lib/refs";
 import { readSettings, settingsStore } from "../lib/settings";
 import DataError from "./DataError";
@@ -14,6 +16,7 @@ const OFFLINE_LIST = "The list of chapters isn't saved for offline reading yet. 
 export default function Home() {
   const catalog = useLazy(loadCatalog, true);
   const [last, setLast] = useState<string>();
+  const [course, setCourse] = useState<CourseLine>();
   const [open, setOpen] = useState<ReadonlySet<Book>>(new Set());
   const [letters, setLetters] = useState(false);
   const box = useRef<HTMLInputElement>(null);
@@ -21,6 +24,20 @@ export default function Home() {
 
   // the saved settings exist only in the browser: read after the first render, as the server rendered it
   useEffect(() => setLast(readSettings(settingsStore()).last), []);
+
+  // the learner's progress, by dynamic import: the progress store and the scheduler aren't needed to draw the page
+  useEffect(() => {
+    let live = true;
+    (async () => {
+      const { loadCourseProgress } = await import("../lib/home-progress");
+      const p = await loadCourseProgress(Date.now());
+      const outline = p.chapters.length ? await loadOutline().catch(() => undefined) : undefined;
+      if (live) setCourse(courseLine(outline, p.chapters, p.cards, p.due));
+    })().catch(() => undefined); // progress that can't be read leaves the line empty
+    return () => {
+      live = false;
+    };
+  }, []);
 
   const chapters = catalog.value?.chapters ?? [];
   const lastKey = last ? fromParam(last) : null;
@@ -39,6 +56,27 @@ export default function Home() {
           <a href={readUrl({ chapter: resume.key })}>Continue reading: {chapterLabel(resume)}</a>
         </p>
       )}
+      {/* drawn empty until progress is read, so the page doesn't move when it fills */}
+      <p class="course-line">
+        {course?.kind === "newcomer" && (
+          <>
+            New to Old Church Slavonic? <a href={pageUrl("course/")}>Start the course</a>
+          </>
+        )}
+        {course?.kind === "going" && (
+          <>
+            <a href={course.go.href}>{course.go.text}</a>
+            {course.due > 0 && (
+              <>
+                {" · "}
+                <a href={pageUrl("review/")}>
+                  {course.due} {course.due === 1 ? "card" : "cards"} to review
+                </a>
+              </>
+            )}
+          </>
+        )}
+      </p>
       <form role="search" class="search-form" action={pageUrl("search/")}>
         <label for="q">Search for a word or a verse</label>
         <div class="box">

@@ -47,6 +47,23 @@ export function styleSheet(css) {
   return css.replace(/url\((["']?)\/(?!\/)/g, "url($1../");
 }
 
+/**
+ * The build settings app.js is given: the app reads each through import.meta.env, which a script bundled for a page
+ * opened as a file doesn't have. Drafts show only in a review build (PUBLIC_ISKONI_DRAFTS=1), as on the site.
+ * `content` lists the files of our content the copy carries, by their paths under content/ (see carries()).
+ */
+export function appDefines(env, content = []) {
+  return {
+    "import.meta.env.PUBLIC_ISKONI_STANDALONE": '"1"',
+    "import.meta.env.PUBLIC_ISKONI_DRAFTS": env.PUBLIC_ISKONI_DRAFTS === "1" ? '"1"' : '""',
+    "import.meta.env.PUBLIC_ISKONI_CONTENT": JSON.stringify(JSON.stringify(content)),
+    "import.meta.env.BASE_URL": '"/"',
+    "import.meta.env.PROD": "true",
+    "import.meta.env.DEV": "false",
+    "process.env.NODE_ENV": '"production"',
+  };
+}
+
 const README = (name) => `Iskoni: the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word.
 
 To read, open index.html in this folder with your web browser (double-click it). Everything is in
@@ -123,6 +140,7 @@ async function main() {
     writeFileSync(join(site, rel), page);
   }
   dataScripts(site, "data");
+  const content = files(join(site, "content")).filter((rel) => rel.endsWith(".json"));
   dataScripts(site, "content");
   writeFileSync(join(site, "version.js"), dataScript("version.js", readFileSync(join(site, "version.json"), "utf8")));
   for (const gone of ["version.json", "data-files.json", "manifest.webmanifest"]) rmSync(join(site, gone), { force: true });
@@ -136,13 +154,7 @@ async function main() {
     format: "iife",
     target: "es2020",
     minify: true,
-    define: {
-      "import.meta.env.PUBLIC_ISKONI_STANDALONE": '"1"',
-      "import.meta.env.BASE_URL": '"/"',
-      "import.meta.env.PROD": "true",
-      "import.meta.env.DEV": "false",
-      "process.env.NODE_ENV": '"production"',
-    },
+    define: appDefines(process.env, content),
     banner: { js: "/*! Iskoni (GPL-3.0): https://github.com/cwgilgalad/Iskoni. It includes other projects' code, each under its own license: see licenses.txt. */" },
     logLevel: "warning",
     metafile: true,

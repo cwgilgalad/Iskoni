@@ -146,6 +146,17 @@ test("marking the reading read adds its forms to review", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Mark as read" })).toHaveCount(0);
 });
 
+test("a chapter whose words can't be fetched offline says so, as a chapter of the course", async ({ page }) => {
+  let fail = true;
+  await page.route("**/data/treebank/course.json", (route) => (fail ? route.abort("internetdisconnected") : route.fallback()));
+  await page.goto("chapter/?n=1&s=words");
+  const alert = page.getByRole("alert");
+  await expect(alert).toContainText("This chapter of the course isn't saved on this device yet. Connect to the internet to open it.");
+  fail = false;
+  await alert.getByRole("button", { name: "Try again" }).click();
+  await expect(page.getByRole("heading", { level: 2 })).toHaveText("New words");
+});
+
 test("a chapter that can't be fetched offline says so and offers Try again", async ({ page }) => {
   let fail = true;
   await page.route("**/content/course/03.json", (route) => (fail ? route.abort() : route.fulfill({ json: FIXTURE })));

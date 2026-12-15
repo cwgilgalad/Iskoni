@@ -25,6 +25,7 @@ export const PRECACHE = [
   "data/catalog.json",
   "data/treebank/lexicon.json",
   "data/treebank/greek-lexicon.json",
+  "data/treebank/course.json",
   "content/**/*",
 ];
 

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { cards } from "./idb";
 
 const GOSPELS = [["Matthew", 28], ["Mark", 16], ["Luke", 24], ["John", 21]] as const;
 const book = (page: Page, name: string) => page.getByRole("button", { name });
@@ -15,8 +16,8 @@ test("the home page offers the five books, and a book opens its chapters", async
   await page.goto("./");
   await expect(page).toHaveTitle("Iskoni");
   for (const name of ["Matthew", "Mark", "Luke", "John", "Psalms"]) await expect(book(page, name)).toHaveAttribute("aria-expanded", "false");
-  // no chapter can be seen or reached until its book opens
-  await expect(page.locator("main").getByRole("link")).toHaveCount(0);
+  // no chapter can be seen or reached until its book opens: a newcomer's one link is to the course
+  await expect(page.locator("main").getByRole("link")).toHaveText(["Start the course"]);
   let chapters = 0;
   for (const [name, count] of GOSPELS) {
     await expect((await open(page, name)).getByRole("link")).toHaveCount(count);
@@ -39,6 +40,31 @@ test("the home page offers the five books, and a book opens its chapters", async
   await psalms.getByRole("link", { name: "Psalm 50 (51)", exact: true }).click();
   await expect(page).toHaveURL(/read\/\?c=PS\.50$/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Psalm 50 (51)");
+});
+
+test("the home page offers the course to a newcomer, and continues where you left off", async ({ page }) => {
+  await page.goto("./");
+  const line = page.locator(".course-line");
+  await expect(line).toHaveText("New to Old Church Slavonic? Start the course");
+  await expect(line.getByRole("link", { name: "Start the course" })).toHaveAttribute("href", /\/course\/$/);
+  // a tapped word is progress, though the course isn't started
+  await page.goto("read/?c=MATT.6&v=9");
+  const otche = page.getByRole("group", { name: "Matthew 6:9", exact: true }).locator("button.w").nth(5);
+  await expect(otche).toHaveText("Отьче");
+  await otche.click();
+  await expect.poll(async () => Object.keys(await cards(page))).toContain("w:L18ab257755");
+  await page.goto("./");
+  await expect(line).toHaveText("Start the course · 1 card to review");
+  await expect(line.getByRole("link", { name: "1 card to review" })).toHaveAttribute("href", /\/review\/$/);
+  // a chapter step done
+  await page.goto("chapter/?n=1&s=words");
+  await page.getByRole("button", { name: /^Add these \d+ words to my review$/ }).click();
+  await expect(page.locator(".steps li").nth(1)).toHaveClass(/done/);
+  await page.goto("./");
+  await expect(line).toHaveText("Continue with chapter 1 · 20 cards to review");
+  await expect(line.getByRole("link", { name: "Continue with chapter 1" })).toHaveAttribute("href", /\/chapter\/\?n=1$/);
+  await line.getByRole("link", { name: "20 cards to review" }).click();
+  await expect(page.getByText("20 cards today", { exact: false })).toBeVisible();
 });
 
 test("continue reading returns to the last chapter", async ({ page }) => {

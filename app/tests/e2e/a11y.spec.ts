@@ -1,6 +1,8 @@
 // Accessibility: axe finds nothing against WCAG 2.1 A and AA on any screen, in light and in dark.
+import { readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
+import { cards } from "./idb";
 
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
 
@@ -14,6 +16,34 @@ async function violations(page: Page): Promise<string[]> {
 }
 
 const row = (page: Page, name: string) => page.getByRole("group", { name, exact: true });
+
+/** Serves chapters 1–3's files from tests/e2e/fixtures/course/: the course's own are written in Plan 4. */
+async function chapterFiles(page: Page) {
+  for (const n of ["01", "02", "03"]) {
+    const body = JSON.parse(readFileSync(new URL(`./fixtures/course/${n}.json`, import.meta.url), "utf8"));
+    await page.route(`**/content/course/${n}.json`, (route) => route.fulfill({ json: body }));
+  }
+}
+
+/** Answers whatever an exercise or a check question asks, right or wrong, and goes on; true after the last. */
+async function answerAny(page: Page): Promise<boolean> {
+  const q = page.locator(".exercise");
+  await q.locator(".opt, .verses .word, textarea, input").first().waitFor();
+  if (await q.locator("textarea").count()) {
+    await q.getByRole("textbox", { name: "Your translation" }).fill("A translation of mine.");
+    await q.getByRole("button", { name: "Compare with the model" }).click();
+    await q.getByRole("button", { name: "Mine differs" }).click();
+  } else if (await q.getByRole("textbox", { name: "Your answer" }).count()) {
+    await q.getByRole("textbox", { name: "Your answer" }).fill("а");
+    await q.getByRole("button", { name: "Check" }).click();
+  } else {
+    await q.locator(".opt, .verses .word").first().click();
+  }
+  const go = q.getByRole("button", { name: /^(Next|See how you did)$/ });
+  const last = (await go.textContent()) === "See how you did";
+  await go.click();
+  return last;
+}
 
 for (const theme of ["light", "dark"] as const) {
   test.describe(`in ${theme}`, () => {
@@ -94,6 +124,52 @@ for (const theme of ["light", "dark"] as const) {
       await page.goto("handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes");
       await expect(page.locator(".wordlist tbody tr").first()).toBeVisible();
       expect(await violations(page), "handout").toEqual([]);
+    });
+
+    test("no accessibility violations on the course, testing out, a lesson and a chapter's words", async ({ page }) => {
+      await chapterFiles(page);
+      await page.goto("course/");
+      const testOut = page.getByRole("button", { name: "Test out of Part I" });
+      await expect(testOut).toBeVisible();
+      expect(await violations(page), "course").toEqual([]);
+      await testOut.click();
+      await expect(page.locator(".exercise .prompt")).toBeVisible();
+      expect(await violations(page), "testing out").toEqual([]);
+      await page.goto("chapter/?n=3&s=lesson");
+      await expect(page.locator(".lesson table")).toBeVisible();
+      expect(await violations(page), "a lesson").toEqual([]);
+      await page.goto("chapter/?n=1&s=words");
+      await expect(page.locator(".words li").first()).toBeVisible();
+      expect(await violations(page), "a chapter's words").toEqual([]);
+    });
+
+    test("no accessibility violations in an exercise with its feedback, and in the check's result", async ({ page }) => {
+      await chapterFiles(page);
+      await page.goto("chapter/?n=3&s=exercises");
+      await page.locator(".exercise .opt").first().click();
+      await expect(page.locator(".exercise .fb")).not.toBeEmpty();
+      expect(await violations(page), "an exercise with its feedback").toEqual([]);
+      await page.goto("chapter/?n=3&s=check");
+      await page.getByRole("button", { name: "Start the check" }).click();
+      for (let i = 0; i < 30 && !(await answerAny(page)); i++);
+      await expect(page.locator(".result")).toBeVisible();
+      expect(await violations(page), "the check's result").toEqual([]);
+    });
+
+    test("no accessibility violations in the review: empty, a card's front and its back", async ({ page }) => {
+      await page.goto("review/");
+      await expect(page.getByText("Nothing to review today.")).toBeVisible();
+      expect(await violations(page), "an empty review").toEqual([]);
+      const otche = await reader(page);
+      await otche.click();
+      await expect.poll(async () => Object.keys(await cards(page))).toContain("w:L18ab257755");
+      await page.goto("review/");
+      await page.getByRole("button", { name: "Start" }).click();
+      await expect(page.locator(".rcard .ask")).toBeFocused();
+      expect(await violations(page), "a card's front").toEqual([]);
+      await page.getByRole("button", { name: "Show answer" }).click();
+      await expect(page.getByRole("button", { name: /^Got it/ })).toBeVisible();
+      expect(await violations(page), "a card's back").toEqual([]);
     });
   });
 }

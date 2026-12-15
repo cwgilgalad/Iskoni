@@ -1,6 +1,8 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { expect, test } from "vitest";
 import { scriptPath, standalonePath } from "../../src/lib/standalone";
-import { dataScript, folderName, pageHtml, styleSheet } from "../../scripts/standalone.mjs";
+import { appDefines, dataScript, folderName, pageHtml, styleSheet } from "../../scripts/standalone.mjs";
 
 test("in the copy that opens from its folder, each page is a file beside the others", () => {
   expect(standalonePath("")).toBe("index.html");
@@ -69,4 +71,26 @@ test("the copy's notices say its other projects' code is in app.js", async () =>
   const dir = new URL("../../node_modules/preact", import.meta.url).pathname;
   expect(noticeText([dir], "in app.js")).toMatch(/^Iskoni includes code from the projects below, in app\.js\. Each is\n/);
   expect(noticeText([dir])).toMatch(/^Iskoni includes code from the projects below, in its pages and its service worker\. Each is\n/);
+});
+
+test("the copy's script is given every build setting the app reads, and its drafts follow the build's", () => {
+  const src = new URL("../../src/", import.meta.url).pathname;
+  const read = new Set<string>();
+  const walk = (dir: string) => {
+    for (const e of readdirSync(dir, { withFileTypes: true })) {
+      const path = join(dir, e.name);
+      if (e.isDirectory()) walk(path);
+      else if (/\.tsx?$/.test(e.name)) for (const m of readFileSync(path, "utf8").matchAll(/import\.meta\.env\.([A-Z_]+)/g)) read.add(m[1]!);
+    }
+  };
+  walk(src);
+  expect(read.size).toBeGreaterThan(3);
+  const given = appDefines({});
+  for (const name of read) expect(given, name).toHaveProperty([`import.meta.env.${name}`]);
+  expect(given["import.meta.env.PUBLIC_ISKONI_DRAFTS"]).toBe('""');
+  expect(appDefines({ PUBLIC_ISKONI_DRAFTS: "1" })["import.meta.env.PUBLIC_ISKONI_DRAFTS"]).toBe('"1"');
+  // the content files the copy carries, as a string of JSON, as the site's own variables are strings
+  expect(given["import.meta.env.PUBLIC_ISKONI_CONTENT"]).toBe('"[]"');
+  const listed = appDefines({}, ["course/01.json", "course/outline.json"])["import.meta.env.PUBLIC_ISKONI_CONTENT"];
+  expect(JSON.parse(JSON.parse(listed))).toEqual(["course/01.json", "course/outline.json"]);
 });
