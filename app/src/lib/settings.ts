@@ -44,13 +44,18 @@ const CHOICES = {
 
 /** The saved settings; a value that is missing, broken or from another version is the default. */
 export function readSettings(store: Pick<Storage, "getItem">): Settings {
-  const out: Settings = { ...DEFAULTS };
   let saved: unknown;
   try {
     saved = JSON.parse(store.getItem(KEY) ?? "null");
   } catch {
-    return out;
+    return { ...DEFAULTS };
   }
+  return settingsFrom(saved);
+}
+
+/** Settings as saved, read value by value: a value that is missing, broken or from another version is the default. */
+export function settingsFrom(saved: unknown): Settings {
+  const out: Settings = { ...DEFAULTS };
   if (!saved || typeof saved !== "object" || (saved as { v?: unknown }).v !== 1) return out;
   const s = saved as Record<string, unknown>;
   for (const [key, allowed] of Object.entries(CHOICES) as [keyof typeof CHOICES, readonly string[]][]) {

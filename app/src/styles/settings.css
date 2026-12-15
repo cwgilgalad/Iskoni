@@ -17,6 +17,19 @@
 .settings .sample.church { font-family: "Iskoni Old", "Iskoni Plain", serif; }
 .settings .sample.plain { font-family: var(--font-plain); }
 
+/* Your progress: saving it to a file and loading it, and where it is kept. */
+.your-progress { margin: 2rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.your-progress h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.your-progress p { margin: 0 0 0.75rem; }
+.your-progress .note { font-size: 0.85rem; }
+.your-progress .actions { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; margin: 0 0 0.75rem; }
+.your-progress button {
+  font: inherit; min-height: 2.25rem; padding: 0.25rem 0.9rem; border: 1px solid var(--ink); border-radius: 999px;
+  background: none; color: var(--ink); cursor: pointer;
+}
+.your-progress button[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+.your-progress .said:empty { margin: 0; }
+
 /* Read offline: each collection with its size, what is saved of it, and its download. */
 .offline { margin: 2rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
 .offline h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }

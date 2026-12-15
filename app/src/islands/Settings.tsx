@@ -4,6 +4,7 @@
 import { useEffect, useState } from "preact/hooks";
 import { DEFAULTS, NEW_PER_DAY, readSettings, settingsAttributes, settingsStore, writeSettings, type Settings as Saved } from "../lib/settings";
 import OfflinePanel from "./OfflinePanel";
+import ProgressPanel from "./ProgressPanel";
 
 type Option = { value: string; label: string; hint?: string; sample?: string };
 
@@ -139,6 +140,8 @@ export default function Settings() {
         </div>
       </fieldset>
     </form>
+    {/* a file's settings replace these, and show here at once */}
+    <ProgressPanel onSettings={(saved) => change(saved)} />
     <OfflinePanel />
     </>
   );

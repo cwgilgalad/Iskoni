@@ -4,6 +4,7 @@
 // shown (its word is gone from the data, or a form card's chapter can't be fetched) is skipped and kept.
 import { Fragment } from "preact";
 import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
+import { remindToSave } from "../lib/backup";
 import { cardFace, type Face } from "../lib/cards";
 import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
@@ -33,9 +34,21 @@ type Phase =
   | { at: "start"; count: number; next?: number; stopped: boolean }
   // `answer` holds when each answer would bring the card back, once the answer is shown
   | { at: "card"; card: StoredCard; face: Face; seen: number; total: number; answer?: { missed: string; got: string } }
-  | { at: "done"; next?: number };
+  // `remind` holds when the end reminds the learner to save their progress to a file
+  | { at: "done"; next?: number; remind: boolean };
 
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+/** Whether the end of this review reminds the learner to save their progress to a file, recording that it did. */
+async function reminding(p: Progress, cards: number, now: number): Promise<boolean> {
+  try {
+    const remind = remindToSave(cards, await p.meta<number>("exported"), await p.meta<number>("reminded"), now);
+    if (remind) await p.setMeta("reminded", now);
+    return remind;
+  } catch {
+    return false; // a reminder that can't be recorded would come back every day
+  }
+}
 const parts = (ps: Part[]) => ps.map((p, i) => (p.lang ? <span key={i} lang={p.lang}>{p.text}</span> : p.text));
 
 export default function Review() {
@@ -102,7 +115,8 @@ export default function Review() {
       const now = Date.now();
       const card = nextInSession(s.left, now);
       if (!card) {
-        setPhase({ at: "done", next: nextDue(await store.current!.cards(), now, known) });
+        const cards = await store.current!.cards();
+        setPhase({ at: "done", next: nextDue(cards, now, known), remind: await reminding(store.current!, cards.length, now) });
         break;
       }
       const chapter = card.ctx ? await chapterOf(card.ctx.c) : undefined;
@@ -234,6 +248,12 @@ export default function Review() {
           Done for today.
         </p>
         {phase.next !== undefined && <p class="soft">The next card is due in {durationLabel(Date.now(), phase.next)}.</p>}
+        {phase.remind && (
+          <p class="remind">
+            Your progress lives only in this browser. Save it to a file now and then, in{" "}
+            <a href={`${pageUrl("settings/")}#your-progress`}>Settings</a>.
+          </p>
+        )}
       </div>
     );
   }
