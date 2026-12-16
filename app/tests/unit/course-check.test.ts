@@ -578,3 +578,18 @@ test.skipIf(!hasData)("a story section's record, links, examples and Slavonic ar
     "story, file: the cited word фрьтъ is used nowhere in this file",
   ]);
 });
+
+test.skipIf(!hasData)("a story table's forms are checked against the data", () => {
+  const lesson = withTable().lesson.blocks[3];
+  const s = storyFile();
+  s.sections[3].blocks.push(structuredClone(lesson));
+  expect(storyProblems(s)).toEqual([]);
+  s.sections[3].blocks[1].table.rows[1][1] = "отьць";
+  s.sections[3].blocks[1].table.forms.l = "L0000000000";
+  expect(storyProblems(s)).toEqual(["story, sounds: L0000000000 isn't in the lexicon", "story, sounds: L0000000000 isn't in the lexicon"]); // once per row's grammar, as for a lesson
+  s.sections[3].blocks[1].table.forms.l = FATHER;
+  const swapped = withTable();
+  swapped.lesson.blocks[3].table.rows[1][1] = "отьць";
+  const [lessonSays] = problems(swapped);
+  expect(storyProblems(s)).toEqual([lessonSays.replace("chapter 3, lesson:", "story, sounds:")]);
+});

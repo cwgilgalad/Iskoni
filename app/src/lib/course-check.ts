@@ -168,6 +168,111 @@ function recordProblems(it: { status: Status; checked?: Checked }, say: Say) {
   }
 }
 
+// The checks of a lesson's blocks, which a chapter's lesson and a section of the story share.
+/** Whether a dictionary word is in the lexicon; reported when it is not. */
+const lemmaKnown = (d: CheckData, l: string, say: Say) => {
+  const known = Object.hasOwn(d.lexicon.entries, l);
+  if (!known) say(`${l} isn't in the lexicon`);
+  return known;
+};
+
+/** A word of a passage, by its token id: reported when it isn't one. */
+const within = (t: string, p: Pick<Passage, "c" | "from" | "to" | "ms">, old: OldChapter, words: OldWord[], say: Say): OldWord | undefined => {
+  const w = words.find((x) => x.id === t);
+  if (!w) say(findWord(old, p.ms, t) ? `${t} is outside ${span(p)}` : `${t} isn't a word of ${p.c} in ${p.ms}`);
+  return w;
+};
+
+/** A passage's words, its marks checked; undefined when the passage isn't in the data. */
+const passageOf = (d: CheckData, p: Passage, say: Say): { old: OldChapter; words: OldWord[] } | undefined => {
+  const old = d.chapter(p.c);
+  if (!old) return void say(`${p.c} isn't in the data`);
+  const words = groupsInRange(old, p.ms, p.from, p.to).flatMap((g) => g.w);
+  if (!words.length) return void say(`${span(p)} has no verses in ${p.ms}`);
+  for (const t of p.mark ?? []) within(t, p, old, words, say);
+  return { old, words };
+};
+
+/** Grammar words that are ours: content/grammar/wording.json's words for each position. */
+const oursProblems = (d: CheckData, g: Grammar, say: Say) => {
+  for (const [field, word] of Object.entries(g)) {
+    if (!Object.values(d.wording.values[field] ?? {}).includes(word)) say(`"${word}" isn't one of our words for ${field}`);
+  }
+};
+
+/**
+ * Forms and endings a text calls right or wrong, against the attested forms of its word with its grammar: a right
+ * form is one of them and a right ending ends one; a wrong form is none of them and a wrong ending ends none.
+ * `where` follows the form in what is said, as a table's cell says which one it is.
+ */
+const attestedForms = (d: CheckData, about: { l: string; grammar?: Grammar } | undefined, say: Say) => {
+  if (!about || !lemmaKnown(d, about.l, say) || !about.grammar) return undefined;
+  const g = about.grammar;
+  oursProblems(d, g, say);
+  const forms = (d.forms(about.l) ?? []).filter(([, m]) => fitsGrammar(m, g, d.wording)).map(([s]) => ({ s, key: markKey(s) }));
+  const of = `of ${d.lexicon.entries[about.l].lemma} that is ${said(g)}`;
+  const match = (text: string) => {
+    const key = markKey(text);
+    if (!key) return undefined;
+    return (isEnding(text) ? forms.find((f) => f.key.endsWith(key)) : forms.find((f) => f.key === key))?.s;
+  };
+  return {
+    right(text: string, noun: string, where = "") {
+      if (match(text) === undefined) {
+        say(isEnding(text) ? `the ${noun} ${text}${where} ends no attested form ${of}` : `the ${noun} ${text}${where} isn't an attested form ${of}`);
+      }
+    },
+    wrong(text: string, noun: string) {
+      const m = match(text);
+      if (m !== undefined) {
+        say(isEnding(text) ? `the ${noun} ${text} ends ${m}, an attested form ${of}` : `the ${noun} ${text} is an attested form ${of}`);
+      }
+    },
+  };
+};
+
+/**
+ * A table's forms against the data. A cell's dictionary word is its column's, else its row's, else the table's; its
+ * grammar is its row's and its column's together. A null row or column holds labels, not forms.
+ */
+const tableProblems = (d: CheckData, t: { head: string[]; rows: string[][]; forms?: TableForms }, say: Say) => {
+  const spec = t.forms;
+  if (!spec) return;
+  if (spec.cols && spec.cols.length !== t.head.length) say(`the table's forms give ${spec.cols.length} columns for ${t.head.length}`);
+  if (spec.rows && spec.rows.length !== t.rows.length) say(`the table's forms give ${spec.rows.length} rows for ${t.rows.length}`);
+  const matchers = new Map<string, ReturnType<typeof attestedForms>>();
+  t.rows.forEach((cells, r) => {
+    const row: TableCell | null | undefined = spec.rows?.[r];
+    if (row === null) return;
+    cells.forEach((cell, c) => {
+      const col: TableCell | null | undefined = spec.cols?.[c];
+      if (col === null) return;
+      const l = col?.l ?? row?.l ?? spec.l;
+      const grammar = { ...row?.grammar, ...col?.grammar };
+      const where = ` (row ${r + 1}, column ${c + 1})`;
+      const clash = Object.keys(row?.grammar ?? {}).filter((f) => col?.grammar && f in col.grammar && row?.grammar?.[f] !== col.grammar[f]);
+      if (clash.length) return say(`the table's row ${r + 1} and column ${c + 1} disagree on ${clash.join(", ")}`);
+      const parts = cell.split(/, | \/ /).map((p) => p.trim()).filter((p) => markKey(p) && !p.startsWith("*"));
+      if (!l || !Object.keys(grammar).length) {
+        if (parts.length) say(`the table's cell${where} has no dictionary word or no grammar`);
+        return;
+      }
+      const id = `${l} ${JSON.stringify(grammar)}`;
+      if (!matchers.has(id)) matchers.set(id, attestedForms(d, { l, grammar }, say));
+      for (const p of parts) matchers.get(id)?.right(p, "table's cell", where);
+    });
+  });
+};
+
+/** What a lesson's or a story section's blocks must be: their links go somewhere, their examples are in the data, and their tables' forms are attested. */
+function blockProblems(d: CheckData, blocks: LessonBlock[], say: Say) {
+  linkProblems(blocks.flatMap(blockTexts), d, say);
+  for (const b of blocks) {
+    if ("example" in b) passageOf(d, b.example, say);
+    if ("table" in b) tableProblems(d, b.table, say);
+  }
+}
+
 /**
  * Every problem with a chapter file, each as "chapter 3, <item>: <what is wrong>", where the item is "file", "lesson",
  * "forms" or an exercise's id. None means the file is right as far as the data can tell.
@@ -178,11 +283,10 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   const wd = d.wording;
   const items = [...ch.exercises, ...ch.check];
 
-  const lemma = (l: string, say: Say) => {
-    const known = Object.hasOwn(d.lexicon.entries, l);
-    if (!known) say(`${l} isn't in the lexicon`);
-    return known;
-  };
+  const lemma = (l: string, say: Say) => lemmaKnown(d, l, say);
+  const passage = (p: Passage, say: Say) => passageOf(d, p, say);
+  const ours = (g: Grammar, say: Say) => oursProblems(d, g, say);
+  const attested = (about: { l: string; grammar?: Grammar } | undefined, say: Say) => attestedForms(d, about, say);
 
   /** A word of a chapter, found by its token id in the manuscript the id names. */
   const token = (c: string, t: string, say: Say): OldWord | undefined => {
@@ -193,32 +297,8 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     return found.words[found.at];
   };
 
-  /** A word of a passage, by its token id: reported when it isn't one. */
-  const within = (t: string, p: Pick<Passage, "c" | "from" | "to" | "ms">, old: OldChapter, words: OldWord[], say: Say): OldWord | undefined => {
-    const w = words.find((x) => x.id === t);
-    if (!w) say(findWord(old, p.ms, t) ? `${t} is outside ${span(p)}` : `${t} isn't a word of ${p.c} in ${p.ms}`);
-    return w;
-  };
-
-  /** A passage's words, its marks checked; undefined when the passage isn't in the data. */
-  const passage = (p: Passage, say: Say): { old: OldChapter; words: OldWord[] } | undefined => {
-    const old = d.chapter(p.c);
-    if (!old) return void say(`${p.c} isn't in the data`);
-    const words = groupsInRange(old, p.ms, p.from, p.to).flatMap((g) => g.w);
-    if (!words.length) return void say(`${span(p)} has no verses in ${p.ms}`);
-    for (const t of p.mark ?? []) within(t, p, old, words, say);
-    return { old, words };
-  };
-
   const links = (texts: string[], say: Say) => linkProblems(texts, d, say);
   const record = recordProblems;
-
-  /** Grammar words that are ours: content/grammar/wording.json's words for each position. */
-  const ours = (g: Grammar, say: Say) => {
-    for (const [field, word] of Object.entries(g)) {
-      if (!Object.values(wd.values[field] ?? {}).includes(word)) say(`"${word}" isn't one of our words for ${field}`);
-    }
-  };
 
   const oneRight = (options: { right?: true }[], say: Say) => {
     const right = options.filter((o) => o.right).length;
@@ -230,70 +310,6 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     const marks = p.mark ?? [];
     if (marks.length !== 1) return void say(`needs one word marked, not ${marks.length}`);
     return words?.find((w) => w.id === marks[0]);
-  };
-
-  /**
-   * Forms and endings a text calls right or wrong, against the attested forms of its word with its grammar: a right
-   * form is one of them and a right ending ends one; a wrong form is none of them and a wrong ending ends none.
-   * `where` follows the form in what is said, as a table's cell says which one it is.
-   */
-  const attested = (about: { l: string; grammar?: Grammar } | undefined, say: Say) => {
-    if (!about || !lemma(about.l, say) || !about.grammar) return undefined;
-    const g = about.grammar;
-    ours(g, say);
-    const forms = (d.forms(about.l) ?? []).filter(([, m]) => fitsGrammar(m, g, wd)).map(([s]) => ({ s, key: markKey(s) }));
-    const of = `of ${d.lexicon.entries[about.l].lemma} that is ${said(g)}`;
-    const match = (text: string) => {
-      const key = markKey(text);
-      if (!key) return undefined;
-      return (isEnding(text) ? forms.find((f) => f.key.endsWith(key)) : forms.find((f) => f.key === key))?.s;
-    };
-    return {
-      right(text: string, noun: string, where = "") {
-        if (match(text) === undefined) {
-          say(isEnding(text) ? `the ${noun} ${text}${where} ends no attested form ${of}` : `the ${noun} ${text}${where} isn't an attested form ${of}`);
-        }
-      },
-      wrong(text: string, noun: string) {
-        const m = match(text);
-        if (m !== undefined) {
-          say(isEnding(text) ? `the ${noun} ${text} ends ${m}, an attested form ${of}` : `the ${noun} ${text} is an attested form ${of}`);
-        }
-      },
-    };
-  };
-
-  /**
-   * A table's forms against the data. A cell's dictionary word is its column's, else its row's, else the table's; its
-   * grammar is its row's and its column's together. A null row or column holds labels, not forms.
-   */
-  const table = (t: { head: string[]; rows: string[][]; forms?: TableForms }, say: Say) => {
-    const spec = t.forms;
-    if (!spec) return;
-    if (spec.cols && spec.cols.length !== t.head.length) say(`the table's forms give ${spec.cols.length} columns for ${t.head.length}`);
-    if (spec.rows && spec.rows.length !== t.rows.length) say(`the table's forms give ${spec.rows.length} rows for ${t.rows.length}`);
-    const matchers = new Map<string, ReturnType<typeof attested>>();
-    t.rows.forEach((cells, r) => {
-      const row: TableCell | null | undefined = spec.rows?.[r];
-      if (row === null) return;
-      cells.forEach((cell, c) => {
-        const col: TableCell | null | undefined = spec.cols?.[c];
-        if (col === null) return;
-        const l = col?.l ?? row?.l ?? spec.l;
-        const grammar = { ...row?.grammar, ...col?.grammar };
-        const where = ` (row ${r + 1}, column ${c + 1})`;
-        const clash = Object.keys(row?.grammar ?? {}).filter((f) => col?.grammar && f in col.grammar && row?.grammar?.[f] !== col.grammar[f]);
-        if (clash.length) return say(`the table's row ${r + 1} and column ${c + 1} disagree on ${clash.join(", ")}`);
-        const parts = cell.split(/, | \/ /).map((p) => p.trim()).filter((p) => markKey(p) && !p.startsWith("*"));
-        if (!l || !Object.keys(grammar).length) {
-          if (parts.length) say(`the table's cell${where} has no dictionary word or no grammar`);
-          return;
-        }
-        const id = `${l} ${JSON.stringify(grammar)}`;
-        if (!matchers.has(id)) matchers.set(id, attested({ l, grammar }, say));
-        for (const p of parts) matchers.get(id)?.right(p, "table's cell", where);
-      });
-    });
   };
 
   /** The answers of a task are exactly the passage's words with its grammar: each answer has it, and no other word does. */
@@ -396,11 +412,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   // The lesson: its record, its links and its examples.
   const lesson = at("lesson");
   record(ch.lesson, lesson);
-  links(ch.lesson.blocks.flatMap(blockTexts), lesson);
-  for (const b of ch.lesson.blocks) {
-    if ("example" in b) passage(b.example, lesson);
-    if ("table" in b) table(b.table, lesson);
-  }
+  blockProblems(d, ch.lesson.blocks, lesson);
 
   // The guide notes, each named by its number, as the verdicts name them
   const guides = ch.guide ?? [];
@@ -505,17 +517,8 @@ export function checkStory(s: Story, d: CheckData): string[] {
   for (const x of s.sections) {
     const say = at(x.id);
     recordProblems(x, say);
-    linkProblems(texts(x), d, say);
-    for (const b of x.blocks) {
-      if (!("example" in b)) continue;
-      const old = d.chapter(b.example.c);
-      if (!old) say(`${b.example.c} isn't in the data`);
-      else {
-        const words = groupsInRange(old, b.example.ms, b.example.from, b.example.to).flatMap((g) => g.w);
-        if (!words.length) say(`${span(b.example)} has no verses in ${b.example.ms}`);
-        for (const t of b.example.mark ?? []) if (!words.some((w) => w.id === t)) say(`${t} isn't a word of ${span(b.example)} in ${b.example.ms}`);
-      }
-    }
+    linkProblems([x.h], d, say);
+    blockProblems(d, x.blocks, say);
   }
   const cited: Cited[] = s.cited ?? [];
   const citedKeys = new Set(cited.map((c) => markKey(c.text)));
