@@ -3,13 +3,15 @@
 // calls right is right in the data, and every one it calls wrong is wrong. It also keeps each item's status honest:
 // an item says no more about its checking than its record shows. tests/unit/course-content.test.ts runs it on every
 // course file, on every `npm test`.
+import { fingerprint } from "../../scripts/fingerprint.mjs";
 import { findWord } from "./cards";
-import { groupsInRange, linkTargets, parseLink, type Link } from "./course";
+import { CU, groupsInRange, linkTargets, parseLink, plainText, type Link } from "./course";
 import { fold, markKey } from "./fold";
 import { describe, FIELDS, type Wording } from "./grammar";
 import { greekText } from "./notes";
 import type {
   Catalog,
+  Cited,
   CourseChapter,
   CourseOutline,
   Exercise,
@@ -22,6 +24,8 @@ import type {
   Passage,
   Status,
   Checked,
+  TableCell,
+  TableForms,
 } from "./types";
 
 /** What the check reads: the dictionary, our grammar wording, the catalog, the outline, old chapters and forms. */
@@ -32,6 +36,8 @@ export type CheckData = {
   outline: CourseOutline;
   chapter(c: string): OldChapter | undefined;
   forms(lemma: string): [string, string, number][] | undefined;
+  /** Whether a mark key (`markKey`) is that of any old word's `rd` or `ms`, or of any today's word's `f`. */
+  attested(key: string): boolean;
 };
 
 type Field = (typeof FIELDS)[number];
@@ -50,6 +56,53 @@ const span = (p: Passage) => (p.to === undefined || p.to === p.from ? `${p.c}:${
 const said = (g: Grammar) => Object.values(g).join(" ");
 const named = (w: OldWord) => `${w.rd} (${w.id})`;
 const isEnding = (text: string) => text.trimStart().startsWith("-");
+
+/** A piece of Slavonic in a text: a word, or a letter, an ending, a stem or a reconstruction, which are no words. */
+export type SlavonicWord = { text: string; kind: "word" | "letter" | "ending" | "stem" | "reconstruction" };
+
+// A run of Slavonic letters with its marks, and the * or - just before it and the - just after it.
+const SLAVONIC = new RegExp(`(\\*|-)?([${CU}][${CU}\\p{M}]*)(-)?`, "gu");
+const MARK = /\p{M}/u;
+
+/** The Slavonic of a text read as plain text, run by run, each told from the others by what is written around it. */
+export function slavonicWords(text: string): SlavonicWord[] {
+  const out: SlavonicWord[] = [];
+  for (const [, before, run, after] of plainText(text).matchAll(SLAVONIC)) {
+    const letters = Array.from(run).filter((c) => !MARK.test(c));
+    if (!letters.length) continue;
+    const one = letters.length === 1 || letters.join("").toLowerCase() === "оу";
+    const kind = before === "*" ? "reconstruction" : before === "-" ? "ending" : after ? "stem" : one ? "letter" : "word";
+    out.push({ text: run, kind });
+  }
+  return out;
+}
+
+/**
+ * The words among these texts that are in none of the data's texts and not cited, as written, each once, in order.
+ * `cited` holds the mark keys of the cited texts.
+ */
+export function unaccounted(texts: readonly string[], attested: (key: string) => boolean, cited: ReadonlySet<string>): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const w of texts.flatMap(slavonicWords)) {
+    const key = markKey(w.text);
+    if (w.kind !== "word" || !key || seen.has(key) || attested(key) || cited.has(key)) continue;
+    seen.add(key);
+    out.push(w.text);
+  }
+  return out;
+}
+
+/**
+ * An exercise's texts in which Slavonic must be accounted for: every inline text, every option, the first typed
+ * answer and every wrong answer. The other spellings of an answer are what learners may type, and aren't checked.
+ */
+function slavonicTexts(e: Exercise): string[] {
+  const texts = exerciseTexts(e);
+  if ("options" in e) texts.push(...e.options.map((o) => o.text));
+  if (e.kind === "type") texts.push(e.answers[0], ...(e.wrong ?? []).map((w) => w.text));
+  return texts;
+}
 
 /** A lesson block's texts that may hold links: its heading, paragraph, list items, table or example note. */
 function blockTexts(b: LessonBlock): string[] {
@@ -133,10 +186,16 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     }
   };
 
-  /** "A note never claims more checking than its record shows." */
+  /**
+   * "A note never claims more checking than its record shows", and an item that was checked is the item that was
+   * checked: its record's hash is its fingerprint.
+   */
   const record = (it: { status: Status; checked?: Checked }, say: Say) => {
     if (it.status === "checked" && it.checked?.by !== "specialist") say(`says "checked" but has no specialist's record`);
     if (it.status === "ai-checked" && it.checked?.by !== "ai") say(`says "ai-checked" but has no record of the AI check`);
+    if (it.status !== "draft" && it.checked && it.checked.hash !== fingerprint(it)) {
+      say("changed since it was checked: check it again, or mark it draft");
+    }
   };
 
   /** Grammar words that are ours: content/grammar/wording.json's words for each position. */
@@ -159,11 +218,11 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   };
 
   /**
-   * Forms and endings an exercise calls right or wrong, against the attested forms of its word with its grammar: a
-   * right form is one of them and a right ending ends one; a wrong form is none of them and a wrong ending ends none.
+   * Forms and endings a text calls right or wrong, against the attested forms of its word with its grammar: a right
+   * form is one of them and a right ending ends one; a wrong form is none of them and a wrong ending ends none.
+   * `where` follows the form in what is said, as a table's cell says which one it is.
    */
-  const attested = (e: { about?: { l: string; grammar?: Grammar } }, say: Say) => {
-    const about = e.about;
+  const attested = (about: { l: string; grammar?: Grammar } | undefined, say: Say) => {
     if (!about || !lemma(about.l, say) || !about.grammar) return undefined;
     const g = about.grammar;
     ours(g, say);
@@ -175,9 +234,9 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
       return (isEnding(text) ? forms.find((f) => f.key.endsWith(key)) : forms.find((f) => f.key === key))?.s;
     };
     return {
-      right(text: string, noun: string) {
+      right(text: string, noun: string, where = "") {
         if (match(text) === undefined) {
-          say(isEnding(text) ? `the ${noun} ${text} ends no attested form ${of}` : `the ${noun} ${text} isn't an attested form ${of}`);
+          say(isEnding(text) ? `the ${noun} ${text}${where} ends no attested form ${of}` : `the ${noun} ${text}${where} isn't an attested form ${of}`);
         }
       },
       wrong(text: string, noun: string) {
@@ -189,6 +248,37 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     };
   };
 
+  /**
+   * A table's forms against the data. A cell's dictionary word is its column's, else its row's, else the table's; its
+   * grammar is its row's and its column's together. A null row or column holds labels, not forms.
+   */
+  const table = (t: { head: string[]; rows: string[][]; forms?: TableForms }, say: Say) => {
+    const spec = t.forms;
+    if (!spec) return;
+    if (spec.cols && spec.cols.length !== t.head.length) say(`the table's forms give ${spec.cols.length} columns for ${t.head.length}`);
+    if (spec.rows && spec.rows.length !== t.rows.length) say(`the table's forms give ${spec.rows.length} rows for ${t.rows.length}`);
+    const matchers = new Map<string, ReturnType<typeof attested>>();
+    t.rows.forEach((cells, r) => {
+      const row: TableCell | null | undefined = spec.rows?.[r];
+      if (row === null) return;
+      cells.forEach((cell, c) => {
+        const col: TableCell | null | undefined = spec.cols?.[c];
+        if (col === null) return;
+        const l = col?.l ?? row?.l ?? spec.l;
+        const grammar = { ...row?.grammar, ...col?.grammar };
+        const where = ` (row ${r + 1}, column ${c + 1})`;
+        const parts = cell.split(/, | \/ /).map((p) => p.trim()).filter((p) => markKey(p) && !p.startsWith("*"));
+        if (!l || !Object.keys(grammar).length) {
+          if (parts.length) say(`the table's cell${where} has no dictionary word or no grammar`);
+          return;
+        }
+        const id = `${l} ${JSON.stringify(grammar)}`;
+        if (!matchers.has(id)) matchers.set(id, attested({ l, grammar }, say));
+        for (const p of parts) matchers.get(id)?.right(p, "table's cell", where);
+      });
+    });
+  };
+
   const exercise = (e: Exercise, say: Say) => {
     record(e, say);
     links(exerciseTexts(e), say);
@@ -196,13 +286,13 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
 
     if (e.kind === "choose") {
       oneRight(e.options, say);
-      const forms = attested(e, say);
+      const forms = attested(e.about, say);
       for (const o of e.options) {
         if (o.right) forms?.right(o.text, "right option");
         else forms?.wrong(o.text, "wrong option");
       }
     } else if (e.kind === "type") {
-      const forms = attested(e, say);
+      const forms = attested(e.about, say);
       const [first, ...others] = e.answers;
       forms?.right(first, "answer");
       for (const a of others) if (fold(a) !== fold(first)) say(`the answer ${a} isn't another spelling of ${first}`);
@@ -273,7 +363,10 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   const lesson = at("lesson");
   record(ch.lesson, lesson);
   links(ch.lesson.blocks.flatMap(blockTexts), lesson);
-  for (const b of ch.lesson.blocks) if ("example" in b) passage(b.example, lesson);
+  for (const b of ch.lesson.blocks) {
+    if ("example" in b) passage(b.example, lesson);
+    if ("table" in b) table(b.table, lesson);
+  }
 
   // The forms the reading adds to review: words of the chapter's reading.
   const forms = at("forms");
@@ -286,5 +379,22 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   }
 
   for (const e of items) exercise(e, at(e.id));
+
+  // The Slavonic: every word is in the data's texts or cited, and every citation is needed.
+  const cited: Cited[] = ch.cited ?? [];
+  const citedKeys = new Set(cited.map((c) => markKey(c.text)));
+  const unknown = (item: string, texts: string[]) => {
+    for (const word of unaccounted(texts, d.attested, citedKeys)) {
+      at(item)(`the Slavonic word ${word} is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction`);
+    }
+  };
+  const lessonTexts = ch.lesson.blocks.flatMap(blockTexts);
+  unknown("lesson", lessonTexts);
+  for (const e of items) unknown(e.id, slavonicTexts(e));
+  const used = new Set([...lessonTexts, ...items.flatMap(slavonicTexts)].flatMap(slavonicWords).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
+  for (const c of cited) {
+    if (d.attested(markKey(c.text))) at("file")(`the cited word ${c.text} is in the data's texts`);
+    else if (!used.has(markKey(c.text))) at("file")(`the cited word ${c.text} is used nowhere in this file`);
+  }
   return out;
 }

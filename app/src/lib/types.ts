@@ -57,6 +57,12 @@ export type CourseWord = CourseWords["chapters"][string][number];
 export type Status = CourseChapter["lesson"]["status"];
 export type Checked = NonNullable<CourseChapter["lesson"]["checked"]>;
 export type LessonBlock = CourseChapter["lesson"]["blocks"][number];
+/** A table block of a lesson, and what its `forms` say its cells are. */
+export type LessonTable = Extract<LessonBlock, { table: unknown }>["table"];
+export type TableForms = NonNullable<LessonTable["forms"]>;
+export type TableCell = NonNullable<NonNullable<TableForms["rows"]>[number]>;
+/** A Slavonic word a file uses that the data's texts lack, with the reason. */
+export type Cited = NonNullable<CourseChapter["cited"]>[number];
 export type Exercise = CourseChapter["exercises"][number];
 export type ExerciseKind = Exercise["kind"];
 export type Passage = NonNullable<Exercise["show"]>;

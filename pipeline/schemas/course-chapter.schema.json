@@ -18,6 +18,7 @@
         "blocks": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/block"}}
       }
     },
+    "cited": {"$ref": "#/$defs/cited"},
     "forms": {
       "description": "words of the reading that join review as form cards when the reading is marked read",
       "type": "array",
@@ -42,16 +43,33 @@
     "checked": {
       "description": "who checked the item, when, and against what",
       "type": "object",
-      "required": ["by", "refs", "date"],
+      "required": ["by", "refs", "date", "hash"],
       "additionalProperties": false,
       "properties": {
         "by": {"enum": ["ai", "specialist"]},
         "name": {"type": "string", "minLength": 1},
         "refs": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
-        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "hash": {"description": "the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked", "type": "string", "pattern": "^[0-9a-f]{16}$"}
       },
       "if": {"properties": {"by": {"const": "specialist"}}},
       "then": {"required": ["name"]}
+    },
+    "cited": {
+      "description": "Slavonic words this file uses that the data's texts lack, and why",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "why"],
+        "additionalProperties": false,
+        "properties": {"text": {"type": "string", "minLength": 1}, "why": {"type": "string", "minLength": 1}}
+      }
+    },
+    "cell": {
+      "description": "what a row's or a column's cells are: a dictionary word, grammar, or both",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {"l": {"$ref": "#/$defs/lemmaId"}, "grammar": {"$ref": "#/$defs/grammar"}}
     },
     "inline": {"type": "string", "minLength": 1, "description": "text with *em*, **strong** and [links](read:MATT.6.9@zogr)"},
     "chapterKey": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$"},
@@ -107,7 +125,17 @@
            "properties": {
              "caption": {"$ref": "#/$defs/inline"},
              "head": {"type": "array", "minItems": 1, "items": {"type": "string"}},
-             "rows": {"type": "array", "minItems": 1, "items": {"type": "array", "minItems": 1, "items": {"type": "string"}}}
+             "rows": {"type": "array", "minItems": 1, "items": {"type": "array", "minItems": 1, "items": {"type": "string"}}},
+             "forms": {
+               "description": "what the cells are, so that the build checks each against the data's forms; a null row or column holds labels",
+               "type": "object",
+               "additionalProperties": false,
+               "properties": {
+                 "l": {"$ref": "#/$defs/lemmaId"},
+                 "rows": {"type": "array", "items": {"oneOf": [{"$ref": "#/$defs/cell"}, {"type": "null"}]}},
+                 "cols": {"type": "array", "items": {"oneOf": [{"$ref": "#/$defs/cell"}, {"type": "null"}]}}
+               }
+             }
            }}}},
         {"type": "object", "required": ["example"], "additionalProperties": false,
          "properties": {"example": {"$ref": "#/$defs/passage"}, "note": {"$ref": "#/$defs/inline"}}}

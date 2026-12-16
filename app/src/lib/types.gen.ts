@@ -68,6 +68,10 @@ export interface CourseChapter {
        */
       refs: string[];
       date: string;
+      /**
+       * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
     };
     /**
      * @minItems 1
@@ -107,6 +111,30 @@ export interface CourseChapter {
              * @minItems 1
              */
             rows: string[][];
+            /**
+             * what the cells are, so that the build checks each against the data's forms; a null row or column holds labels
+             */
+            forms?: {
+              l?: string;
+              rows?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+              cols?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+            };
           };
         }
       | {
@@ -131,6 +159,13 @@ export interface CourseChapter {
     )[];
   };
   /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  /**
    * words of the reading that join review as form cards when the reading is marked read
    */
   forms?: {
@@ -153,6 +188,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -221,6 +260,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -299,6 +342,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -361,6 +408,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -431,6 +482,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -487,6 +542,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -542,6 +601,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -610,6 +673,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -688,6 +755,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -750,6 +821,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -820,6 +895,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -876,6 +955,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)

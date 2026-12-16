@@ -1,118 +1,122 @@
 {
- "schema": 1,
- "n": 1,
- "lesson": {
-  "status": "ai-checked",
-  "checked": {
-   "by": "ai",
-   "refs": [
-    "A test fixture: no real check was made"
-   ],
-   "date": "2026-12-15"
+  "schema": 1,
+  "n": 1,
+  "lesson": {
+    "status": "ai-checked",
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "fixture for the end-to-end tests"
+      ],
+      "date": "2026-12-16",
+      "hash": "f672309678a22704"
+    },
+    "blocks": [
+      {
+        "p": "The old letters and their names."
+      }
+    ]
   },
-  "blocks": [
-   {
-    "p": "The old letters and their names."
-   }
+  "exercises": [],
+  "check": [
+    {
+      "id": "check-yat",
+      "kind": "choose",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "3e1047093788243c"
+      },
+      "prompt": "Which letter is yat?",
+      "options": [
+        {
+          "text": "ѣ",
+          "right": true,
+          "why": "ѣ is yat, as in грѣшъникоу, \"sinner\"."
+        },
+        {
+          "text": "ѧ",
+          "why": "ѧ is little yus."
+        },
+        {
+          "text": "ꙑ",
+          "why": "ꙑ is yery."
+        }
+      ],
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598860"
+      }
+    },
+    {
+      "id": "check-big-yus",
+      "kind": "choose",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "8fa0ffbc5d4528ef"
+      },
+      "prompt": "Which letter is big yus?",
+      "options": [
+        {
+          "text": "ѫ",
+          "right": true,
+          "why": "ѫ is big yus, as in бѫди, \"be\"."
+        },
+        {
+          "text": "ѧ",
+          "why": "ѧ is little yus."
+        },
+        {
+          "text": "ѣ",
+          "why": "ѣ is yat."
+        }
+      ],
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598858"
+      }
+    },
+    {
+      "id": "check-yery",
+      "kind": "choose",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "6fa17c750ede6859"
+      },
+      "prompt": "Which word has yery?",
+      "options": [
+        {
+          "text": "мꙑтарь",
+          "right": true,
+          "why": "мꙑтарь, \"tax collector\", has yery, ꙑ."
+        },
+        {
+          "text": "мьнѣ",
+          "why": "мьнѣ has the front yer, ь, and yat, ѣ."
+        },
+        {
+          "text": "боже",
+          "why": "боже has no yery."
+        }
+      ],
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:797219"
+      }
+    }
   ]
- },
- "exercises": [],
- "check": [
-  {
-   "id": "check-yat",
-   "kind": "choose",
-   "status": "ai-checked",
-   "checked": {
-    "by": "ai",
-    "refs": [
-     "A test fixture: no real check was made"
-    ],
-    "date": "2026-12-15"
-   },
-   "prompt": "Which letter is yat?",
-   "options": [
-    {
-     "text": "ѣ",
-     "right": true,
-     "why": "ѣ is yat, as in грѣшъникоу, \"sinner\"."
-    },
-    {
-     "text": "ѧ",
-     "why": "ѧ is little yus."
-    },
-    {
-     "text": "ꙑ",
-     "why": "ꙑ is yery."
-    }
-   ],
-   "review": {
-    "c": "LUKE 18",
-    "t": "marianus:598860"
-   }
-  },
-  {
-   "id": "check-big-yus",
-   "kind": "choose",
-   "status": "ai-checked",
-   "checked": {
-    "by": "ai",
-    "refs": [
-     "A test fixture: no real check was made"
-    ],
-    "date": "2026-12-15"
-   },
-   "prompt": "Which letter is big yus?",
-   "options": [
-    {
-     "text": "ѫ",
-     "right": true,
-     "why": "ѫ is big yus, as in бѫди, \"be\"."
-    },
-    {
-     "text": "ѧ",
-     "why": "ѧ is little yus."
-    },
-    {
-     "text": "ѣ",
-     "why": "ѣ is yat."
-    }
-   ],
-   "review": {
-    "c": "LUKE 18",
-    "t": "marianus:598858"
-   }
-  },
-  {
-   "id": "check-yery",
-   "kind": "choose",
-   "status": "ai-checked",
-   "checked": {
-    "by": "ai",
-    "refs": [
-     "A test fixture: no real check was made"
-    ],
-    "date": "2026-12-15"
-   },
-   "prompt": "Which word has yery?",
-   "options": [
-    {
-     "text": "мꙑтарь",
-     "right": true,
-     "why": "мꙑтарь, \"tax collector\", has yery, ꙑ."
-    },
-    {
-     "text": "мьнѣ",
-     "why": "мьнѣ has the front yer, ь, and yat, ѣ."
-    },
-    {
-     "text": "боже",
-     "why": "боже has no yery."
-    }
-   ],
-   "review": {
-    "c": "LUKE 18",
-    "t": "marianus:797219"
-   }
-  }
- ]
 }

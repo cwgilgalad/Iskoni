@@ -1,7 +1,8 @@
 // The build's check of our course content against the data: every token and word id, every form an exercise calls
 // right or wrong, and every grammar label. Synthetic chapters against the real data (Matthew 6:9–10 in Zographensis).
 import { expect, test } from "vitest";
-import { checkChapter, fitsGrammar } from "../../src/lib/course-check";
+import { fingerprint } from "../../scripts/fingerprint.mjs";
+import { checkChapter, fitsGrammar, slavonicWords, unaccounted } from "../../src/lib/course-check";
 import type { CourseChapter } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, wording } from "./helpers";
@@ -9,13 +10,14 @@ import { hasData, wording } from "./helpers";
 const FATHER = "L18ab257755"; // отьць
 const LORD = "Lab8811847c"; // господь
 const VOCATIVE = { case: "vocative", number: "singular" };
-const ai = { by: "ai", refs: ["a published grammar"], date: "2026-12-15" };
+const ai = { by: "ai", refs: ["a published grammar"], date: "2026-12-15", hash: "0000000000000000" };
 const verse9 = (mark?: string[]) => ({ c: "MATT 6", from: 9, ms: "zogr", ...(mark ? { mark } : {}) });
 
 /** Chapter 3 with one item of each kind, every one of them right. */
 const clean = (): any => ({
   schema: 1,
   n: 3,
+  cited: [{ text: "господе", why: "the o-stem vocative, a mistake the exercise teaches against" }],
   lesson: {
     status: "ai-checked",
     checked: ai,
@@ -58,8 +60,15 @@ const clean = (): any => ({
   ],
 });
 
+/** Every record's hash set to its item's fingerprint, as `mark-checked` leaves them. */
+function stamp(ch: any): any {
+  for (const it of [ch.lesson, ...ch.exercises, ...ch.check]) if (it.checked) it.checked = { ...it.checked, hash: fingerprint(it) };
+  return ch;
+}
+
 const item = (ch: any, id: string) => [...ch.exercises, ...ch.check].find((e: { id: string }) => e.id === id);
-const problems = (ch: any) => checkChapter(ch as CourseChapter, checkData());
+/** The problems with a chapter whose records, whatever was edited, match their items. */
+const problems = (ch: any) => checkChapter(stamp(ch) as CourseChapter, checkData());
 
 test.skipIf(!hasData)("a clean chapter has no problems", () => {
   expect(problems(clean())).toEqual([]);
@@ -229,4 +238,135 @@ test.skipIf(!hasData)("ids are used once, and the chapter is one of the course's
   lost.n = 31;
   lost.forms = [];
   expect(problems(lost)).toEqual(["chapter 31, file: the outline has no chapter 31"]);
+});
+
+test.skipIf(!hasData)("an item changed after its check is reported", () => {
+  const ch = stamp(clean());
+  expect(checkChapter(ch, checkData())).toEqual([]);
+  item(ch, "vocative-of-lord").prompt = "The vocative of господь, please?";
+  ch.lesson.blocks[0].h = "Calling on the Father";
+  expect(checkChapter(ch, checkData())).toEqual([
+    "chapter 3, lesson: changed since it was checked: check it again, or mark it draft",
+    "chapter 3, vocative-of-lord: changed since it was checked: check it again, or mark it draft",
+  ]);
+  item(ch, "vocative-of-lord").status = "draft";
+  delete item(ch, "vocative-of-lord").checked;
+  ch.lesson.status = "draft";
+  delete ch.lesson.checked;
+  expect(checkChapter(ch, checkData())).toEqual([]);
+});
+
+test("the Slavonic words of a text are told from its letters, endings, stems and reconstructions", () => {
+  const kinds = (t: string) => slavonicWords(t).map((w) => `${w.kind}:${w.text}`);
+  expect(kinds("Отьче нашь, ст҃и́тсѧ, the ending -е, the stem ст҃-, the letter ѫ, *дѹша")).toEqual([
+    "word:Отьче", "word:нашь", "word:ст҃и́тсѧ", "ending:е", "stem:ст҃", "letter:ѫ", "reconstruction:дѹша",
+  ]);
+  expect(kinds("the letters оу and ѡ̑ and the **bold** [отьць](word:L18ab257755)")).toEqual(["letter:оу", "letter:ѡ̑", "word:отьць"]);
+  expect(kinds("Greek πάτερ and English only")).toEqual([]);
+});
+
+test.skipIf(!hasData)("words the data lacks are listed once, in order, unless cited", () => {
+  const d = checkData();
+  const none = new Set<string>();
+  expect(unaccounted(["Отьче кракозѧбра", "ѫ -е *дѹша ст҃-", "а кракозѧбра ѿ҄ѣзъ"], d.attested, none)).toEqual(["кракозѧбра", "ѿ҄ѣзъ"]);
+  expect(unaccounted(["Отьче кракозѧбра ѿ҄ѣзъ"], d.attested, new Set(["кракозѧбра"]))).toEqual(["ѿ҄ѣзъ"]);
+});
+
+test.skipIf(!hasData)("a lesson's Slavonic words are found in the data's texts, cited, or marked", () => {
+  const ch = clean();
+  ch.lesson.blocks.push({ p: "Отьче нашь, ст҃и́тсѧ, the ending -е, the stem ст҃-, the letter ѫ, *дѹша" });
+  expect(problems(ch)).toEqual([]);
+  ch.lesson.blocks.push({ p: "кракозѧбра" });
+  expect(problems(ch)).toEqual([
+    "chapter 3, lesson: the Slavonic word кракозѧбра is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
+  ch.cited.push({ text: "кракозѧбра", why: "an invented word, for the example" });
+  expect(problems(ch)).toEqual([]);
+});
+
+test.skipIf(!hasData)("every inline text, option and answer is read for Slavonic words", () => {
+  const ch = clean();
+  item(ch, "vocative-of-lord").prompt = "The vocative of кракозѧбра?";
+  item(ch, "type-father").wrong[0].text = "дрѹгозѧбра";
+  item(ch, "type-father").answers.push("отьчѣ"); // another spelling, which learners may type: not checked
+  ch.lesson.blocks.push({ table: { caption: "съвѧзъ", head: ["a"], rows: [["б"]] } });
+  expect(problems(ch)).toEqual([
+    "chapter 3, lesson: the Slavonic word съвѧзъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+    "chapter 3, vocative-of-lord: the Slavonic word кракозѧбра is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+    "chapter 3, type-father: the Slavonic word дрѹгозѧбра is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
+});
+
+test.skipIf(!hasData)("a cited word the data's texts have, or one the file never uses, is reported", () => {
+  const ch = clean();
+  ch.cited.push({ text: "Отьче", why: "no need" }, { text: "фрьтъ", why: "the name of the letter ф" });
+  expect(problems(ch)).toEqual([
+    "chapter 3, file: the cited word Отьче is in the data's texts",
+    "chapter 3, file: the cited word фрьтъ is used nowhere in this file",
+  ]);
+});
+
+/** Chapter 3's lesson with a table of the forms of отьць. */
+function withTable(): any {
+  const ch = clean();
+  ch.lesson.blocks.push({
+    table: {
+      head: ["", "Singular"],
+      rows: [["Nominative", "отьць"], ["Vocative", "отьче"]],
+      forms: {
+        l: FATHER,
+        rows: [{ grammar: { case: "nominative" } }, { grammar: { case: "vocative" } }],
+        cols: [null, { grammar: { number: "singular" } }],
+      },
+    },
+  });
+  return ch;
+}
+
+test.skipIf(!hasData)("a table of forms is checked cell by cell against the attested forms", () => {
+  expect(problems(withTable())).toEqual([]);
+
+  const swapped = withTable();
+  swapped.lesson.blocks[3].table.rows[1][1] = "отьць";
+  expect(problems(swapped)).toEqual([
+    "chapter 3, lesson: the table's cell отьць (row 2, column 2) isn't an attested form of отьць that is vocative singular",
+  ]);
+
+  const ending = withTable();
+  ending.lesson.blocks[3].table.rows[1][1] = "-е, -а";
+  expect(problems(ending)).toEqual([
+    "chapter 3, lesson: the table's cell -а (row 2, column 2) ends no attested form of отьць that is vocative singular",
+  ]);
+
+  const many = withTable();
+  many.lesson.blocks[3].table.rows[1][1] = "отьче / *отьчь";
+  expect(problems(many)).toEqual([]);
+});
+
+test.skipIf(!hasData)("a table's forms need a dictionary word and grammar, and as many columns as the head", () => {
+  const lost = withTable();
+  const forms = lost.lesson.blocks[3].table.forms;
+  delete forms.l;
+  forms.rows[0] = { l: FATHER, grammar: { case: "nominative" } };
+  expect(problems(lost)).toEqual(["chapter 3, lesson: the table's cell (row 2, column 2) has no dictionary word or no grammar"]);
+
+  const bare = withTable();
+  bare.lesson.blocks[3].table.forms = { l: FATHER, rows: [{}, {}], cols: [null, {}] };
+  expect(problems(bare)).toEqual([
+    "chapter 3, lesson: the table's cell (row 1, column 2) has no dictionary word or no grammar",
+    "chapter 3, lesson: the table's cell (row 2, column 2) has no dictionary word or no grammar",
+  ]);
+
+  const wide = withTable();
+  wide.lesson.blocks[3].table.forms.cols.push(null);
+  expect(problems(wide)).toEqual(["chapter 3, lesson: the table's forms give 3 columns for 2"]);
+});
+
+test.skipIf(!hasData)("Slavonic options and answers are checked even with no dictionary word to ask about", () => {
+  const ch = clean();
+  ch.check.push({ id: "check-unasked", kind: "choose", status: "draft", prompt: "Which?", review: { l: FATHER },
+                  options: [{ text: "кракозѧбра", right: true, why: "invented" }, { text: "Отьче", why: "real" }] });
+  expect(problems(ch)).toEqual([
+    "chapter 3, check-unasked: the Slavonic word кракозѧбра is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
 });

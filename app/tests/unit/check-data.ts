@@ -3,13 +3,17 @@
 import { readFileSync } from "node:fs";
 import type { CheckData } from "../../src/lib/course-check";
 import { chapterFiles } from "../../src/lib/data";
-import type { Catalog, CourseOutline, FormsShard, Lexicon, OldChapter } from "../../src/lib/types";
+import { markKey } from "../../src/lib/fold";
+import type { Catalog, CourseOutline, ElisChapter, FormsShard, Lexicon, OldChapter } from "../../src/lib/types";
 import { readData, wording } from "./helpers";
 
 /** One of our content files, content/<rel>. */
 export function readContent<T>(rel: string): T {
   return JSON.parse(readFileSync(new URL(`../../../content/${rel}`, import.meta.url), "utf8")) as T;
 }
+
+// Every attested mark key: all of the data's old and Elizabeth Bible words, read once for all the tests of a file.
+let keys: Set<string> | undefined;
 
 /** The data the check reads, each chapter and shard of forms read once. */
 export function checkData(): CheckData {
@@ -28,6 +32,22 @@ export function checkData(): CheckData {
         chapters.set(c, path ? readData<OldChapter>(path) : undefined);
       }
       return chapters.get(c);
+    },
+    attested(key) {
+      if (!keys) {
+        const found = new Set<string>();
+        for (const c of catalog.chapters) {
+          const files = chapterFiles(c);
+          const old = files.old && readData<OldChapter>(files.old);
+          for (const ws of Object.values(old ? old.manuscripts : {})) {
+            for (const g of ws) for (const w of g.w) found.add(markKey(w.rd)).add(markKey(w.ms));
+          }
+          const elis = files.elis && readData<ElisChapter>(files.elis);
+          for (const u of elis ? elis.units : []) for (const w of u.w) found.add(markKey(w.f));
+        }
+        keys = found;
+      }
+      return keys.has(key);
     },
     forms(l) {
       const shard = l.slice(1, 3);

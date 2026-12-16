@@ -15,18 +15,18 @@ test("the public build shows no drafts by default", () => {
 
 test("an AI-checked item says a specialist hasn't checked it yet", () => {
   expect(statusNote({ status: "ai-checked" })).toBe("Not yet checked by a specialist");
-  expect(statusNote({ status: "ai-checked", checked: { by: "ai", refs: ["Lunt 2001, §4.2"], date: "2026-12-20" } }))
+  expect(statusNote({ status: "ai-checked", checked: { by: "ai", refs: ["Lunt 2001, §4.2"], date: "2026-12-20", hash: "0123456789abcdef" } }))
     .toBe("Not yet checked by a specialist");
 });
 
 test("a checked item names who checked it and against what", () => {
-  expect(statusNote({ status: "checked", checked: { by: "specialist", name: "A. Reviewer", refs: ["Lunt 2001, §6.3"], date: "2027-01-10" } }))
+  expect(statusNote({ status: "checked", checked: { by: "specialist", name: "A. Reviewer", refs: ["Lunt 2001, §6.3"], date: "2027-01-10", hash: "0123456789abcdef" } }))
     .toBe("Checked by A. Reviewer against Lunt 2001, §6.3");
-  expect(statusNote({ status: "checked", checked: { by: "specialist", name: "A. Reviewer", refs: ["Lunt 2001, §6.3", "SJS"], date: "2027-01-10" } }))
+  expect(statusNote({ status: "checked", checked: { by: "specialist", name: "A. Reviewer", refs: ["Lunt 2001, §6.3", "SJS"], date: "2027-01-10", hash: "0123456789abcdef" } }))
     .toBe("Checked by A. Reviewer against Lunt 2001, §6.3; SJS");
   expect(statusNote({ status: "checked" })).toBe("Checked by a specialist");
   // a record that says only an AI checked it never reads as a specialist's check
-  expect(statusNote({ status: "checked", checked: { by: "ai", refs: ["Lunt 2001"], date: "2026-12-20" } }))
+  expect(statusNote({ status: "checked", checked: { by: "ai", refs: ["Lunt 2001"], date: "2026-12-20", hash: "0123456789abcdef" } }))
     .toBe("Not yet checked by a specialist");
 });
 

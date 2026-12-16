@@ -1,0 +1,63 @@
+// scripts/mark-checked.mjs: it applies the second AI's verdicts to a content file, changing nothing but statuses and
+// check records, each tied to its item's fingerprint.
+import { spawnSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { expect, test } from "vitest";
+import { fingerprint } from "../../scripts/fingerprint.mjs";
+import { tmpDir } from "./helpers";
+
+const SCRIPT = fileURLToPath(new URL("../../scripts/mark-checked.mjs", import.meta.url));
+const spec = { by: "specialist", name: "A. Specialist", refs: ["a grammar"], date: "2026-12-01", hash: "0123456789abcdef" };
+const chapter = () => ({
+  schema: 1,
+  n: 3,
+  lesson: { status: "draft", blocks: [{ p: "Отьче" }] },
+  exercises: [{ id: "e1", kind: "choose", status: "draft", prompt: "Which?", options: [{ text: "a", right: true, why: "x" }, { text: "b", why: "y" }] }],
+  check: [{ id: "c1", kind: "choose", status: "checked", checked: spec, prompt: "Which?", options: [{ text: "a", right: true, why: "x" }, { text: "b", why: "y" }] }],
+});
+
+/** Runs the script in a temporary folder that holds the chapter and the verdicts. */
+function run(verdicts: unknown) {
+  const dir = tmpDir({ "03.json": JSON.stringify(chapter(), null, 1), "verdicts.json": JSON.stringify(verdicts) });
+  const run = spawnSync(process.execPath, [SCRIPT, "03.json", "verdicts.json"], { cwd: dir, encoding: "utf8" });
+  return { run, text: readFileSync(join(dir, "03.json"), "utf8"), before: JSON.stringify(chapter(), null, 1) };
+}
+
+test("marking a chapter's items records the AI check with each item's fingerprint", () => {
+  const { run: r, text } = run({ date: "2027-01-04", pass: { lesson: ["Ref A"] }, fail: { e1: "the option b is no mistake" } });
+  expect(r.status, r.stderr).toBe(0);
+  const body = JSON.parse(text);
+  expect(body.lesson.status).toBe("ai-checked");
+  expect(body.lesson.checked).toEqual({ by: "ai", refs: ["Ref A"], date: "2027-01-04", hash: fingerprint(chapter().lesson) });
+  expect(body.exercises[0]).toEqual(chapter().exercises[0]);
+  expect(body.check[0]).toEqual(chapter().check[0]);
+  expect(text).toBe(`${JSON.stringify(body, null, 2)}\n`);
+  expect(r.stdout).toContain("lesson");
+});
+
+test("an exercise and a check item are marked by id, with the hash of the item as it is", () => {
+  const verdicts = { date: "2027-01-04", pass: { e1: ["Ref A", "Ref B"] } };
+  const { run: r, text } = run(verdicts);
+  expect(r.status, r.stderr).toBe(0);
+  const e1 = JSON.parse(text).exercises[0];
+  expect(e1.status).toBe("ai-checked");
+  expect(e1.checked).toEqual({ by: "ai", refs: ["Ref A", "Ref B"], date: "2027-01-04", hash: fingerprint(chapter().exercises[0]) });
+});
+
+test("marking refuses an unknown item and never replaces a specialist's check", () => {
+  for (const bad of [
+    { date: "2027-01-04", pass: { e9: ["Ref A"] } },
+    { date: "2027-01-04", pass: { lesson: ["Ref A"], c1: ["Ref A"] } },
+    { date: "2027-01-04", pass: { lesson: ["Ref A"] }, fail: { e9: "no such item" } },
+    { pass: { lesson: ["Ref A"] } },
+    { date: "2027-01-04", pass: { lesson: [] } },
+    { date: "2027-01-04", pass: { lesson: ["Ref A"] }, fail: { lesson: "also failed" } },
+  ]) {
+    const { run: r, text, before } = run(bad);
+    expect(r.status, JSON.stringify(bad)).toBe(1);
+    expect(r.stderr).not.toBe("");
+    expect(text, JSON.stringify(bad)).toBe(before);
+  }
+});

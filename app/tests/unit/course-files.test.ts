@@ -68,7 +68,7 @@ const chapter = (): any => ({
   n: 3,
   lesson: {
     status: "ai-checked",
-    checked: { by: "ai", refs: ["Lunt 2001, §4.2"], date: "2026-12-20" },
+    checked: { by: "ai", refs: ["Lunt 2001, §4.2"], date: "2026-12-20", hash: "0123456789abcdef" },
     blocks: [
       { h: "Calling on God" },
       { p: "The *vocative* calls: Отьче." },
