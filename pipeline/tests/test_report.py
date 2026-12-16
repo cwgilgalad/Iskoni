@@ -138,3 +138,11 @@ def test_the_course_words_are_counted_with_their_share_of_the_text():
     assert course_summary(outline, course, lexicon) == {
         "stage 1": {"chapters": "1–2", "words": 1, "share": 0.6},
         "all": {"chapters": "1–3", "words": 2, "share": 0.9}}
+
+
+@pytest.mark.sources
+def test_the_report_says_how_many_of_todays_words_are_checked(reported):
+    out, ctx, report = reported
+    assert report["todays_checked"] == {"checked": 0, "words": len(ctx.news), "share": 0.0}
+    text = (out / "reports/build-report.md").read_text("utf-8")
+    assert f"Today's words checked: 0 of {len(ctx.news):,} (0.0%)" in text

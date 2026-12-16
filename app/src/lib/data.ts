@@ -61,11 +61,12 @@ export function getJson<T>(path: string, root: "data" | "content" = "data"): Pro
   return pending as Promise<T>;
 }
 
-/** The chapter's bundle files that exist, as the catalog says. */
-export function chapterFiles(c: CatalogChapter): { old?: string; elis?: string; public?: string } {
+/** The chapter's bundle files that exist, as the catalog says. The links between old and today's words are the full notes' facts. */
+export function chapterFiles(c: CatalogChapter): { old?: string; links?: string; elis?: string; public?: string } {
   const [book, n] = c.key.split(" ");
-  const files: { old?: string; elis?: string; public?: string } = {};
+  const files: { old?: string; links?: string; elis?: string; public?: string } = {};
   if (c.files.old) files.old = `treebank/old/${book}/${n}.json`;
+  if (c.files.links) files.links = `treebank/links/${book}/${n}.json`;
   if (c.files.elis) files.elis = `ponomar/elis/${book}/${n}.json`;
   if (c.files.public) files.public = `public/text/${book}/${n}.json`;
   return files;

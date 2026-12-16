@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import unicodedata
 from collections import Counter, defaultdict
-from collections.abc import Iterable, Mapping
+from collections.abc import Collection, Iterable, Mapping
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -112,20 +112,32 @@ def _is_citation_form(pos: str, morph: str) -> bool:
 
 
 def todays_headwords(tags: Mapping[str, CarriedTag], news: Mapping[str, str],
-                     entries: Mapping[str, LexiconEntry]) -> dict[str, str]:
+                     entries: Mapping[str, LexiconEntry],
+                     checked: Collection[str] = frozenset()) -> dict[str, str]:
     """Lemma id -> the first word of today's text, in canonical order, that shows the lemma's
     most frequent form among today's words that carry the lemma in its citation form.
 
-    `news` is today's word id -> the form it shows. The list points at a word rather than copy
+    `news` is today's word id -> the form it shows. `checked` holds the ids of words of checked
+    units: a lemma with such a word takes its headword from them alone, since their grammar is
+    checked, and any other lemma from all its words. The list points at a word rather than copy
     its spelling: it is derived from the treebank, so it may not hold the GPL text."""
     votes: defaultdict[str, Counter[str]] = defaultdict(Counter)
+    sure: defaultdict[str, Counter[str]] = defaultdict(Counter)
     first: dict[tuple[str, str], str] = {}
     for word_id, tag in sorted(tags.items(), key=lambda kv: todays_word_order(kv[0])):
         if tag.lemma_id in entries and word_id in news and _is_citation_form(tag.pos, tag.morph):
-            votes[tag.lemma_id][news[word_id]] += 1
-            first.setdefault((tag.lemma_id, news[word_id]), word_id)
-    return {lid: first[lid, min(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0]]
-            for lid, counts in votes.items()}
+            shown = news[word_id]
+            votes[tag.lemma_id][shown] += 1
+            if word_id in checked:
+                sure[tag.lemma_id][shown] += 1
+            first.setdefault((tag.lemma_id, shown, word_id in checked), word_id)
+    out = {}
+    for lid, counts in votes.items():
+        pick = sure.get(lid)
+        counted, is_checked = (pick, True) if pick else (counts, False)
+        form = min(counted.items(), key=lambda kv: (-kv[1], kv[0]))[0]
+        out[lid] = first[lid, form, is_checked]
+    return out
 
 
 def _accentless(word: str) -> str:

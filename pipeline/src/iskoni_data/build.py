@@ -15,6 +15,7 @@ name its words by id only.
 """
 from __future__ import annotations
 
+import json
 import shutil
 import tomllib
 from collections import Counter, defaultdict
@@ -89,6 +90,7 @@ from iskoni_data.sources import ELIS_DIR, SPELLING_TEXTS, load_pins, source_root
 from iskoni_data.text.abbrev import STATUSES, AbbrevTable, is_abbreviated
 from iskoni_data.text.fold import fold, mark_key
 from iskoni_data.text.reading import expand_todays, reading_form, shown_reading
+from iskoni_data.today import apply_today, checked_words, load_today
 
 GOSPELS = BOOK_ORDER[:4]
 GOSPEL_MANUSCRIPTS = tuple(GOSPEL_TEXTS)          # marianus, then zogr: the order they are read
@@ -121,6 +123,8 @@ class LinkUnit:
     news: list[NewWord]
     pairs: list[Pair] = field(default_factory=list)
     tags: dict[str, CarriedTag] = field(default_factory=dict)
+    status: str | None = None           # of the hand work on this unit (data-src/treebank/today)
+    checked: dict | None = None         # its check record
 
 
 @dataclass
@@ -147,6 +151,7 @@ class BuildContext:
     lexicon: dict[str, LexiconEntry] = field(default_factory=dict)
     occurrences: dict[str, list[tuple[str, str]]] = field(default_factory=dict)
     headwords: dict[str, str] = field(default_factory=dict)      # lemma id -> today's word id
+    headwords_checked: list[str] = field(default_factory=list)   # lemma ids whose headword is checked
     glosses: dict[str, dict] = field(default_factory=dict)
     outline: list[OutlineChapter] = field(default_factory=list)
     course: dict[int, list[dict]] = field(default_factory=dict)  # chapter -> the words it teaches
@@ -417,6 +422,12 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     # 7. The dictionary, occurrences and today's headwords.
     every_token = [t for ms in MANUSCRIPTS for t in ctx.tokens[ms]]
     ctx.lexicon = build_lexicon(every_token, ctx.greek)
+    work = load_today(repo, repo / bundles.SCHEMAS)
+    if only is None and (unknown := sorted(set(work) - set(chapters))):
+        raise ValueError(f"hand-made files for chapters the data doesn't have: {unknown}")
+    wording = json.loads((repo / "content/grammar/wording.json").read_text("utf-8"))
+    apply_today(ctx.units, {c: w for c, w in work.items() if c in built}, ctx.olds, ctx.news,
+                ctx.lexicon, wording)
     ctx.coverage = coverage(ctx.lexicon)
     anchor: dict[tuple[str, str], str] = {}
     for chapter in chapters:
@@ -426,7 +437,9 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     ctx.occurrences = occurrences((t, anchor[(t.source, str(t.ref))]) for t in every_token)
     word_forms = _word_forms(ctx.olds[t.id] for t in every_token)
     shown = {i: n.shown for i, n in ctx.news.items() if not is_abbreviated(n.shown)}
-    ctx.headwords = todays_headwords(ctx.tags, shown, ctx.lexicon)
+    sure = checked_words(ctx.units)
+    ctx.headwords = todays_headwords(ctx.tags, shown, ctx.lexicon, sure)
+    ctx.headwords_checked = sorted(lid for lid, word in ctx.headwords.items() if word in sure)
     ctx.glosses, ctx.greek_missing = greek_glosses(ctx.lexicon, dodson, aliases)
 
     # 8. The words each chapter of the course teaches, from its readings: a partial build reads
@@ -482,7 +495,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
     writer.write("treebank/lexicon.json", "lexicon",
                  {"entries": {i: bundles.lexicon_entry(e) for i, e in ctx.lexicon.items()}})
-    writer.write("treebank/headwords.json", "headwords", {"today": ctx.headwords})
+    writer.write("treebank/headwords.json", "headwords",
+                 {"today": ctx.headwords, "checked": ctx.headwords_checked})
     writer.write("treebank/course.json", "course",
                  {"chapters": {str(n): words for n, words in ctx.course.items()}})
     shards: dict[str, dict[str, list[list[str]]]] = defaultdict(dict)
@@ -555,7 +569,8 @@ def _old_bundle(chapter: str, groups: Mapping[str, Sequence[VerseGroup]],
 def _link_record(u: LinkUnit) -> dict:
     record = {"refs": list(u.refs), "old": u.old, "pairs": [bundles.pair(p) for p in u.pairs]}
     tags = {word: bundles.tag(t) for word, t in u.tags.items()}
-    return {**record, **({"tags": tags} if tags else {})}
+    hand = {"status": u.status, **({"checked": u.checked} if u.checked else {})} if u.status else {}
+    return {**record, **({"tags": tags} if tags else {}), **hand}
 
 
 def _public_texts(chapter: str, maps: Mapping[str, VerseMap],

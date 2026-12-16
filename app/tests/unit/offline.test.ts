@@ -28,7 +28,7 @@ const chapter = (key: string, old = true) =>
   ({ key, files: { old, elis: true, public: true, links: old }, gaps: [], old: [], verses: 1 }) as unknown as Catalog["chapters"][number];
 
 describe.skipIf(!hasData)("with the data the site serves", () => {
-  test("collections hold every file the catalog names, and nothing from links/", () => {
+  test("collections hold every file the catalog names, links included", () => {
     const catalog = readData<Catalog>("catalog.json")!;
     const files = listed(DATA);
     const c = collections(catalog, files);
@@ -41,7 +41,7 @@ describe.skipIf(!hasData)("with the data the site serves", () => {
     }
     const all = [...c.gospels.paths, ...c.psalter.paths, ...c.dictionary.paths];
     expect(new Set(all).size).toBe(all.length);
-    expect(all.filter((p) => p.includes("links/"))).toEqual([]);
+    expect(all.filter((p) => p.includes("links/")).length).toBe(catalog.chapters.filter((c) => c.files.links).length);
     const exists = new Set(files.map((f) => f.path));
     expect(all.filter((p) => !exists.has(p))).toEqual([]);
     // the dictionary is every file of the occurrences, forms and both searches
@@ -50,6 +50,24 @@ describe.skipIf(!hasData)("with the data the site serves", () => {
     // the files the app keeps with itself are in no collection
     for (const kept of ["catalog.json", "treebank/lexicon.json", "treebank/greek-lexicon.json"]) expect(all).not.toContain(kept);
   });
+});
+
+test("the Gospels download holds the links between old and today's words", () => {
+  const root = tmpDir({
+    "treebank/links/MATT/6.json": "123456",
+    "treebank/links/PS/50.json": "1234567",
+    "treebank/old/MATT/6.json": "1",
+    "treebank/old/PS/50.json": "1",
+  });
+  const catalog = { chapters: [chapter("MATT 1", false), chapter("MATT 6"), chapter("PS 50")], texts: {} } as unknown as Catalog;
+  const c = collections(catalog, dataFiles(root));
+  // each download holds the links of its own chapters, and a chapter without them names none
+  expect(c.gospels.paths).toContain("treebank/links/MATT/6.json");
+  expect(c.gospels.paths).not.toContain("treebank/links/PS/50.json");
+  expect(c.psalter.paths).toContain("treebank/links/PS/50.json");
+  expect(c.gospels.paths.filter((p) => p.includes("links/"))).toEqual(["treebank/links/MATT/6.json"]);
+  expect(c.gospels.bytes).toBe(6 + 1);
+  expect(c.psalter.bytes).toBe(7 + 1);
 });
 
 test("sizes add up from data-files.json", () => {
@@ -82,8 +100,15 @@ test("sizes add up from data-files.json", () => {
   const catalog = { chapters: [chapter("MATT 1", false), chapter("MATT 6"), chapter("PS 50")], texts: {} } as unknown as Catalog;
   const c = collections(catalog, files);
   expect(c.gospels).toEqual({
-    paths: ["ponomar/elis/MATT/1.json", "public/text/MATT/1.json", "treebank/old/MATT/6.json", "ponomar/elis/MATT/6.json", "public/text/MATT/6.json"],
-    bytes: 1 + 2 + 3 + 4 + 5,
+    paths: [
+      "ponomar/elis/MATT/1.json",
+      "public/text/MATT/1.json",
+      "treebank/old/MATT/6.json",
+      "treebank/links/MATT/6.json",
+      "ponomar/elis/MATT/6.json",
+      "public/text/MATT/6.json",
+    ],
+    bytes: 1 + 2 + 3 + "links are not read by the app".length + 4 + 5,
   });
   expect(c.psalter.bytes).toBe(6 + 7 + 8);
   expect(c.dictionary.bytes).toBe(1 + 2 + 3 + 4);

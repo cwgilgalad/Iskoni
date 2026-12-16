@@ -33,11 +33,17 @@ function storyItems(body) {
   return new Map(body.sections.map((s) => [s.id, s]));
 }
 
+/** The units of a chapter's hand-made file of today's words (data-src/treebank/today), each named by its first verse. */
+function unitItems(body) {
+  return new Map(Object.entries(body.units));
+}
+
 /** The items of a content file by name, by the kind of file it is. */
 function itemsOf(body) {
   if (body && typeof body === "object" && "lesson" in body && "exercises" in body) return chapterItems(body);
   if (body && typeof body === "object" && body.words && typeof body.words === "object" && !Array.isArray(body.words)) return meaningItems(body);
   if (body && typeof body === "object" && Array.isArray(body.sections)) return storyItems(body);
+  if (body && typeof body === "object" && typeof body.chapter === "string" && body.units && typeof body.units === "object" && !Array.isArray(body.units)) return unitItems(body);
   throw new Refusal("this file is not a kind of content file that mark-checked knows");
 }
 

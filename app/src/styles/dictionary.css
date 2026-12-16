@@ -2,6 +2,8 @@
 .dictionary h1 { font-size: 1.4rem; font-weight: 600; margin: 0.25rem 0 0.25rem; }
 .dictionary h1.headword { font-family: var(--font-old); font-size: 2.1rem; font-weight: normal; }
 .dictionary h1 sup { font-family: var(--serif); font-size: 0.45em; margin-left: 0.1em; }
+.dictionary .todays { margin: 0 0 0.25rem; color: var(--soft); }
+.dictionary .todays .cu { font-family: var(--font-today); font-size: 1.2em; }
 .dictionary .pos { margin: 0; color: var(--soft); }
 .dictionary .freq { margin: 0.1rem 0 1rem; color: var(--soft); font-size: 0.9rem; }
 .dictionary h2 { font-size: 1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }

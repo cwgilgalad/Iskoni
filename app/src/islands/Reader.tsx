@@ -17,6 +17,7 @@ import { buildRows, englishText, type Layers, type Row as RowData } from "../lib
 import { oldShown } from "../lib/shown";
 import { DEFAULTS, readSettings, settingsStore, writeSettings, type Settings } from "../lib/settings";
 import { isShown } from "../lib/status";
+import { loadHeadwords, loadLinks, todayFacts, todayFile } from "../lib/today";
 import type { Catalog, CatalogChapter, CourseChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
 import ChapterNav from "./ChapterNav";
 import DataError from "./DataError";
@@ -144,14 +145,24 @@ export default function Reader() {
   // The dictionary is loaded when Interlinear needs the Greek a word usually translates, or a note
   // on an old word opens; the Greek lexicon and our grammar wording, when such a note opens
   const oldNote = note?.target.kind === "old";
-  const lexicon = useLazy<Lexicon>(loadLexicon, (settings.interlinear && !!data?.layers.old) || oldNote);
-  const greekLexicon = useLazy(loadGreekLexicon, oldNote);
-  // our meanings, where one is shown: under a word of Interlinear, and in a note on an old word. Without them the Greek
-  // meaning shows.
-  const meanings = useLazy(loadMeanings, (settings.interlinear && !!data?.layers.old) || oldNote);
-  const noted = note?.target.kind === "old" ? note.target.word : undefined;
-  const ours = noted ? shownMeaning(meanings.value, noted.l) : undefined;
-  const wording = useLazy(loadWording, oldNote);
+  // The links between old and today's words are fetched when a note on one of today's words opens. Where its unit has
+  // been checked the note is a full one, which needs the dictionary like an old word's; otherwise it is the short note.
+  const todayNote = note?.target.kind === "today";
+  const linksFile = data ? chapterFiles(data.chapter).links : undefined;
+  const links = useLazy(() => loadLinks(linksFile!), todayNote && !!linksFile);
+  const facts = todayNote && note ? todayFacts(note.target.word.id, links.value) : undefined;
+  const fullToday = !!facts && isShown(facts.unit);
+  const needsDictionary = oldNote || fullToday;
+  const lexicon = useLazy<Lexicon>(loadLexicon, (settings.interlinear && !!data?.layers.old) || needsDictionary);
+  const greekLexicon = useLazy(loadGreekLexicon, needsDictionary);
+  // our meanings, where one is shown: under a word of Interlinear, and in a note on an old word or a checked word of
+  // today's text. Without them the Greek meaning shows.
+  const meanings = useLazy(loadMeanings, (settings.interlinear && !!data?.layers.old) || needsDictionary);
+  const headwords = useLazy(loadHeadwords, fullToday);
+  // the dictionary word of the note, whose meaning of ours a report names
+  const notedL = note?.target.kind === "old" ? note.target.word.l : fullToday ? facts?.tag?.l : undefined;
+  const ours = notedL ? shownMeaning(meanings.value, notedL) : undefined;
+  const wording = useLazy(loadWording, needsDictionary);
 
   const rows = useMemo(
     () => (data ? buildRows(data.chapter, data.layers, { ms: params?.ms, english: settings.english }) : []),
@@ -274,6 +285,18 @@ export default function Reader() {
     setNote(undefined);
     if (returnFocus && id) passage.current?.querySelector<HTMLElement>(`[data-id="${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
   }, []);
+
+  // Opening the note on the old word a today's word matches replaces the note on today's word. A word that isn't in
+  // the passage (the other manuscript is read) can't be opened.
+  const oldOpener = (id: string): (() => void) | undefined => {
+    for (const row of rows) {
+      for (const g of row.old?.groups ?? []) {
+        const word = g.w.find((w) => w.id === id);
+        if (word && row.old) return () => onOpen({ kind: "old", word, ms: row.old!.ms }, row);
+      }
+    }
+    return undefined;
+  };
 
   const replaceAddress = (p: ReadParams) => {
     if (p.chapter) history.replaceState(history.state, "", readUrl({ chapter: p.chapter, verse: p.verse, ms: p.ms, ch: p.ch, today: p.today }));
@@ -408,8 +431,13 @@ export default function Reader() {
           report={{
             what: note.target.kind === "old" ? "word note" : "today's word note",
             where: rowName(chapter.key, note.row.label),
-            // a word note whose meaning is ours also names our file of meanings and the dictionary word, to correct them
-            ids: ours && noted ? [noted.id, noted.l, MEANINGS_FILE] : [note.target.word.id],
+            // a note on a word of today's text that shows its unit's hand work also names the file and the unit; a note
+            // whose meaning is ours also names our file of meanings and the dictionary word, to correct them
+            ids: [
+              note.target.word.id,
+              ...(fullToday && facts?.unit.hand ? [todayFile(chapter.key), facts.unit.key] : []),
+              ...(ours && notedL ? [notedL, MEANINGS_FILE] : []),
+            ],
             shown: note.target.kind === "old" ? oldShown(note.target.word, settings.spelling) : note.target.word.f,
             page: new URL(readUrl({ chapter: chapter.key, verse: note.row.refs.length ? verseOf(note.row.refs[0]) : undefined, ms }), location.href).href,
           }}
@@ -430,7 +458,21 @@ export default function Reader() {
               meanings={meanings}
             />
           ) : note.target.kind === "today" ? (
-            <TodayNote word={note.target.word} texts={texts} />
+            <TodayNote
+              word={note.target.word}
+              texts={texts}
+              chapter={chapter.key}
+              links={linksFile ? links : undefined}
+              facts={facts}
+              lex={lexicon}
+              glex={greekLexicon}
+              wording={wording}
+              meanings={meanings}
+              headwords={headwords}
+              old={layers.old}
+              spelling={settings.spelling}
+              oldOpener={oldOpener}
+            />
           ) : null}
         </Note>
       )}

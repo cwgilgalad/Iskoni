@@ -13,6 +13,7 @@ from iskoni_data import validate
 from iskoni_data.build import GOSPEL_MANUSCRIPTS, MANUSCRIPTS, BuildContext
 from iskoni_data.course import OutlineChapter
 from iskoni_data.lexicon import LexiconEntry
+from iskoni_data.today import checked_words
 
 TOP = 50                             # the most frequent spellings still not written out
 BOOK_NAMES = {"MATT": "Matthew", "MARK": "Mark", "LUKE": "Luke", "JOHN": "John", "PS": "Psalms"}
@@ -22,7 +23,8 @@ STATUSES = ("`plain`: not abbreviated. `numeral`: a letter numeral, read as a nu
             "the same word in the same grammatical form. `rule` and `draft`: written out by a rule "
             "or a first draft, waiting for a reviewer. `checked` and `exception`: confirmed or "
             "written by a reviewer.")
-FOUND = {"rule": "Found by rule", "suggested": "Suggested, for a writer to check"}
+FOUND = {"rule": "Found by rule", "suggested": "Suggested, for a writer to check",
+         "hand": "Written by hand"}
 
 
 def write_report(out: Path, ctx: BuildContext, problems: list[str]) -> None:
@@ -63,6 +65,7 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
         "match_rates": {book: round(rate, 4) for book, rate in rates.items()},
         "todays_match_rates": {book: round(rate, 4)
                                for book, rate in validate.todays_match_rates(ctx).items()},
+        "todays_checked": _checked_share(len(checked_words(ctx.units)), len(ctx.news)),
         "floors": dict(validate.FLOORS),
         "below_floor": [book for book, floor in validate.FLOORS.items()
                         if book in rates and rates[book] < floor],
@@ -97,6 +100,10 @@ def course_summary(outline: Sequence[OutlineChapter], course: Mapping[int, list[
 
 def _share(linked: int, words: int) -> dict:
     return {"linked": linked, "words": words, "share": round(linked / words, 4) if words else 0.0}
+
+
+def _checked_share(checked: int, words: int) -> dict:
+    return {"checked": checked, "words": words, "share": round(checked / words, 4) if words else 0.0}
 
 
 def _counted(values: Iterable[str]) -> dict[str, int]:
@@ -154,6 +161,11 @@ def render_markdown(report: Mapping, titles: Mapping[str, str]) -> str:
                      f"{report['todays_match_rates'][book]:.1%} | "
                      f"{'—' if floor is None else f'{floor:.0%}'} | "
                      f"{'no' if book in report['below_floor'] else 'yes'} |")
+
+    done = report["todays_checked"]
+    lines += ["", (f"Today's words checked: {done['checked']:,} of {done['words']:,} "
+                   f"({done['share']:.1%}). Only words in a unit that has passed its check show "
+                   "their full note in the public app.")]
 
     differences = report["differences"]
     lines += ["", "## Differences between old and today's words", "", "| Type | Pairs |", "|---|---:|"]

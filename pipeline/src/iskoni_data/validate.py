@@ -148,7 +148,7 @@ def _references(bodies: Mapping[str, dict]) -> list[str]:
             found = _link_references(rel, body, chapter, old_ids[chapter], new_ids[chapter],
                                      lexicon)
         elif rel == "treebank/headwords.json":
-            found = _headword_references(rel, body["today"], lexicon, new_ids)
+            found = _headword_references(rel, body, lexicon, new_ids)
         elif rel == "treebank/course.json":
             found = course_references(rel, body, lexicon, old_lemmas)
         elif rel.startswith("treebank/occ/"):
@@ -190,7 +190,7 @@ def _link_references(rel: str, body: Mapping, chapter: str, olds: set[str], news
             if word not in news:
                 problems.append(f"{rel}: a tag is on today's word {word}, "
                                 f"which isn't in {new_words}")
-            if tag["from"] not in olds:
+            if "from" in tag and tag["from"] not in olds:
                 problems.append(f"{rel}: the tag on {word} comes from old word {tag['from']}, "
                                 f"which isn't in {old_words}")
             if tag["l"] not in lexicon:
@@ -199,11 +199,14 @@ def _link_references(rel: str, body: Mapping, chapter: str, olds: set[str], news
     return problems
 
 
-def _headword_references(rel: str, today: Mapping[str, str], lexicon: set[str],
+def _headword_references(rel: str, body: Mapping, lexicon: set[str],
                          news: Mapping[str, set[str]]) -> list[str]:
     """Each lemma is in the dictionary, and points at a word that the chapter file its id
-    names has: the app finds the word there."""
+    names has: the app finds the word there. Each lemma said to be checked has a headword."""
+    today = body["today"]
     problems = _lemmas(rel, today, lexicon)
+    problems += [f"{rel}: lemma {lid} is said to have a checked headword, but has none"
+                 for lid in sorted(set(body["checked"]) - set(today))]
     for lid, word in sorted(today.items()):
         book, number, _ = word.split(".", 2)
         chapter = f"{book} {number}"
@@ -340,7 +343,8 @@ def _rates(ctx: BuildContext, today: bool) -> dict[str, float]:
     for u in ctx.units:
         book = u.chapter.split()[0]
         words[book] += len(u.news if today else u.olds)
-        linked[book] += sum(len(p.new if today else p.old) for p in u.pairs if p.score >= MATCH)
+        linked[book] += sum(len(p.new if today else p.old) for p in u.pairs
+                            if p.score >= MATCH and p.old and p.new)
     return {book: linked[book] / words[book] if words[book] else 0.0
             for book in sorted(words, key=BOOK_ORDER.index)}
 

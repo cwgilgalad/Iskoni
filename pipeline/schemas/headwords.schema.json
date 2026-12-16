@@ -3,7 +3,7 @@
   "title": "Today's headwords: data/treebank/headwords.json",
   "description": "CC BY-NC-SA 4.0. Lemma id -> the word of the Elizabeth Bible, by id, that shows the lemma in its dictionary form as the text most often spells it: the first such word in Bible order. The app shows that word as data/ponomar/elis gives it (its e where es is corpus, checked or exception, otherwise its f). Today's words are named by id only, so the list copies none of the GPL text. A candidate for a reviewer.",
   "type": "object",
-  "required": ["schema", "today"],
+  "required": ["schema", "today", "checked"],
   "additionalProperties": false,
   "properties": {
     "schema": {"const": 1},
@@ -12,6 +12,12 @@
       "propertyNames": {"pattern": "^L[0-9a-f]{10}$"},
       "additionalProperties": {"type": "string",
                                "pattern": "^(MATT|MARK|LUKE|JOHN|PS)\\.[0-9]+\\.[0-9]+:[0-9]+$"}
+    },
+    "checked": {
+      "description": "The lemma ids whose headword is a word of a checked unit of today's words (data-src/treebank/today): the app prints today's headword only for these. The rest show the old headword.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^L[0-9a-f]{10}$"}
     }
   }
 }

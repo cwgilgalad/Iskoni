@@ -1231,6 +1231,10 @@ export interface Headwords {
   today: {
     [k: string]: string;
   };
+  /**
+   * The lemma ids whose headword is a word of a checked unit of today's words (data-src/treebank/today): the app prints today's headword only for these. The rest show the old headword.
+   */
+  checked: string[];
 }
 
 /**
@@ -1270,7 +1274,7 @@ export interface Lexicon {
 }
 
 /**
- * Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json. CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. Optional fields are left out when empty.
+ * Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json. CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. A unit made by hand (data-src/treebank/today) carries its status and check. Optional fields are left out when empty.
  */
 export interface LinksChapter {
   schema: 1;
@@ -1291,23 +1295,46 @@ export interface LinksChapter {
       o: string[];
       n: string[];
       t: "same" | "marks" | "sound" | "forms" | "words" | "text";
-      by: "rule" | "suggested";
+      by: "rule" | "suggested" | "hand";
       s: number;
     }[];
     /**
-     * today's word id -> the grammar its linked old word carries over. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says
+     * present when the unit has hand work (data-src/treebank/today); a unit without it is a draft
+     */
+    status?: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+      /**
+       * the unit's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
+    };
+    /**
+     * today's word id -> its grammar. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says. A unit with hand work gives every word its own
      */
     tags?: {
+      /**
+       * from is the old word the grammar comes from, and is left out for a today's word with no old match
+       */
       [k: string]: {
         l: string;
         p: string;
         m: string;
-        from: string;
+        from?: string;
         s: number;
         /**
-         * the type of the pair the grammar came from; forms (another form of the word) and words (another word) mean the grammar carried over is a guess to flag
+         * the type of the pair the word is in; on carried grammar, forms (another form of the word) and words (another word) mean it is a guess to flag; text means no old word matches
          */
-        t: "same" | "marks" | "sound" | "forms" | "words";
+        t: "same" | "marks" | "sound" | "forms" | "words" | "text";
       };
     };
   }[];
@@ -1643,4 +1670,54 @@ export interface Story {
       hash: string;
     };
   }[];
+}
+
+/**
+ * Hand-made pairs and grammar of today's words in one chapter: data-src/treebank/today/<BOOK>/<n>.json. CC BY-NC-SA 4.0, like the treebank it extends. A unit here replaces the build's pairs and tags for the links unit that starts at the same verse. Its pairs hold each of the unit's old and today's words exactly once, and its tags give every today's word its dictionary word and grammar. Words are named by id only. Each unit carries its status: a draft never reaches the public app, and a unit that was checked must still be the unit that was checked.
+ */
+export interface TodayWork {
+  schema: 1;
+  chapter: string;
+  /**
+   * unit key (the unit's first verse) -> the unit
+   */
+  units: {
+    [k: string]: {
+      /**
+       * @minItems 1
+       */
+      pairs: {
+        o: string[];
+        n: string[];
+        t: "same" | "marks" | "sound" | "forms" | "words" | "text";
+      }[];
+      /**
+       * today's word id -> its dictionary word, part of speech and morphology
+       */
+      tags: {
+        [k: string]: {
+          l: string;
+          p: string;
+          m: string;
+        };
+      };
+      status: "draft" | "ai-checked" | "checked";
+      /**
+       * who checked the item, when, and against what
+       */
+      checked?: {
+        by: "ai" | "specialist";
+        name?: string;
+        /**
+         * @minItems 1
+         */
+        refs: string[];
+        date: string;
+        /**
+         * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+         */
+        hash: string;
+      };
+    };
+  };
 }

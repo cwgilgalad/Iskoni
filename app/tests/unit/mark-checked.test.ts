@@ -117,3 +117,29 @@ test("story sections are marked by id", () => {
   expect(refused.stderr).toContain("today");
   expect(readFileSync(join(bad, "story.json"), "utf8")).toBe(JSON.stringify(file));
 });
+
+test("units of today's words are marked by their first verse, with their fingerprint", () => {
+  const unit = (n: number) => ({
+    pairs: [{ o: ["zogr:1"], n: [`MATT.6.${n}:1`], t: "sound" }],
+    tags: { [`MATT.6.${n}:1`]: { l: "L18ab257755", p: "Nb", m: "-s---mv--i" } },
+    status: "draft",
+  });
+  const file = { schema: 1, chapter: "MATT 6", units: { "MATT 6.9": unit(9), "MATT 6.10": unit(10) } };
+  const dir = tmpDir({ "6.json": JSON.stringify(file, null, 1), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { "MATT 6.9": ["Ref A"] }, fail: { "MATT 6.10": "the tag names the wrong word" } }) });
+  const r = spawnSync(process.execPath, [SCRIPT, "6.json", "verdicts.json"], { cwd: dir, encoding: "utf8" });
+  expect(r.status, r.stderr).toBe(0);
+  const body = JSON.parse(readFileSync(join(dir, "6.json"), "utf8"));
+  expect(body.units["MATT 6.9"].status).toBe("ai-checked");
+  expect(body.units["MATT 6.9"].checked).toEqual({ by: "ai", refs: ["Ref A"], date: "2027-01-04", hash: fingerprint(file.units["MATT 6.9"]) });
+  // the same hash the pipeline computes for the same unit (pipeline/tests/test_today.py holds the other half)
+  expect(body.units["MATT 6.9"].checked.hash).toBe("6ab1cf5c4c03deb3");
+  expect(body.units["MATT 6.10"]).toEqual(file.units["MATT 6.10"]);
+  expect(body.chapter).toBe("MATT 6");
+  expect(r.stdout).toContain("MATT 6.9");
+  // a verse that starts no unit of the file is refused, and nothing is written
+  const bad = tmpDir({ "6.json": JSON.stringify(file), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { "MATT 6.11": ["Ref A"] } }) });
+  const refused = spawnSync(process.execPath, [SCRIPT, "6.json", "verdicts.json"], { cwd: bad, encoding: "utf8" });
+  expect(refused.status).toBe(1);
+  expect(refused.stderr).toContain("MATT 6.11");
+  expect(readFileSync(join(bad, "6.json"), "utf8")).toBe(JSON.stringify(file));
+});

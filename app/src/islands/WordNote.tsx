@@ -33,7 +33,7 @@ type Props = {
   meanings: Lazy<Meanings>;
 };
 
-const parts = (ps: Part[]) => ps.map((p) => (p.lang ? <span lang={p.lang}>{p.text}</span> : p.text));
+export const parts = (ps: Part[]) => ps.map((p) => (p.lang ? <span lang={p.lang}>{p.text}</span> : p.text));
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export default function WordNote(p: Props) {
