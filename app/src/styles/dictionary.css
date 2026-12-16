@@ -7,6 +7,8 @@
 .dictionary h2 { font-size: 1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
 .dictionary [lang="grc"] { font-family: var(--serif); }
 .dictionary .meaning p { margin: 0; }
+.dictionary .meaning .ours { font-weight: 600; }
+.dictionary .meaning .status { font-size: 0.8rem; margin: 0.1rem 0 0.5rem; }
 .dictionary .meaning .src { color: var(--soft); font-size: 0.8rem; margin-top: 0.1rem; }
 .dictionary .n { color: var(--soft); font-size: 0.85em; font-variant-numeric: tabular-nums; }
 .greek-list { list-style: none; margin: 0; padding: 0; }

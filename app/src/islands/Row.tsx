@@ -4,12 +4,13 @@
 import { Fragment } from "preact";
 import { useState } from "preact/hooks";
 import type { Level } from "../lib/levels";
+import { shownMeaning } from "../lib/meanings";
 import { interlinearGreek } from "../lib/notes";
 import { rowName } from "../lib/refs";
 import { srcLabel, type Row as RowData } from "../lib/rows";
 import type { Settings } from "../lib/settings";
 import { oldShown } from "../lib/shown";
-import type { ElisWord, Lexicon, Manuscript, OldChapter, OldWord } from "../lib/types";
+import type { ElisWord, Lexicon, Manuscript, Meanings, OldChapter, OldWord } from "../lib/types";
 import Word from "./Word";
 
 /** The word a reader opened: an old word with its manuscript, or a word of today's text. */
@@ -31,6 +32,8 @@ type Props = {
   interlinear: boolean;
   old?: OldChapter;
   lex?: Lexicon;
+  /** Our meanings, once fetched: under a word of Interlinear, a meaning of ours replaces the Greek. */
+  meanings?: Meanings;
   englishTitle: string;
   greekTitle: string;
   highlight: boolean;
@@ -63,12 +66,14 @@ export default function Row(p: Props) {
         onOpen={() => p.onOpen({ kind: "old", word: w, ms }, row)} />
     );
     if (!p.interlinear) return <>{w.b}{button}{w.a}</>;
-    const greek = p.old ? interlinearGreek(w, p.old, p.lex) : undefined;
+    const ours = shownMeaning(p.meanings, w.l);
+    const greek = ours || !p.old ? undefined : interlinearGreek(w, p.old, p.lex);
     const [cling, space] = trailing(w.a);
     return (
       <>
         <span class="il">
           <span>{w.b}{button}{cling}</span>
+          {ours && <small class="gk">{ours.short}</small>}
           {greek && (
             <small class="gk">
               {greek.how === "usually" && <span class="approx">≈ </span>}

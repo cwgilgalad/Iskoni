@@ -11,6 +11,7 @@ import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } fro
 import { loadWording } from "../lib/grammar";
 import { handoutUrl, type Part } from "../lib/handout";
 import type { Level } from "../lib/levels";
+import { loadMeanings, MEANINGS_FILE, shownMeaning } from "../lib/meanings";
 import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
@@ -144,6 +145,11 @@ export default function Reader() {
   const oldNote = note?.target.kind === "old";
   const lexicon = useLazy<Lexicon>(loadLexicon, (settings.interlinear && !!data?.layers.old) || oldNote);
   const greekLexicon = useLazy(loadGreekLexicon, oldNote);
+  // our meanings, where one is shown: under a word of Interlinear, and in a note on an old word. Without them the Greek
+  // meaning shows.
+  const meanings = useLazy(loadMeanings, (settings.interlinear && !!data?.layers.old) || oldNote);
+  const noted = note?.target.kind === "old" ? note.target.word : undefined;
+  const ours = noted ? shownMeaning(meanings.value, noted.l) : undefined;
   const wording = useLazy(loadWording, oldNote);
 
   const rows = useMemo(
@@ -334,8 +340,8 @@ export default function Reader() {
       </p>
       {settings.interlinear && layers.old && (
         <p class="legend">
-          Under each word, the Greek word it translates. <span class="approx">≈</span> marks the Greek its dictionary word
-          usually translates, where the word isn't linked to the Greek text.
+          Under each word, its meaning. <span class="approx">≈</span> marks the Greek word it translates, where it has no checked
+          meaning yet.
         </p>
       )}
       {settings.interlinear && !oldNote && lexicon.error !== undefined && (
@@ -369,6 +375,7 @@ export default function Reader() {
                 interlinear={settings.interlinear}
                 old={layers.old}
                 lex={lexicon.value}
+                meanings={meanings.value}
                 englishTitle={titleOf(englishText(chapter.key, settings.english))}
                 greekTitle={titleOf(chapter.key.startsWith("PS ") ? "grc-psalms" : "grc-gospels")}
                 highlight={index === highlight}
@@ -393,7 +400,8 @@ export default function Reader() {
           report={{
             what: note.target.kind === "old" ? "word note" : "today's word note",
             where: rowName(chapter.key, note.row.label),
-            ids: [note.target.word.id],
+            // a word note whose meaning is ours also names our file of meanings and the dictionary word, to correct them
+            ids: ours && noted ? [noted.id, noted.l, MEANINGS_FILE] : [note.target.word.id],
             shown: note.target.kind === "old" ? oldShown(note.target.word, settings.spelling) : note.target.word.f,
             page: new URL(readUrl({ chapter: chapter.key, verse: note.row.refs.length ? verseOf(note.row.refs[0]) : undefined, ms }), location.href).href,
           }}
@@ -411,6 +419,7 @@ export default function Reader() {
               lex={lexicon}
               glex={greekLexicon}
               wording={wording}
+              meanings={meanings}
             />
           ) : note.target.kind === "today" ? (
             <TodayNote word={note.target.word} texts={texts} />

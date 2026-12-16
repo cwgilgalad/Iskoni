@@ -80,3 +80,21 @@ test("guide notes are marked by number", () => {
   const none = tmpDir({ "03.json": JSON.stringify(body), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { "guide:3": ["Ref A"] } }) });
   expect(spawnSync(process.execPath, [SCRIPT, "03.json", "verdicts.json"], { cwd: none, encoding: "utf8" }).status).toBe(1);
 });
+
+test("meanings are marked by lemma id", () => {
+  const FATHER = "L18ab257755";
+  const file = { schema: 1, words: { [FATHER]: { short: "father", status: "draft" }, Lab8811847c: { short: "lord", status: "draft" } } };
+  const dir = tmpDir({ "meanings.json": JSON.stringify(file, null, 1), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { [FATHER]: ["Ref A"] }, fail: { Lab8811847c: "too narrow" } }) });
+  const r = spawnSync(process.execPath, [SCRIPT, "meanings.json", "verdicts.json"], { cwd: dir, encoding: "utf8" });
+  expect(r.status, r.stderr).toBe(0);
+  const body = JSON.parse(readFileSync(join(dir, "meanings.json"), "utf8"));
+  expect(body.words[FATHER].status).toBe("ai-checked");
+  expect(body.words[FATHER].checked).toEqual({ by: "ai", refs: ["Ref A"], date: "2027-01-04", hash: fingerprint({ short: "father" }) });
+  expect(body.words.Lab8811847c).toEqual(file.words.Lab8811847c);
+  // an unknown lemma is refused, and nothing is written
+  const bad = tmpDir({ "meanings.json": JSON.stringify(file), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { L0000000000: ["Ref A"] } }) });
+  const refused = spawnSync(process.execPath, [SCRIPT, "meanings.json", "verdicts.json"], { cwd: bad, encoding: "utf8" });
+  expect(refused.status).toBe(1);
+  expect(refused.stderr).toContain("L0000000000");
+  expect(readFileSync(join(bad, "meanings.json"), "utf8")).toBe(JSON.stringify(file));
+});

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Checked meanings of the course's words: content/meanings.json",
+  "description": "CC BY-SA 4.0, ours. A short English meaning for a dictionary word, by lemma id, and a longer note where its senses need one, written from the Greek and the contexts and never copied from a dictionary. Each carries its status: drafts show only in the review build.",
+  "type": "object",
+  "required": ["schema", "words"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "cited": {"$ref": "#/$defs/cited"},
+    "words": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/lemmaId"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["short", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "short": {"type": "string", "minLength": 1, "maxLength": 40, "description": "the main sense in plain English, at most 40 characters"},
+          "more": {"$ref": "#/$defs/inline"},
+          "status": {"$ref": "#/$defs/status"},
+          "checked": {"$ref": "#/$defs/checked"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "status": {"enum": ["draft", "ai-checked", "checked"]},
+    "checked": {
+      "description": "who checked the item, when, and against what",
+      "type": "object",
+      "required": ["by", "refs", "date", "hash"],
+      "additionalProperties": false,
+      "properties": {
+        "by": {"enum": ["ai", "specialist"]},
+        "name": {"type": "string", "minLength": 1},
+        "refs": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "hash": {"description": "the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked", "type": "string", "pattern": "^[0-9a-f]{16}$"}
+      },
+      "if": {"properties": {"by": {"const": "specialist"}}},
+      "then": {"required": ["name"]}
+    },
+    "cited": {
+      "description": "Slavonic words this file uses that the data's texts lack, and why",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "why"],
+        "additionalProperties": false,
+        "properties": {"text": {"type": "string", "minLength": 1}, "why": {"type": "string", "minLength": 1}}
+      }
+    },
+    "inline": {"type": "string", "minLength": 1, "description": "text with *em*, **strong** and [links](read:MATT.6.9@zogr)"},
+    "lemmaId": {"type": "string", "pattern": "^L[0-9a-f]{10}$"}
+  }
+}

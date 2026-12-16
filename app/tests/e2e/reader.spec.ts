@@ -1,6 +1,7 @@
 // The reading screen, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
 import { cards, putCards } from "./idb";
+import { answered, serveMeanings } from "./meanings";
 
 const BASE = (process.env.ISKONI_BASE ?? "/").replace(/\/?$/, "/");
 
@@ -80,6 +81,23 @@ test("Interlinear prints the Greek word under each word, marked as Greek", async
   const word = (await pair.locator("button.w").boundingBox())!;
   const greek = (await pair.locator(".gk").boundingBox())!;
   expect(greek.y).toBeGreaterThanOrEqual(word.y + word.height - 1);
+});
+
+test("Interlinear prints the checked meaning under the word", async ({ page }) => {
+  await serveMeanings(page);
+  await page.goto("read/?c=MATT.6&v=9");
+  await expect(words(page, "Matthew 6:9").nth(5)).toHaveText("Отьче");
+  await Promise.all([answered(page), page.getByRole("button", { name: "Interlinear" }).click()]);
+  const pairs = row(page, "Matthew 6:9").locator(".il");
+  // Отьче's dictionary word has a meaning of ours: it replaces the Greek, without the ≈ mark
+  await expect(pairs.nth(5).locator(".gk")).toHaveText("father");
+  await expect(pairs.nth(5).locator('.gk [lang="grc"]')).toHaveCount(0);
+  await expect(pairs.nth(5).locator(".approx")).toHaveCount(0);
+  // a word without one still shows its Greek
+  await expect(pairs.nth(6).locator(".gk")).toHaveText(/\S/);
+  await expect(pairs.nth(6).locator('.gk [lang="grc"]')).toHaveCount(1);
+  await expect(page.locator(".legend")).toHaveText(
+    "Under each word, its meaning. ≈ marks the Greek word it translates, where it has no checked meaning yet.");
 });
 
 test("in the Psalter, Interlinear marks the Greek a word usually translates", async ({ page }) => {

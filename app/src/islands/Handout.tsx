@@ -21,12 +21,13 @@ import {
   type HandoutParams,
   type Part,
 } from "../lib/handout";
+import { loadMeanings, shownMeaning } from "../lib/meanings";
 import { greekFact, headword, interlinearGreek, UNSETTLED } from "../lib/notes";
 import { chapterLabel, pageUrl, readUrl, rowName } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { DEFAULTS, readSettings, settingsStore, type Settings } from "../lib/settings";
 import { oldShown } from "../lib/shown";
-import type { Catalog, CatalogChapter, ElisChapter, GreekLexicon, Lexicon, OldChapter, OldWord, PublicChapter } from "../lib/types";
+import type { Catalog, CatalogChapter, ElisChapter, GreekLexicon, Lexicon, Meanings, OldChapter, OldWord, PublicChapter } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
 import TableWrap from "./TableWrap";
@@ -107,6 +108,8 @@ export default function Handout() {
   const lexicon = useLazy(loadLexicon, hasOld && (has("il") || has("notes")));
   const greekLexicon = useLazy(loadGreekLexicon, hasOld && has("notes"));
   const wording = useLazy(loadWording, hasOld && has("notes"));
+  // our meanings, which Interlinear prints in place of the Greek; without them the Greek shows
+  const meanings = useLazy(loadMeanings, hasOld && has("il"));
 
   const label = data && bounds && range ? passageLabel(data.chapter, range, bounds) : "No such verses";
   useEffect(() => {
@@ -205,15 +208,15 @@ export default function Handout() {
           {lines.length > 1 && <p class="key">In each verse: {lines.length === 2 ? lines.join(" and ") : `${lines.slice(0, -1).join(", ")} and ${lines[lines.length - 1]}`}.</p>}
           {has("il") && hasOld && (
             <p class="key">
-              Under each word, the Greek word it translates. <span class="approx">≈</span> marks the Greek its dictionary word usually translates,
-              where the word isn't linked to the Greek text.
+              Under each word, its meaning. <span class="approx">≈</span> marks the Greek word it translates, where it has no checked meaning
+              yet.
             </p>
           )}
           {has("il") && hasOld && lexicon.error !== undefined && <DataError error={lexicon.error} onRetry={lexicon.retry} offlineText={OFFLINE_WORDS} />}
           <div class="hverses">
             {chosen.map((row, i) => (
               <Verse key={row.refs.length ? row.refs.join(" ") : `own ${i} ${row.label}`} chapter={chapter.key} row={row} parts={parts}
-                spelling={settings.spelling} old={layers.old} lex={lexicon.value} />
+                spelling={settings.spelling} old={layers.old} lex={lexicon.value} meanings={meanings.value} />
             ))}
           </div>
           {has("notes") && hasOld && layers.old && (
@@ -253,9 +256,10 @@ type VerseProps = {
   spelling: Settings["spelling"];
   old?: OldChapter;
   lex?: Lexicon;
+  meanings?: Meanings;
 };
 
-function Verse({ chapter, row, parts, spelling, old, lex }: VerseProps) {
+function Verse({ chapter, row, parts, spelling, old, lex, meanings }: VerseProps) {
   const showOld = parts.includes("old") && row.old !== null;
   const gap = parts.includes("old") && row.gap;
   const today = showsToday(row, parts);
@@ -265,12 +269,14 @@ function Verse({ chapter, row, parts, spelling, old, lex }: VerseProps) {
   const oldWord = (w: OldWord) => {
     const shown = <Cu text={oldShown(w, spelling)} />;
     if (!parts.includes("il")) return <>{w.b}{shown}{w.a}</>;
-    const greek = old ? interlinearGreek(w, old, lex) : undefined;
+    const ours = shownMeaning(meanings, w.l);
+    const greek = ours || !old ? undefined : interlinearGreek(w, old, lex);
     const [cling, space] = trailing(w.a);
     return (
       <>
         <span class="il">
           <span>{w.b}{shown}{cling}</span>
+          {ours && <small class="gk">{ours.short}</small>}
           {greek && (
             <small class="gk">
               {greek.how === "usually" && <span class="approx">≈ </span>}

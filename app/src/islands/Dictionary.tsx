@@ -5,15 +5,18 @@ import { useEffect, useMemo, useState } from "preact/hooks";
 import { getJson, loadCatalog, loadGreekLexicon, loadLexicon, shardOf } from "../lib/data";
 import { formTables, frequency } from "../lib/forms";
 import { loadWording, type Wording } from "../lib/grammar";
+import { loadMeanings, MEANINGS_FILE, shownMeaning } from "../lib/meanings";
 import { DODSON, greekKey, greekText, headword, UNSETTLED } from "../lib/notes";
 import { pageUrl } from "../lib/refs";
 import { DEFAULTS, readSettings, settingsStore } from "../lib/settings";
-import type { Catalog, FormsShard, GreekLexicon, LexiconEntry, Occurrences as OccurrencesFile } from "../lib/types";
+import type { Catalog, FormsShard, GreekLexicon, LexiconEntry, MeaningEntry, Occurrences as OccurrencesFile } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
 import FormsTable from "./FormsTable";
+import Inline from "./Inline";
 import Occurrences from "./Occurrences";
 import ReportLinks from "./ReportLinks";
+import StatusLine from "./StatusLine";
 
 const LEMMA_ID = /^L[0-9a-f]{10}$/;
 const OFFLINE_WORD =
@@ -27,6 +30,8 @@ type Loaded = {
   wd: Wording;
   forms: [string, string, number][];
   occ: [string, string][];
+  /** Our meaning of the word, if there is one and it is shown. */
+  ours?: MeaningEntry;
 };
 type State = { status: "loading" } | { status: "missing" } | { status: "failed"; error: unknown } | { status: "ready"; data: Loaded };
 
@@ -62,15 +67,16 @@ export default function Dictionary() {
           return;
         }
         const shard = shardOf(id);
-        const [catalog, glex, wd, forms, occ] = await Promise.all([
+        const [catalog, glex, wd, forms, occ, meanings] = await Promise.all([
           loadCatalog(),
           loadGreekLexicon(),
           loadWording(),
           getJson<FormsShard>(`treebank/forms/${shard}.json`),
           getJson<OccurrencesFile>(`treebank/occ/${shard}.json`),
+          loadMeanings().catch(() => undefined), // ours is optional: the Greek meaning shows without it
         ]);
         if (live) {
-          setState({ status: "ready", data: { id, entry, catalog, glex, wd, forms: forms.forms[id] ?? [], occ: occ.occ[id] ?? [] } });
+          setState({ status: "ready", data: { id, entry, catalog, glex, wd, forms: forms.forms[id] ?? [], occ: occ.occ[id] ?? [], ours: shownMeaning(meanings, id) } });
         }
       } catch (error) {
         if (live) setState({ status: "failed", error });
@@ -110,7 +116,7 @@ export default function Dictionary() {
     );
   }
 
-  const { entry, catalog, glex, wd, occ } = state.data;
+  const { entry, catalog, glex, wd, occ, ours } = state.data;
   const head = hw!;
   const usually = entry.usually;
   const greek = entry.greek ?? [];
@@ -132,13 +138,30 @@ export default function Dictionary() {
       )}
       <p class="pos">{wd.pos[entry.p] ?? entry.p}</p>
       <p class="freq">{frequency(entry.freq, entry.rank)}</p>
-      {usually && (
+      {(ours || usually) && (
         <div class="meaning">
-          <p>
-            Usually translates Greek <span lang="grc">{greekText(usually)}</span>
-            {brief(usually) && `: ${brief(usually)}`}
-          </p>
-          {brief(usually) && <p class="src">{DODSON}</p>}
+          {ours && (
+            <>
+              <p class="ours">
+                <span class="lab">Meaning</span>: {ours.short}
+              </p>
+              <StatusLine item={ours} path={MEANINGS_FILE} />
+              {ours.more && (
+                <p class="more-meaning">
+                  <Inline text={ours.more} />
+                </p>
+              )}
+            </>
+          )}
+          {usually && (
+            <>
+              <p class="usually">
+                Usually translates Greek <span lang="grc">{greekText(usually)}</span>
+                {brief(usually) && `: ${brief(usually)}`}
+              </p>
+              {brief(usually) && <p class="src">{DODSON}</p>}
+            </>
+          )}
         </div>
       )}
       {greek.length > 0 && (
@@ -171,7 +194,8 @@ export default function Dictionary() {
           report={{
             what: "dictionary word",
             where: "Dictionary",
-            ids: [state.data.id],
+            // a page showing our meaning also names our file of meanings, to correct it
+            ids: ours ? [state.data.id, MEANINGS_FILE] : [state.data.id],
             shown: head.settled ? head.text : capital(UNSETTLED),
             page: location.href,
           }}

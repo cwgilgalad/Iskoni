@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
 import { cardFace, cardForTap, contextLine, courseWordCard, findWord, formCard, lemmaMeaning, unshownNote, wordCard } from "../../src/lib/cards";
 import { describe } from "../../src/lib/grammar";
-import type { CourseOutline, GreekLexicon, Lexicon, OldChapter, OldWord } from "../../src/lib/types";
+import type { CourseOutline, GreekLexicon, Lexicon, Meanings, OldChapter, OldWord } from "../../src/lib/types";
 import { hasData, readData, wording } from "./helpers";
 
 const NOW = new Date(2026, 11, 15, 10).getTime();
@@ -169,4 +169,28 @@ test("the review's end says how many cards couldn't be shown, and why", () => {
     "3 cards couldn't be shown, as the verses they come from aren't saved on this device yet. Connect to the internet to review them.");
   expect(unshownNote(2, false)).toBe("2 cards couldn't be shown, as the verses they come from couldn't be loaded. Try again later.");
   expect(unshownNote(1, false)).toBe("1 card couldn't be shown, as the verse it comes from couldn't be loaded. Try again later.");
+});
+
+test.skipIf(!hasData)("a word card shows our meaning once it is shown", () => {
+  const { ch, lex, glex } = data();
+  const ai = { by: "ai" as const, refs: ["a published grammar"], date: "2026-12-16", hash: "0123456789abcdef" };
+  const meanings: Meanings = { schema: 1, words: { [FATHER]: { short: "father", status: "ai-checked", checked: ai } } };
+  const card = wordCard(FATHER, { ctx: VOCATIVE, from: "words", chapter: 2 }, NOW);
+  const face = (m?: Meanings) =>
+    cardFace(card, { lex, glex, wd: wording(), outline: OUTLINE, chapter: ch, spelling: "reading", meanings: m })!;
+  const ours = face(meanings);
+  expect(ours.meaning).toEqual([{ text: "father" }]);
+  expect(ours.label).toBe("Not yet checked by a specialist");
+  expect(ours.ours).toBe(meanings.words[FATHER]);
+  // a form card shows it too, with the grammar of its own word
+  const form = cardFace(formCard(VOCATIVE, FATHER, { from: "check" }, NOW), { lex, glex, wd: wording(), outline: OUTLINE, chapter: ch,
+    spelling: "reading", meanings });
+  expect(form!.meaning).toEqual([{ text: "father" }]);
+  expect(form!.grammar).toBe("noun · vocative singular");
+  // without our meaning, or while it is a draft in the public build, the Greek one shows with its label
+  for (const plain of [face(), face({ schema: 1, words: { [FATHER]: { short: "father", status: "draft" } } })]) {
+    expect(plain.meaning.map((p) => p.text).join("")).toBe("Usually translates Greek πατήρ: father, Father, ancestor");
+    expect(plain.label).toBe(DODSON);
+    expect(plain.ours).toBeUndefined();
+  }
 });

@@ -3,6 +3,7 @@
 import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import { cards } from "./idb";
+import { answered, serveMeanings } from "./meanings";
 
 const read = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const FIXTURE = read("./fixtures/course/03.json");
@@ -39,6 +40,22 @@ test("the course lists 30 chapters in four parts, 1–12 open and 13–30 later"
   await expect(chapters.nth(12)).toContainText("Later");
   await expect(chapters.nth(29)).toContainText("Later");
   await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toHaveAttribute("href", /\/chapter\/\?n=1$/);
+});
+
+test("the Words step shows the checked meaning", async ({ page }) => {
+  await serveMeanings(page);
+  const [response] = await Promise.all([answered(page), page.goto("chapter/?n=2&s=words")]);
+  expect(response.ok()).toBe(true);
+  const words = page.locator(".words li");
+  await expect(words).toHaveCount(COURSE.chapters["2"].length);
+  // отьць, the fifth word of chapter 2, has our meaning; the others keep the Greek one, and the step says so
+  await expect(words.nth(4).locator("a [lang=cu]")).toHaveText("отьць");
+  await expect(words.nth(4).locator(".meaning")).toHaveText("father");
+  await expect(words.nth(4).locator('[lang="grc"]')).toHaveCount(0);
+  await expect(words.nth(3).locator('.meaning [lang="grc"]')).toHaveCount(1);
+  await expect(page.getByText("Where a word has no checked meaning yet, its meaning is the Greek it usually translates, from Dodson's lexicon, not yet checked."))
+    .toBeVisible();
+  await expect(page.getByText("Meanings written for Iskoni: Not yet checked by a specialist")).toBeVisible();
 });
 
 test("a chapter's new words join the review", async ({ page }) => {

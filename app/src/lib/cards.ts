@@ -2,14 +2,13 @@
 // line is. Each shows the line where the learner met the word, with the word marked, when that word's
 // chapter can be fetched. Making cards, and what each card shows.
 import { describe, type Wording } from "./grammar";
-import {
-  DODSON, greekFact, greekKey, greekMeaning, greekText, headword, meaningParts, type GreekFact, type Headword, type Part,
-} from "./notes";
+import { glossFor, shownMeaning } from "./meanings";
+import { greekFact, greekKey, greekMeaning, greekText, headword, type GreekFact, type Headword, type Part } from "./notes";
 import type { CardContext, From, StoredCard } from "./progress";
 import { chapterLabel, refLabel } from "./refs";
 import { blankState } from "./schedule";
 import { oldShown } from "./shown";
-import type { CourseOutline, CourseWord, GreekLexicon, Lexicon, Manuscript, OldChapter, OldWord, OutlineChapter } from "./types";
+import type { CourseOutline, CourseWord, GreekLexicon, Lexicon, Manuscript, MeaningEntry, Meanings, OldChapter, OldWord, OutlineChapter } from "./types";
 
 /** The part of speech of names, which are never carded. */
 const NAME = "Ne";
@@ -72,8 +71,10 @@ export type Face = {
   headword: Headword;
   line?: { text: string; marked: boolean }[];
   meaning: Part[];
-  /** The meaning's source and status, where it has one: Dodson's lexicon, not yet checked. */
+  /** The meaning's source and status, where it has one: Dodson's lexicon, not yet checked, or what our check says. */
   label?: string;
+  /** Our meaning, when it is the one shown. */
+  ours?: MeaningEntry;
   grammar?: string;
   source: string;
 };
@@ -81,10 +82,11 @@ export type Face = {
 /**
  * What a card shows, or nothing when it can't be shown: its word is gone from the dictionary, or a form card's word
  * is gone from its chapter or its chapter wasn't given (it can't be answered without its word's grammar). A word card
- * whose chapter wasn't given shows its word alone, without a line.
+ * whose chapter wasn't given shows its word alone, without a line. Our meaning of the word, once it is shown, replaces
+ * the Greek one.
  */
 export function cardFace(card: StoredCard, d: { lex: Lexicon; glex: GreekLexicon; wd: Wording; outline: CourseOutline;
-  chapter?: OldChapter; spelling: "reading" | "manuscript" }): Face | undefined {
+  chapter?: OldChapter; spelling: "reading" | "manuscript"; meanings?: Meanings }): Face | undefined {
   const entry = d.lex.entries[card.lemma];
   if (!entry) return undefined;
   const found = card.ctx && d.chapter ? findWord(d.chapter, card.ctx.ms, card.ctx.t) : undefined;
@@ -93,13 +95,15 @@ export function cardFace(card: StoredCard, d: { lex: Lexicon; glex: GreekLexicon
   if (card.kind === "f" && !w) return undefined;
   const meaning = card.kind === "f" && w && d.chapter ? greekFact(w, d.chapter, d.lex, d.glex, d.wd)
     : lemmaMeaning(card.lemma, d.lex, d.glex);
+  const gloss = glossFor(shownMeaning(d.meanings, card.lemma), meaning);
   const face: Face = {
     ask: card.kind === "f" ? "What form is this?" : "What does it mean?",
     headword: headword(entry),
-    meaning: meaningParts(meaning),
+    meaning: gloss.parts,
     source: sourceOf(card, at?.ref, d.outline),
   };
-  if (meaning?.brief) face.label = DODSON;
+  if (gloss.label) face.label = gloss.label;
+  if (gloss.ours) face.ours = gloss.ours;
   if (at) face.line = contextLine(at.words, at.at, (x) => oldShown(x, d.spelling));
   if (card.kind === "f" && w) face.grammar = describe(w.p, w.m, d.wd);
   return face;

@@ -1314,6 +1314,49 @@ export interface LinksChapter {
 }
 
 /**
+ * Checked meanings of the course's words: content/meanings.json. CC BY-SA 4.0, ours. A short English meaning for a dictionary word, by lemma id, and a longer note where its senses need one, written from the Greek and the contexts and never copied from a dictionary. Each carries its status: drafts show only in the review build.
+ */
+export interface Meanings {
+  schema: 1;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  words: {
+    [k: string]: {
+      /**
+       * the main sense in plain English, at most 40 characters
+       */
+      short: string;
+      /**
+       * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+       */
+      more?: string;
+      status: "draft" | "ai-checked" | "checked";
+      /**
+       * who checked the item, when, and against what
+       */
+      checked?: {
+        by: "ai" | "specialist";
+        name?: string;
+        /**
+         * @minItems 1
+         */
+        refs: string[];
+        date: string;
+        /**
+         * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+         */
+        hash: string;
+      };
+    };
+  };
+}
+
+/**
  * Occurrences of dictionary words: data/treebank/occ/<xx>.json. CC BY-NC-SA 4.0. Lemma id -> [canonical verse, old token id], in canonical order. A shard holds the lemma ids whose characters 2-3 are xx.
  */
 export interface Occurrences {

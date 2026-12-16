@@ -5,17 +5,20 @@ import { useEffect, useState } from "preact/hooks";
 import { courseWordCard, lemmaMeaning } from "../lib/cards";
 import { loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
+import { glossFor, loadMeanings, shownMeaning } from "../lib/meanings";
 import { headword } from "../lib/notes";
 import type { Progress } from "../lib/progress";
 import { pageUrl } from "../lib/refs";
-import type { CourseWord, GreekLexicon, Lexicon } from "../lib/types";
+import { stepNote } from "../lib/status";
+import type { CourseWord, GreekLexicon, Lexicon, Meanings } from "../lib/types";
 import DataError from "./DataError";
 import Head from "./Head";
 
 const OFFLINE_WORDS =
   "The dictionary isn't saved on this device yet, so this chapter's words can't be shown. Connect to the internet and try again.";
 
-type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; had: Set<string> };
+/** `meanings` are ours, and none when they can't be fetched: every word then shows the Greek meaning. */
+type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; had: Set<string>; meanings?: Meanings };
 type State = { status: "loading" } | { status: "failed"; error: unknown } | { status: "ready"; data: Data };
 
 type Props = { n: number; words: CourseWord[]; progress: Progress; done: boolean; onDone: () => Promise<void> };
@@ -31,8 +34,8 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
   useEffect(() => {
     let live = true;
     setState({ status: "loading" });
-    Promise.all([loadLexicon(), loadGreekLexicon(), loadWording(), progress.cards()])
-      .then(([lex, glex, wd, cards]) => live && setState({ status: "ready", data: { lex, glex, wd, had: new Set(cards.map((c) => c.id)) } }))
+    Promise.all([loadLexicon(), loadGreekLexicon(), loadWording(), progress.cards(), loadMeanings().catch(() => undefined)])
+      .then(([lex, glex, wd, cards, meanings]) => live && setState({ status: "ready", data: { lex, glex, wd, had: new Set(cards.map((c) => c.id)), meanings } }))
       .catch((error) => live && setState({ status: "failed", error }));
     return () => {
       live = false;
@@ -41,8 +44,12 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
 
   if (state.status === "loading") return <p class="soft">Loading…</p>;
   if (state.status === "failed") return <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} offlineText={OFFLINE_WORDS} />;
-  const { lex, glex, wd, had } = state.data;
+  const { lex, glex, wd, had, meanings } = state.data;
   const missing = words.filter((w) => !had.has(`w:${w.l}`));
+  // each word's meaning: ours where one is shown, else the Greek it usually translates
+  const glosses = words.map((w) => glossFor(shownMeaning(meanings, w.l), lemmaMeaning(w.l, lex, glex)));
+  const ours = glosses.flatMap((g) => (g.ours ? [g.ours] : []));
+  const greeks = glosses.some((g) => !g.ours);
 
   const add = async () => {
     if (busy) return;
@@ -69,11 +76,18 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
 
   return (
     <div class="words-step">
-      <p class="soft">The meanings are the Greek each word usually translates, from Dodson's lexicon, not yet checked.</p>
+      {!ours.length && <p class="soft">The meanings are the Greek each word usually translates, from Dodson's lexicon, not yet checked.</p>}
+      {ours.length > 0 && <p class="soft">Meanings written for Iskoni: {stepNote(ours)}</p>}
+      {ours.length > 0 && greeks && (
+        <p class="soft">
+          Where a word has no checked meaning yet, its meaning is the Greek it usually translates, from Dodson's lexicon, not yet checked.
+        </p>
+      )}
       <ol class="words">
-        {words.map((w) => {
+        {words.map((w, i) => {
           const e = lex.entries[w.l];
           const meaning = lemmaMeaning(w.l, lex, glex);
+          const gloss = glosses[i];
           return (
             <li key={w.l}>
               <a class="hw" href={pageUrl(`word/?l=${encodeURIComponent(w.l)}`)}>
@@ -81,7 +95,9 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
               </a>{" "}
               {e && <span class="pos soft">{wd.pos[e.p] ?? e.p}</span>}{" "}
               <span class="meaning">
-                {meaning ? (
+                {gloss.ours ? (
+                  gloss.ours.short
+                ) : meaning ? (
                   <>
                     <span lang="grc">{meaning.lemma}</span>
                     {meaning.brief && `: ${meaning.brief}`}

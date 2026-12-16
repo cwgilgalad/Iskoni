@@ -36,7 +36,8 @@
 .note .gloss { font-weight: 600; }
 .note [lang="grc"] { font-family: var(--serif); }
 .note .src, .note .grammar, .note .dict { color: var(--soft); }
-.note .src { font-size: 0.8rem; }
+.note .src, .note .status { font-size: 0.8rem; }
+.note .status { color: var(--soft); }
 .note .dict a { color: inherit; }
 .note .more {
   margin-top: 8px; padding: 0; border: 0; background: none;

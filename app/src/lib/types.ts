@@ -11,6 +11,7 @@ import type {
   Headwords,
   Lexicon,
   LinksChapter,
+  Meanings,
   Occurrences,
   OldChapter,
   PublicChapter,
@@ -28,6 +29,7 @@ export type {
   Headwords,
   Lexicon,
   LinksChapter,
+  Meanings,
   Occurrences,
   OldChapter,
   PublicChapter,
@@ -47,6 +49,8 @@ export type ElisWord = ElisUnit["w"][number];
 
 export type PublicVerse = PublicChapter["texts"][string][number];
 
+/** One of our meanings of a dictionary word: its short sense, a longer note if it needs one, and its status. */
+export type MeaningEntry = Meanings["words"][string];
 export type LexiconEntry = Lexicon["entries"][string];
 export type GreekMeaning = GreekLexicon["entries"][string];
 

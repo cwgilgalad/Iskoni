@@ -23,9 +23,15 @@ function chapterItems(body) {
   return items;
 }
 
+/** The meanings of content/meanings.json, each named by its lemma id. */
+function meaningItems(body) {
+  return new Map(Object.entries(body.words));
+}
+
 /** The items of a content file by name, by the kind of file it is. */
 function itemsOf(body) {
   if (body && typeof body === "object" && "lesson" in body && "exercises" in body) return chapterItems(body);
+  if (body && typeof body === "object" && body.words && typeof body.words === "object" && !Array.isArray(body.words)) return meaningItems(body);
   throw new Refusal("this file is not a kind of content file that mark-checked knows");
 }
 

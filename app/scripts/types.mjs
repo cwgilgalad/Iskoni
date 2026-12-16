@@ -20,6 +20,7 @@ const NAMES = {
   "greek-lexicon": "GreekLexicon",
   headwords: "Headwords",
   lexicon: "Lexicon",
+  meanings: "Meanings",
   links: "LinksChapter",
   occurrences: "Occurrences",
   old: "OldChapter",

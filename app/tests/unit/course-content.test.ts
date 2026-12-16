@@ -4,14 +4,16 @@
 import { expect, test } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020";
-import { checkChapter } from "../../src/lib/course-check";
-import type { CourseWords } from "../../src/lib/types";
+import { checkChapter, checkMeanings } from "../../src/lib/course-check";
+import type { CourseWords, Meanings } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, readData } from "./helpers";
 
 const SCHEMAS = new URL("../../../pipeline/schemas/", import.meta.url);
 const COURSE = new URL("../../../content/course/", import.meta.url);
+const CONTENT = new URL("../../../content/", import.meta.url);
 const FIXTURES = new URL("../e2e/fixtures/course/", import.meta.url);
+const MEANINGS_FIXTURE = new URL("../e2e/fixtures/meanings.json", import.meta.url);
 const read = (url: URL) => JSON.parse(readFileSync(url, "utf8"));
 const jsonFiles = (dir: URL) => readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 
@@ -51,4 +53,22 @@ test("the end-to-end fixtures pass the same checks", () => {
   const names = jsonFiles(FIXTURES);
   expect(names.length).toBeGreaterThan(0);
   checkFiles(FIXTURES, names);
+});
+
+/** Checks a file of meanings against its schema and, with data, the data. */
+function checkMeaningsFile(url: URL) {
+  const body = read(url);
+  expect(validator("meanings")(body), url.pathname).toBe("");
+  if (hasData) expect(checkMeanings(body as Meanings, checkData()), url.pathname).toEqual([]);
+  return body as Meanings;
+}
+
+test("our meanings match their schema and the data", () => {
+  checkMeaningsFile(new URL("meanings.json", CONTENT));
+});
+
+test("the end-to-end meanings fixture passes the same checks, with a real record", () => {
+  const body = checkMeaningsFile(MEANINGS_FIXTURE);
+  // a record written by scripts/mark-checked.mjs, so the fixture also shows an item that was checked
+  expect(body.words.L18ab257755).toMatchObject({ short: "father", status: "ai-checked", checked: { by: "ai" } });
 });

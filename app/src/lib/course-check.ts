@@ -20,6 +20,7 @@ import type {
   LessonBlock,
   Lexicon,
   Manuscript,
+  Meanings,
   OldChapter,
   OldWord,
   Passage,
@@ -127,6 +128,41 @@ function exerciseTexts(e: Exercise): string[] {
   return texts;
 }
 
+/** Whether a reading link's chapter, verse and manuscript are in the data. */
+function readable(link: Extract<Link, { kind: "read" }>, d: CheckData): boolean {
+  const entry = d.catalog.chapters.find((c) => c.key === link.chapter);
+  if (!entry || (link.verse !== undefined && link.verse > entry.verses)) return false;
+  if (!link.ms) return true;
+  if (!entry.old.includes(link.ms)) return false;
+  const old = d.chapter(link.chapter);
+  return link.verse === undefined || (!!old && groupsInRange(old, link.ms, link.verse).length > 0);
+}
+
+/** The links in these texts that go nowhere: a word the lexicon lacks, a chapter outside the course, or a passage outside the data. */
+function linkProblems(texts: string[], d: CheckData, say: Say) {
+  for (const to of texts.flatMap(linkTargets)) {
+    const link = parseLink(to);
+    if (!link) say(`the link ${to} goes nowhere`);
+    else if (link.kind === "word") {
+      if (!Object.hasOwn(d.lexicon.entries, link.l)) say(`${link.l} isn't in the lexicon`);
+    } else if (link.kind === "chapter") {
+      if (!d.outline.chapters.some((c) => c.n === link.n)) say(`the link ${to} names no chapter of the course`);
+    } else if (!readable(link, d)) say(`the link ${to} names a passage that isn't in the data`);
+  }
+}
+
+/**
+ * "A note never claims more checking than its record shows", and an item that was checked is the item that was
+ * checked: its record's hash is its fingerprint.
+ */
+function recordProblems(it: { status: Status; checked?: Checked }, say: Say) {
+  if (it.status === "checked" && it.checked?.by !== "specialist") say(`says "checked" but has no specialist's record`);
+  if (it.status === "ai-checked" && it.checked?.by !== "ai") say(`says "ai-checked" but has no record of the AI check`);
+  if (it.status !== "draft" && it.checked && it.checked.hash !== fingerprint(it)) {
+    say("changed since it was checked: check it again, or mark it draft");
+  }
+}
+
 /**
  * Every problem with a chapter file, each as "chapter 3, <item>: <what is wrong>", where the item is "file", "lesson",
  * "forms" or an exercise's id. None means the file is right as far as the data can tell.
@@ -169,38 +205,8 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     return { old, words };
   };
 
-  /** Whether a reading link's chapter, verse and manuscript are in the data. */
-  const readable = (link: Extract<Link, { kind: "read" }>): boolean => {
-    const entry = d.catalog.chapters.find((c) => c.key === link.chapter);
-    if (!entry || (link.verse !== undefined && link.verse > entry.verses)) return false;
-    if (!link.ms) return true;
-    if (!entry.old.includes(link.ms)) return false;
-    const old = d.chapter(link.chapter);
-    return link.verse === undefined || (!!old && groupsInRange(old, link.ms, link.verse).length > 0);
-  };
-
-  const links = (texts: string[], say: Say) => {
-    for (const to of texts.flatMap(linkTargets)) {
-      const link = parseLink(to);
-      if (!link) say(`the link ${to} goes nowhere`);
-      else if (link.kind === "word") lemma(link.l, say);
-      else if (link.kind === "chapter") {
-        if (!d.outline.chapters.some((c) => c.n === link.n)) say(`the link ${to} names no chapter of the course`);
-      } else if (!readable(link)) say(`the link ${to} names a passage that isn't in the data`);
-    }
-  };
-
-  /**
-   * "A note never claims more checking than its record shows", and an item that was checked is the item that was
-   * checked: its record's hash is its fingerprint.
-   */
-  const record = (it: { status: Status; checked?: Checked }, say: Say) => {
-    if (it.status === "checked" && it.checked?.by !== "specialist") say(`says "checked" but has no specialist's record`);
-    if (it.status === "ai-checked" && it.checked?.by !== "ai") say(`says "ai-checked" but has no record of the AI check`);
-    if (it.status !== "draft" && it.checked && it.checked.hash !== fingerprint(it)) {
-      say("changed since it was checked: check it again, or mark it draft");
-    }
-  };
+  const links = (texts: string[], say: Say) => linkProblems(texts, d, say);
+  const record = recordProblems;
 
   /** Grammar words that are ours: content/grammar/wording.json's words for each position. */
   const ours = (g: Grammar, say: Say) => {
@@ -421,6 +427,42 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   guides.forEach((g, i) => unknown(`guide:${i + 1}`, guideTexts(g)));
   for (const e of items) unknown(e.id, slavonicTexts(e));
   const used = new Set([...lessonTexts, ...guides.flatMap(guideTexts), ...items.flatMap(slavonicTexts)].flatMap(slavonicWords).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
+  for (const c of cited) {
+    if (d.attested(markKey(c.text))) at("file")(`the cited word ${c.text} is in the data's texts`);
+    else if (!used.has(markKey(c.text))) at("file")(`the cited word ${c.text} is used nowhere in this file`);
+  }
+  return out;
+}
+
+/** The longest a meaning's `short` may be. */
+export const SHORT_MAX = 40;
+
+/**
+ * Every problem with our meanings, each as "meanings, <lemma id>: <what is wrong>" ("meanings, file" for the file's
+ * citations). Each entry names a word of the lexicon, keeps its `short` short, has a record that matches it, links
+ * that go somewhere, and Slavonic that the data's texts have or the file cites.
+ */
+export function checkMeanings(m: Meanings, d: CheckData): string[] {
+  const out: string[] = [];
+  const at = (item: string): Say => (what) => void out.push(`meanings, ${item}: ${what}`);
+  const entries = Object.entries(m.words);
+  for (const [l, e] of entries) {
+    const say = at(l);
+    const length = Array.from(e.short).length;
+    if (length > SHORT_MAX) say(`the short meaning is ${length} characters, over ${SHORT_MAX}`);
+    recordProblems(e, say);
+    linkProblems(e.more ? [e.more] : [], d, say);
+    if (!Object.hasOwn(d.lexicon.entries, l)) say(`${l} isn't in the lexicon`);
+  }
+  const cited: Cited[] = m.cited ?? [];
+  const citedKeys = new Set(cited.map((c) => markKey(c.text)));
+  const texts = (e: { short: string; more?: string }) => [e.short, ...(e.more ? [e.more] : [])];
+  for (const [l, e] of entries) {
+    for (const word of unaccounted(texts(e), d.attested, citedKeys)) {
+      at(l)(`the Slavonic word ${word} is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction`);
+    }
+  }
+  const used = new Set(entries.flatMap(([, e]) => texts(e).flatMap(slavonicWords)).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
   for (const c of cited) {
     if (d.attested(markKey(c.text))) at("file")(`the cited word ${c.text} is in the data's texts`);
     else if (!used.has(markKey(c.text))) at("file")(`the cited word ${c.text} is used nowhere in this file`);

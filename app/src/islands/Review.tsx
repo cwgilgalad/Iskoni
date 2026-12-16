@@ -9,12 +9,14 @@ import { remindToSave } from "../lib/backup";
 import { cardFace, unshownNote, type Face } from "../lib/cards";
 import { chapterFiles, DataError as LoadError, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
+import { loadMeanings, MEANINGS_FILE } from "../lib/meanings";
 import type { Part } from "../lib/notes";
 import { openProgress, PAGE_ONLY, type Progress, type StoredCard } from "../lib/progress";
 import { pageUrl } from "../lib/refs";
 import { durationLabel, grade, intervalLabel, minutesFor, nextDue, nextInSession, preview, todaysQueue } from "../lib/schedule";
 import { readSettings, settingsStore, type Settings } from "../lib/settings";
-import type { Catalog, CourseOutline, GreekLexicon, Lexicon, OldChapter } from "../lib/types";
+import { statusParts } from "../lib/status";
+import type { Catalog, CourseOutline, GreekLexicon, Lexicon, Meanings, OldChapter } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
 import Head from "./Head";
@@ -26,7 +28,8 @@ const OFFLINE_REVIEW =
 /** Without the outline, a card's source doesn't name the chapter whose reading it came from. */
 const NO_OUTLINE: CourseOutline = { schema: 1, parts: [], chapters: [] };
 
-type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; catalog: Catalog; outline: CourseOutline; settings: Settings };
+/** `meanings` are ours, and none when they can't be fetched: the cards then show the Greek meaning. */
+type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; catalog: Catalog; outline: CourseOutline; meanings?: Meanings; settings: Settings };
 /** Today's session: the cards still in it, the cards shown so far, and how many it has; and how many it left out
  * because their chapter couldn't be loaded, and whether any of those for being offline. */
 type Session = { left: StoredCard[]; seen: Set<string>; total: number; unshown: number; offline: boolean };
@@ -86,14 +89,15 @@ export default function Review() {
       store.current = progress;
       const cards = await progress.cards();
       if (cards.length) {
-        const [lex, glex, wd, catalog, outline] = await Promise.all([
+        const [lex, glex, wd, catalog, outline, meanings] = await Promise.all([
           loadLexicon(),
           loadGreekLexicon(),
           loadWording(),
           loadCatalog(),
           getJson<CourseOutline>("course/outline.json", "content").catch(() => NO_OUTLINE),
+          loadMeanings().catch(() => undefined),
         ]);
-        data.current = { lex, glex, wd, catalog, outline, settings: readSettings(settingsStore()) };
+        data.current = { lex, glex, wd, catalog, outline, meanings, settings: readSettings(settingsStore()) };
       }
       if (live) setPhase(startPhase(cards, false));
     })().catch((error) => live && setPhase({ at: "failed", error }));
@@ -126,7 +130,7 @@ export default function Review() {
       }
       const got = card.ctx ? await chapterOf(card.ctx.c) : undefined;
       const chapter = got instanceof LoadError ? undefined : got;
-      const face = cardFace(card, { lex: d.lex, glex: d.glex, wd: d.wd, outline: d.outline, chapter, spelling: d.settings.spelling });
+      const face = cardFace(card, { lex: d.lex, glex: d.glex, wd: d.wd, outline: d.outline, meanings: d.meanings, chapter, spelling: d.settings.spelling });
       if (face) {
         s.seen.add(card.id);
         setPhase({ at: "card", card, face, seen: s.seen.size, total: s.total });
@@ -279,6 +283,8 @@ export default function Review() {
 
   const { card, face, answer: labels } = phase;
   const marked = face.line?.find((p) => p.marked)?.text;
+  // a draft meaning of ours, in the review build, names the file to correct
+  const fix = face.ours ? statusParts(face.ours, MEANINGS_FILE).fix : undefined;
   return (
     <div class="review">
       {kept}
@@ -324,7 +330,17 @@ export default function Review() {
         ) : (
           <div class="ans" tabIndex={-1} ref={ansRef}>
             <p class="meaning">{parts(face.meaning)}</p>
-            {face.label && <p class="src">{face.label}</p>}
+            {face.label && (
+              <p class="src">
+                {face.label}
+                {face.ours && fix && (
+                  <>
+                    {" · Correct it in "}
+                    <a href={fix.href}>{fix.path}</a>
+                  </>
+                )}
+              </p>
+            )}
             {face.grammar && <p class="grammar">{face.grammar}</p>}
             {card.kind === "f" && (
               <p class="dict">
@@ -344,7 +360,8 @@ export default function Review() {
               report={{
                 what: "review card",
                 where: "Daily review",
-                ids: [card.lemma, ...(card.ctx ? [card.ctx.t] : [])],
+                // a card whose meaning is ours also names our file of meanings, to correct it
+                ids: [card.lemma, ...(card.ctx ? [card.ctx.t] : []), ...(face.ours ? [MEANINGS_FILE] : [])],
                 shown: marked ?? face.headword.text,
                 page: location.href,
               }}

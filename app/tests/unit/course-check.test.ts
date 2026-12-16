@@ -2,8 +2,8 @@
 // right or wrong, and every grammar label. Synthetic chapters against the real data (Matthew 6:9–10 in Zographensis).
 import { expect, test } from "vitest";
 import { fingerprint } from "../../scripts/fingerprint.mjs";
-import { checkChapter, fitsGrammar, slavonicWords, unaccounted } from "../../src/lib/course-check";
-import type { CourseChapter } from "../../src/lib/types";
+import { checkChapter, checkMeanings, fitsGrammar, slavonicWords, unaccounted } from "../../src/lib/course-check";
+import type { CourseChapter, Meanings } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, wording } from "./helpers";
 
@@ -444,4 +444,59 @@ test.skipIf(!hasData)("two guide notes for one passage, and a guide note's recor
   const text = stamp(stale);
   text.guide[0].why = "Changed afterwards: *Отьче нашь*.";
   expect(checkChapter(text as CourseChapter, checkData())).toEqual(["chapter 3, guide:1: changed since it was checked: check it again, or mark it draft"]);
+});
+
+/** A file of meanings with one right entry, its record matching it. */
+const meaningsFile = (): any => {
+  const entry: any = { short: "father", more: "Of a human father, and of God: *Отьче нашь*. See [отьць](word:L18ab257755).", status: "draft" };
+  entry.status = "ai-checked";
+  entry.checked = { ...ai, hash: fingerprint(entry) };
+  return { schema: 1, words: { [FATHER]: entry } };
+};
+/** The problems with a file of meanings whose records, whatever was edited, match their entries. */
+const meaningProblems = (m: any) => {
+  for (const e of Object.values<any>(m.words)) if (e.checked) e.checked = { ...e.checked, hash: fingerprint(e) };
+  return checkMeanings(m as Meanings, checkData());
+};
+
+test.skipIf(!hasData)("a meaning names a word of the lexicon, and its record matches it", () => {
+  expect(meaningProblems(meaningsFile())).toEqual([]);
+
+  // an unknown lemma, a short meaning over 40 characters, links that go nowhere
+  const bad = meaningsFile();
+  bad.words.L0000000000 = { short: "x", status: "draft" };
+  bad.words[FATHER].short = "a very long meaning, more than forty characters";
+  bad.words[FATHER].more = "See [a](word:L0000000000) and [b](read:MATT.99) and [c](chapter:31).";
+  expect(meaningProblems(bad)).toEqual([
+    `meanings, ${FATHER}: the short meaning is 47 characters, over 40`,
+    `meanings, ${FATHER}: L0000000000 isn't in the lexicon`,
+    `meanings, ${FATHER}: the link read:MATT.99 names a passage that isn't in the data`,
+    `meanings, ${FATHER}: the link chapter:31 names no chapter of the course`,
+    "meanings, L0000000000: L0000000000 isn't in the lexicon",
+  ]);
+
+  // an entry edited after it was checked, and records that claim more than they show
+  const edited = meaningsFile();
+  edited.words[FATHER].short = "dad";
+  expect(checkMeanings(edited, checkData())).toEqual([`meanings, ${FATHER}: changed since it was checked: check it again, or mark it draft`]);
+  const claims = meaningsFile();
+  claims.words[FATHER].status = "checked";
+  expect(meaningProblems(claims)).toEqual([`meanings, ${FATHER}: says "checked" but has no specialist's record`]);
+});
+
+test.skipIf(!hasData)("a meaning's Slavonic is in the data's texts or cited", () => {
+  const m = meaningsFile();
+  m.words[FATHER].more = "Not *отьчьникъ*, nor the ending -ъ, nor *отьцьскъ*.";
+  expect(meaningProblems(m)).toEqual([
+    `meanings, ${FATHER}: the Slavonic word отьчьникъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction`,
+    `meanings, ${FATHER}: the Slavonic word отьцьскъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction`,
+  ]);
+  m.cited = [{ text: "отьчьникъ", why: "an abstract noun a learner may expect" }, { text: "отьцьскъ", why: "the adjective" }];
+  expect(meaningProblems(m)).toEqual([]);
+  // a citation the file doesn't use, or one the data's texts have, is reported
+  m.cited.push({ text: "отьчьскꙑи", why: "unused" }, { text: "Отьче", why: "already in the data" });
+  expect(meaningProblems(m)).toEqual([
+    "meanings, file: the cited word отьчьскꙑи is used nowhere in this file",
+    "meanings, file: the cited word Отьче is in the data's texts",
+  ]);
 });
