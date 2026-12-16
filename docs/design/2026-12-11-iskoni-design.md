@@ -296,7 +296,7 @@ You left the how to me. I chose A because it alone keeps the app free for good w
 - **Installing:** a web app manifest lets it install on a phone's home screen.
 - **The church year:** its rules are ported from Ponomar's code, which GPL-3.0 allows, since the app's code is GPL-3.0 too.
 - **Hosting:** GitHub Pages. GitHub Actions runs the data build and the tests, then deploys.
-- **A copy to download:** each GitHub release carries the whole app as a zip that opens from its folder by double-clicking `index.html`, with no server, no install and no internet. Its pages are files, one classic script runs them, and each data file is read from a script that carries its bytes whole, since a browser reading files from disk runs no module scripts and fetches no files.
+- **A copy to download:** each GitHub release carries the whole app as a zip that opens from its folder by double-clicking `index.html`, with no server, no install and no internet. Its pages are files, one classic script runs them, and each data file is read from a script that carries its bytes whole, since a browser reading files from disk runs no module scripts and fetches no files. It keeps progress in localStorage, as it keeps settings, since such a browser may refuse IndexedDB.
 - **Targets:** current Chrome, Safari (iOS 16 and later), Firefox and Edge.
 - **Budgets:** under 250 KB compressed on first visit, not counting fonts; a Gospel chapter under 150 KB; everything offline under about 15 MB. The builder can adjust these.
 

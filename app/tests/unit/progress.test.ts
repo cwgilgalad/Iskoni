@@ -1,4 +1,4 @@
-import { expect, test, vi } from "vitest";
+import { afterEach, describe, expect, test, vi } from "vitest";
 import { IDBFactory, IDBKeyRange } from "fake-indexeddb";
 import { openProgress, type StoredCard } from "../../src/lib/progress";
 import { store } from "./helpers";
@@ -72,6 +72,26 @@ test("with IndexedDB refused, progress is kept in localStorage", async () => {
   expect((await openProgress({ indexedDB: null, storage })).kept).toBe("device");    // no IndexedDB at all
 });
 
+test("two pages open at once on localStorage keep each other's changes", async () => {
+  const storage = store(null);
+  // a reader and a review, both opened before either saves
+  const reader = await openProgress({ indexedDB: null, storage });
+  const review = await openProgress({ indexedDB: null, storage });
+  await review.putCards([card("w:A", { reps: 1 })]);
+  await reader.putCards([card("w:B")]);
+  await review.putChapter({ n: 1, words: DAY });
+  await reader.putChapter({ n: 2, lesson: DAY });
+  await review.setMeta("exported", DAY);
+  await reader.setMeta("reminded", DAY);
+  // each page sees what the other saved since it opened, and so does a page opened later
+  for (const p of [reader, review, await openProgress({ indexedDB: null, storage })]) {
+    expect((await p.cards()).map((c) => [c.id, c.reps])).toEqual([["w:A", 1], ["w:B", 0]]);
+    expect(await p.card("w:A")).toMatchObject({ reps: 1 });
+    expect(await p.chapters()).toEqual([{ n: 1, words: DAY }, { n: 2, lesson: DAY }]);
+    expect([await p.meta("exported"), await p.meta("reminded")]).toEqual([DAY, DAY]);
+  }
+});
+
 test("saved progress that can't be read is set aside, not lost", async () => {
   const storage = store(null);
   storage.saved.set("iskoni.progress", "{not json");
@@ -79,6 +99,14 @@ test("saved progress that can't be read is set aside, not lost", async () => {
   expect(await p.cards()).toEqual([]);
   await p.putCards([card("w:L18ab257755")]);
   expect(storage.saved.get("iskoni.progress.unread")).toBe("{not json");
+});
+
+test("opening and reading write nothing over saved progress that can't be read", async () => {
+  const storage = store(null);
+  storage.saved.set("iskoni.progress", '{"v":2}'); // say, a newer Iskoni's
+  const p = await openProgress({ indexedDB: null, storage });
+  expect([await p.cards(), await p.chapters(), await p.meta("exported")]).toEqual([[], [], undefined]);
+  expect(storage.saved.get("iskoni.progress")).toBe('{"v":2}');
 });
 
 test("with both refused, progress lasts for the page and says so", async () => {
@@ -118,4 +146,27 @@ test("progress kept only for the page doesn't ask the browser to keep it", async
   const p = await openProgress({ indexedDB: null, storage: null, persist });
   await p.putCards([card("w:L18ab257755")]);
   expect(persist).not.toHaveBeenCalled();
+});
+
+describe("in the copy that opens from its folder", () => {
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.unstubAllGlobals();
+    vi.resetModules();
+  });
+
+  test("progress is kept in localStorage, which every browser shares between its pages, even with IndexedDB there", async () => {
+    vi.stubEnv("PUBLIC_ISKONI_STANDALONE", "1");
+    const storage = store(null);
+    vi.stubGlobal("indexedDB", new IDBFactory());
+    vi.stubGlobal("IDBKeyRange", IDBKeyRange);
+    vi.stubGlobal("localStorage", storage);
+    vi.resetModules(); // the modules read the copy's settings as they load
+    const progress = await import("../../src/lib/progress");
+    const p = await progress.openProgress();
+    await p.putCards([card("w:L18ab257755")]);
+    expect(p.kept).toBe("device");
+    const saved = JSON.parse(storage.saved.get("iskoni.progress") ?? "null");
+    expect(saved?.cards.map((c: StoredCard) => c.id)).toEqual(["w:L18ab257755"]);
+  });
 });

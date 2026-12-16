@@ -81,7 +81,7 @@ test("a setting chosen on one page holds on the next, and nothing needs download
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 });
 
-test("the copy from its folder runs the course and keeps progress", async ({ page, browserName }) => {
+test("the copy from its folder runs the course and keeps progress", async ({ page }) => {
   await page.goto("course.html");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("The course");
   await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toHaveAttribute("href", "chapter.html?n=1");
@@ -89,8 +89,6 @@ test("the copy from its folder runs the course and keeps progress", async ({ pag
   await page.getByRole("button", { name: /^Add these \d+ words to my review$/ }).click();
   await expect(page.getByRole("status")).toHaveText(/^Added \d+ words to your review\.$/);
   await expect(page.locator(".steps li").nth(1)).toHaveClass(/done/);
-  // Chromium keeps progress for a page opened as a file; other browsers may keep it only while the page is open
-  test.skip(browserName !== "chromium", "progress kept across pages opened as files is checked in Chromium");
   await page.goto("review.html");
   await expect(page.getByText("20 cards today", { exact: false })).toBeVisible();
   await page.getByRole("button", { name: "Start" }).click();

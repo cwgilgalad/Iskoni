@@ -30,10 +30,10 @@ npm run data      # copies build/data and content/ into public/ (ISKONI_DATA nam
 npm run dev       # serves the app at http://localhost:4321/
 npm test          # unit tests
 npm run check     # type checks
-npm run build     # writes the site to dist/ and checks that no code file carries data
+npm run build     # checks the course against the data, writes the site to dist/, and checks that no code file carries data
 npm run e2e       # end-to-end tests against the built site, in Chromium, at desktop and phone width
 node scripts/budget.mjs dist   # the first visit under 250 KB and everything offline under 15 MB, compressed
-npm run standalone       # writes the copy that opens from its folder, and its zip, to standalone/
+npm run standalone       # checks the course, then writes the copy that opens from its folder, and its zip, to standalone/
 npm run e2e:standalone   # end-to-end tests of that copy, its pages opened as files
 ```
 
@@ -59,7 +59,7 @@ To publish a release, open Releases on GitHub, then Draft a new release; choose 
 
 ## The course and your progress
 
-**Where your progress lives.** Your review cards, the chapter steps you've done and your settings are kept in your browser, on your device, and nowhere else. There are no accounts and no server. If the browser can't keep it, as in some private windows, Settings says so, and your progress lasts only while the page is open. A browser can also clear a site's data. On an iPhone, Safari can clear it after about a week without a visit; adding Iskoni to your Home Screen keeps it. The copy that opens from its folder keeps progress between visits in Chrome and Edge; other browsers may keep it only while the page is open.
+**Where your progress lives.** Your review cards, the chapter steps you've done and your settings are kept in your browser, on your device, and nowhere else. There are no accounts and no server. If the browser can't keep it, as in some private windows, Settings says so, and your progress lasts only while the page is open. A browser can also clear a site's data. On an iPhone, Safari can clear it after about a week without a visit; adding Iskoni to your Home Screen keeps it. The copy that opens from its folder keeps your progress in the browser's local storage, as it keeps your settings.
 
 **Saving it to a file.** In Settings, under "Your progress", **Save my progress to a file** saves everything in one file, such as `iskoni-progress-2026-12-15.json`. **Load progress from a file**, on this device or another, merges that file with what is already there:
 
@@ -75,12 +75,14 @@ Once you have 20 cards, the end of a review reminds you to save a file if you ha
 - `ai-checked`: drafted from the scholarly data, then checked by a second AI against published sources. It shows, marked "Not yet checked by a specialist".
 - `checked`: checked by a specialist. It is marked with their name and their sources, where the record gives them.
 
-Every `npm test`, and so every CI run, checks each course file against its schema and against the data:
+Each course file is checked against its schema and against the data:
 
 - every id it uses is in the data;
 - every passage holds the words it marks;
 - every form, Greek word or grammar label that an exercise calls right is right in the data, and every one it calls wrong is wrong;
 - no item claims more checking than its record shows.
+
+`npm test` runs these checks, those against the data once the data is there. `npm run build` and `npm run standalone` run them before they make any page, and stop if the data is missing or a file fails, so neither the site nor a release is ever built from content that fails them.
 
 Every lesson, exercise, review card and word note has a **Report a mistake** link, which opens an issue on GitHub.
 

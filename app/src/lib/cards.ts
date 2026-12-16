@@ -105,6 +105,16 @@ export function cardFace(card: StoredCard, d: { lex: Lexicon; glex: GreekLexicon
   return face;
 }
 
+/** Why the review's end left out `n` cards: the verses they come from couldn't be loaded, as when they aren't saved on
+ * this device (`offline`). */
+export function unshownNote(n: number, offline: boolean): string {
+  const one = n === 1;
+  const cards = `${n} card${one ? "" : "s"} couldn't be shown, as the ${one ? "verse it comes from" : "verses they come from"}`;
+  return offline
+    ? `${cards} ${one ? "isn't" : "aren't"} saved on this device yet. Connect to the internet to review ${one ? "it" : "them"}.`
+    : `${cards} couldn't be loaded. Try again later.`;
+}
+
 function inReading(ref: string, chapter: OutlineChapter | undefined): boolean {
   const m = /^(.+)\.([0-9]+)$/.exec(ref);
   if (!m || !chapter) return false;

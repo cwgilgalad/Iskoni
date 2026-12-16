@@ -1,8 +1,9 @@
 // The learner's progress, kept on the device: their review cards, the chapter steps they have done,
 // and a few values of the course. It lives in IndexedDB, through Dexie, loaded only when progress is
-// opened. Where the browser refuses IndexedDB (Firefox opening the downloaded copy from disk, some
-// private windows), it lives in localStorage as one JSON value, written after every change. Where
+// opened. In the copy that opens from its folder, and where the browser refuses IndexedDB (some
+// private windows), it lives in localStorage as one JSON value, changed with every change. Where
 // that is refused too, it lasts only while the page is open, and `kept` says so.
+import { STANDALONE } from "./standalone";
 import type { Manuscript } from "./types";
 
 /** The word where the learner met a card's word: its chapter, its old word, and the manuscript. */
@@ -96,7 +97,9 @@ function browserEnv(): ProgressEnv {
   };
   const storage = get(() => globalThis.navigator?.storage);
   return {
-    indexedDB: get(() => globalThis.indexedDB) ?? null,
+    // the copy keeps progress in localStorage, which every browser we test keeps between the copy's pages; a
+    // browser reading files from disk may refuse IndexedDB, as Firefox does
+    indexedDB: STANDALONE ? null : (get(() => globalThis.indexedDB) ?? null),
     IDBKeyRange: get(() => globalThis.IDBKeyRange),
     storage: get(() => globalThis.localStorage) ?? null,
     persist: storage?.persist ? () => storage.persist() : undefined,
@@ -133,19 +136,49 @@ async function inIndexedDB(env: ProgressEnv): Promise<Progress | undefined> {
 /** Progress as localStorage keeps it. */
 type Saved = { v: 1; cards: StoredCard[]; chapters: ChapterProgress[]; meta: [string, unknown][] };
 
+/**
+ * Progress in localStorage, which every page of the site shares: each call reads what is stored at that moment, and
+ * each change is made to it, so pages open at the same time keep each other's changes. Once a save fails (the storage
+ * is full), progress is kept for this page only, as it was.
+ */
 function inStorage(storage: ProgressEnv["storage"]): Progress | undefined {
   if (!storage) return undefined;
-  let saved: Saved | undefined;
   try {
     const raw = storage.getItem(STORAGE_KEY);
-    saved = readSaved(raw);
     // also proves that writing works
-    if (raw !== null && !saved) storage.setItem(UNREAD, raw);
+    if (raw !== null && !readSaved(raw)) storage.setItem(UNREAD, raw);
     else storage.setItem(STORAGE_KEY, raw ?? JSON.stringify(empty()));
   } catch {
     return undefined;
   }
-  return held(saved ?? empty(), (s) => storage.setItem(STORAGE_KEY, JSON.stringify(s)));
+  /** What is stored now. Saved progress that can't be read counts as none, and is set aside before a change is
+   * written over it. */
+  const stored = (changing: boolean): Saved => {
+    const raw = storage.getItem(STORAGE_KEY);
+    const saved = readSaved(raw);
+    if (changing && raw !== null && !saved) storage.setItem(UNREAD, raw);
+    return saved ?? empty();
+  };
+  const save = (s: Saved) => storage.setItem(STORAGE_KEY, JSON.stringify(s));
+  let page: Progress | undefined;
+  const now = () => page ?? held(stored(false), save);
+  const change = async (make: (p: Progress) => Promise<void>) => {
+    const p = page ?? held(stored(true), save);
+    await make(p);
+    if (p.kept === "page") page = p;
+  };
+  return {
+    get kept() {
+      return page ? "page" : "device";
+    },
+    cards: () => now().cards(),
+    card: (id) => now().card(id),
+    putCards: (list) => change((p) => p.putCards(list)),
+    chapters: () => now().chapters(),
+    putChapter: (c) => change((p) => p.putChapter(c)),
+    meta: (key) => now().meta(key),
+    setMeta: (key, value) => change((p) => p.setMeta(key, value)),
+  };
 }
 
 function inMemory(): Progress {

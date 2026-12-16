@@ -1,12 +1,13 @@
 // The daily review: the cards due today and today's new cards, one at a time, after the approved mockup
 // (docs/design/site/mockups/chapter-review-v1.html). Each answer is saved before the next card shows, so the learner
 // can stop at any card. A card's chapter is loaded when the card comes up, once per chapter. A card that can't be
-// shown (its word is gone from the data, or a form card's chapter can't be fetched) is skipped and kept.
+// shown (its word is gone from the data, or a form card's chapter can't be fetched) is skipped and kept, and the end
+// says how many couldn't be shown for want of their chapter, and why.
 import { Fragment } from "preact";
 import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { remindToSave } from "../lib/backup";
-import { cardFace, type Face } from "../lib/cards";
-import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
+import { cardFace, unshownNote, type Face } from "../lib/cards";
+import { chapterFiles, DataError as LoadError, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
 import type { Part } from "../lib/notes";
 import { openProgress, PAGE_ONLY, type Progress, type StoredCard } from "../lib/progress";
@@ -26,8 +27,9 @@ const OFFLINE_REVIEW =
 const NO_OUTLINE: CourseOutline = { schema: 1, parts: [], chapters: [] };
 
 type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; catalog: Catalog; outline: CourseOutline; settings: Settings };
-/** Today's session: the cards still in it, the cards shown so far, and how many it has. */
-type Session = { left: StoredCard[]; seen: Set<string>; total: number };
+/** Today's session: the cards still in it, the cards shown so far, and how many it has; and how many it left out
+ * because their chapter couldn't be loaded, and whether any of those for being offline. */
+type Session = { left: StoredCard[]; seen: Set<string>; total: number; unshown: number; offline: boolean };
 type Phase =
   | { at: "loading" }
   | { at: "failed"; error: unknown }
@@ -35,7 +37,7 @@ type Phase =
   // `answer` holds when each answer would bring the card back, once the answer is shown
   | { at: "card"; card: StoredCard; face: Face; seen: number; total: number; answer?: { missed: string; got: string } }
   // `remind` holds when the end reminds the learner to save their progress to a file
-  | { at: "done"; next?: number; remind: boolean };
+  | { at: "done"; next?: number; remind: boolean; shown: number; unshown: number; offline: boolean };
 
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
@@ -57,7 +59,7 @@ export default function Review() {
   const [focusKey, setFocusKey] = useState(0);
   const store = useRef<Progress | undefined>(undefined);
   const data = useRef<Data | undefined>(undefined);
-  const session = useRef<Session>({ left: [], seen: new Set(), total: 0 });
+  const session = useRef<Session>({ left: [], seen: new Set(), total: 0, unshown: 0, offline: false });
   const busy = useRef(false);
   const askRef = useRef<HTMLParagraphElement>(null);
   const ansRef = useRef<HTMLDivElement>(null);
@@ -71,7 +73,7 @@ export default function Review() {
     const now = Date.now();
     if (!data.current) return { at: "start", count: 0, stopped };
     const { due, fresh } = todaysQueue(cards, now, data.current.settings.newPerDay, known);
-    session.current = { left: [...due, ...fresh], seen: new Set(), total: due.length + fresh.length };
+    session.current = { left: [...due, ...fresh], seen: new Set(), total: due.length + fresh.length, unshown: 0, offline: false };
     return { at: "start", count: due.length + fresh.length, next: nextDue(cards, now, known), stopped };
   };
 
@@ -100,11 +102,13 @@ export default function Review() {
     };
   }, [attempt]);
 
-  /** The old words of a chapter, fetched once; none when they can't be. */
-  const chapterOf = async (key: string): Promise<OldChapter | undefined> => {
+  /** The old words of a chapter, fetched once: none when the data has no such chapter, and why when its file can't be
+   * fetched. */
+  const chapterOf = async (key: string): Promise<OldChapter | LoadError | undefined> => {
     const c = data.current!.catalog.chapters.find((x) => x.key === key);
     const path = c && chapterFiles(c).old;
-    return path ? getJson<OldChapter>(path).catch(() => undefined) : undefined;
+    if (!path) return undefined;
+    return getJson<OldChapter>(path).catch((error: unknown) => (error instanceof LoadError ? error : new LoadError(path, false)));
   };
 
   /** Shows the session's next card that has a face, or the end. */
@@ -116,17 +120,24 @@ export default function Review() {
       const card = nextInSession(s.left, now);
       if (!card) {
         const cards = await store.current!.cards();
-        setPhase({ at: "done", next: nextDue(cards, now, known), remind: await reminding(store.current!, cards.length, now) });
+        setPhase({ at: "done", next: nextDue(cards, now, known), remind: await reminding(store.current!, cards.length, now),
+          shown: s.seen.size, unshown: s.unshown, offline: s.offline });
         break;
       }
-      const chapter = card.ctx ? await chapterOf(card.ctx.c) : undefined;
+      const got = card.ctx ? await chapterOf(card.ctx.c) : undefined;
+      const chapter = got instanceof LoadError ? undefined : got;
       const face = cardFace(card, { lex: d.lex, glex: d.glex, wd: d.wd, outline: d.outline, chapter, spelling: d.settings.spelling });
       if (face) {
         s.seen.add(card.id);
         setPhase({ at: "card", card, face, seen: s.seen.size, total: s.total });
         break;
       }
-      // a card without a face is skipped, kept, and left out of the count
+      // a card without a face is skipped, kept, and left out of the count; the end says why, if its chapter couldn't
+      // be loaded
+      if (got instanceof LoadError) {
+        s.unshown += 1;
+        s.offline ||= got.offline;
+      }
       s.left = s.left.filter((c) => c !== card);
       s.total -= 1;
     }
@@ -244,9 +255,17 @@ export default function Review() {
     return (
       <div class="review">
         {kept}
-        <p class="done" tabIndex={-1} ref={endRef}>
-          Done for today.
-        </p>
+        {/* when no card could be shown, the end says only why */}
+        {(phase.shown > 0 || !phase.unshown) && (
+          <p class="done" tabIndex={-1} ref={endRef}>
+            Done for today.
+          </p>
+        )}
+        {phase.unshown > 0 && (
+          <p class="done" tabIndex={-1} ref={phase.shown > 0 ? undefined : endRef}>
+            {unshownNote(phase.unshown, phase.offline)}
+          </p>
+        )}
         {phase.next !== undefined && <p class="soft">The next card is due in {durationLabel(Date.now(), phase.next)}.</p>}
         {phase.remind && (
           <p class="remind">

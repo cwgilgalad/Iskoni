@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { cardFace, cardForTap, contextLine, courseWordCard, findWord, formCard, lemmaMeaning, wordCard } from "../../src/lib/cards";
+import { cardFace, cardForTap, contextLine, courseWordCard, findWord, formCard, lemmaMeaning, unshownNote, wordCard } from "../../src/lib/cards";
 import { describe } from "../../src/lib/grammar";
 import type { CourseOutline, GreekLexicon, Lexicon, OldChapter, OldWord } from "../../src/lib/types";
 import { hasData, readData, wording } from "./helpers";
@@ -160,4 +160,13 @@ test.skipIf(!hasData)("a card whose line can't be fetched shows its word alone",
   expect(cardFace(wordCard(FATHER, { ctx: VOCATIVE, from: "tap" }, NOW), d)!.source).toBe("From Matthew 6, where you tapped it");
   // a form card can't be answered without its word's grammar: it waits until its chapter can be fetched
   expect(cardFace(formCard(VOCATIVE, FATHER, { from: "check", chapter: 3 }, NOW), d)).toBeUndefined();
+});
+
+test("the review's end says how many cards couldn't be shown, and why", () => {
+  expect(unshownNote(1, true)).toBe(
+    "1 card couldn't be shown, as the verse it comes from isn't saved on this device yet. Connect to the internet to review it.");
+  expect(unshownNote(3, true)).toBe(
+    "3 cards couldn't be shown, as the verses they come from aren't saved on this device yet. Connect to the internet to review them.");
+  expect(unshownNote(2, false)).toBe("2 cards couldn't be shown, as the verses they come from couldn't be loaded. Try again later.");
+  expect(unshownNote(1, false)).toBe("1 card couldn't be shown, as the verse it comes from couldn't be loaded. Try again later.");
 });

@@ -1,6 +1,6 @@
 // The daily review, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
-import { cards } from "./idb";
+import { cards, putCards } from "./idb";
 
 const FATHER = "w:L18ab257755"; // отьць
 const OUR = "w:Ld9ea5f9060"; // нашь
@@ -109,4 +109,36 @@ test("stopping keeps every card graded so far", async ({ page }) => {
   const saved = await cards(page);
   expect(saved[FATHER]).toMatchObject({ reps: 1, state: 1 });
   expect(saved[OUR]).toMatchObject({ reps: 0, state: 0 });
+});
+
+test("a card whose verse isn't saved on this device is kept, and the end says why it wasn't shown", async ({ page }) => {
+  await tapOtche(page);
+  const word = (await cards(page))[FATHER];
+  // a form card from the same line, as a chapter's reading adds them
+  expect(await putCards(page, [{ ...word, id: `f:${(word.ctx as { t: string }).t}`, kind: "f", from: "reading", chapter: 1 }])).toBe(true);
+  await page.route("**/data/treebank/old/MATT/6.json", (route) => route.abort("internetdisconnected"));
+  await page.goto("review/");
+  await expect(page.getByText("2 cards today", { exact: false })).toBeVisible();
+  await page.getByRole("button", { name: "Start" }).click();
+  // the word card shows without its line, and comes back within the session once; the form card can't be answered
+  // without its line
+  for (let i = 0; i < 2; i++) {
+    await expect(ask(page)).toHaveText("What does it mean?");
+    await page.getByRole("button", { name: "Show answer" }).click();
+    await page.getByRole("button", { name: /^Got it/ }).click();
+  }
+  const why = "1 card couldn't be shown, as the verse it comes from isn't saved on this device yet. Connect to the internet to review it.";
+  await expect(page.getByText("Done for today.")).toBeVisible();
+  await expect(page.getByText(why)).toBeVisible();
+  // when no card could be shown, the end says only why
+  await page.reload();
+  await expect(page.getByText("1 card today", { exact: false })).toBeVisible();
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(page.getByText(why)).toBeFocused();
+  await expect(page.getByText("Done for today.")).toHaveCount(0);
+  // online again, it shows
+  await page.unroute("**/data/treebank/old/MATT/6.json");
+  await page.reload();
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(ask(page)).toHaveText("What form is this?");
 });
