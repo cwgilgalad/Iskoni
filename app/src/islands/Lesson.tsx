@@ -1,13 +1,13 @@
 // A chapter's lesson: its blocks (headings, paragraphs, lists, tables and examples from the readings), what its record
 // says about how it was checked, "Report a mistake", and "Done". A lesson that isn't written, or is a draft outside the
 // review build, is "being written".
-import { isShown, statusNote } from "../lib/status";
-import { pageUrl } from "../lib/refs";
+import { isShown } from "../lib/status";
 import type { Settings } from "../lib/settings";
 import type { Catalog, CourseChapter, LessonBlock } from "../lib/types";
 import Inline from "./Inline";
 import Passage from "./Passage";
 import ReportLinks from "./ReportLinks";
+import StatusLine from "./StatusLine";
 
 type Props = {
   n: number;
@@ -85,9 +85,7 @@ export default function Lesson({ n, file, title, catalog, spelling, done, onDone
       {lesson.blocks.map((b, i) => (
         <Block key={i} b={b} catalog={catalog} spelling={spelling} />
       ))}
-      <p class="status soft">
-        {statusNote(lesson)} · <a href={pageUrl("sources/#checked")}>How the course is checked</a>
-      </p>
+      <StatusLine item={lesson} path={`content/course/${String(n).padStart(2, "0")}.json`} />
       <ReportLinks
         report={{
           what: "lesson",

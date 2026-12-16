@@ -100,3 +100,12 @@ test("the sources page links the license notices of the code the app includes", 
   }
   expect(text).toContain("The above copyright notice and this permission notice shall be included");
 });
+
+test("the Sources page names the sources the second AI checks against", async ({ page }) => {
+  await page.goto("sources/");
+  const checked = page.locator("main");
+  await expect(checked.getByRole("link", { name: "Slovník jazyka staroslověnského" })).toHaveAttribute("href", /gorazd\.org/);
+  await expect(checked.getByRole("link", { name: "Православная энциклопедия" })).toHaveAttribute("href", /pravenc\.ru/);
+  await expect(checked.getByRole("link", { name: "Православная энциклопедия" })).toHaveAttribute("lang", "ru");
+  await expect(checked.getByRole("link", { name: /the second AI's brief/ })).toHaveAttribute("href", /\/docs\/checking\/ai-check\.md$/);
+});

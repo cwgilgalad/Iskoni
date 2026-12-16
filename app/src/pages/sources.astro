@@ -6,6 +6,7 @@ import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import Base from "../layouts/Base.astro";
 import { pageUrl } from "../lib/refs";
+import { fileUrl } from "../lib/status";
 import Sources from "../islands/Sources";
 import "../styles/sources.css";
 
@@ -106,7 +107,17 @@ const downloads = [
       <li>An AI drafts the lessons, exercises and notes from the scholarly data above.</li>
       <li>Each time the app is built, every Slavonic form and grammar label in them is checked against that data.</li>
       <li>
-        A second AI checks each chapter against published grammars and dictionaries, and records the ones it used.
+        A second AI checks each chapter against published grammars and dictionaries, and records the ones it used. Read
+        <a href={fileUrl("docs/checking/ai-check.md")}>the second AI's brief</a>. It reads only these free, public sources:
+        <ul class="list">
+          <li><a href="https://gorazd.org/elektronicky-slovnik-jazyka-staroslovenskeho/" lang="cs">Slovník jazyka staroslověnského</a>, the dictionary of Old Church Slavonic</li>
+          <li>Miklosich, <a href="https://archive.org/details/miklosic-lexicon-palaeoslovenico-graeco-latinum"><i lang="la">Lexicon palaeoslovenico-graeco-latinum</i></a> (1862–65), scanned</li>
+          <li>Sreznevsky, <a href="https://archive.org/details/I.I.Sreznevsky.DrevnerusskySlovar" lang="ru"><i>Материалы для словаря древнерусского языка</i></a> (1893–1912), scanned</li>
+          <li>Leskien, <a href="https://archive.org/details/handbuchderaltb00leskuoft"><i lang="de">Handbuch der altbulgarischen (altkirchenslavischen) Sprache</i></a>, its public-domain editions, scanned</li>
+          <li><span lang="ru">Дьяченко</span>, <a href="https://archive.org/details/B-001-027-578-ALL" lang="ru"><i>Полный церковно-славянский словарь</i></a> (1899), scanned, for today's words</li>
+          <li><a href="https://pravenc.ru/" lang="ru">Православная энциклопедия</a>, for history and liturgy</li>
+          <li>The data itself, and the Greek texts</li>
+        </ul>
       </li>
       <li>
         No specialist has checked them yet, so each one says "Not yet checked by a specialist". A specialist can mark

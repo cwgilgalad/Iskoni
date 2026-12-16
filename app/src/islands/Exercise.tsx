@@ -8,16 +8,15 @@ import { useId, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { findWord } from "../lib/cards";
 import { plainText } from "../lib/course";
 import { checkChoice, checkFind, checkTyped, selfGrade, type Feedback } from "../lib/exercise";
-import { pageUrl } from "../lib/refs";
 import type { Settings } from "../lib/settings";
 import { oldShown } from "../lib/shown";
-import { statusNote } from "../lib/status";
 import type { Catalog, Exercise as Item, OldChapter } from "../lib/types";
 import Cu from "./Cu";
 import Inline from "./Inline";
 import Keyboard from "./Keyboard";
 import Passage from "./Passage";
 import ReportLinks from "./ReportLinks";
+import StatusLine from "./StatusLine";
 
 /** An item, and the chapter whose file it comes from. */
 export type Asked = { item: Item; n: number };
@@ -111,9 +110,7 @@ export default function Exercise({ asked, at, of, noun, part, catalog, spelling,
           </>
         )}
       </div>
-      <p class="status soft">
-        {statusNote(item)} · <a href={pageUrl("sources/#checked")}>How the course is checked</a>
-      </p>
+      <StatusLine item={item} path={`content/course/${String(n).padStart(2, "0")}.json`} />
       {answered && (
         <>
           <ReportLinks
