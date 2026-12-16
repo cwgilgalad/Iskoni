@@ -366,7 +366,8 @@ test("marking refuses an unknown item and never replaces a specialist's check", 
 - Create: `app/src/islands/StatusLine.tsx`, `docs/checking/ai-check.md`
 - Modify:
   - `app/src/lib/status.ts`
-  - `app/src/islands/{Lesson,Exercise,Sources}.tsx`
+  - `app/src/islands/{Lesson,Exercise}.tsx`
+  - `app/src/pages/sources.astro`, whose `h2#checked` is the "How the course is checked" section
 - Test: `app/tests/unit/status.test.ts`, `app/tests/e2e/sources.spec.ts`
 
 **Interfaces:**
@@ -523,7 +524,7 @@ This task also fixes deferred Minor 2.
   - `app/scripts/mark-checked.mjs`: lemma ids
 - Test:
   - `app/tests/unit/{meanings,course-check,cards,mark-checked}.test.ts`
-  - `app/tests/e2e/{note,review,course}.spec.ts`
+  - `app/tests/e2e/{note,reader,review,course,dictionary}.spec.ts`
 
 **Interfaces:**
 - Produces:
@@ -562,6 +563,7 @@ This task also fixes deferred Minor 2.
     - `reader.spec.ts`: `Interlinear prints the checked meaning under the word`
     - `review.spec.ts`: `a review card shows the checked meaning`
     - `course.spec.ts`: `the Words step shows the checked meaning`
+    - `dictionary.spec.ts`: `a dictionary page shows the checked meaning above "Usually translates"`
 - [ ] **Step 2: Run them.** Expected: FAIL.
 - [ ] **Step 3: Implement.** `course-content.test.ts` checks `content/meanings.json` and the fixture against the schema and the data.
 - [ ] **Step 4: Run** `npx vitest run`, `npm run check` and `npx playwright test`. Expected: all pass, and the budget holds.
@@ -626,12 +628,12 @@ This task also fixes deferred Minor 2.
 - Modify:
   - `pipeline/src/iskoni_data/{build,lexicon,report,cli}.py`
   - `pipeline/schemas/{links,headwords}.schema.json`
-  - `app/src/lib/{data,offline}.ts`, `app/src/islands/{Reader,TodayNote}.tsx`, `types.gen.ts`, `types.ts`
+  - `app/src/lib/{data,offline}.ts`, `app/src/islands/{Reader,TodayNote,Dictionary}.tsx`, `types.gen.ts`, `types.ts`
   - `app/scripts/mark-checked.mjs`: unit keys
 - Test:
   - `pipeline/tests/test_today.py`
   - `app/tests/unit/{today,data,offline,mark-checked}.test.ts`
-  - `app/tests/e2e/today.spec.ts`
+  - `app/tests/e2e/{today,dictionary}.spec.ts`
 
 **Interfaces:**
 - Consumes: `pair()` and `tag()` in `bundles.py`, `classify()` in `align/differences.py`, `todays_headwords()`
@@ -816,7 +818,7 @@ This task also fixes deferred Minor 2.
   - `check-course.test.ts`: `the gate takes a range of chapters, or the story alone`. The script passes `ISKONI_GATE=1-3` to the gate test, `--gate` alone means `1-12`, and `--gate story` passes `ISKONI_GATE=story`.
 - [ ] **Step 2: Run them.** Expected: FAIL.
 - [ ] **Step 3: Implement.** Document the report and the gate in the README's course section.
-- [ ] **Step 4: Run** `node scripts/check-course.mjs`. Expected: PASS, printing the report with everything missing. Then run `node scripts/check-course.mjs --gate 1-1`. Expected: FAIL, listing chapter 1's gaps. Then run `npx vitest run` and `npx playwright test tests/e2e/chapters.spec.ts`. Expected: PASS, with no chapter tests yet.
+- [ ] **Step 4: Run** `node scripts/check-course.mjs`. Expected: PASS, printing the report with everything missing. Then run `node scripts/check-course.mjs --gate 1-1`. Expected: FAIL, listing chapter 1's gaps. Then run `npx vitest run` and `npx playwright test tests/e2e/chapters.spec.ts --pass-with-no-tests`. Expected: PASS, with no chapter tests yet (without that option, Playwright fails a run that finds no tests).
 - [ ] **Step 5: Commit.** `git commit -m "feat(course): the share of notes checked in every build, and the Stage 1 gate"`
 
 ### Task 10: The story of the language (writing)
