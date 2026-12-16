@@ -785,7 +785,7 @@ This task also fixes deferred Minor 2.
     - `Need` is what Stage 1 requires: chapters 1–12 with their readings, their 333 words, their 63 units of today's words, and the story's ten sections
   - `shareChecked(t): number`: passed ÷ (passed + drafts + missing)
   - `formatReport(t): string`: one line per kind, for example `meanings  ai-checked 330  checked 0  draft 3  missing 0`, then `Notes checked: 99.1%`
-  - `gateProblems(files: ContentFiles, need: Need, chapters: { from: number; to: number }): string[]`, one line per gap in those chapters:
+  - `gateProblems(files: ContentFiles, need: Need, chapters: { from: number; to: number } | null): string[]`, one line per gap in those chapters. `null` checks the story alone:
     - "chapter 3 has no file"
     - "chapter 3: the guide note for Matthew 6:9–10 is missing"
     - "chapter 3, e2 is a draft"
@@ -812,6 +812,7 @@ This task also fixes deferred Minor 2.
     - `the share checked counts drafts and missing items as not passed`
     - `the gate lists each gap in the chapters it is given`
     - `the gate passes when every item those chapters need has passed`
+    - `the gate with no chapters lists only the story's gaps`
   - `check-course.test.ts`: `the gate takes a range of chapters, or the story alone`. The script passes `ISKONI_GATE=1-3` to the gate test, `--gate` alone means `1-12`, and `--gate story` passes `ISKONI_GATE=story`.
 - [ ] **Step 2: Run them.** Expected: FAIL.
 - [ ] **Step 3: Implement.** Document the report and the gate in the README's course section.
