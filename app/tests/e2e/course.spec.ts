@@ -81,7 +81,7 @@ test("a chapter with no content file says its lesson is being written", async ({
   await expect(steps(page).nth(2)).toContainText("Luke 18:13");
   await steps(page).nth(2).getByRole("link", { name: "Reading" }).click();
   await expect(page).toHaveURL(/chapter\/\?n=1&s=reading$/);
-  await expect(page.getByRole("link", { name: "Luke 18:13" })).toHaveAttribute("href", /\/read\/\?c=LUKE\.18&v=13&ms=marianus$/);
+  await expect(page.getByRole("link", { name: "Luke 18:13" })).toHaveAttribute("href", /\/read\/\?c=LUKE\.18&v=13&ms=marianus&ch=1$/);
   await page.goBack();
   await expect(page.getByText("This lesson is being written.")).toBeVisible();
 });
@@ -135,7 +135,7 @@ test("an AI-checked lesson says it is not yet checked by a specialist", async ({
 test("marking the reading read adds its forms to review", async ({ page }) => {
   await serve03(page);
   await page.goto("chapter/?n=3&s=reading");
-  await expect(page.getByRole("link", { name: "Matthew 6:9–10" })).toHaveAttribute("href", /\/read\/\?c=MATT\.6&v=9&ms=zogr$/);
+  await expect(page.getByRole("link", { name: "Matthew 6:9–10" })).toHaveAttribute("href", /\/read\/\?c=MATT\.6&v=9&ms=zogr&ch=3$/);
   await page.getByRole("button", { name: "Mark as read" }).click();
   await expect(page.getByRole("status")).toHaveText("Marked as read. Added 2 forms to your review.");
   expect(Object.keys(await cards(page)).sort()).toEqual(["f:zogr:3523813", "f:zogr:3523814"]);

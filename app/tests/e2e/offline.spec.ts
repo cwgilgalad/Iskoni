@@ -64,6 +64,18 @@ test.describe("with the service worker", () => {
     await expect(page.getByRole("alert")).toHaveCount(0);
   });
 
+  test("offline, a chapter not yet written says it is being written", async ({ page, context }) => {
+    await page.goto("chapter/?n=1&s=lesson");
+    await expect(page.getByText("This lesson is being written.")).toBeVisible();
+    await controlled(page);
+    await context.setOffline(true);
+    await page.reload();
+    await expect(page.getByText("This lesson is being written.")).toBeVisible();
+    await expect(page.locator(".steps li").nth(0)).toContainText("Being written");
+    await expect(page.getByRole("alert")).toHaveCount(0);
+    await expect(page.getByText("isn't saved on this device")).toHaveCount(0);
+  });
+
   test("a downloaded Psalter opens offline", async ({ page, context }) => {
     await page.goto("settings/");
     await controlled(page);

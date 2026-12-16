@@ -99,6 +99,32 @@
       }
     ]
   },
+  "guide": [
+    {
+      "c": "MATT 6",
+      "from": 9,
+      "to": 10,
+      "ms": "zogr",
+      "text": "Which two words call on the Father? Tap each word to see its grammar, then check your answer.",
+      "answers": [
+        "zogr:3523813",
+        "zogr:3523814"
+      ],
+      "grammar": {
+        "case": "vocative"
+      },
+      "why": "Both are vocative: *Отьче нашь*, \"Our Father\", calls on him.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "3858442df191d25d"
+      }
+    }
+  ],
   "forms": [
     {
       "c": "MATT 6",

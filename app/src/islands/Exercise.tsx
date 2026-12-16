@@ -6,7 +6,7 @@
 import { Fragment, type ComponentChildren } from "preact";
 import { useId, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { findWord } from "../lib/cards";
-import { plainText } from "../lib/course";
+import { chapterFile, plainText } from "../lib/course";
 import { checkChoice, checkFind, checkTyped, selfGrade, type Feedback } from "../lib/exercise";
 import type { Settings } from "../lib/settings";
 import { oldShown } from "../lib/shown";
@@ -110,14 +110,14 @@ export default function Exercise({ asked, at, of, noun, part, catalog, spelling,
           </>
         )}
       </div>
-      <StatusLine item={item} path={`content/course/${String(n).padStart(2, "0")}.json`} />
+      <StatusLine item={item} path={chapterFile(n)} />
       {answered && (
         <>
           <ReportLinks
             report={{
               what: part === "check" ? "check question" : "exercise",
               where: `Chapter ${n}, ${part === "check" ? "chapter check" : "exercises"}`,
-              ids: [`content/course/${String(n).padStart(2, "0")}.json`, item.id],
+              ids: [chapterFile(n), item.id],
               shown: plainText(item.prompt),
               page: location.href,
             }}

@@ -15,10 +15,13 @@ export const STEPS: readonly Step[] = ["lesson", "words", "reading", "exercises"
 export const loadOutline = () => getJson<CourseOutline>("course/outline.json", "content");
 export const loadCourseWords = () => getJson<CourseWords>("treebank/course.json");
 
+/** Where a chapter's own file is in the repository: chapterFile(3) is "content/course/03.json". */
+export const chapterFile = (n: number): string => `content/course/${String(n).padStart(2, "0")}.json`;
+
 /** A chapter's own file, content/course/NN.json: null while it isn't written. Any other failure is thrown. */
 export async function loadChapter(n: number): Promise<CourseChapter | null> {
   try {
-    return await getJson<CourseChapter>(`course/${String(n).padStart(2, "0")}.json`, "content");
+    return await getJson<CourseChapter>(chapterFile(n).slice("content/".length), "content");
   } catch (e) {
     // The copy that opens from its folder carries every file there is, so a file it can't read isn't written.
     if (e instanceof DataError && (e.status === 404 || STANDALONE)) return null;

@@ -4,7 +4,9 @@
 // keys move between words, so the longest psalm isn't thousands of Tab presses. The learner's progress
 // is loaded after the passage, by dynamic import: it draws each old word by how well they know it, and
 // an old word they open joins their review.
+import { Fragment } from "preact";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
+import { loadChapter } from "../lib/course";
 import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording } from "../lib/grammar";
 import { handoutUrl, type Part } from "../lib/handout";
@@ -13,9 +15,11 @@ import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type Read
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
 import { DEFAULTS, readSettings, settingsStore, writeSettings, type Settings } from "../lib/settings";
-import type { Catalog, CatalogChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
+import { isShown } from "../lib/status";
+import type { Catalog, CatalogChapter, CourseChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
 import ChapterNav from "./ChapterNav";
 import DataError from "./DataError";
+import Guide, { placeGuides, type Numbered } from "./Guide";
 import Note from "./Note";
 import Row, { type WordTarget } from "./Row";
 import Switches from "./Switches";
@@ -30,8 +34,9 @@ type State =
   | { status: "failed"; error: unknown }
   | { status: "ready"; data: Loaded };
 
-// The passage's stops for the arrow keys: its words, its "Show translation" buttons and its links
-const ITEMS = "button.w, button.reveal, a[href]";
+// The passage's stops for the arrow keys: its words, its "Show translation" buttons and its links (a guide note's own
+// links and buttons keep their place in the Tab order)
+const ITEMS = "button.w, button.reveal, a[href]:not(.guide a)";
 
 const OFFLINE_LEXICON =
   "The dictionary isn't saved on this device yet, so Interlinear can't show the Greek a word usually translates. Connect to the internet and try again.";
@@ -58,6 +63,23 @@ export default function Reader() {
     setSettings(saved.current);
     setParams(readParams(location.search));
   }, []);
+
+  // The chapter of the course the reading was opened from, for its guide notes; none when it can't be loaded
+  const [course, setCourse] = useState<{ n: number; file: CourseChapter } | null>(null);
+  useEffect(() => {
+    const ch = params?.ch;
+    setCourse(null);
+    if (ch === undefined) return;
+    let live = true;
+    loadChapter(ch)
+      .then((file) => live && file && setCourse({ n: ch, file }))
+      .catch(() => {
+        // the chapter's file can't be loaded: the passage reads without its guide notes
+      });
+    return () => {
+      live = false;
+    };
+  }, [params?.ch]);
 
   // The learner's word cards, read once: each old word is drawn by how well its dictionary word is known
   useEffect(() => {
@@ -127,6 +149,14 @@ export default function Reader() {
   const rows = useMemo(
     () => (data ? buildRows(data.chapter, data.layers, { ms: params?.ms, english: settings.english }) : []),
     [data, params?.ms, settings.english],
+  );
+
+  const guides = useMemo(
+    () =>
+      data && course
+        ? placeGuides(rows, (course.file.guide ?? []).map((note, i) => ({ note, num: i + 1 })).filter((g) => isShown(g.note)), data.chapter.key)
+        : new Map<number, Numbered[]>(),
+    [data, rows, course],
   );
 
   const highlight = useMemo(() => {
@@ -232,7 +262,7 @@ export default function Reader() {
   }, []);
 
   const replaceAddress = (p: ReadParams) => {
-    if (p.chapter) history.replaceState(history.state, "", readUrl({ chapter: p.chapter, verse: p.verse, ms: p.ms, today: p.today }));
+    if (p.chapter) history.replaceState(history.state, "", readUrl({ chapter: p.chapter, verse: p.verse, ms: p.ms, ch: p.ch, today: p.today }));
   };
   const showToday = settings.today || !!params?.today;
   const change = (patch: Partial<Settings>) => {
@@ -327,25 +357,29 @@ export default function Reader() {
                 }
               : undefined;
           return (
-            <Row
-              key={row.refs.length ? row.refs.join(" ") : `own ${index} ${row.label}`}
-              chapter={chapter.key}
-              row={row}
-              index={index}
-              source={source}
-              lacking={lacking}
-              spelling={settings.spelling}
-              showToday={showToday}
-              interlinear={settings.interlinear}
-              old={layers.old}
-              lex={lexicon.value}
-              englishTitle={titleOf(englishText(chapter.key, settings.english))}
-              greekTitle={titleOf(chapter.key.startsWith("PS ") ? "grc-psalms" : "grc-gospels")}
-              highlight={index === highlight}
-              selected={note?.target.word.id}
-              levels={levels}
-              onOpen={onOpen}
-            />
+            <Fragment key={row.refs.length ? row.refs.join(" ") : `own ${index} ${row.label}`}>
+              <Row
+                chapter={chapter.key}
+                row={row}
+                index={index}
+                source={source}
+                lacking={lacking}
+                spelling={settings.spelling}
+                showToday={showToday}
+                interlinear={settings.interlinear}
+                old={layers.old}
+                lex={lexicon.value}
+                englishTitle={titleOf(englishText(chapter.key, settings.english))}
+                greekTitle={titleOf(chapter.key.startsWith("PS ") ? "grc-psalms" : "grc-gospels")}
+                highlight={index === highlight}
+                selected={note?.target.word.id}
+                levels={levels}
+                onOpen={onOpen}
+              />
+              {guides.get(index)?.map((g) => (
+                <Guide key={g.num} n={course!.n} note={g} old={layers.old} spelling={settings.spelling} page={location.href} />
+              ))}
+            </Fragment>
           );
         })}
       </div>

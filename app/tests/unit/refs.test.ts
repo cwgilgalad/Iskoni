@@ -88,3 +88,11 @@ test("the chapters before and after a chapter run on across books", () => {
   expect(adjacentChapters(chapters, "MARK 2")).toEqual({ prev: chapters[1] });
   expect(adjacentChapters(chapters, "LUKE 1")).toEqual({});
 });
+
+test("the reading screen's address carries the chapter it was opened from", () => {
+  expect(readUrl({ chapter: "MATT 6", verse: 9, ms: "zogr", ch: 3 })).toBe("/read/?c=MATT.6&v=9&ms=zogr&ch=3");
+  expect(readParams("?c=MATT.6&v=9&ms=zogr&ch=3")).toEqual({ chapter: "MATT 6", verse: 9, ms: "zogr", ch: 3, today: false });
+  expect(readParams("?c=MATT.6&ch=30").ch).toBe(30);
+  expect(readParams("?c=MATT.6&ch=1").ch).toBe(1);
+  for (const bad of ["0", "31", "03", "3.5", "-1", "x", ""]) expect(readParams(`?c=MATT.6&ch=${bad}`), bad).toEqual({ chapter: "MATT 6", today: false });
+});

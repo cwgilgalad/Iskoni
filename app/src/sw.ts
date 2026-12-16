@@ -7,6 +7,7 @@ import { cleanupOutdatedCaches, matchPrecache, precacheAndRoute } from "workbox-
 import { registerRoute } from "workbox-routing";
 import { CacheFirst } from "workbox-strategies";
 import { dataCacheName, dropChanged, type DataFile } from "./lib/cache";
+import { offlineContent } from "./sw-content";
 
 declare const self: ServiceWorkerGlobalScope & {
   __WB_MANIFEST: (string | { url: string; revision: string | null })[];
@@ -15,12 +16,17 @@ declare const self: ServiceWorkerGlobalScope & {
 const scope = self.registration.scope;
 const DATA = dataCacheName(scope);
 const dataRoot = new URL("data/", scope).href;
+const contentRoot = new URL("content/", scope).href;
 /** Kept in the data cache beside the files: the data version they were last checked against. */
 const CHECKED = new URL("data-version", scope).href;
 
 // A page's address names its chapter or word in the query string: each is answered by its shell
 precacheAndRoute(self.__WB_MANIFEST, { ignoreURLParametersMatching: [/.*/] });
 cleanupOutdatedCaches();
+
+// Our content files are all kept when this version installs, so the route above has answered every one that exists.
+// Any other is a file not yet written, and a network that can't fetch it says it doesn't exist.
+registerRoute(({ url }) => url.href.startsWith(contentRoot), ({ request }) => offlineContent(request, fetch));
 
 // Data files come from the cache, or else from the network and are then kept. A download from the
 // offline panel asks for "no-store": the panel keeps the file itself.

@@ -62,7 +62,7 @@ const clean = (): any => ({
 
 /** Every record's hash set to its item's fingerprint, as `mark-checked` leaves them. */
 function stamp(ch: any): any {
-  for (const it of [ch.lesson, ...ch.exercises, ...ch.check]) if (it.checked) it.checked = { ...it.checked, hash: fingerprint(it) };
+  for (const it of [ch.lesson, ...(ch.guide ?? []), ...ch.exercises, ...ch.check]) if (it.checked) it.checked = { ...it.checked, hash: fingerprint(it) };
   return ch;
 }
 
@@ -395,4 +395,53 @@ test.skipIf(!hasData)("a table whose row and column grammars disagree is reporte
   expect(problems(ch)).toEqual([
     "chapter 3, lesson: the table's row 2 and column 2 disagree on case",
   ]);
+});
+
+const NASH = "zogr:3523814";
+const guideNote = (): any => ({
+  c: "MATT 6", from: 9, to: 10, ms: "zogr", status: "ai-checked", checked: ai,
+  text: "Who is called on in these verses? Tap the words that call.",
+  answers: ["zogr:3523813", NASH], grammar: { case: "vocative" }, why: "Both call on the Father: *Отьче нашь*.",
+});
+
+test.skipIf(!hasData)("a guide note is one of the chapter's readings, and its answers are exactly the words with its grammar", () => {
+  const ch = clean();
+  ch.guide = [guideNote()];
+  expect(problems(ch)).toEqual([]);
+
+  const other = clean();
+  other.guide = [{ ...guideNote(), to: 9 }];
+  expect(problems(other)).toContain("chapter 3, guide:1: the guide note for MATT 6:9 isn't one of this chapter's readings");
+
+  const missing = clean();
+  missing.guide = [{ ...guideNote(), answers: ["zogr:3523813"] }];
+  expect(problems(missing)).toEqual([`chapter 3, guide:1: нашь (${NASH}) is vocative too, but isn't an answer`]);
+
+  const wrong = clean();
+  wrong.guide = [{ ...guideNote(), answers: ["zogr:3523813", NASH, "zogr:3523815"] }];
+  expect(problems(wrong)).toEqual(["chapter 3, guide:1: the answer иже (zogr:3523815) isn't vocative"]);
+
+  const outside = clean();
+  outside.guide = [{ ...guideNote(), answers: ["zogr:3523813", NASH, "zogr:3523838"] }];
+  expect(problems(outside)).toContain("chapter 3, guide:1: zogr:3523838 is outside MATT 6:9–10");
+});
+
+test.skipIf(!hasData)("two guide notes for one passage, and a guide note's record, links and Slavonic are reported", () => {
+  const ch = clean();
+  ch.guide = [guideNote(), { ...guideNote(), answers: undefined, grammar: undefined, why: undefined }];
+  expect(problems(ch)).toEqual(["chapter 3, guide:2: two guide notes for MATT 6:9–10"]);
+
+  const bad = clean();
+  bad.guide = [{ ...guideNote(), text: "See [it](word:L0000000000): господе and фрьтъ.", status: "checked" }];
+  expect(problems(bad)).toEqual([
+    `chapter 3, guide:1: says "checked" but has no specialist's record`,
+    "chapter 3, guide:1: L0000000000 isn't in the lexicon",
+    "chapter 3, guide:1: the Slavonic word фрьтъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
+
+  const stale = clean();
+  stale.guide = [guideNote()];
+  const text = stamp(stale);
+  text.guide[0].why = "Changed afterwards: *Отьче нашь*.";
+  expect(checkChapter(text as CourseChapter, checkData())).toEqual(["chapter 3, guide:1: changed since it was checked: check it again, or mark it draft"]);
 });

@@ -16,6 +16,7 @@ import type {
   CourseOutline,
   Exercise,
   Grammar,
+  GuideNote,
   LessonBlock,
   Lexicon,
   Manuscript,
@@ -52,7 +53,7 @@ export function fitsGrammar(morph: string, g: Grammar, wd: Wording): boolean {
 }
 
 const msOf = (t: string) => t.slice(0, t.indexOf(":")) as Manuscript;
-const span = (p: Passage) => (p.to === undefined || p.to === p.from ? `${p.c}:${p.from}` : `${p.c}:${p.from}–${p.to}`);
+const span = (p: Pick<Passage, "c" | "from" | "to">) => (p.to === undefined || p.to === p.from ? `${p.c}:${p.from}` : `${p.c}:${p.from}–${p.to}`);
 const said = (g: Grammar) => Object.values(g).join(" ");
 const named = (w: OldWord) => `${w.rd} (${w.id})`;
 const isEnding = (text: string) => text.trimStart().startsWith("-");
@@ -152,7 +153,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   };
 
   /** A word of a passage, by its token id: reported when it isn't one. */
-  const within = (t: string, p: Passage, old: OldChapter, words: OldWord[], say: Say): OldWord | undefined => {
+  const within = (t: string, p: Pick<Passage, "c" | "from" | "to" | "ms">, old: OldChapter, words: OldWord[], say: Say): OldWord | undefined => {
     const w = words.find((x) => x.id === t);
     if (!w) say(findWord(old, p.ms, t) ? `${t} is outside ${span(p)}` : `${t} isn't a word of ${p.c} in ${p.ms}`);
     return w;
@@ -284,6 +285,30 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     });
   };
 
+  /** The answers of a task are exactly the passage's words with its grammar: each answer has it, and no other word does. */
+  const exactly = (g: Grammar, found: (OldWord | undefined)[], ids: string[], words: OldWord[], say: Say) => {
+    ours(g, say);
+    for (const w of found) if (w && !fitsGrammar(w.m, g, wd)) say(`the answer ${named(w)} isn't ${said(g)}`);
+    for (const w of words) {
+      if (!ids.includes(w.id) && fitsGrammar(w.m, g, wd)) say(`${named(w)} is ${said(g)} too, but isn't an answer`);
+    }
+  };
+
+  /** A guide note: one of the chapter's readings, the only note for it, and answers that are exactly right. */
+  const guide = (g: GuideNote, say: Say, first: GuideNote | undefined) => {
+    record(g, say);
+    links([g.text, ...(g.why ? [g.why] : [])], say);
+    const same = (a: { from?: number; to?: number }) => a.from === g.from && (a.to ?? a.from) === (g.to ?? g.from);
+    if (!own?.readings.some((r) => r.chapter === g.c && r.ms === g.ms && same(r))) {
+      say(`the guide note for ${span(g)} isn't one of this chapter's readings`);
+    }
+    if (first) say(`two guide notes for ${span(g)}`);
+    const shown = passage(g, say);
+    if (!g.answers || !shown) return;
+    const found = g.answers.map((t) => within(t, g, shown.old, shown.words, say));
+    if (g.grammar) exactly(g.grammar, found, g.answers, shown.words, say);
+  };
+
   const exercise = (e: Exercise, say: Say) => {
     record(e, say);
     links(exerciseTexts(e), say);
@@ -324,14 +349,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
         if (shown) within(t, e.show, shown.old, shown.words, say);
         if (e.answers.includes(t)) say(`${t} is an answer and also listed as wrong`);
       }
-      const g = e.grammar;
-      if (g && shown) {
-        ours(g, say);
-        for (const w of answers) if (w && !fitsGrammar(w.m, g, wd)) say(`the answer ${named(w)} isn't ${said(g)}`);
-        for (const w of shown.words) {
-          if (!e.answers.includes(w.id) && fitsGrammar(w.m, g, wd)) say(`${named(w)} is ${said(g)} too, but isn't an answer`);
-        }
-      }
+      if (e.grammar && shown) exactly(e.grammar, answers, e.answers, shown.words, say);
     } else if (e.kind === "greek") {
       const w = marked(e.show, shown?.words, say);
       oneRight(e.options, say);
@@ -373,6 +391,10 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     if ("table" in b) table(b.table, lesson);
   }
 
+  // The guide notes, each named by its number, as the verdicts name them
+  const guides = ch.guide ?? [];
+  guides.forEach((g, i) => guide(g, at(`guide:${i + 1}`), guides.slice(0, i).find((o) => o.c === g.c && o.ms === g.ms && o.from === g.from && o.to === g.to)));
+
   // The forms the reading adds to review: words of the chapter's reading.
   const forms = at("forms");
   for (const f of ch.forms ?? []) {
@@ -395,8 +417,10 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   };
   const lessonTexts = ch.lesson.blocks.flatMap(blockTexts);
   unknown("lesson", lessonTexts);
+  const guideTexts = (g: GuideNote) => [g.text, ...(g.why ? [g.why] : [])];
+  guides.forEach((g, i) => unknown(`guide:${i + 1}`, guideTexts(g)));
   for (const e of items) unknown(e.id, slavonicTexts(e));
-  const used = new Set([...lessonTexts, ...items.flatMap(slavonicTexts)].flatMap(slavonicWords).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
+  const used = new Set([...lessonTexts, ...guides.flatMap(guideTexts), ...items.flatMap(slavonicTexts)].flatMap(slavonicWords).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
   for (const c of cited) {
     if (d.attested(markKey(c.text))) at("file")(`the cited word ${c.text} is in the data's texts`);
     else if (!used.has(markKey(c.text))) at("file")(`the cited word ${c.text} is used nowhere in this file`);

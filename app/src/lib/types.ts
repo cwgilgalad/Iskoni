@@ -71,3 +71,6 @@ export type ReviewRef = NonNullable<Exercise["review"]>;
 export type CheckItem = Exercise & { review: ReviewRef };
 /** Grammar in our words, by the names of the morphology's positions: {"case": "vocative"}. */
 export type Grammar = NonNullable<Extract<Exercise, { kind: "find" }>["grammar"]>;
+
+/** One guide note of a chapter file: a task on one of the chapter's readings. */
+export type GuideNote = NonNullable<CourseChapter["guide"]>[number];

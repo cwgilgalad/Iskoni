@@ -63,7 +63,7 @@ export function pageUrl(path: string): string {
 
 const MANUSCRIPTS: readonly string[] = ["marianus", "zogr", "psal-sin"];
 
-export type ReadParams = { chapter: string | null; verse?: number; ms?: Manuscript; today: boolean };
+export type ReadParams = { chapter: string | null; verse?: number; ms?: Manuscript; ch?: number; today: boolean };
 
 /** The reader's address: read/?c=MATT.6&v=9&ms=marianus&today=1, each part only when given. */
 /** A chapter of the course, and the step shown: "chapter/?n=3&s=lesson". */
@@ -71,10 +71,12 @@ export function chapterUrl(n: number, step?: Step): string {
   return pageUrl(`chapter/?n=${n}${step ? `&s=${step}` : ""}`);
 }
 
-export function readUrl(p: { chapter: string; verse?: number; ms?: Manuscript; today?: boolean }): string {
+/** `ch` is the chapter of the course the reading was opened from, which brings that chapter's guide notes. */
+export function readUrl(p: { chapter: string; verse?: number; ms?: Manuscript; ch?: number; today?: boolean }): string {
   const q = new URLSearchParams({ c: toParam(p.chapter) });
   if (p.verse !== undefined) q.set("v", String(p.verse));
   if (p.ms) q.set("ms", p.ms);
+  if (p.ch !== undefined) q.set("ch", String(p.ch));
   if (p.today) q.set("today", "1");
   return pageUrl(`read/?${q}`);
 }
@@ -87,6 +89,8 @@ export function readParams(search: string): ReadParams {
   if (v !== null && /^(0|[1-9][0-9]*)$/.test(v)) out.verse = Number(v);
   const ms = q.get("ms");
   if (ms && MANUSCRIPTS.includes(ms)) out.ms = ms as Manuscript;
+  const ch = q.get("ch");
+  if (ch !== null && /^[1-9][0-9]?$/.test(ch) && Number(ch) <= 30) out.ch = Number(ch);
   return out;
 }
 

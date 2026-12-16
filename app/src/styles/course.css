@@ -65,6 +65,7 @@
 .words .pos { font-size: 0.9rem; }
 
 .readings { margin: 0 0 1rem; padding-left: 1.2rem; }
+.readings .guide-line { margin: 0.25rem 0 0.5rem; font-size: 0.95rem; }
 
 /* Exercises and the check, after the mockup: the prompt, the verses, options as buttons (the right one green, a wrong
    pick red), and the explanation below in the same colours. Focus moved to a prompt, a result or the model answer

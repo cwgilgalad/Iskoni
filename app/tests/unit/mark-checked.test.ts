@@ -61,3 +61,22 @@ test("marking refuses an unknown item and never replaces a specialist's check", 
     expect(text, JSON.stringify(bad)).toBe(before);
   }
 });
+
+test("guide notes are marked by number", () => {
+  const guide = (c: string) => ({ c: "MATT 6", from: 9, to: 10, ms: "zogr", text: `Which word calls? ${c}`, status: "draft" });
+  const body = { ...chapter(), guide: [guide("one"), { ...guide("two"), from: 11, to: 12 }] };
+  const dir = tmpDir({
+    "03.json": JSON.stringify(body, null, 1),
+    "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { "guide:2": ["Ref A"] }, fail: { "guide:1": "its task has no answer" } }),
+  });
+  const r = spawnSync(process.execPath, [SCRIPT, "03.json", "verdicts.json"], { cwd: dir, encoding: "utf8" });
+  expect(r.status, r.stderr).toBe(0);
+  const out = JSON.parse(readFileSync(join(dir, "03.json"), "utf8"));
+  expect(out.guide[0]).toEqual(body.guide[0]);
+  expect(out.guide[1].status).toBe("ai-checked");
+  expect(out.guide[1].checked).toEqual({ by: "ai", refs: ["Ref A"], date: "2027-01-04", hash: fingerprint(body.guide[1]) });
+  expect(r.stdout).toContain("guide:2");
+  // there is no third note
+  const none = tmpDir({ "03.json": JSON.stringify(body), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { "guide:3": ["Ref A"] } }) });
+  expect(spawnSync(process.execPath, [SCRIPT, "03.json", "verdicts.json"], { cwd: none, encoding: "utf8" }).status).toBe(1);
+});

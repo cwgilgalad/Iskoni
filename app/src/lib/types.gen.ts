@@ -50,7 +50,7 @@ export interface Catalog {
 }
 
 /**
- * One chapter of the course: content/course/NN.json. CC BY-SA 4.0, ours. A chapter's lesson, the forms its reading adds to review, its exercises and its check. Each lesson, exercise and check item carries its status: drafts show only in the review build. Data is named by id only: lemma ids, token ids and chapter keys.
+ * One chapter of the course: content/course/NN.json. CC BY-SA 4.0, ours. A chapter's lesson, its guide notes, the forms its reading adds to review, its exercises and its check. Each lesson, guide note, exercise and check item carries its status: drafts show only in the review build. Data is named by id only: lemma ids, token ids and chapter keys.
  */
 export interface CourseChapter {
   schema: 1;
@@ -164,6 +164,50 @@ export interface CourseChapter {
   cited?: {
     text: string;
     why: string;
+  }[];
+  /**
+   * one note for each reading of the chapter: a small task on the reading screen. Answers are words of the passage, and are revealed with their explanation
+   */
+  guide?: {
+    c: string;
+    from: number;
+    to?: number;
+    ms: "marianus" | "zogr" | "psal-sin";
+    /**
+     * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+     */
+    text: string;
+    /**
+     * @minItems 1
+     */
+    answers?: string[];
+    /**
+     * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+     */
+    grammar?: {
+      [k: string]: string;
+    };
+    /**
+     * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+     */
+    why?: string;
+    status: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+      /**
+       * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
+    };
   }[];
   /**
    * words of the reading that join review as form cards when the reading is marked read

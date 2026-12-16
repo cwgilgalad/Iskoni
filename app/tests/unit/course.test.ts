@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { groupsInRange, inline, nextChapter, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
+import { chapterFile, groupsInRange, inline, nextChapter, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
 import { chapterUrl } from "../../src/lib/refs";
 import type { Catalog, CourseOutline, OldChapter } from "../../src/lib/types";
 import { hasData, readData } from "./helpers";
@@ -78,4 +78,9 @@ test.skipIf(!hasData)("a range's groups", () => {
   expect(groupsInRange(ch, "zogr", 9).map((g) => g.refs)).toEqual([["MATT 6.9"]]);
   expect(groupsInRange(ch, "zogr")).toHaveLength(ch.manuscripts.zogr.length);
   expect(groupsInRange(ch, "psal-sin", 9, 10)).toEqual([]);
+});
+
+test("a chapter's file is content/course/NN.json", () => {
+  expect(chapterFile(3)).toBe("content/course/03.json");
+  expect(chapterFile(12)).toBe("content/course/12.json");
 });
