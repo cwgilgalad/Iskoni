@@ -2,7 +2,7 @@
 // the reading screen when it is opened from the chapter. Chapter 3's file comes from tests/e2e/fixtures/course/.
 import { readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 const FIXTURE = JSON.parse(readFileSync(new URL("./fixtures/course/03.json", import.meta.url), "utf8"));
 const NOTE = FIXTURE.guide[0];
@@ -56,34 +56,71 @@ test("the guide note sits under its verses and reveals its answer", async ({ pag
   await expect(page.getByRole("dialog")).toBeVisible();
 });
 
+const FILE = "**/content/course/03.json";
+const firstRow = (page: Page) => page.locator(".passage .row").first();
+
+/** Lets what the page does after a file arrives run: its promises, then two frames and a timer. */
+const settle = (page: Page) =>
+  page.evaluate(() => new Promise<void>((done) => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(done, 50)))));
+
+/**
+ * Opens a page that fetches chapter 3's file, and returns once the file has been fetched (or, with `fails`, has
+ * failed), the page shows `ready`, and the page has had time to act on the file. A check that something is absent
+ * is only worth making after this: an absent box also reads as absent before the file arrives.
+ */
+async function visit(page: Page, url: string, ready: Locator, fails = false) {
+  const fetched = fails ? page.waitForEvent("requestfailed", (r) => r.url().includes("/content/course/03.json")) : page.waitForResponse(FILE);
+  await Promise.all([fetched, page.goto(url)]);
+  await ready.waitFor();
+  await settle(page);
+}
+
 test("the reading screen without ch, or in another manuscript, has no guide note", async ({ page }) => {
   await serve03(page);
+  // without ch the chapter's file isn't fetched at all: nothing to wait for but the passage and a quiet moment
+  let fetched = false;
+  page.on("request", (r) => void (fetched ||= r.url().includes("/content/course/03.json")));
   await page.goto("read/?c=MATT.6&v=9&ms=zogr");
-  await expect(page.locator(".passage .row").first()).toBeVisible();
+  await firstRow(page).waitFor();
+  await settle(page);
+  expect(fetched).toBe(false);
   await expect(guideBox(page)).toHaveCount(0);
-  await page.goto("read/?c=MATT.6&v=9&ms=marianus&ch=3");
-  await expect(page.locator(".passage .row").first()).toBeVisible();
+  // another manuscript: the file is fetched, and the note, which is for Zographensis, isn't shown
+  await visit(page, "read/?c=MATT.6&v=9&ms=marianus&ch=3", firstRow(page));
   await expect(guideBox(page)).toHaveCount(0);
+  // the control: with ch and the manuscript the note is for, the same flow shows it
+  await visit(page, "read/?c=MATT.6&v=9&ms=zogr&ch=3", firstRow(page));
+  await expect(guideBox(page)).toHaveCount(1);
 });
 
 test("a chapter file that can't be loaded leaves the passage as it was", async ({ page }) => {
-  await page.route("**/content/course/03.json", (route) => route.abort());
-  await page.goto("read/?c=MATT.6&v=9&ms=zogr&ch=3");
-  await expect(page.locator(".passage .row").first()).toBeVisible();
+  await page.route(FILE, (route) => route.abort());
+  await visit(page, "read/?c=MATT.6&v=9&ms=zogr&ch=3", firstRow(page), true);
   await expect(guideBox(page)).toHaveCount(0);
   await expect(page.getByRole("alert")).toHaveCount(0);
+  // the control: once the file can be fetched, the same page shows the note
+  await page.unroute(FILE);
+  await serve03(page);
+  await visit(page, "read/?c=MATT.6&v=9&ms=zogr&ch=3", firstRow(page));
+  await expect(guideBox(page)).toHaveCount(1);
 });
 
 test("a draft guide note is hidden in the public build", async ({ page }) => {
   const { checked: _checked, ...rest } = NOTE;
   await serve03(page, { ...FIXTURE, guide: [{ ...rest, status: "draft" }] });
-  await page.goto("chapter/?n=3&s=reading");
+  await visit(page, "chapter/?n=3&s=reading", page.getByRole("button", { name: "Mark as read" }));
   await expect(page.getByRole("link", { name: "Matthew 6:9–10" })).toBeVisible();
   await expect(page.locator(".guide-line")).toHaveCount(0);
-  await page.goto("read/?c=MATT.6&v=9&ms=zogr&ch=3");
-  await expect(page.locator(".passage .row").first()).toBeVisible();
+  await visit(page, "read/?c=MATT.6&v=9&ms=zogr&ch=3", firstRow(page));
   await expect(guideBox(page)).toHaveCount(0);
   await expect(page.getByText("Which two words call")).toHaveCount(0);
+  // the control: the same note, checked, shows in both places
+  await page.unroute(FILE);
+  await serve03(page);
+  await visit(page, "chapter/?n=3&s=reading", page.getByRole("button", { name: "Mark as read" }));
+  await expect(page.locator(".guide-line")).toHaveCount(1);
+  await visit(page, "read/?c=MATT.6&v=9&ms=zogr&ch=3", firstRow(page));
+  await expect(guideBox(page)).toHaveCount(1);
 });
 
 test("the guide note passes axe at phone width", async ({ page }) => {
