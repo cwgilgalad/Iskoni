@@ -25,6 +25,7 @@ import type {
   OldWord,
   Passage,
   Status,
+  Story,
   Checked,
   TableCell,
   TableForms,
@@ -36,6 +37,8 @@ export type CheckData = {
   wording: Wording;
   catalog: Catalog;
   outline: CourseOutline;
+  /** The story of the language, whose sections `story:` links name. */
+  story: Story;
   chapter(c: string): OldChapter | undefined;
   forms(lemma: string): [string, string, number][] | undefined;
   /** Whether a mark key (`markKey`) is that of any old word's `rd` or `ms`, or of any today's word's `f`. */
@@ -147,6 +150,8 @@ function linkProblems(texts: string[], d: CheckData, say: Say) {
       if (!Object.hasOwn(d.lexicon.entries, link.l)) say(`${link.l} isn't in the lexicon`);
     } else if (link.kind === "chapter") {
       if (!d.outline.chapters.some((c) => c.n === link.n)) say(`the link ${to} names no chapter of the course`);
+    } else if (link.kind === "story") {
+      if (!d.story.sections.some((s) => s.id === link.id)) say(`the link ${to} names no section of the story`);
     } else if (!readable(link, d)) say(`the link ${to} names a passage that isn't in the data`);
   }
 }
@@ -466,6 +471,63 @@ export function checkMeanings(m: Meanings, d: CheckData): string[] {
   for (const c of cited) {
     if (d.attested(markKey(c.text))) at("file")(`the cited word ${c.text} is in the data's texts`);
     else if (!used.has(markKey(c.text))) at("file")(`the cited word ${c.text} is used nowhere in this file`);
+  }
+  return out;
+}
+
+/** The ids of the story's sections, in the order the story runs. */
+export const STORY_IDS = ["mission", "alphabets", "manuscripts", "sounds", "recensions", "marks", "revisions", "old-believers", "elizabeth", "today"];
+
+/**
+ * Every problem with the story of the language, each as "story, <section id>: <what is wrong>" ("story, file" for the
+ * sections as a whole and the file's citations). The sections are the ten of STORY_IDS, each once and in order; each
+ * has a record that matches it, links that go somewhere, examples that are in the data, and Slavonic that the data's
+ * texts have or the file cites.
+ */
+export function checkStory(s: Story, d: CheckData): string[] {
+  const out: string[] = [];
+  const at = (item: string): Say => (what) => void out.push(`story, ${item}: ${what}`);
+  const file = at("file");
+  const ids = s.sections.map((x) => x.id);
+  const seen = new Set<string>();
+  for (const id of ids) {
+    if (seen.has(id)) at(id)("this id is used more than once");
+    seen.add(id);
+  }
+  for (const id of STORY_IDS) if (!seen.has(id)) file(`the section ${id} is missing`);
+  for (const id of seen) if (!STORY_IDS.includes(id)) file(`${id} isn't one of the story's sections`);
+  const known = ids.filter((id) => STORY_IDS.includes(id));
+  if (new Set(known).size === known.length && known.length === STORY_IDS.length && known.some((id, i) => id !== STORY_IDS[i])) {
+    file(`the sections are out of order: they must run ${STORY_IDS.join(", ")}`);
+  }
+
+  const texts = (x: { h: string; blocks: LessonBlock[] }) => [x.h, ...x.blocks.flatMap(blockTexts)];
+  for (const x of s.sections) {
+    const say = at(x.id);
+    recordProblems(x, say);
+    linkProblems(texts(x), d, say);
+    for (const b of x.blocks) {
+      if (!("example" in b)) continue;
+      const old = d.chapter(b.example.c);
+      if (!old) say(`${b.example.c} isn't in the data`);
+      else {
+        const words = groupsInRange(old, b.example.ms, b.example.from, b.example.to).flatMap((g) => g.w);
+        if (!words.length) say(`${span(b.example)} has no verses in ${b.example.ms}`);
+        for (const t of b.example.mark ?? []) if (!words.some((w) => w.id === t)) say(`${t} isn't a word of ${span(b.example)} in ${b.example.ms}`);
+      }
+    }
+  }
+  const cited: Cited[] = s.cited ?? [];
+  const citedKeys = new Set(cited.map((c) => markKey(c.text)));
+  for (const x of s.sections) {
+    for (const word of unaccounted(texts(x), d.attested, citedKeys)) {
+      at(x.id)(`the Slavonic word ${word} is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction`);
+    }
+  }
+  const used = new Set(s.sections.flatMap(texts).flatMap(slavonicWords).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
+  for (const c of cited) {
+    if (d.attested(markKey(c.text))) file(`the cited word ${c.text} is in the data's texts`);
+    else if (!used.has(markKey(c.text))) file(`the cited word ${c.text} is used nowhere in this file`);
   }
   return out;
 }

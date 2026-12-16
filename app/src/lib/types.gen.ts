@@ -1515,3 +1515,132 @@ export interface SearchShard {
     [k: string]: string[];
   };
 }
+
+/**
+ * The story of the language: content/story.json. CC BY-SA 4.0, ours. The sections of the story of the language, in a fixed order, each a heading and lessons' blocks with its own status. It describes rather than takes sides. Drafts show only in the review build.
+ */
+export interface Story {
+  schema: 1;
+  title: string;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  /**
+   * @minItems 1
+   */
+  sections: {
+    /**
+     * names the section's anchor, and the target of story:<id> links
+     */
+    id: string;
+    /**
+     * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+     */
+    h: string;
+    /**
+     * @minItems 1
+     */
+    blocks: (
+      | {
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          h: string;
+        }
+      | {
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          p: string;
+        }
+      | {
+          /**
+           * @minItems 1
+           *
+           * Items: text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          ul: string[];
+        }
+      | {
+          table: {
+            /**
+             * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+             */
+            caption?: string;
+            /**
+             * @minItems 1
+             */
+            head: string[];
+            /**
+             * @minItems 1
+             */
+            rows: string[][];
+            /**
+             * what the cells are, so that the build checks each against the data's forms; a null row or column holds labels
+             */
+            forms?: {
+              l?: string;
+              rows?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+              cols?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+            };
+          };
+        }
+      | {
+          /**
+           * verses of a manuscript, some words marked
+           */
+          example: {
+            c: string;
+            from: number;
+            to?: number;
+            ms: "marianus" | "zogr" | "psal-sin";
+            /**
+             * @minItems 1
+             */
+            mark?: string[];
+          };
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          note?: string;
+        }
+    )[];
+    status: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+      /**
+       * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
+    };
+  }[];
+}

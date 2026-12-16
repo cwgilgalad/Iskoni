@@ -26,6 +26,7 @@ const NAMES = {
   old: "OldChapter",
   public: "PublicChapter",
   search: "SearchShard",
+  story: "Story",
 };
 
 // Each {"$ref": "#/$defs/x"} replaced by a copy of $defs.x, and each 2020-12 tuple ("prefixItems")

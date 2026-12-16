@@ -90,9 +90,10 @@ function scripts(text: string, style: Style): Inline[] {
 export type Link =
   | { kind: "read"; chapter: string; verse?: number; ms?: Manuscript }
   | { kind: "word"; l: string }
-  | { kind: "chapter"; n: number };
+  | { kind: "chapter"; n: number }
+  | { kind: "story"; id: string };
 
-/** A link's target read: read:MATT.6.9@zogr, read:PS.140, word:L18ab257755 or chapter:3; undefined for anything else. */
+/** A link's target read: read:MATT.6.9@zogr, read:PS.140, word:L18ab257755, chapter:3 or story:sounds; undefined for anything else. */
 export function parseLink(to: string): Link | undefined {
   const read = /^read:([A-Z]+)\.([1-9]\d*)(?:\.(\d+))?(?:@(marianus|zogr|psal-sin))?$/.exec(to);
   if (read) {
@@ -102,7 +103,9 @@ export function parseLink(to: string): Link | undefined {
   const word = /^word:(L[0-9a-f]{10})$/.exec(to);
   if (word) return { kind: "word", l: word[1] };
   const chapter = /^chapter:([1-9]\d*)$/.exec(to);
-  return chapter ? { kind: "chapter", n: Number(chapter[1]) } : undefined;
+  if (chapter) return { kind: "chapter", n: Number(chapter[1]) };
+  const story = /^story:([a-z]+(?:-[a-z]+)*)$/.exec(to);
+  return story ? { kind: "story", id: story[1] } : undefined;
 }
 
 /** Where a lesson's link goes on the site; nowhere for a target parseLink doesn't know. */
@@ -111,6 +114,7 @@ function target(to: string): string | undefined {
   if (!link) return undefined;
   if (link.kind === "word") return pageUrl(`word/?l=${link.l}`);
   if (link.kind === "chapter") return chapterUrl(link.n);
+  if (link.kind === "story") return pageUrl(`story/#${link.id}`);
   return readUrl({ chapter: link.chapter, ...(link.verse !== undefined ? { verse: link.verse } : {}), ...(link.ms ? { ms: link.ms } : {}) });
 }
 

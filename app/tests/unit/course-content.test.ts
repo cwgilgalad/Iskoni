@@ -4,8 +4,8 @@
 import { expect, test } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020";
-import { checkChapter, checkMeanings } from "../../src/lib/course-check";
-import type { CourseWords, Meanings } from "../../src/lib/types";
+import { checkChapter, checkMeanings, checkStory } from "../../src/lib/course-check";
+import type { CourseWords, Meanings, Story } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, readData } from "./helpers";
 
@@ -14,6 +14,7 @@ const COURSE = new URL("../../../content/course/", import.meta.url);
 const CONTENT = new URL("../../../content/", import.meta.url);
 const FIXTURES = new URL("../e2e/fixtures/course/", import.meta.url);
 const MEANINGS_FIXTURE = new URL("../e2e/fixtures/meanings.json", import.meta.url);
+const STORY_FIXTURE = new URL("../e2e/fixtures/story.json", import.meta.url);
 const read = (url: URL) => JSON.parse(readFileSync(url, "utf8"));
 const jsonFiles = (dir: URL) => readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 
@@ -71,4 +72,24 @@ test("the end-to-end meanings fixture passes the same checks, with a real record
   const body = checkMeaningsFile(MEANINGS_FIXTURE);
   // a record written by scripts/mark-checked.mjs, so the fixture also shows an item that was checked
   expect(body.words.L18ab257755).toMatchObject({ short: "father", status: "ai-checked", checked: { by: "ai" } });
+});
+
+/** Checks the story against its schema and, with data, the data. */
+function checkStoryFile(url: URL) {
+  const body = read(url);
+  expect(validator("story")(body), url.pathname).toBe("");
+  if (hasData) expect(checkStory(body as Story, checkData()), url.pathname).toEqual([]);
+  return body as Story;
+}
+
+test("the story of the language matches its schema and the data", () => {
+  const story = checkStoryFile(new URL("story.json", CONTENT));
+  expect(story.sections).toHaveLength(10);
+});
+
+test("the end-to-end story fixture passes the same checks, with real records", () => {
+  const body = checkStoryFile(STORY_FIXTURE);
+  // records written by scripts/mark-checked.mjs, so the fixture also shows sections that were checked
+  expect(body.sections.some((s) => s.status === "ai-checked" && s.checked?.by === "ai")).toBe(true);
+  expect(body.sections.some((s) => s.status === "draft")).toBe(true);
 });

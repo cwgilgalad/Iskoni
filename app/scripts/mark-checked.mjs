@@ -28,10 +28,16 @@ function meaningItems(body) {
   return new Map(Object.entries(body.words));
 }
 
+/** The sections of content/story.json, each named by its id. */
+function storyItems(body) {
+  return new Map(body.sections.map((s) => [s.id, s]));
+}
+
 /** The items of a content file by name, by the kind of file it is. */
 function itemsOf(body) {
   if (body && typeof body === "object" && "lesson" in body && "exercises" in body) return chapterItems(body);
   if (body && typeof body === "object" && body.words && typeof body.words === "object" && !Array.isArray(body.words)) return meaningItems(body);
+  if (body && typeof body === "object" && Array.isArray(body.sections)) return storyItems(body);
   throw new Refusal("this file is not a kind of content file that mark-checked knows");
 }
 

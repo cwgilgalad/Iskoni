@@ -4,9 +4,8 @@
 import { chapterFile } from "../lib/course";
 import { isShown } from "../lib/status";
 import type { Settings } from "../lib/settings";
-import type { Catalog, CourseChapter, LessonBlock } from "../lib/types";
-import Inline from "./Inline";
-import Passage from "./Passage";
+import type { Catalog, CourseChapter } from "../lib/types";
+import LessonBlockView from "./LessonBlock";
 import ReportLinks from "./ReportLinks";
 import StatusLine from "./StatusLine";
 
@@ -20,71 +19,13 @@ type Props = {
   onDone: () => void;
 };
 
-function Block({ b, catalog, spelling }: { b: LessonBlock; catalog: Catalog; spelling: Settings["spelling"] }) {
-  if ("h" in b) return <h3><Inline text={b.h} /></h3>;
-  if ("p" in b) return <p><Inline text={b.p} /></p>;
-  if ("ul" in b) {
-    return (
-      <ul>
-        {b.ul.map((item, i) => (
-          <li key={i}>
-            <Inline text={item} />
-          </li>
-        ))}
-      </ul>
-    );
-  }
-  if ("table" in b) {
-    const t = b.table;
-    return (
-      <table>
-        {t.caption && (
-          <caption>
-            <Inline text={t.caption} />
-          </caption>
-        )}
-        <thead>
-          <tr>
-            {t.head.map((h, i) => (
-              <th key={i} scope="col">
-                <Inline text={h} />
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {t.rows.map((row, i) => (
-            <tr key={i}>
-              {row.map((cell, j) => (
-                <td key={j}>
-                  <Inline text={cell} />
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    );
-  }
-  return (
-    <figure class="example">
-      <Passage passage={b.example} catalog={catalog} spelling={spelling} />
-      {b.note && (
-        <figcaption>
-          <Inline text={b.note} />
-        </figcaption>
-      )}
-    </figure>
-  );
-}
-
 export default function Lesson({ n, file, title, catalog, spelling, done, onDone }: Props) {
   const lesson = file?.lesson;
   if (!lesson || !isShown(lesson)) return <p>This lesson is being written.</p>;
   return (
     <div class="lesson">
       {lesson.blocks.map((b, i) => (
-        <Block key={i} b={b} catalog={catalog} spelling={spelling} />
+        <LessonBlockView key={i} b={b} catalog={catalog} spelling={spelling} />
       ))}
       <StatusLine item={lesson} path={chapterFile(n)} />
       <ReportLinks

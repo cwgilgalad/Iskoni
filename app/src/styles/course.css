@@ -4,6 +4,7 @@
 
 .course .continue { margin: 0 0 1.25rem; font-size: 1.1rem; }
 .course h2 { margin: 1.5rem 0 0.5rem; font-size: 1.1rem; }
+.course .story-link { margin: 0 0 0.5rem; font-size: 1.1rem; }
 .chapters { list-style: none; margin: 0; padding: 0; }
 .chapters li { padding: 0.5rem 0; border-top: 1px solid var(--line); }
 .chapters li:first-child { border-top: 0; }

@@ -16,6 +16,7 @@ import type {
   OldChapter,
   PublicChapter,
   SearchShard,
+  Story,
 } from "./types.gen";
 
 export type {
@@ -34,6 +35,7 @@ export type {
   OldChapter,
   PublicChapter,
   SearchShard,
+  Story,
 };
 
 export type CatalogText = Catalog["texts"][string];
@@ -51,6 +53,8 @@ export type PublicVerse = PublicChapter["texts"][string][number];
 
 /** One of our meanings of a dictionary word: its short sense, a longer note if it needs one, and its status. */
 export type MeaningEntry = Meanings["words"][string];
+/** One section of the story of the language. */
+export type StorySection = Story["sections"][number];
 export type LexiconEntry = Lexicon["entries"][string];
 export type GreekMeaning = GreekLexicon["entries"][string];
 

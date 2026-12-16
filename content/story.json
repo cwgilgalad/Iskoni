@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "title": "The story of the language",
+  "sections": [
+    {
+      "id": "mission",
+      "h": "The mission of Constantine-Cyril and Methodius",
+      "blocks": [
+        {
+          "p": "In 863 two brothers from Thessalonica were sent to the Slavic lands of Moravia to teach and to translate the Gospels, and this section tells how that mission began."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "alphabets",
+      "h": "Two alphabets",
+      "blocks": [
+        {
+          "p": "This section describes the Glagolitic and Cyrillic alphabets, who is thought to have made each, and how they relate to the Greek alphabet."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "manuscripts",
+      "h": "The old manuscripts",
+      "blocks": [
+        {
+          "p": "This section describes the handwritten books that preserve the oldest Slavonic, including the two Gospel manuscripts and the Psalter this course reads, and when and where they were copied."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "sounds",
+      "h": "The sounds that changed",
+      "blocks": [
+        {
+          "p": "This section describes the main sound changes between the language of the oldest manuscripts and the language of today's books."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "recensions",
+      "h": "Bulgarian, Serbian and Russian forms",
+      "blocks": [
+        {
+          "p": "This section describes how the language was copied and adapted in the Bulgarian, Serbian and Russian lands, and how each form differs."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "marks",
+      "h": "Accents, breathings and titles",
+      "blocks": [
+        {
+          "p": "This section describes the marks above the letters in the old and new books, what each was for, and how their use changed."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "revisions",
+      "h": "The revisions of the service books",
+      "blocks": [
+        {
+          "p": "This section describes the corrections made to the service books over the centuries, and the reasons given for them."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "old-believers",
+      "h": "The Old Believers' books",
+      "blocks": [
+        {
+          "p": "This section explains the service books that the Old Believers kept after the revisions of the 1650s, and what they and the revisers each said about them."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "elizabeth",
+      "h": "The Elizabeth Bible",
+      "blocks": [
+        {
+          "p": "This section describes the Bible printed in Moscow in 1751 under Empress Elizabeth, and how it was prepared."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "today",
+      "h": "The books used today",
+      "blocks": [
+        {
+          "p": "This section describes the service books and Bibles that churches use today and how they relate to the older texts."
+        }
+      ],
+      "status": "draft"
+    }
+  ]
+}

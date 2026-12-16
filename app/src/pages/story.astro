@@ -1,0 +1,15 @@
+---
+// The story of the language: a shell. The island fetches the story (content/story.json) at run time, so the page
+// holds no text of it.
+import Base from "../layouts/Base.astro";
+import Story from "../islands/Story";
+import "../styles/course.css";
+import "../styles/letters.css";
+---
+<Base title="The story of the language">
+  <article class="chapter">
+    <h1>The story of the language</h1>
+    <Story client:load />
+    <noscript><p>The story needs JavaScript, to load its sections.</p></noscript>
+  </article>
+</Base>

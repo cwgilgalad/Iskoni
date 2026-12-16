@@ -98,3 +98,22 @@ test("meanings are marked by lemma id", () => {
   expect(refused.stderr).toContain("L0000000000");
   expect(readFileSync(join(bad, "meanings.json"), "utf8")).toBe(JSON.stringify(file));
 });
+
+test("story sections are marked by id", () => {
+  const section = (id: string) => ({ id, h: `Heading ${id}`, blocks: [{ p: "What it will cover." }], status: "draft" });
+  const file = { schema: 1, title: "The story of the language", sections: [section("mission"), section("sounds")] };
+  const dir = tmpDir({ "story.json": JSON.stringify(file, null, 1), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { sounds: ["Ref A"] }, fail: { mission: "takes a side" } }) });
+  const r = spawnSync(process.execPath, [SCRIPT, "story.json", "verdicts.json"], { cwd: dir, encoding: "utf8" });
+  expect(r.status, r.stderr).toBe(0);
+  const body = JSON.parse(readFileSync(join(dir, "story.json"), "utf8"));
+  expect(body.sections[1].status).toBe("ai-checked");
+  expect(body.sections[1].checked).toEqual({ by: "ai", refs: ["Ref A"], date: "2027-01-04", hash: fingerprint(file.sections[1]) });
+  expect(body.sections[0]).toEqual(file.sections[0]);
+  expect(r.stdout).toContain("sounds");
+  // an unknown section is refused, and nothing is written
+  const bad = tmpDir({ "story.json": JSON.stringify(file), "verdicts.json": JSON.stringify({ date: "2027-01-04", pass: { today: ["Ref A"] } }) });
+  const refused = spawnSync(process.execPath, [SCRIPT, "story.json", "verdicts.json"], { cwd: bad, encoding: "utf8" });
+  expect(refused.status).toBe(1);
+  expect(refused.stderr).toContain("today");
+  expect(readFileSync(join(bad, "story.json"), "utf8")).toBe(JSON.stringify(file));
+});

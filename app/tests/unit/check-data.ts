@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import type { CheckData } from "../../src/lib/course-check";
 import { chapterFiles } from "../../src/lib/data";
 import { markKey } from "../../src/lib/fold";
-import type { Catalog, CourseOutline, ElisChapter, FormsShard, Lexicon, OldChapter } from "../../src/lib/types";
+import type { Catalog, CourseOutline, ElisChapter, FormsShard, Lexicon, OldChapter, Story } from "../../src/lib/types";
 import { readData, wording } from "./helpers";
 
 /** One of our content files, content/<rel>. */
@@ -25,6 +25,7 @@ export function checkData(): CheckData {
     wording: wording(),
     catalog,
     outline: readContent<CourseOutline>("course/outline.json"),
+    story: readContent<Story>("story.json"),
     chapter(c) {
       if (!chapters.has(c)) {
         const entry = catalog.chapters.find((x) => x.key === c);

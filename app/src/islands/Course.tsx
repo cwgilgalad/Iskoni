@@ -8,7 +8,7 @@ import { loadChapter, loadCourseWords, loadOutline, nextChapter, STEPS, stepsDon
 import { loadCatalog } from "../lib/data";
 import { score } from "../lib/exercise";
 import { openProgress, PAGE_ONLY, type ChapterProgress, type Progress, type StoredCard } from "../lib/progress";
-import { chapterUrl } from "../lib/refs";
+import { chapterUrl, pageUrl } from "../lib/refs";
 import { readSettings, settingsStore } from "../lib/settings";
 import { isShown } from "../lib/status";
 import type { Catalog, CourseOutline, CourseWords } from "../lib/types";
@@ -99,6 +99,10 @@ export default function Course() {
           <a href={chapterUrl(next)}>Continue with chapter {next}</a>
         </p>
       )}
+      <p class="story-link">
+        <a href={pageUrl("story/")}>The story of the language</a>
+        <span class="soft"> · open from the first day</span>
+      </p>
       {outline.parts.map((p) => (
         <section key={p.n} aria-labelledby={`part-${p.n}`}>
           <h2 id={`part-${p.n}`}>

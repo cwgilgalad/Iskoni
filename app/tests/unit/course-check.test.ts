@@ -2,8 +2,8 @@
 // right or wrong, and every grammar label. Synthetic chapters against the real data (Matthew 6:9–10 in Zographensis).
 import { expect, test } from "vitest";
 import { fingerprint } from "../../scripts/fingerprint.mjs";
-import { checkChapter, checkMeanings, fitsGrammar, slavonicWords, unaccounted } from "../../src/lib/course-check";
-import type { CourseChapter, Meanings } from "../../src/lib/types";
+import { checkChapter, checkMeanings, checkStory, fitsGrammar, slavonicWords, STORY_IDS, unaccounted } from "../../src/lib/course-check";
+import type { CourseChapter, Meanings, Story } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, wording } from "./helpers";
 
@@ -498,5 +498,83 @@ test.skipIf(!hasData)("a meaning's Slavonic is in the data's texts or cited", ()
   expect(meaningProblems(m)).toEqual([
     "meanings, file: the cited word отьчьскꙑи is used nowhere in this file",
     "meanings, file: the cited word Отьче is in the data's texts",
+  ]);
+});
+
+test.skipIf(!hasData)("a story link names one of the story's sections", () => {
+  const ch = clean();
+  ch.lesson.blocks.push({ ul: ["[the sounds](story:sounds)", "[nothing](story:nowhere)", "[bad](story:Sounds)"] });
+  item(ch, "vocative-of-lord").options[1].why = "See [the marks](story:marks) and [the rest](story:later).";
+  expect(problems(ch)).toEqual([
+    "chapter 3, lesson: the link story:nowhere names no section of the story",
+    "chapter 3, lesson: the link story:Sounds goes nowhere",
+    "chapter 3, vocative-of-lord: the link story:later names no section of the story",
+  ]);
+});
+
+/** A story with its ten sections in order, each a draft. */
+const storyFile = (): any => ({
+  schema: 1,
+  title: "The story of the language",
+  sections: STORY_IDS.map((id) => ({ id, h: `Section ${id}`, blocks: [{ p: `What ${id} will cover.` }], status: "draft" })),
+});
+/** The problems with a story whose records, whatever was edited, match their sections. */
+const storyProblems = (s: any) => {
+  for (const sec of s.sections) if (sec.checked) sec.checked = { ...sec.checked, hash: fingerprint(sec) };
+  return checkStory(s as Story, checkData());
+};
+
+test.skipIf(!hasData)("the story has its ten sections in order", () => {
+  expect(STORY_IDS).toEqual(["mission", "alphabets", "manuscripts", "sounds", "recensions", "marks", "revisions", "old-believers", "elizabeth", "today"]);
+  expect(storyProblems(storyFile())).toEqual([]);
+
+  const missing = storyFile();
+  missing.sections.splice(3, 1);
+  expect(storyProblems(missing)).toEqual(["story, file: the section sounds is missing"]);
+
+  const extra = storyFile();
+  extra.sections.push({ id: "epilogue", h: "Epilogue", blocks: [{ p: "More." }], status: "draft" });
+  expect(storyProblems(extra)).toEqual(["story, file: epilogue isn't one of the story's sections"]);
+
+  const twice = storyFile();
+  twice.sections[2] = { ...twice.sections[1] };
+  expect(storyProblems(twice)).toEqual(["story, alphabets: this id is used more than once", "story, file: the section manuscripts is missing"]);
+
+  const order = storyFile();
+  [order.sections[0], order.sections[1]] = [order.sections[1], order.sections[0]];
+  expect(storyProblems(order)).toEqual([`story, file: the sections are out of order: they must run ${STORY_IDS.join(", ")}`]);
+});
+
+test.skipIf(!hasData)("a story section's record, links, examples and Slavonic are checked", () => {
+  const s = storyFile();
+  s.sections[0].blocks.push({ p: "See [a](word:L0000000000), [b](story:nowhere) and [c](chapter:31)." }, { example: { c: "MATT 99", from: 1, ms: "zogr" } });
+  expect(storyProblems(s)).toEqual([
+    "story, mission: L0000000000 isn't in the lexicon",
+    "story, mission: the link story:nowhere names no section of the story",
+    "story, mission: the link chapter:31 names no chapter of the course",
+    "story, mission: MATT 99 isn't in the data",
+  ]);
+
+  // a section edited after its check, and one that claims more than its record shows
+  const checked = storyFile();
+  checked.sections[1].status = "ai-checked";
+  checked.sections[1].checked = { ...ai, hash: fingerprint(checked.sections[1]) };
+  expect(checkStory(checked, checkData())).toEqual([]);
+  checked.sections[1].h = "Changed afterwards";
+  expect(checkStory(checked, checkData())).toEqual(["story, alphabets: changed since it was checked: check it again, or mark it draft"]);
+  const claims = storyFile();
+  claims.sections[2].status = "checked";
+  expect(storyProblems(claims)).toEqual(['story, manuscripts: says "checked" but has no specialist\'s record']);
+
+  // Slavonic the data's texts lack must be cited, and a citation must be needed
+  const slavonic = storyFile();
+  slavonic.sections[3].blocks.push({ p: "The word *отьчьникъ* is not in the data." });
+  expect(storyProblems(slavonic)).toEqual([
+    "story, sounds: the Slavonic word отьчьникъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
+  slavonic.cited = [{ text: "отьчьникъ", why: "a made-up example" }, { text: "Отьче", why: "already attested" }, { text: "фрьтъ", why: "unused" }];
+  expect(storyProblems(slavonic)).toEqual([
+    "story, file: the cited word Отьче is in the data's texts",
+    "story, file: the cited word фрьтъ is used nowhere in this file",
   ]);
 });
