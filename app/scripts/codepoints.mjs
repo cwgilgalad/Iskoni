@@ -2,6 +2,7 @@
 // fonts.mjs subsets each font to them, and tests/unit/fonts.test.ts checks every font against them.
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { CU } from "./slavonic.mjs";
 
 function* jsonFiles(dir) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
@@ -47,4 +48,36 @@ export function codePoints(dataDir) {
     for (const verse of read(file).texts.grc ?? []) add(greek, verse.t);
   }
   return { old, today, greek };
+}
+
+// A run of Slavonic letters with the marks on them, as the course check reads Slavonic (slavonicWords).
+const SLAVONIC = new RegExp(`[${CU}][${CU}\\p{M}]*`, "gu");
+
+function* strings(value) {
+  if (typeof value === "string") yield value;
+  else if (Array.isArray(value)) for (const v of value) yield* strings(v);
+  else if (value && typeof value === "object") for (const v of Object.values(value)) yield* strings(v);
+}
+
+/**
+ * @param {string} contentDir our content, whose every .json file is read
+ * @returns {{slavonic: Map<number, number>, other: Map<number, number>}}
+ *   code point -> uses, in every string of the files: the runs of Slavonic letters with the marks written on them,
+ *   and everything else. Keys are ids, not text, and are not read.
+ */
+export function contentCodePoints(contentDir) {
+  const slavonic = new Map();
+  const other = new Map();
+  for (const file of jsonFiles(contentDir)) {
+    for (const text of strings(read(file))) {
+      let at = 0;
+      for (const m of text.matchAll(SLAVONIC)) {
+        add(other, text.slice(at, m.index));
+        add(slavonic, m[0]);
+        at = m.index + m[0].length;
+      }
+      add(other, text.slice(at));
+    }
+  }
+  return { slavonic, other };
 }

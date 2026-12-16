@@ -5,6 +5,7 @@ import { DataError, getJson } from "./data";
 import type { ChapterProgress } from "./progress";
 import { chapterLabel, chapterUrl, pageUrl, readUrl } from "./refs";
 import { STANDALONE } from "./standalone";
+import { CU } from "../../scripts/slavonic.mjs";
 import type { Catalog, CourseChapter, CourseOutline, CourseWords, Manuscript, OldChapter, OldGroup, Reading } from "./types";
 
 /** A chapter's five steps, in textbook order, as the address names them (chapter/?n=3&s=lesson). */
@@ -62,8 +63,7 @@ export type Inline = { text: string; lang?: "cu" | "grc"; em?: true; strong?: tr
 const MARKUP = /\*\*(.+?)\*\*|\*(.+?)\*|\[([^\]]+)\]\(([^)\s]+)\)/gu;
 // Cyrillic and its extensions, the vertical tilde, and Glagolitic; then Greek. A run is words of one script with their
 // marks and the spaces between them.
-/** The letters and marks of Slavonic text, as a regular expression character class body. */
-export const CU = "\\u0400-\\u052F\\u1C80-\\u1C8F\\u2DE0-\\u2DFF\\uA640-\\uA69F\\u2E2F\\u2C00-\\u2C5F\\u{1E000}-\\u{1E02F}";
+export { CU };
 const GRC = "\\u0370-\\u03FF\\u1F00-\\u1FFF";
 const run = (letters: string) => `[${letters}][${letters}\\p{M}]*(?:\\s+[${letters}][${letters}\\p{M}]*)*`;
 const SCRIPT = new RegExp(`(${run(CU)})|(${run(GRC)})`, "gu");

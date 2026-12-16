@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import * as fontkit from "fontkit";
-import { codePoints } from "../../scripts/codepoints.mjs";
+import { codePoints, contentCodePoints } from "../../scripts/codepoints.mjs";
 import { reservedFontName } from "../../scripts/fonts.mjs";
 import { tmpDir } from "./helpers";
 
@@ -15,6 +15,9 @@ const ROLES: Record<"old" | "today" | "greek", string[]> = {
   today: ["Iskoni Today", "Iskoni Plain"],
   greek: ["Gentium Plus"],
 };
+// The Glagolitic face ends every Slavonic stack, and loads only where Glagolitic is shown.
+const GLAGOLITIC = "Iskoni Glagolitic";
+const CONTENT = `${APP}../content`;
 
 type Face = { family: string; style: string; weight: string; file: string; ranges: [number, number][] | null };
 
@@ -88,6 +91,33 @@ test("a font whose license reserves its name is never subset", () => {
   expect(reservedFontName(license("Copyright 2025 The Monomakh Project Authors (https://github.com/slavonic/Monomakh.git)"))).toBe(false);
 });
 
+test("contentCodePoints puts runs of Slavonic letters and their marks in slavonic, and the rest in other", () => {
+  const content = tmpDir({
+    "course/01.json": JSON.stringify({
+      title: "Father: \u043e\u0442\u044c\u0446\u044a",
+      blocks: [{ t: ["e\u0301 \u2192 \u0411\u0300\u0433\u0302\u0483 \u2C00\u0483 \u{1E000}"] }],
+    }),
+    "meanings.json": JSON.stringify({ words: { L0123456789: { short: "\u03b1" } } }),
+    "notes.txt": "ignored \u0416",
+  });
+  const { slavonic, other } = contentCodePoints(content);
+  const n = (uses: Map<number, number>, ch: string) => uses.get(ch.codePointAt(0)!) ?? 0;
+  expect(n(slavonic, "\u043e")).toBe(1);
+  expect(n(slavonic, "\u044a")).toBe(1);
+  expect(n(slavonic, "\u0300")).toBe(1); // a mark on a Slavonic letter is Slavonic
+  expect(n(slavonic, "\u0302")).toBe(1);
+  expect(n(slavonic, "\u0483")).toBe(2);
+  expect(n(slavonic, "\u2C00")).toBe(1);
+  expect(n(slavonic, "\u{1E000}")).toBe(1);
+  expect(n(other, "\u0301")).toBe(1); // a mark on a Latin letter is not
+  expect(n(other, "\u2192")).toBe(1);
+  expect(n(other, "\u03b1")).toBe(1);
+  expect(n(other, "F")).toBe(1);
+  expect(n(other, "\u043e")).toBe(0);
+  expect(n(slavonic, "\u0416")).toBe(0); // only .json files
+  expect(n(other, "L")).toBe(0); // keys are not read
+});
+
 describe.skipIf(!existsSync(`${DATA}/catalog.json`))("the fonts cover every letter and mark in the data", () => {
   // Read inside the tests, so that a missing file fails them one by one.
   let loaded: { uses: ReturnType<typeof codePoints>; pinned: any; declared: Face[] } | undefined;
@@ -138,6 +168,46 @@ describe.skipIf(!existsSync(`${DATA}/catalog.json`))("the fonts cover every lett
       });
     }
   }
+
+  const glagolitic = () => load().declared.filter((f) => f.family === GLAGOLITIC);
+
+  test("the Slavonic fonts show the Glagolitic letters chapter 2 shows", () => {
+    const fontsWith = load().pinned.fonts.filter((f: { roles: string[] }) => f.roles.some((r) => r === "old" || r === "glagolitic"));
+    expect(fontsWith.length).toBeGreaterThan(0);
+    const families = new Set<string>(fontsWith.map((f: { family: string }) => f.family));
+    const group = load().declared.filter((f) => families.has(f.family));
+    const out: string[] = [];
+    // Not U+2C2F, the capital Caudate Chrivi, which Unicode 14 added for Glagolitic of another tradition: the pinned
+    // font lacks it, as it lacks its small form U+2C5F, and no Slavonic text of ours uses either.
+    for (let cp = 0x2c00; cp <= 0x2c5e; cp++) if (cp !== 0x2c2f && !has(group, cp)) out.push(show(cp, 0));
+    expect(out).toEqual([]);
+  });
+
+  test("the Glagolitic face loads only where Glagolitic is shown, and ends every Slavonic stack", () => {
+    expect(glagolitic().length).toBeGreaterThan(0);
+    for (const f of glagolitic()) expect(f.ranges).toEqual([[0x2c00, 0x2c5f], [0x1e000, 0x1e02f]]);
+    const css = readFileSync(`${APP}src/styles/fonts.css`, "utf8");
+    for (const name of ["--font-old", "--font-today", "--font-plain"]) {
+      const stack = css.match(new RegExp(`${name}:\\s*([^;]+);`))?.[1] ?? "";
+      expect(stack.split(",").map((s) => s.trim())).toContain(`"${GLAGOLITIC}"`);
+      expect(stack.split(",").map((s) => s.trim()).at(-1), name).toBe("serif");
+      expect(stack.split(",").map((s) => s.trim()).at(-2), name).toBe(`"${GLAGOLITIC}"`);
+    }
+  });
+
+  test("every letter and mark our content uses is in a font", () => {
+    expect(existsSync(CONTENT)).toBe(true);
+    const { slavonic, other } = contentCodePoints(CONTENT);
+    expect(slavonic.size).toBeGreaterThan(0);
+    const { declared } = load();
+    const stack = (...families: string[]) => declared.filter((f) => families.includes(f.family));
+    const out: string[] = [];
+    for (const [name, families] of [["old", ["Iskoni Old", "Iskoni Plain", GLAGOLITIC]], ["today", ["Iskoni Today", "Iskoni Plain", GLAGOLITIC]]] as const) {
+      for (const [cp, n] of slavonic) if (!has(stack(...families), cp)) out.push(`${name}: ${show(cp, n)}`);
+    }
+    for (const [cp, n] of other) if (!has(stack("Gentium Plus", "Iskoni Plain"), cp)) out.push(`other: ${show(cp, n)}`);
+    expect(out).toEqual([]);
+  });
 
   test("a fallback is a letter no pinned font has, never a mark, with its count of uses", () => {
     const { uses, pinned, declared } = load();

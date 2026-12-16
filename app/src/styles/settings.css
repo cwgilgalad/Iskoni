@@ -14,7 +14,7 @@
 }
 .settings .hint { flex-basis: 100%; padding-left: 1.7rem; font-size: 0.85rem; }
 .settings .sample { font-size: 1.35rem; line-height: 1.2; }
-.settings .sample.church { font-family: "Iskoni Old", "Iskoni Plain", serif; }
+.settings .sample.church { font-family: "Iskoni Old", "Iskoni Plain", "Iskoni Glagolitic", serif; }
 .settings .sample.plain { font-family: var(--font-plain); }
 
 /* Your progress: saving it to a file and loading it, and where it is kept. */
