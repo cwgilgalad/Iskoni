@@ -370,3 +370,29 @@ test.skipIf(!hasData)("Slavonic options and answers are checked even with no dic
     "chapter 3, check-unasked: the Slavonic word кракозѧбра is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
   ]);
 });
+
+test("a hyphen inside a word joins its parts, and one at a word's edge makes an ending or a stem", () => {
+  const kinds = (t: string) => slavonicWords(t).map((w) => `${w.kind}:${w.text}`);
+  expect(kinds("Отьч-е and Отьче-нашь, -е, ст҃-, (-а) and съ-отьць-")).toEqual([
+    "word:Отьч-е", "word:Отьче-нашь", "ending:е", "stem:ст҃", "ending:а", "stem:съ-отьць",
+  ]);
+});
+
+test.skipIf(!hasData)("a hyphen inside a word doesn't hide it from the data check", () => {
+  const ch = clean();
+  ch.lesson.blocks.push({ p: "Отьч-е is Отьче with a hyphen, and the ending -е and the stem ст҃- are no words." });
+  expect(problems(ch)).toEqual([]);
+  ch.lesson.blocks.push({ p: "Отьче-нашь" });
+  expect(problems(ch)).toEqual([
+    "chapter 3, lesson: the Slavonic word Отьче-нашь is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
+});
+
+test.skipIf(!hasData)("a table whose row and column grammars disagree is reported", () => {
+  const ch = withTable();
+  const forms = ch.lesson.blocks[3].table.forms;
+  forms.cols[1] = { grammar: { number: "singular", case: "nominative" } };
+  expect(problems(ch)).toEqual([
+    "chapter 3, lesson: the table's row 2 and column 2 disagree on case",
+  ]);
+});

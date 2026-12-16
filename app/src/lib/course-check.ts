@@ -61,14 +61,17 @@ const isEnding = (text: string) => text.trimStart().startsWith("-");
 export type SlavonicWord = { text: string; kind: "word" | "letter" | "ending" | "stem" | "reconstruction" };
 
 // A run of Slavonic letters with its marks, and the * or - just before it and the - just after it.
-const SLAVONIC = new RegExp(`(\\*|-)?([${CU}][${CU}\\p{M}]*)(-)?`, "gu");
+// A hyphen between two runs joins them into one word; a hyphen with no letter before it makes an ending, and one with
+// no letter after it makes a stem.
+const RUN = `[${CU}][${CU}\\p{M}]*`;
+const SLAVONIC = new RegExp(`(\\*|-)?(${RUN}(?:-${RUN})*)(-)?`, "gu");
 const MARK = /\p{M}/u;
 
 /** The Slavonic of a text read as plain text, run by run, each told from the others by what is written around it. */
 export function slavonicWords(text: string): SlavonicWord[] {
   const out: SlavonicWord[] = [];
   for (const [, before, run, after] of plainText(text).matchAll(SLAVONIC)) {
-    const letters = Array.from(run).filter((c) => !MARK.test(c));
+    const letters = Array.from(run).filter((c) => c !== "-" && !MARK.test(c));
     if (!letters.length) continue;
     const one = letters.length === 1 || letters.join("").toLowerCase() === "оу";
     const kind = before === "*" ? "reconstruction" : before === "-" ? "ending" : after ? "stem" : one ? "letter" : "word";
@@ -267,6 +270,8 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
         const l = col?.l ?? row?.l ?? spec.l;
         const grammar = { ...row?.grammar, ...col?.grammar };
         const where = ` (row ${r + 1}, column ${c + 1})`;
+        const clash = Object.keys(row?.grammar ?? {}).filter((f) => col?.grammar && f in col.grammar && row?.grammar?.[f] !== col.grammar[f]);
+        if (clash.length) return say(`the table's row ${r + 1} and column ${c + 1} disagree on ${clash.join(", ")}`);
         const parts = cell.split(/, | \/ /).map((p) => p.trim()).filter((p) => markKey(p) && !p.startsWith("*"));
         if (!l || !Object.keys(grammar).length) {
           if (parts.length) say(`the table's cell${where} has no dictionary word or no grammar`);
