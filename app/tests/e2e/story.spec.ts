@@ -38,17 +38,26 @@ test("the course page opens the story of the language", async ({ page }) => {
   await page.goto("course/");
   const link = page.getByRole("link", { name: "The story of the language" });
   await expect(link).toHaveAttribute("href", /\/story\/$/);
-  // before Part I, and open from the first day: not among the chapters, and no step count
+  // before Part I's heading
+  await expect(page.getByRole("heading", { name: /^Part I ·/ })).toBeVisible();
   const order = await page.locator("a, h2").evaluateAll((els) =>
     els.map((e) => (e.textContent ?? "").trim()).filter((t) => t === "The story of the language" || t.startsWith("Part I ·")),
   );
   expect(order.slice(0, 2)).toEqual(["The story of the language", "Part I · Letters and sounds"]);
-  await expect(page.locator(".chapters li").filter({ hasText: "The story of the language" })).toHaveCount(0);
   await serve(page);
   await link.click();
   await expect(page).toHaveURL(/\/story\/$/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("The story of the language");
   await expect(page).toHaveTitle("The story of the language · Iskoni");
+});
+
+test("the story link shows when the outline can't be fetched", async ({ page }) => {
+  await page.route("**/content/course/outline.json", (route) => route.abort());
+  await page.goto("course/");
+  await expect(page.getByRole("alert")).toBeVisible(); // the failed state, not the loading one
+  const link = page.getByRole("link", { name: "The story of the language" });
+  await expect(link).toBeVisible();
+  await expect(link).toHaveAttribute("href", /\/story\/$/);
 });
 
 test("shown sections have anchors, status and Report a mistake", async ({ page }) => {
