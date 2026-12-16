@@ -5,8 +5,10 @@ import { editionOf } from "./notes";
 import { chapterLabel, pageUrl, readParams, rowName, toParam } from "./refs";
 import type { Row } from "./rows";
 import type { Settings } from "./settings";
+import { shownMeaning } from "./meanings";
 import { oldShown } from "./shown";
-import type { CatalogText, Manuscript, OldWord } from "./types";
+import { stepNote } from "./status";
+import type { CatalogText, Manuscript, MeaningEntry, Meanings, OldWord } from "./types";
 
 /** What a handout can hold: the old text, today's text, Interlinear, the translation and the word list. */
 export const PARTS = ["old", "today", "il", "tr", "notes"] as const;
@@ -152,13 +154,25 @@ type CreditsInput = {
   spelling: Settings["spelling"];
   /** the catalog id of the translation shown */
   english: string;
+  /** our meanings, once fetched: those the handout prints are credited with their status */
+  meanings?: Meanings;
+  /** whether the word list prints a meaning from Dodson's lexicon (it does until it is known that it doesn't) */
+  dodson?: boolean;
 };
 
 /** Every text the handout prints, with its date and license, in the order the handout uses them. */
-export function handoutCredits({ rows, parts, texts, spelling, english }: CreditsInput): Credit[] {
+export function handoutCredits({ rows, parts, texts, spelling, english, meanings, dodson = true }: CreditsInput): Credit[] {
   const credits: Credit[] = [];
   const old = parts.includes("old") ? rows.flatMap((r) => (r.old ? [r.old] : [])) : [];
   const words = old.flatMap((o) => o.groups.flatMap((g) => g.w));
+  // the meanings of ours that Interlinear (under the old text) and the word list (every old word of the passage) print
+  const listed = parts.includes("notes") ? rows.flatMap((r) => r.old?.groups.flatMap((g) => g.w) ?? []) : [];
+  const printed = new Set<MeaningEntry>();
+  for (const w of [...(parts.includes("il") ? words : []), ...listed]) {
+    const ours = shownMeaning(meanings, w.l);
+    if (ours) printed.add(ours);
+  }
+  const shows = (w: OldWord) => !shownMeaning(meanings, w.l);
   for (const ms of new Set(old.map((o) => o.ms))) {
     const t = texts[ms];
     if (!t) continue;
@@ -174,9 +188,11 @@ export function handoutCredits({ rows, parts, texts, spelling, english }: Credit
     credits.push({ what: "Today's text", text: `${elis.title}, ${elis.date} (Ponomar project, ${elis.license}).` });
   }
   const greek = texts["greek-nt"];
-  if (greek && parts.includes("il") && words.some((w) => w.g)) {
+  if (greek && parts.includes("il") && words.some((w) => w.g && shows(w))) {
     credits.push({ what: "Greek under the words", text: `${greek.title}, linked word by word in the PROIEL treebank, ${greek.license}.` });
   }
+  const note = stepNote([...printed]);
+  if (note) credits.push({ what: "Meanings", text: `Iskoni, CC BY-SA 4.0. ${note}.` });
   const tr = texts[english];
   if (tr && parts.includes("tr") && rows.some((r) => r.english.length > 0)) {
     credits.push({ what: "Translation", text: `${tr.title}, ${tr.date}. ${tr.license}.` });
@@ -184,7 +200,7 @@ export function handoutCredits({ rows, parts, texts, spelling, english }: Credit
   if (parts.includes("notes") && rows.some((r) => r.old)) {
     credits.push({
       what: "Word list",
-      text: `Dictionary forms and grammar: ${TREEBANK}, CC BY-NC-SA 4.0. Grammar in plain words: Iskoni, CC BY-SA 4.0. Greek meanings: Dodson's Greek–English lexicon (CC0), not yet checked.`,
+      text: `Dictionary forms and grammar: ${TREEBANK}, CC BY-NC-SA 4.0. Grammar in plain words: Iskoni, CC BY-SA 4.0.${dodson ? " Greek meanings: Dodson's Greek–English lexicon (CC0), not yet checked." : ""}`,
     });
   }
   return credits;

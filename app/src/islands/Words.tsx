@@ -5,11 +5,10 @@ import { useEffect, useState } from "preact/hooks";
 import { courseWordCard, lemmaMeaning } from "../lib/cards";
 import { loadGreekLexicon, loadLexicon } from "../lib/data";
 import { loadWording, type Wording } from "../lib/grammar";
-import { glossFor, loadMeanings, shownMeaning } from "../lib/meanings";
+import { glossFor, loadMeanings, meaningsNote, shownMeaning } from "../lib/meanings";
 import { headword } from "../lib/notes";
 import type { Progress } from "../lib/progress";
 import { pageUrl } from "../lib/refs";
-import { stepNote } from "../lib/status";
 import type { CourseWord, GreekLexicon, Lexicon, Meanings } from "../lib/types";
 import DataError from "./DataError";
 import Head from "./Head";
@@ -77,7 +76,7 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
   return (
     <div class="words-step">
       {!ours.length && <p class="soft">The meanings are the Greek each word usually translates, from Dodson's lexicon, not yet checked.</p>}
-      {ours.length > 0 && <p class="soft">Meanings written for Iskoni: {stepNote(ours)}</p>}
+      {ours.length > 0 && <p class="soft">{meaningsNote(ours)}</p>}
       {ours.length > 0 && greeks && (
         <p class="soft">
           Where a word has no checked meaning yet, its meaning is the Greek it usually translates, from Dodson's lexicon, not yet checked.

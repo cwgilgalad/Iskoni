@@ -1,6 +1,6 @@
 // Our meanings of dictionary words: which one shows, and what the gloss says about it.
 import { expect, test } from "vitest";
-import { glossFor, shownMeaning } from "../../src/lib/meanings";
+import { glossFor, meaningsNote, shownMeaning } from "../../src/lib/meanings";
 import { DODSON, type GreekFact } from "../../src/lib/notes";
 import type { Meanings } from "../../src/lib/types";
 
@@ -42,4 +42,13 @@ test("without a meaning of ours, the Greek one shows with Dodson's label", () =>
   // Greek without a Dodson meaning has no label, and no Greek says so
   expect(glossFor(undefined, { lemma: "πατήρ", how: "usually" }).label).toBeUndefined();
   expect(glossFor(undefined, undefined)).toEqual({ parts: [{ text: "No meaning yet." }] });
+});
+
+test("a view of our meanings says how they were checked, once", () => {
+  const checked = meanings.words[FATHER];
+  expect(meaningsNote([checked])).toBe("Meanings: Not yet checked by a specialist");
+  expect(meaningsNote([checked, checked])).toBe("Meanings: Not yet checked by a specialist");
+  expect(meaningsNote([checked, { short: "lord", status: "draft" }])).toBe("Meanings: Not yet checked by a specialist");
+  // nothing shown, nothing said
+  expect(meaningsNote([])).toBeUndefined();
 });

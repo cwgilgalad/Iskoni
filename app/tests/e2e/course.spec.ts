@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import { cards } from "./idb";
-import { answered, serveMeanings } from "./meanings";
+import { answered, serveMeanings, settle } from "./meanings";
 
 const read = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const FIXTURE = read("./fixtures/course/03.json");
@@ -55,7 +55,17 @@ test("the Words step shows the checked meaning", async ({ page }) => {
   await expect(words.nth(3).locator('.meaning [lang="grc"]')).toHaveCount(1);
   await expect(page.getByText("Where a word has no checked meaning yet, its meaning is the Greek it usually translates, from Dodson's lexicon, not yet checked."))
     .toBeVisible();
-  await expect(page.getByText("Meanings written for Iskoni: Not yet checked by a specialist")).toBeVisible();
+  await expect(page.getByText("Meanings: Not yet checked by a specialist")).toBeVisible();
+});
+
+test("the Words step says nothing of our meanings when none is shown", async ({ page }) => {
+  await serveMeanings(page, { schema: 1, words: {} });
+  await Promise.all([answered(page), page.goto("chapter/?n=2&s=words")]);
+  await expect(page.locator(".words li")).toHaveCount(COURSE.chapters["2"].length);
+  await expect(page.locator(".words li").nth(4).locator('.meaning [lang="grc"]')).toHaveCount(1);
+  await settle(page);
+  await expect(page.getByText(/^Meanings: /)).toHaveCount(0);
+  await expect(page.getByText("The meanings are the Greek each word usually translates, from Dodson's lexicon, not yet checked.")).toBeVisible();
 });
 
 test("a chapter's new words join the review", async ({ page }) => {

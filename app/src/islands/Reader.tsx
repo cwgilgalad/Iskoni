@@ -11,7 +11,7 @@ import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } fro
 import { loadWording } from "../lib/grammar";
 import { handoutUrl, type Part } from "../lib/handout";
 import type { Level } from "../lib/levels";
-import { loadMeanings, MEANINGS_FILE, shownMeaning } from "../lib/meanings";
+import { loadMeanings, MEANINGS_FILE, meaningsNote, shownMeaning } from "../lib/meanings";
 import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
@@ -20,6 +20,7 @@ import { isShown } from "../lib/status";
 import type { Catalog, CatalogChapter, CourseChapter, ElisChapter, Lexicon, Manuscript, OldChapter, PublicChapter } from "../lib/types";
 import ChapterNav from "./ChapterNav";
 import DataError from "./DataError";
+import InterlinearKey from "./InterlinearKey";
 import Guide, { placeGuides, type Numbered } from "./Guide";
 import Note from "./Note";
 import Row, { type WordTarget } from "./Row";
@@ -156,6 +157,13 @@ export default function Reader() {
     () => (data ? buildRows(data.chapter, data.layers, { ms: params?.ms, english: settings.english }) : []),
     [data, params?.ms, settings.english],
   );
+
+  // the meanings of ours that Interlinear prints on screen, said once
+  const interlinearNote = useMemo(() => {
+    if (!settings.interlinear || !meanings.value) return undefined;
+    const printed = new Set(rows.flatMap((r) => r.old?.groups.flatMap((g) => g.w) ?? []).flatMap((w) => shownMeaning(meanings.value, w.l) ?? []));
+    return meaningsNote([...printed]);
+  }, [settings.interlinear, meanings.value, rows]);
 
   const guides = useMemo(
     () =>
@@ -340,10 +348,10 @@ export default function Reader() {
       </p>
       {settings.interlinear && layers.old && (
         <p class="legend">
-          Under each word, its meaning. <span class="approx">≈</span> marks the Greek word it translates, where it has no checked
-          meaning yet.
+          <InterlinearKey />
         </p>
       )}
+      {interlinearNote && <p class="legend meanings-note">{interlinearNote}</p>}
       {settings.interlinear && !oldNote && lexicon.error !== undefined && (
         <DataError error={lexicon.error} onRetry={lexicon.retry} offlineText={OFFLINE_LEXICON} />
       )}

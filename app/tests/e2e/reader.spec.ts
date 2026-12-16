@@ -1,7 +1,10 @@
 // The reading screen, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
 import { cards, putCards } from "./idb";
-import { answered, serveMeanings } from "./meanings";
+import { answered, serveMeanings, settle } from "./meanings";
+
+const LEGEND =
+  "Under each word, its meaning; where it has no checked meaning yet, the Greek word it translates. ≈ marks the Greek its dictionary word usually translates, where the word isn't linked to the Greek text.";
 
 const BASE = (process.env.ISKONI_BASE ?? "/").replace(/\/?$/, "/");
 
@@ -96,8 +99,20 @@ test("Interlinear prints the checked meaning under the word", async ({ page }) =
   // a word without one still shows its Greek
   await expect(pairs.nth(6).locator(".gk")).toHaveText(/\S/);
   await expect(pairs.nth(6).locator('.gk [lang="grc"]')).toHaveCount(1);
-  await expect(page.locator(".legend")).toHaveText(
-    "Under each word, its meaning. ≈ marks the Greek word it translates, where it has no checked meaning yet.");
+  await expect(page.locator(".legend").first()).toHaveText(LEGEND);
+  // one line says how the meanings of ours were checked
+  await expect(page.locator(".legend.meanings-note")).toHaveText("Meanings: Not yet checked by a specialist");
+});
+
+test("Interlinear says nothing of our meanings when no word on screen has one", async ({ page }) => {
+  await serveMeanings(page, { schema: 1, words: {} });
+  await page.goto("read/?c=MATT.6&v=9");
+  await expect(words(page, "Matthew 6:9").nth(5)).toHaveText("Отьче");
+  await Promise.all([answered(page), page.getByRole("button", { name: "Interlinear" }).click()]);
+  await expect(row(page, "Matthew 6:9").locator(".il").nth(5).locator(".gk")).toHaveText(PATER);
+  await settle(page);
+  await expect(page.locator(".legend").first()).toHaveText(LEGEND);
+  await expect(page.locator(".meanings-note")).toHaveCount(0);
 });
 
 test("in the Psalter, Interlinear marks the Greek a word usually translates", async ({ page }) => {

@@ -3,7 +3,7 @@
 // can't be fetched, the Greek one shows, as it always did.
 import { getJson } from "./data";
 import { DODSON, meaningParts, type GreekFact, type Part } from "./notes";
-import { DRAFTS, isShown, statusNote } from "./status";
+import { DRAFTS, isShown, statusNote, stepNote } from "./status";
 import type { MeaningEntry, Meanings } from "./types";
 
 export type { MeaningEntry, Meanings };
@@ -27,4 +27,10 @@ export type Gloss = { parts: Part[]; label?: string; ours?: MeaningEntry };
 export function glossFor(ours: MeaningEntry | undefined, greek: GreekFact | undefined): Gloss {
   if (ours) return { parts: [{ text: ours.short }], label: statusNote(ours), ours };
   return greek?.brief ? { parts: meaningParts(greek), label: DODSON } : { parts: meaningParts(greek) };
+}
+
+/** The one line a view of our meanings says about how they were checked: "Meanings: Not yet checked by a specialist". Nothing when it shows none. */
+export function meaningsNote(shown: readonly MeaningEntry[], drafts: boolean = DRAFTS): string | undefined {
+  const note = stepNote(shown, drafts);
+  return note ? `Meanings: ${note}` : undefined;
 }

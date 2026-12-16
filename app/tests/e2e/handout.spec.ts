@@ -1,5 +1,6 @@
 // Handouts, against the built site with the real data (npm run data first).
 import { expect, test, type Locator } from "@playwright/test";
+import { answered, serveMeanings } from "./meanings";
 
 const LORDS_PRAYER = "handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes";
 // Greek is written with escapes, in NFC, as the data has it
@@ -168,4 +169,14 @@ test("a word list wider than the screen can be scrolled from the keyboard", asyn
   await page.setViewportSize({ width: 1280, height: 800 });
   await expect(wrap).not.toHaveAttribute("tabindex");
   await expect(wrap).not.toHaveAttribute("role");
+});
+
+test("the word list shows the checked meaning, and the credits name it", async ({ page }) => {
+  await serveMeanings(page);
+  await Promise.all([answered(page), page.goto("handout/?c=MATT.6&from=9&to=9&parts=old,il,notes")]);
+  const rows = page.locator(".wordlist tbody tr");
+  await expect(rows.filter({ hasText: "Отьче" }).first().locator("td").nth(3)).toHaveText("father");
+  // a word with no meaning of ours keeps its Greek
+  await expect(rows.filter({ hasText: "нашь" }).first().locator('td [lang="grc"]')).toHaveCount(1);
+  await expect(page.locator(".credits li").filter({ has: page.locator(".what", { hasText: /^Meanings:$/ }) })).toHaveText("Meanings: Iskoni, CC BY-SA 4.0. Not yet checked by a specialist.");
 });
