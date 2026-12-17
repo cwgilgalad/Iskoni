@@ -54,6 +54,8 @@ async function reported(n: Locator): Promise<string> {
 }
 
 test("a word note shows the checked meaning and says a specialist hasn't checked it", async ({ page }) => {
+  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
+  test.setTimeout(60_000);
   await serveMeanings(page);
   await page.goto("read/?c=MATT.6&v=9");
   const otche = words(page, "Matthew 6:9").nth(5);

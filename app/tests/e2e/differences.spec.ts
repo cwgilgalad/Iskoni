@@ -304,6 +304,8 @@ test("a chapter the index doesn't list asks for no file of differences", async (
 });
 
 test("the list of differences passes axe at phone width, in light and dark", async ({ page }) => {
+  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
+  test.setTimeout(60_000);
   await serve(page);
   await page.setViewportSize({ width: 320, height: 700 });
   await visit(page);

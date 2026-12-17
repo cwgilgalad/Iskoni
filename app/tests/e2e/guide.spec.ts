@@ -124,6 +124,8 @@ test("a draft guide note is hidden in the public build", async ({ page }) => {
 });
 
 test("the guide note passes axe at phone width", async ({ page }) => {
+  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
+  test.setTimeout(60_000);
   await serve03(page);
   await page.setViewportSize({ width: 320, height: 800 });
   await page.goto("read/?c=MATT.6&v=9&ms=zogr&ch=3");
