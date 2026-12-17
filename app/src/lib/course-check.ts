@@ -562,7 +562,10 @@ export function checkStory(s: Story, d: CheckData): string[] {
   return out;
 }
 
-type Pair = LinksChapter["units"][number]["pairs"][number];
+export type Pair = LinksChapter["units"][number]["pairs"][number];
+
+/** Whether a pair is a difference between the old word and today's: any type but `same`. */
+export const pairDiffers = (p: Pair): boolean => p.t !== "same";
 
 /** A pair as a message names it: its old words, then its today's words, as the texts print them. */
 function pairLabel(p: Pair, d: CheckData, chapter: string): string {
@@ -642,7 +645,7 @@ export function checkDifferences(file: DifferencesChapter, common: DifferencesCo
       for (const p of pairs) {
         if (!touches(it, p)) continue;
         const label = pairLabel(p, d, file.chapter);
-        if (p.t === "same") say(`holds the pair ${label}, the same word in both texts, which has no difference`);
+        if (!pairDiffers(p)) say(`holds the pair ${label}, the same word in both texts, which has no difference`);
         else if (!covers(it, p)) say(`holds only part of the pair ${label}`);
         else {
           const t = noteOf(it)?.t;
@@ -652,7 +655,7 @@ export function checkDifferences(file: DifferencesChapter, common: DifferencesCo
     });
 
     for (const p of pairs) {
-      if (p.t === "same") continue;
+      if (!pairDiffers(p)) continue;
       const held = items.flatMap((it, i) => (touches(it, p) ? [{ at: i + 1, whole: covers(it, p) }] : []));
       const whole = held.filter((h) => h.whole).map((h) => h.at);
       if (!held.length) at(key)(`the pair ${pairLabel(p, d, file.chapter)} is in no difference`);

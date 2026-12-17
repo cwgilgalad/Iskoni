@@ -1,0 +1,65 @@
+// Every chapter file the course has (content/course/NN.json): each of its five steps opens, shows its content and passes
+// axe for WCAG 2.1 AA in light and dark. One test per file, so with no chapter files there are no tests: run it with
+// `--pass-with-no-tests` until the first is written. Items still drafts show only in the review build
+// (PUBLIC_ISKONI_DRAFTS=1), so a step with none shown is checked for axe alone.
+import { readdirSync, readFileSync } from "node:fs";
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+
+const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
+const COURSE = new URL("../../../content/course/", import.meta.url);
+const drafts = process.env.PUBLIC_ISKONI_DRAFTS === "1";
+const shown = <T extends { status: string }>(items: readonly T[] = []) => items.filter((i) => drafts || i.status !== "draft");
+/** A heading's text as the page shows it: without the *emphasis* and [link](to) marks. */
+const plain = (text: string) => text.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*+/g, "");
+
+// axe takes several seconds over a step, in each of two colour schemes, in each of five steps
+test.describe.configure({ timeout: 120_000 });
+
+/** Axe finds nothing on the page as it stands, in light and in dark. */
+async function passesAxe(page: Page, step: string) {
+  for (const scheme of ["light", "dark"] as const) {
+    await page.emulateMedia({ colorScheme: scheme });
+    const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
+    expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(" | ")}`), `${step}, ${scheme}`).toEqual([]);
+  }
+}
+
+for (const name of readdirSync(COURSE).filter((f) => /^\d\d\.json$/.test(f))) {
+  const n = Number(name.slice(0, 2));
+  const file = JSON.parse(readFileSync(new URL(name, COURSE), "utf8"));
+
+  test(`chapter ${n}'s steps show and pass axe`, async ({ page }) => {
+    const open = async (step: string) => {
+      await page.goto(`chapter/?n=${n}&s=${step}`);
+      await expect(page.locator(".steps li")).toHaveCount(5);
+    };
+
+    await open("lesson");
+    const heading = shown([file.lesson]).length ? file.lesson.blocks.find((b: { h?: string }) => b.h !== undefined) : undefined;
+    if (heading) await expect(page.locator(".lesson").getByRole("heading").first()).toHaveText(plain(heading.h));
+    else if (shown([file.lesson]).length) await expect(page.locator(".lesson")).toBeVisible();
+    await passesAxe(page, "lesson");
+
+    await open("words");
+    await expect(page.locator(".words li").first()).toBeVisible();
+    await passesAxe(page, "words");
+
+    await open("reading");
+    await expect(page.locator(".readings li").first()).toBeVisible();
+    await passesAxe(page, "reading");
+
+    await open("exercises");
+    const exercises = shown(file.exercises);
+    if (exercises.length) await expect(page.locator(".exercise .count")).toHaveText(`Exercise 1 of ${exercises.length}`);
+    await passesAxe(page, "exercises");
+
+    await open("check");
+    const check = shown(file.check);
+    if (check.length) {
+      await page.getByRole("button", { name: /^(Start|Try) the check/ }).click();
+      await expect(page.locator(".exercise .count")).toHaveText(`Question 1 of ${check.length}`);
+    }
+    await passesAxe(page, "check");
+  });
+}

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { missingData } from "../../scripts/check-course.mjs";
+import { gateValue, missingData, parseGate, testRun } from "../../scripts/check-course.mjs";
 import { tmpDir } from "./helpers";
 
 test("without the data, the build's course check refuses, since its checks against the data would be skipped", () => {
@@ -13,4 +13,21 @@ test("the site and the copy are built only once the course passes its checks aga
   const { scripts } = JSON.parse(readFileSync(new URL("../../package.json", import.meta.url), "utf8"));
   expect(scripts.build).toMatch(/^node scripts\/zips\.mjs && node scripts\/check-course\.mjs && astro build && /);
   expect(scripts.standalone).toBe("node scripts/zips.mjs && node scripts/check-course.mjs && node scripts/standalone.mjs");
+});
+
+test("the gate takes a range of chapters, or the story alone", () => {
+  expect(gateValue(["--gate"])).toBe("1-12");
+  expect(gateValue(["--gate", "1-3"])).toBe("1-3");
+  expect(gateValue(["--gate", "story"])).toBe("story");
+  expect(gateValue([])).toBeUndefined();
+  expect(parseGate("1-12")).toEqual({ from: 1, to: 12 });
+  expect(parseGate("4")).toEqual({ from: 4, to: 4 });
+  expect(parseGate("story")).toBeNull();
+  for (const bad of ["0-3", "3-1", "1-13", "all", "1-"]) expect(() => gateValue(["--gate", bad]), bad).toThrow(`--gate takes chapters 1 to 12 as 1-3, a chapter as 4, or story, not "${bad}"`);
+});
+
+test("the build's course check runs the content and gate tests, and the gate test reports and gates as asked", () => {
+  const files = ["tests/unit/course-content.test.ts", "tests/unit/course-gate.test.ts"];
+  expect(testRun([])).toEqual({ files, env: { ISKONI_REPORT: "1" } });
+  expect(testRun(["--gate", "1-3"])).toEqual({ files, env: { ISKONI_REPORT: "1", ISKONI_GATE: "1-3" } });
 });

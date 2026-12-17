@@ -1,10 +1,12 @@
 // What the course check reads, from the data the site serves (public/data, copied there by `npm run data`) and from
 // our own content. Only for tests that run where there is data: see `hasData`.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import type { ContentFiles, Need } from "../../src/lib/content-report";
+import { stageOneNeed } from "../../src/lib/content-report";
 import type { CheckData } from "../../src/lib/course-check";
 import { chapterFiles } from "../../src/lib/data";
 import { markKey } from "../../src/lib/fold";
-import type { Catalog, CourseOutline, ElisChapter, FormsShard, Lexicon, LinksChapter, OldChapter, Story } from "../../src/lib/types";
+import type { Catalog, CourseChapter, CourseOutline, CourseWords, DifferencesChapter, DifferencesCommon, ElisChapter, FormsShard, Lexicon, LinksChapter, Meanings, OldChapter, Story } from "../../src/lib/types";
 import { readData, wording } from "./helpers";
 
 /** One of our content files, content/<rel>. */
@@ -73,5 +75,28 @@ export function checkData(): CheckData {
       if (!shards.has(shard)) shards.set(shard, readData<FormsShard>(`treebank/forms/${shard}.json`)?.forms);
       return shards.get(shard)?.[l];
     },
+  };
+}
+
+/** What Stage 1 needs, from the real data and outline. */
+export function realNeed(d: CheckData = checkData()): Need {
+  return stageOneNeed(d.outline, readData<CourseWords>("treebank/course.json")!, d.catalog, d.lexicon, d.links);
+}
+
+/** Our content file content/<rel> if there is one. */
+function maybeContent<T>(rel: string): T | undefined {
+  return existsSync(new URL(`../../../content/${rel}`, import.meta.url)) ? readContent<T>(rel) : undefined;
+}
+
+/** Every content file of ours that exists, and the links of the chapters `need` reads. */
+export function contentFiles(need: Need, d: CheckData = checkData()): ContentFiles {
+  const keys = [...new Set(need.chapters.flatMap((c) => c.units.map((u) => u.chapter)))];
+  return {
+    chapters: Object.fromEntries(need.chapters.map((c) => [c.n, maybeContent<CourseChapter>(`course/${String(c.n).padStart(2, "0")}.json`)])),
+    meanings: maybeContent<Meanings>("meanings.json"),
+    story: maybeContent<Story>("story.json"),
+    common: maybeContent<DifferencesCommon>("differences/common.json"),
+    differences: Object.fromEntries(keys.map((k) => [k, maybeContent<DifferencesChapter>(`differences/${k.replace(" ", "/")}.json`)])),
+    links: Object.fromEntries(keys.map((k) => [k, d.links(k)])),
   };
 }
