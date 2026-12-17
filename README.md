@@ -35,6 +35,8 @@ npm run e2e       # end-to-end tests against the built site, in Chromium, at des
 node scripts/budget.mjs dist   # the first visit under 250 KB and everything offline under 15 MB, compressed
 npm run standalone       # checks the course, then writes the copy that opens from its folder, and its zip, to standalone/
 npm run e2e:standalone   # end-to-end tests of that copy, its pages opened as files
+npm run single           # checks the course, then writes the copy that is one HTML file to single/
+npm run e2e:single       # end-to-end tests of that file, opened by its address
 ```
 
 The end-to-end tests include accessibility checks (axe, WCAG 2.1 AA, light and dark), marks drawn on their letters in each Slavonic typeface, no requests to anyone else, and reduced motion. `PW_ALL=1 npm run e2e` runs them in Firefox, WebKit and WebKit as an iPhone too, as CI does; install those browsers once with `npx playwright install firefox webkit`.
@@ -54,6 +56,8 @@ The `pages` workflow publishes the site on GitHub Pages. It runs only by hand, o
 ### The copy that opens from its folder, and releases
 
 The repository holds no built pages: `npm run build` makes them from `app/src`, with the data. `npm run standalone` makes a second copy of the site for people to download: unzip it, open `index.html` (double-click it), and it works with no server, no install and no internet. A browser reading files from disk runs no module scripts, fetches no files and keeps no service worker, so in that copy each page is a file (`read.html`), one classic script (`app.js`) brings each page to life, each data file is read from a script of the same name that hands its bytes, whole, to the page, and there is nothing to download for offline reading. Every CI run builds it, tests it in the three engines with its pages opened as files, and keeps its zip as the `iskoni-standalone` artifact.
+
+`npm run single` makes a third copy: one HTML file of about 12 MB (`single/iskoni-preview.html`, or `iskoni-<release>.html` when `ISKONI_VERSION` is set) that holds every page, typeface and data file itself. Download it and double-click it: it needs no server, no folder and no internet. It holds no data downloads, and each link is a query on the file (`?page=read&c=MATT.6`), so each page change reloads the file. CI builds it, tests it in the three engines by its file address, and keeps it as the `iskoni-single` artifact.
 
 To publish a release, open Releases on GitHub, then Draft a new release; choose a new tag such as `v0.1.0`, give it a title and notes, and select Publish release. The `release` workflow then builds the data and the copy from that tag, checks the copy in Chromium, and attaches it to the release as `iskoni-v0.1.0.zip` (it takes about ten minutes; Actions shows its progress). Nothing is built or published until you publish a release.
 

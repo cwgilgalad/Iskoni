@@ -20,7 +20,9 @@
     "check": "astro check && tsc -p tsconfig.sw.json",
     "test": "vitest run",
     "e2e": "playwright test",
-    "e2e:standalone": "playwright test -c playwright.standalone.config.ts"
+    "e2e:standalone": "playwright test -c playwright.standalone.config.ts",
+    "single": "node scripts/check-course.mjs && node scripts/single.mjs",
+    "e2e:single": "playwright test -c playwright.single.config.ts"
   },
   "dependencies": {
     "@astrojs/preact": "6.1.7",

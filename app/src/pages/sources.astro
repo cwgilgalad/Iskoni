@@ -6,6 +6,7 @@ import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import Base from "../layouts/Base.astro";
 import { pageUrl } from "../lib/refs";
+import { SINGLE } from "../lib/standalone";
 import { fileUrl } from "../lib/status";
 import Sources from "../islands/Sources";
 import "../styles/sources.css";
@@ -128,11 +129,14 @@ const downloads = [
     </ul>
 
     <h2>Download the data</h2>
-    <p>The data is open. Each download holds one folder of it, under one license, with that license inside.</p>
+    <p>
+      The data is open.{SINGLE ? " The data downloads aren't part of this one-file copy. " : " Each download holds one folder of it, under one license, with that license inside."}
+      {SINGLE && "The folders of the data, each under one license, are:"}
+    </p>
     <ul class="list downloads">
       {downloads.map((d) => (
         <li>
-          <a href={pageUrl(`downloads/iskoni-data-${d.folder}.zip`)} download>{d.name}</a> ({size(`iskoni-data-${d.folder}.zip`)}): {d.what}. {d.license}: read the <a href={pageUrl(`data/${d.folder}/${d.notice}`)}>{d.noticeName}</a>.
+          {SINGLE ? d.name : <a href={pageUrl(`downloads/iskoni-data-${d.folder}.zip`)} download>{d.name}</a>}{SINGLE ? "" : ` (${size(`iskoni-data-${d.folder}.zip`)})`}: {d.what}. {d.license}: read the <a href={pageUrl(`data/${d.folder}/${d.notice}`)}>{d.noticeName}</a>.
         </li>
       ))}
       <li>

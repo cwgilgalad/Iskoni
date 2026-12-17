@@ -35,7 +35,7 @@ type Shards = { letter: string; words: SearchShard; verses: SearchShard };
 
 /** Keeps the query in the address without adding to the history, so a reload or a shared link keeps the search. */
 function keepAddress(query: string) {
-  const url = pageUrl("search/") + (query ? `?${new URLSearchParams({ q: query })}` : "");
+  const url = pageUrl(`search/${query ? `?${new URLSearchParams({ q: query })}` : ""}`);
   if (url === location.pathname + location.search) return;
   try {
     history.replaceState(history.state, "", url);
