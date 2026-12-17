@@ -4,8 +4,8 @@
 import { expect, test } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020";
-import { checkChapter, checkMeanings, checkStory } from "../../src/lib/course-check";
-import type { CourseWords, Meanings, Story } from "../../src/lib/types";
+import { checkChapter, checkCommon, checkDifferences, checkDifferencesIndex, checkMeanings, checkStory, type CheckData } from "../../src/lib/course-check";
+import type { CourseWords, DifferencesChapter, DifferencesCommon, DifferencesIndex, LinksChapter, Meanings, Story } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, readData } from "./helpers";
 
@@ -15,6 +15,9 @@ const CONTENT = new URL("../../../content/", import.meta.url);
 const FIXTURES = new URL("../e2e/fixtures/course/", import.meta.url);
 const MEANINGS_FIXTURE = new URL("../e2e/fixtures/meanings.json", import.meta.url);
 const STORY_FIXTURE = new URL("../e2e/fixtures/story.json", import.meta.url);
+const DIFFERENCES = new URL("differences/", CONTENT);
+const DIFFERENCES_FIXTURES = new URL("../e2e/fixtures/differences/", import.meta.url);
+const LINKS_FIXTURE = new URL("../e2e/fixtures/links/MATT/6.json", import.meta.url);
 const read = (url: URL) => JSON.parse(readFileSync(url, "utf8"));
 const jsonFiles = (dir: URL) => readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 
@@ -92,4 +95,43 @@ test("the end-to-end story fixture passes the same checks, with real records", (
   // records written by scripts/mark-checked.mjs, so the fixture also shows sections that were checked
   expect(body.sections.some((s) => s.status === "ai-checked" && s.checked?.by === "ai")).toBe(true);
   expect(body.sections.some((s) => s.status === "draft")).toBe(true);
+});
+
+/**
+ * Checks a folder of differences (index.json, common.json and <BOOK>/<n>.json) against the schemas and, with data, the
+ * data: each chapter's file, the common notes, and the index that lists the chapters. Returns the chapters it holds.
+ */
+function checkDifferencesDir(dir: URL, d?: CheckData): string[] {
+  const index = read(new URL("index.json", dir)) as DifferencesIndex;
+  const common = read(new URL("common.json", dir)) as DifferencesCommon;
+  expect(validator("differences-index")(index), "index.json").toBe("");
+  expect(validator("differences-common")(common), "common.json").toBe("");
+  const schema = validator("differences");
+  const files: DifferencesChapter[] = [];
+  for (const book of readdirSync(dir, { withFileTypes: true }).filter((e) => e.isDirectory())) {
+    for (const name of jsonFiles(new URL(`${book.name}/`, dir))) {
+      const body = read(new URL(`${book.name}/${name}`, dir)) as DifferencesChapter;
+      expect(name, "a differences file is named for its chapter, <n>.json").toMatch(/^[1-9][0-9]*\.json$/);
+      expect(schema(body), `${book.name}/${name}`).toBe("");
+      expect(body.chapter, `${book.name}/${name}`).toBe(`${book.name} ${name.slice(0, -5)}`);
+      if (d) expect(checkDifferences(body, common, d), `${book.name}/${name}`).toEqual([]);
+      files.push(body);
+    }
+  }
+  if (d) expect(checkCommon(common, d, files), "common.json").toEqual([]);
+  expect(checkDifferencesIndex(index, files.map((f) => f.chapter))).toEqual([]);
+  return files.map((f) => f.chapter);
+}
+
+test("our differences match their schemas and the data", () => {
+  checkDifferencesDir(DIFFERENCES, hasData ? checkData() : undefined);
+});
+
+test("the end-to-end differences fixtures pass the same checks, against the links the end-to-end tests serve and against the real ones", () => {
+  // a section of the story the fixtures name is shown here, as the check needs of an item that isn't a draft
+  const d = hasData ? checkData() : undefined;
+  const shown = d && { ...d, story: { ...d.story, sections: d.story.sections.map((x) => ({ ...x, status: "ai-checked" as const })) } };
+  expect(checkDifferencesDir(DIFFERENCES_FIXTURES, shown)).toEqual(["MATT 6"]);
+  const links = read(LINKS_FIXTURE) as LinksChapter;
+  if (shown) checkDifferencesDir(DIFFERENCES_FIXTURES, { ...shown, links: (c) => (c === "MATT 6" ? links : shown.links(c)) });
 });

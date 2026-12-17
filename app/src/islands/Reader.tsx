@@ -8,6 +8,7 @@ import { Fragment } from "preact";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { loadChapter } from "../lib/course";
 import { chapterFiles, getJson, loadCatalog, loadGreekLexicon, loadLexicon } from "../lib/data";
+import { differencesOf, loadCommon, loadDifferences, loadDifferencesIndex, verseDifferences } from "../lib/differences";
 import { loadWording } from "../lib/grammar";
 import { handoutUrl, type Part } from "../lib/handout";
 import type { Level } from "../lib/levels";
@@ -22,6 +23,7 @@ import type { Catalog, CatalogChapter, CourseChapter, ElisChapter, Lexicon, Manu
 import ChapterNav from "./ChapterNav";
 import DataError from "./DataError";
 import InterlinearKey from "./InterlinearKey";
+import type { RowDifferences } from "./Differences";
 import Guide, { placeGuides, type Numbered } from "./Guide";
 import Note from "./Note";
 import Row, { type WordTarget } from "./Row";
@@ -37,9 +39,9 @@ type State =
   | { status: "failed"; error: unknown }
   | { status: "ready"; data: Loaded };
 
-// The passage's stops for the arrow keys: its words, its "Show translation" buttons and its links (a guide note's own
-// links and buttons keep their place in the Tab order)
-const ITEMS = "button.w, button.reveal, a[href]:not(.guide a)";
+// The passage's stops for the arrow keys: its words, its "Show translation" and "<k> differences" buttons and its links (a
+// guide note's own and a list of differences' own links and buttons keep their place in the Tab order)
+const ITEMS = "button.w, button.reveal, a[href]:not(.guide a):not(.differences a)";
 
 const OFFLINE_LEXICON =
   "The dictionary isn't saved on this device yet, so Interlinear can't show the Greek a word usually translates. Connect to the internet and try again.";
@@ -149,7 +151,15 @@ export default function Reader() {
   // been checked the note is a full one, which needs the dictionary like an old word's; otherwise it is the short note.
   const todayNote = note?.target.kind === "today";
   const linksFile = data ? chapterFiles(data.chapter).links : undefined;
-  const links = useLazy(() => loadLinks(linksFile!), todayNote && !!linksFile);
+  const showToday = settings.today || !!params?.today;
+  // The differences between old and today's words: with today's text shown, the index says whether this chapter has any,
+  // and then its file, the common notes and the links (which say which manuscript the differences compare) are fetched.
+  // Without any one of them, today's text shows without differences.
+  const diffIndex = useLazy(loadDifferencesIndex, showToday && !!linksFile);
+  const hasDifferences = !!data && !!diffIndex.value?.chapters.includes(data.chapter.key);
+  const diffFile = useLazy(() => loadDifferences(data!.chapter.key), hasDifferences);
+  const commonNotes = useLazy(loadCommon, hasDifferences);
+  const links = useLazy(() => loadLinks(linksFile!), (todayNote || hasDifferences) && !!linksFile);
   const facts = todayNote && note ? todayFacts(note.target.word.id, links.value) : undefined;
   const fullToday = !!facts && isShown(facts.unit);
   const needsDictionary = oldNote || fullToday;
@@ -175,6 +185,21 @@ export default function Reader() {
     const printed = new Set(rows.flatMap((r) => r.old?.groups.flatMap((g) => g.w) ?? []).flatMap((w) => shownMeaning(meanings.value, w.l) ?? []));
     return meaningsNote([...printed]);
   }, [settings.interlinear, meanings.value, rows]);
+
+  // the shown differences of each links unit, by the unit's first verse, and the unit each verse belongs to
+  const differences = useMemo(() => {
+    const byKey = new Map<string, RowDifferences>();
+    const keyOf = new Map<string, string>();
+    if (!diffFile.value || !commonNotes.value || !links.value) return { byKey, keyOf };
+    for (const unit of links.value.units) {
+      const key = unit.refs[0];
+      const shown = verseDifferences(diffFile.value, commonNotes.value, key);
+      if (!shown.length) continue;
+      byKey.set(key, { key, shown, ms: unit.old, pairs: unit.pairs });
+      for (const ref of unit.refs) keyOf.set(ref, key);
+    }
+    return { byKey, keyOf };
+  }, [diffFile.value, commonNotes.value, links.value]);
 
   const guides = useMemo(
     () =>
@@ -301,7 +326,6 @@ export default function Reader() {
   const replaceAddress = (p: ReadParams) => {
     if (p.chapter) history.replaceState(history.state, "", readUrl({ chapter: p.chapter, verse: p.verse, ms: p.ms, ch: p.ch, today: p.today }));
   };
-  const showToday = settings.today || !!params?.today;
   const change = (patch: Partial<Settings>) => {
     save(patch);
     // switching Today's text off overrides an address that asked for it
@@ -393,6 +417,7 @@ export default function Reader() {
                   href: readUrl({ chapter: chapter.key, verse: verseOf(row.refs[0]), ms: row.old.ms }),
                 }
               : undefined;
+          const rowDifferences = differences.byKey.get(row.refs.map((r) => differences.keyOf.get(r)).find((k) => k) ?? "");
           return (
             <Fragment key={row.refs.length ? row.refs.join(" ") : `own ${index} ${row.label}`}>
               <Row
@@ -412,6 +437,9 @@ export default function Reader() {
                 highlight={index === highlight}
                 selected={note?.target.word.id}
                 levels={levels}
+                differences={rowDifferences}
+                titleOf={titleOf}
+                page={rowDifferences ? new URL(readUrl({ chapter: chapter.key, verse: row.refs.length ? verseOf(row.refs[0]) : undefined, ms }), location.href).href : undefined}
                 onOpen={onOpen}
               />
               {guides.get(index)?.map((g) => (
@@ -464,6 +492,7 @@ export default function Reader() {
               chapter={chapter.key}
               links={linksFile ? links : undefined}
               facts={facts}
+              differences={facts ? differencesOf(note.target.word.id, differences.byKey.get(facts.unit.key)?.shown ?? []) : []}
               lex={lexicon}
               glex={greekLexicon}
               wording={wording}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "chapter": "MATT 6",
+  "verses": {
+    "MATT 6.9": [
+      {
+        "n": [
+          "MATT.6.9:1"
+        ],
+        "o": [
+          "zogr:3523808"
+        ],
+        "t": "words",
+        "text": "A different word stands here for the same Greek word.",
+        "more": "Today's text keeps the Greek sense but chooses another Slavonic word, as the service books were revised.",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "fixture for the end-to-end tests"
+          ],
+          "date": "2026-12-17",
+          "hash": "b3a4b48b08a337eb"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:5",
+          "MATT.6.9:6",
+          "MATT.6.9:10",
+          "MATT.6.9:12"
+        ],
+        "o": [
+          "zogr:3523813",
+          "zogr:3523814",
+          "zogr:3523818",
+          "zogr:3523820",
+          "zogr:3523821"
+        ],
+        "is": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "fixture for the end-to-end tests"
+          ],
+          "date": "2026-12-17",
+          "hash": "9f89a50462be84f6"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:2",
+          "MATT.6.9:3",
+          "MATT.6.9:4",
+          "MATT.6.9:7",
+          "MATT.6.9:8"
+        ],
+        "o": [
+          "zogr:3523809",
+          "zogr:3523810",
+          "zogr:3523811",
+          "zogr:3523812",
+          "zogr:3523815",
+          "zogr:3523816"
+        ],
+        "t": "marks",
+        "text": "Accents and breathings were added in later centuries: the old text has none.",
+        "story": "marks",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "fixture for the end-to-end tests"
+          ],
+          "date": "2026-12-17",
+          "hash": "afbebfbe7d3c5580"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:13",
+          "MATT.6.9:14"
+        ],
+        "o": [
+          "zogr:3523822",
+          "zogr:3523823"
+        ],
+        "t": "marks",
+        "text": "A title or an accent that the old text lacks.",
+        "story": "marks",
+        "status": "draft"
+      }
+    ]
+  }
+}

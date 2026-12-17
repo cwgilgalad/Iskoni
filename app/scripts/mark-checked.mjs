@@ -3,6 +3,8 @@
 // item's fingerprint, so that an item edited afterwards no longer matches its record. Items that failed are left as
 // they are. It never replaces a specialist's check.
 // Usage, from the repository root: node app/scripts/mark-checked.mjs <file> <verdicts.json>
+// The items are named as in the file: a chapter's `lesson`, `guide:<n>` and exercise ids; a lemma id in meanings; a story
+// section's id; a today's unit's first verse; and, in differences, "<verse> #<n>" ("MATT 6.9 #2") and "common:<id>".
 // The verdicts file: {"date": "2027-01-04", "pass": {"<item>": ["<reference>", …]}, "fail": {"<item>": "<why>"}}
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -38,12 +40,28 @@ function unitItems(body) {
   return new Map(Object.entries(body.units));
 }
 
+/** The differences of a chapter's file (content/differences/<BOOK>/<n>.json), each named by its verse and its place there: "MATT 6.9 #2". */
+function differenceItems(body) {
+  const items = new Map();
+  for (const [verse, list] of Object.entries(body.verses)) list.forEach((item, i) => items.set(`${verse} #${i + 1}`, item));
+  return items;
+}
+
+/** The common notes of content/differences/common.json, each named by its id with "common:" before it. */
+function commonItems(body) {
+  return new Map(Object.entries(body.notes).map(([id, note]) => [`common:${id}`, note]));
+}
+
+const isRecord = (x) => !!x && typeof x === "object" && !Array.isArray(x);
+
 /** The items of a content file by name, by the kind of file it is. */
 function itemsOf(body) {
   if (body && typeof body === "object" && "lesson" in body && "exercises" in body) return chapterItems(body);
   if (body && typeof body === "object" && body.words && typeof body.words === "object" && !Array.isArray(body.words)) return meaningItems(body);
   if (body && typeof body === "object" && Array.isArray(body.sections)) return storyItems(body);
   if (body && typeof body === "object" && typeof body.chapter === "string" && body.units && typeof body.units === "object" && !Array.isArray(body.units)) return unitItems(body);
+  if (isRecord(body) && typeof body.chapter === "string" && isRecord(body.verses)) return differenceItems(body);
+  if (isRecord(body) && isRecord(body.notes)) return commonItems(body);
   throw new Refusal("this file is not a kind of content file that mark-checked knows");
 }
 

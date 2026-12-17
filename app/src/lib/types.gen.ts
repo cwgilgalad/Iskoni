@@ -1126,6 +1126,158 @@ export interface CourseWords {
 }
 
 /**
+ * Differences that recur: content/differences/common.json. CC BY-SA 4.0, ours. Explanations shared by differences of many verses, by id, such as the accents and breathings of a verse. Each carries its status: drafts show only in the review build.
+ */
+export interface DifferencesCommon {
+  schema: 1;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  notes: {
+    [k: string]: {
+      /**
+       * the five types of difference: Sound and spelling, Marks, Forms, Words, Text
+       */
+      t: "sound" | "marks" | "forms" | "words" | "text";
+      /**
+       * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+       */
+      text: string;
+      /**
+       * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+       */
+      more?: string;
+      /**
+       * a section of the story of the language (content/story.json)
+       */
+      story: string;
+      status: "draft" | "ai-checked" | "checked";
+      /**
+       * who checked the item, when, and against what
+       */
+      checked?: {
+        by: "ai" | "specialist";
+        name?: string;
+        /**
+         * @minItems 1
+         */
+        refs: string[];
+        date: string;
+        /**
+         * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+         */
+        hash: string;
+      };
+    };
+  };
+}
+
+/**
+ * The chapters that have differences: content/differences/index.json. CC BY-SA 4.0, ours. Which chapters have a differences file, so that the reader asks only for those that exist.
+ */
+export interface DifferencesIndex {
+  schema: 1;
+  chapters: string[];
+}
+
+/**
+ * Differences between old and today's words in one chapter: content/differences/<BOOK>/<n>.json. CC BY-SA 4.0, ours. The numbered differences of a chapter's verses, each a set of today's and old words named by id, with a type, a short explanation and the section of the story that accounts for it, or the id of a common note that has these. Keyed by the first verse of the links unit. Each carries its status: drafts show only in the review build.
+ */
+export interface DifferencesChapter {
+  schema: 1;
+  chapter: string;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  verses: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: (
+      | {
+          /**
+           * today's word ids
+           */
+          n: string[];
+          /**
+           * old word ids
+           */
+          o: string[];
+          /**
+           * the five types of difference: Sound and spelling, Marks, Forms, Words, Text
+           */
+          t: "sound" | "marks" | "forms" | "words" | "text";
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          text: string;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          more?: string;
+          /**
+           * a section of the story of the language (content/story.json)
+           */
+          story: string;
+          status: "draft" | "ai-checked" | "checked";
+          /**
+           * who checked the item, when, and against what
+           */
+          checked?: {
+            by: "ai" | "specialist";
+            name?: string;
+            /**
+             * @minItems 1
+             */
+            refs: string[];
+            date: string;
+            /**
+             * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+             */
+            hash: string;
+          };
+        }
+      | {
+          /**
+           * today's word ids
+           */
+          n: string[];
+          /**
+           * old word ids
+           */
+          o: string[];
+          is: string;
+          status: "draft" | "ai-checked" | "checked";
+          /**
+           * who checked the item, when, and against what
+           */
+          checked?: {
+            by: "ai" | "specialist";
+            name?: string;
+            /**
+             * @minItems 1
+             */
+            refs: string[];
+            date: string;
+            /**
+             * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+             */
+            hash: string;
+          };
+        }
+    )[];
+  };
+}
+
+/**
  * Today's words of one chapter: data/ponomar/elis/<BOOK>/<n>.json. GPL-3.0. The Elizabeth Bible, one unit per group of its verse map, in order. Optional fields are left out when empty.
  */
 export interface ElisChapter {

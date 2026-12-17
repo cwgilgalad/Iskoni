@@ -2,8 +2,8 @@
 // right or wrong, and every grammar label. Synthetic chapters against the real data (Matthew 6:9–10 in Zographensis).
 import { expect, test } from "vitest";
 import { fingerprint } from "../../scripts/fingerprint.mjs";
-import { checkChapter, checkMeanings, checkStory, fitsGrammar, slavonicWords, STORY_IDS, unaccounted } from "../../src/lib/course-check";
-import type { CourseChapter, Meanings, Story } from "../../src/lib/types";
+import { checkChapter, checkCommon, checkDifferences, checkDifferencesIndex, checkMeanings, checkStory, fitsGrammar, slavonicWords, STORY_IDS, unaccounted, type CheckData } from "../../src/lib/course-check";
+import type { CourseChapter, DifferencesChapter, DifferencesCommon, Meanings, Story } from "../../src/lib/types";
 import { checkData } from "./check-data";
 import { hasData, wording } from "./helpers";
 
@@ -501,15 +501,47 @@ test.skipIf(!hasData)("a meaning's Slavonic is in the data's texts or cited", ()
   ]);
 });
 
+/** The check's data with every section of the story shown, as when the story has been checked. */
+const storyShown = (): CheckData => {
+  const d = checkData();
+  return { ...d, story: { ...d.story, sections: d.story.sections.map((x) => ({ ...x, status: "ai-checked" as const })) } };
+};
+
 test.skipIf(!hasData)("a story link names one of the story's sections", () => {
   const ch = clean();
   ch.lesson.blocks.push({ ul: ["[the sounds](story:sounds)", "[nothing](story:nowhere)", "[bad](story:Sounds)"] });
   item(ch, "vocative-of-lord").options[1].why = "See [the marks](story:marks) and [the rest](story:later).";
-  expect(problems(ch)).toEqual([
+  expect(checkChapter(stamp(ch) as CourseChapter, storyShown())).toEqual([
     "chapter 3, lesson: the link story:nowhere names no section of the story",
     "chapter 3, lesson: the link story:Sounds goes nowhere",
     "chapter 3, vocative-of-lord: the link story:later names no section of the story",
   ]);
+});
+
+test.skipIf(!hasData)("an item that isn't a draft doesn't link to a story section that is still a draft", () => {
+  // the real story is all drafts: the public build hides its sections, so the link would lead nowhere
+  const ch = clean();
+  ch.lesson.blocks.push({ p: "See [the sounds](story:sounds)." });
+  item(ch, "vocative-of-lord").options[1].why = "See [the marks](story:marks).";
+  expect(problems(ch)).toEqual([
+    "chapter 3, lesson: links to the story's section sounds, which is still a draft",
+    "chapter 3, vocative-of-lord: links to the story's section marks, which is still a draft",
+  ]);
+  // a draft item may link to one; so may any item once the section is shown
+  ch.lesson.status = "draft";
+  delete ch.lesson.checked;
+  item(ch, "vocative-of-lord").status = "draft";
+  delete item(ch, "vocative-of-lord").checked;
+  expect(problems(ch)).toEqual([]);
+  const shown = clean();
+  shown.lesson.blocks.push({ p: "See [the sounds](story:sounds)." });
+  expect(checkChapter(stamp(shown) as CourseChapter, storyShown())).toEqual([]);
+  // a story section, once it isn't a draft, can't link to one either
+  const story = storyFile();
+  story.sections[1].blocks.push({ p: "Back to [the mission](story:mission)." });
+  story.sections[1].status = "ai-checked";
+  story.sections[1].checked = { ...ai, hash: fingerprint(story.sections[1]) };
+  expect(checkStory(story, checkData())).toEqual(["story, alphabets: links to the story's section mission, which is still a draft"]);
 });
 
 /** A story with its ten sections in order, each a draft. */
@@ -592,4 +624,167 @@ test.skipIf(!hasData)("a story table's forms are checked against the data", () =
   swapped.lesson.blocks[3].table.rows[1][1] = "отьць";
   const [lessonSays] = problems(swapped);
   expect(storyProblems(s)).toEqual([lessonSays.replace("chapter 3, lesson:", "story, sounds:")]);
+});
+
+// Differences, against Matthew 6:9's real links: its pairs are today's words 1 to 14, and the ones that differ are word 1
+// (words), 5, 6, 10 and 12 (sound) and 2, 3, 4, 7, 8, 13 and 14 (marks).
+const UNIT = (): any => checkData().links("MATT 6")!.units.find((u) => u.refs[0] === "MATT 6.9");
+const W = (...ns: number[]) => ns.map((n) => `MATT.6.9:${n}`);
+/** The old words the pairs of today's words `ns` hold, so that a difference of them holds every word of its pairs. */
+const oldOf = (...ns: number[]) => UNIT().pairs.filter((p: any) => p.n.some((id: string) => W(...ns).includes(id))).flatMap((p: any) => p.o);
+const diff = (t: string, ns: number[], more: object = {}): any => ({ n: W(...ns), o: oldOf(...ns), t, text: `The ${t} changed.`, story: "sounds", status: "draft", ...more });
+const SOUND = [5, 6, 10, 12];
+const MARKS = [2, 3, 4, 7, 8, 13, 14];
+
+/** Matthew 6:9's differences, each pair that differs in one of three differences, all drafts. */
+const diffFile = (): any => ({
+  schema: 1,
+  chapter: "MATT 6",
+  verses: { "MATT 6.9": [diff("words", [1]), diff("sound", SOUND), diff("marks", MARKS)] },
+});
+const commonFile = (): any => ({ schema: 1, notes: { accents: { t: "marks", text: "Accents came later.", story: "marks", status: "draft" } } });
+/** The problems with differences whose records, whatever was edited, match their items. */
+const diffProblems = (f: any, c: any = commonFile(), d: CheckData = checkData()) => {
+  for (const items of Object.values<any[]>(f.verses)) for (const it of items) if (it.checked) it.checked = { ...it.checked, hash: fingerprint(it) };
+  for (const note of Object.values<any>(c?.notes ?? {})) if (note.checked) note.checked = { ...note.checked, hash: fingerprint(note) };
+  return checkDifferences(f as DifferencesChapter, c as DifferencesCommon, d);
+};
+
+test.skipIf(!hasData)("every pair that differs is in exactly one difference", () => {
+  expect(diffProblems(diffFile())).toEqual([]);
+
+  // a pair in no difference, named by its old and today's words
+  const missing = diffFile();
+  missing.verses["MATT 6.9"].splice(0, 1);
+  expect(diffProblems(missing)).toEqual(["differences MATT 6, MATT 6.9: the pair тако → Си́це is in no difference"]);
+
+  // a pair in two differences, which are named by their places in the file
+  const twice = diffFile();
+  twice.verses["MATT 6.9"].push(diff("sound", [6]));
+  expect(diffProblems(twice)).toEqual(["differences MATT 6, MATT 6.9: the pair нашь → на́шъ is in differences 2 and 4"]);
+
+  // a difference that holds part of a pair, a word of another verse, a pair that doesn't differ, and nothing
+  const bad = diffFile();
+  bad.verses["MATT 6.9"][1].o.pop(); // the second old word of the pair ст҃итъ сѧ
+  bad.verses["MATT 6.9"][0].n.push("MATT.6.10:1");
+  bad.verses["MATT 6.9"][0].o.push("zogr:1");
+  bad.verses["MATT 6.9"][2].n.push(...W(9));
+  bad.verses["MATT 6.9"][2].o.push(...oldOf(9));
+  bad.verses["MATT 6.9"].push({ n: [], o: [], t: "text", text: "Nothing.", story: "sounds", status: "draft" });
+  expect(diffProblems(bad)).toEqual([
+    "differences MATT 6, MATT 6.9 #1: MATT.6.10:1 isn't a word of this unit",
+    "differences MATT 6, MATT 6.9 #1: zogr:1 isn't a word of this unit",
+    "differences MATT 6, MATT 6.9 #2: holds only part of the pair свѧтитъ сѧ → ст҃и́тсѧ",
+    "differences MATT 6, MATT 6.9 #3: holds the pair на → на, the same word in both texts, which has no difference",
+    "differences MATT 6, MATT 6.9 #4: holds no words",
+  ]);
+
+  // a verse that isn't the first of a unit of the links
+  const lost = diffFile();
+  lost.verses["MATT 6.99"] = [diff("words", [1])];
+  expect(diffProblems(lost)).toEqual(["differences MATT 6, MATT 6.99: isn't the first verse of a unit of the chapter's links"]);
+});
+
+test.skipIf(!hasData)("a difference keeps the type its pairs have by rule", () => {
+  // pairs 5, 6, 10 and 12 are sound changes by rule, and 2, 3, 4, 7, 8, 13 and 14 are marks by rule
+  const wrong = diffFile();
+  wrong.verses["MATT 6.9"][1].t = "forms";
+  wrong.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
+  const common = commonFile();
+  common.notes.accents.t = "sound";
+  const out = diffProblems(wrong, common);
+  expect(out).toHaveLength(4 + 7);
+  expect(out[0]).toBe("differences MATT 6, MATT 6.9 #2: is typed forms, but covers the pair Отьче → ѻ҆́ч҃е, which is sound by rule");
+  expect(out.at(-1)).toMatch(/^differences MATT 6, MATT 6.9 #3: is typed sound, but covers the pair .*, which is marks by rule$/);
+  // the type a common note gives is the one that counts, and it is right here
+  expect(diffProblems(diffFile(), commonFile())).toEqual([]);
+  const through = diffFile();
+  through.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
+  expect(diffProblems(through)).toEqual([]);
+  // a pair a hand typed isn't held to its type by this rule: it is the writer's to type
+  const links = structuredClone(checkData().links("MATT 6")!);
+  for (const p of links.units.flatMap((u) => u.pairs)) p.by = "hand";
+  expect(diffProblems(wrong, common, { ...checkData(), links: () => links })).toEqual([]);
+});
+
+test.skipIf(!hasData)("a difference links to a section of the story", () => {
+  const bad = diffFile();
+  bad.verses["MATT 6.9"][0].story = "nowhere";
+  bad.verses["MATT 6.9"][1].text = "See [the marks](story:later) and [chapter 31](chapter:31).";
+  expect(diffProblems(bad)).toEqual([
+    "differences MATT 6, MATT 6.9 #1: its story section nowhere isn't one of the story's sections",
+    "differences MATT 6, MATT 6.9 #2: the link story:later names no section of the story",
+    "differences MATT 6, MATT 6.9 #2: the link chapter:31 names no chapter of the course",
+  ]);
+
+  // a difference that isn't a draft can't name a section that is: the public build hides it
+  const checked = diffFile();
+  checked.verses["MATT 6.9"][0].status = "ai-checked";
+  checked.verses["MATT 6.9"][0].checked = ai;
+  checked.verses["MATT 6.9"][1].more = "See [the marks](story:marks).";
+  expect(diffProblems(checked)).toEqual(["differences MATT 6, MATT 6.9 #1: links to the story's section sounds, which is still a draft"]);
+  // but may once the section is shown
+  expect(diffProblems(checked, commonFile(), storyShown())).toEqual([]);
+  // and a common note is held to the same
+  const common = commonFile();
+  common.notes.accents.status = "ai-checked";
+  common.notes.accents.checked = { ...ai, hash: fingerprint(common.notes.accents) };
+  expect(checkCommon(common, checkData(), [])).toEqual(["differences common, accents: links to the story's section marks, which is still a draft", "differences common, accents: no difference uses this note"]);
+});
+
+test.skipIf(!hasData)("a difference's record, Slavonic and common note are checked", () => {
+  const edited = diffFile();
+  edited.verses["MATT 6.9"][0].status = "ai-checked";
+  edited.verses["MATT 6.9"][0].checked = ai;
+  expect(checkDifferences(edited, commonFile(), storyShown())).toEqual(["differences MATT 6, MATT 6.9 #1: changed since it was checked: check it again, or mark it draft"]);
+  const claims = diffFile();
+  claims.verses["MATT 6.9"][2].status = "checked";
+  expect(diffProblems(claims, commonFile(), storyShown())).toEqual(["differences MATT 6, MATT 6.9 #3: says \"checked\" but has no specialist's record"]);
+
+  // a common note that doesn't exist, and words nowhere in the data's texts
+  const slavonic = diffFile();
+  slavonic.verses["MATT 6.9"][0].text = "The word *отьчьникъ* is not in the data.";
+  slavonic.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "nowhere", status: "draft" };
+  expect(diffProblems(slavonic)).toEqual([
+    "differences MATT 6, MATT 6.9 #3: the common note nowhere doesn't exist",
+    "differences MATT 6, MATT 6.9 #1: the Slavonic word отьчьникъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+  ]);
+  slavonic.cited = [{ text: "отьчьникъ", why: "a made-up example" }, { text: "Отьче", why: "already attested" }, { text: "фрьтъ", why: "unused" }];
+  expect(diffProblems(slavonic)).toEqual([
+    "differences MATT 6, MATT 6.9 #3: the common note nowhere doesn't exist",
+    "differences MATT 6, file: the cited word Отьче is in the data's texts",
+    "differences MATT 6, file: the cited word фрьтъ is used nowhere in this file",
+  ]);
+
+  // a chapter whose links aren't in the data can't be checked
+  const none = diffFile();
+  none.chapter = "MATT 1";
+  expect(diffProblems(none)).toEqual(["differences MATT 1, file: MATT 1 has no links to give the differences their words"]);
+});
+
+test.skipIf(!hasData)("the common notes' records, links and Slavonic are checked, and each is used", () => {
+  const files = [diffFile()];
+  files[0].verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
+  expect(checkCommon(commonFile(), checkData(), files)).toEqual([]);
+  expect(checkCommon(commonFile(), checkData(), [diffFile()])).toEqual(["differences common, accents: no difference uses this note"]);
+  const bad = commonFile();
+  bad.notes.accents.story = "nowhere";
+  bad.notes.accents.more = "See [x](word:L0000000000) and *отьчьникъ*.";
+  bad.notes.other = { t: "forms", text: "Fine.", story: "marks", status: "checked" };
+  expect(checkCommon(bad, storyShown(), files)).toEqual([
+    "differences common, accents: L0000000000 isn't in the lexicon",
+    "differences common, accents: its story section nowhere isn't one of the story's sections",
+    "differences common, other: says \"checked\" but has no specialist's record",
+    "differences common, accents: the Slavonic word отьчьникъ is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction",
+    "differences common, other: no difference uses this note",
+  ]);
+});
+
+test("the index lists exactly the chapters with differences", () => {
+  expect(checkDifferencesIndex({ schema: 1, chapters: [] }, [])).toEqual([]);
+  expect(checkDifferencesIndex({ schema: 1, chapters: ["MATT 6", "JOHN 1"] }, ["MATT 6", "JOHN 1"])).toEqual([]);
+  expect(checkDifferencesIndex({ schema: 1, chapters: ["MATT 6", "JOHN 1"] }, ["MATT 6", "MARK 1"])).toEqual([
+    "differences index, JOHN 1: is listed, but has no file",
+    "differences index, MARK 1: has a file, but isn't listed",
+  ]);
 });

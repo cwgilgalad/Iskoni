@@ -59,3 +59,6 @@
   padding: 0; border: 0; background: none; font: inherit; color: var(--red);
   text-decoration: underline; text-underline-offset: 2px; cursor: pointer;
 }
+
+/* A difference a word of today's text belongs to, as the verse's list numbers it */
+.note .diff { margin: 0.4rem 0; font-size: 0.9rem; }

@@ -13,12 +13,19 @@ import type {
   Catalog,
   Cited,
   CourseChapter,
+  DifferenceItem,
+  DifferenceNote,
+  DifferencesChapter,
+  DifferencesCommon,
+  DifferencesIndex,
+  ElisChapter,
   CourseOutline,
   Exercise,
   Grammar,
   GuideNote,
   LessonBlock,
   Lexicon,
+  LinksChapter,
   Manuscript,
   Meanings,
   OldChapter,
@@ -40,6 +47,10 @@ export type CheckData = {
   /** The story of the language, whose sections `story:` links name. */
   story: Story;
   chapter(c: string): OldChapter | undefined;
+  /** The links between a chapter's old and today's words, which a difference names its words in. */
+  links(c: string): LinksChapter | undefined;
+  /** A chapter of today's text, whose words a message prints. */
+  elis(c: string): ElisChapter | undefined;
   forms(lemma: string): [string, string, number][] | undefined;
   /** Whether a mark key (`markKey`) is that of any old word's `rd` or `ms`, or of any today's word's `f`. */
   attested(key: string): boolean;
@@ -141,8 +152,21 @@ function readable(link: Extract<Link, { kind: "read" }>, d: CheckData): boolean 
   return link.verse === undefined || (!!old && groupsInRange(old, link.ms, link.verse).length > 0);
 }
 
-/** The links in these texts that go nowhere: a word the lexicon lacks, a chapter outside the course, or a passage outside the data. */
-function linkProblems(texts: string[], d: CheckData, say: Say) {
+/**
+ * A story section that an item names must be one the public build shows: "Drafts never appear in the public app", so an
+ * item that isn't a draft (a lesson block, a story section, a difference, a common note) can't lead to a draft section.
+ */
+function storyDraftProblem(id: string, status: Status, d: CheckData, say: Say) {
+  if (status !== "draft" && d.story.sections.some((s) => s.id === id && s.status === "draft")) {
+    say(`links to the story's section ${id}, which is still a draft`);
+  }
+}
+
+/**
+ * The links in these texts that go nowhere: a word the lexicon lacks, a chapter outside the course, or a passage outside
+ * the data; and, from an item that isn't a draft, a link to a story section that is.
+ */
+function linkProblems(texts: string[], d: CheckData, say: Say, status: Status) {
   for (const to of texts.flatMap(linkTargets)) {
     const link = parseLink(to);
     if (!link) say(`the link ${to} goes nowhere`);
@@ -152,6 +176,7 @@ function linkProblems(texts: string[], d: CheckData, say: Say) {
       if (!d.outline.chapters.some((c) => c.n === link.n)) say(`the link ${to} names no chapter of the course`);
     } else if (link.kind === "story") {
       if (!d.story.sections.some((s) => s.id === link.id)) say(`the link ${to} names no section of the story`);
+      else storyDraftProblem(link.id, status, d, say);
     } else if (!readable(link, d)) say(`the link ${to} names a passage that isn't in the data`);
   }
 }
@@ -265,8 +290,8 @@ const tableProblems = (d: CheckData, t: { head: string[]; rows: string[][]; form
 };
 
 /** What a lesson's or a story section's blocks must be: their links go somewhere, their examples are in the data, and their tables' forms are attested. */
-function blockProblems(d: CheckData, blocks: LessonBlock[], say: Say) {
-  linkProblems(blocks.flatMap(blockTexts), d, say);
+function blockProblems(d: CheckData, blocks: LessonBlock[], say: Say, status: Status) {
+  linkProblems(blocks.flatMap(blockTexts), d, say, status);
   for (const b of blocks) {
     if ("example" in b) passageOf(d, b.example, say);
     if ("table" in b) tableProblems(d, b.table, say);
@@ -297,7 +322,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     return found.words[found.at];
   };
 
-  const links = (texts: string[], say: Say) => linkProblems(texts, d, say);
+  const links = (texts: string[], say: Say, status: Status) => linkProblems(texts, d, say, status);
   const record = recordProblems;
 
   const oneRight = (options: { right?: true }[], say: Say) => {
@@ -324,7 +349,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   /** A guide note: one of the chapter's readings, the only note for it, and answers that are exactly right. */
   const guide = (g: GuideNote, say: Say, first: GuideNote | undefined) => {
     record(g, say);
-    links([g.text, ...(g.why ? [g.why] : [])], say);
+    links([g.text, ...(g.why ? [g.why] : [])], say, g.status);
     const same = (a: { from?: number; to?: number }) => a.from === g.from && (a.to ?? a.from) === (g.to ?? g.from);
     if (!own?.readings.some((r) => r.chapter === g.c && r.ms === g.ms && same(r))) {
       say(`the guide note for ${span(g)} isn't one of this chapter's readings`);
@@ -338,7 +363,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
 
   const exercise = (e: Exercise, say: Say) => {
     record(e, say);
-    links(exerciseTexts(e), say);
+    links(exerciseTexts(e), say, e.status);
     const shown = e.show ? passage(e.show, say) : undefined;
 
     if (e.kind === "choose") {
@@ -412,7 +437,7 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
   // The lesson: its record, its links and its examples.
   const lesson = at("lesson");
   record(ch.lesson, lesson);
-  blockProblems(d, ch.lesson.blocks, lesson);
+  blockProblems(d, ch.lesson.blocks, lesson, ch.lesson.status);
 
   // The guide notes, each named by its number, as the verdicts name them
   const guides = ch.guide ?? [];
@@ -468,7 +493,7 @@ export function checkMeanings(m: Meanings, d: CheckData): string[] {
     const length = Array.from(e.short).length;
     if (length > SHORT_MAX) say(`the short meaning is ${length} characters, over ${SHORT_MAX}`);
     recordProblems(e, say);
-    linkProblems(e.more ? [e.more] : [], d, say);
+    linkProblems(e.more ? [e.more] : [], d, say, e.status);
     if (!Object.hasOwn(d.lexicon.entries, l)) say(`${l} isn't in the lexicon`);
   }
   const cited: Cited[] = m.cited ?? [];
@@ -514,11 +539,13 @@ export function checkStory(s: Story, d: CheckData): string[] {
   }
 
   const texts = (x: { h: string; blocks: LessonBlock[] }) => [x.h, ...x.blocks.flatMap(blockTexts)];
+  // a section's links name sections of this story, which is the one `d` holds when the build checks content/story.json
+  const here: CheckData = { ...d, story: s };
   for (const x of s.sections) {
     const say = at(x.id);
     recordProblems(x, say);
-    linkProblems([x.h], d, say);
-    blockProblems(d, x.blocks, say);
+    linkProblems([x.h], here, say, x.status);
+    blockProblems(here, x.blocks, say, x.status);
   }
   const cited: Cited[] = s.cited ?? [];
   const citedKeys = new Set(cited.map((c) => markKey(c.text)));
@@ -533,4 +560,138 @@ export function checkStory(s: Story, d: CheckData): string[] {
     else if (!used.has(markKey(c.text))) file(`the cited word ${c.text} is used nowhere in this file`);
   }
   return out;
+}
+
+type Pair = LinksChapter["units"][number]["pairs"][number];
+
+/** A pair as a message names it: its old words, then its today's words, as the texts print them. */
+function pairLabel(p: Pair, d: CheckData, chapter: string): string {
+  const olds = new Map<string, string>();
+  for (const groups of Object.values(d.chapter(chapter)?.manuscripts ?? {})) for (const g of groups) for (const w of g.w) olds.set(w.id, w.rd);
+  const todays = new Map<string, string>();
+  for (const u of d.elis(chapter)?.units ?? []) for (const w of u.w) todays.set(w.id, w.f);
+  const words = (ids: string[], by: Map<string, string>) => ids.map((id) => by.get(id) ?? id).join(" ");
+  return `${words(p.o, olds)} → ${words(p.n, todays)}`;
+}
+
+/** A story section a difference or a common note names exists, and isn't a draft unless the item is. */
+function storyFieldProblems(id: string, status: Status, d: CheckData, say: Say) {
+  if (!d.story.sections.some((s) => s.id === id)) say(`its story section ${id} isn't one of the story's sections`);
+  else storyDraftProblem(id, status, d, say);
+}
+
+/** "2", "2 and 4" or "1, 2 and 4". */
+const listed = (ns: number[]) => (ns.length < 2 ? ns.join("") : `${ns.slice(0, -1).join(", ")} and ${ns[ns.length - 1]}`);
+
+/** The Slavonic of a set of items' texts is in the data's texts or cited, and each citation is needed: the check of the files that cite. */
+function citedProblems(cited: Cited[] | undefined, texts: [string, string[]][], d: CheckData, at: (item: string) => Say) {
+  const list = cited ?? [];
+  const keys = new Set(list.map((c) => markKey(c.text)));
+  for (const [item, ts] of texts) {
+    for (const word of unaccounted(ts, d.attested, keys)) {
+      at(item)(`the Slavonic word ${word} is in none of the data's texts: cite it, or mark it as an ending, a stem or a reconstruction`);
+    }
+  }
+  const used = new Set(texts.flatMap(([, ts]) => ts.flatMap(slavonicWords)).filter((w) => w.kind === "word").map((w) => markKey(w.text)));
+  for (const c of list) {
+    if (d.attested(markKey(c.text))) at("file")(`the cited word ${c.text} is in the data's texts`);
+    else if (!used.has(markKey(c.text))) at("file")(`the cited word ${c.text} is used nowhere in this file`);
+  }
+}
+
+/** The texts of a difference's own note, or of a common note, that may hold links and Slavonic. */
+const noteTexts = (n: { text: string; more?: string }) => [n.text, ...(n.more ? [n.more] : [])];
+
+/**
+ * Every problem with a chapter's differences, each as "differences MATT 6, <item>: <what is wrong>", where the item is a
+ * verse ("MATT 6.9"), one of its differences ("MATT 6.9 #2") or "file". Each verse is the first verse of a unit of the
+ * chapter's links, and every id of an item is a word of that unit. Every pair of the unit that differs is wholly in
+ * exactly one difference, and a difference that covers a pair typed by rule has that type, itself or through its common
+ * note. Each item has a record that matches it, a section of the story it may link to, links that go somewhere, and
+ * Slavonic that the data's texts have or the file cites.
+ */
+export function checkDifferences(file: DifferencesChapter, common: DifferencesCommon | undefined, d: CheckData): string[] {
+  const out: string[] = [];
+  const at = (item: string): Say => (what) => void out.push(`differences ${file.chapter}, ${item}: ${what}`);
+  const links = d.links(file.chapter);
+  if (!links) at("file")(`${file.chapter} has no links to give the differences their words`);
+  const noteOf = (it: DifferenceItem): DifferenceNote | undefined => ("is" in it ? (common && Object.hasOwn(common.notes, it.is) ? common.notes[it.is] : undefined) : it);
+
+  for (const [key, items] of Object.entries(file.verses)) {
+    const unit = links?.units.find((u) => u.refs[0] === key);
+    if (links && !unit) at(key)("isn't the first verse of a unit of the chapter's links");
+    const pairs = unit?.pairs ?? [];
+    const todays = new Set(pairs.flatMap((p) => p.n));
+    const olds = new Set(pairs.flatMap((p) => p.o));
+    const covers = (it: DifferenceItem, p: Pair) => p.n.every((id) => it.n.includes(id)) && p.o.every((id) => it.o.includes(id));
+    const touches = (it: DifferenceItem, p: Pair) => p.n.some((id) => it.n.includes(id)) || p.o.some((id) => it.o.includes(id));
+
+    items.forEach((it, i) => {
+      const say = at(`${key} #${i + 1}`);
+      recordProblems(it, say);
+      if (!it.n.length && !it.o.length) say("holds no words");
+      if ("is" in it) {
+        if (!noteOf(it)) say(`the common note ${it.is} doesn't exist`);
+      } else {
+        linkProblems(noteTexts(it), d, say, it.status);
+        storyFieldProblems(it.story, it.status, d, say);
+      }
+      if (!unit) return;
+      for (const id of it.n) if (!todays.has(id)) say(`${id} isn't a word of this unit`);
+      for (const id of it.o) if (!olds.has(id)) say(`${id} isn't a word of this unit`);
+      for (const p of pairs) {
+        if (!touches(it, p)) continue;
+        const label = pairLabel(p, d, file.chapter);
+        if (p.t === "same") say(`holds the pair ${label}, the same word in both texts, which has no difference`);
+        else if (!covers(it, p)) say(`holds only part of the pair ${label}`);
+        else {
+          const t = noteOf(it)?.t;
+          if (p.by === "rule" && t && t !== p.t) say(`is typed ${t}, but covers the pair ${label}, which is ${p.t} by rule`);
+        }
+      }
+    });
+
+    for (const p of pairs) {
+      if (p.t === "same") continue;
+      const held = items.flatMap((it, i) => (touches(it, p) ? [{ at: i + 1, whole: covers(it, p) }] : []));
+      const whole = held.filter((h) => h.whole).map((h) => h.at);
+      if (!held.length) at(key)(`the pair ${pairLabel(p, d, file.chapter)} is in no difference`);
+      else if (whole.length > 1) at(key)(`the pair ${pairLabel(p, d, file.chapter)} is in differences ${listed(whole)}`);
+    }
+  }
+
+  const texts: [string, string[]][] = Object.entries(file.verses).flatMap(([key, items]) =>
+    items.flatMap((it, i): [string, string[]][] => ("is" in it ? [] : [[`${key} #${i + 1}`, noteTexts(it)]])),
+  );
+  citedProblems(file.cited, texts, d, at);
+  return out;
+}
+
+/**
+ * Every problem with the common notes, each as "differences common, <id>: <what is wrong>" ("file" for the file's
+ * citations). Each has a record that matches it, a section of the story it may link to, links that go somewhere,
+ * Slavonic that the data's texts have or the file cites, and is used by an item of `files`.
+ */
+export function checkCommon(common: DifferencesCommon, d: CheckData, files: readonly DifferencesChapter[]): string[] {
+  const out: string[] = [];
+  const at = (item: string): Say => (what) => void out.push(`differences common, ${item}: ${what}`);
+  const used = new Set(files.flatMap((f) => Object.values(f.verses).flat()).flatMap((it) => ("is" in it ? [it.is] : [])));
+  for (const [id, note] of Object.entries(common.notes)) {
+    const say = at(id);
+    recordProblems(note, say);
+    linkProblems(noteTexts(note), d, say, note.status);
+    storyFieldProblems(note.story, note.status, d, say);
+  }
+  citedProblems(common.cited, Object.entries(common.notes).map(([id, n]) => [id, noteTexts(n)]), d, at);
+  for (const id of Object.keys(common.notes)) if (!used.has(id)) at(id)("no difference uses this note");
+  return out;
+}
+
+/** Every problem with the index: each chapter it lists has a file, and each chapter with a file is listed. */
+export function checkDifferencesIndex(index: DifferencesIndex, files: readonly string[]): string[] {
+  const at = (chapter: string) => (what: string) => `differences index, ${chapter}: ${what}`;
+  return [
+    ...index.chapters.filter((c) => !files.includes(c)).map((c) => at(c)("is listed, but has no file")),
+    ...files.filter((c) => !index.chapters.includes(c)).map((c) => at(c)("has a file, but isn't listed")),
+  ];
 }

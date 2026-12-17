@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import type { CheckData } from "../../src/lib/course-check";
 import { chapterFiles } from "../../src/lib/data";
 import { markKey } from "../../src/lib/fold";
-import type { Catalog, CourseOutline, ElisChapter, FormsShard, Lexicon, OldChapter, Story } from "../../src/lib/types";
+import type { Catalog, CourseOutline, ElisChapter, FormsShard, Lexicon, LinksChapter, OldChapter, Story } from "../../src/lib/types";
 import { readData, wording } from "./helpers";
 
 /** One of our content files, content/<rel>. */
@@ -19,6 +19,8 @@ let keys: Set<string> | undefined;
 export function checkData(): CheckData {
   const catalog = readData<Catalog>("catalog.json")!;
   const chapters = new Map<string, OldChapter | undefined>();
+  const links = new Map<string, LinksChapter | undefined>();
+  const elis = new Map<string, ElisChapter | undefined>();
   const shards = new Map<string, FormsShard["forms"] | undefined>();
   return {
     lexicon: readData<Lexicon>("treebank/lexicon.json")!,
@@ -33,6 +35,22 @@ export function checkData(): CheckData {
         chapters.set(c, path ? readData<OldChapter>(path) : undefined);
       }
       return chapters.get(c);
+    },
+    links(c) {
+      if (!links.has(c)) {
+        const entry = catalog.chapters.find((x) => x.key === c);
+        const path = entry && chapterFiles(entry).links;
+        links.set(c, path ? readData<LinksChapter>(path) : undefined);
+      }
+      return links.get(c);
+    },
+    elis(c) {
+      if (!elis.has(c)) {
+        const entry = catalog.chapters.find((x) => x.key === c);
+        const path = entry && chapterFiles(entry).elis;
+        elis.set(c, path ? readData<ElisChapter>(path) : undefined);
+      }
+      return elis.get(c);
     },
     attested(key) {
       if (!keys) {

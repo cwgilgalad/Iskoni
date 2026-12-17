@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "The chapters that have differences: content/differences/index.json",
+  "description": "CC BY-SA 4.0, ours. Which chapters have a differences file, so that the reader asks only for those that exist.",
+  "type": "object",
+  "required": [
+    "schema",
+    "chapters"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/chapterKey"
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "chapterKey": {
+      "type": "string",
+      "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$"
+    }
+  }
+}

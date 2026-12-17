@@ -3,6 +3,7 @@
 // old word it matches, with how the unit was checked. Everywhere else, and whenever the links can't be fetched, it is
 // the short note: the printed word, its written-out form where that is checked, and its source.
 import { useState } from "preact/hooks";
+import { TYPE_LABEL, type ShownDifference } from "../lib/differences";
 import { describe, type Wording } from "../lib/grammar";
 import { glossFor, MEANINGS_FILE, shownMeaning } from "../lib/meanings";
 import { headword, UNSETTLED } from "../lib/notes";
@@ -27,6 +28,8 @@ type Props = {
   links?: Lazy<LinksChapter>;
   /** The word's facts from its unit; none when the links hold none or aren't there. */
   facts?: TodayFacts;
+  /** The differences the word belongs to, numbered as the verse's list numbers them. */
+  differences?: ShownDifference[];
   lex: Lazy<Lexicon>;
   glex: Lazy<GreekLexicon>;
   wording: Lazy<Wording>;
@@ -149,6 +152,11 @@ function FullNote(p: Props & { facts: TodayFacts }) {
           {wording.after}
         </p>
       )}
+      {p.differences?.map((d) => (
+        <p class="diff" key={d.at}>
+          Difference {d.n} · {TYPE_LABEL[d.t]}: <Inline text={d.text} />
+        </p>
+      ))}
       <StatusLine item={facts.unit} path={facts.unit.hand ? todayFile(chapter) : TODAY_README} />
       <button type="button" class="more" aria-expanded={more} aria-controls={more ? detailId : undefined} onClick={() => setMore(!more)}>
         More

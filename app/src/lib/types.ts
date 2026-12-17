@@ -5,6 +5,9 @@ import type {
   CourseChapter,
   CourseOutline,
   CourseWords,
+  DifferencesChapter,
+  DifferencesCommon,
+  DifferencesIndex,
   ElisChapter,
   FormsShard,
   GreekLexicon,
@@ -25,6 +28,9 @@ export type {
   CourseChapter,
   CourseOutline,
   CourseWords,
+  DifferencesChapter,
+  DifferencesCommon,
+  DifferencesIndex,
   ElisChapter,
   FormsShard,
   GreekLexicon,
@@ -59,6 +65,11 @@ export type MeaningEntry = Meanings["words"][string];
 export type TodayUnit = TodayWork["units"][string];
 /** One section of the story of the language. */
 export type StorySection = Story["sections"][number];
+/** One difference of a verse, as the file holds it: its words, and either its own note or the id of a common one. */
+export type DifferenceItem = DifferencesChapter["verses"][string][number];
+/** A note of a difference: its type, its explanation, and the section of the story that accounts for it. */
+export type DifferenceNote = DifferencesCommon["notes"][string];
+export type DiffType = DifferenceNote["t"];
 export type LexiconEntry = Lexicon["entries"][string];
 export type GreekMeaning = GreekLexicon["entries"][string];
 

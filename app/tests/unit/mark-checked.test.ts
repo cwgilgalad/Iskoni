@@ -143,3 +143,46 @@ test("units of today's words are marked by their first verse, with their fingerp
   expect(refused.stderr).toContain("MATT 6.11");
   expect(readFileSync(join(bad, "6.json"), "utf8")).toBe(JSON.stringify(file));
 });
+
+test("differences are marked by verse and number, common notes by id", () => {
+  const item = (n: number, more: object = {}) => ({ n: [`MATT.6.9:${n}`], o: [`zogr:${n}`], t: "sound", text: `Change ${n}.`, story: "sounds", status: "draft", ...more });
+  const file = { schema: 1, chapter: "MATT 6", verses: { "MATT 6.9": [item(1), item(2), { n: ["MATT.6.9:3"], o: ["zogr:3"], is: "accents", status: "draft" }], "MATT 6.10": [item(4)] } };
+  const common = { schema: 1, notes: { accents: { t: "marks", text: "Accents came later.", story: "marks", status: "draft" }, other: { t: "forms", text: "Endings.", story: "marks", status: "draft" } } };
+  const dir = tmpDir({
+    "6.json": JSON.stringify(file, null, 1),
+    "common.json": JSON.stringify(common, null, 1),
+    "v1.json": JSON.stringify({ date: "2027-01-04", pass: { "MATT 6.9 #2": ["Ref A"], "MATT 6.9 #3": ["Ref B"], "MATT 6.10 #1": ["Ref C"] }, fail: { "MATT 6.9 #1": "the type is wrong" } }),
+    "v2.json": JSON.stringify({ date: "2027-01-05", pass: { "common:accents": ["Ref D"] }, fail: { "common:other": "no" } }),
+  });
+  const r = spawnSync(process.execPath, [SCRIPT, "6.json", "v1.json"], { cwd: dir, encoding: "utf8" });
+  expect(r.status, r.stderr).toBe(0);
+  const body = JSON.parse(readFileSync(join(dir, "6.json"), "utf8"));
+  const items = body.verses["MATT 6.9"];
+  expect(items[0]).toEqual(file.verses["MATT 6.9"][0]);
+  expect(items[1].status).toBe("ai-checked");
+  expect(items[1].checked).toEqual({ by: "ai", refs: ["Ref A"], date: "2027-01-04", hash: fingerprint(file.verses["MATT 6.9"][1]) });
+  // an item with a common note has its own record: the hash is of the item, which holds the note's id
+  expect(items[2].checked).toEqual({ by: "ai", refs: ["Ref B"], date: "2027-01-04", hash: fingerprint(file.verses["MATT 6.9"][2]) });
+  expect(body.verses["MATT 6.10"][0].checked.hash).toBe(fingerprint(file.verses["MATT 6.10"][0]));
+  expect(r.stdout).toContain("MATT 6.9 #2");
+  const c = spawnSync(process.execPath, [SCRIPT, "common.json", "v2.json"], { cwd: dir, encoding: "utf8" });
+  expect(c.status, c.stderr).toBe(0);
+  const notes = JSON.parse(readFileSync(join(dir, "common.json"), "utf8")).notes;
+  expect(notes.accents.status).toBe("ai-checked");
+  expect(notes.accents.checked).toEqual({ by: "ai", refs: ["Ref D"], date: "2027-01-05", hash: fingerprint(common.notes.accents) });
+  expect(notes.other).toEqual(common.notes.other);
+  // an item no verse holds, a number past the end, and a note no file holds are refused, and nothing is written
+  for (const [name, pass, was] of [
+    ["6.json", "MATT 6.9 #4", file],
+    ["6.json", "MATT 6.11 #1", file],
+    ["6.json", "MATT 6.9 #0", file],
+    ["common.json", "common:nowhere", common],
+    ["common.json", "accents", common],
+  ] as const) {
+    const bad = tmpDir({ [name]: JSON.stringify(was), "v.json": JSON.stringify({ date: "2027-01-04", pass: { [pass]: ["Ref A"] } }) });
+    const refused = spawnSync(process.execPath, [SCRIPT, name, "v.json"], { cwd: bad, encoding: "utf8" });
+    expect(refused.status, pass).toBe(1);
+    expect(refused.stderr).toContain(pass);
+    expect(readFileSync(join(bad, name), "utf8")).toBe(JSON.stringify(was));
+  }
+});

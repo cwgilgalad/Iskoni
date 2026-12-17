@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "notes": {
+    "sounds": {
+      "t": "sound",
+      "text": "Some words are spelled differently from the old text: the weak vowels were written differently, as in *нашь* and *на́шъ*.",
+      "more": "The old weak vowels, ь and ъ, no longer had a sound of their own, and the spelling of the words that held them changed.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-17",
+        "hash": "72f83a3da841bf2c"
+      }
+    }
+  }
+}
