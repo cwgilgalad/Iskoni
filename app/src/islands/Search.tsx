@@ -61,9 +61,9 @@ export default function Search() {
   const [shardError, setShardError] = useState<unknown>();
   const [attempt, setAttempt] = useState(0);
 
-  // the address's query, once the page runs
+  // what the reader typed before the page ran, else the address's query
   useEffect(() => {
-    const q = new URLSearchParams(location.search).get("q");
+    const q = box.current?.value || new URLSearchParams(location.search).get("q");
     if (q) setQuery(q);
   }, []);
 
