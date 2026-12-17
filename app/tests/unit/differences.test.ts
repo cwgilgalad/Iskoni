@@ -85,6 +85,14 @@ test("a difference with one pair says which, and one with several says none", ()
   expect(pairOf(shown[1], pairs)).toBeUndefined();
 });
 
+test("a difference of a pair with one side empty has that pair", () => {
+  const item = (o: string[], n: string[]) => verseDifferences({ schema: 1, chapter: "MATT 6", verses: { [KEY]: [{ n, o, t: "text", text: "x", story: "marks", status: "draft" }] } }, undefined, KEY, true)[0];
+  const pairs = [{ o: ["zogr:9"], n: [], t: "text" }, { o: [], n: ["MATT.6.9:9"], t: "text" }];
+  expect(pairOf(item(["zogr:9"], []), pairs)).toBe(pairs[0]);
+  expect(pairOf(item([], ["MATT.6.9:9"]), pairs)).toBe(pairs[1]);
+  expect(pairOf(item(["zogr:9"], ["MATT.6.9:9"]), pairs)).toBeUndefined();
+});
+
 test("a difference is reported by its file and its key, and a common note's by its own file and id too", () => {
   const shown = verseDifferences(file, common, KEY, false);
   expect(differencesFile("MATT 6")).toBe("content/differences/MATT/6.json");

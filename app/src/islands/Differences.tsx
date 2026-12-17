@@ -67,16 +67,26 @@ function Entry({ d, p, story }: { d: ShownDifference; p: Props; story: Lazy<Stor
       <p class="dtype">
         <strong>{TYPE_LABEL[d.t]}</strong>
       </p>
-      {olds && todays && olds.length > 0 && todays.length > 0 && (
+      {pair && olds && todays && (pair.o.length === 0 || olds.length > 0) && (pair.n.length === 0 || todays.length > 0) && (
         <p class="dpair">
-          <span class="oldw">
-            <Cu text={olds.map((w) => oldShown(w, p.spelling)).join(" ")} />
-          </span>
+          {olds.length > 0 ? (
+            <span class="oldw">
+              <Cu text={olds.map((w) => oldShown(w, p.spelling)).join(" ")} />
+            </span>
+          ) : (
+            <span aria-hidden="true">—</span>
+          )}
           <span aria-hidden="true"> → </span>
-          <span class="visually-hidden"> becomes </span>
-          <span class="newt">
-            <Cu text={todays.map((w) => w.f).join(" ")} />
-          </span>
+          {olds.length > 0 && todays.length > 0 && <span class="visually-hidden"> becomes </span>}
+          {olds.length > 0 && todays.length === 0 && <span class="visually-hidden">, not in today's text</span>}
+          {todays.length > 0 ? (
+            <span class="newt">
+              <Cu text={todays.map((w) => w.f).join(" ")} />
+            </span>
+          ) : (
+            <span aria-hidden="true">—</span>
+          )}
+          {olds.length === 0 && <span class="visually-hidden">, not in the old text</span>}
         </p>
       )}
       <p class="dtext">

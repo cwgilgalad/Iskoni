@@ -188,6 +188,36 @@ test("a difference's link to the story names the section's heading, or the story
   await expect(list(page).getByRole("alert")).toHaveCount(0);
 });
 
+// What a screen reader is given: the text without what is hidden from it
+const spoken = (l: Locator) =>
+  l.evaluate((el) => {
+    const copy = el.cloneNode(true) as HTMLElement;
+    copy.querySelectorAll("[aria-hidden=true]").forEach((x) => x.remove());
+    return (copy.textContent ?? "").replace(/\s+/g, " ").replace(/\s+,/g, ",").trim();
+  });
+
+test("a pair with a word in only one of the texts shows the word and a dash", async ({ page }) => {
+  // the fixtures' words 9 and zogr:3523817 are one pair; here they are two, each alone
+  const links = structuredClone(LINKS);
+  const unit = links.units[0];
+  const at = unit.pairs.findIndex((p: { n: string[] }) => p.n[0] === "MATT.6.9:9");
+  unit.pairs.splice(at, 1, { by: "hand", n: [], o: ["zogr:3523817"], s: 1, t: "text" }, { by: "hand", n: ["MATT.6.9:9"], o: [], s: 1, t: "text" });
+  const alone = (extra: object) => ({ text: "Only one text has this word.", t: "text", story: "marks", status: "ai-checked", checked: { by: "ai", refs: ["a published grammar"], date: "2026-12-17", hash: "0000000000000000" }, ...extra });
+  const file = { ...FILE, verses: { "MATT 6.9": [...FILE.verses["MATT 6.9"].slice(0, 3), alone({ n: [], o: ["zogr:3523817"] }), alone({ n: ["MATT.6.9:9"], o: [] })] } };
+  await serve(page, { links, file });
+  await visit(page);
+  await button(page).click();
+  const [oldOnly, todayOnly] = (await list(page).getByRole("listitem").all()).slice(3);
+  expect(await seen(oldOnly.locator(".dpair"))).toBe("на → —");
+  expect(await spoken(oldOnly.locator(".dpair"))).toBe("na, not in today's text");
+  expect(await seen(todayOnly.locator(".dpair"))).toBe("— → на");
+  expect(await spoken(todayOnly.locator(".dpair"))).toBe("na, not in the old text");
+  await expect(oldOnly.locator(".dpair [lang=cu]")).toHaveCount(1);
+  await expect(todayOnly.locator(".dpair [lang=cu]")).toHaveCount(1);
+  // the control: a pair with both sides keeps its arrow and "becomes"
+  expect(await spoken(list(page).getByRole("listitem").first().locator(".dpair"))).toBe("tako becomes sice");
+});
+
 test("today's note lists its word's difference", async ({ page }) => {
   await serve(page);
   await visit(page);
