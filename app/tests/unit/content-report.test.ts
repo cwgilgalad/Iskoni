@@ -156,7 +156,7 @@ test("the gate lists each gap in the chapters it is given", () => {
 test("a lesson that is a draft, and a draft guide note, are named", () => {
   const files: ContentFiles = {
     ...finished,
-    chapters: { ...finished.chapters, 2: chapter(2, { lesson: { ...done("draft"), blocks: [{ p: "x" }] } as CourseChapter["lesson"], exercises: [], guide: [{ c: "MATT 6", from: 9, to: 10, ms: "zogr", text: "x", ...done("draft") }] as CourseChapter["guide"] }) },
+    chapters: { ...finished.chapters, 2: chapter(2, { lesson: { ...done("draft"), blocks: [{ p: "x" }] } as CourseChapter["lesson"], exercises: [{ id: "e1", ...done("checked") }] as CourseChapter["exercises"], guide: [{ c: "MATT 6", from: 9, to: 10, ms: "zogr", text: "x", ...done("draft") }] as CourseChapter["guide"] }) },
   };
   expect(gateProblems(files, need, { from: 1, to: 2 })).toEqual(["chapter 2, the lesson is a draft", "chapter 2, the guide note for Matthew 6:9–10 is a draft"]);
 });
@@ -170,4 +170,13 @@ test("the gate with no chapters lists only the story's gaps", () => {
   expect(gateProblems(finished, need, null)).toEqual([]);
   expect(gateProblems({ ...nothing, story: story({ mission: "ai-checked", sounds: "draft" }) }, need, null)).toEqual(["the story section sounds is a draft"]);
   expect(gateProblems(nothing, need, null)).toEqual(["the story section mission is missing", "the story section sounds is missing"]);
+});
+
+test("a chapter file with no exercises, or no check items, has a gap for each", () => {
+  const files: ContentFiles = { ...finished, chapters: { ...finished.chapters, 2: chapter(2, { exercises: [], check: [] }) } };
+  expect(gateProblems(files, need, { from: 1, to: 2 })).toEqual(["chapter 2 has no exercises", "chapter 2 has no check items"]);
+  const t = tally(files, need);
+  expect(t.exercises).toEqual({ ...zero, checked: 1, missing: 1 });
+  expect(t["check items"]).toEqual({ ...zero, checked: 1, missing: 1 });
+  expect(gateProblems(files, need, { from: 1, to: 1 })).toEqual([]);
 });

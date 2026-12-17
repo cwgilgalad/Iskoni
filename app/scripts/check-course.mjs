@@ -29,12 +29,16 @@ export function parseGate(value) {
   return { from, to };
 }
 
-/** The value of the gate the arguments ask for, "1-12" for a bare --gate, or undefined for no gate. */
+export const USAGE = "usage: node scripts/check-course.mjs [--gate [1-12 | 1-3 | 4 | story]]";
+
+/**
+ * The value of the gate the arguments ask for, "1-12" for a bare --gate, or undefined for no gate. Only no arguments,
+ * `--gate`, or `--gate <range|story>` are accepted: anything else throws, so a typo can't skip the gate.
+ */
 export function gateValue(argv) {
-  const at = argv.indexOf("--gate");
-  if (at < 0) return undefined;
-  const next = argv[at + 1];
-  const value = next === undefined || next.startsWith("--") ? "1-12" : next;
+  if (argv.length === 0) return undefined;
+  if (argv[0] !== "--gate" || argv.length > 2 || argv[1]?.startsWith("--")) throw new Error(USAGE);
+  const value = argv[1] ?? "1-12";
   parseGate(value);
   return value;
 }

@@ -92,7 +92,10 @@ function items(files: ContentFiles, need: Need): Item[] {
         const g = file.guide?.find((x) => x.c === r.chapter && x.from === r.from && x.to === r.to && x.ms === r.ms);
         add("guide notes", c.n, g?.status ?? "missing", state(c.n, `the guide note for ${r.label}`, g?.status ?? "missing"));
       }
+      // an empty list is one missing item, as for a missing file: the counts the writers aim for are theirs to keep
+      if (!file.exercises.length) add("exercises", c.n, "missing", `chapter ${c.n} has no exercises`);
       for (const e of file.exercises) add("exercises", c.n, e.status, state(c.n, e.id, e.status));
+      if (!file.check.length) add("check items", c.n, "missing", `chapter ${c.n} has no check items`);
       for (const e of file.check) add("check items", c.n, e.status, state(c.n, e.id, e.status));
     }
     for (const w of c.words) {
