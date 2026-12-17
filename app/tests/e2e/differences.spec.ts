@@ -16,15 +16,17 @@ const INDEX = fixture("differences/index.json");
 const COMMON = fixture("differences/common.json");
 const FILE = fixture("differences/MATT/6.json");
 const LINKS = fixture("links/MATT/6.json");
+const STORY = fixture("story.json");
 
 const URLS = {
   index: "**/content/differences/index.json",
   file: "**/content/differences/MATT/6.json",
   common: "**/content/differences/common.json",
   links: "**/data/treebank/links/MATT/6.json",
+  story: "**/content/story.json",
 };
 type Name = keyof typeof URLS;
-const BODIES: Record<Name, object> = { index: INDEX, file: FILE, common: COMMON, links: LINKS };
+const BODIES: Record<Name, object> = { index: INDEX, file: FILE, common: COMMON, links: LINKS, story: STORY };
 const READ = "read/?c=MATT.6&v=9&today=1";
 const FILE_PATH = "content/differences/MATT/6.json";
 
@@ -132,13 +134,14 @@ test("the count says '1 difference' for one, and a draft difference shows only o
 test("a difference names its type, its words and its section of the story", async ({ page }) => {
   await serve(page);
   await visit(page);
-  await button(page).click();
+  await Promise.all([page.waitForResponse((r) => r.url().endsWith("/content/story.json")), button(page).click()]);
   const [first, second, third] = await list(page).getByRole("listitem").all();
   // one pair: the old word and today's, side by side
   expect(await seen(first.locator(".dpair"))).toBe("тако → Си́це");
   await expect(first.locator(".dpair [lang=cu]")).toHaveCount(2);
   await expect(first.locator(".dtext")).toHaveText("A different word stands here for the same Greek word.");
-  await expect(first.getByRole("link", { name: "The story of the language: Revisions" })).toHaveAttribute("href", /\/story\/#revisions$/);
+  // the story's section is a draft in the fixture, which the story page wouldn't show: no heading either
+  await expect(first.getByRole("link", { name: "The story of the language", exact: true })).toHaveAttribute("href", /\/story\/#revisions$/);
   // its longer note waits behind More
   const more = first.getByRole("button", { name: "More" });
   await expect(more).toHaveAttribute("aria-expanded", "false");
@@ -155,7 +158,7 @@ test("a difference names its type, its words and its section of the story", asyn
   await expect(second.locator(".dtype")).toHaveText("Sound and spelling");
   expect(await seen(second.locator(".dtext"))).toContain("the weak vowels were written differently, as in нашь and на́шъ");
   await expect(second.locator(".dtext [lang=cu]")).toHaveCount(2);
-  await expect(second.getByRole("link", { name: "The story of the language: Sounds" })).toHaveAttribute("href", /\/story\/#sounds$/);
+  await expect(second.getByRole("link", { name: "The story of the language: The sounds that changed", exact: true })).toHaveAttribute("href", /\/story\/#sounds$/);
   await expect(second.getByRole("button", { name: "More" })).toHaveCount(1);
   await expect(third.locator(".dtext")).toContainText("Accents and breathings were added");
   await expect(third.getByRole("button", { name: "More" })).toHaveCount(0);
@@ -165,6 +168,24 @@ test("a difference names its type, its words and its section of the story", asyn
   expect(await reported(third)).toBe(`Matthew 6:9 (${FILE_PATH}, MATT 6.9 #3)`);
   // lang on Slavonic
   for (const l of await list(page).locator("[lang=cu]").all()) await expect(l).toHaveAttribute("lang", "cu");
+});
+
+test("a difference's link to the story names the section's heading, or the story alone when the story can't be fetched", async ({ page }) => {
+  await serve(page);
+  await visit(page);
+  await Promise.all([page.waitForResponse((r) => r.url().endsWith("/content/story.json")), button(page).click()]);
+  const link = list(page).getByRole("listitem").nth(1).getByRole("link", { name: /^The story of the language/ });
+  await expect(link).toHaveText("The story of the language: The sounds that changed");
+  // the fallback: without the story the link still goes to the section
+  await page.unrouteAll();
+  await serve(page, { story: null });
+  await visit(page);
+  await Promise.all([page.waitForEvent("requestfailed", (r) => r.url().endsWith("/content/story.json")), button(page).click()]);
+  await settle(page);
+  const plain = list(page).getByRole("listitem").nth(1).getByRole("link", { name: /^The story of the language/ });
+  await expect(plain).toHaveText("The story of the language");
+  await expect(plain).toHaveAttribute("href", /\/story\/#sounds$/);
+  await expect(list(page).getByRole("alert")).toHaveCount(0);
 });
 
 test("today's note lists its word's difference", async ({ page }) => {

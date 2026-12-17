@@ -3,6 +3,11 @@
 // More where there is one), the section of the story that accounts for it, how it was checked, and "Report a mistake".
 // The state of the list is the row's, which underlines and numbers today's words while it is open.
 import { useState } from "preact/hooks";
+import { plainText } from "../lib/course";
+import { getJson } from "../lib/data";
+import { isShown } from "../lib/status";
+import type { Story } from "../lib/types";
+import { useLazy, type Lazy } from "./useLazy";
 import { pairOf, reportIds, statusOf, TYPE_LABEL, type ShownDifference } from "../lib/differences";
 import { pageUrl, rowName } from "../lib/refs";
 import { oldShown } from "../lib/shown";
@@ -44,10 +49,13 @@ type Props = {
 /** "1 difference" or "<k> differences". */
 export const countLabel = (k: number) => (k === 1 ? "1 difference" : `${k} differences`);
 
-/** A section of the story as the link to it names it, from its id: "old-believers" is "Old believers". */
-const sectionName = (id: string) => `${id.charAt(0).toUpperCase()}${id.slice(1).replace(/-/g, " ")}`;
+/** The heading of a section of the story, as the story page shows it: none for a section it wouldn't show, or while the story isn't there. */
+function headingOf(story: Lazy<Story>, id: string): string | undefined {
+  const section = story.value?.sections.find((x) => x.id === id);
+  return section && isShown(section) ? plainText(section.h) : undefined;
+}
 
-function Entry({ d, p }: { d: ShownDifference; p: Props }) {
+function Entry({ d, p, story }: { d: ShownDifference; p: Props; story: Lazy<Story> }) {
   const [more, setMore] = useState(false);
   const pair = pairOf(d, p.differences.pairs);
   const olds = pair?.o.flatMap((id) => p.olds.get(id)?.word ?? []);
@@ -87,7 +95,7 @@ function Entry({ d, p }: { d: ShownDifference; p: Props }) {
         </>
       )}
       <p class="dstory">
-        <a href={pageUrl(`story/#${d.story}`)}>The story of the language: {sectionName(d.story)}</a>
+        <a href={pageUrl(`story/#${d.story}`)}>The story of the language{headingOf(story, d.story) ? `: ${headingOf(story, d.story)}` : ""}</a>
       </p>
       <StatusLine item={item} path={path} />
       <ReportLinks
@@ -104,7 +112,9 @@ function Entry({ d, p }: { d: ShownDifference; p: Props }) {
 }
 
 export default function Differences(p: Props) {
+  // the story's headings name the links, once the list is open; without the file they name the story alone
   const { shown, ms } = p.differences;
+  const story = useLazy(() => getJson<Story>("story.json", "content"), p.open && shown.length > 0);
   if (!shown.length) return null;
   const listId = `${p.id}-differences`;
   return (
@@ -117,7 +127,7 @@ export default function Differences(p: Props) {
           {p.viewing && p.viewing !== ms && <p class="soft dnote">These differences compare {p.title(ms)} with today's text.</p>}
           <ol class="dlist">
             {shown.map((d) => (
-              <Entry key={d.at} d={d} p={p} />
+              <Entry key={d.at} d={d} p={p} story={story} />
             ))}
           </ol>
         </div>
