@@ -1,106 +1,453 @@
 {
   "schema": 1,
   "title": "The story of the language",
+  "cited": [
+    {
+      "text": "Іисусъ",
+      "why": "the name of Jesus written out as the revised books spell it; the old texts nearly always write the name short under a titlo, and today's text always does"
+    }
+  ],
   "sections": [
     {
       "id": "mission",
       "h": "The mission of Constantine-Cyril and Methodius",
       "blocks": [
         {
-          "p": "In 863 two brothers from Thessalonica were sent to the Slavic lands of Moravia to teach and to translate the Gospels, and this section tells how that mission began."
+          "p": "The Slavonic books began with two brothers from Thessalonica: Constantine, later called Cyril, and his elder brother Methodius. In the 860s they went to Great Moravia, a Slavic realm in central Europe, to teach the faith in the people's own language. Constantine made an alphabet for it, and the brothers translated the Gospel and the church services."
+        },
+        {
+          "h": "The call to Moravia"
+        },
+        {
+          "p": "Two Lives, written not long after the brothers died, tell their story. The Life of Constantine says that Rastislav, prince of Moravia, asked Emperor Michael III to send a teacher who would explain the faith to his people in their own language. The emperor chose Constantine, a scholar known as the Philosopher, and Methodius went with him. The usual date for the start of the mission is 863; the brothers probably reached Moravia the following year."
+        },
+        {
+          "h": "The first translations"
+        },
+        {
+          "p": "The Life says that Constantine made letters and began with the opening words of John's Gospel, \"In the beginning was the Word.\" Most scholars think his letters were the Glagolitic alphabet ([Glagolitic and Cyrillic](story:alphabets)). Scholars agree that the Gospel came first, but not on its form: by tradition, a book of Gospel readings for the services, though others think it more likely that the four Gospels were translated whole. The brothers also translated the services themselves."
+        },
+        {
+          "example": {
+            "c": "JOHN 1",
+            "from": 1,
+            "to": 1,
+            "ms": "zogr",
+            "mark": [
+              "zogr:3561467"
+            ]
+          },
+          "note": "John 1:1 in Codex Zographensis, copied more than a century later. Its first word, [Искони](word:Lc4e78f619a), \"in the beginning\", gives this app its name; today's books have Въ нача́лѣ."
+        },
+        {
+          "h": "Rome and after"
+        },
+        {
+          "p": "In Venice, the Life says, Constantine argued with clergy who held that God should be praised only in Hebrew, Greek and Latin. In Rome, Pope Adrian II blessed the Slavonic books. Constantine, already a monk, fell ill there. He took the great schema, the highest degree of monastic life, with the name Cyril, and died on 14 February 869. Methodius, made an archbishop, was tried by Bavarian bishops and held prisoner for some years, but returned to his work and died on 6 April 885. His Life says that shortly before he died, with the help of priests who wrote fast, he translated all the books of the Bible except the Maccabees. His disciples were then driven out, and some took the books to Bulgaria."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Кирилл (pravenc.ru/text/1840253.html): born in Thessalonica; Rostislav's request and the choice of Constantine, as his Life tells it; the embassy in 863 and arrival in Moravia in spring 864; the letters and the opening words of John; the Gospel first, aprakos or tetr unsettled; the whole church office translated; the dispute in Venice; Adrian II and the Slavonic books; monastic vows taken years earlier as Constantine, then in Rome, when ill, the schema with the name Cyril; died 14 February 869; most scholars take his letters to be Glagolitic; when the two Lives were written",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Постриг (pravenc.ru/text/2581260.html): the great schema understood as the highest degree of monasticism",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Мефодий (pravenc.ru/text/2563094.html): the elder brother; arrested in 870 and tried by a synod of Bavarian bishops, freed perhaps in 874; archbishop, his rank confirmed in Rome; died 6 April 885; by his Life, shortly before his death he translated all the biblical books but Maccabees with fast-writing priests; his disciples expelled, their books taken to Bulgaria",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Библия. IV. Переводы, Church Slavonic section (pravenc.ru/text/209473.html): a short aprakos by tradition, a tetr judged more likely",
+          "The data: Codex Zographensis John 1:1 Искони (zogr:3561467, lemma Lc4e78f619a); today's Въ нача́лѣ"
+        ],
+        "date": "2026-12-17",
+        "hash": "9899b9fae22e9a92"
+      }
     },
     {
       "id": "alphabets",
-      "h": "Two alphabets",
+      "h": "Glagolitic and Cyrillic",
       "blocks": [
         {
-          "p": "This section describes the Glagolitic and Cyrillic alphabets, who is thought to have made each, and how they relate to the Greek alphabet."
+          "p": "The old Slavonic books were written in two alphabets. Glagolitic, most scholars think, is the older one, the alphabet Constantine made. Cyrillic, the alphabet of today's church books, came a little later, probably in Bulgaria near the end of the 800s."
+        },
+        {
+          "h": "Glagolitic"
+        },
+        {
+          "p": "Glagolitic letters have unusual shapes, and where they come from is still debated; one long-standing view finds their main model in Greek writing. Scholars once argued over which alphabet was the older, but most now agree that Glagolitic came first. At first the name \"Cyrillic\", Cyril's alphabet, belonged to Glagolitic, and only later did it pass to the other alphabet. Later, Glagolitic lived on in church use only among the Croats of Dalmatia and Istria. [Chapter 2](chapter:2) shows some of its letters."
+        },
+        {
+          "h": "Ohrid and Preslav"
+        },
+        {
+          "p": "After 885 Methodius's disciples were welcomed in Bulgaria by Prince Boris. He sent Clement to teach in the south-west, around Ohrid, and Naum founded a monastery on Lake Ohrid. Glagolitic stayed in use in the Ohrid region until Cyrillic replaced it in the 12th and 13th centuries. Many scholars count Codex Zographensis and Codex Marianus, which this course reads, among the oldest surviving books of the Ohrid school ([The oldest manuscripts](story:manuscripts))."
+        },
+        {
+          "p": "Cyrillic is linked with Preslav, the Bulgarian capital, where it probably replaced Glagolitic early in the reign of Simeon; the traditional date is 893. It takes the letters of Greek book writing and adds letters, borrowed from Glagolitic and reshaped, for Slavic sounds that Greek lacks, such as ж. Who made it is still unknown. Some scholars credit Clement of Ohrid, a disciple of Methodius; others credit Constantine of Preslav."
+        },
+        {
+          "h": "Letters as numbers"
+        },
+        {
+          "p": "Neither alphabet had separate digits: a letter with a titlo, a mark written above it, stood for a number. Glagolitic counted its letters in their own order, so its second letter, b, meant 2. Cyrillic gave numbers only to the letters it took from Greek, with their Greek values: а҃ is 1 and в҃, which comes from Greek beta, is 2, while б, which Greek lacks, has no number. [Chapter 2](chapter:2) teaches the numbers."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Православная энциклопедия, s.v. Глаголица (pravenc.ru/text/165069.html): Glagolitic's priority now generally accepted; the Greek-minuscule theory of its shapes; later church use only in Dalmatia and Istria",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): replacement probably early in Simeon's reign, traditional date 893; Greek uncial plus reshaped letters borrowed from Glagolitic; author unresolved (Šafařík: Clement of Ohrid; Il'insky: Constantine of Preslav); the name first belonged to Glagolitic; only Greek-derived letters have numbers, marked with a titlo",
+          "Православная энциклопедия, s.v. Охридская книжная школа (pravenc.ru/text/2581775.html): Clement sent by Boris to Kutmichevitsa, Naum's monastery on Lake Ohrid, Cyrillic displacing Glagolitic in the 12th to first half of the 13th c., Zographensis and Marianus among the earliest monuments",
+          "Православная энциклопедия, s.v. Климент Охридский (pravenc.ru/text/1841413.html) and s.v. Болгарская Православная Церковь (pravenc.ru/text/149675.html): Boris received Methodius's disciples gladly; the capital moved to Preslav in 893",
+          "Православная энциклопедия, s.v. Кирилл (pravenc.ru/text/1840253.html): most scholars identify Constantine's alphabet with Glagolitic",
+          "Leskien, Handbuch (1922), §1 p. 3 and §7 p. 9 (archive.org): Glagolitic the older; its numbers follow its own letter order, Cyrillic's follow Greek"
+        ],
+        "date": "2026-12-17",
+        "hash": "61ebfc4bb3fa858a"
+      }
     },
     {
       "id": "manuscripts",
-      "h": "The old manuscripts",
+      "h": "The oldest manuscripts",
       "blocks": [
         {
-          "p": "This section describes the handwritten books that preserve the oldest Slavonic, including the two Gospel manuscripts and the Psalter this course reads, and when and where they were copied."
+          "p": "Nothing written by Constantine and Methodius themselves survives. The oldest Slavonic books are copies made more than a century later, around the year 1000 and in the 11th century. Scholars call their language Old Church Slavonic; some call it Old Bulgarian, as August Leskien's classic grammar does."
+        },
+        {
+          "p": "Most of these books are in Glagolitic and a few in Cyrillic. None is dated by its scribe, so scholars date them by their writing and their language. Later copies, made in each Slavic land, spelled the language in their own way ([Bulgarian, Serbian and Russian forms](story:recensions))."
+        },
+        {
+          "h": "The three this course reads"
+        },
+        {
+          "ul": [
+            "**Codex Zographensis**, a Gospel book named after the Zograf Monastery on Mount Athos, where it was kept until it was given to Emperor Alexander II in 1860. It is now in St Petersburg. Its main part was written in the 11th century; some leaves were added in the 12th century, and a part in Cyrillic in the 13th.",
+            "**Codex Marianus**, a Gospel book of the early 11th century, though some date it around 1000. Victor Grigorovich brought it from Mount Athos in 1845, and it is named after a skete, a small monastery, of the Mother of God there. Most of it is now in Moscow, and two leaves are in Vienna. Its first and last leaves are lost: it begins in Matthew 5 and breaks off in John 21.",
+            "**The Sinai Psalter**, written in the 11th century and kept at St Catherine's Monastery on Mount Sinai. Its text of the Psalms is the most archaic Slavonic Psalter that survives. The course reads its [Psalm 50](read:PS.50.3@psal-sin), \"Have mercy upon me, O God\", in [Chapter 23](chapter:23)."
+          ]
+        },
+        {
+          "h": "Why read them"
+        },
+        {
+          "p": "They are the oldest witnesses of the language the grammars describe, and their Gospels and Psalms are still read in church, in later forms. Codex Marianus is the course's main Gospel text; Codex Zographensis fills its gaps and is the course's text of the Lord's Prayer ([Matthew 6:9](read:MATT.6.9@zogr)). Scholars' editions print their Glagolitic letters in Cyrillic. The app shows that text in a reading spelling, which writes out the abbreviations, and the manuscript spelling is one switch away ([Accents, breathings and the titlo](story:marks))."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Зографское Евангелие (pravenc.ru/text/199957.html): main Glagolitic text of the 11th c. (ff. 2–40, 58–288); ff. 41–57 of the 12th c., written over a washed-off 11th-c. Gospel text; Cyrillic ff. 289–304 of the 13th c.; kept at Zograf until Abbot Anfim gave it to Alexander II in 1860; now RNB, Glag. 1",
+          "gorazd.org, SNSP list of source abbreviations (gorazd.org/wp-content/uploads/2025/07/soupis_pramenu_SNSP_cz.pdf): Zographensis and Marianus dated 10th–11th c., the Sinai Psalter 11th c.; the Zograf palimpsest listed as a separate 11th-c. Gospel lectionary; most of the oldest sources Glagolitic",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Мариинское Евангелие (pravenc.ru/text/2562024.html): early 11th c., the turn of the 10th and 11th c. in some work; found by Grigorovich on his Athos journey of 1845; named after a skete of the Mother of God, the real place uncertain; 171 leaves in Moscow, 2 in Vienna; Mt 5:23 to Jn 21:17",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Киевские листки (pravenc.ru/text/1684541.html): dates proposed from the late 9th or early 10th to the late 10th or early 11th c., the later thought most likely",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Библия. IV. Переводы (pravenc.ru/text/209473.html) and s.v. Псалтирь (pravenc.ru/text/2661114.html): the Glagolitic Sinai Psalter of the 11th c. has the most archaic Psalter text; the oldest Psalter manuscripts are kept at Sinai",
+          "Leskien, Handbuch (1922), Vorwort and list of sources (archive.org): Old Bulgarian, also called Old Church Slavonic; the manuscripts undated and some 150–200 years later than the first writing of the language; more Glagolitic sources than Cyrillic; the Sinai Psalter in Geitler's Cyrillic transcription",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Кириллица (pravenc.ru/text/1840455.html): the later Bulgarian, Serbian and Russian recensions",
+          "The data and catalog: Marianus the main Gospel text, Zographensis for its gaps and Matthew 6:9–13; Psalm 50:3 in the Sinai Psalter; each word's reading and manuscript spellings"
+        ],
+        "date": "2026-12-17",
+        "hash": "273f238181400b86"
+      }
     },
     {
       "id": "sounds",
       "h": "The sounds that changed",
       "blocks": [
         {
-          "p": "This section describes the main sound changes between the language of the oldest manuscripts and the language of today's books."
+          "p": "The language of the oldest manuscripts had sounds that changed in later Slavic speech, above all the nasal vowels ѫ and ѧ and the short vowels ъ and ь. Later readers kept the letters but spoke them with the sounds of their own speech. That is why [Chapter 1](chapter:1) teaches two pronunciations: the old one as scholars reconstruct it, and the church reading used today."
+        },
+        {
+          "p": "The old sounds are worked out from the spelling of the manuscripts and from the later Slavic languages, so some details remain uncertain."
+        },
+        {
+          "h": "The nasal vowels"
+        },
+        {
+          "p": "Most scholars think ѫ was a nasal o and ѧ a nasal e, roughly as in French bon and fin. In Russian speech they became u and ya, and Russian scribes spelled accordingly: бѫдетъ, \"be\", in \"Thy will be done\" ([Matthew 6:10](read:MATT.6.10@zogr)), is бꙋ́детъ in today's books. The letter ѧ was kept, but church readers say it as ya: и҆́мѧ, \"name\", is read imya."
+        },
+        {
+          "h": "The short vowels ъ and ь"
+        },
+        {
+          "p": "The letters ъ and ь stood for very short vowels, and how they sounded is not certain. In time they were dropped at the ends of words and in many other places; where they stayed, they became full vowels, in the Russian books о and е. The manuscripts already show the change in [the word for \"today\"](word:Laf3e524483). Codex Zographensis has дьньсь in one place ([Matthew 6:30](read:MATT.6.30@zogr)) and днесь in another ([Matthew 6:11](read:MATT.6.11@zogr)); Codex Marianus has дьнесь ([Luke 2:11](read:LUKE.2.11@marianus)); today's books have дне́сь. Today's books still write ъ at the end of words such as хлѣ́бъ, \"bread\", but it is not pronounced."
+        },
+        {
+          "h": "The letter ѣ"
+        },
+        {
+          "p": "The letter ѣ stood for a vowel of its own, and its exact old sound is uncertain. Glagolitic used one letter both for it and for ja, which points to a sound close to ja, or to the a of English cat."
+        },
+        {
+          "p": "Each Slavic people read the old letters with its own sounds, and in time its scribes spelled that way too ([Bulgarian, Serbian and Russian forms](story:recensions))."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org): ѫ a nasal o as in French bon, ѧ a nasal e as in fin; how ъ and ь sounded not certain, both short; the exact sound of ѣ in the sources unknown, but its Glagolitic letter also writes ja, so it was a related sound",
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org): ъ and ь already dropping at word ends and in open syllables in the manuscripts, with e and o in their place in syllables that became closed",
+          "Дьяченко, Полный церковнославянский словарь (archive.org B-001-027-578-ALL), s.v. Ѣ: an open soft e close to a; s.v. Ъ: in later texts often a letter without a sound",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Кириллица (pravenc.ru/text/1840455.html): the nasal letters given new values in Old Russian (ѧ for 'a or ja); the Bulgarian, Serbian and Russian recensions",
+          "The data: Zographensis бѫдетъ (Matthew 6:10) and today's бꙋ́детъ; today's и҆́мѧ (Matthew 6:9); дьньсь (Zographensis, Matthew 6:30), днесь (Zographensis, Matthew 6:11), дьнесь (Marianus, Luke 2:11), today's дне́сь; today's хлѣ́бъ"
+        ],
+        "date": "2026-12-17",
+        "hash": "c72424b3f448759f"
+      }
     },
     {
       "id": "recensions",
       "h": "Bulgarian, Serbian and Russian forms",
       "blocks": [
         {
-          "p": "This section describes how the language was copied and adapted in the Bulgarian, Serbian and Russian lands, and how each form differs."
+          "p": "As the books were copied across the Slavic lands, scribes fitted them to their own speech, first in pronunciation and then in spelling and forms. Scholars call these local forms recensions. The main ones are the Bulgarian, the Serbian and the Russian; there were Croatian and Czech ones too."
+        },
+        {
+          "p": "One of the clearest signs of a recension is what its scribes did with the nasal letters ѫ and ѧ, whose sounds their speech had lost ([The sounds that changed](story:sounds))."
+        },
+        {
+          "table": {
+            "caption": "The nasal letters in three recensions",
+            "head": [
+              "Recension",
+              "What scribes did with ѫ and ѧ"
+            ],
+            "rows": [
+              [
+                "Russian",
+                "came to write у or оу for ѫ, and kept ѧ, read as a or ya"
+              ],
+              [
+                "Serbian",
+                "gave up both letters, writing у and е instead"
+              ],
+              [
+                "Middle Bulgarian",
+                "kept both letters but often swapped them"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Cyrillic came from Bulgaria to Kievan Rus', which had accepted Christianity in 988, and to Serbia. Among the oldest Russian books is the Ostromir Gospel of 1056–1057. The oldest Serbian books date from the end of the 12th century; one of them, Miroslav's Gospel, still uses the nasal letters. The Dobromir Gospel, probably of the early 12th century, is among the oldest Cyrillic books of the Bulgarian recension; scholars call the Bulgarian books from the 12th century on Middle Bulgarian."
+        },
+        {
+          "h": "Closer to the Greek again"
+        },
+        {
+          "p": "In the 14th century scholars at Tarnovo in Bulgaria, led by Patriarch Euthymius, revised the books against the Greek and spelled them by stricter rules. Their way of working spread to Serbia and to Russia ([The revisions of the service books](story:revisions)). The Church Slavonic of today's books grew out of the Russian recension ([The books used today](story:today))."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): Bulgarian, Serbian and Russian recensions; nasal letters given new values in Old Russian (ѧ for 'a or ja), lost in Serbian, exchanged in Middle Bulgarian; Cyrillic carried from Bulgaria to Rus' and Serbia",
+          "Православная энциклопедия, s.v. Остромирово Евангелие (pravenc.ru/text/2581687.html): oldest exactly dated book of the Russian recension, 1056–1057",
+          "Православная энциклопедия, s.v. Мирославово Евангелие (pravenc.ru/text/2563350.html): oldest Cyrillic monument of the Serbian recension, end of the 12th c., uses the small yus",
+          "Православная энциклопедия, s.v. Добромирово Евангелие (pravenc.ru/text/178670.html): Cyrillic, early (?) 12th c., early stage of the Middle Bulgarian recension",
+          "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): Athonite–Tarnovo correction under Patriarch Euthymius, carried on in the Resava correction in Serbia and under Metropolitan Cyprian in Rus'",
+          "Православная энциклопедия, s.v. Крещение Руси (pravenc.ru/text/2459053.html): the chronicle's year 6496 (988)",
+          "Православная энциклопедия, s.v. Глаголица (pravenc.ru/text/165069.html): Croatian Church Slavonic and the Czech period at Sázava",
+          "The data: Codex Zographensis бѫдетъ (Matthew 6:10) beside today's бꙋ́детъ, and today's и҆́мѧ (Matthew 6:9)"
+        ],
+        "date": "2026-12-17",
+        "hash": "81d253ee1c2b62d0"
+      }
     },
     {
       "id": "marks",
-      "h": "Accents, breathings and titles",
+      "h": "Accents, breathings and the titlo",
       "blocks": [
         {
-          "p": "This section describes the marks above the letters in the old and new books, what each was for, and how their use changed."
+          "p": "The oldest manuscripts have almost no accents, but they do have the titlo, the mark that shows a word written short. Accents and breathings came later, following Greek books, and today's books mark nearly every word."
+        },
+        {
+          "h": "The titlo"
+        },
+        {
+          "p": "Scribes wrote holy names and very common words short, with a titlo above them, as Greek scribes did. In Codex Zographensis the Lord's Prayer begins Ѡ҃че нашь, for Отьче нашь, \"Our Father\", and свѧтитъ, \"hallow\", is written с҃титъ ([Matthew 6:9](read:MATT.6.9@zogr)). The name of Jesus is nearly always written short, as и҃съ. The same mark over a letter shows a number ([Glagolitic and Cyrillic](story:alphabets)). This app's reading spelling writes such words out, and [Chapter 2](chapter:2) teaches the common ones."
+        },
+        {
+          "h": "Accents and breathings"
+        },
+        {
+          "p": "Greek books mark the stressed syllable of nearly every word with an accent, and a vowel at the start of a word with a breathing. Slavonic books took over these marks. Some earlier books have them, but rules for them took shape only from the 14th century, when the Tarnovo scholars used them regularly ([Bulgarian, Serbian and Russian forms](story:recensions)), and were settled only around 1700."
+        },
+        {
+          "p": "Today's books use three accents, as Greek does: the acute, the grave and the circumflex. Each shows where the stress falls. A vowel at the start of a word carries a breathing, which is not pronounced. So иже еси, \"which art\", in Codex Zographensis is и҆́же є҆сѝ in today's books: the words are the same, and the marks are new."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §9 p. 10 (archive.org): the manuscripts write no accent marks",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): breathings, accents and the titlo taken over under the influence of Greek uncial writing; rules for them from the 14th c., settled at the end of the 17th and start of the 18th c.; the titlo over number letters",
+          "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): the Tarnovo correction and its spelling norms",
+          "The data: Codex Zographensis Matthew 6:9 (Ѡ҃че read Отьче, с҃титъ read свѧтитъ, иже еси); the name of Jesus abbreviated in 607 of its 609 occurrences in Marianus and in all of them in Zographensis; today's и҆́же є҆сѝ, with acute, grave and circumflex accents across today's text; the build's links type иже еси → и҆́же є҆сѝ as Marks"
+        ],
+        "date": "2026-12-17",
+        "hash": "46338d0d176e116e"
+      }
     },
     {
       "id": "revisions",
       "h": "The revisions of the service books",
       "blocks": [
         {
-          "p": "This section describes the corrections made to the service books over the centuries, and the reasons given for them."
+          "p": "Copied by hand for centuries, the books came to differ from one another, and churchmen corrected them again and again, most often against the Greek. The best-known revision, begun under Patriarch Nikon in the 1650s, led to a lasting division in the Russian Church."
+        },
+        {
+          "h": "Before Nikon"
+        },
+        {
+          "p": "By the early 1300s the Gospels had been revised twice against the Greek, probably on Mount Athos. In the 14th century the Tarnovo scholars in Bulgaria did the same by stricter rules, and Metropolitan Cyprian, a Bulgarian who headed the Russian Church from 1390 to 1406, brought their ways to Russia. In 1518 Maximus the Greek, a monk of Athos, was invited to Moscow to translate and correct books. In the early 1600s the correctors of the Moscow printing house, under Patriarchs Filaret and Joasaph I, worked mainly from old Russian manuscripts."
+        },
+        {
+          "h": "Nikon's revision"
+        },
+        {
+          "p": "From 1653 Patriarch Nikon set out to bring Russian books and rites into line with those of the Greek Church. A council in 1654 ordered the main service books corrected against old Slavonic and Greek manuscripts. In practice, historians have found, the correctors worked mostly from books printed in south-western Rus', then ruled by Poland-Lithuania, checking hard places against the Greek. The changes included the sign of the cross made with three fingers instead of two, a new spelling of the name of Jesus, and new wording in the Creed. A council in 1656 condemned the two-finger sign. The Great Moscow Council of 1666–1667, attended by Eastern patriarchs, removed Nikon from office on other grounds, but declared the new books correct and condemned those who held to the old rites."
+        },
+        {
+          "h": "Each side's view"
+        },
+        {
+          "p": "The revisers held that the Russian books had drifted from their Greek sources over centuries of copying, and that the Russian Church should agree in its rites with the Greek churches, whose practice they held to be the standard. Their opponents, among them Archpriest Avvakum, held that the Russian books and rites were the old tradition, kept by their fathers and confirmed by a Moscow council in 1551. They distrusted corrections taken from \"Lithuanian\" books and from Greek books printed in the West. Those who kept the old books became known as the Old Believers ([The Old Believers' books](story:old-believers))."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Книжная справа (pravenc.ru/text/1841566.html): the Athonite–Tarnovo correction; Cyprian, a Bulgarian, metropolitan 1390–1406; Maximus the Greek, an Athonite monk, invited in 1518; the correctors under Filaret and Joasaph working from old Russian manuscripts; Nikon's reform to unify the rites on the Greek model and bring the Moscow books into line with the Greek; the 1654 council's order; in practice south-western Russian printed books, hard places checked against the Greek; three fingers, the Creed and the name Иисус; the 1666–1667 council declared the new books right; later revisers blamed copyists weak in grammar; the opponents criticized the 'Lithuanian' books and protested the Greek orientation; the earlier Muscovite distrust of new Greek printed books",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Никон (pravenc.ru/text/2566254.html): Nikon's speech to the 1654 council on distortions of the old rites; the 1655 Sluzhebnik following the Venetian Euchologion of 1602; the 1656 anathema on the two-finger sign; deposed at the 1666–1667 council, among other charges for leaving his see, with Eastern patriarchs present",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Старообрядчество (pravenc.ru/text/2896952.html): the old practices fixed by the Stoglav council of 1551; Avvakum among the opponents sent into exile; the anathema of the 1666–1667 council",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Библия. IV. Переводы (pravenc.ru/text/209473.html): the Gospels revised twice by the early 14th c., probably on Athos"
+        ],
+        "date": "2026-12-17",
+        "hash": "4ded41747343ade8"
+      }
     },
     {
       "id": "old-believers",
       "h": "The Old Believers' books",
       "blocks": [
         {
-          "p": "This section explains the service books that the Old Believers kept after the revisions of the 1650s, and what they and the revisers each said about them."
+          "p": "The Old Believers are Christians of the Russian tradition who kept the books and rites in use before Nikon's revision. They hold that these are the faith and worship of the old Russian Church, to be kept unchanged, and they still worship with them today."
+        },
+        {
+          "h": "What they keep"
+        },
+        {
+          "p": "They worship from books printed before 1654. Among the differences most often named are the sign of the cross made with two fingers, the alleluia sung twice rather than three times, and older wording in the Creed and in the prayers. The older books spell the name of Jesus with one и, Исусъ; the revised books write Іисусъ, to follow the Greek spelling more closely ([The revisions of the service books](story:revisions))."
+        },
+        {
+          "h": "Their communities"
+        },
+        {
+          "p": "The Old Believers form several communities. Some have their own bishops and priests; others, the priestless, live without priests. Since 1800 some parishes have used the old books within the Russian Orthodox Church, an arrangement called Edinoverie, \"one faith\". In 1971 a council of the Russian Orthodox Church declared the old rites equal to the new in honor and in their power to save, and lifted the condemnations of 1656 and 1667. The Old Believers' communities remain separate from it."
+        },
+        {
+          "h": "In this app"
+        },
+        {
+          "p": "The app compares the old manuscripts with the Elizabeth Bible of 1751 ([The Elizabeth Bible](story:elizabeth)), not with the Old Believers' books. Its notes on the differences describe changes in the language, not judgments between traditions."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Старообрядчество (pravenc.ru/text/2896952.html): worship from books printed before 1654; two fingers, the double alleluia and the spelling Исус; priestly and priestless communities and the Belokrinitsa hierarchy; Edinoverie from 1800; the 1971 council lifted the oaths and declared the old rites equally honorable and saving",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Поместный Собор 1971 (pravenc.ru/text/2581088.html): the oaths of the councils of 1656 and 1667 annulled; the Old Believer communities stayed outside communion",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Книжная справа (pravenc.ru/text/1841566.html): the Creed's wording changed; Иисус for Исус, to follow Greek spelling"
+        ],
+        "date": "2026-12-17",
+        "hash": "6fc32b5a88e82f15"
+      }
     },
     {
       "id": "elizabeth",
       "h": "The Elizabeth Bible",
       "blocks": [
         {
-          "p": "This section describes the Bible printed in Moscow in 1751 under Empress Elizabeth, and how it was prepared."
+          "p": "The Elizabeth Bible is the Church Slavonic Bible published at the end of 1751, in the reign of Empress Elizabeth, Peter the Great's daughter, after nearly forty years of revision against the Greek. It is the text this app shows as today's text."
+        },
+        {
+          "h": "Before it"
+        },
+        {
+          "p": "For centuries the books of the Bible were copied separately, as Gospel books, Psalters and other volumes. The first complete Slavonic Bible was gathered in Novgorod under Archbishop Gennady; its copy is dated 1499. The first printed one was the Ostrog Bible of 1581, made under Prince Konstantin Ostrozhsky with the printer Ivan Fyodorov. Moscow reprinted it in 1663 with some corrections."
+        },
+        {
+          "h": "The revision"
+        },
+        {
+          "p": "In 1712 Peter the Great ordered the Slavonic Bible to be corrected against the Greek. The work started from the Moscow Bible of 1663 and went through several stages. In the last, from 1747 to 1750, the monk Varlaam, prefect of the Kiev Academy, with Gedeon and Iakov, compared the text with the Greek, and also with Latin and Hebrew, and translated Tobit and Judith anew from the Greek. The Bible came out at the end of 1751, and a second edition, with its misprints corrected, followed in 1756."
+        },
+        {
+          "h": "After it"
+        },
+        {
+          "p": "In 1876 the whole Bible was published in a Russian translation, the Synodal translation, for reading at home, while Church Slavonic stayed the language of worship. The Scripture of the service books did not simply follow the 1751 revision: in places it keeps older wording ([The books used today](story:today))."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Православная энциклопедия, s.v. Библия. IV. Переводы, Church Slavonic section (pravenc.ru/text/209473.html): Gennady's codex dated 1499; Ostrog Bible 1580–1581 with Prince Konstantin Ostrozhsky and Ivan Fyodorov; Moscow reprint of 1663; Peter's commission of 1712; Varlaam, prefect of the Kiev Academy, and Gedeon in 1747–1750 against Greek, Latin and Hebrew, with Tobit and Judith newly from the Greek; out at the end of 1751; 2nd edition 1756",
+          "Православная энциклопедия, s.v. Библия. IV. Переводы, Russian section (pravenc.ru/text/209473.html): the Synodal translation of 1876 for home reading, with Slavonic kept in worship",
+          "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): the reading text corrected from the Moscow edition of 1663; Varlaam, Gedeon and Iakov; afterwards the service books' Scripture diverged and is more archaic",
+          "Православная энциклопедия, s.v. Елизавета Петровна (pravenc.ru/text/189799.html): daughter of Peter I; the Bible out at the end of 1751"
+        ],
+        "date": "2026-12-17",
+        "hash": "68e98f22af2c81f8"
+      }
     },
     {
       "id": "today",
       "h": "The books used today",
       "blocks": [
         {
-          "p": "This section describes the service books and Bibles that churches use today and how they relate to the older texts."
+          "p": "Church Slavonic is still a language of worship: it is, for example, the main liturgical language of the Russian Orthodox Church, and the Old Believers worship in it too ([The Old Believers' books](story:old-believers)). This app compares the oldest manuscripts with the Elizabeth Bible of 1751, to show how the language changed between them."
+        },
+        {
+          "h": "What the app compares"
+        },
+        {
+          "ul": [
+            "**The old text**: Codex Marianus for the Gospels, with Codex Zographensis where Marianus is missing and for the Lord's Prayer, and the Sinai Psalter for the Psalms ([The oldest manuscripts](story:manuscripts)). They come from scholars' editions through the PROIEL and TOROT treebanks, which the Sources page lists.",
+            "**Today's text**: the Elizabeth Bible ([The Elizabeth Bible](story:elizabeth)), as the Ponomar project gives it, with its accents, breathings and titlos."
+          ]
+        },
+        {
+          "h": "Why the Elizabeth Bible"
+        },
+        {
+          "p": "Its Gospels and Psalms go back to the same old translation as the manuscripts, through the copies and revisions this story describes, so the two can be lined up verse by verse and word by word. It is complete, it is printed with all the marks of today's church books, and it is free to use as a digital text. The Scripture in today's service books is not always word for word the same: in places it keeps older wording."
+        },
+        {
+          "h": "Reading old and new together"
+        },
+        {
+          "p": "Turn on Today's text in the reader to see today's verse under the old one. In the course's readings, each difference between them is numbered and given one of five types (Sound and spelling, Marks, Forms, Words or Text) with a short explanation that links back to this story. For example, иже еси, \"which art\", in [Matthew 6:9](read:MATT.6.9@zogr) is и҆́же є҆сѝ today, a difference of Marks. [Chapter 1](chapter:1) teaches both pronunciations, so you can read the old text as scholars think it sounded and today's text as it is read in church."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Русская Православная Церковь (pravenc.ru/text/2661930.html): Church Slavonic its main liturgical language",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Старообрядчество (pravenc.ru/text/2896952.html): the Old Believers worship from the old printed books",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Библия. IV. Переводы (pravenc.ru/text/209473.html): the Elizabeth Bible's descent through the Gennady, Ostrog and Moscow 1663 Bibles",
+          "Orthodox Encyclopedia (pravenc.ru), s.v. Книжная справа (pravenc.ru/text/1841566.html): after the Bible's correction the service books' Scripture parted from the reading text and is more archaic",
+          "The data and app: the Ponomar Elizabeth Bible under GPL-3.0, with accents, breathings and titlos; Marianus, Zographensis and the Sinai Psalter as the old texts; PROIEL and TOROT on the Sources page; the Today's text switch; the five difference types in differences.ts; Matthew 6:9 иже еси against и҆́же є҆сѝ typed Marks"
+        ],
+        "date": "2026-12-17",
+        "hash": "270a123867026ff1"
+      }
     }
   ]
 }

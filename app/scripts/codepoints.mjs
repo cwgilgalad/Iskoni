@@ -53,17 +53,23 @@ export function codePoints(dataDir) {
 // A run of Slavonic letters with the marks on them, as the course check reads Slavonic (slavonicWords).
 const SLAVONIC = new RegExp(`[${CU}][${CU}\\p{M}]*`, "gu");
 
+/** Whether a value is the record of an AI's check, whose references the app never shows (src/lib/status.ts). */
+const aiRecord = (key, value) => key === "checked" && value?.by === "ai";
+
 function* strings(value) {
   if (typeof value === "string") yield value;
   else if (Array.isArray(value)) for (const v of value) yield* strings(v);
-  else if (value && typeof value === "object") for (const v of Object.values(value)) yield* strings(v);
+  else if (value && typeof value === "object") {
+    for (const [key, v] of Object.entries(value)) if (!aiRecord(key, v)) yield* strings(v);
+  }
 }
 
 /**
  * @param {string} contentDir our content, whose every .json file is read
  * @returns {{slavonic: Map<number, number>, other: Map<number, number>}}
  *   code point -> uses, in every string of the files: the runs of Slavonic letters with the marks written on them,
- *   and everything else. Keys are ids, not text, and are not read.
+ *   and everything else. Keys are ids, not text, and are not read. Nor is the record of an AI's check, since the app
+ *   shows a record's references only for a named specialist; a specialist's record is read.
  */
 export function contentCodePoints(contentDir) {
   const slavonic = new Map();

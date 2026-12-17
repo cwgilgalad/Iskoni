@@ -507,6 +507,17 @@ const storyShown = (): CheckData => {
   return { ...d, story: { ...d.story, sections: d.story.sections.map((x) => ({ ...x, status: "ai-checked" as const })) } };
 };
 
+/** The check's data with every section of the story a draft and its record gone, whatever the file's statuses. */
+const storyDrafts = (): CheckData => {
+  const d = checkData();
+  const sections = d.story.sections.map((x) => {
+    const draft = { ...x, status: "draft" as const };
+    delete draft.checked;
+    return draft;
+  });
+  return { ...d, story: { ...d.story, sections } };
+};
+
 test.skipIf(!hasData)("a story link names one of the story's sections", () => {
   const ch = clean();
   ch.lesson.blocks.push({ ul: ["[the sounds](story:sounds)", "[nothing](story:nowhere)", "[bad](story:Sounds)"] });
@@ -519,11 +530,12 @@ test.skipIf(!hasData)("a story link names one of the story's sections", () => {
 });
 
 test.skipIf(!hasData)("an item that isn't a draft doesn't link to a story section that is still a draft", () => {
-  // the real story is all drafts: the public build hides its sections, so the link would lead nowhere
+  // the story made all drafts: the public build hides drafts, so the link would lead nowhere
+  const drafts = storyDrafts();
   const ch = clean();
   ch.lesson.blocks.push({ p: "See [the sounds](story:sounds)." });
   item(ch, "vocative-of-lord").options[1].why = "See [the marks](story:marks).";
-  expect(problems(ch)).toEqual([
+  expect(checkChapter(stamp(ch) as CourseChapter, drafts)).toEqual([
     "chapter 3, lesson: links to the story's section sounds, which is still a draft",
     "chapter 3, vocative-of-lord: links to the story's section marks, which is still a draft",
   ]);
@@ -532,7 +544,7 @@ test.skipIf(!hasData)("an item that isn't a draft doesn't link to a story sectio
   delete ch.lesson.checked;
   item(ch, "vocative-of-lord").status = "draft";
   delete item(ch, "vocative-of-lord").checked;
-  expect(problems(ch)).toEqual([]);
+  expect(checkChapter(stamp(ch) as CourseChapter, drafts)).toEqual([]);
   const shown = clean();
   shown.lesson.blocks.push({ p: "See [the sounds](story:sounds)." });
   expect(checkChapter(stamp(shown) as CourseChapter, storyShown())).toEqual([]);
@@ -717,19 +729,20 @@ test.skipIf(!hasData)("a difference links to a section of the story", () => {
     "differences MATT 6, MATT 6.9 #2: the link chapter:31 names no chapter of the course",
   ]);
 
-  // a difference that isn't a draft can't name a section that is: the public build hides it
+  // a difference that isn't a draft can't name a section that is (here, with the story made all drafts): the public
+  // build hides it
   const checked = diffFile();
   checked.verses["MATT 6.9"][0].status = "ai-checked";
   checked.verses["MATT 6.9"][0].checked = ai;
   checked.verses["MATT 6.9"][1].more = "See [the marks](story:marks).";
-  expect(diffProblems(checked)).toEqual(["differences MATT 6, MATT 6.9 #1: links to the story's section sounds, which is still a draft"]);
+  expect(diffProblems(checked, commonFile(), storyDrafts())).toEqual(["differences MATT 6, MATT 6.9 #1: links to the story's section sounds, which is still a draft"]);
   // but may once the section is shown
   expect(diffProblems(checked, commonFile(), storyShown())).toEqual([]);
   // and a common note is held to the same
   const common = commonFile();
   common.notes.accents.status = "ai-checked";
   common.notes.accents.checked = { ...ai, hash: fingerprint(common.notes.accents) };
-  expect(checkCommon(common, checkData(), [])).toEqual(["differences common, accents: links to the story's section marks, which is still a draft", "differences common, accents: no difference uses this note"]);
+  expect(checkCommon(common, storyDrafts(), [])).toEqual(["differences common, accents: links to the story's section marks, which is still a draft", "differences common, accents: no difference uses this note"]);
 });
 
 test.skipIf(!hasData)("a difference's record, Slavonic and common note are checked", () => {

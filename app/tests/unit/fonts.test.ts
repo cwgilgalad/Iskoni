@@ -118,6 +118,26 @@ test("contentCodePoints puts runs of Slavonic letters and their marks in slavoni
   expect(n(other, "L")).toBe(0); // keys are not read
 });
 
+test("contentCodePoints skips the record of an AI's check, which the app never shows, and reads a specialist's", () => {
+  // э and → are in none of our fonts, nor are ԓ and ⇒
+  const record = (by: string, refs: string[]) => ({ by, ...(by === "specialist" ? { name: "A Reader" } : {}), refs, date: "2026-12-17", hash: "0000000000000000" });
+  const content = tmpDir({
+    "story.json": JSON.stringify({
+      sections: [
+        { id: "mission", h: "Mission", status: "ai-checked", checked: record("ai", ["\u044d \u2192"]) },
+        { id: "alphabets", h: "Alphabets", status: "checked", checked: record("specialist", ["\u0513 \u21d2"]) },
+      ],
+    }),
+  });
+  const { slavonic, other } = contentCodePoints(content);
+  const n = (uses: Map<number, number>, ch: string) => uses.get(ch.codePointAt(0)!) ?? 0;
+  expect(n(slavonic, "\u044d")).toBe(0);
+  expect(n(other, "\u2192")).toBe(0);
+  expect(n(slavonic, "\u0513")).toBe(1);
+  expect(n(other, "\u21d2")).toBe(1);
+  expect(n(other, "M")).toBe(1); // the section around the AI's record is still read
+});
+
 describe.skipIf(!existsSync(`${DATA}/catalog.json`))("the fonts cover every letter and mark in the data", () => {
   // Read inside the tests, so that a missing file fails them one by one.
   let loaded: { uses: ReturnType<typeof codePoints>; pinned: any; declared: Face[] } | undefined;
