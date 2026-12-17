@@ -206,6 +206,8 @@ test("a word of a verse with no links keeps the short note, and asks for no link
 });
 
 test("today's note passes axe at phone width", async ({ page }) => {
+  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
+  test.setTimeout(60_000);
   await serveLinks(page);
   await serveMeanings(page);
   await page.setViewportSize({ width: 320, height: 700 });
