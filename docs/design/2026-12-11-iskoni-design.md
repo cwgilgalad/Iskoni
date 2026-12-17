@@ -18,7 +18,7 @@ status: Approved 2026-12-11
 ## In short: read the oldest manuscripts, with help on every word
 
 - **What it is.** It's a free web app for learning Old Church Slavonic, the language of the oldest Slavonic manuscripts, by reading them: the Gospels, the Psalms, prayers and sermons. Every word has a note. A traditional course of about 30 chapters leads you in, and a few minutes of review a day keeps what you've learned.
-- **Old and new together.** Wherever a passage is still read in church, today's service-book text opens under it, with a note on every word. Each difference between the two is explained.
+- **Old and new together.** Wherever a passage is still read in church, the Church Slavonic Bible of 1751 (the Elizabeth Bible) opens under it, with a note on every word. Each difference between the two is explained.
 - **Who it's for.** It's for priests, laypeople and scholars, and for anyone interested in Orthodox theology, history and liturgy. They'll use it for prayer, for understanding the tradition, for preparing for catechesis, and for scholarship.
 - **How it's built.** It's a website that runs entirely in your browser, with no accounts, no server, and no ads or tracking. It works offline and installs on a phone like an app. It's built from free scholarly data, and hosting it costs nothing.
 - **What comes first.** Stage 1 covers the first 12 chapters (the alphabet, then nouns and prayer, with the Lord's Prayer and the Beatitudes) and a reader for all four Gospels and the Psalter.
@@ -116,7 +116,7 @@ The manuscripts were written in Glagolitic, the first Slavonic alphabet, except 
 
 | Source | What it gives | License |
 |---|---|---|
-| Ponomar project | The Elizabeth Bible of 1751, the Church Slavonic Bible read in services today, complete, with accents and the Gospel reading divisions (зачала). Also a table of the daily Gospel and Epistle through the Paschal cycle, and common prayers in Church Slavonic (for Stage 4). | GPL-3.0 |
+| Ponomar project | The Elizabeth Bible of 1751, the revised Church Slavonic Bible, complete, with accents and the Gospel reading divisions (зачала). The Scripture in today's service books keeps older wording in places, so the app calls this text the Elizabeth Bible, never the service books. Also a table of the daily Gospel and Epistle through the Paschal cycle, and common prayers in Church Slavonic (for Stage 4). | GPL-3.0 |
 | King James Version; World English Bible | Gospel translations, traditional and modern | Public domain (the King James text is under Crown copyright in the UK only) |
 | Brenton's English Septuagint (1851); its 2012 update (LXX2012) | Psalm translations, traditional and modern, numbered like the Slavonic Psalter | Public domain |
 | Patriarchal Text (Antoniades, 1904/1912) | Greek Gospel verses | Public domain |
@@ -166,7 +166,7 @@ The reading screen follows the mockup you approved ([open it](mockups/reading-v1
 
 - **The passage comes first, in large type.** Words you haven't learned have a faint dotted underline, and the dots fade as you learn each word.
 - **Tap a word** (or click it, or select it and press Enter) to open its note beside it. On a phone, the note slides up from the bottom. The short answer comes first: the meaning, the dictionary form, and the grammar in plain words. **More** adds the history of the form, the Greek word, the exact manuscript spelling, the same word in the other manuscript, and the sources.
-- **Three switches:** reading spelling or manuscript spelling; **Today's text**, which puts the service-book version under each verse; and **Interlinear**, which prints a short meaning under every word, for prayer and handouts. Words without a checked meaning show their Greek word there instead, marked as such.
+- **Three switches:** reading spelling or manuscript spelling; **Today's text**, which puts the Elizabeth Bible's verse under each verse; and **Interlinear**, which prints a short meaning under every word, for prayer and handouts. Words without a checked meaning show their Greek word there instead, marked as such.
 - **Translations stay hidden** until you ask for them, one verse at a time, so you try each verse yourself first.
 - **A guide note** with each reading gives one small task tied to the chapter's grammar.
 - **Words you tap join your review** automatically. This can be turned off.

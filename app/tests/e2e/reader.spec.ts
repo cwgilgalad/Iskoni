@@ -54,11 +54,11 @@ test("the Manuscript switch shows the edition's letters", async ({ page }) => {
   await expect(otche).toHaveText("Отьче");
 });
 
-test("Today's text puts the service-book verse under each verse", async ({ page }) => {
+test("Today's text puts the Elizabeth Bible's verse under each verse", async ({ page }) => {
   // the address can ask for it, as search results do, without changing the setting
   await page.goto("read/?c=PS.50&v=3&today=1");
   const v3 = row(page, "Psalm 50:3");
-  await expect(v3.locator(".today .label")).toHaveText("Today's service books (1751) [1]");
+  await expect(v3.locator(".today .label")).toHaveText("Elizabeth Bible (1751) [1]");
   await expect(page.getByRole("button", { name: "Today's text" })).toHaveAttribute("aria-pressed", "true");
 
   await page.goto("read/?c=MATT.6&v=9");
@@ -68,7 +68,7 @@ test("Today's text puts the service-book verse under each verse", async ({ page 
   await expect(page.getByRole("button", { name: "Today's text" })).toHaveAttribute("aria-pressed", "true");
   await expect(v9.locator(".today")).toContainText("на́шъ");
   // the same verse number in both, so no number in brackets
-  await expect(v9.locator(".today .label")).toHaveText("Today's service books (1751)");
+  await expect(v9.locator(".today .label")).toHaveText("Elizabeth Bible (1751)");
   await expect(page.locator(".row .today")).toHaveCount(34);
   expect((await saved(page)).today).toBe(true);
 });

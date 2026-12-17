@@ -20,7 +20,7 @@ import Word from "./Word";
 export type WordTarget = { kind: "old"; word: OldWord; ms: Manuscript } | { kind: "today"; word: ElisWord };
 
 export const GAP_NOTE = "No old text survives for this verse in the data. Today's text is shown instead.";
-export const TODAY_LABEL = "Today's service books (1751)";
+export const TODAY_LABEL = "Elizabeth Bible (1751)";
 
 type Props = {
   chapter: string;
