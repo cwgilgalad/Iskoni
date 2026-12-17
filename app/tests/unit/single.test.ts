@@ -1,7 +1,8 @@
 import { expect, test } from "vitest";
 import { singlePath } from "../../src/lib/standalone";
 import { appDefines } from "../../scripts/standalone.mjs";
-import { filePart, fileParts, inlineFonts, pageParts, pageTemplate, singleName } from "../../scripts/single.mjs";
+import { tmpDir } from "./helpers";
+import { filePart, fileParts, inlineFonts, notFaithful, pageParts, pageTemplate, singleName } from "../../scripts/single.mjs";
 
 test("in the one-file copy, each page is a query on the file itself", () => {
   expect(singlePath("")).toBe("?page=index");
@@ -85,4 +86,25 @@ test("a style sheet's fonts become data URLs, and any other root path is refused
   const b64 = (s: string) => Buffer.from(s).toString("base64");
   expect(out).toBe(`@font-face{src:url(data:font/woff2;base64,${b64("font:Monomakh.woff2")}) format("woff2")}@font-face{src:url("data:font/woff2;base64,${b64("font:Ponomar.woff2")}")}`);
   expect(() => inlineFonts("a{background:url(/icons/x.png)}", () => Buffer.alloc(0))).toThrow(/single/);
+});
+
+test("a file the one-file copy embeds must equal its source, whatever its kind, and a linked one must be embedded", () => {
+  const roots = {
+    data: tmpDir({ "treebank/LICENSE.txt": "CC BY-NC-SA 4.0", "treebank/a.json": "{}" }),
+    content: tmpDir({ "LICENSE.txt": "CC BY-SA 4.0" }),
+    fonts: tmpDir({ "Ponomar-OFL.txt": "OFL 1.1" }),
+  };
+  const held = (entries: Record<string, string>) => new Map(Object.entries(entries).map(([k, v]) => [k, Buffer.from(v)]));
+  const good = held({ "data/treebank/LICENSE.txt": "CC BY-NC-SA 4.0", "data/treebank/a.json": "{}", "content/LICENSE.txt": "CC BY-SA 4.0", "fonts/Ponomar-OFL.txt": "OFL 1.1", "version.json": "{}", "licenses.txt": "x" });
+  const linked = ["data/treebank/LICENSE.txt", "content/LICENSE.txt", "licenses.txt"];
+  expect(notFaithful(good, roots, linked)).toEqual([]);
+  // a stale notice, a stale font license and a notice with no source
+  const stale = held({ "data/treebank/LICENSE.txt": "old", "content/LICENSE.txt": "CC BY-SA 4.0", "fonts/Ponomar-OFL.txt": "old", "data/treebank/extra.txt": "?" });
+  expect(notFaithful(stale, roots, linked)).toEqual([
+    "data/treebank/LICENSE.txt is not its source's bytes",
+    "data/treebank/extra.txt has no source",
+    "fonts/Ponomar-OFL.txt is not its source's bytes",
+  ]);
+  // a linked file of the data that the file lacks
+  expect(notFaithful(held({ "content/LICENSE.txt": "CC BY-SA 4.0" }), roots, linked)).toEqual(["data/treebank/LICENSE.txt is linked but not in the file"]);
 });

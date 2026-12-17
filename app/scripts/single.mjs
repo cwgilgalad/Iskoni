@@ -7,7 +7,7 @@
 // Usage: node scripts/single.mjs   (run by `npm run single`; ISKONI_VERSION names the release, as in
 // iskoni-v0.1.0.html; ISKONI_DATA names the data folder, as for check-licenses.mjs)
 // Writes single/iskoni-<version>.html (single/iskoni-preview.html with no release).
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { gunzipSync, gzipSync } from "fflate";
@@ -123,6 +123,25 @@ export function notEmbedded(parts, source, dir) {
   });
 }
 
+/**
+ * What is wrong with the files the file embeds, by comparison with their sources, whatever their kind: each one
+ * from data/, content/ or fonts/ must be its source's exact bytes (`roots` names the three source folders), and each
+ * file of data/ or content/ that a page links (`linked`) must be embedded. version.json and licenses.txt are made
+ * by the build and have no source.
+ */
+export function notFaithful(parts, roots, linked) {
+  const problems = [];
+  for (const [path, bytes] of parts) {
+    const [dir, ...rest] = path.split("/");
+    if (!Object.hasOwn(roots, dir)) continue;
+    const source = join(roots[dir], ...rest);
+    if (!existsSync(source)) problems.push(`${path} has no source`);
+    else if (!readFileSync(source).equals(bytes)) problems.push(`${path} is not its source's bytes`);
+  }
+  for (const path of linked) if (/^(?:data|content)\//.test(path) && !parts.has(path)) problems.push(`${path} is linked but not in the file`);
+  return problems.sort();
+}
+
 /** The paths the pages link to the file page ("?page=file&f=…"), decoded. */
 export function linkedFiles(bodies) {
   return [...new Set(bodies.flatMap((body) => [...body.matchAll(/href="\?page=file&(?:amp;)?f=([^"]*)"/g)].map((m) => decodeURIComponent(m[1]))))];
@@ -183,11 +202,12 @@ async function main() {
   ].join("\n");
 
   const parts = fileParts(html);
+  const linked = linkedFiles(pages.map((page) => page.body));
   const data = resolve(app, process.env.ISKONI_DATA ?? "../build/data");
   problems.push(
     ...notEmbedded(parts, data, "data").filter((rel) => rel.endsWith(".json")).map((rel) => `data/${rel} is not in the file exactly`),
     ...notEmbedded(parts, resolve(app, "../content"), "content").filter((rel) => rel.endsWith(".json")).map((rel) => `content/${rel} is not in the file exactly`),
-    ...linkedFiles(pages.map((page) => page.body)).filter((path) => !parts.has(path)).map((path) => `${path} is linked but not in the file`),
+    ...notFaithful(parts, { data, content: resolve(app, "../content"), fonts: join(app, "public/fonts") }, linked),
   );
   const size = Buffer.byteLength(html);
   if (size >= LIMIT) problems.push(`the file is ${(size / 1e6).toFixed(1)} MB, past the ${LIMIT / 1e6} MB GitHub warns at`);
