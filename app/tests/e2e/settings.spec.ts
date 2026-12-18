@@ -102,9 +102,13 @@ test("settings changed before the page is ready are kept", async ({ page }) => {
   const tapped = page.getByRole("checkbox", { name: "Add words I tap to my review" });
   const dark = page.getByRole("radio", { name: "Dark" });
   const perDay = page.getByRole("combobox", { name: "New cards a day" });
-  await tapped.uncheck();
-  await dark.check();
-  await perDay.selectOption("30");
+  // DOM-level clicks, not uncheck/check: those wait for animation frames, and WebKit paints none while the island's code is held
+  await tapped.dispatchEvent("click");
+  await dark.dispatchEvent("click");
+  await perDay.selectOption("30"); // waits only for visible and enabled
+  await expect(tapped).not.toBeChecked();
+  await expect(dark).toBeChecked();
+  await expect(perDay).toHaveValue("30");
   release();
   // the theme attribute shows the island ran and saved
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
