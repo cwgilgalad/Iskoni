@@ -118,6 +118,34 @@ test("settings changed before the page is ready are kept", async ({ page }) => {
   await expect(perDay).toHaveValue("30");
 });
 
+test("a choice made on the reading screen isn't undone by Back to the settings page", async ({ page }) => {
+  // an engine may bring the page back from its own back-forward cache, where the island doesn't run again
+  await page.addInitScript(() => {
+    addEventListener("pageshow", (e) => {
+      if (e.persisted) (window as unknown as { restoredFromCache?: boolean }).restoredFromCache = true;
+    });
+  });
+  await page.goto("settings/");
+  await page.getByRole("radio", { name: "Manuscript" }).check();
+  await page.goto("read/?c=MATT.6");
+  const reading = page.getByRole("button", { name: "Reading spelling" });
+  await reading.click();
+  await expect(reading).toHaveAttribute("aria-pressed", "true");
+  await page.goBack();
+  const island = page.locator('astro-island[component-url*="Settings"]');
+  await expect(island).toBeAttached();
+  test.skip(await page.evaluate(() => "restoredFromCache" in window), "the page came back from the back-forward cache");
+  // the island has run once its element has lost the mark the server gave it
+  await expect(island).not.toHaveAttribute("ssr", /.*/);
+  const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem("iskoni.settings") ?? "{}").spelling);
+  await expect(page.getByRole("radio", { name: "Reading spelling" })).toBeChecked();
+  expect(await saved()).toBe("reading");
+  await page.reload();
+  await expect(island).not.toHaveAttribute("ssr", /.*/);
+  await expect(page.getByRole("radio", { name: "Reading spelling" })).toBeChecked();
+  expect(await saved()).toBe("reading");
+});
+
 test.describe("at 320 pixels wide", () => {
   test.use({ viewport: { width: 320, height: 640 } });
   test("the settings page fits", async ({ page }) => {

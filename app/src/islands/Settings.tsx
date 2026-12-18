@@ -114,7 +114,8 @@ export default function Settings() {
 
   return (
     <>
-    <form class="settings" ref={form} onSubmit={(e) => e.preventDefault()}>
+    {/* autocomplete off: the browser neither saves nor restores these controls, so an old choice it would restore isn't taken for a new one */}
+    <form class="settings" autocomplete="off" ref={form} onSubmit={(e) => e.preventDefault()}>
       <p class="soft">Saved on this device only, and used at once.</p>
       <Choice legend="Text size" name="size" options={SIZES} value={s.size} onPick={(v) => change({ size: v as Saved["size"] })} />
       <Choice legend="Theme" name="theme" options={THEMES} value={s.theme} onPick={(v) => change({ theme: v as Saved["theme"] })} />
