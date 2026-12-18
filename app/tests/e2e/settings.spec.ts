@@ -90,6 +90,34 @@ test("the review settings are kept", async ({ page }) => {
   await expect(perDay).toHaveValue("30");
 });
 
+test("settings changed before the page is ready are kept", async ({ page }) => {
+  // hold the island's code back, so the form is changed before the island runs
+  let release!: () => void;
+  const held = new Promise<void>((resolve) => (release = resolve));
+  await page.route("**/_astro/Settings.*.js", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("settings/", { waitUntil: "domcontentloaded" });
+  const tapped = page.getByRole("checkbox", { name: "Add words I tap to my review" });
+  const dark = page.getByRole("radio", { name: "Dark" });
+  const perDay = page.getByRole("combobox", { name: "New cards a day" });
+  await tapped.uncheck();
+  await dark.check();
+  await perDay.selectOption("30");
+  release();
+  // the theme attribute shows the island ran and saved
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await expect(tapped).not.toBeChecked();
+  await expect(dark).toBeChecked();
+  await expect(perDay).toHaveValue("30");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await expect(tapped).not.toBeChecked();
+  await expect(dark).toBeChecked();
+  await expect(perDay).toHaveValue("30");
+});
+
 test.describe("at 320 pixels wide", () => {
   test.use({ viewport: { width: 320, height: 640 } });
   test("the settings page fits", async ({ page }) => {
