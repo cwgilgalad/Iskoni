@@ -65,7 +65,8 @@ test.describe("with the service worker", () => {
   });
 
   test("offline, a chapter not yet written says it is being written", async ({ page, context }) => {
-    await page.goto("chapter/?n=1&s=lesson");
+    // chapter 12 is the last chapter to be written: once it is, this test must change
+    await page.goto("chapter/?n=12&s=lesson");
     await expect(page.getByText("This lesson is being written.")).toBeVisible();
     await controlled(page);
     await context.setOffline(true);

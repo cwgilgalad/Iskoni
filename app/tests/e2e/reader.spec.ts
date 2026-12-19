@@ -124,7 +124,7 @@ test("in the Psalter, Interlinear marks the Greek a word usually translates", as
   await expect(pairs.nth(0).locator('.gk [lang="grc"]')).toHaveText(ELEEO);
   await expect(pairs.nth(3).locator("button.w")).toHaveText("по");
   await expect(pairs.nth(3).locator(".gk")).toHaveCount(0);
-  await expect(page.locator(".legend")).toContainText("≈");
+  await expect(page.locator(".legend").first()).toContainText("≈");
 });
 
 test("a translation stays hidden until asked", async ({ page }) => {

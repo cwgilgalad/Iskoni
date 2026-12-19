@@ -69,6 +69,7 @@ test("the Words step says nothing of our meanings when none is shown", async ({ 
 });
 
 test("a chapter's new words join the review", async ({ page }) => {
+  await serveMeanings(page, { schema: 1, words: {} });
   const n = COURSE.chapters["1"].length;
   await page.goto("chapter/?n=1&s=words");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(OUTLINE.chapters[0].title);
@@ -92,6 +93,8 @@ test("a chapter's new words join the review", async ({ page }) => {
 });
 
 test("a chapter with no content file says its lesson is being written", async ({ page }) => {
+  // chapter 1's file is written now, so here it answers 404, as an unwritten chapter's does
+  await page.route("**/content/course/01.json", (route) => route.fulfill({ status: 404 }));
   await page.goto("chapter/?n=1");
   await expect(page).toHaveTitle(`${OUTLINE.chapters[0].title} · Chapter 1 · Iskoni`);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(OUTLINE.chapters[0].title);
