@@ -1,1 +1,97 @@
-{"schema": 1, "notes": {}}
+{
+  "schema": 1,
+  "notes": {
+    "accents": {
+      "t": "marks",
+      "text": "Today's text marks the stress of nearly every word with an accent, and a vowel at the start of a word with a breathing, which isn't pronounced. The old manuscripts have almost none of these marks.",
+      "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel, ꙋ for оу inside a word, and є for е.",
+      "story": "marks",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §9 p. 10 (archive.org, handbuchderaltb00leskuoft, djvu text): the manuscripts write no accent marks",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): accents and breathings taken over from Greek writing, used by rule from the 14th c. and settled around 1700; today's alphabet has doublets such as о–ѻ–ѡ and и–і–ѵ, spelled by rule",
+          "Православная энциклопедия, s.v. Е (pravenc.ru/text/180843.html): є at the start of a word and е elsewhere, one letter; є҆ди́нъ, written with a breathing, given as [jэ] with no further sound",
+          "Православная энциклопедия, s.v. И (pravenc.ru/text/200119.html) and s.v. О (pravenc.ru/text/2578023.html): і said like и, written before vowels; ѻ and ѡ said like о",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ы and Оу (archive.org B-001-027-578-ALL, djvu text): ы is ꙑ; оу and ꙋ are two shapes of u",
+          "The data: today's text accents nearly every word and puts a breathing on a word's first vowel (и҆здале́ча, ѻ҆́чїю), with ꙋ only inside words; the old texts carry almost none of these marks; story marks is the right link"
+        ],
+        "date": "2026-12-18",
+        "hash": "525da409c3e67c0c"
+      }
+    },
+    "nasals": {
+      "t": "sound",
+      "text": "The old nasal vowels were lost in Russian speech, and today's text spells these words as they came to be said: ѫ, once a nasal o, as ꙋ, said oo, and ѩ, a nasal e with a y sound before it, as ѧ, said ya.",
+      "more": "At the start of a word today's text writes оу for ѫ, and ѧ or ꙗ for ѩ. It writes ю for ѭ, a nasal o with a y sound before it, and keeps ѧ for the plain nasal e, also said ya.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 and §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѫ a nasal o, ѧ a nasal e, ѭ and ѩ the same with j before them",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u] and [ę] became ['a], so ѫ (ѭ) came to stand for [u] ([ju]) and ѧ (ѩ) for ['a] ([ja]), and scribes mixed ѫ with оу, ѭ with ю, ѧ with ꙗ",
+          "The data: the build's links pair old ѫ inside a word with today's ꙋ (бѫди → бꙋ́ди) and at the start with оу (ѫдицѫ → ᲂу҆́дицꙋ), ѩ with ѧ inside (стоѩ → стоѧ̀) and with ѧ or ꙗ at the start (ѩзꙑкъ → ѧ҆зы́къ, ꙗ҆зы́къ), ѭ with ю (глаголѭтъ → глаго́лютъ), and ѧ with ѧ (глаголѧ → глаго́лѧ); story sounds is the right link"
+        ],
+        "date": "2026-12-18",
+        "hash": "f489b33ea6b0892d"
+      }
+    },
+    "imperfect": {
+      "t": "forms",
+      "text": "The same form, the imperfect, with a shorter ending. The old imperfect has two vowels together in its ending, as in -ѣаше, -ꙗаше and -ааше; today's text has one, as in -ѧше and -аше.",
+      "more": "The imperfect tells of an action in the past that went on for a time or was repeated.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §§94–95 pp. 134–135 (archive.org, handbuchderaltb00leskuoft, djvu text): the imperfect endings -ахъ, -ѣахъ, -аахъ, the two vowels contracted to one in all sources as a younger stage",
+          "Leskien, Handbuch (1922), §150 p. 172 (archive.org): the imperfect presents a past action as going on",
+          "The data: хотѣаше and биꙗаше beside today's хотѧ́ше and бїѧ́ше (Luke 18:13); Marianus отъпоуштааше in Mark 15:6, a release repeated at every feast, shows the imperfect for a repeated action",
+          "Open question 7: the link to story recensions is right, since the shorter ending is a later stage of speech that the scribes wrote down, as that section describes, and not a correction against the Greek"
+        ],
+        "date": "2026-12-18",
+        "hash": "e016a2a6f062a718"
+      }
+    },
+    "jers": {
+      "t": "sound",
+      "text": "The old short vowels ъ and ь were lost in speech in many places, and inside a word today's text usually leaves them out there. Where they stayed, they became full vowels, which today's text writes о for ъ and е for ь.",
+      "more": "At the end of a word today's text still writes ъ, as in хлѣ́бъ, \"bread\", or ь, as in Мыта́рь, \"publican\", but neither is said there as a vowel.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь were lost in many places, with о and е where a syllable closed",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped and strong ones became о and е; at the end of a word Church Slavonic writes ь after a soft consonant and ъ after a hard one, and says neither",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): in today's Church Slavonic ъ and ь only mark a consonant as hard or soft; where they once stood inside a word, о and е now come and go (со́нъ, сна̀)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 notes * and ** (azbyka.ru, load-chapter/25457/0): ъ and ь have no sound of their own and mark the consonant before them as hard or soft",
+          "The data: today's хлѣ́бъ, 38 times (its lexicon entry, usually ἄρτος, which Dodson glosses as bread), and Мыта́рь (LUKE.18.13:1); the note links to story sounds, which tells of the short vowels and of final ъ in хлѣ́бъ"
+        ],
+        "date": "2026-12-19",
+        "hash": "49835f2f40ff6f4c"
+      }
+    },
+    "titlo": {
+      "t": "marks",
+      "text": "Today's text writes some words short, under a titlo, and they are read in full. The old manuscripts shorten words too, but not always the same words or in the same way, and this app's reading spelling writes them out.",
+      "more": "[Chapter 2](chapter:2) teaches the titlo and the words most often written under it.",
+      "story": "marks",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §4 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): a stroke over a word marks it as written short",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): the titlo among the marks taken over from Greek writing",
+          "The data: Marianus б҃же and г҃лѧ (598856, 598854) written short and spelled out in the reading spelling, милостивъ (598857) in full; today's бж҃е and млⷭ҇тивъ, each with its full reading (бо́же, ми́лостивъ), and глаго́лѧ in full: other words, shortened in other ways; story marks is the right link",
+          "The course outline (content/course/outline.json): chapter 2 covers marks and abbreviations, the titlo and the holy names"
+        ],
+        "date": "2026-12-18",
+        "hash": "1a562388f108d39b"
+      }
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 18",
+  "verses": {
+    "LUKE 18.13": [
+      {
+        "n": [
+          "LUKE.18.13:1",
+          "LUKE.18.13:8",
+          "LUKE.18.13:11",
+          "LUKE.18.13:16"
+        ],
+        "o": [
+          "marianus:797219",
+          "marianus:797225",
+          "marianus:797228",
+          "marianus:598854"
+        ],
+        "is": "accents",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §9 p. 10 (archive.org, handbuchderaltb00leskuoft, djvu text): the manuscripts write no accent marks",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): accents and breathings taken over from Greek writing, used by rule from the 14th c. and settled around 1700; today's alphabet has doublets such as о–ѻ–ѡ and и–і, spelled by rule",
+            "Православная энциклопедия, s.v. И (pravenc.ru/text/200119.html) and s.v. О (pravenc.ru/text/2578023.html): і said [и] and written before vowels; ѻ at the start of words, said [o]",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ы (archive.org B-001-027-578-ALL, djvu text): ы is the letter ꙑ",
+            "The data: мꙑтарь, очию, небо, глаголѧ (797219, 797225, 797228, 598854) beside today's Мыта́рь, ѻ҆́чїю, не́бо, глаго́лѧ (LUKE.18.13:1, :8, :11, :16), the same words differing only in marks and letter shapes; the note accents links to story marks, which tells of accents and breathings"
+          ],
+          "date": "2026-12-18",
+          "hash": "610ace678469760b"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:2"
+        ],
+        "o": [
+          "marianus:797218"
+        ],
+        "t": "words",
+        "text": "Two words that join this sentence to the one before, \"and\" or \"but\". The old text has а at the head of the sentence; today's text has же, which stands second. Tischendorf's Greek text, to which the old words are linked, has δέ, also second: ὁ δὲ τελώνης. The Patriarchal Text, the Greek shown beside the verse, has Καὶ ὁ τελώνης.",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus а (797218) heads the sentence and is linked to Tischendorf's δὲ (greek-nt:336404), in ὁ δὲ τελώνης; today's же stands second (LUKE.18.13:2, Мыта́рь же); the Patriarchal Text shown with the verse reads Καὶ ὁ τελώνης; Dodson glosses δέ as but or and",
+            "Leskien, Handbuch (1922), Glossar s.v. а and s.v. же (archive.org, handbuchderaltb00leskuoft, djvu text): both conjunctions meaning but, for δέ",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Же (archive.org B-001-027-578-ALL, djvu text): and, but",
+            "The story section revisions tells how the books were corrected again and again, most often against the Greek, so it is the right link for one word put in place of another; the type words is right"
+          ],
+          "date": "2026-12-19",
+          "hash": "3f5adf182bae300e"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:3"
+        ],
+        "o": [
+          "marianus:797220"
+        ],
+        "t": "forms",
+        "text": "The same word, \"afar off\", with another ending: -е in the old text, -а in today's. Today's text also writes it as one word, with a breathing and an accent.",
+        "more": "In this app's texts the old manuscripts always end it in -е, and today's text always in -а.",
+        "story": "recensions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the old texts end this word in -е every time (Marianus из далече 10 times and издалече twice, Zographensis twice, the Sinai Psalter three times), today's text in -а every time (и҆здале́ча 14 times, with a breathing and an accent); Marianus writes it as two words in Luke 18:13 (797220)",
+            "Срезневский, Материалы для словаря древнерусского языка, т. 1, s.v. ДАЛЕЧЬ, and т. 3, Дополнения, s.v. ДАЛЕЧЕ and *издалече (archive.org I.I.Sreznevsky.DrevnerusskySlovar, djvu text): изъ далеча in Russian books from the 11th c. on (Изборник 1073, the Ostromir Gospel's Luke 23:49), beside издалече",
+            "Open question 7: the link to story recensions is right, since the -а form is that of the Russian books, which the recensions section describes as fitted to their scribes' speech and forms, and not a correction against the Greek"
+          ],
+          "date": "2026-12-18",
+          "hash": "5e6240b8feed8a8c"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:4",
+          "LUKE.18.13:15",
+          "LUKE.18.13:19"
+        ],
+        "o": [
+          "marianus:797221",
+          "marianus:598853",
+          "marianus:598858"
+        ],
+        "is": "nasals",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §2 pp. 5–6 and §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѫ a nasal o, ѧ a nasal e, ѩ the iotated nasal e",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u] and [ę] became ['a], and the scribes' spelling followed",
+            "The data: стоѩ, своѩ, бѫди (797221, 598853, 598858) beside today's стоѧ̀, своѧ̑, бꙋ́ди (LUKE.18.13:4, :15, :19); the note nasals links to story sounds, which tells of the nasal vowels"
+          ],
+          "date": "2026-12-18",
+          "hash": "9a1d8e18880d8ac9"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:6",
+          "LUKE.18.13:13"
+        ],
+        "o": [
+          "marianus:797223",
+          "marianus:598851"
+        ],
+        "is": "imperfect",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §§94–95 pp. 134–135 (archive.org, handbuchderaltb00leskuoft, djvu text): the uncontracted imperfect in -ѣаше and -ꙗаше, the contracted one a younger stage; Zographensis and Marianus mostly uncontracted (Marianus биꙗаше cited)",
+            "The data: хотѣаше and биꙗаше (797223, 598851) beside today's хотѧ́ше and бїѧ́ше (LUKE.18.13:6, :13), all tagged 3rd singular imperfect; the note imperfect links to story recensions (open question 7, answered under common:imperfect)"
+          ],
+          "date": "2026-12-18",
+          "hash": "0c60d5e4bbdff78a"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:9",
+          "LUKE.18.13:12",
+          "LUKE.18.13:20"
+        ],
+        "o": [
+          "marianus:797226",
+          "marianus:598850",
+          "marianus:598859"
+        ],
+        "is": "jers",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь lost in many places by the 11th–12th c. (мьнѣ spoken mne), with o and e where the syllable closed (von from вънъ)",
+            "The data: възвести, нъ, мьнѣ (797226, 598850, 598859) beside today's возвестѝ, но, мнѣ̀ (LUKE.18.13:9, :12, :20); the note jers links to story sounds, which tells of the short vowels (the note's own fault is under common:jers and does not touch these pairs)"
+          ],
+          "date": "2026-12-18",
+          "hash": "e09ccaabd308646f"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:14"
+        ],
+        "o": [
+          "marianus:598852"
+        ],
+        "t": "sound",
+        "text": "The word for \"breast\". The old text writes ъ after р; today's text has е before it, пє́рси, the way Russian speech came to say words like this one.",
+        "story": "recensions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Срезневский, Материалы для словаря древнерусского языка, т. 2, s.v. ПЬРСИ (archive.org I.I.Sreznevsky.DrevnerusskySlovar, djvu text): Old Russian пьрси, пьрьси, прьси, and later перси, перьсемъ, персехъ",
+            "Leskien, Handbuch (1922), Glossar s.v. прьси (archive.org, handbuchderaltb00leskuoft, djvu text): breast",
+            "The data: Marianus пръси (598852) beside today's пє́рси (LUKE.18.13:14); story recensions tells how scribes fitted the books to their own speech"
+          ],
+          "date": "2026-12-18",
+          "hash": "5c755b74165222b4"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:17",
+          "LUKE.18.13:18"
+        ],
+        "o": [
+          "marianus:598856",
+          "marianus:598857"
+        ],
+        "is": "titlo",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §4 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): a stroke over a word marks it as written short",
+            "The data: Marianus writes б҃же (598856, read боже) under a titlo and милостивъ (598857) in full; today's text writes бж҃е and млⷭ҇тивъ, read бо́же and ми́лостивъ (LUKE.18.13:17, :18); the note titlo links to story marks, which tells of the titlo"
+          ],
+          "date": "2026-12-18",
+          "hash": "c33bba4e56045ae3"
+        }
+      },
+      {
+        "n": [
+          "LUKE.18.13:21"
+        ],
+        "o": [
+          "marianus:598860"
+        ],
+        "t": "sound",
+        "text": "The short vowel ъ after ш was lost in speech, and today's text leaves it out. Today's text also writes the last sound as ꙋ, where the old text writes оу: two spellings of the one sound oo.",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь lost in open inner syllables by the 11th–12th c.",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Оу (archive.org B-001-027-578-ALL, djvu text): оу and ꙋ, two shapes, both said u",
+            "The data: Marianus грѣшъникоу (598860) beside today's грѣ́шникꙋ (LUKE.18.13:21); story sounds tells of the short vowels"
+          ],
+          "date": "2026-12-18",
+          "hash": "e08a9497c4b6400e"
+        }
+      }
+    ]
+  }
+}

@@ -1,4 +1,297 @@
 {
   "schema": 1,
-  "words": {}
+  "words": {
+    "L0d759a5555": {
+      "short": "merciful",
+      "more": "In [Luke 18:13](read:LUKE.18.13@marianus) милостивъ бѫди, \"be merciful\", stands for one Greek verb, ἱλάσθητι; elsewhere it renders the adjectives ἐλεήμων and οἰκτίρμων.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. милостивъ (archive.org, handbuchderaltb00leskuoft, djvu text): merciful, full of pity",
+          "The data: милостивъ linked to ἐλεήμων (Zographensis, Matthew 5:7) and οἰκτίρμων (Marianus, Luke 6:36), and with бѫди in Luke 18:13 to the verb ἱλάσθητι (Tischendorf); seven times in the Sinai Psalter (e.g. Psalms 102:8, 144:8) of the Lord; the King James Version of Luke 18:13 has \"be merciful\""
+        ],
+        "date": "2026-12-18",
+        "hash": "d26b6d788db1b3b8"
+      }
+    },
+    "L252701ea6a": {
+      "short": "I",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. азъ (archive.org, handbuchderaltb00leskuoft, djvu text): I",
+          "The data: азъ linked to ἐγώ 827 times; мьнѣ, its dative, in Luke 18:13 (marianus:598859, tagged 1st person singular dative)"
+        ],
+        "date": "2026-12-18",
+        "hash": "6cff679e0a8a7055"
+      }
+    },
+    "L2c3ee644a1": {
+      "short": "to be; to become",
+      "more": "It renders Greek εἰμί, \"be\", and often γίγνομαι, \"become, come to pass\": бꙑстъ, \"it came to pass\". бѫди is its command form, \"be\".",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. бꙑти (archive.org, handbuchderaltb00leskuoft, djvu text): to become, to be; бꙑстъ, it happened",
+          "The data: бꙑти linked to εἰμί 1,356 and γίγνομαι 339 times; its form бꙑстъ linked to γίγνομαι 138 times; бѫди tagged 2nd person singular imperative in Luke 18:13 (marianus:598858)"
+        ],
+        "date": "2026-12-18",
+        "hash": "83125e0f4edf6184"
+      }
+    },
+    "L2c9314fdda": {
+      "short": "one's own; his, her, their",
+      "more": "It usually points back to the subject: пръси своѩ, \"his breast\", is the publican's own breast ([Luke 18:13](read:LUKE.18.13@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §78 and Glossar s.v. свои (archive.org, handbuchderaltb00leskuoft, djvu text): the reflexive possessive, one's own (Latin suus)",
+          "The data: свои mostly linked to forms of αὐτός (366 times); Luke 18:13 пръси своѩ for στῆθος αὐτοῦ, the publican beating his own breast"
+        ],
+        "date": "2026-12-18",
+        "hash": "5e7a65c79b9566fb"
+      }
+    },
+    "L2ce5d15f97": {
+      "short": "to say, to speak",
+      "more": "It renders Greek λέγω, \"say\", and λαλέω, \"speak\". Its participle глаголѧ, \"saying\", often brings in the words someone speaks, as in [Luke 18:13](read:LUKE.18.13@marianus).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. глаголати (archive.org, handbuchderaltb00leskuoft, djvu text): to speak, to talk",
+          "The data: глаголати linked to λέγω 1,072 and λαλέω 143 times; глаголѧ in Luke 18:13 (marianus:598854), a present participle for λέγων, brings in the prayer"
+        ],
+        "date": "2026-12-18",
+        "hash": "a09c035fd10e36f1"
+      }
+    },
+    "L2fc662eb8c": {
+      "short": "tax collector, publican",
+      "more": "It renders Greek τελώνης, a man who collected taxes and tolls; the King James Version calls him a \"publican\".",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. мꙑтарь (archive.org, handbuchderaltb00leskuoft, djvu text): tax collector",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Мытарь (archive.org B-001-027-578-ALL, djvu text): a collector of taxes, for τελώνης, citing Luke 18:11, 13",
+          "The data: мꙑтарь linked to τελώνης 24 times; the King James Version calls him a publican (Luke 18:10, 11, 13); Dodson (the data's greek-lexicon) glosses τελώνης as a tax collector"
+        ],
+        "date": "2026-12-18",
+        "hash": "9bd80c6ab928e038"
+      }
+    },
+    "L3ce72af343": {
+      "short": "heaven; the sky",
+      "more": "It renders Greek οὐρανός, both the sky above and heaven.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. небо (archive.org, handbuchderaltb00leskuoft, djvu text): heaven, sky",
+          "The data: небо linked to οὐρανός 115 times; Luke 18:13 на небо, \"unto heaven\" (King James Version); Dodson (the data's greek-lexicon) glosses οὐρανός as both the sky and heaven"
+        ],
+        "date": "2026-12-18",
+        "hash": "dfca75d30d4960be"
+      }
+    },
+    "L3f604e578a": {
+      "short": "breast, chest",
+      "more": "It is plural in form but names one person's breast, as Greek στῆθος does in the singular.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. прьси (archive.org, handbuchderaltb00leskuoft, djvu text): breast, a feminine noun used only in the plural",
+          "Срезневский, Материалы для словаря древнерусского языка, т. 2, s.v. ПЬРСИ (archive.org I.I.Sreznevsky.DrevnerusskySlovar, djvu text): breast, with the Ostromir Gospel's Luke 18:13 for στῆθος",
+          "The data: пръси linked to the singular στῆθος all 4 times (Luke 18:13, 23:48; John 13:25, 21:20)"
+        ],
+        "date": "2026-12-18",
+        "hash": "69763cfb284366ef"
+      }
+    },
+    "L4c2383cef7": {
+      "short": "and, but",
+      "more": "It renders Greek δέ, and sometimes καί. It joins a sentence to what goes before, often with a contrast: а мꙑтарь, \"and the publican\" ([Luke 18:13](read:LUKE.18.13@marianus)), set against the Pharisee of the verses before.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. а (archive.org, handbuchderaltb00leskuoft, djvu text): but, for δέ",
+          "The data: а linked to δέ 135 and καί 46 times; Luke 18:13 а мꙑтарь (marianus:797218) for ὁ δὲ τελώνης in Tischendorf, after the Pharisee's prayer of 18:11–12; Dodson (the data's greek-lexicon) glosses δέ as but or and"
+        ],
+        "date": "2026-12-18",
+        "hash": "57daebe105d2d224"
+      }
+    },
+    "L64172491a5": {
+      "short": "from afar, afar off",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, т. 3, Дополнения, s.v. *издалече (archive.org I.I.Sreznevsky.DrevnerusskySlovar, djvu text): from afar, with the Ostromir Gospel's Mark 14:54 and Luke 17:12 (μακρόθεν)",
+          "Leskien, Handbuch (1922), Glossar s.v. далече (archive.org, handbuchderaltb00leskuoft, djvu text): far",
+          "The data: издалече linked to μακρόθεν 12 times; the King James Version of Luke 18:13 has \"afar off\""
+        ],
+        "date": "2026-12-18",
+        "hash": "84d205a363752f37"
+      }
+    },
+    "L674cbe41ab": {
+      "short": "not",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. не (archive.org, handbuchderaltb00leskuoft, djvu text): not",
+          "The data: не linked to οὐ 769 and μή 368 times"
+        ],
+        "date": "2026-12-18",
+        "hash": "8308cd687fe1936a"
+      }
+    },
+    "L71321f6487": {
+      "short": "to beat, to strike",
+      "more": "It renders Greek τύπτω, \"strike\", and δέρω, \"beat\". To beat one's breast, as the publican does, is a gesture of sorrow, as in [Luke 23:48](read:LUKE.23.48@marianus).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. бити (archive.org, handbuchderaltb00leskuoft, djvu text): to beat, to strike",
+          "The data: бити linked to δέρω 10 and τύπτω 8 times; Luke 18:13 биꙗаше пръси своѩ and Luke 23:48 биѭште пръси своѩ, both for beating the breast (τύπτω), in 23:48 the crowd's grief at the cross"
+        ],
+        "date": "2026-12-18",
+        "hash": "a1c9d39da0173d6a"
+      }
+    },
+    "L7a20fd2fd6": {
+      "short": "to want, to be willing",
+      "more": "With another verb it means \"to want to\" or \"will\": не хотѣаше … възвести, \"would not lift up\" ([Luke 18:13](read:LUKE.18.13@marianus)). It can also mean \"to be about to\", for Greek μέλλω.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. хотѣти (archive.org, handbuchderaltb00leskuoft, djvu text): to want, often for μέλλειν",
+          "The data: хотѣти linked to ἐθέλω 124 and μέλλω 22 times; Luke 18:13 не хотѣаше … възвести for οὐκ ἤθελεν … ἐπᾶραι, \"would not lift up\" (King James Version)"
+        ],
+        "date": "2026-12-18",
+        "hash": "d304ea2639bfc030"
+      }
+    },
+    "L8ec9f1516d": {
+      "short": "God; a god",
+      "more": "It renders Greek θεός. боже is the form for calling on God, \"O God\", as in the publican's prayer.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. богъ (archive.org, handbuchderaltb00leskuoft, djvu text): God",
+          "The data: богъ linked to θεός 172 times; боже in Luke 18:13 (marianus:598856) tagged vocative, for ὁ θεός; plural gods in the Sinai Psalter (e.g. Psalms 81:1, 95:5)"
+        ],
+        "date": "2026-12-18",
+        "hash": "638fdb1cfeed1ffb"
+      }
+    },
+    "La2d8c6e697": {
+      "short": "eye",
+      "more": "Eyes come in pairs, so the old language uses the dual, the form for two: очи, \"the eyes\", and очию, as in [Luke 18:13](read:LUKE.18.13@marianus).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §38 p. 67 and Glossar s.v. око (archive.org, handbuchderaltb00leskuoft, djvu text): eye, with the dual очи, очию, очима",
+          "The data: око linked to ὀφθαλμός 80 times; очию in Luke 18:13 (marianus:797225) tagged dual genitive"
+        ],
+        "date": "2026-12-18",
+        "hash": "50ee0d575fa5e3a8"
+      }
+    },
+    "La6272fd0ee": {
+      "short": "to lift up; to lead up",
+      "more": "With очи, \"eyes\", it means to look up (Greek ἐπαίρω); with a person, to lead up, as onto a mountain (Greek ἀνάγω, ἀναφέρω).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. възвести (archive.org, handbuchderaltb00leskuoft, djvu text): to lead up; with очи, to lift up the eyes (ἐπαίρειν)",
+          "The data: възвести linked to ἐπαίρω 7, ἀνάγω 2 and ἀναφέρω 2 times; Luke 18:13 очию възвести for ἐπᾶραι τοὺς ὀφθαλμούς; Matthew 17:1, Mark 9:2 (ἀναφέρω) and Luke 4:5 (ἀνάγω), leading someone up a high mountain"
+        ],
+        "date": "2026-12-18",
+        "hash": "afb56fa65c0fe6d2"
+      }
+    },
+    "Lc33019d196": {
+      "short": "to stand",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. стоꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): to stand",
+          "The data: стоꙗти linked to ἵστημι 44 times; стоѩ in Luke 18:13 (marianus:797221) for ἑστώς, \"standing\" (King James Version)"
+        ],
+        "date": "2026-12-18",
+        "hash": "6e8411a11559962d"
+      }
+    },
+    "Le151456374": {
+      "short": "on, onto, to; against",
+      "more": "With the accusative it says where to, as in на небо, \"unto heaven\" ([Luke 18:13](read:LUKE.18.13@marianus)), or against whom. With the locative it says where: on, at.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. на (archive.org, handbuchderaltb00leskuoft, djvu text): with the locative where, with the accusative where to, and also against",
+          "The data: на linked to ἐπί 286 and εἰς 155 times; Luke 18:13 на небо, accusative, for εἰς τὸν οὐρανόν, \"unto heaven\""
+        ],
+        "date": "2026-12-18",
+        "hash": "b379bb181113363a"
+      }
+    },
+    "Le252a6b18e": {
+      "short": "not even; nor",
+      "more": "It renders Greek οὐδέ, \"not even\": ни очию, \"not so much as his eyes\" ([Luke 18:13](read:LUKE.18.13@marianus)). Repeated, ни … ни means \"neither … nor\".",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. ни (archive.org, handbuchderaltb00leskuoft, djvu text): not even, for οὐδέ; ни … ни, neither … nor",
+          "The data: ни linked to οὐδέ 26 times; Luke 18:13 ни очию for οὐδὲ τοὺς ὀφθαλμούς, \"not … so much as his eyes\" (King James Version)"
+        ],
+        "date": "2026-12-18",
+        "hash": "2146fc053b36f4a6"
+      }
+    },
+    "Lecdb2b007f": {
+      "short": "but",
+      "more": "It renders Greek ἀλλά, a strong \"but\" that sets one thing against another, often after a \"not\": не хотѣаше … нъ биꙗаше, \"would not … but smote\" ([Luke 18:13](read:LUKE.18.13@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. нъ (archive.org, handbuchderaltb00leskuoft, djvu text): but, rather",
+          "The data: нъ linked to ἀλλά 238 times; Luke 18:13 не хотѣаше … нъ биꙗаше for οὐκ ἤθελεν … ἀλλ' ἔτυπτεν, \"would not … but smote\" (King James Version)"
+        ],
+        "date": "2026-12-18",
+        "hash": "8137291db74b80d7"
+      }
+    },
+    "Lfbe229c677": {
+      "short": "sinner",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. грѣшьникъ (archive.org, handbuchderaltb00leskuoft, djvu text): sinner",
+          "The data: грѣшьникъ linked to ἁμαρτωλός 32 times; грѣшъникоу in Luke 18:13 (marianus:598860), \"a sinner\" (King James Version)"
+        ],
+        "date": "2026-12-18",
+        "hash": "577dcee49f8bff55"
+      }
+    }
+  }
 }

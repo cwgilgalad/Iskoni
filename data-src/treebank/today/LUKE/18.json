@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 18",
+  "units": {
+    "LUKE 18.13": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:797219"
+          ],
+          "n": [
+            "LUKE.18.13:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:797218"
+          ],
+          "n": [
+            "LUKE.18.13:2"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:797220"
+          ],
+          "n": [
+            "LUKE.18.13:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:797221"
+          ],
+          "n": [
+            "LUKE.18.13:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:797222"
+          ],
+          "n": [
+            "LUKE.18.13:5"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:797223"
+          ],
+          "n": [
+            "LUKE.18.13:6"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:797224"
+          ],
+          "n": [
+            "LUKE.18.13:7"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:797225"
+          ],
+          "n": [
+            "LUKE.18.13:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:797226"
+          ],
+          "n": [
+            "LUKE.18.13:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:797227"
+          ],
+          "n": [
+            "LUKE.18.13:10"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:797228"
+          ],
+          "n": [
+            "LUKE.18.13:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:598850"
+          ],
+          "n": [
+            "LUKE.18.13:12"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:598851"
+          ],
+          "n": [
+            "LUKE.18.13:13"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:598852"
+          ],
+          "n": [
+            "LUKE.18.13:14"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:598853"
+          ],
+          "n": [
+            "LUKE.18.13:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:598854"
+          ],
+          "n": [
+            "LUKE.18.13:16"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:598856"
+          ],
+          "n": [
+            "LUKE.18.13:17"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:598857"
+          ],
+          "n": [
+            "LUKE.18.13:18"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:598858"
+          ],
+          "n": [
+            "LUKE.18.13:19"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:598859"
+          ],
+          "n": [
+            "LUKE.18.13:20"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:598860"
+          ],
+          "n": [
+            "LUKE.18.13:21"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.18.13:1": {
+          "l": "L2fc662eb8c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.18.13:10": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.18.13:11": {
+          "l": "L3ce72af343",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.18.13:12": {
+          "l": "Lecdb2b007f",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.18.13:13": {
+          "l": "L71321f6487",
+          "p": "V-",
+          "m": "3siia----i"
+        },
+        "LUKE.18.13:14": {
+          "l": "L3f604e578a",
+          "p": "Nb",
+          "m": "-p---fa--i"
+        },
+        "LUKE.18.13:15": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3p---pa--i"
+        },
+        "LUKE.18.13:16": {
+          "l": "L2ce5d15f97",
+          "p": "V-",
+          "m": "-sppamn-si"
+        },
+        "LUKE.18.13:17": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---mv--i"
+        },
+        "LUKE.18.13:18": {
+          "l": "L0d759a5555",
+          "p": "A-",
+          "m": "-s---mnpsi"
+        },
+        "LUKE.18.13:19": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "2spma----i"
+        },
+        "LUKE.18.13:2": {
+          "l": "Lbbac5e9b94",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.18.13:20": {
+          "l": "L252701ea6a",
+          "p": "Pp",
+          "m": "1s---qd--i"
+        },
+        "LUKE.18.13:21": {
+          "l": "Lfbe229c677",
+          "p": "Nb",
+          "m": "-s---md--i"
+        },
+        "LUKE.18.13:3": {
+          "l": "L64172491a5",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.18.13:4": {
+          "l": "Lc33019d196",
+          "p": "V-",
+          "m": "-sppamn-si"
+        },
+        "LUKE.18.13:5": {
+          "l": "L674cbe41ab",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.18.13:6": {
+          "l": "L7a20fd2fd6",
+          "p": "V-",
+          "m": "3siia----i"
+        },
+        "LUKE.18.13:7": {
+          "l": "Le252a6b18e",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.18.13:8": {
+          "l": "La2d8c6e697",
+          "p": "Nb",
+          "m": "-d---ng--i"
+        },
+        "LUKE.18.13:9": {
+          "l": "La6272fd0ee",
+          "p": "V-",
+          "m": "--pna----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 21 words of today's Luke 18:13 (LUKE.18.13:1–21) paired one to one, in order, with Marianus 797218–598860; each carries its old word's lemma, and its grammar agrees with the old tag and with its own form (Мыта́рь nominative singular, стоѧ̀ and глаго́лѧ present active participles, хотѧ́ше and бїѧ́ше 3rd singular imperfect, ѻ҆́чїю dual genitive, возвестѝ infinitive, не́бо accusative, пє́рси feminine plural accusative, своѧ̑ plural accusative, бж҃е vocative, млⷭ҇тивъ short nominative adjective, бꙋ́ди 2nd singular imperative, мнѣ̀ and грѣ́шникꙋ datives)",
+          "The data: the Greek the old words are linked to (Tischendorf, ὁ δὲ τελώνης … ἁμαρτωλῷ) and the Patriarchal Text shown with the verse (Καὶ ὁ τελώνης …), against which each pair was checked",
+          "Leskien, Handbuch (1922), Glossar s.v. а, мꙑтарь, далече, стоꙗти, хотѣти, ни, око, възвести, на, небо, нъ, бити, прьси, свои, глаголати, богъ, милостивъ, бꙑти, азъ, грѣшьникъ (archive.org, handbuchderaltb00leskuoft, djvu text): each lemma's meaning fits its place in the verse",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Мытарь (archive.org B-001-027-578-ALL, djvu text): the word for τελώνης, citing Luke 18:11, 13",
+          "Срезневский, Материалы для словаря древнерусского языка, т. 2, s.v. ПЬРСИ, and т. 3, Дополнения, s.v. ДАЛЕЧЕ and *издалече (archive.org I.I.Sreznevsky.DrevnerusskySlovar, djvu text): пьрси and later перси one word for the breast; издалече and изъ далеча forms of one word for from afar",
+          "Open question 1: one words pair а → же is right, rather than two one-sided text pairs, since both words fill the one place, the link to what goes before, that ὁ δέ fills in Tischendorf"
+        ],
+        "date": "2026-12-18",
+        "hash": "89df773ac4b7306d"
+      }
+    }
+  }
+}
