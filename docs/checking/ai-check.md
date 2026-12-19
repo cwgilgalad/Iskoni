@@ -27,6 +27,9 @@ Read only free, public sources online.
 - Sreznevsky, *Материалы для словаря древнерусского языка* (1893-1912), scanned: https://archive.org/details/I.I.Sreznevsky.DrevnerusskySlovar
 - Leskien, *Handbuch der altbulgarischen (altkirchenslavischen) Sprache*, its public-domain editions, scanned: https://archive.org/details/handbuchderaltb00leskuoft
 - Дьяченко, *Полный церковно-славянский словарь* (1899), scanned, for today's words: https://archive.org/details/B-001-027-578-ALL
+- Плетнева and Кравецкий, *Церковнославянский язык*, for today's church reading. Lesson 1 gives each letter's name and pronunciation, and the grammar reference gives the rules of spelling and reading. The text on azbyka.ru is the fourth edition, as its foreword says, though the site's note on its source names the second (2001): https://azbyka.ru/otechnik/Aleksandr-Kraveckij/uchebnoe-rukovodstvo-po-tserkovnoslavjanskomu-jazyku/ (the page loads its chapters with JavaScript; https://azbyka.ru/otechnik/ajax/book/load-chapter/25457/0 gives the whole text)
+- Изотов, *Старославянский и церковнославянский языки: грамматика, упражнения, тексты* (2001), for each letter's old and church names and pronunciations (pp. 15–16) and the reading rules of both (pp. 17–21): https://fonetika.philol.msu.ru/~slavphil/books/stsl_csl_web.pdf
+- Алипий (Гаманович), *Грамматика церковно-славянского языка* (1964; reprinted Moscow, 1991), for the church alphabet, the use and pronunciation of the letters, and church reading (§§1–8): https://azbyka.ru/otechnik/Spravochniki/grammatika-tserkovnoslavjanskogo-jazyka-gamanovich/
 - Православная энциклопедия, for history and liturgy: https://pravenc.ru/
 - The data itself, in the folder you are given, and the Greek texts in it.
 
