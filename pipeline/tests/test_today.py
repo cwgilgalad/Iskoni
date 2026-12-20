@@ -259,6 +259,22 @@ def test_today_draft_writes_the_builds_units_as_drafts(tmp_path, monkeypatch, ca
     assert list(json.loads(path.read_text("utf-8"))["units"]) == ["MATT 6.9", "MATT 6.10", "MATT 6.14"]
 
 
+def test_the_words_hand_tags_name_are_found_in_the_rest_of_the_treebank():
+    # a partial build reads only its own chapters, whose words are отьць and нашь
+    here = [old(1, "Отьче", "Отьче", "отьць").token, old(2, "нашь", "нашь", "нашь", "Ps").token]
+    there = [old(3, "небо", "небо", "небо").token, old(4, "небесе", "небесе", "небо").token,
+             old(5, "хлѣбъ", "хлѣбъ", "хлѣбъ").token]
+    work = hand_unit()
+    work["MATT 6"]["units"]["MATT 6.9"]["tags"]["MATT.6.9:2"]["l"] = HEAVEN
+    found = today.tokens_elsewhere(work, here, [*here, *there])
+    assert [t.id for t in found] == ["zogr:3", "zogr:4"]         # every word of небо, and no other
+    # none when the build's own chapters have every word its tags name
+    assert today.tokens_elsewhere(hand_unit(), here, [*here, *there]) == []
+    # a word the whole treebank lacks isn't found, so apply_today still refuses its tag
+    work["MATT 6"]["units"]["MATT 6.9"]["tags"]["MATT.6.9:2"]["l"] = "L0000000000"
+    assert today.tokens_elsewhere(work, here, [*here, *there]) == []
+
+
 def test_load_today_reads_and_validates_the_files(tmp_path, repo_root):
     schemas = repo_root / "pipeline/schemas"
     assert today.load_today(tmp_path, schemas) == {}

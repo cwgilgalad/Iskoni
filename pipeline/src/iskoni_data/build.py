@@ -90,7 +90,7 @@ from iskoni_data.sources import ELIS_DIR, SPELLING_TEXTS, load_pins, source_root
 from iskoni_data.text.abbrev import STATUSES, AbbrevTable, is_abbreviated
 from iskoni_data.text.fold import fold, mark_key
 from iskoni_data.text.reading import expand_todays, reading_form, shown_reading
-from iskoni_data.today import apply_today, checked_words, load_today
+from iskoni_data.today import apply_today, checked_words, load_today, tokens_elsewhere
 
 GOSPELS = BOOK_ORDER[:4]
 GOSPEL_MANUSCRIPTS = tuple(GOSPEL_TEXTS)          # marianus, then zogr: the order they are read
@@ -340,10 +340,7 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     ctx.tokens = {ms: [t for t in tokens if t.ref.chapter_key in built]
                   for ms, tokens in all_tokens.items()}
     for tokens in ctx.tokens.values():
-        for t in tokens:
-            rd, rs = reading_form(t.form, old_table, t.pos, t.lemma, t.morph)
-            row = old_table.lookup(t.form, t.lemma, t.morph) if rs in STATUSES else None
-            ctx.olds[t.id] = OldWord(t, rd, rs, fold(rd), mark_key(rd), row.source if row else "")
+        ctx.olds.update((t.id, _old_word(t, old_table)) for t in tokens)
     for book, verses in all_elis.items():
         for v in verses:
             chapter = f"{book} {v.chapter}"
@@ -421,13 +418,15 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
     # 7. The dictionary, occurrences and today's headwords.
     every_token = [t for ms in MANUSCRIPTS for t in ctx.tokens[ms]]
-    ctx.lexicon = build_lexicon(every_token, ctx.greek)
     work = load_today(repo, repo / bundles.SCHEMAS)
     if only is None and (unknown := sorted(set(work) - set(chapters))):
         raise ValueError(f"hand-made files for chapters the data doesn't have: {unknown}")
+    work = {c: w for c, w in work.items() if c in built}
+    elsewhere = tokens_elsewhere(work, every_token,
+                                 (t for tokens in all_tokens.values() for t in tokens))
+    ctx.lexicon = build_lexicon([*every_token, *elsewhere], ctx.greek)
     wording = json.loads((repo / "content/grammar/wording.json").read_text("utf-8"))
-    apply_today(ctx.units, {c: w for c, w in work.items() if c in built}, ctx.olds, ctx.news,
-                ctx.lexicon, wording)
+    apply_today(ctx.units, work, ctx.olds, ctx.news, ctx.lexicon, wording)
     ctx.coverage = coverage(ctx.lexicon)
     anchor: dict[tuple[str, str], str] = {}
     for chapter in chapters:
@@ -435,7 +434,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
             for g, a in zip(groups, _anchors(groups, canon[chapter]), strict=True):
                 anchor.update(((ms, label), a) for label in g.src)
     ctx.occurrences = occurrences((t, anchor[(t.source, str(t.ref))]) for t in every_token)
-    word_forms = _word_forms(ctx.olds[t.id] for t in every_token)
+    word_forms = _word_forms([*(ctx.olds[t.id] for t in every_token),
+                              *(_old_word(t, old_table) for t in elsewhere)])
     shown = {i: n.shown for i, n in ctx.news.items() if not is_abbreviated(n.shown)}
     sure = checked_words(ctx.units)
     ctx.headwords = todays_headwords(ctx.tags, shown, ctx.lexicon, sure)
@@ -533,6 +533,12 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
 
 # --- Bundle bodies ----------------------------------------------------------------------
+
+def _old_word(t: OldToken, table: AbbrevTable) -> OldWord:
+    rd, rs = reading_form(t.form, table, t.pos, t.lemma, t.morph)
+    row = table.lookup(t.form, t.lemma, t.morph) if rs in STATUSES else None
+    return OldWord(t, rd, rs, fold(rd), mark_key(rd), row.source if row else "")
+
 
 def _word_forms(words: Iterable[OldWord]) -> dict[str, list[list]]:
     """Lemma id -> [[spelling, morphology, count]] over the given words, for the dictionary's

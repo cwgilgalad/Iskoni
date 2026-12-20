@@ -21,7 +21,9 @@ from iskoni_data.align.differences import classify
 from iskoni_data.align.words import CarriedTag, NewWord, OldWord, Pair
 from iskoni_data.bundles import load_validator
 from iskoni_data.fingerprint import fingerprint
+from iskoni_data.ids import lemma_id
 from iskoni_data.lexicon import LexiconEntry
+from iskoni_data.readers.treebank import OldToken
 from iskoni_data.refs import canonical_order
 
 FOLDER = "data-src/treebank/today"
@@ -64,6 +66,18 @@ def load_today(repo: Path, schemas: Path) -> dict[str, dict]:
     if problems:
         raise ValueError("today's hand-made files:\n" + "\n".join(problems))
     return found
+
+
+def tokens_elsewhere(work: Mapping[str, Mapping], here: Iterable[OldToken],
+                     treebank: Iterable[OldToken]) -> list[OldToken]:
+    """Every word of the treebank whose dictionary word a hand-made tag names and the words
+    `here`, those of the chapters being built, lack. Today's text can use an old word that only
+    other chapters have, as MATT 6.9's си́це does, so a build of some chapters needs these words
+    for its dictionary. A full build has them all already."""
+    named = {t["l"] for body in work.values() for unit in body["units"].values()
+             for t in unit["tags"].values()}
+    named -= {lemma_id(*key) for key in {(t.lemma, t.pos) for t in here}}
+    return [t for t in treebank if lemma_id(t.lemma, t.pos) in named] if named else []
 
 
 def _grammar_problems(wid: str, pos: str, morph: str, wording: Mapping) -> list[str]:
