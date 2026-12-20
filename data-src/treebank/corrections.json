@@ -56,6 +56,14 @@
   "reported": ""
  },
  {
+  "token": "psal-sin:3592282",
+  "field": "morph",
+  "from": "-s---mn--i",
+  "to": "-p---mg--i",
+  "note": "PS 81.1 бъ ста въ сонъмѣ б҃ъ, Greek Ὁ θεὸς ἔστη ἐν συναγωγῇ θεῶν: the second б҃ъ is \"of gods\", as the Greek and today's богѡ́въ have it. The genitive plural of богъ is written like its nominative singular.",
+  "reported": ""
+ },
+ {
   "token": "psal-sin:3604305",
   "field": "form",
   "from": "1850",

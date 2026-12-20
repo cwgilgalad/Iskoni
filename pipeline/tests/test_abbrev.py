@@ -126,6 +126,17 @@ def test_stem_rule_leaves_out_the_letters_a_dictionary_form_marks_optional():
     assert stem_rule("х҃ва", "христ(ос)овъ", "A-", "-p---napsi") == "христова"
 
 
+def test_candidates_let_the_short_spelling_leave_out_the_last_jer():
+    # the scribes write и҃с for исоусъ far more often than и҃съ
+    assert candidates("и҃с", Counter({"ꙇсоусъ": 1, "ис": 1})) == [("ꙇсоусъ", 1)]
+    # the last ъ may be all that is left out
+    assert candidates("г҃рад", Counter({"градъ": 9, "гдрадъ": 1}))[0] == ("градъ", 9)
+    # a spelling with the same last letter comes before one with a ъ or ь after it
+    assert candidates("г҃м", Counter({"господьмь": 2, "господм": 1})) == [("господм", 1)]
+    # one letter under a titlo is most often a number, and says too little
+    assert candidates("б҃", Counter({"богобъ": 1})) == []
+
+
 def test_candidates_skip_spellings_with_editorial_brackets():
     got = candidates("ѩз҃коу", Counter({"ѩ(з)ъікоу": 3, "ѩзꙑкоу": 1, "[ѩзꙑкоу]": 2}))
     assert got == [("ѩзꙑкоу", 1)]
