@@ -1,0 +1,867 @@
+{
+  "schema": 1,
+  "n": 5,
+  "cited": [
+    {
+      "text": "овьца",
+      "why": "the dictionary form of the word for \"sheep\", whose plural the table gives; the texts have other forms of it"
+    },
+    {
+      "text": "рабѣ",
+      "why": "a wrong form the exercises offer: a feminine ending on a masculine noun"
+    },
+    {
+      "text": "рабамъ",
+      "why": "a wrong form the exercises offer: a feminine ending on a masculine noun"
+    },
+    {
+      "text": "землꙑ",
+      "why": "a wrong form the exercises offer: the ending of hard nouns on a soft one"
+    }
+  ],
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "Most feminine nouns end in -а, like гора, \"mountain\", or in -ꙗ, like землꙗ, \"earth\". The **genitive** says whose, of what or from what: горꙑ is \"of a mountain\". The **dative** says to whom or for whom: рабоу is \"to a servant\". This chapter teaches both cases, singular and plural, in feminine, masculine and neuter nouns, and the feminine accusative in -ѫ."
+      },
+      {
+        "h": "The genitive: of, from"
+      },
+      {
+        "p": "English puts \"of\" where the old language changes the noun: коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin)). The genitive also follows some prepositions, such as отъ, \"from\": отъ неприꙗзни, \"from evil\". It stands for the object in two more places. One is after a denied verb: плъти и кости не иматъ, \"hath not flesh and bones\" ([Luke 24:39](read:LUKE.24.39@marianus)). The other is when the object is a person: съпасетъ раба его, \"heal his servant\" ([Luke 7:3](read:LUKE.7.3@marianus))."
+      },
+      {
+        "h": "The dative: to, for"
+      },
+      {
+        "p": "The dative names the one who is given something, told something or forgiven: даждь намъ, \"give us\". It also follows къ, \"to, towards\": къ женѣ, \"to the woman\" ([Luke 7:44](read:LUKE.7.44@marianus))."
+      },
+      {
+        "example": {
+          "c": "MATT 6",
+          "from": 11,
+          "to": 13,
+          "ms": "zogr",
+          "mark": [
+            "zogr:3523842",
+            "zogr:3523846",
+            "zogr:3523853",
+            "zogr:3523854"
+          ]
+        },
+        "note": "The bread is given to us, and the debts are forgiven to us. дльжьникомъ нашимъ is \"our debtors\": the old language forgives a debt *to* someone, so the person is dative."
+      },
+      {
+        "h": "The endings"
+      },
+      {
+        "table": {
+          "caption": "The singular",
+          "head": [
+            "",
+            "гора, \"mountain\"",
+            "землꙗ, \"earth\"",
+            "рабъ, \"servant\"",
+            "тѣло, \"body\""
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "гора",
+              "землꙗ",
+              "рабъ",
+              "тѣло"
+            ],
+            [
+              "Accusative",
+              "горѫ",
+              "землѭ",
+              "рабъ",
+              "тѣло"
+            ],
+            [
+              "Genitive",
+              "горꙑ",
+              "землѩ",
+              "раба",
+              "тѣла"
+            ],
+            [
+              "Dative",
+              "горѣ",
+              "земли",
+              "рабоу",
+              "тѣлоу"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L9dc243305b"
+              },
+              {
+                "l": "L72dc459e3e"
+              },
+              {
+                "l": "L2dea3349da"
+              },
+              {
+                "l": "L5a92064d79"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "table": {
+          "caption": "The plural",
+          "head": [
+            "",
+            "гора, \"mountain\"",
+            "овьца, \"sheep\"",
+            "рабъ, \"servant\"",
+            "дѣло, \"work\""
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "горꙑ",
+              "овьцѧ",
+              "раби",
+              "дѣла"
+            ],
+            [
+              "Accusative",
+              "горꙑ",
+              "овьцѧ",
+              "рабꙑ",
+              "дѣла"
+            ],
+            [
+              "Genitive",
+              "горъ",
+              "овець",
+              "рабъ",
+              "дѣлъ"
+            ],
+            [
+              "Dative",
+              "горамъ",
+              "овьцамъ",
+              "рабомъ",
+              "дѣломъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "plural"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L9dc243305b"
+              },
+              {
+                "l": "L9ea9315318"
+              },
+              {
+                "l": "L2dea3349da"
+              },
+              {
+                "l": "L6d21c17956"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "Nouns like землꙗ and овьца have a soft consonant before the ending, and their endings differ: where гора has -ꙑ, землꙗ has -ѩ, and where гора has -ѣ, землꙗ has -и. [Chapter 9](chapter:9) sets soft and hard nouns side by side. In the genitive plural all these nouns end in -ъ or -ь, with nothing after the consonant: горъ is \"of mountains\", рабъ \"of servants\"."
+      },
+      {
+        "h": "Telling the cases apart"
+      },
+      {
+        "p": "One form can do several jobs. рабъ is \"a servant\" or \"of servants\", and горꙑ is \"of a mountain\", or \"mountains\" as the subject or the object. The words around it decide: in десѧть рабъ, \"ten servants\", the number takes the genitive plural ([Luke 19:13](read:LUKE.19.13@marianus)). Today's text has the same endings in its own spelling: горы̀, горѣ̀, раба̀, рабꙋ̀."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "MATT 6",
+      "from": 11,
+      "to": 13,
+      "ms": "zogr",
+      "text": "Find the datives. Who is given bread, and who is forgiven? Tap a word to see its grammar.",
+      "answers": [
+        "zogr:3523842",
+        "zogr:3523846",
+        "zogr:3523853",
+        "zogr:3523854",
+        "zogr:3523876"
+      ],
+      "grammar": {
+        "case": "dative"
+      },
+      "why": "намъ, \"to us\", comes twice, with \"give\" and with \"forgive\". дльжьникомъ нашимъ, \"our debtors\", are the ones we forgive. The last is вѣкомъ, \"of ages\", partly lost in the manuscript: this dative goes with a noun, where English says \"of\".",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523841"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523842"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523847"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523853"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523854"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523863"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523865"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523871"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-datives",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's.\" Tap the datives.",
+      "show": {
+        "c": "MATT 22",
+        "from": 21,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:576281",
+        "marianus:576286",
+        "marianus:576291",
+        "marianus:576295"
+      ],
+      "grammar": {
+        "case": "dative"
+      },
+      "why": "емоу, \"unto him\", and имъ, \"unto them\", are the ones spoken to. кесареви, \"unto Caesar\", and богови, \"unto God\", are the ones given their due: both take -ови or -еви, another dative ending, beside -оу.",
+      "wrong": [
+        {
+          "t": "marianus:576290",
+          "why": "кесарева is \"Caesar's\", an adjective: the things that are his."
+        },
+        {
+          "t": "marianus:576294",
+          "why": "This word is \"God's\", an adjective: the things that are his."
+        }
+      ],
+      "other": "Ask to whom something is said or given."
+    },
+    {
+      "id": "of-a-woman",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "жена is \"woman\", with endings like гора. Type \"of a woman\".",
+      "about": {
+        "l": "L17c6c184a3",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "женꙑ"
+      ],
+      "why": "The genitive singular of nouns in -а ends in -ꙑ.",
+      "wrong": [
+        {
+          "text": "женѣ",
+          "why": "That is the dative, \"to a woman\"."
+        },
+        {
+          "text": "женъ",
+          "why": "That is the genitive plural, \"of women\"."
+        },
+        {
+          "text": "женѫ",
+          "why": "That is the accusative, a woman as the object."
+        }
+      ],
+      "other": "Change -а to the ending горꙑ has."
+    },
+    {
+      "id": "to-a-servant",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which form is \"to a servant\"?",
+      "about": {
+        "l": "L2dea3349da",
+        "grammar": {
+          "case": "dative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "рабоу",
+          "right": true,
+          "why": "-оу is the dative singular ending of masculine and neuter nouns: рабоу моемоу, \"to my servant\" ([Matthew 8:9](read:MATT.8.9@marianus))."
+        },
+        {
+          "text": "раба",
+          "why": "That is the genitive, \"of a servant\"."
+        },
+        {
+          "text": "рабомъ",
+          "why": "That is the dative plural, \"to servants\"."
+        },
+        {
+          "text": "рабѣ",
+          "why": "-ѣ is the dative ending of feminine nouns, such as горѣ."
+        }
+      ]
+    },
+    {
+      "id": "ends-of-earth",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Let all the ends of the earth fear him.\" What form is землѩ?",
+      "show": {
+        "c": "PS 66",
+        "from": 8,
+        "ms": "psal-sin",
+        "mark": [
+          "psal-sin:3588075"
+        ]
+      },
+      "options": [
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "коньци землѩ is \"the ends *of* the earth\". землꙗ has -ѩ where гора has -ꙑ."
+        },
+        {
+          "text": "Nominative singular",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular"
+          },
+          "why": "That is землꙗ. The subject here is коньци, \"the ends\"."
+        },
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "why": "\"To the earth\" is земли."
+        }
+      ]
+    },
+    {
+      "id": "greek-debtors",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does дльжьникомъ render?",
+      "show": {
+        "c": "MATT 6",
+        "from": 12,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523853"
+        ]
+      },
+      "options": [
+        {
+          "text": "ὀφειλέταις",
+          "right": true,
+          "why": "It is the dative plural of ὀφειλέτης, \"debtor\". Greek forgives *to* someone as well."
+        },
+        {
+          "text": "ὀφειλήματα",
+          "why": "That is \"debts\", which the old text renders дльгꙑ."
+        },
+        {
+          "text": "ἡμῖν",
+          "why": "That is \"to us\", намъ."
+        }
+      ]
+    },
+    {
+      "id": "heal-his-servant",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"…that he would come and heal his servant\": the servant is the object. Why does the old text have раба, not рабъ?",
+      "show": {
+        "c": "LUKE 7",
+        "from": 3,
+        "ms": "marianus",
+        "mark": [
+          "marianus:588551"
+        ]
+      },
+      "options": [
+        {
+          "text": "A person as the object often stands in the genitive.",
+          "right": true,
+          "why": "раба is the genitive. With a thing the accusative is usual, as in хлѣбъ … даждь намъ, \"give us bread\"."
+        },
+        {
+          "text": "раба is the subject of \"heal\".",
+          "why": "The one who heals is Jesus. The servant is healed."
+        },
+        {
+          "text": "The verb is denied.",
+          "why": "A denied verb does take the genitive, but there is no не here."
+        }
+      ]
+    },
+    {
+      "id": "not-flesh",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"A spirit hath not flesh and bones.\" плъти and кости are genitive. Why?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 39,
+        "ms": "marianus"
+      },
+      "options": [
+        {
+          "text": "The verb is denied: не иматъ.",
+          "right": true,
+          "why": "After a verb with не, \"not\", the object stands in the genitive."
+        },
+        {
+          "text": "They are persons.",
+          "why": "Persons often stand in the genitive as objects, but flesh and bones are things."
+        },
+        {
+          "text": "They tell whose the spirit is.",
+          "why": "The genitive often means \"of\", but here they are what the spirit has not."
+        }
+      ]
+    },
+    {
+      "id": "translate-servant",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "The centurion says what happens when he gives an order. Translate: и рабоу моемоу сътвори се и сътворитъ.",
+      "show": {
+        "c": "MATT 8",
+        "from": 9,
+        "ms": "marianus"
+      },
+      "model": "And to my servant, Do this, and he doeth it.",
+      "why": "рабоу моемоу is dative, \"to my servant\". сътвори is the command \"do\", се is \"this\", and сътворитъ is \"he doeth\". The model is the King James Version's wording."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-earth",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which form is \"of the earth\"?",
+      "review": {
+        "l": "L72dc459e3e"
+      },
+      "about": {
+        "l": "L72dc459e3e",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "землѩ",
+          "right": true,
+          "why": "After a soft consonant the genitive ends in -ѩ: коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin))."
+        },
+        {
+          "text": "землѭ",
+          "why": "That is the accusative, the earth as the object."
+        },
+        {
+          "text": "землꙑ",
+          "why": "-ꙑ is the ending after a hard consonant, as in горꙑ. землꙗ has a soft л."
+        }
+      ]
+    },
+    {
+      "id": "check-dative",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "What form is намъ in \"Give us this day our daily bread\"?",
+      "show": {
+        "c": "MATT 6",
+        "from": 11,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523842"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523842"
+      },
+      "options": [
+        {
+          "text": "Dative plural",
+          "grammar": {
+            "case": "dative",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "We are the ones the bread is given to."
+        },
+        {
+          "text": "Accusative plural",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural"
+          },
+          "why": "That is нꙑ, \"us\" as the object, as in избави нꙑ, \"deliver us\"."
+        },
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "why": "That is насъ, as in не въведи насъ, \"lead us not\"."
+        }
+      ]
+    },
+    {
+      "id": "check-of-mountain",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "гора is \"mountain\". Type \"of a mountain\".",
+      "review": {
+        "l": "L9dc243305b"
+      },
+      "about": {
+        "l": "L9dc243305b",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "горꙑ"
+      ],
+      "why": "The genitive singular of nouns in -а ends in -ꙑ.",
+      "wrong": [
+        {
+          "text": "горѣ",
+          "why": "That is the dative, \"to a mountain\"."
+        },
+        {
+          "text": "горъ",
+          "why": "That is the genitive plural, \"of mountains\"."
+        }
+      ],
+      "other": "Change -а to the ending of the genitive singular."
+    },
+    {
+      "id": "check-to-woman",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "What form is женѣ in \"And he turned to the woman\"?",
+      "show": {
+        "c": "LUKE 7",
+        "from": 44,
+        "ms": "marianus",
+        "mark": [
+          "marianus:589382"
+        ]
+      },
+      "review": {
+        "c": "LUKE 7",
+        "t": "marianus:589382"
+      },
+      "options": [
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "къ, \"to\", takes the dative, and nouns in -а have -ѣ there."
+        },
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "why": "That is женꙑ, \"of a woman\"."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "That is женѫ, as in видиши ли сиѭ женѫ, \"Seest thou this woman?\""
+        }
+      ]
+    },
+    {
+      "id": "check-to-servants",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type \"to servants\".",
+      "review": {
+        "l": "L2dea3349da"
+      },
+      "about": {
+        "l": "L2dea3349da",
+        "grammar": {
+          "case": "dative",
+          "number": "plural"
+        }
+      },
+      "answers": [
+        "рабомъ"
+      ],
+      "why": "The dative plural of masculine and neuter nouns ends in -омъ: къ рабомъ своимъ, \"to his servants\" ([Luke 15:22](read:LUKE.15.22@marianus)).",
+      "wrong": [
+        {
+          "text": "рабоу",
+          "why": "That is the singular, \"to a servant\"."
+        },
+        {
+          "text": "рабамъ",
+          "why": "-амъ is the feminine ending, as in горамъ. рабъ has -омъ."
+        }
+      ],
+      "other": "Change -ъ to the dative plural ending."
+    },
+    {
+      "id": "check-of-works",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which form is \"of works\"?",
+      "review": {
+        "l": "L6d21c17956"
+      },
+      "about": {
+        "l": "L6d21c17956",
+        "grammar": {
+          "case": "genitive",
+          "number": "plural"
+        }
+      },
+      "options": [
+        {
+          "text": "дѣлъ",
+          "right": true,
+          "why": "The genitive plural drops the vowel of the ending and has -ъ."
+        },
+        {
+          "text": "дѣла",
+          "why": "That is \"works\" as the subject or the object."
+        },
+        {
+          "text": "дѣломъ",
+          "why": "That is the dative plural, \"to works\"."
+        }
+      ]
+    },
+    {
+      "id": "check-hand",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "рѫка is \"hand\". Which form is the object, as in \"he took her hand\"?",
+      "review": {
+        "l": "L5872585cc9"
+      },
+      "about": {
+        "l": "L5872585cc9",
+        "grammar": {
+          "case": "accusative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "рѫкѫ",
+          "right": true,
+          "why": "The accusative singular of nouns in -а ends in -ѫ: емъ и за рѫкѫ, \"took him by the hand\" ([Mark 9:27](read:MARK.9.27@marianus))."
+        },
+        {
+          "text": "рѫкꙑ",
+          "why": "That is the genitive, \"of a hand\"."
+        },
+        {
+          "text": "рѫка",
+          "why": "That is the nominative, the hand as the subject. Only neuter nouns and nouns like рабъ have one form for both."
+        }
+      ]
+    },
+    {
+      "id": "check-from",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "отъ is \"from\". Which case follows it, as in отъ неприꙗзни, \"from evil\"?",
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523865"
+      },
+      "options": [
+        {
+          "text": "The genitive",
+          "right": true,
+          "why": "отъ always takes the genitive. The old language uses the genitive for \"of\" and for \"from\"."
+        },
+        {
+          "text": "The dative",
+          "why": "The dative follows къ, \"to\", which points the other way."
+        },
+        {
+          "text": "The accusative",
+          "why": "The accusative follows въ and на when they say where to."
+        }
+      ]
+    },
+    {
+      "id": "check-not-object",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "In \"lead us not into temptation\" the old text has насъ, the genitive; in \"deliver us\" it has нꙑ, the accusative. Why does the first differ?",
+      "show": {
+        "c": "MATT 6",
+        "from": 13,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523858",
+          "zogr:3523863"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523858"
+      },
+      "options": [
+        {
+          "text": "Its verb is denied, with не.",
+          "right": true,
+          "why": "After a denied verb the object stands in the genitive: не въведи насъ."
+        },
+        {
+          "text": "It means \"of us\".",
+          "why": "насъ can mean \"of us\", but here it is the object: the ones not to be led."
+        },
+        {
+          "text": "It follows въ.",
+          "why": "въ goes with напасть, \"temptation\"."
+        }
+      ]
+    },
+    {
+      "id": "check-to-water",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "вода is \"water\", with endings like гора. Type \"to the water\".",
+      "review": {
+        "l": "L498c27f048"
+      },
+      "about": {
+        "l": "L498c27f048",
+        "grammar": {
+          "case": "dative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "водѣ"
+      ],
+      "why": "The dative singular of nouns in -а ends in -ѣ, as in горѣ.",
+      "wrong": [
+        {
+          "text": "водꙑ",
+          "why": "That is the genitive, \"of the water\"."
+        },
+        {
+          "text": "водоу",
+          "why": "-оу is the ending of masculine and neuter nouns, as in рабоу."
+        }
+      ],
+      "other": "Change -а to the ending горѣ has."
+    }
+  ]
+}

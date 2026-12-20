@@ -75,6 +75,79 @@
       "more": "сѧ is the short form of себе, \"oneself\". With a verb it often has no English word of its own, as in \"pray\", or it makes the verb passive, as in \"be hallowed\".",
       "story": "marks",
       "status": "draft"
+    },
+    "tsar": {
+      "t": "sound",
+      "text": "The same word, made from цѣсарь, \"king\", which speech shortened. Today's text has the short form, царь, in the word itself and in words made from it, and usually writes them under a titlo.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "ya": {
+      "t": "sound",
+      "text": "The same word, with another letter for ya. Today's text writes ꙗ at the start of a word and ѧ after that: old волꙗ is today's во́лѧ.",
+      "more": "ѧ was once a nasal vowel, with a sound of its own. Once speech had turned it into ya, the two letters wrote one sound, and the place in the word came to decide between them.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "prii": {
+      "t": "sound",
+      "text": "The same word, from при- and ити, \"to go\". The old text runs the two и sounds into one, as in придетъ; today's text writes both, as in прїи́детъ.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "liquid": {
+      "t": "sound",
+      "text": "The same word. Between two consonants the old text writes р or л with ъ or ь after it; today's text has о or е before it, the way Russian speech came to say such words: дльгꙑ is до́лги, \"debts\".",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "ot": {
+      "t": "sound",
+      "text": "The same word, \"from\". Today's text writes it with one sign, ѿ, a т over ѡ, and leaves out the ъ, which speech had lost. Church readers say ѿ as ot.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "est": {
+      "t": "sound",
+      "text": "The same word, \"is\", with another letter at the end. The old manuscripts write -тъ here as in other verbs; today's text writes -ть in є҆́сть, \"is\", and a few more, and -тъ in most verbs, as in бꙋ́детъ, \"will be\".",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "sei": {
+      "t": "forms",
+      "text": "Two forms of \"this\": the old short сь, and today's се́й, which has the pronoun и, \"he\", added at the end.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "tsy": {
+      "t": "sound",
+      "text": "The same form, a plural in -ци. Today's text writes -цы, because ц had become hard in speech, and leaves out the short vowels that speech lost.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "human": {
+      "t": "sound",
+      "text": "The same word, \"man\". The old manuscripts have чловѣкъ; today's text has человѣ́къ, the form of Russian speech.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "jersnasals": {
+      "t": "sound",
+      "text": "The same word, with two changes. The old short vowels ъ and ь were lost, or became о and е; and the old nasal vowels became oo, yoo and ya, which today's text writes ꙋ, ю and ѧ.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "sut": {
+      "t": "sound",
+      "text": "The same word, \"are\". Today's text writes ꙋ for the old nasal ѫ, and -ть at the end, as in є҆́сть, \"is\".",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "every": {
+      "t": "sound",
+      "text": "The same word, \"every\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
+      "story": "sounds",
+      "status": "draft"
     }
   }
 }

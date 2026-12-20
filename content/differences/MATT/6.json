@@ -98,6 +98,304 @@
         "story": "sounds",
         "status": "draft"
       }
+    ],
+    "MATT 6.10": [
+      {
+        "n": [
+          "MATT.6.10:2"
+        ],
+        "o": [
+          "zogr:3523825"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.10:3"
+        ],
+        "o": [
+          "zogr:3523826"
+        ],
+        "is": "tsar",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.10:4",
+          "MATT.6.10:9",
+          "MATT.6.10:12",
+          "MATT.6.10:14"
+        ],
+        "o": [
+          "zogr:3523827",
+          "zogr:3523832",
+          "zogr:3523835",
+          "zogr:3523837"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.10:6"
+        ],
+        "o": [
+          "zogr:3523829"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.10:7",
+          "MATT.6.10:8"
+        ],
+        "o": [
+          "zogr:3523830",
+          "zogr:3523831"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.10:11"
+        ],
+        "o": [
+          "zogr:3523834"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      }
+    ],
+    "MATT 6.11": [
+      {
+        "n": [
+          "MATT.6.11:1",
+          "MATT.6.11:4",
+          "MATT.6.11:5",
+          "MATT.6.11:6"
+        ],
+        "o": [
+          "zogr:3523838",
+          "zogr:3523841",
+          "zogr:3523842",
+          "zogr:3523843"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.11:2"
+        ],
+        "o": [
+          "zogr:3523839"
+        ],
+        "t": "sound",
+        "text": "The same word, \"our\", with another letter at the end, as in verse 9: ш was soft in the old language, and ь follows it; today's text writes ъ. Church readers say neither letter at the end of a word.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.11:3"
+        ],
+        "o": [
+          "zogr:3523840"
+        ],
+        "t": "words",
+        "text": "Two renderings of the rare Greek word ἐπιούσιον, \"daily\". Codex Zographensis has настоѩшт, \"present\", from the verb of настоитъ, \"is at hand\": bread for the present day. Today's насꙋ́щный is built like the Greek word, на for ἐπί and сꙋщ-, \"being\", for οὐσία.",
+        "more": "**One word, three translations.** Codex Marianus has a third: хлѣбъ нашъ наставъшааго дьне ([Matthew 6:11](read:MATT.6.11@marianus)), \"our bread of the day that has come\", as if the Greek were ἡ ἐπιοῦσα, \"the coming day\". The word of today's text is old too: Codex Marianus has насѫштънꙑ in Luke's prayer ([Luke 11:3](read:LUKE.11.3@marianus)). The Greek word is hardly found outside this prayer, and its meaning has been argued over since the early Church: bread for today, for the day to come, or needed to live.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "MATT 6.12": [
+      {
+        "n": [
+          "MATT.6.12:1",
+          "MATT.6.12:3",
+          "MATT.6.12:5",
+          "MATT.6.12:6",
+          "MATT.6.12:7",
+          "MATT.6.12:8"
+        ],
+        "o": [
+          "zogr:3523844",
+          "zogr:3523846",
+          "zogr:3523848",
+          "zogr:3523849",
+          "zogr:3523850",
+          "zogr:3523851"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.12:2",
+          "MATT.6.12:9"
+        ],
+        "o": [
+          "zogr:3523845",
+          "zogr:3523852"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"forgive\", ἀφίημι in Greek. The old text has отъпоустити and отъпоущати, \"to let go\"; today's has ѡ҆ста́вити and ѡ҆ставлѧ́ти, \"to leave\". Both make one verb for a single act, \"forgive us\", and another for what is done again and again, \"as we forgive\".",
+        "more": "оставити is old too: Codex Marianus has остави in Luke's prayer ([Luke 11:4](read:LUKE.11.4@marianus)).",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.12:4",
+          "MATT.6.12:10"
+        ],
+        "o": [
+          "zogr:3523847",
+          "zogr:3523853"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.12:11"
+        ],
+        "o": [
+          "zogr:3523854"
+        ],
+        "t": "sound",
+        "text": "The same form, \"our\", with another letter after ш: нашимъ is today's на́шымъ. In today's spelling ы after ш marks the plural here, where the singular has и. The two sound alike.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "MATT 6.13": [
+      {
+        "n": [
+          "MATT.6.13:1",
+          "MATT.6.13:4",
+          "MATT.6.13:6",
+          "MATT.6.13:8",
+          "MATT.6.13:12",
+          "MATT.6.13:13",
+          "MATT.6.13:16",
+          "MATT.6.13:17",
+          "MATT.6.13:18",
+          "MATT.6.13:19",
+          "MATT.6.13:22"
+        ],
+        "o": [
+          "zogr:3523855",
+          "zogr:3523858",
+          "zogr:3523860",
+          "zogr:3523862",
+          "zogr:3523866",
+          "zogr:3523867",
+          "zogr:3523870",
+          "zogr:3523871",
+          "zogr:3523872",
+          "zogr:3523873",
+          "zogr:3523877"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:3",
+          "MATT.6.13:7",
+          "MATT.6.13:20"
+        ],
+        "o": [
+          "zogr:3523857",
+          "zogr:3523861",
+          "zogr:3523874"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:9"
+        ],
+        "o": [
+          "zogr:3523863"
+        ],
+        "t": "forms",
+        "text": "Two forms for \"us\" as the object. The old text has the accusative, нꙑ; today's text uses the genitive, на́съ, as it often does for persons.",
+        "more": "The old text has the genitive earlier in the verse, не въведи насъ, because the verb there is denied: after не the object stands in the genitive.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:10"
+        ],
+        "o": [
+          "zogr:3523864"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:11"
+        ],
+        "o": [
+          "zogr:3523865"
+        ],
+        "t": "words",
+        "text": "Two renderings of τοῦ πονηροῦ, \"evil\" or \"the evil one\". The old неприꙗзнь is a noun, \"evil\", and is a name for the devil too. Today's лꙋка́вагѡ is an adjective, \"the crafty, the wicked\", and can mean the evil one or evil itself.",
+        "more": "The old text has неприꙗзнь for the devil in [Matthew 4:1](read:MATT.4.1@zogr), where the Greek has διάβολος.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:14"
+        ],
+        "o": [
+          "zogr:3523868"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:15"
+        ],
+        "o": [
+          "zogr:3523869"
+        ],
+        "is": "tsar",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:21"
+        ],
+        "o": [
+          "zogr:3523875"
+        ],
+        "t": "forms",
+        "text": "Both texts say \"for ever\", word for word \"into the ages\". Today's text has the plural, вѣ́ки, as Codex Marianus has: вь вѣкꙑ. Codex Zographensis writes вѣк without an ending, and the treebank reads it as the singular.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3523876"
+        ],
+        "t": "text",
+        "text": "Codex Zographensis adds \"of ages\", for \"for ever and ever\". Part of the word is lost, and the edition gives the lost letters after a bracket. Today's text has only \"for ever\", like Codex Marianus and the Patriarchal Text, the Greek shown beside the verse: εἰς τοὺς αἰῶνας.",
+        "story": "revisions",
+        "status": "draft"
+      }
     ]
   }
 }

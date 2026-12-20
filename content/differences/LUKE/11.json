@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 11",
+  "verses": {
+    "LUKE 11.2": [
+      {
+        "n": [
+          "LUKE.11.2:1",
+          "LUKE.11.2:3",
+          "LUKE.11.2:4",
+          "LUKE.11.2:6",
+          "LUKE.11.2:8",
+          "LUKE.11.2:9",
+          "LUKE.11.2:14",
+          "LUKE.11.2:15",
+          "LUKE.11.2:19",
+          "LUKE.11.2:24",
+          "LUKE.11.2:27"
+        ],
+        "o": [
+          "marianus:592957",
+          "marianus:592959",
+          "marianus:592961",
+          "marianus:592964",
+          "marianus:592967",
+          "marianus:592968",
+          "marianus:592976",
+          "marianus:592977",
+          "marianus:592981",
+          "marianus:592987",
+          "marianus:592990"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:5"
+        ],
+        "o": [
+          "marianus:592962",
+          "marianus:592963"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:7"
+        ],
+        "o": [
+          "marianus:592966"
+        ],
+        "t": "sound",
+        "text": "The same word, \"Father\". Codex Marianus writes it in full, with ъ where other manuscripts have ь, Отьче; the short vowel was lost in speech. Today's text writes the word short, under a titlo: ѻ҆́ч҃е is ѻ҆́тче.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:592969"
+        ],
+        "t": "text",
+        "text": "The old text has еси, \"art\": иже еси на небесехъ, \"which art in the heavens\". Today's text of Luke leaves it out, as the Patriarchal Text, the Greek shown beside the verse, has no verb here: ὁ ἐν τοῖς οὐρανοῖς.",
+        "more": "In [Matthew 6:9](read:MATT.6.9@zogr) both the old text and today's have the verb, though the Greek has none there either.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:11"
+        ],
+        "o": [
+          "marianus:592971"
+        ],
+        "t": "sound",
+        "text": "The same words, \"in the heavens\", in two spellings of the ending: old небесехъ, today's небесѣ́хъ, which is written short, under a titlo. Church readers say ѣ like е, so the two sound alike.",
+        "more": "[Matthew 6:9](read:MATT.6.9@zogr) has the same pair.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:13"
+        ],
+        "o": [
+          "marianus:592974",
+          "marianus:592975"
+        ],
+        "t": "sound",
+        "text": "Both texts write \"hallowed be\" short, under a titlo: с҃титъ сѧ and ст҃и́тсѧ. Today's text joins сѧ to the verb, and leaves out the short vowel ъ that now stands inside the word, since it was lost in speech.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:17"
+        ],
+        "o": [
+          "marianus:592979"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:18"
+        ],
+        "o": [
+          "marianus:592980"
+        ],
+        "is": "tsar",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:21"
+        ],
+        "o": [
+          "marianus:592984"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:22"
+        ],
+        "o": [
+          "marianus:592985"
+        ],
+        "t": "sound",
+        "text": "The same word, \"will\". Codex Marianus is written in Glagolitic, which has one letter for both yat and ya, and its edition prints that letter as ѣ: волѣ is волꙗ. Today's text writes ѧ, said ya.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:23"
+        ],
+        "o": [
+          "marianus:592986"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:26"
+        ],
+        "o": [
+          "marianus:592989"
+        ],
+        "t": "forms",
+        "text": "The same case, the locative, with two endings: old небесе, today's небесѝ, written short as нб҃сѝ.",
+        "more": "The manuscripts differ here too: Codex Zographensis has небеси in [Matthew 6:10](read:MATT.6.10@zogr).",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.2:29"
+        ],
+        "o": [
+          "marianus:592992"
+        ],
+        "t": "sound",
+        "text": "The same form of землꙗ, \"earth\". Codex Marianus leaves out the л between м and the ending; today's text has it, as Codex Zographensis has in Matthew 6:10, земли.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 11.3": [
+      {
+        "n": [
+          "LUKE.11.3:1",
+          "LUKE.11.3:2",
+          "LUKE.11.3:5",
+          "LUKE.11.3:8"
+        ],
+        "o": [
+          "marianus:592994",
+          "marianus:592995",
+          "marianus:592999",
+          "marianus:593002"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.3:3"
+        ],
+        "o": [
+          "marianus:592996"
+        ],
+        "t": "sound",
+        "text": "The same word, \"daily\". Today's text writes ꙋ for the old nasal ѫ, and leaves out the short vowel that speech lost. It has this word in Matthew's prayer too.",
+        "more": "Codex Zographensis has another word in Matthew, настоѩшт ([Matthew 6:11](read:MATT.6.11@zogr)).",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.3:4"
+        ],
+        "o": [
+          "marianus:592998"
+        ],
+        "t": "words",
+        "text": "Two verbs for giving again and again, as the Greek δίδου says: the old даи, from даꙗти, and today's подава́й, \"hand out, give\". Matthew's prayer asks for one gift, \"this day\", with another verb in both texts: даждь, да́ждь.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.3:7"
+        ],
+        "o": [
+          "marianus:593001"
+        ],
+        "t": "sound",
+        "text": "The same word, \"every\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition prints ѣ. Glagolitic has one letter for both yat and ya.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 11.4": [
+      {
+        "n": [
+          "LUKE.11.4:1",
+          "LUKE.11.4:2",
+          "LUKE.11.4:3",
+          "LUKE.11.4:5",
+          "LUKE.11.4:6",
+          "LUKE.11.4:7",
+          "LUKE.11.4:8",
+          "LUKE.11.4:12",
+          "LUKE.11.4:13",
+          "LUKE.11.4:16",
+          "LUKE.11.4:18",
+          "LUKE.11.4:20"
+        ],
+        "o": [
+          "marianus:593004",
+          "marianus:593005",
+          "marianus:593006",
+          "marianus:593008",
+          "marianus:593010",
+          "marianus:593011",
+          "marianus:593012",
+          "marianus:593016",
+          "marianus:593018",
+          "marianus:593021",
+          "marianus:593023",
+          "marianus:593026"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:4"
+        ],
+        "o": [
+          "marianus:593007"
+        ],
+        "t": "forms",
+        "text": "The same form, \"sins\" as the object, with two endings: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:9"
+        ],
+        "o": [
+          "marianus:593013"
+        ],
+        "t": "sound",
+        "text": "The same form, \"we forgive\". The edition prints ѣ for the Glagolitic letter that stands for both yat and ya; today's text writes ѧ, said ya.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:10"
+        ],
+        "o": [
+          "marianus:593014"
+        ],
+        "t": "sound",
+        "text": "The same form, \"to every one\". Today's text leaves out the short vowel ь, writes ѧ for the Glagolitic letter that the edition prints as ѣ, and ꙋ for оу.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:11"
+        ],
+        "o": [
+          "marianus:593015"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:15",
+          "LUKE.11.4:17",
+          "LUKE.11.4:19"
+        ],
+        "o": [
+          "marianus:593020",
+          "marianus:593022",
+          "marianus:593025"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:21"
+        ],
+        "o": [
+          "marianus:593027"
+        ],
+        "t": "forms",
+        "text": "Two forms for \"us\" as the object, as in Matthew's prayer: the old accusative нꙑ, and the genitive на́съ, which today's text often uses for persons.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:22"
+        ],
+        "o": [
+          "marianus:593028"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.11.4:23"
+        ],
+        "o": [
+          "marianus:593029"
+        ],
+        "t": "words",
+        "text": "Two renderings of τοῦ πονηροῦ, \"evil\" or \"the evil one\", as in Matthew's prayer: the old noun неприꙗзнь, and today's adjective лꙋка́вый, \"crafty, wicked\".",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ]
+  }
+}

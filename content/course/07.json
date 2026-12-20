@@ -1,0 +1,821 @@
+{
+  "schema": 1,
+  "n": 7,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "Pronouns change with the case, as nouns do: азъ, \"I\", is мѧ when it is the object, and мьнѣ, \"to me\", in the dative. This chapter teaches \"I\", \"thou\", \"we\" and \"ye\", the word for \"self\", and \"he\", \"she\" and \"they\". Then come \"my\", \"thy\" and \"one's own\", and иже, \"who, which\"."
+      },
+      {
+        "h": "I, thou, we, ye, and self"
+      },
+      {
+        "table": {
+          "caption": "The personal pronouns, and \"self\"",
+          "head": [
+            "",
+            "I",
+            "thou",
+            "we",
+            "ye",
+            "self"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "азъ",
+              "тꙑ",
+              "мꙑ",
+              "вꙑ",
+              "—"
+            ],
+            [
+              "Accusative",
+              "мѧ",
+              "тѧ",
+              "нꙑ",
+              "вꙑ",
+              "сѧ"
+            ],
+            [
+              "Genitive",
+              "мене",
+              "тебе",
+              "насъ",
+              "васъ",
+              "себе"
+            ],
+            [
+              "Dative",
+              "мьнѣ, ми",
+              "тебѣ, ти",
+              "намъ",
+              "вамъ",
+              "себѣ, си"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L252701ea6a"
+              },
+              {
+                "l": "L74a5a6d015"
+              },
+              {
+                "l": "Le5187c1046"
+              },
+              {
+                "l": "Ld50b415d0b"
+              },
+              {
+                "l": "L43b5ca18ff"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The verb shows the person, so азъ and тꙑ are said mainly for weight or contrast: азъ же глаголѭ вамъ, \"But I say unto you\" ([Matthew 5:44](read:MATT.5.44@marianus)). ми, ти and си are short datives. They lean on another word, often the verb: рече ми, \"He told me\" ([John 4:39](read:JOHN.4.39@marianus))."
+      },
+      {
+        "p": "\"Self\" has no nominative. It points back to the subject, whoever that is, so it can be \"myself\", \"thyself\" or \"themselves\". Its accusative сѧ goes with many verbs where English has no \"self\": молѣаше сѧ, \"prayed\". It can also make a verb passive: възнесетъ сѧ, \"shall be exalted\"."
+      },
+      {
+        "example": {
+          "c": "LUKE 18",
+          "from": 11,
+          "ms": "marianus",
+          "mark": [
+            "marianus:598797",
+            "marianus:598799",
+            "marianus:598803"
+          ]
+        },
+        "note": "въ себѣ is \"with himself\", and хвалѫ тебѣ въздаѭ, word for word, \"I give thanks to thee\"."
+      },
+      {
+        "h": "He, she, they"
+      },
+      {
+        "table": {
+          "caption": "The pronoun of the 3rd person",
+          "head": [
+            "",
+            "he",
+            "she",
+            "they"
+          ],
+          "rows": [
+            [
+              "Accusative",
+              "и",
+              "ѭ",
+              "ѩ"
+            ],
+            [
+              "Genitive",
+              "его",
+              "еѩ",
+              "ихъ"
+            ],
+            [
+              "Dative",
+              "емоу",
+              "еи",
+              "имъ"
+            ]
+          ],
+          "forms": {
+            "l": "L5c59f30e8e",
+            "rows": [
+              {
+                "grammar": {
+                  "case": "accusative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "gender": "feminine"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "gender": "masculine"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "\"It\" is like \"he\", but its accusative is е. As the subject, \"he\" is left out, or тъ or онъ, \"that one\", takes its place. After a preposition these forms begin with н-: къ немоу, \"unto him\" ([Luke 7:3](read:LUKE.7.3@marianus)). The accusative и looks just like и, \"and\": оузьрѣ и отецъ его is \"his father saw him\" ([Luke 15:20](read:LUKE.15.20@marianus))."
+      },
+      {
+        "h": "My, thy, one's own"
+      },
+      {
+        "p": "мои, \"my\", твои, \"thy\", нашь, \"our\", and вашь, \"your\", take the gender, number and case of the noun they go with: домъ твои, \"thine house\" ([Luke 7:44](read:LUKE.7.44@marianus)), but имѧ твое and волꙗ твоꙗ. \"His\" is the genitive его, \"of him\", which never changes: раба его, \"his servant\" ([Luke 7:3](read:LUKE.7.3@marianus)). When the owner is the subject, the old language says свои, \"one's own\": въ домъ свои, \"to his house\" ([Luke 18:14](read:LUKE.18.14@marianus)), is the publican's own house."
+      },
+      {
+        "h": "Who, which"
+      },
+      {
+        "p": "иже, \"who, which\", is the same pronoun with -же added: егоже, емоуже, ѭже. It has the gender and number of the noun it tells about. Its case comes from its own clause:"
+      },
+      {
+        "ul": [
+          "the subject: Отьче нашь иже еси на небесехъ, \"Our Father which art in heaven\" ([Matthew 6:9](read:MATT.6.9@zogr))",
+          "the object, a thing: славоѭ ѭже имѣхъ, \"with the glory which I had\" ([John 17:5](read:JOHN.17.5@marianus))",
+          "the object, a person: Арона егоже избъра, \"Aaron whom he had chosen\" ([Psalm 104:26](read:PS.104.26@psal-sin))",
+          "dative: тъ естъ емоуже азъ омочъ хлѣбъ подамъ, \"He it is, to whom I shall give a sop, when I have dipped it\" ([John 13:26](read:JOHN.13.26@marianus))"
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 18",
+      "from": 9,
+      "to": 14,
+      "ms": "marianus",
+      "text": "Find the pronouns in the Pharisee's own words, in verses 11 and 12. Whom does he speak of most?",
+      "answers": [
+        "marianus:598803",
+        "marianus:598820",
+        "marianus:598824",
+        "marianus:598832",
+        "marianus:598833"
+      ],
+      "why": "тебѣ, \"thee\", is God; сь, \"this\", is the publican; сѧ goes with \"I fast\"; and вьсего елико is \"of all that\". He never says азъ, but every verb in his prayer is in the first person: въздаѭ, нѣсмъ, поштѫ, даѭ, притѧжѭ.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598797"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598802"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598803"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598804"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598824"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598863"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598870"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598884"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-my",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"My sheep hear my voice, and I know them, and they follow me.\" Tap the two words for \"my\".",
+      "show": {
+        "c": "JOHN 10",
+        "from": 27,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:613414",
+        "marianus:613416"
+      ],
+      "why": "моѩ goes with Овъцѧ, \"sheep\", a feminine plural, and моего with гласа, \"voice\", a masculine genitive. English has one \"my\" for both.",
+      "wrong": [
+        {
+          "t": "marianus:613424",
+          "why": "мьнѣ is \"me\", after по: \"they follow me\"."
+        },
+        {
+          "t": "marianus:613421",
+          "why": "ѩ is \"them\", the sheep."
+        }
+      ],
+      "other": "Look for two words that begin with мо-."
+    },
+    {
+      "id": "to-thee",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type the full form of \"to thee\", as in \"I give thanks to thee\".",
+      "about": {
+        "l": "L74a5a6d015",
+        "grammar": {
+          "case": "dative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "тебѣ"
+      ],
+      "why": "тебѣ is the full dative, and ти the short one. The genitive, \"of thee\", is тебе.",
+      "wrong": [
+        {
+          "text": "тѧ",
+          "why": "That is the accusative, \"thee\" as the object."
+        },
+        {
+          "text": "вамъ",
+          "why": "That is \"to you\", said to more than one."
+        }
+      ],
+      "other": "It is like себѣ, \"to self\", but begins with т-."
+    },
+    {
+      "id": "took-her",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And from that hour that disciple took her unto his own home.\" What form is ѭ?",
+      "show": {
+        "c": "JOHN 19",
+        "from": 27,
+        "ms": "marianus",
+        "mark": [
+          "marianus:619980"
+        ]
+      },
+      "options": [
+        {
+          "text": "Accusative singular, feminine",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "feminine"
+          },
+          "right": true,
+          "why": "\"Her\" is the object: Mary, whom the disciple took to his home."
+        },
+        {
+          "text": "Dative singular, feminine",
+          "grammar": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "feminine"
+          },
+          "why": "\"To her\" is еи."
+        },
+        {
+          "text": "Accusative singular, masculine",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "why": "\"Him\" is и."
+        }
+      ]
+    },
+    {
+      "id": "saw-him",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"His father saw him.\" What is the и after оузьрѣ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597008",
+          "marianus:597009"
+        ]
+      },
+      "options": [
+        {
+          "text": "\"him\"",
+          "right": true,
+          "why": "оузьрѣ, \"saw\", needs an object, and и is the accusative \"him\"."
+        },
+        {
+          "text": "\"and\"",
+          "why": "Between a verb and its subject \"and\" makes no sense here. The \"and\" of this verse joins whole sentences."
+        },
+        {
+          "text": "\"his\"",
+          "why": "\"His\" is его, after отецъ."
+        }
+      ]
+    },
+    {
+      "id": "whose-house",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"This man went down to his house justified.\" What does свои tell about the house?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 14,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598869",
+          "marianus:598870"
+        ]
+      },
+      "options": [
+        {
+          "text": "It is the publican's own house.",
+          "right": true,
+          "why": "свои points back to the subject, сь, \"this man\"."
+        },
+        {
+          "text": "It is the Pharisee's house.",
+          "why": "Another man's house would be домъ его, \"the house of him\"."
+        },
+        {
+          "text": "It is the house of those Jesus speaks to.",
+          "why": "\"Your house\" is домъ вашь, or домъ твои to one."
+        }
+      ]
+    },
+    {
+      "id": "greek-thee",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does тебѣ render?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 11,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598803"
+        ]
+      },
+      "options": [
+        {
+          "text": "σοι",
+          "right": true,
+          "why": "It is the dative of σύ, \"thou\": εὐχαριστῶ σοι, \"I thank thee\"."
+        },
+        {
+          "text": "σε",
+          "why": "That is the accusative, тѧ."
+        },
+        {
+          "text": "ἑαυτόν",
+          "why": "That is \"himself\", which the old text renders себѣ here."
+        }
+      ]
+    },
+    {
+      "id": "which-work",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"The work which thou wroughtest in their days.\" Why does the old text have еже here, not егоже or ѭже?",
+      "show": {
+        "c": "PS 43",
+        "from": 2,
+        "ms": "psal-sin",
+        "mark": [
+          "psal-sin:3583492",
+          "psal-sin:3583493"
+        ]
+      },
+      "options": [
+        {
+          "text": "дѣло is neuter, and \"which\" is the object.",
+          "right": true,
+          "why": "The neuter accusative of иже is еже."
+        },
+        {
+          "text": "дѣло is feminine.",
+          "why": "A feminine noun would have ѭже, as in славоѭ ѭже имѣхъ."
+        },
+        {
+          "text": "дѣло is a person.",
+          "why": "For a man as the object the old text has егоже, as in Арона егоже избъра."
+        }
+      ]
+    },
+    {
+      "id": "translate-enemies",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Translate: азъ же глаголѭ вамъ любите врагꙑ вашѧ.",
+      "show": {
+        "c": "MATT 5",
+        "from": 44,
+        "ms": "marianus"
+      },
+      "model": "But I say unto you, Love your enemies.",
+      "why": "азъ is said for contrast: others have said one thing, but *I* say another. вамъ is \"to you\", and вашѧ, \"your\", goes with врагꙑ, \"enemies\", in the accusative plural. The model is the King James Version's wording."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-me",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which form is \"me\" as the object, as in \"he sent me\"?",
+      "review": {
+        "l": "L252701ea6a"
+      },
+      "about": {
+        "l": "L252701ea6a",
+        "grammar": {
+          "case": "accusative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "мѧ",
+          "right": true,
+          "why": "It is the accusative: посълавꙑи мѧ, \"that sent me\" ([John 8:18](read:JOHN.8.18@marianus))."
+        },
+        {
+          "text": "мьнѣ",
+          "why": "That is the dative, \"to me\"."
+        },
+        {
+          "text": "азъ",
+          "why": "That is \"I\", the subject."
+        }
+      ]
+    },
+    {
+      "id": "check-to-us",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type \"to us\".",
+      "review": {
+        "l": "Le5187c1046"
+      },
+      "about": {
+        "l": "Le5187c1046",
+        "grammar": {
+          "case": "dative",
+          "number": "plural"
+        }
+      },
+      "answers": [
+        "намъ"
+      ],
+      "why": "It is in the Lord's Prayer: даждь намъ, \"give us\".",
+      "wrong": [
+        {
+          "text": "насъ",
+          "why": "That is the genitive, \"of us\"."
+        },
+        {
+          "text": "вамъ",
+          "why": "That is \"to you\"."
+        }
+      ],
+      "other": "It begins with на- and ends like рабомъ."
+    },
+    {
+      "id": "check-you",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"I tell you.\" What form is вамъ?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 14,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598863"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598863"
+      },
+      "options": [
+        {
+          "text": "Dative plural",
+          "grammar": {
+            "case": "dative",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "It is said *to* them."
+        },
+        {
+          "text": "Accusative plural",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural"
+          },
+          "why": "That is вꙑ."
+        },
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "why": "That is васъ."
+        }
+      ]
+    },
+    {
+      "id": "check-self",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "хвалитъ сѧ, \"praises himself\". With азъ as the subject, what would сѧ mean?",
+      "review": {
+        "l": "L43b5ca18ff"
+      },
+      "options": [
+        {
+          "text": "\"myself\"",
+          "right": true,
+          "why": "сѧ points back to the subject, whoever it is."
+        },
+        {
+          "text": "\"himself\"",
+          "why": "That is right only when the subject is \"he\"."
+        },
+        {
+          "text": "\"me\", someone else's object",
+          "why": "\"Me\" as another's object is мѧ."
+        }
+      ]
+    },
+    {
+      "id": "check-to-him",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type \"to him\", without a preposition.",
+      "review": {
+        "l": "L5c59f30e8e"
+      },
+      "about": {
+        "l": "L5c59f30e8e",
+        "grammar": {
+          "case": "dative",
+          "number": "singular",
+          "gender": "masculine"
+        }
+      },
+      "answers": [
+        "емоу"
+      ],
+      "why": "After a preposition it would be немоу: къ немоу.",
+      "wrong": [
+        {
+          "text": "его",
+          "why": "That is the genitive, \"of him\"."
+        },
+        {
+          "text": "имъ",
+          "why": "That is \"to them\"."
+        },
+        {
+          "text": "еи",
+          "why": "That is \"to her\"."
+        }
+      ],
+      "other": "It ends like рабоу."
+    },
+    {
+      "id": "check-n",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Why is it къ немоу and not къ емоу?",
+      "review": {
+        "l": "L5c59f30e8e"
+      },
+      "options": [
+        {
+          "text": "After a preposition the pronoun begins with н-.",
+          "right": true,
+          "why": "It is the same in съ нимь, \"with him\", and отъ нихъ, \"from them\"."
+        },
+        {
+          "text": "немоу is \"not to him\".",
+          "why": "не, \"not\", is a word of its own and stands before the verb."
+        },
+        {
+          "text": "немоу is feminine.",
+          "why": "\"To her\" after къ is неи."
+        }
+      ]
+    },
+    {
+      "id": "check-his",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"his servant\", when the servant belongs to someone who is not the subject?",
+      "review": {
+        "l": "L2c9314fdda"
+      },
+      "options": [
+        {
+          "text": "раба его",
+          "right": true,
+          "why": "его is the genitive \"of him\"."
+        },
+        {
+          "text": "раба своего",
+          "why": "That is \"his own servant\", the subject's."
+        },
+        {
+          "text": "раба моего",
+          "why": "That is \"my servant\"."
+        }
+      ]
+    },
+    {
+      "id": "check-thy",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "твои is \"thy\". Type it as it stands with имѧ, \"name\", a neuter noun.",
+      "review": {
+        "l": "Ld84e28431e"
+      },
+      "about": {
+        "l": "Ld84e28431e",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular",
+          "gender": "neuter"
+        }
+      },
+      "answers": [
+        "твое"
+      ],
+      "why": "имѧ твое, \"thy name\", is in the first wish of the Lord's Prayer.",
+      "wrong": [
+        {
+          "text": "твоꙗ",
+          "why": "That goes with a feminine noun: волꙗ твоꙗ."
+        },
+        {
+          "text": "твои",
+          "why": "That goes with a masculine noun: домъ твои."
+        }
+      ],
+      "other": "The neuter ends in -е."
+    },
+    {
+      "id": "check-whom",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"Aaron whom he had chosen.\" Which word is \"whom\"?",
+      "review": {
+        "l": "L8ad7981e7f"
+      },
+      "about": {
+        "l": "L8ad7981e7f",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular",
+          "gender": "masculine"
+        }
+      },
+      "options": [
+        {
+          "text": "егоже",
+          "right": true,
+          "why": "Aaron is a person and the object, so the pronoun is in the genitive: его with -же."
+        },
+        {
+          "text": "емоуже",
+          "why": "That is \"to whom\"."
+        },
+        {
+          "text": "еже",
+          "why": "That is \"which\", for a neuter noun."
+        }
+      ]
+    },
+    {
+      "id": "check-which-art",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "In Отьче нашь иже еси на небесехъ, why is it иже and not егоже?",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523815",
+          "zogr:3523816"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523815"
+      },
+      "options": [
+        {
+          "text": "It is the subject of еси, \"art\".",
+          "right": true,
+          "why": "The case comes from the pronoun's own clause: the Father is the one who is in heaven."
+        },
+        {
+          "text": "Отьче is vocative.",
+          "why": "The noun gives only the gender and number. The case comes from the clause."
+        },
+        {
+          "text": "иже has only one form.",
+          "why": "It has many: егоже, емоуже, ѭже, еже."
+        }
+      ]
+    }
+  ]
+}
