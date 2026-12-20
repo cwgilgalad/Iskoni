@@ -367,7 +367,7 @@ def write_manifest(out: Path, ctx: BuildContext, only: Collection[str] | None = 
                 "lemmas": sorted(ctx.lexicon), "words": words}
     path = out / MANIFEST
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", "utf-8", newline="\n")
     return path
 
 

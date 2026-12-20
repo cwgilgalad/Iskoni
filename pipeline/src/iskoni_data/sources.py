@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import io
 import shutil
+import stat
 import subprocess
 import tomllib
 import urllib.request
@@ -13,7 +14,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 EBIBLE_BOOKS = frozenset({"MAT", "MAR", "LUK", "JOH", "PSA"})
-_GIT = ("git", "-c", "gc.auto=0", "-c", "maintenance.auto=false", "-c", "advice.detachedHead=false")
+# The last two matter on Windows. core.autocrlf=false keeps every file's bytes as its commit has
+# them. core.fscache=false lets a checkout see the files it has just downloaded: Git for Windows
+# otherwise keeps the folder listing it read before them, and says it can't read them.
+_GIT = ("git", "-c", "gc.auto=0", "-c", "maintenance.auto=false", "-c", "advice.detachedHead=false",
+        "-c", "core.autocrlf=false", "-c", "core.fscache=false")
 
 
 @dataclass(frozen=True)
@@ -62,6 +67,14 @@ def _git(cwd: Path, *args: str) -> str:
                           capture_output=True, text=True).stdout.strip()
 
 
+def _remove(root: Path) -> None:
+    """Delete a fetched source. Git marks its packs read-only, and Windows won't delete those."""
+    def make_writable(delete, path, _error):
+        Path(path).chmod(stat.S_IWRITE)
+        delete(path)
+    shutil.rmtree(root, onexc=make_writable)
+
+
 def fetch_git(src: GitSource, cache: Path) -> Path:
     """Check out only `src.paths` at `src.commit` under the cache, once.
 
@@ -73,7 +86,7 @@ def fetch_git(src: GitSource, cache: Path) -> Path:
             and all((root / path).exists() for path in src.paths)):
         return root
     if root.exists():
-        shutil.rmtree(root)
+        _remove(root)
     root.mkdir(parents=True)
     try:
         _git(root, "init", "-q")
@@ -84,10 +97,10 @@ def fetch_git(src: GitSource, cache: Path) -> Path:
             raise SourceMismatch(f"{src.name}: fetched {fetched}, expected {src.commit}")
         _git(root, "checkout", "-q", "FETCH_HEAD", "--", *src.paths)
     except (subprocess.CalledProcessError, SourceMismatch) as e:
-        shutil.rmtree(root, ignore_errors=True)
+        _remove(root)
         detail = e.stderr.strip() if isinstance(e, subprocess.CalledProcessError) else str(e)
         raise SourceMismatch(f"{src.name}: could not fetch commit {src.commit}: {detail}") from e
-    marker.write_text(src.commit + "\n", "utf-8")
+    marker.write_text(src.commit + "\n", "utf-8", newline="\n")
     return root
 
 

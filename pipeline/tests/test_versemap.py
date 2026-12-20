@@ -92,6 +92,7 @@ def test_verse_map_round_trips_one_group_per_line(tmp_path):
     path = tmp_path / "maps/psalter/ponomar.json"
     vm.save(path)
     assert VerseMap.load(path) == vm
+    assert b"\r" not in path.read_bytes()           # on Windows too
     assert '{"canon": ["PS 2.0"], "src": []}' in path.read_text("utf-8").splitlines()[6]
 
 

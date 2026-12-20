@@ -50,10 +50,32 @@ def test_fetch_git_checks_out_only_listed_paths(tmp_path):
     assert fetch_git(s, tmp_path / "cache") == out          # reused, not fetched again
 
 
+def test_fetch_git_keeps_a_files_bytes_where_git_converts_line_endings(tmp_path, monkeypatch):
+    src, _ = make_repo(tmp_path)
+    (src / "a.txt").write_bytes(b"A\nB\n")
+    subprocess.run(["git", "-C", str(src), "-c", "core.autocrlf=false", "-c", "user.name=t",
+                    "-c", "user.email=t@example.org", "commit", "-qam", "y"], check=True)
+    sha = subprocess.run(["git", "-C", str(src), "rev-parse", "HEAD"], check=True,
+                         capture_output=True, text=True).stdout.strip()
+    # Git for Windows sets this for the whole computer
+    (tmp_path / "gitconfig").write_text("[core]\n\tautocrlf = true\n")
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", str(tmp_path / "gitconfig"))
+    out = fetch_git(GitSource("t", src.as_uri(), sha, "x", ["a.txt"]), tmp_path / "cache")
+    assert (out / "a.txt").read_bytes() == b"A\nB\n"
+
+
 def test_fetch_git_unknown_commit_raises(tmp_path):
     src, _ = make_repo(tmp_path)
     with pytest.raises(SourceMismatch):
         fetch_git(GitSource("t", src.as_uri(), "0" * 40, "x", ["a.txt"]), tmp_path / "cache")
+    assert not any((tmp_path / "cache").iterdir())           # no half-fetched copy is left
+
+
+def test_fetch_git_removes_a_copy_whose_checkout_fails(tmp_path):
+    src, sha = make_repo(tmp_path)
+    with pytest.raises(SourceMismatch):                       # fetched, with its read-only packs
+        fetch_git(GitSource("t", src.as_uri(), sha, "x", ["no-such.txt"]), tmp_path / "cache")
+    assert not any((tmp_path / "cache").iterdir())
 
 
 def test_verify_ebible_mismatch_names_the_fix(tmp_path):

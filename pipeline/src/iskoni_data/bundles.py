@@ -72,7 +72,7 @@ class BundleWriter:
         self.validator(schema).validate(data)
         path = self.root / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(dumps(data), "utf-8")
+        path.write_text(dumps(data), "utf-8", newline="\n")
         self.written.append(path)
         return path
 

@@ -32,9 +32,10 @@ def write_report(out: Path, ctx: BuildContext, problems: list[str]) -> None:
     folder = out / "reports"
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "build-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1)
-                                              + "\n", "utf-8")
+                                              + "\n", "utf-8", newline="\n")
     titles = {name: text["title"] for name, text in ctx.texts.items()}
-    (folder / "build-report.md").write_text(render_markdown(report, titles), "utf-8")
+    (folder / "build-report.md").write_text(render_markdown(report, titles), "utf-8",
+                                             newline="\n")
 
 
 def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:

@@ -51,6 +51,7 @@ def test_merge_keeps_checked_rows(tmp_path):
     assert t.lookup("г҃ѣ").expansion == "господѣ" and t.lookup("Д҃хъ").status == "corpus"
     t.save(tmp_path / "a.tsv")
     assert AbbrevTable.load(tmp_path / "a.tsv").lookup("г҃ѣ").status == "checked"
+    assert b"\r" not in (tmp_path / "a.tsv").read_bytes()       # on Windows too
 
 
 def test_old_rows_skip_numerals_and_fall_back_to_the_rule():

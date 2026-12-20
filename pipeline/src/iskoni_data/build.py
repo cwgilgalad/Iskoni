@@ -523,7 +523,8 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
 
     # 10. The license files.
     for rel, sources in LICENSE_FILES.items():
-        (data / rel).write_text("\n".join((repo / f).read_text("utf-8") for f in sources), "utf-8")
+        (data / rel).write_text("\n".join((repo / f).read_text("utf-8") for f in sources), "utf-8",
+                                newline="\n")
         writer.written.append(data / rel)
 
     ctx.files = writer.written

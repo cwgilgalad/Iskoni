@@ -1,6 +1,7 @@
 """Hand-made pairs and grammar of today's words: the fingerprint, merging into the build's units,
 the checks, the headwords that prefer a checked word, and `today-draft`."""
 import json
+import shutil
 from pathlib import Path
 
 import pytest
@@ -233,12 +234,12 @@ def built_unit(first, tags_t="same"):
 
 def test_today_draft_writes_the_builds_units_as_drafts(tmp_path, monkeypatch, capsys, repo_root):
     (tmp_path / "sources.toml").write_text("")
-    (tmp_path / "pipeline").mkdir()
-    (tmp_path / "pipeline/schemas").symlink_to(repo_root / "pipeline/schemas")
+    shutil.copytree(repo_root / "pipeline/schemas", tmp_path / "pipeline/schemas")
     write_links(tmp_path, [built_unit(9, "words"), built_unit(10), built_unit(14)])
     monkeypatch.chdir(tmp_path)
     assert main(["today-draft", "MATT 6", "9", "13"]) == 0
     path = tmp_path / "data-src/treebank/today/MATT/6.json"
+    assert b"\r" not in path.read_bytes()           # on Windows too: the file is committed
     body = json.loads(path.read_text("utf-8"))
     assert body["chapter"] == "MATT 6" and list(body["units"]) == ["MATT 6.9", "MATT 6.10"]
     unit = body["units"]["MATT 6.9"]

@@ -241,5 +241,5 @@ def draft_units(repo: Path, out: Path, chapter: str, first: int, last: int) -> t
     if errors:
         raise Refusal(f"the units don't fit the schema: {errors[0].message}")
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(have, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    path.write_text(json.dumps(have, ensure_ascii=False, indent=2) + "\n", "utf-8", newline="\n")
     return path, [u["refs"][0] for u in wanted], left

@@ -263,7 +263,7 @@ class AbbrevTable:
                  "expansion": row.expansion, "count": str(row.count), "status": row.status,
                  "source": row.source}
             lines.append("\t".join(f[name] for name in header))
-        path.write_text("\n".join(lines) + "\n", "utf-8")
+        path.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
 
     def rows(self) -> Iterator[AbbrevRow]:
         return iter(list(self._rows.values()))
