@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "chapter": "MATT 6",
+  "verses": {
+    "MATT 6.9": [
+      {
+        "n": [
+          "MATT.6.9:1"
+        ],
+        "o": [
+          "zogr:3523808"
+        ],
+        "t": "words",
+        "text": "Two words for \"thus\": the old text has тако, today's си́це. Both render οὕτως, the Greek word that stands here both in Tischendorf's text, to which the old words are linked, and in the Patriarchal Text, shown beside the verse.",
+        "more": "сице is an old word too: Codex Marianus has it, as in [John 21:1](read:JOHN.21.1@marianus), where it also renders οὕτως.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.9:2",
+          "MATT.6.9:4",
+          "MATT.6.9:7",
+          "MATT.6.9:8",
+          "MATT.6.9:13",
+          "MATT.6.9:14"
+        ],
+        "o": [
+          "zogr:3523809",
+          "zogr:3523812",
+          "zogr:3523815",
+          "zogr:3523816",
+          "zogr:3523822",
+          "zogr:3523823"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.9:3"
+        ],
+        "o": [
+          "zogr:3523810",
+          "zogr:3523811"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.9:5"
+        ],
+        "o": [
+          "zogr:3523813"
+        ],
+        "t": "sound",
+        "text": "Both texts write \"Father\" short, under a titlo: Ѡ҃че and ѻ҆́ч҃е. Written out, the old word is Отьче and today's is ѻ҆́тче: the short vowel ь was lost in speech, and today's text leaves it out.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.9:6"
+        ],
+        "o": [
+          "zogr:3523814"
+        ],
+        "t": "sound",
+        "text": "The same word, \"our\", with another letter at the end. ш was soft in the old language, and ь follows it; in church reading ш is hard, and today's text writes ъ. Church readers say neither letter at the end of a word.",
+        "more": "Codex Marianus already writes нашъ in this verse.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.9:10"
+        ],
+        "o": [
+          "zogr:3523818"
+        ],
+        "t": "sound",
+        "text": "The same word, \"in the heavens\". The old text has it in full, with an ending of its own, -ехъ; today's text writes it short, under a titlo, with -ѣхъ, the ending of words such as дѣло, \"work\": written out, небесѣ́хъ. Church readers say ѣ like е, so the two sound alike.",
+        "more": "дѣло has this ending in the old manuscripts too: дѣлѣхъ, \"in the works\".",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.9:12"
+        ],
+        "o": [
+          "zogr:3523820",
+          "zogr:3523821"
+        ],
+        "t": "sound",
+        "text": "Both texts write \"hallowed be\" short, under a titlo: с҃титъ сѧ and ст҃и́тсѧ. Today's text joins сѧ to the verb, and leaves out the short vowel ъ that now stands inside the word, since it was lost in speech.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ]
+  }
+}

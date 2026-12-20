@@ -259,13 +259,13 @@
       "h": "Accents, breathings and the titlo",
       "blocks": [
         {
-          "p": "The oldest manuscripts have almost no accents, but they do have the titlo, the mark that shows a word written short. Accents and breathings came later, following Greek books, and today's books mark nearly every word."
+          "p": "The oldest manuscripts have almost no accents, but they do have the titlo, the mark that shows a word written short. Accents and breathings came later, following Greek books, and today's text, the [Elizabeth Bible](story:elizabeth), marks nearly every word."
         },
         {
           "h": "The titlo"
         },
         {
-          "p": "Scribes wrote holy names and very common words short, with a titlo above them, as Greek scribes did. In Codex Zographensis the Lord's Prayer begins Ѡ҃че нашь, for Отьче нашь, \"Our Father\", and свѧтитъ, \"hallow\", is written с҃титъ ([Matthew 6:9](read:MATT.6.9@zogr)). The name of Jesus is nearly always written short, as и҃съ. The same mark over a letter shows a number ([Glagolitic and Cyrillic](story:alphabets)). This app's reading spelling writes such words out, and [Chapter 2](chapter:2) teaches the common ones."
+          "p": "Scribes wrote holy names and very common words short, with a titlo above them, as Greek scribes did. In Codex Zographensis the Lord's Prayer begins Ѡ҃че нашь, for Отьче нашь, \"Our Father\", and свѧтитъ, \"hallow\", is written с҃титъ ([Matthew 6:9](read:MATT.6.9@zogr)). The name of Jesus is nearly always written short, as и҃съ. The same mark over a letter shows a number ([Glagolitic and Cyrillic](story:alphabets)). This app's reading spelling writes such a word out only where the old manuscripts also spell it, in the same form, in full, as Отьче; others, such as с҃титъ, stay as the scribe wrote them. [Chapter 2](chapter:2) teaches the common ones."
         },
         {
           "h": "Accents and breathings"
@@ -274,21 +274,10 @@
           "p": "Greek books mark the stressed syllable of nearly every word with an accent, and a vowel at the start of a word with a breathing. Slavonic books took over these marks. Some earlier books have them, but rules for them took shape only from the 14th century, when the Tarnovo scholars used them regularly ([Bulgarian, Serbian and Russian forms](story:recensions)), and were settled only around 1700."
         },
         {
-          "p": "Today's books use three accents, as Greek does: the acute, the grave and the circumflex. Each shows where the stress falls. A vowel at the start of a word carries a breathing, which is not pronounced. So иже еси, \"which art\", in Codex Zographensis is и҆́же є҆сѝ in today's books: the words are the same, and the marks are new."
+          "p": "Today's text uses three accents, as Greek does: the acute, the grave and the circumflex. Each shows where the stress falls. A vowel at the start of a word carries a breathing, which is not pronounced. So иже еси, \"which art\", in Codex Zographensis is и҆́же є҆сѝ in today's text: the words are the same, and the marks are new."
         }
       ],
-      "status": "ai-checked",
-      "checked": {
-        "by": "ai",
-        "refs": [
-          "Leskien, Handbuch (1922), §9 p. 10 (archive.org): the manuscripts write no accent marks",
-          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): breathings, accents and the titlo taken over under the influence of Greek uncial writing; rules for them from the 14th c., settled at the end of the 17th and start of the 18th c.; the titlo over number letters",
-          "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): the Tarnovo correction and its spelling norms",
-          "The data: Codex Zographensis Matthew 6:9 (Ѡ҃че read Отьче, с҃титъ read свѧтитъ, иже еси); the name of Jesus abbreviated in 607 of its 609 occurrences in Marianus and in all of them in Zographensis; today's и҆́же є҆сѝ, with acute, grave and circumflex accents across today's text; the build's links type иже еси → и҆́же є҆сѝ as Marks"
-        ],
-        "date": "2026-12-17",
-        "hash": "46338d0d176e116e"
-      }
+      "status": "draft"
     },
     {
       "id": "revisions",

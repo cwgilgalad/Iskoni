@@ -4,22 +4,9 @@
     "accents": {
       "t": "marks",
       "text": "Today's text marks the stress of nearly every word with an accent, and a vowel at the start of a word with a breathing, which isn't pronounced. The old manuscripts have almost none of these marks.",
-      "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel, ꙋ for оу inside a word, and є for е.",
+      "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel, є for е, and, for оу, ᲂу at the start of a word and ꙋ elsewhere.",
       "story": "marks",
-      "status": "ai-checked",
-      "checked": {
-        "by": "ai",
-        "refs": [
-          "Leskien, Handbuch (1922), §9 p. 10 (archive.org, handbuchderaltb00leskuoft, djvu text): the manuscripts write no accent marks",
-          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): accents and breathings taken over from Greek writing, used by rule from the 14th c. and settled around 1700; today's alphabet has doublets such as о–ѻ–ѡ and и–і–ѵ, spelled by rule",
-          "Православная энциклопедия, s.v. Е (pravenc.ru/text/180843.html): є at the start of a word and е elsewhere, one letter; є҆ди́нъ, written with a breathing, given as [jэ] with no further sound",
-          "Православная энциклопедия, s.v. И (pravenc.ru/text/200119.html) and s.v. О (pravenc.ru/text/2578023.html): і said like и, written before vowels; ѻ and ѡ said like о",
-          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ы and Оу (archive.org B-001-027-578-ALL, djvu text): ы is ꙑ; оу and ꙋ are two shapes of u",
-          "The data: today's text accents nearly every word and puts a breathing on a word's first vowel (и҆здале́ча, ѻ҆́чїю), with ꙋ only inside words; the old texts carry almost none of these marks; story marks is the right link"
-        ],
-        "date": "2026-12-18",
-        "hash": "525da409c3e67c0c"
-      }
+      "status": "draft"
     },
     "nasals": {
       "t": "sound",
@@ -77,21 +64,17 @@
     },
     "titlo": {
       "t": "marks",
-      "text": "Today's text writes some words short, under a titlo, and they are read in full. The old manuscripts shorten words too, but not always the same words or in the same way, and this app's reading spelling writes them out.",
+      "text": "Today's text writes some words short, under a titlo, and they are read in full. The old manuscripts shorten words too, but not always the same words or in the same way. This app's reading spelling writes such a word out only where the old manuscripts also spell it, in the same form, in full, and keeps the rest as written.",
       "more": "[Chapter 2](chapter:2) teaches the titlo and the words most often written under it.",
       "story": "marks",
-      "status": "ai-checked",
-      "checked": {
-        "by": "ai",
-        "refs": [
-          "Leskien, Handbuch (1922), §4 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): a stroke over a word marks it as written short",
-          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): the titlo among the marks taken over from Greek writing",
-          "The data: Marianus б҃же and г҃лѧ (598856, 598854) written short and spelled out in the reading spelling, милостивъ (598857) in full; today's бж҃е and млⷭ҇тивъ, each with its full reading (бо́же, ми́лостивъ), and глаго́лѧ in full: other words, shortened in other ways; story marks is the right link",
-          "The course outline (content/course/outline.json): chapter 2 covers marks and abbreviations, the titlo and the holy names"
-        ],
-        "date": "2026-12-18",
-        "hash": "1a562388f108d39b"
-      }
+      "status": "draft"
+    },
+    "sia": {
+      "t": "marks",
+      "text": "When сѧ comes right after its verb, today's text writes the two as one word, with one accent; the edition of the old text prints сѧ as a word of its own. молите сѧ, \"pray\", is today's моли́тесѧ.",
+      "more": "сѧ is the short form of себе, \"oneself\". With a verb it often has no English word of its own, as in \"pray\", or it makes the verb passive, as in \"be hallowed\".",
+      "story": "marks",
+      "status": "draft"
     }
   }
 }

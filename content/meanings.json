@@ -15,6 +15,11 @@
         "hash": "d26b6d788db1b3b8"
       }
     },
+    "L18ab257755": {
+      "short": "father",
+      "more": "It renders Greek πατήρ, of a man's father, of forefathers and of God: Ѡ҃че нашь, \"Our Father\" ([Matthew 6:9](read:MATT.6.9@zogr)). The manuscripts often write it short, under a titlo.",
+      "status": "draft"
+    },
     "L252701ea6a": {
       "short": "I",
       "status": "ai-checked",
@@ -114,6 +119,16 @@
         "hash": "69763cfb284366ef"
       }
     },
+    "L43b5ca18ff": {
+      "short": "oneself, himself, themselves",
+      "more": "It points back to the subject, as Greek ἑαυτοῦ does. Its short form сѧ goes with verbs, often with no English word of its own, as in молите сѧ, \"pray\" ([Matthew 6:9](read:MATT.6.9@zogr)); it can also make a verb passive, as in да свѧтитъ сѧ, \"hallowed be\".",
+      "status": "draft"
+    },
+    "L45dfbcd884": {
+      "short": "let; that, so that",
+      "more": "With a verb in the present tense it says what should happen, \"let ...\": да свѧтитъ сѧ имѧ твое, \"hallowed be thy name\" ([Matthew 6:9](read:MATT.6.9@zogr)), for ἁγιασθήτω, a Greek command form. It also means \"that, so that\", for Greek ἵνα.",
+      "status": "draft"
+    },
     "L4c2383cef7": {
       "short": "and, but",
       "more": "It renders Greek δέ, and sometimes καί. It joins a sentence to what goes before, often with a contrast: а мꙑтарь, \"and the publican\" ([Luke 18:13](read:LUKE.18.13@marianus)), set against the Pharisee of the verses before.",
@@ -127,6 +142,16 @@
         "date": "2026-12-18",
         "hash": "57daebe105d2d224"
       }
+    },
+    "L4c591bd047": {
+      "short": "to pray; to beg, entreat",
+      "more": "With сѧ it means \"to pray\", for Greek προσεύχομαι: молите сѧ, \"pray\" ([Matthew 6:9](read:MATT.6.9@zogr)). Without сѧ it means to beg or ask someone, for παρακαλέω and ἐρωτάω: молишѧ пилата, \"they besought Pilate\" ([John 19:31](read:JOHN.19.31@marianus)).",
+      "status": "draft"
+    },
+    "L5caacd9385": {
+      "short": "name",
+      "more": "It renders Greek ὄνομα. въ имѧ is \"in the name of\": въ имѧ г҃не, \"in the name of the Lord\", with the last word written short ([John 12:13](read:JOHN.12.13@marianus)).",
+      "status": "draft"
     },
     "L64172491a5": {
       "short": "from afar, afar off",
@@ -183,6 +208,11 @@
         "hash": "d304ea2639bfc030"
       }
     },
+    "L8ad7981e7f": {
+      "short": "who, which, that",
+      "more": "It begins a clause that tells more about someone or something: ꙇже еси на небесехъ, \"which art in heaven\" ([Matthew 6:9](read:MATT.6.9@zogr)). It renders Greek ὅς, \"who, which\", and others like it. Its forms change for gender, number and case, and end in -же: еже, ꙗже, егоже.",
+      "status": "draft"
+    },
     "L8ec9f1516d": {
       "short": "God; a god",
       "more": "It renders Greek θεός. боже is the form for calling on God, \"O God\", as in the publican's prayer.",
@@ -211,6 +241,11 @@
         "hash": "50ee0d575fa5e3a8"
       }
     },
+    "La37fb0bb08": {
+      "short": "thus, so, in this way",
+      "more": "It renders Greek οὕτως: тако глаголѭ, \"so I speak\" ([John 12:50](read:JOHN.12.50@marianus)).",
+      "status": "draft"
+    },
     "La6272fd0ee": {
       "short": "to lift up; to lead up",
       "more": "With очи, \"eyes\", it means to look up (Greek ἐπαίρω); with a person, to lead up, as onto a mountain (Greek ἀνάγω, ἀναφέρω).",
@@ -237,6 +272,26 @@
         "date": "2026-12-18",
         "hash": "6e8411a11559962d"
       }
+    },
+    "Ld35a7c822e": {
+      "short": "therefore, then",
+      "more": "It renders Greek οὖν, which ties a sentence to what came before: тако оубо молите сѧ вꙑ, \"after this manner therefore pray ye\" ([Matthew 6:9](read:MATT.6.9@zogr)). It also stands for μέν and for ἄρα, \"so, then\".",
+      "status": "draft"
+    },
+    "Ld50b415d0b": {
+      "short": "ye, you (more than one)",
+      "more": "It is the plural of тꙑ, \"thou\", and renders Greek ὑμεῖς: молите сѧ вꙑ, \"pray ye\" ([Matthew 6:9](read:MATT.6.9@zogr)). Its other forms include васъ and вамъ.",
+      "status": "draft"
+    },
+    "Ld84e28431e": {
+      "short": "thy, thine (of one person)",
+      "more": "It is \"thy\" for one owner; for more than one the old texts use вашь, \"your\". It renders Greek σου, \"of thee\", and σός, \"thine\": имѧ твое, \"thy name\" ([Matthew 6:9](read:MATT.6.9@zogr)).",
+      "status": "draft"
+    },
+    "Ld9ea5f9060": {
+      "short": "our",
+      "more": "It renders Greek ἡμῶν, \"of us\", and takes the form of its noun: Ѡ҃че нашь, \"Our Father\" ([Matthew 6:9](read:MATT.6.9@zogr)).",
+      "status": "draft"
     },
     "Le151456374": {
       "short": "on, onto, to; against",
@@ -265,6 +320,11 @@
         "date": "2026-12-18",
         "hash": "2146fc053b36f4a6"
       }
+    },
+    "Le7ea555d9b": {
+      "short": "to hallow, make holy",
+      "more": "It renders Greek ἁγιάζω. With сѧ it means \"to be hallowed\": да свѧтитъ сѧ имѧ твое, \"hallowed be thy name\" ([Matthew 6:9](read:MATT.6.9@zogr)), where Codex Zographensis writes it short, с҃титъ.",
+      "status": "draft"
     },
     "Lecdb2b007f": {
       "short": "but",
