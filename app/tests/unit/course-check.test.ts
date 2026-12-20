@@ -698,25 +698,29 @@ test.skipIf(!hasData)("every pair that differs is in exactly one difference", ()
 });
 
 test.skipIf(!hasData)("a difference keeps the type its pairs have by rule", () => {
-  // pairs 5, 6, 10 and 12 are sound changes by rule, and 2, 3, 4, 7, 8, 13 and 14 are marks by rule
+  // the verse's links, with every pair's type given by rule or by hand, whichever the data has now
+  const typed = (by: "rule" | "hand") => {
+    const links = structuredClone(checkData().links("MATT 6")!);
+    for (const p of links.units.flatMap((u) => u.pairs)) p.by = by;
+    return { ...checkData(), links: () => links };
+  };
+  // pairs 5, 6, 10 and 12 are sound changes, and 2, 3, 4, 7, 8, 13 and 14 are marks
   const wrong = diffFile();
   wrong.verses["MATT 6.9"][1].t = "forms";
   wrong.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
   const common = commonFile();
   common.notes.accents.t = "sound";
-  const out = diffProblems(wrong, common);
+  const out = diffProblems(wrong, common, typed("rule"));
   expect(out).toHaveLength(4 + 7);
   expect(out[0]).toBe("differences MATT 6, MATT 6.9 #2: is typed forms, but covers the pair Отьче → ѻ҆́ч҃е, which is sound by rule");
   expect(out.at(-1)).toMatch(/^differences MATT 6, MATT 6.9 #3: is typed sound, but covers the pair .*, which is marks by rule$/);
   // the type a common note gives is the one that counts, and it is right here
-  expect(diffProblems(diffFile(), commonFile())).toEqual([]);
+  expect(diffProblems(diffFile(), commonFile(), typed("rule"))).toEqual([]);
   const through = diffFile();
   through.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
-  expect(diffProblems(through)).toEqual([]);
+  expect(diffProblems(through, commonFile(), typed("rule"))).toEqual([]);
   // a pair a hand typed isn't held to its type by this rule: it is the writer's to type
-  const links = structuredClone(checkData().links("MATT 6")!);
-  for (const p of links.units.flatMap((u) => u.pairs)) p.by = "hand";
-  expect(diffProblems(wrong, common, { ...checkData(), links: () => links })).toEqual([]);
+  expect(diffProblems(wrong, common, typed("hand"))).toEqual([]);
 });
 
 test.skipIf(!hasData)("a difference links to a section of the story", () => {

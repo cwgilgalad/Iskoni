@@ -131,14 +131,16 @@ test.describe("with the service worker", () => {
 });
 
 test("a download that fails says how many files, and Try again finishes it", async ({ page }) => {
+  // it saves the Psalter's files twice over, which takes a slow computer more than the usual 30 seconds
+  test.setTimeout(180_000);
   // no service worker here: the panel keeps the files itself, so a page route sees every request
   let fail = true;
   await page.route("**/data/public/text/PS/11*.json", (route) => (fail ? route.abort() : route.continue()));
   await page.goto("settings/");
   const panel = offlinePanel(page);
   await panel.getByRole("button", { name: "Download the Psalter" }).click();
-  // Psalms 11 and 110 to 119
-  await expect(panel.getByRole("alert")).toContainText("11 files couldn't be saved.");
+  // Psalms 11 and 110 to 119; the panel says so once it has tried every file of the Psalter
+  await expect(panel.getByRole("alert")).toContainText("11 files couldn't be saved.", { timeout: 60_000 });
   fail = false;
   await panel.getByRole("button", { name: "Try again" }).click();
   await expect(panel.getByRole("status")).toHaveText("The Psalter is saved for offline reading.", { timeout: 60_000 });
