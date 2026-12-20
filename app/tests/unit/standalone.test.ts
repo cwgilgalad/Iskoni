@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { expect, test } from "vitest";
 import { scriptPath, standalonePath } from "../../src/lib/standalone";
 import { appDefines, dataScript, folderName, pageHtml, styleSheet } from "../../scripts/standalone.mjs";
@@ -68,13 +69,13 @@ test("the folder is named for the release", () => {
 
 test("the copy's notices say its other projects' code is in app.js", async () => {
   const { noticeText } = await import("../../scripts/notices.mjs");
-  const dir = new URL("../../node_modules/preact", import.meta.url).pathname;
+  const dir = fileURLToPath(new URL("../../node_modules/preact", import.meta.url));
   expect(noticeText([dir], "in app.js")).toMatch(/^Iskoni includes code from the projects below, in app\.js\. Each is\n/);
   expect(noticeText([dir])).toMatch(/^Iskoni includes code from the projects below, in its pages and its service worker\. Each is\n/);
 });
 
 test("the copy's script is given every build setting the app reads, and its drafts follow the build's", () => {
-  const src = new URL("../../src/", import.meta.url).pathname;
+  const src = fileURLToPath(new URL("../../src/", import.meta.url));
   const read = new Set<string>();
   const walk = (dir: string) => {
     for (const e of readdirSync(dir, { withFileTypes: true })) {

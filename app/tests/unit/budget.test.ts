@@ -2,12 +2,13 @@ import { randomBytes } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import { expect, test } from "vitest";
 import { firstVisit, LIMITS, sizes, verdict } from "../../scripts/budget.mjs";
 import { tmpDir } from "./helpers";
 
-const SCRIPT = new URL("../../scripts/budget.mjs", import.meta.url).pathname;
+const SCRIPT = fileURLToPath(new URL("../../scripts/budget.mjs", import.meta.url));
 
 // A built site in miniature: the home page, what it loads, and what it doesn't
 const site = (base: string) =>

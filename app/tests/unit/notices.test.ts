@@ -1,6 +1,6 @@
 import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "vitest";
 import { addNotices, noticeText, packageDir } from "../../scripts/notices.mjs";
@@ -13,7 +13,7 @@ test("a bundled module's package is found from its path; the app's own code has 
   expect(packageDir(`${NM}/preact/hooks/dist/hooks.mjs`, APP)).toBe(join(NM, "preact"));
   expect(packageDir(`${NM}/@preact/signals-core/dist/signals-core.module.js`, APP)).toBe(join(NM, "@preact/signals-core"));
   // a package inside another's node_modules is that inner package
-  expect(packageDir("/x/node_modules/a/node_modules/@b/c/index.js", APP)).toBe("/x/node_modules/a/node_modules/@b/c");
+  expect(packageDir("/x/node_modules/a/node_modules/@b/c/index.js", APP)).toBe(resolve("/x/node_modules/a/node_modules/@b/c"));
   // esbuild names its inputs relative to the app
   expect(packageDir("node_modules/workbox-core/_version.js", APP)).toBe(join(NM, "workbox-core"));
   // Vite's helpers are Vite's code
