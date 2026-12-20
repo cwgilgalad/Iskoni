@@ -92,6 +92,7 @@ test("ranks read as ordinals, and a count in words", () => {
   expect(frequency(2, 3)).toBe("twice · the 3rd most common word");
   expect(frequency(1, 2873)).toBe("once · the 2873rd most common word");
   expect(frequency(9000, 1)).toBe("9000 times · the most common word");
+  expect(frequency(0, 4300)).toBe("in today's text, but not in this app's old texts");
 });
 
 test("occurrences are grouped by chapter in the canonical order", () => {

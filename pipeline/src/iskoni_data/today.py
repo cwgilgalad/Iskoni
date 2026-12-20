@@ -68,15 +68,19 @@ def load_today(repo: Path, schemas: Path) -> dict[str, dict]:
     return found
 
 
+def words_named(work: Mapping[str, Mapping]) -> set[str]:
+    """The ids of the dictionary words that the hand-made tags name."""
+    return {t["l"] for body in work.values() for unit in body["units"].values()
+            for t in unit["tags"].values()}
+
+
 def tokens_elsewhere(work: Mapping[str, Mapping], here: Iterable[OldToken],
                      treebank: Iterable[OldToken]) -> list[OldToken]:
     """Every word of the treebank whose dictionary word a hand-made tag names and the words
     `here`, those of the chapters being built, lack. Today's text can use an old word that only
     other chapters have, as MATT 6.9's си́це does, so a build of some chapters needs these words
     for its dictionary. A full build has them all already."""
-    named = {t["l"] for body in work.values() for unit in body["units"].values()
-             for t in unit["tags"].values()}
-    named -= {lemma_id(*key) for key in {(t.lemma, t.pos) for t in here}}
+    named = words_named(work) - {lemma_id(*key) for key in {(t.lemma, t.pos) for t in here}}
     return [t for t in treebank if lemma_id(t.lemma, t.pos) in named] if named else []
 
 

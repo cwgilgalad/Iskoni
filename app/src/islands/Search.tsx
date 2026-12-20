@@ -254,7 +254,7 @@ function WordList({ hits, wd }: { hits: WordHit[]; wd: Wording }) {
               {hw.homograph && <sup>{hw.homograph}</sup>}
             </a>{" "}
             <span class="soft">
-              {wd.pos[entry.p] ?? entry.p} · {times(entry.freq)}
+              {wd.pos[entry.p] ?? entry.p} · {entry.freq ? times(entry.freq) : "in today's text only"}
             </span>
           </li>
         );

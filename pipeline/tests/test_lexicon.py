@@ -47,6 +47,17 @@ def test_usually_translates():
     assert e[lemma_id("отьць", "Nb")].usually == "πατήρ" and e[lemma_id("отьць", "Nb")].rank == 1
 
 
+def test_a_word_only_the_spelling_text_has_comes_last_and_counts_for_nothing():
+    words = [tok(1, "миръ"), tok(2, "миръ"), tok(3, "творьць")]
+    e = build_lexicon(words, {}, [("миротворьць", "Nb", "supr"), ("миръ", "Nb", "supr")])
+    made = e[lemma_id("миротворьць", "Nb")]
+    assert (made.freq, made.rank, made.greek, made.src) == (0, 3, [], "supr")
+    # a word the old texts have is theirs
+    peace = e[lemma_id("миръ", "Nb")]
+    assert (peace.freq, peace.rank, peace.src) == (2, 1, "")
+    assert coverage(e) == coverage(build_lexicon(words, {}))
+
+
 @pytest.mark.sources
 def test_real_coverage_close_to_the_design(pinned):
     from iskoni_data.readers.treebank import read_treebank

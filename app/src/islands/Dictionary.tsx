@@ -195,10 +195,14 @@ export default function Dictionary() {
           ))}
         </section>
       )}
-      <section>
-        <h2>Where it occurs</h2>
-        <Occurrences occ={occ} catalog={catalog} spelling={spelling} />
-      </section>
+      {entry.src ? (
+        <p class="soft">Its dictionary form is from Codex Suprasliensis, an old manuscript that this app doesn't show.</p>
+      ) : (
+        <section>
+          <h2>Where it occurs</h2>
+          <Occurrences occ={occ} catalog={catalog} spelling={spelling} />
+        </section>
+      )}
       <footer class="page-report">
         <ReportLinks
           report={{

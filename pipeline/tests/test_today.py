@@ -275,6 +275,11 @@ def test_the_words_hand_tags_name_are_found_in_the_rest_of_the_treebank():
     assert today.tokens_elsewhere(work, here, [*here, *there]) == []
 
 
+def test_the_dictionary_words_a_files_tags_name():
+    assert today.words_named(hand_unit()) >= {FATHER}
+    assert today.words_named({}) == set()
+
+
 def test_load_today_reads_and_validates_the_files(tmp_path, repo_root):
     schemas = repo_root / "pipeline/schemas"
     assert today.load_today(tmp_path, schemas) == {}

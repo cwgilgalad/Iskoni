@@ -81,6 +81,7 @@ from iskoni_data.readers.treebank import (
     OldToken,
     load_corrections,
     read_greek,
+    read_lemmas,
     read_source_info,
     read_treebank,
 )
@@ -90,7 +91,13 @@ from iskoni_data.sources import ELIS_DIR, SPELLING_TEXTS, load_pins, source_root
 from iskoni_data.text.abbrev import STATUSES, AbbrevTable, is_abbreviated
 from iskoni_data.text.fold import fold, mark_key
 from iskoni_data.text.reading import expand_todays, reading_form, shown_reading
-from iskoni_data.today import apply_today, checked_words, load_today, tokens_elsewhere
+from iskoni_data.today import (
+    apply_today,
+    checked_words,
+    load_today,
+    tokens_elsewhere,
+    words_named,
+)
 
 GOSPELS = BOOK_ORDER[:4]
 GOSPEL_MANUSCRIPTS = tuple(GOSPEL_TEXTS)          # marianus, then zogr: the order they are read
@@ -424,7 +431,13 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     work = {c: w for c, w in work.items() if c in built}
     elsewhere = tokens_elsewhere(work, every_token,
                                  (t for tokens in all_tokens.values() for t in tokens))
-    ctx.lexicon = build_lexicon([*every_token, *elsewhere], ctx.greek)
+    # A word of today's that none of the manuscripts has, as MATT 5.9's миротво́рцы, "peacemakers",
+    # takes its dictionary word from the text that is read only for full spellings.
+    lacking = words_named(work) - {lemma_id(*key) for key in
+                                   {(t.lemma, t.pos) for t in [*every_token, *elsewhere]}}
+    others = [(*key, name) for name, f in (SPELLING_TEXTS.items() if lacking else ())
+              for key in read_lemmas(treebank / f) if lemma_id(*key) in lacking]
+    ctx.lexicon = build_lexicon([*every_token, *elsewhere], ctx.greek, others)
     wording = json.loads((repo / "content/grammar/wording.json").read_text("utf-8"))
     apply_today(ctx.units, work, ctx.olds, ctx.news, ctx.lexicon, wording)
     ctx.coverage = coverage(ctx.lexicon)

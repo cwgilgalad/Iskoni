@@ -38,11 +38,15 @@ class LexiconEntry:
     rank: int                                # 1 = most frequent; ties broken by lemma
     greek: list[tuple[str, int]]             # top Greek lemmas (lookup keys) with counts
     usually: str | None                      # the top Greek lemma, when it is the usual one
+    src: str = ""                            # the text that has it, if the manuscripts don't: supr
 
 
-def build_lexicon(tokens: Iterable[OldToken],
-                  greek: Mapping[str, GreekToken]) -> dict[str, LexiconEntry]:
-    """Lemma id -> entry, for every lemma and part of speech among the tokens."""
+def build_lexicon(tokens: Iterable[OldToken], greek: Mapping[str, GreekToken],
+                  others: Iterable[tuple[str, str, str]] = ()) -> dict[str, LexiconEntry]:
+    """Lemma id -> entry, for every lemma and part of speech among the tokens.
+
+    `others` are words of today's text that the tokens lack, as (lemma, part of speech, the text
+    of the treebank that has them). Each comes after all the rest, with a frequency of 0."""
     freq: Counter[tuple[str, str]] = Counter()
     greek_counts: defaultdict[tuple[str, str], Counter[str]] = defaultdict(Counter)
     for t in tokens:
@@ -67,13 +71,20 @@ def build_lexicon(tokens: Iterable[OldToken],
         lid = lemma_id(lemma, pos)
         entries[lid] = LexiconEntry(lid, lemma, headword(lemma), pos, freq[(lemma, pos)], rank,
                                     top, usually)
+    for lemma, pos, src in sorted(others):
+        if (lemma, pos) not in freq:
+            lid = lemma_id(lemma, pos)
+            if lid in entries:
+                raise ValueError(f"lemma id collision: {lid} for {entries[lid]} and {(lemma, pos)}")
+            entries[lid] = LexiconEntry(lid, lemma, headword(lemma), pos, 0, len(entries) + 1,
+                                        [], None, src)
     return entries
 
 
 def coverage(entries: Mapping[str, LexiconEntry]) -> dict[str, int]:
     """How many tokens and lemmas there are, and how many of the most frequent lemmas it
     takes to cover 90%, 95% and 98% of the tokens."""
-    freqs = sorted((e.freq for e in entries.values()), reverse=True)
+    freqs = sorted((e.freq for e in entries.values() if e.freq), reverse=True)
     total = sum(freqs)
     out = {"tokens": total, "lemmas": len(freqs)}
     for level in COVERAGE_LEVELS:

@@ -1390,7 +1390,7 @@ export interface Headwords {
 }
 
 /**
- * Dictionary words: data/treebank/lexicon.json. CC BY-NC-SA 4.0. One entry per lemma and part of speech of the manuscripts. Optional fields are left out when empty.
+ * Dictionary words: data/treebank/lexicon.json. CC BY-NC-SA 4.0. One entry per lemma and part of speech of the manuscripts, and of today's words that only Codex Suprasliensis has. Optional fields are left out when empty.
  */
 export interface Lexicon {
   schema: 1;
@@ -1408,6 +1408,9 @@ export interface Lexicon {
        * part of speech
        */
       p: string;
+      /**
+       * how many words of the manuscripts; 0 for a word of today's text they lack
+       */
       freq: number;
       /**
        * 1 = most frequent
@@ -1421,6 +1424,10 @@ export interface Lexicon {
        * the Greek lemma it usually translates
        */
       usually?: string;
+      /**
+       * the text of the treebank that has the word, when the manuscripts lack it
+       */
+      src?: "supr";
     };
   };
 }

@@ -147,7 +147,7 @@ def tag(t: CarriedTag) -> dict:
 
 def lexicon_entry(e: LexiconEntry) -> dict:
     return _with({"lemma": e.lemma, "hw": e.hw, "p": e.pos, "freq": e.freq, "rank": e.rank},
-                 greek=[[g, n] for g, n in e.greek], usually=e.usually)
+                 greek=[[g, n] for g, n in e.greek], usually=e.usually, src=e.src)
 
 
 def occurrence_shard(lid: str) -> str:
