@@ -1,8 +1,27 @@
 # Iskoni
 
-Iskoni is a free web app for learning Old Church Slavonic, the language of the oldest Slavonic manuscripts, by reading them: the Gospels, the Psalms, prayers and sermons. Every word has a note. A traditional course of about 30 chapters leads you in, and a few minutes of review a day keeps what you've learned. Wherever a passage is still read in church, today's service-book text opens under it, and each difference between the two is explained. It runs entirely in your browser, with no accounts, no server, and no ads or tracking.
+Iskoni is a free web app for learning Old Church Slavonic, the language of the oldest Slavonic manuscripts, by reading them: the Gospels, the Psalms, prayers and sermons. Every word has a note. A traditional course of about 30 chapters leads you in, and a few minutes of review a day keeps what you've learned. Wherever a passage is still read in church, the Church Slavonic Bible of 1751 (the Elizabeth Bible) opens under it, and each difference between the two is explained. It runs entirely in your browser, with no accounts, no server, and no ads or tracking.
 
 The approved design is in [docs/design](docs/design/2026-12-11-iskoni-design.md), and the build plans are in [docs/superpowers/plans](docs/superpowers/plans).
+
+## Where it stands
+
+Iskoni isn't released yet, and it has no public site. Version 1.0 will be the design's Stage 1: a reader for the four Gospels and the Psalter, with grammar and Greek on every word, and the course's first 12 chapters with the story of the language. Every item in them must pass the build's checks and a second AI's check against published sources. Releases start with 1.0.
+
+- `main` has the data pipeline, the reader, the dictionary, search, handouts, offline reading, the daily review and the course pages (plans 1 to 3).
+- [`claude/course-content`](https://github.com/cwgilgalad/Iskoni/tree/claude/course-content) has the lessons, exercises and notes of chapters 1 to 12 and the story of the language, as they are written and checked (plan 4).
+
+To look at it before then, download a build from CI, as [The private preview](#the-private-preview) describes.
+
+## Links
+
+- [Report a mistake or ask a question](https://github.com/cwgilgalad/Iskoni/issues)
+- [The PROIEL and TOROT treebanks](https://github.com/syntacticus/syntacticus-treebank-data), through Syntacticus: the old texts, with every word's grammar, its dictionary form and its link to the Greek (CC BY-NC-SA 4.0)
+- [The Ponomar project](https://github.com/typiconman/ponomar): the Elizabeth Bible (GPL-3.0)
+- [eBible.org](https://ebible.org): the King James Version, the World English Bible, Brenton's English Septuagint and its 2012 update, and Brenton's Greek Septuagint (public domain)
+- [The Patriarchal Text](https://github.com/byztxt/greektext-antoniades) (Antoniades, 1904/1912): the Greek Gospel verses, with accents from [the Robinson–Pierpont Byzantine Text](https://github.com/byztxt/byzantine-majority-text) (2005) (public domain)
+- [Dodson's Greek–English lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) (2010): meanings of Greek words (public domain)
+- [Licenses](#licenses): the license of each folder of this repository
 
 ## Building the data
 
