@@ -198,5 +198,13 @@
   "to": "",
   "note": "PS 137.8, after прѣзьри: Archimandrite Porfiry's note of 1850, that he read the psalter and numbered its pages (1850 года Июля 14 дня Читалъ сию псалтирь Архимандр Порфирий и переметилъ страницы). It is not the psalm's text, so its words are dropped",
   "reported": ""
+ },
+ {
+  "token": "zogr:3522932",
+  "field": "morph",
+  "from": "-s---mnpsi",
+  "to": "-p---mnpsi",
+  "note": "MATT 5.9 сꙑнове божии, Greek υἱοὶ θεοῦ: божии goes with сꙑнове, a plural, as at LUKE 20.36",
+  "reported": ""
  }
 ]
