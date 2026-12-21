@@ -205,7 +205,19 @@
           "m": "2s---nn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 14 words of today's Matthew 6:9 (ponomar/elis/MATT/6.json) against the 16 of Zographensis (3523808–3523823): every word of both is paired once and in order, with сѧ (3523811, 3523821) joined to its verb in моли́тесѧ and ст҃и́тсѧ",
+          "The data: each tag agrees with the old word's own lemma, part of speech and form in the treebank; си́це has the lemma сице, an adverb, as Marianus has it in John 21:1",
+          "The data: types: си́це for тако is another word; ᲂу҆̀бо, моли́тесѧ, вы̀, и҆́же, є҆сѝ, и҆́мѧ and твоѐ differ only in marks, letter shapes or joining; ѻ҆́ч҃е, на́шъ, нб҃сѣ́хъ and ст҃и́тсѧ differ in a vowel letter; на and да are the same",
+          "Leskien, Handbuch (1922), Glossar (archive.org, handbuchderaltb00leskuoft, djvu text): сице p. 330, тако p. 338, молити p. 302, иже p. 290; §46 p. 72 (archive.org, handbuchderaltb00leskuoft, page images): небо and its locative plural; §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): the vocative отьче",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §43 (azbyka.ru): небесѣ́хъ as locative plural"
+        ],
+        "date": "2026-12-20",
+        "hash": "8ace50f5b44853ec"
+      }
     },
     "MATT 6.10": {
       "pairs": [

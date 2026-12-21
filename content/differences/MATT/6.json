@@ -14,7 +14,18 @@
         "text": "Two words for \"thus\": the old text has тако, today's си́це. Both render οὕτως, the Greek word that stands here both in Tischendorf's text, to which the old words are linked, and in the Patriarchal Text, shown beside the verse.",
         "more": "сице is an old word too: Codex Marianus has it, as in [John 21:1](read:JOHN.21.1@marianus), where it also renders οὕτως.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: тако in Zographensis and Marianus, си́це in today's text; οὕτως in the Tischendorf Greek (269712) and Οὕτως in the Patriarchal Text (public/text/MATT/6.json); сице for οὕτως in Marianus, John 21:1",
+            "Leskien, Handbuch (1922), Glossar pp. 330 and 338, s.v. сице and тако (archive.org, handbuchderaltb00leskuoft, djvu text): both mean \"so\"",
+            "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): the wording of the books was corrected again and again",
+            "Writer's question 5: revisions is the right section, since one word gives way to another of the same meaning; the note rightly says that сице is old too and claims no date or reviser for the change"
+          ],
+          "date": "2026-12-20",
+          "hash": "f120b70dccb60af4"
+        }
       },
       {
         "n": [
@@ -34,7 +45,16 @@
           "zogr:3523823"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the six pairs: оубо / ᲂу҆̀бо, вꙑ / вы̀, ꙇже / и҆́же, еси / є҆сѝ, ꙇмѧ / и҆́мѧ, твое / твоѐ; they differ only in accents, breathings and letter shapes, which common:accents names",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): accents and breathings, the latter not said"
+          ],
+          "date": "2026-12-20",
+          "hash": "bbd15a4991231533"
+        }
       },
       {
         "n": [
@@ -45,7 +65,16 @@
           "zogr:3523811"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: молите сѧ (3523810, 3523811) in Zographensis, моли́тесѧ in today's text, the same form of the same verb",
+            "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): сѧ is the short reflexive pronoun, which leans on the word before it"
+          ],
+          "date": "2026-12-20",
+          "hash": "a49d77a4c6af639c"
+        }
       },
       {
         "n": [
@@ -57,7 +86,18 @@
         "t": "sound",
         "text": "Both texts write \"Father\" short, under a titlo: Ѡ҃че and ѻ҆́ч҃е. Written out, the old word is Отьче and today's is ѻ҆́тче: the short vowel ь was lost in speech, and today's text leaves it out.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Ѡ҃че, reading form Отьче (status corpus), and ѻ҆́ч҃е; today's text has ѻ҆́тче in full in Luke 15:21",
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь fell silent at the ends of words and in open syllables inside them, while scribes went on writing them at word ends",
+            "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): the vocative отьче",
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped"
+          ],
+          "date": "2026-12-20",
+          "hash": "449ab4a18ef8c651"
+        }
       },
       {
         "n": [
@@ -70,7 +110,17 @@
         "text": "The same word, \"our\", with another letter at the end. ш was soft in the old language, and ь follows it; in church reading ш is hard, and today's text writes ъ. Church readers say neither letter at the end of a word.",
         "more": "Codex Marianus already writes нашъ in this verse.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 p. 18 (fonetika.philol.msu.ru, PDF): ш was soft in the old language, with ь after it, and is hard in Church Slavonic, with ъ, in this very word; ъ and ь at the end are written but not said",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): ъ and ь no longer have sounds of their own and only mark the consonant before them as hard or soft",
+            "The data: нашь in Zographensis, нашъ in Marianus and на́шъ in today's text, Matthew 6:9"
+          ],
+          "date": "2026-12-20",
+          "hash": "2776327674cc761b"
+        }
       },
       {
         "n": [
@@ -83,7 +133,19 @@
         "text": "The same word, \"in the heavens\". The old text has it in full, with an ending of its own, -ехъ; today's text writes it short, under a titlo, with -ѣхъ, the ending of words such as дѣло, \"work\": written out, небесѣ́хъ. Church readers say ѣ like е, so the two sound alike.",
         "more": "дѣло has this ending in the old manuscripts too: дѣлѣхъ, \"in the works\".",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §§46–48 pp. 72–73 (archive.org, handbuchderaltb00leskuoft, page images): небо, stem небес-, has its own locative plural in -ьхъ, written -ехъ; nouns of this class pass over to the о-class; §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): the о-class ending -ѣхъ, as in лѣтѣхъ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §43 with its note on neuters (azbyka.ru): -ѣхъ in the locative plural, with небесѣ́хъ as an example",
+            "Изотов, Старославянский и церковнославянский языки (2001), §5 p. 19 (fonetika.philol.msu.ru, PDF): church readers say ѣ like е",
+            "The data: небесехъ in Zographensis, нб҃сѣ́хъ in today's text, which has небесѣ́хъ in full once and дѣ́лѣхъ 9 times; дѣлѣхъ in the Sinai Psalter 10 times, as in Psalm 9:17",
+            "Writer's question 2: the text is right that the ending itself changed, and it says that the two sound alike, so sounds, which treats ѣ, is the best section for it"
+          ],
+          "date": "2026-12-20",
+          "hash": "c78a21c3a2f909d0"
+        }
       },
       {
         "n": [
@@ -96,7 +158,17 @@
         "t": "sound",
         "text": "Both texts write \"hallowed be\" short, under a titlo: с҃титъ сѧ and ст҃и́тсѧ. Today's text joins сѧ to the verb, and leaves out the short vowel ъ that now stands inside the word, since it was lost in speech.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: с҃титъ сѧ and ст҃и́тсѧ, both under a titlo and the same form of the same verb",
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь fell silent at the ends of words and in open syllables inside them, while scribes went on writing them at word ends",
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ was dropped inside a word"
+          ],
+          "date": "2026-12-20",
+          "hash": "83a1056968283487"
+        }
       }
     ],
     "MATT 6.10": [

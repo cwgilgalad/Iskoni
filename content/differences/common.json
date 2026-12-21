@@ -6,7 +6,18 @@
       "text": "Today's text marks the stress of nearly every word with an accent, and a vowel at the start of a word with a breathing, which isn't pronounced. The old manuscripts have almost none of these marks.",
       "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel, є for е, and, for оу, ᲂу at the start of a word and ꙋ elsewhere.",
       "story": "marks",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): three accents; a breathing over a vowel at the start of a word, not said; Грамматический справочник, Орфография §§3–5 (azbyka.ru, load-chapter/25457/0): ї before a vowel, ᲂу at the start of a word and ꙋ inside or at the end",
+          "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the old texts usually mark no stress; §3 p. 18: оу at the start, ꙋ elsewhere",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), Введение and §3 (azbyka.ru): the two shapes of the letter у; accents and breathings",
+          "The data: in today's text ᲂу stands only at the start of a word and ꙋ never does; the 99,735 words of the old texts carry one accent mark in all, and 423 words of Marianus a breathing"
+        ],
+        "date": "2026-12-20",
+        "hash": "21a6c6eadc9bc42a"
+      }
     },
     "nasals": {
       "t": "sound",
@@ -67,14 +78,37 @@
       "text": "Today's text writes some words short, under a titlo, and they are read in full. The old manuscripts shorten words too, but not always the same words or in the same way. This app's reading spelling writes such a word out only where the old manuscripts also spell it, in the same form, in full, and keeps the rest as written.",
       "more": "[Chapter 2](chapter:2) teaches the titlo and the words most often written under it.",
       "story": "marks",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: reading forms with the status corpus are written in full, in the same form, in an old manuscript, and the rest show the scribe's spelling",
+          "The data: the two lists differ: today's text has нб҃сѝ where Zographensis has небеси (Matthew 6:10), and Zographensis has г҃ла where today's text writes the word in other ways",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): words under a titlo are read in full",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), Введение (azbyka.ru): the old titla differ from today's"
+        ],
+        "date": "2026-12-20",
+        "hash": "9bf7c04c43e878ae"
+      }
     },
     "sia": {
       "t": "marks",
       "text": "When сѧ comes right after its verb, today's text writes the two as one word, with one accent; the edition of the old text prints сѧ as a word of its own. молите сѧ, \"pray\", is today's моли́тесѧ.",
       "more": "сѧ is the short form of себе, \"oneself\". With a verb it often has no English word of its own, as in \"pray\", or it makes the verb passive, as in \"be hallowed\".",
       "story": "marks",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: in today's text 2,319 words end in a joined сѧ, with one accent; сѧ stands alone 14 times, always before its verb, after a preposition or with another word between, as in John 5:18 ра́венъ сѧ̀ творѧ̀; the editions of the old texts print it as a word of its own",
+          "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): сѧ is the short accusative beside себе; §89 p. 120 (archive.org, handbuchderaltb00leskuoft, djvu text): the passive with сѧ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 6 (azbyka.ru, load-chapter/25457/0): сѧ̀ is the short accusative of себѐ",
+          "Изотов, Старославянский и церковнославянский языки (2001), §20 pp. 22–23 (fonetika.philol.msu.ru, PDF): the old manuscripts don't part words by spaces, so the division is the edition's, as the note says",
+          "Writer's question 1: marks is the best section there is, since joining the two is a matter of writing, not of sound or wording"
+        ],
+        "date": "2026-12-20",
+        "hash": "dc02eb18a2813a67"
+      }
     },
     "tsar": {
       "t": "sound",

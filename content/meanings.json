@@ -72,8 +72,18 @@
     },
     "L18ab257755": {
       "short": "father",
-      "more": "It renders Greek πατήρ, of a man's father, of forefathers and of God: Ѡ҃че нашь, \"Our Father\" ([Matthew 6:9](read:MATT.6.9@zogr)). The manuscripts often write it short, under a titlo.",
-      "status": "draft"
+      "more": "It renders Greek πατήρ, of a man's father, of forefathers and of God: Отьче нашь, \"Our Father\" ([Matthew 6:9](read:MATT.6.9@zogr)). The manuscripts often write it short, under a titlo, as Ѡ҃че.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 313: отьць (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is πατήρ; Zographensis writes it under a titlo every time; Matthew 6:9 has Ѡ҃че, shown as Отьче",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:9"
+        ],
+        "date": "2026-12-20",
+        "hash": "616ce96573e3541c"
+      }
     },
     "L1d99f8ce82": {
       "short": "then",
@@ -317,12 +327,35 @@
     "L43b5ca18ff": {
       "short": "oneself, himself, themselves",
       "more": "It points back to the subject, as Greek ἑαυτοῦ does. Its short form сѧ goes with verbs, often with no English word of its own, as in молите сѧ, \"pray\" ([Matthew 6:9](read:MATT.6.9@zogr)); it can also make a verb passive, as in да свѧтитъ сѧ, \"hallowed be\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): the reflexive pronoun, with себе and the short accusative сѧ; §89 p. 120 (archive.org, handbuchderaltb00leskuoft, djvu text): the verb with сѧ as a passive",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 6 (azbyka.ru, load-chapter/25457/0): сѧ̀ is the short accusative of себѐ",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. себе (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): the oblique cases of the reflexive pronoun",
+          "The data: the Greek linked to it is mostly ἑαυτοῦ (133); молите сѧ for προσεύχεσθε and с҃титъ сѧ for ἁγιασθήτω in Matthew 6:9",
+          "Writer's question 6: keep свѧтитъ in full: an entry should show the plain word, Leskien's Glossar and Срезневский bear the form out, the lesson explains с҃титъ, and the entry for свѧтити says how the scribe wrote it"
+        ],
+        "date": "2026-12-20",
+        "hash": "723c24e421b1c5d5"
+      }
     },
     "L45dfbcd884": {
       "short": "let; that, so that",
-      "more": "With a verb in the present tense it says what should happen, \"let ...\": да свѧтитъ сѧ имѧ твое, \"hallowed be thy name\" ([Matthew 6:9](read:MATT.6.9@zogr)), for ἁγιασθήτω, a Greek command form. It also means \"that, so that\", for Greek ἵνα.",
-      "status": "draft"
+      "more": "With a verb in the present tense it says what should happen, \"let ...\": да придетъ цѣсарествие твое, \"Thy kingdom come\" ([Matthew 6:10](read:MATT.6.10@zogr)), for ἐλθέτω, a Greek command form. It also means \"that, so that\", for Greek ἵνα.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282: да: with a third person it stands for the command form, with да придетъ for ἐλθέτω as the example; also \"so that\" (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85 p. 114 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, Matthew 6:10; ἐλθέτω is the Patriarchal Text's word there",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:10"
+        ],
+        "date": "2026-12-20",
+        "hash": "c9bcc7cd1fdfbd71"
+      }
     },
     "L470106d612": {
       "short": "much, many",
@@ -371,7 +404,16 @@
     "L4c591bd047": {
       "short": "to pray; to beg, entreat",
       "more": "With сѧ it means \"to pray\", for Greek προσεύχομαι: молите сѧ, \"pray\" ([Matthew 6:9](read:MATT.6.9@zogr)). Without сѧ it means to beg or ask someone, for παρακαλέω and ἐρωτάω: молишѧ пилата, \"they besought Pilate\" ([John 19:31](read:JOHN.19.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 302, s.v. молити (archive.org, handbuchderaltb00leskuoft, djvu text): to ask someone; with сѧ, to pray",
+          "The data: with сѧ for προσεύχομαι in all places but Matthew 5:44; without it for παρακαλέω (27) and, but for Luke 14:32, for ἐρωτάω (24); John 19:31 in Marianus, молишѧ пилата, for ἠρώτησαν, \"besought Pilate\" in the King James Version"
+        ],
+        "date": "2026-12-20",
+        "hash": "e3dc70df0eaf9b6d"
+      }
     },
     "L4d36576695": {
       "short": "end",
@@ -426,7 +468,18 @@
     "L5caacd9385": {
       "short": "name",
       "more": "It renders Greek ὄνομα. въ имѧ is \"in the name of\": въ имѧ г҃не, \"in the name of the Lord\", with the last word written short ([John 12:13](read:JOHN.12.13@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 291: имѧ, with the dative or a possessive for the one named (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), Glossar p. 274: въ, with въ имѧ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, John 12:13, въ имѧ г҃не; the Greek linked to имѧ is ὄνομα",
+          "King James Version (ebible.org, eng-kjv2006), John 12:13"
+        ],
+        "date": "2026-12-20",
+        "hash": "cbe9d803a2afffbc"
+      }
     },
     "L62c591c32b": {
       "short": "evil; the evil one, the devil",
@@ -630,8 +683,19 @@
     },
     "L8ad7981e7f": {
       "short": "who, which, that",
-      "more": "It begins a clause that tells more about someone or something: ꙇже еси на небесехъ, \"which art in heaven\" ([Matthew 6:9](read:MATT.6.9@zogr)). It renders Greek ὅς, \"who, which\", and others like it. Its forms change for gender, number and case, and end in -же: еже, ꙗже, егоже.",
-      "status": "draft"
+      "more": "It begins a clause that tells more about someone or something: иже еси на небесехъ, \"which art in heaven\" ([Matthew 6:9](read:MATT.6.9@zogr)). It renders Greek ὅς, \"who, which\", and others like it. Its forms change for gender, number and case, and end in -же: еже, ꙗже, егоже.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 290: иже, for the relative and often for the Greek article (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §78 p. 98 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, Matthew 6:9, иже еси на небесехъ; the forms еже, ꙗже and егоже all occur",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:9"
+        ],
+        "date": "2026-12-20",
+        "hash": "ad13757dd8a8e4c3"
+      }
     },
     "L8b6474fdcb": {
       "short": "that; he, that one",
@@ -739,7 +803,16 @@
     "La37fb0bb08": {
       "short": "thus, so, in this way",
       "more": "It renders Greek οὕτως: тако глаголѭ, \"so I speak\" ([John 12:50](read:JOHN.12.50@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 338, s.v. тако (archive.org, handbuchderaltb00leskuoft, djvu text): so, in this way",
+          "The data: its Greek is οὕτως (83); John 12:50 in Marianus, тако г҃лѭ, reading form глаголѭ, for οὕτως λαλῶ"
+        ],
+        "date": "2026-12-20",
+        "hash": "7ddc69373184de6f"
+      }
     },
     "La6272fd0ee": {
       "short": "to lift up; to lead up",
@@ -906,7 +979,18 @@
     "Ld35a7c822e": {
       "short": "therefore, then",
       "more": "It renders Greek οὖν, which ties a sentence to what came before: тако оубо молите сѧ вꙑ, \"after this manner therefore pray ye\" ([Matthew 6:9](read:MATT.6.9@zogr)). It also stands for μέν and for ἄρα, \"so, then\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: оубо stands for οὖν 104 times, for μέν about 20, for ἄρα 16 and for ἆρα once, so ἄρα is now the right word",
+          "The data: Zographensis, Matthew 6:9, тако оубо молите сѧ вꙑ, as the public app shows it",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:9",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. оубо (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text)"
+        ],
+        "date": "2026-12-20",
+        "hash": "7c084edb41e90095"
+      }
     },
     "Ld475e26c15": {
       "short": "man, human being",
@@ -916,12 +1000,30 @@
     "Ld50b415d0b": {
       "short": "ye, you (more than one)",
       "more": "It is the plural of тꙑ, \"thou\", and renders Greek ὑμεῖς: молите сѧ вꙑ, \"pray ye\" ([Matthew 6:9](read:MATT.6.9@zogr)). Its other forms include васъ and вамъ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): вꙑ, plural of тꙑ, with васъ and вамъ; Glossar p. 277 (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: its Greek is ὑμεῖς (704); молите сѧ вꙑ in Matthew 6:9. The entry rests on the dictionary and the count, not on the faulty link at 3523811"
+        ],
+        "date": "2026-12-20",
+        "hash": "cbadc1a54cbf3fca"
+      }
     },
     "Ld84e28431e": {
       "short": "thy, thine (of one person)",
       "more": "It is \"thy\" for one owner; for more than one the old texts use вашь, \"your\". It renders Greek σου, \"of thee\", and σός, \"thine\": имѧ твое, \"thy name\" ([Matthew 6:9](read:MATT.6.9@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 339, s.v. твои, and p. 271, s.v. вашь (archive.org, handbuchderaltb00leskuoft, djvu text): the possessives for one owner and for several",
+          "The data: its Greek is σύ (283, nearly always σου) and σός (24); твое for σου in Matthew 6:9"
+        ],
+        "date": "2026-12-20",
+        "hash": "2d0bef1d02a76192"
+      }
     },
     "Ld96db37908": {
       "short": "to take, to seize",
@@ -930,8 +1032,18 @@
     },
     "Ld9ea5f9060": {
       "short": "our",
-      "more": "It renders Greek ἡμῶν, \"of us\", and takes the form of its noun: Ѡ҃че нашь, \"Our Father\" ([Matthew 6:9](read:MATT.6.9@zogr)).",
-      "status": "draft"
+      "more": "It renders Greek ἡμῶν, \"of us\", and takes the form of its noun: Отьче нашь, \"Our Father\" ([Matthew 6:9](read:MATT.6.9@zogr)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 306: нашь (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is ἡμῶν; the forms agree with the noun (Отьче нашь, gen. нашего)",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:9"
+        ],
+        "date": "2026-12-20",
+        "hash": "c218f62a95ccfd6c"
+      }
     },
     "Ldc1d973a84": {
       "short": "righteous man",
@@ -994,7 +1106,18 @@
     "Le7ea555d9b": {
       "short": "to hallow, make holy",
       "more": "It renders Greek ἁγιάζω. With сѧ it means \"to be hallowed\": да свѧтитъ сѧ имѧ твое, \"hallowed be thy name\" ([Matthew 6:9](read:MATT.6.9@zogr)), where Codex Zographensis writes it short, с҃титъ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 330, s.v. свѧтити (archive.org, handbuchderaltb00leskuoft, djvu text): to make holy; §89 p. 120 (archive.org, handbuchderaltb00leskuoft, djvu text): the passive with сѧ",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. святитися (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), which quotes the same petition from Luke 11:2 with the verb in full",
+          "The data: its Greek is ἁγιάζω in all 8 places; с҃титъ in Zographensis Matthew 6:9",
+          "Writer's question 6: this is the right place to say that the scribe wrote с҃титъ"
+        ],
+        "date": "2026-12-20",
+        "hash": "8daea1c02624a181"
+      }
     },
     "Le8a284c0eb": {
       "short": "who",

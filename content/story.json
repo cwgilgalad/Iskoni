@@ -277,7 +277,20 @@
           "p": "Today's text uses three accents, as Greek does: the acute, the grave and the circumflex. Each shows where the stress falls. A vowel at the start of a word carries a breathing, which is not pronounced. So иже еси, \"which art\", in Codex Zographensis is и҆́же є҆сѝ in today's text: the words are the same, and the marks are new."
         }
       ],
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the rule for reading spelling is as the app does it, and с҃титъ and и҃с stay as written; Zographensis writes Jesus short 106 times of 108, Marianus 594 of 598; Matthew 6:9 has Ѡ҃че нашь and с҃титъ",
+          "Leskien, Handbuch (1922), §4 p. 8 and §9 pp. 10–11 (archive.org, handbuchderaltb00leskuoft, page images): the stroke for words written short; no accents in the old manuscripts",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): breathings, accents and the titlo after Greek writing; rules for them from the 14th century, settled between the end of the 17th and the early 18th",
+          "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): the spelling rules of the Tarnovo scholars",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §3 (azbyka.ru): the three accents, the breathing over a vowel at the start of a word, and the titla",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:9"
+        ],
+        "date": "2026-12-20",
+        "hash": "f628c0aa1ca3fa90"
+      }
     },
     {
       "id": "revisions",
