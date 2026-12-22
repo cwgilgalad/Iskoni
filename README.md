@@ -73,7 +73,9 @@ To publish a release, open Releases on GitHub, then Draft a new release; choose 
 
 Once you have 20 cards, the end of a review reminds you to save a file if you haven't saved one for 30 days. It reminds you at most once in 30 days.
 
-**How course content is checked.** The lessons, exercises and checks are ours, in `content/course/` (CC BY-SA 4.0). Each one carries a status:
+**Where the course lives.** The course is ours, in `content/` (CC BY-SA 4.0): each chapter's lesson, guide notes, exercises, check items and forms in `content/course/<nn>.json`; the meanings of the course's words in `content/meanings.json`; the notes on each difference between an old text and today's, verse by verse, in `content/differences/<book>/<chapter>.json`, with the notes many verses share in `content/differences/common.json`; and the story of the texts in `content/story.json`. Today's words in each chapter's new verses are paired with the old words and given their grammar by hand, in `data-src/treebank/today/<book>/<chapter>.json`, in place of the build's own pairing. Those files extend the treebank's grammar, so they share its license, and name today's words by number, never quoting them.
+
+**How course content is checked.** Each item carries a status:
 
 - `draft`: written, not yet checked. It shows only in the review build, marked "Draft: not checked".
 - `ai-checked`: drafted from the scholarly data, then checked by a second AI against published sources. It shows, marked "Not yet checked by a specialist".
@@ -85,6 +87,8 @@ Each course file is checked against its schema and against the data:
 - every passage holds the words it marks;
 - every form, Greek word or grammar label that an exercise calls right is right in the data, and every one it calls wrong is wrong;
 - no item claims more checking than its record shows.
+
+An item becomes AI-checked in three steps. The build checks it as above. A second AI, which didn't write it, checks it against published grammars, dictionaries and church-reading textbooks, following `docs/checking/ai-check.md`, and writes a verdicts file naming the references it opened. Then `node app/scripts/mark-checked.mjs <file> <verdicts.json>`, run from the repository root, marks the items that passed, and nothing else. Each record holds a **fingerprint** of what was checked: an item changed later no longer matches it, and the build fails until the item is checked again.
 
 `npm test` runs these checks, those against the data once the data is there. `npm run build` and `npm run standalone` run them before they make any page, and stop if the data is missing or a file fails, so neither the site nor a release is ever built from content that fails them.
 
@@ -99,7 +103,8 @@ Every lesson, exercise, review card and word note has a **Report a mistake** lin
 Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.
 
 ```
-data-src/treebank/    CC BY-NC-SA 4.0  our fixes, abbreviation table and shortened spellings for the old texts, Greek aliases
+data-src/treebank/    CC BY-NC-SA 4.0  our fixes, abbreviation table and shortened spellings for the old texts, Greek aliases, and our hand-made
+                                       pairs and grammar for today's words (today/)
 data-src/ponomar/     GPL-3.0          our abbreviation table for today's text
 data-src/public/      public domain    verse maps, stored translation lines, text facts (CC0)
 build/data/treebank/  CC BY-NC-SA 4.0  old texts, grammar, Greek links and meanings, and the grammar carried to today's words

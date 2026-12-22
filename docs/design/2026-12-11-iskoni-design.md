@@ -337,7 +337,7 @@ content/         CC BY-SA 4.0     our lessons, notes, meanings, exercises, gramm
 app/             GPL-3.0          the code
 ```
 
-The treebank's license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can't be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today's words and the list of today's headwords are derived from the treebank, so they live under `data/treebank/` and name today's words by ID only, while the text itself stays in `data/ponomar/`. A "Sources and licenses" page credits everything, and the app can never be sold.
+The treebank's license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can't be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today's words and the list of today's headwords are derived from the treebank, so they live under `data/treebank/` and name today's words by ID only, while the text itself stays in `data/ponomar/`. Our hand-made pairs and grammar for today's words, for the verses the course reads, share the treebank's license for the same reason: they live in `data-src/treebank/today/`, and name today's words by number only. A "Sources and licenses" page credits everything, and the app can never be sold.
 
 ### Quality: checked before shown
 
@@ -347,6 +347,7 @@ The treebank's license forbids commercial use and requires derived work to be sh
 - **Statuses live in the content files.** A reviewer (the second AI, or later a specialist) marks an item by editing its file on GitHub, or a specialist sends a list to the maintainer, who records it.
 - **The release gate:** a chapter ships only when everything in it has passed the checks. The reader shows whatever has passed so far, plus the Greek-based meanings.
 - **Reviewers record the reference** they checked against, and never copy from copyrighted dictionaries.
+- **An item's record holds a fingerprint** of what was checked, so an item changed later fails the build until it is checked again.
 - **"Report a mistake"** is on every note.
 - **Errors in the source data** are corrected in a local corrections file, with a note, and reported to the treebank's editors.
 - **Each build reports** counts, the share of old and new words matched, and the share of notes checked.

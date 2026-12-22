@@ -787,7 +787,7 @@ data/ponomar/    GPL-3.0          the Elizabeth Bible text, split into words; th
 data/public/     public domain    English translations, Greek texts
 content/         CC BY-SA 4.0     our lessons, notes, meanings, exercises, grammar wording
 app/             GPL-3.0          the code</code></pre>
-<p>The treebank’s license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can’t be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today’s words and the list of today’s headwords are derived from the treebank, so they live under <code>data/treebank/</code> and name today’s words by ID only, while the text itself stays in <code>data/ponomar/</code>. A “Sources and licenses” page credits everything, and the app can never be sold.</p>
+<p>The treebank’s license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can’t be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today’s words and the list of today’s headwords are derived from the treebank, so they live under <code>data/treebank/</code> and name today’s words by ID only, while the text itself stays in <code>data/ponomar/</code>. Our hand-made pairs and grammar for today’s words, for the verses the course reads, share the treebank’s license for the same reason: they live in <code>data-src/treebank/today/</code>, and name today’s words by number only. A “Sources and licenses” page credits everything, and the app can never be sold.</p>
 <h3 id="quality-checked-before-shown">Quality: checked before shown</h3>
 <ul>
 <li><strong>Every note shows its source and its status.</strong></li>
@@ -796,6 +796,7 @@ app/             GPL-3.0          the code</code></pre>
 <li><strong>Statuses live in the content files.</strong> A reviewer (the second AI, or later a specialist) marks an item by editing its file on GitHub, or a specialist sends a list to the maintainer, who records it.</li>
 <li><strong>The release gate:</strong> a chapter ships only when everything in it has passed the checks. The reader shows whatever has passed so far, plus the Greek-based meanings.</li>
 <li><strong>Reviewers record the reference</strong> they checked against, and never copy from copyrighted dictionaries.</li>
+<li><strong>An item’s record holds a fingerprint</strong> of what was checked, so an item changed later fails the build until it is checked again.</li>
 <li><strong>“Report a mistake”</strong> is on every note.</li>
 <li><strong>Errors in the source data</strong> are corrected in a local corrections file, with a note, and reported to the treebank’s editors.</li>
 <li><strong>Each build reports</strong> counts, the share of old and new words matched, and the share of notes checked.</li>
