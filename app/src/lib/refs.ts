@@ -65,13 +65,13 @@ const MANUSCRIPTS: readonly string[] = ["marianus", "zogr", "psal-sin"];
 
 export type ReadParams = { chapter: string | null; verse?: number; ms?: Manuscript; ch?: number; today: boolean };
 
-/** The reader's address: read/?c=MATT.6&v=9&ms=marianus&today=1, each part only when given. */
 /** A chapter of the course, and the step shown: "chapter/?n=3&s=lesson". */
 export function chapterUrl(n: number, step?: Step): string {
   return pageUrl(`chapter/?n=${n}${step ? `&s=${step}` : ""}`);
 }
 
-/** `ch` is the chapter of the course the reading was opened from, which brings that chapter's guide notes. */
+/** The reader's address: read/?c=MATT.6&v=9&ms=marianus&today=1, each part only when given. `ch` is the chapter of the
+ * course the reading was opened from, which brings that chapter's guide notes. */
 export function readUrl(p: { chapter: string; verse?: number; ms?: Manuscript; ch?: number; today?: boolean }): string {
   const q = new URLSearchParams({ c: toParam(p.chapter) });
   if (p.verse !== undefined) q.set("v", String(p.verse));

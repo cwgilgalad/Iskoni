@@ -1,8 +1,8 @@
 // The site's licenses.txt: the license notices of other projects' code that the site includes. The
 // MIT and Apache licenses, under which they are, ask that their notices go with every copy (Apache's
-// with the package's NOTICE file), and minifying drops the comments that carry them. The Vite plugin `notices` writes the file for the packages whose code
-// the pages' scripts bundle, and for Astro, whose island loader is written into every page;
-// scripts/sw.mjs then adds those bundled into the service worker.
+// with the package's NOTICE file), and minifying drops the comments that carry them. The Vite plugin
+// `notices` writes the file for the packages whose code the pages' scripts bundle, and for Astro, whose
+// island loader is written into every page; scripts/sw.mjs then adds those bundled into the service worker.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 
