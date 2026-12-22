@@ -148,7 +148,17 @@
       "t": "sound",
       "text": "The same word, from при- and ити, \"to go\". The old text runs the two и sounds into one, as in придетъ; today's text writes both, as in прїи́детъ.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. ити: прити beside при-ити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: the old texts write this verb's present and imperative with one и (придетъ, приди), and today's text with both (прїи́детъ, прїидѝ)",
+          "The app's story, section sounds: sounds that changed"
+        ],
+        "date": "2026-12-20",
+        "hash": "40edd1219714fa3b"
+      }
     },
     "liquid": {
       "t": "sound",
