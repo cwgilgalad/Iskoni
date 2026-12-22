@@ -15,6 +15,7 @@ import type { Catalog, CourseOutline, CourseWords } from "../lib/types";
 import DataError from "./DataError";
 import { Series, type Asked } from "./Exercise";
 import Inline from "./Inline";
+import { useReturn } from "./useReturn";
 
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 const OFFLINE_COURSE = "The course isn't saved on this device yet. Connect to the internet to open it.";
@@ -72,6 +73,11 @@ export default function Course() {
       live = false;
     };
   }, [attempt]);
+  // Come back to, it shows the steps done since
+  useReturn(() => {
+    if (state.status !== "ready") return;
+    state.progress.chapters().then((done) => setState((s) => (s.status === "ready" ? { ...s, done } : s)), () => undefined);
+  });
 
   if (state.status === "loading") {
     return (
@@ -202,8 +208,7 @@ function TestOut({ part, outline, progress, onBack }: TestProps) {
       const fresh = new Map<string, StoredCard>();
       for (const { w, n } of words) if (!have.has(`w:${w.l}`) && !fresh.has(`w:${w.l}`)) fresh.set(`w:${w.l}`, courseWordCard(w, n, "test", now));
       await progress.putCards([...fresh.values()]);
-      const saved = await progress.chapters();
-      for (const n of part.chapters) await progress.putChapter({ ...(saved.find((c) => c.n === n) ?? { n }), out: now });
+      for (const n of part.chapters) await progress.changeChapter(n, { out: now });
       setEnded({ passed: true, ...s, words: new Set(words.map(({ w }) => w.l)).size, next: nextChapter(outline, await progress.chapters()) });
     } catch {
       setEnded({ passed: true, ...s, failed: true });

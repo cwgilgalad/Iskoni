@@ -1,4 +1,4 @@
-import { expect, test } from "vitest";
+import { expect, test, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
 import { DEFAULTS, readSettings, settingsAttributes, settingsStore, writeSettings } from "../../src/lib/settings";
@@ -48,11 +48,6 @@ test("settings saved before Plan 3 read with the new defaults", () => {
     spelling: "manuscript", today: true, interlinear: true, last: "LUKE.2", tapped: true, newPerDay: 20 });
 });
 
-test("a storage that refuses writes doesn't break the app", () => {
-  const full = { setItem: () => { throw new Error("QuotaExceededError"); } };
-  expect(() => writeSettings(DEFAULTS, full)).not.toThrow();
-});
-
 test("settings become the page's attributes", () => {
   expect(settingsAttributes({ ...DEFAULTS, size: "l", theme: "dark", face: "plain" }))
     .toEqual({ "data-size": "l", "data-theme": "dark", "data-face": "plain" });
@@ -60,16 +55,13 @@ test("settings become the page's attributes", () => {
 
 // public/boot.js runs before the first paint, without imports. It must set what settingsAttributes sets.
 function boot(saved: string | null, storageThrows = false): Record<string, string> {
-  const attributes: Record<string, string> = {};
   const localStorage = {
     getItem: (key: string) => {
       if (storageThrows) throw new Error("SecurityError");
       return key === "iskoni.settings" ? saved : null;
     },
   };
-  const document = { documentElement: { setAttribute: (name: string, value: string) => { attributes[name] = value; } } };
-  runInNewContext(readFileSync(new URL("../../public/boot.js", import.meta.url), "utf8"), { localStorage, document });
-  return attributes;
+  return booted(localStorage).attributes;
 }
 
 test("boot.js sets the same attributes as the app", () => {
@@ -80,6 +72,52 @@ test("boot.js sets the same attributes as the app", () => {
     expect(boot(saved), String(saved)).toEqual(settingsAttributes(readSettings(store(saved))));
   }
   expect(boot('{"v":1,"theme":"dark"}', true)).toEqual(settingsAttributes(DEFAULTS));
+});
+
+/** The page's attributes and events after boot.js ran, with a storage that can be changed meanwhile. */
+function booted(local: Pick<Storage, "getItem">) {
+  const attributes: Record<string, string> = {};
+  const heard: Record<string, (e: object) => void> = {};
+  const addEventListener = (name: string, fn: (e: object) => void) => { heard[name] = fn; };
+  const document = {
+    visibilityState: "visible",
+    addEventListener,
+    documentElement: { setAttribute: (name: string, value: string) => { attributes[name] = value; } },
+  };
+  const source = readFileSync(new URL("../../public/boot.js", import.meta.url), "utf8");
+  runInNewContext(source, { localStorage: local, document, window: { addEventListener } });
+  return { attributes, document, heard };
+}
+
+test("a page that shows again takes the settings saved since, and not those that are the same or can't be read", () => {
+  let saved = '{"v":1,"theme":"light"}';
+  let refused = false;
+  const { attributes, document, heard } = booted({
+    getItem: () => {
+      if (refused) throw new Error("SecurityError");
+      return saved;
+    },
+  });
+  // a choice made on this page that couldn't be saved stays
+  attributes["data-theme"] = "dark";
+  heard.visibilitychange({});
+  expect(attributes["data-theme"]).toBe("dark");
+  refused = true;
+  heard.visibilitychange({});
+  expect(attributes["data-theme"]).toBe("dark");
+  refused = false;
+  saved = '{"v":1,"theme":"system","size":"xl"}';
+  document.visibilityState = "hidden";
+  heard.visibilitychange({});
+  expect(attributes["data-theme"]).toBe("dark");
+  document.visibilityState = "visible";
+  heard.visibilitychange({});
+  expect(attributes).toEqual({ "data-theme": "system", "data-size": "xl", "data-face": "church" });
+  saved = '{"v":1,"theme":"dark"}';
+  heard.pageshow({ persisted: false });
+  expect(attributes["data-theme"]).toBe("system");
+  heard.pageshow({ persisted: true });
+  expect(attributes["data-theme"]).toBe("dark");
 });
 
 /** Runs `fn` with globalThis.localStorage defined as `local` says, then puts back what was there. */
@@ -97,6 +135,23 @@ function withLocalStorage(local: PropertyDescriptor, fn: () => void) {
 test("the settings are kept in localStorage where the browser allows it", () => {
   const local = store('{"v":1,"theme":"dark"}');
   withLocalStorage({ value: local }, () => expect(settingsStore()).toBe(local));
+});
+
+test("where the device is full, the settings last until the page closes", async () => {
+  // a fresh copy of the module, so what it remembers stays in this test
+  vi.resetModules();
+  const s = await import("../../src/lib/settings");
+  const full = {
+    getItem: () => '{"v":1,"theme":"light"}',
+    setItem: () => { throw new DOMException("The quota has been exceeded.", "QuotaExceededError"); },
+  };
+  withLocalStorage({ value: full }, () => {
+    expect(s.readSettings(s.settingsStore()).theme).toBe("light");
+    s.writeSettings({ ...s.DEFAULTS, theme: "dark" }, s.settingsStore());
+    expect(s.readSettings(s.settingsStore()).theme).toBe("dark");
+    s.writeSettings({ ...s.readSettings(s.settingsStore()), size: "l" }, s.settingsStore());
+    expect(s.readSettings(s.settingsStore())).toMatchObject({ theme: "dark", size: "l" });
+  });
 });
 
 test("where the browser refuses storage, the settings last for the visit", () => {

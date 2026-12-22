@@ -21,6 +21,7 @@ import Cu from "./Cu";
 import DataError from "./DataError";
 import Head from "./Head";
 import ReportLinks from "./ReportLinks";
+import { useReturn } from "./useReturn";
 
 const OFFLINE_REVIEW =
   "The dictionary isn't saved on this device yet, so your review can't be shown. Connect to the internet and try again.";
@@ -64,6 +65,8 @@ export default function Review() {
   const data = useRef<Data | undefined>(undefined);
   const session = useRef<Session>({ left: [], seen: new Set(), total: 0, unshown: 0, offline: false });
   const busy = useRef(false);
+  const shown = useRef(phase);
+  shown.current = phase;
   const askRef = useRef<HTMLParagraphElement>(null);
   const ansRef = useRef<HTMLDivElement>(null);
   const endRef = useRef<HTMLParagraphElement>(null);
@@ -105,6 +108,20 @@ export default function Review() {
       live = false;
     };
   }, [attempt]);
+
+  // Come back to before the start or after the end, perhaps on the next day, it offers the cards of now. The end stays
+  // while there are none, and while it says why some couldn't be shown.
+  useReturn(() => {
+    if ((phase.at !== "start" && phase.at !== "done") || busy.current || !store.current) return;
+    void store.current.cards().then((cards) => {
+      const phase = shown.current;
+      if ((phase.at !== "start" && phase.at !== "done") || busy.current) return;
+      if (cards.length && !data.current) return setAttempt((a) => a + 1);
+      if (data.current) data.current.settings = readSettings(settingsStore());
+      const fresh = startPhase(cards, phase.at === "start" && phase.stopped);
+      if (phase.at === "start" || (fresh.at === "start" && fresh.count && !phase.unshown)) setPhase(fresh);
+    }, () => undefined);
+  });
 
   /** The old words of a chapter, fetched once: none when the data has no such chapter, and why when its file can't be
    * fetched. */
@@ -181,8 +198,12 @@ export default function Review() {
 
   const stop = async () => {
     if (busy.current) return;
-    setPhase(startPhase(await store.current!.cards(), true));
-    setFocusKey((k) => k + 1);
+    try {
+      setPhase(startPhase(await store.current!.cards(), true));
+      setFocusKey((k) => k + 1);
+    } catch (error) {
+      setPhase({ at: "failed", error });
+    }
   };
 
   // Focus moves to the new card's question, to the answer once shown, and to what the end or a stop says, as soon

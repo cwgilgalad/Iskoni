@@ -10,6 +10,7 @@ import { readSettings, settingsStore } from "../lib/settings";
 import DataError from "./DataError";
 import Keyboard from "./Keyboard";
 import { useLazy } from "./useLazy";
+import { useReturn } from "./useReturn";
 
 const OFFLINE_LIST = "The list of chapters isn't saved for offline reading yet. Connect to the internet to see it.";
 
@@ -17,13 +18,17 @@ export default function Home() {
   const catalog = useLazy(loadCatalog, true);
   const [last, setLast] = useState<string>();
   const [course, setCourse] = useState<CourseLine>();
+  const [visit, setVisit] = useState(0);
   const [open, setOpen] = useState<ReadonlySet<Book>>(new Set());
   const [letters, setLetters] = useState(false);
   const box = useRef<HTMLInputElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
 
+  // come back to, the page reads again where the learner is
+  useReturn(() => setVisit((v) => v + 1));
+
   // the saved settings exist only in the browser: read after the first render, as the server rendered it
-  useEffect(() => setLast(readSettings(settingsStore()).last), []);
+  useEffect(() => setLast(readSettings(settingsStore()).last), [visit]);
 
   // the learner's progress, by dynamic import: the progress store and the scheduler aren't needed to draw the page
   useEffect(() => {
@@ -37,7 +42,7 @@ export default function Home() {
     return () => {
       live = false;
     };
-  }, []);
+  }, [visit]);
 
   const chapters = catalog.value?.chapters ?? [];
   const lastKey = last ? fromParam(last) : null;

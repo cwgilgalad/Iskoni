@@ -92,6 +92,28 @@ test("two pages open at once on localStorage keep each other's changes", async (
   }
 });
 
+describe("changing a chapter", () => {
+  const anew = () => {
+    const indexedDB = new IDBFactory();
+    const storage = store(null);
+    return {
+      "in IndexedDB": () => openProgress({ indexedDB, IDBKeyRange, storage: null }),
+      "in localStorage": () => openProgress({ indexedDB: null, storage }),
+      "in this page only": ((p) => () => p)(openProgress({ indexedDB: null, storage: null })),
+    };
+  };
+  test.each(["in IndexedDB", "in localStorage", "in this page only"] as const)("%s keeps the steps another page did since", async (where) => {
+    const open = anew()[where];
+    // the lesson's page, and the new words' page opened from it
+    const [lesson, words] = [await open(), await open()];
+    expect(await words.changeChapter(2, { words: DAY })).toEqual({ n: 2, words: DAY });
+    expect(await lesson.changeChapter(2, { lesson: DAY + 1 })).toEqual({ n: 2, words: DAY, lesson: DAY + 1 });
+    expect(await words.changeChapter(2, { words: DAY + 2 })).toEqual({ n: 2, words: DAY + 2, lesson: DAY + 1 });
+    await words.changeChapter(3, { out: DAY });
+    expect(await (await open()).chapters()).toEqual([{ n: 2, words: DAY + 2, lesson: DAY + 1 }, { n: 3, out: DAY }]);
+  });
+});
+
 test("saved progress that can't be read is set aside, not lost", async () => {
   const storage = store(null);
   storage.saved.set("iskoni.progress", "{not json");

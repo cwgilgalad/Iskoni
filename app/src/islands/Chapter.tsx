@@ -18,6 +18,7 @@ import DataError from "./DataError";
 import { Series } from "./Exercise";
 import Inline from "./Inline";
 import Lesson from "./Lesson";
+import { useReturn } from "./useReturn";
 import Words from "./Words";
 
 const NAMES: Readonly<Record<Step, string>> = {
@@ -107,6 +108,14 @@ export default function Chapter() {
     };
   }, [address, fileAttempt]);
 
+  // Come back to, it shows the steps done and the spelling chosen since
+  useReturn(() => {
+    if (state.status !== "ready") return;
+    const { chapter, progress } = state.base;
+    setState({ status: "ready", base: { ...state.base, settings: readSettings(settingsStore()) } });
+    progress.chapters().then((all) => setCp(all.find((c) => c.n === chapter.n) ?? { n: chapter.n }), () => undefined);
+  });
+
   useEffect(() => {
     if (state.status === "ready") document.title = `${plainText(state.base.chapter.title)} · Chapter ${state.base.chapter.n} · Iskoni`;
     else if (state.status === "missing") document.title = "No such chapter · Iskoni";
@@ -137,15 +146,11 @@ export default function Chapter() {
   // A step's own record says what it shows, so a chapter tested out of still offers each step to be done for itself
   /** Marks a step done, on the device. */
   const mark = async (s: "lesson" | "words" | "reading") => {
-    const next = { ...cp, [s]: Date.now() };
-    await progress.putChapter(next);
-    setCp(next);
+    setCp(await progress.changeChapter(n, { [s]: Date.now() }));
   };
   /** Keeps the score of the exercises or the check, on the device. */
   const record = async (s: "exercises" | "check", d: Done) => {
-    const next = { ...cp, [s]: d };
-    await progress.putChapter(next);
-    setCp(next);
+    setCp(await progress.changeChapter(n, { [s]: d }));
   };
 
   const fileReady = file.status === "ready" ? file.file : undefined;
@@ -237,7 +242,7 @@ export default function Chapter() {
               catalog={catalog}
               spelling={settings.spelling}
               done={cp.lesson !== undefined}
-              onDone={() => void mark("lesson")}
+              onDone={() => mark("lesson")}
             />
           ))}
         {shown === "words" && <Words n={n} words={words} progress={progress} done={cp.words !== undefined} onDone={() => mark("words")} />}

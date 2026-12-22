@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import { DEFAULTS, NEW_PER_DAY, readSettings, settingsAttributes, settingsStore, writeSettings, type Settings as Saved } from "../lib/settings";
 import OfflinePanel from "./OfflinePanel";
 import ProgressPanel from "./ProgressPanel";
+import { useReturn } from "./useReturn";
 
 type Option = { value: string; label: string; hint?: string; sample?: string };
 
@@ -103,6 +104,9 @@ export default function Settings() {
     if (Object.keys(early).length > 0) change(early);
     else setS(readSettings(settingsStore()));
   }, []);
+
+  // come back to, it shows what was chosen since on another page
+  useReturn(() => setS(readSettings(settingsStore())));
 
   const change = (patch: Partial<Saved>) => {
     // read again first, so what the reader saved meanwhile (the last chapter) is kept

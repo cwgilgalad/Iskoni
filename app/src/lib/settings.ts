@@ -70,16 +70,17 @@ export function settingsFrom(saved: unknown): Settings {
   return out;
 }
 
-// Where the browser refuses storage (all cookies blocked for the site), reading localStorage throws.
-// The settings are then kept here, and last until the page closes.
+// Where the browser refuses storage (all cookies blocked for the site), reading localStorage throws; where
+// it is full, writing does. The settings are then kept here, and last until the page closes.
 const memory = new Map<string, string>();
 const inMemory: Pick<Storage, "getItem" | "setItem"> = {
   getItem: (key) => memory.get(key) ?? null,
   setItem: (key, value) => void memory.set(key, String(value)),
 };
 
-/** Where the settings are kept: localStorage, or memory where the browser refuses it. */
+/** Where the settings are kept: localStorage, or memory where the browser refuses it or couldn't save them. */
 export function settingsStore(): Pick<Storage, "getItem" | "setItem"> {
+  if (memory.has(KEY)) return inMemory;
   try {
     return globalThis.localStorage ?? inMemory;
   } catch {
@@ -91,7 +92,7 @@ export function writeSettings(s: Settings, store: Pick<Storage, "setItem">): voi
   try {
     store.setItem(KEY, JSON.stringify(s));
   } catch {
-    // Storage is full or refused (some private modes): the settings last until the page closes.
+    inMemory.setItem(KEY, JSON.stringify(s)); // storage is full, or refuses writing (some private modes)
   }
 }
 

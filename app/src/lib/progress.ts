@@ -55,6 +55,8 @@ export interface Progress {
   putCards(cards: StoredCard[]): Promise<void>;
   chapters(): Promise<ChapterProgress[]>;
   putChapter(c: ChapterProgress): Promise<void>;
+  /** Saves these steps of a chapter with those saved already, whatever another page saved since, and gives them all. */
+  changeChapter(n: number, steps: Partial<Omit<ChapterProgress, "n">>): Promise<ChapterProgress>;
   meta<T>(key: string): Promise<T | undefined>;
   setMeta(key: string, value: unknown): Promise<void>;
 }
@@ -123,6 +125,12 @@ async function inIndexedDB(env: ProgressEnv): Promise<Progress | undefined> {
       putCards: async (list) => void (await cards.bulkPut(list)),
       chapters: () => chapters.toArray(),
       putChapter: async (c) => void (await chapters.put(c)),
+      changeChapter: (n, steps) =>
+        db.transaction("rw", chapters, async () => {
+          const next = { ...((await chapters.get(n)) ?? { n }), ...steps };
+          await chapters.put(next);
+          return next;
+        }),
       async meta<T>(key: string) {
         return (await meta.get(key))?.value as T | undefined;
       },
@@ -162,10 +170,11 @@ function inStorage(storage: ProgressEnv["storage"]): Progress | undefined {
   const save = (s: Saved) => storage.setItem(STORAGE_KEY, JSON.stringify(s));
   let page: Progress | undefined;
   const now = () => page ?? held(stored(false), save);
-  const change = async (make: (p: Progress) => Promise<void>) => {
+  const change = async <T>(make: (p: Progress) => Promise<T>): Promise<T> => {
     const p = page ?? held(stored(true), save);
-    await make(p);
+    const made = await make(p);
     if (p.kept === "page") page = p;
+    return made;
   };
   return {
     get kept() {
@@ -176,6 +185,7 @@ function inStorage(storage: ProgressEnv["storage"]): Progress | undefined {
     putCards: (list) => change((p) => p.putCards(list)),
     chapters: () => now().chapters(),
     putChapter: (c) => change((p) => p.putChapter(c)),
+    changeChapter: (n, steps) => change((p) => p.changeChapter(n, steps)),
     meta: (key) => now().meta(key),
     setMeta: (key, value) => change((p) => p.setMeta(key, value)),
   };
@@ -231,6 +241,12 @@ function held(saved: Saved, save: ((s: Saved) => void) | undefined): Progress {
       chapters.set(c.n, copy(c));
       write();
     },
+    changeChapter: async (n, steps) => {
+      const next = { ...(chapters.get(n) ?? { n }), ...copy(steps) };
+      chapters.set(n, next);
+      write();
+      return copy(next);
+    },
     async meta<T>(key: string) {
       return (meta.has(key) ? copy(meta.get(key)) : undefined) as T | undefined;
     },
@@ -267,6 +283,11 @@ function asking(store: Progress, persist: () => Promise<boolean>): Progress {
     putChapter: async (c) => {
       await store.putChapter(c);
       ask();
+    },
+    changeChapter: async (n, steps) => {
+      const next = await store.changeChapter(n, steps);
+      ask();
+      return next;
     },
     meta: <T>(key: string) => store.meta<T>(key),
     setMeta: async (key, value) => {

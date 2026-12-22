@@ -30,6 +30,7 @@ import Row, { type WordTarget } from "./Row";
 import Switches from "./Switches";
 import TodayNote from "./TodayNote";
 import { useLazy } from "./useLazy";
+import { useReturn } from "./useReturn";
 import WordNote from "./WordNote";
 
 type Loaded = { catalog: Catalog; chapter: CatalogChapter; layers: Layers };
@@ -54,7 +55,6 @@ export default function Reader() {
   const [state, setState] = useState<State>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [note, setNote] = useState<{ target: WordTarget; row: RowData }>();
-  const saved = useRef<Settings>(DEFAULTS);
   const section = useRef<HTMLElement>(null);
   const passage = useRef<HTMLDivElement>(null);
   const current = useRef<HTMLElement | null>(null);
@@ -64,8 +64,7 @@ export default function Reader() {
 
   // The address and the settings are read in the browser, once
   useEffect(() => {
-    saved.current = readSettings(settingsStore());
-    setSettings(saved.current);
+    setSettings(readSettings(settingsStore()));
     setParams(readParams(location.search));
   }, []);
 
@@ -102,10 +101,13 @@ export default function Reader() {
   }, []);
 
   const save = (patch: Partial<Settings>) => {
-    saved.current = { ...saved.current, ...patch };
-    writeSettings(saved.current, settingsStore());
-    setSettings(saved.current);
+    // read again first, so what the learner chose meanwhile on the settings page is kept
+    const next = { ...readSettings(settingsStore()), ...patch };
+    writeSettings(next, settingsStore());
+    setSettings(next);
   };
+  // Come back to, it follows the settings chosen since
+  useReturn(() => setSettings(readSettings(settingsStore())));
 
   useEffect(() => {
     if (!params) return;

@@ -190,5 +190,28 @@ test("where the browser refuses storage, every page still works and a choice las
   await page.goto("settings/");
   await page.getByRole("radio", { name: "Dark" }).check();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  // a page come back to keeps the choice too: the browser says "visibilitychange" when its tab shows again
+  await page.evaluate(() => void document.dispatchEvent(new Event("visibilitychange")));
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await expect(page.getByRole("radio", { name: "Dark" })).toBeChecked();
   expect(errors).toEqual([]);
+});
+
+test("where the device is full, the choices made on a page last until it closes", async ({ page }) => {
+  await page.addInitScript(() => {
+    Storage.prototype.setItem = () => {
+      throw new DOMException("The quota has been exceeded.", "QuotaExceededError");
+    };
+  });
+  await page.goto("read/?c=MATT.6&v=9");
+  const today = page.getByRole("button", { name: "Today's text" });
+  const interlinear = page.getByRole("button", { name: "Interlinear" });
+  await today.click();
+  await expect(today).toHaveAttribute("aria-pressed", "true");
+  await interlinear.click();
+  await expect(interlinear).toHaveAttribute("aria-pressed", "true");
+  await expect(today).toHaveAttribute("aria-pressed", "true");
+  await page.evaluate(() => void document.dispatchEvent(new Event("visibilitychange")));
+  await expect(interlinear).toHaveAttribute("aria-pressed", "true");
+  await expect(today).toHaveAttribute("aria-pressed", "true");
 });
