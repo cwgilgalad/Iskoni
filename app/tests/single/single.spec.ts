@@ -103,6 +103,16 @@ test("the one-file copy runs the course and keeps progress", async ({ page }) =>
   await expect(page.locator(".course-line")).toHaveText("Continue with chapter 1 · 19 cards to review");
 });
 
+test("leaving a page that is still reading its files is no error", async ({ page }) => {
+  // each page is left as soon as it opens, while it unpacks the parts of the file it needs
+  for (const query of ["?page=chapter&n=1", "?page=review", "?page=read&c=MATT.6", "?page=index", "?page=search"]) {
+    await page.goto(query, { waitUntil: "commit" });
+    await expect(page.locator("astro-island").first()).toBeAttached();
+  }
+  await page.goto("?page=course");
+  await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toBeVisible();
+});
+
 test("a handout prints from the file", async ({ page }) => {
   await page.goto("?page=handout&c=MATT.6&from=9&to=13&parts=old,il,notes");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Matthew 6:9–13");

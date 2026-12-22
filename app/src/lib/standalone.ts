@@ -71,7 +71,8 @@ export async function readEmbeddedText(path: string): Promise<string> {
   const raw = atob(packed);
   const bytes = new Uint8Array(raw.length);
   for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
-  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  // not through a Blob: WebKit loads a Blob's stream from a blob: address, and logs an error if the page is left meanwhile
+  return new Response(new Response(bytes).body!.pipeThrough(new DecompressionStream("gzip"))).text();
 }
 
 type Waiting = { resolve: (value: unknown) => void; reject: (error: Error) => void };
