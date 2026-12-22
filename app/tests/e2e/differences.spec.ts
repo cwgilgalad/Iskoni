@@ -170,6 +170,37 @@ test("a difference names its type, its words and its section of the story", asyn
   for (const l of await list(page).locator("[lang=cu]").all()) await expect(l).toHaveAttribute("lang", "cu");
 });
 
+test("a difference that names two common notes shows both, with one More button and each story section once", async ({ page }) => {
+  // difference 2 of the fixture takes its text from "sounds" alone; here it names a second note, and a third of the same section
+  const file = structuredClone(FILE);
+  file.verses["MATT 6.9"][1].is = ["sounds", "titlo", "nasals"];
+  file.verses["MATT 6.9"][1].checked.hash = fingerprint(file.verses["MATT 6.9"][1]);
+  const lent = (t: string, text: string, story: string, more?: string) => {
+    const n = { t, text, ...(more ? { more } : {}), story, status: "ai-checked", checked: { ...COMMON.notes.sounds.checked } };
+    return { ...n, checked: { ...n.checked, hash: fingerprint(n) } };
+  };
+  const common = { ...COMMON, notes: { ...COMMON.notes, titlo: lent("marks", "The word is shortened under a sign.", "marks", "Such words are mostly holy ones."), nasals: lent("sound", "The nasal vowels were lost.", "sounds") } };
+  await serve(page, { file, common });
+  await visit(page);
+  await Promise.all([page.waitForResponse((r) => r.url().endsWith("/content/story.json")), button(page).click()]);
+  const second = list(page).getByRole("listitem").nth(1);
+  await expect(second.locator(".dtype")).toHaveText("Sound and spelling");
+  await expect(second.locator(".dtext")).toHaveCount(3);
+  await expect(second.locator(".dtext").nth(0)).toContainText("the weak vowels were written differently");
+  await expect(second.locator(".dtext").nth(1)).toHaveText("The word is shortened under a sign.");
+  await expect(second.locator(".dtext").nth(2)).toHaveText("The nasal vowels were lost.");
+  const more = second.getByRole("button", { name: "More" });
+  await expect(more).toHaveCount(1);
+  await more.click();
+  await expect(second.locator(".detail p")).toHaveCount(2);
+  await expect(second.locator(".detail")).toContainText("Such words are mostly holy ones.");
+  // each section once: two of the three notes link to the same one
+  await expect(second.locator(".dstory a")).toHaveCount(2);
+  await expect(second.locator(".dstory a").nth(0)).toHaveAttribute("href", /\/story\/#sounds$/);
+  await expect(second.locator(".dstory a").nth(1)).toHaveAttribute("href", /\/story\/#marks$/);
+  expect(await reported(second)).toBe(`Matthew 6:9 (${FILE_PATH}, MATT 6.9 #2, content/differences/common.json, common:sounds, common:titlo, common:nasals)`);
+});
+
 test("a difference's link to the story names the section's heading, or the story alone when the story can't be fetched", async ({ page }) => {
   await serve(page);
   await visit(page);

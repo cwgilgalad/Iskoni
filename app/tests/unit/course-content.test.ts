@@ -123,6 +123,14 @@ function checkDifferencesDir(dir: URL, d?: CheckData): string[] {
   return files.map((f) => f.chapter);
 }
 
+test("a difference names one shared note, or two or three different ones", () => {
+  const schema = validator("differences");
+  const file = (is: unknown) => ({ schema: 1, chapter: "JOHN 1", verses: { "JOHN 1.1": [{ n: ["JOHN.1.1:1"], o: [oldId], is, status: "draft" }] } });
+  const oldId = Object.values<{ o?: string[] }[]>(read(new URL("JOHN/1.json", DIFFERENCES)).verses).flat().find((it) => it.o?.length)!.o![0];
+  for (const is of ["jers", ["jers", "liquid"], ["jers", "liquid", "shta"]]) expect(schema(file(is)), String(is)).toBe("");
+  for (const is of [[], ["jers"], ["jers", "jers"], ["a", "b", "c", "d"], 7]) expect(schema(file(is)), JSON.stringify(is)).not.toBe("");
+});
+
 test("our differences match their schemas and the data", () => {
   checkDifferencesDir(DIFFERENCES, hasData ? checkData() : undefined);
 });

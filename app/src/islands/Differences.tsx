@@ -61,6 +61,7 @@ function Entry({ d, p, story }: { d: ShownDifference; p: Props; story: Lazy<Stor
   const olds = pair?.o.flatMap((id) => p.olds.get(id)?.word ?? []);
   const todays = pair?.n.flatMap((id) => p.todays.get(id) ?? []);
   const moreId = `${p.id}-d${d.n}-more`;
+  const longer = d.parts.flatMap((part) => part.more ?? []);
   const { item, path } = statusOf(d, p.chapter);
   return (
     <li class="diff">
@@ -89,31 +90,39 @@ function Entry({ d, p, story }: { d: ShownDifference; p: Props; story: Lazy<Stor
           {olds.length === 0 && <span class="visually-hidden">, not in the old text</span>}
         </p>
       )}
-      <p class="dtext">
-        <Inline text={d.text} />
-      </p>
-      {d.more && (
+      {d.parts.map((part) => (
+        <p class="dtext" key={part.text}>
+          <Inline text={part.text} />
+        </p>
+      ))}
+      {longer.length > 0 && (
         <>
           <button type="button" class="more" aria-expanded={more} aria-controls={more ? moreId : undefined} onClick={() => setMore(!more)}>
             More
           </button>
           {more && (
-            <p class="detail" id={moreId}>
-              <Inline text={d.more} />
-            </p>
+            <div class="detail" id={moreId}>
+              {longer.map((text) => (
+                <p key={text}>
+                  <Inline text={text} />
+                </p>
+              ))}
+            </div>
           )}
         </>
       )}
-      <p class="dstory">
-        <a href={pageUrl(`story/#${d.story}`)}>The story of the language{headingOf(story, d.story) ? `: ${headingOf(story, d.story)}` : ""}</a>
-      </p>
+      {[...new Set(d.parts.map((part) => part.story))].map((id) => (
+        <p class="dstory" key={id}>
+          <a href={pageUrl(`story/#${id}`)}>The story of the language{headingOf(story, id) ? `: ${headingOf(story, id)}` : ""}</a>
+        </p>
+      ))}
       <StatusLine item={item} path={path} />
       <ReportLinks
         report={{
           what: "difference",
           where: rowName(p.chapter, p.label),
           ids: reportIds(p.chapter, p.differences.key, d),
-          shown: `${TYPE_LABEL[d.t]}: ${d.text}`,
+          shown: `${TYPE_LABEL[d.t]}: ${d.parts.map((part) => part.text).join(" ")}`,
           page: p.page,
         }}
       />

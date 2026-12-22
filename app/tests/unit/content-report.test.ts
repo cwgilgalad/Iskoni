@@ -164,6 +164,20 @@ test("the gate lists each gap in the chapters it is given", () => {
   expect(gateProblems(files, need, { from: 2, to: 2 }).filter((p) => p.includes("LUKE") || p.startsWith("chapter 1"))).toEqual([]);
 });
 
+test("a difference that names a draft note among several is a draft, and each draft note is named", () => {
+  const note = (status: "draft" | "ai-checked") => ({ t: "marks", text: "x", story: "marks", ...done(status) });
+  const files: ContentFiles = {
+    ...finished,
+    common: { schema: 1, notes: { accents: note("ai-checked"), jers: note("draft"), titlo: note("draft") } } as unknown as DifferencesCommon,
+    differences: {
+      ...finished.differences,
+      "MATT 6": { schema: 1, chapter: "MATT 6", verses: { ...finished.differences["MATT 6"]?.verses, "MATT 6.9": [{ n: ["a"], o: ["b"], is: ["accents", "jers", "titlo"], ...done("ai-checked") }] } } as unknown as DifferencesChapter,
+    },
+  };
+  expect(gateProblems(files, need, { from: 1, to: 2 })).toEqual(["the common note jers, used in MATT 6.9, is a draft", "the common note titlo, used in MATT 6.9, is a draft"]);
+  expect(tally(files, need).differences.draft).toBe(1);
+});
+
 test("a guide note for one verse may leave out where it ends", () => {
   const guide = [{ c: "LUKE 18", from: 13, ms: "marianus", text: "x", ...done("checked") }] as CourseChapter["guide"];
   const files = { ...finished, chapters: { ...finished.chapters, 1: { ...finished.chapters[1]!, guide } } };

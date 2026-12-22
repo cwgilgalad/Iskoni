@@ -14,7 +14,7 @@ You see only files that have passed the build's checks. You never edit a file. A
 - **Exercises and check items.** The wrong options are real mistakes learners make, and each explanation, right or wrong, is correct and teaches something.
 - **Meanings.** Right for the word's uses in the Gospels and the Psalter.
 - **Today's words.** Each word's dictionary word and grammar are right in its verse, and each pair of old and today's word is right.
-- **Differences.** The pairs, the type, and an explanation that is true and links to the right section of the story.
+- **Differences.** The pairs, the type, and an explanation that is true and links to the right section of the story. An item that names shared notes passes only if every change it names is in the pair, and the pair has no change it leaves out.
 - **Story sections.** The facts are right, and the section describes rather than judges.
 - **Anything touching theology, jurisdictions, calendars or the Old Believers.** Never take a side. The app describes usage and cites its sources.
 

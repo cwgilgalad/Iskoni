@@ -719,6 +719,13 @@ test.skipIf(!hasData)("a difference keeps the type its pairs have by rule", () =
   const through = diffFile();
   through.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
   expect(diffProblems(through, commonFile(), typed("rule"))).toEqual([]);
+  // of several notes, the first gives the type
+  const several = { schema: 1, notes: { ...commonFile().notes, jers: { t: "sound", text: "The weak vowels changed.", story: "sounds", status: "draft" } } };
+  through.verses["MATT 6.9"][2].is = ["accents", "jers"];
+  expect(diffProblems(through, several, typed("rule"))).toEqual([]);
+  through.verses["MATT 6.9"][2].is = ["jers", "accents"];
+  expect(diffProblems(through, several, typed("rule"))).toHaveLength(7);
+  expect(diffProblems(through, several, typed("rule"))[0]).toMatch(/^differences MATT 6, MATT 6.9 #3: is typed sound, but covers the pair .*, which is marks by rule$/);
   // a pair a hand typed isn't held to its type by this rule: it is the writer's to type
   expect(diffProblems(wrong, common, typed("hand"))).toEqual([]);
 });
@@ -773,6 +780,14 @@ test.skipIf(!hasData)("a difference's record, Slavonic and common note are check
     "differences MATT 6, file: the cited word фрьтъ is used nowhere in this file",
   ]);
 
+  // each note of several that doesn't exist is named
+  const several = diffFile();
+  several.verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: ["nowhere", "accents", "neither"], status: "draft" };
+  expect(diffProblems(several)).toEqual([
+    "differences MATT 6, MATT 6.9 #3: the common note nowhere doesn't exist",
+    "differences MATT 6, MATT 6.9 #3: the common note neither doesn't exist",
+  ]);
+
   // a chapter whose links aren't in the data can't be checked
   const none = diffFile();
   none.chapter = "MATT 1";
@@ -784,6 +799,10 @@ test.skipIf(!hasData)("the common notes' records, links and Slavonic are checked
   files[0].verses["MATT 6.9"][2] = { n: W(...MARKS), o: oldOf(...MARKS), is: "accents", status: "draft" };
   expect(checkCommon(commonFile(), checkData(), files)).toEqual([]);
   expect(checkCommon(commonFile(), checkData(), [diffFile()])).toEqual(["differences common, accents: no difference uses this note"]);
+  // a note named only with others is used
+  const several = structuredClone(files);
+  several[0].verses["MATT 6.9"][2].is = ["jers", "accents"];
+  expect(checkCommon(commonFile(), checkData(), several)).toEqual([]);
   const bad = commonFile();
   bad.notes.accents.story = "nowhere";
   bad.notes.accents.more = "See [x](word:L0000000000) and *отьчьникъ*.";

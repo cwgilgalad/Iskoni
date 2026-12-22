@@ -1254,7 +1254,10 @@ export interface DifferencesChapter {
            * old word ids
            */
           o: string[];
-          is: string;
+          /**
+           * the id of the common note that explains it, or the two or three that do together; the first gives the difference its type
+           */
+          is: string | string[];
           status: "draft" | "ai-checked" | "checked";
           /**
            * who checked the item, when, and against what

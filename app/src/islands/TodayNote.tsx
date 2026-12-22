@@ -154,7 +154,7 @@ function FullNote(p: Props & { facts: TodayFacts }) {
       )}
       {p.differences?.map((d) => (
         <p class="diff" key={d.at}>
-          Difference {d.n} · {TYPE_LABEL[d.t]}: <Inline text={d.text} />
+          Difference {d.n} · {TYPE_LABEL[d.t]}: <Inline text={d.parts.map((part) => part.text).join(" ")} />
         </p>
       ))}
       <StatusLine item={facts.unit} path={facts.unit.hand ? todayFile(chapter) : TODAY_README} />

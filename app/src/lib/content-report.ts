@@ -5,6 +5,7 @@
 // same list (`items`), so the report and the gate never disagree.
 import { pairDiffers, STORY_IDS } from "./course-check";
 import { readingLabel } from "./course";
+import { commonIds } from "./differences";
 import type { Catalog, CourseChapter, CourseOutline, CourseWords, DifferencesChapter, DifferencesCommon, LinksChapter, Lexicon, Meanings, Reading, Status, Story } from "./types";
 
 export type Kind = "lessons" | "guide notes" | "exercises" | "check items" | "meanings" | "story sections" | "today's verses" | "differences";
@@ -116,13 +117,12 @@ function items(files: ContentFiles, need: Need): Item[] {
       const entries = files.differences[u.chapter]?.verses[u.key] ?? [];
       if (!entries.length && (!unit || unit.pairs.some(pairDiffers))) add("differences", c.n, "missing", `${u.key} has no differences`);
       for (const it of entries) {
-        const common = "is" in it ? { id: it.is, note: files.common?.notes[it.is] } : undefined;
-        const viaDraftNote = common?.note?.status === "draft";
+        const draftNotes = commonIds(it).filter((id) => files.common?.notes[id]?.status === "draft");
         const problems = [
           ...(it.status === "draft" ? [`a difference in ${u.key} is a draft`] : []),
-          ...(viaDraftNote ? [`the common note ${common.id}, used in ${u.key}, is a draft`] : []),
+          ...draftNotes.map((id) => `the common note ${id}, used in ${u.key}, is a draft`),
         ];
-        add("differences", c.n, viaDraftNote ? "draft" : it.status, ...problems);
+        add("differences", c.n, draftNotes.length ? "draft" : it.status, ...problems);
       }
     }
   }

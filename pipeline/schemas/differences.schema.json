@@ -262,8 +262,21 @@
               "description": "old word ids"
             },
             "is": {
-              "$ref": "#/$defs/commonId",
-              "description": "the id of the common note that explains it"
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/commonId"
+                },
+                {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 3,
+                  "uniqueItems": true,
+                  "items": {
+                    "$ref": "#/$defs/commonId"
+                  }
+                }
+              ],
+              "description": "the id of the common note that explains it, or the two or three that do together; the first gives the difference its type"
             },
             "status": {
               "$ref": "#/$defs/status"

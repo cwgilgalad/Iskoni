@@ -6,6 +6,7 @@
 import { fingerprint } from "../../scripts/fingerprint.mjs";
 import { findWord } from "./cards";
 import { CU, groupsInRange, linkTargets, parseLink, plainText, type Link } from "./course";
+import { commonIds } from "./differences";
 import { fold, markKey } from "./fold";
 import { describe, FIELDS, type Wording } from "./grammar";
 import { greekText } from "./notes";
@@ -609,8 +610,8 @@ const noteTexts = (n: { text: string; more?: string }) => [n.text, ...(n.more ? 
  * Every problem with a chapter's differences, each as "differences MATT 6, <item>: <what is wrong>", where the item is a
  * verse ("MATT 6.9"), one of its differences ("MATT 6.9 #2") or "file". Each verse is the first verse of a unit of the
  * chapter's links, and every id of an item is a word of that unit. Every pair of the unit that differs is wholly in
- * exactly one difference, and a difference that covers a pair typed by rule has that type, itself or through its common
- * note. Each item has a record that matches it, a section of the story it may link to, links that go somewhere, and
+ * exactly one difference, and a difference that covers a pair typed by rule has that type, itself or through the first
+ * common note it names. Each item has a record that matches it, a section of the story it may link to, links that go somewhere, and
  * Slavonic that the data's texts have or the file cites.
  */
 export function checkDifferences(file: DifferencesChapter, common: DifferencesCommon | undefined, d: CheckData): string[] {
@@ -618,7 +619,8 @@ export function checkDifferences(file: DifferencesChapter, common: DifferencesCo
   const at = (item: string): Say => (what) => void out.push(`differences ${file.chapter}, ${item}: ${what}`);
   const links = d.links(file.chapter);
   if (!links) at("file")(`${file.chapter} has no links to give the differences their words`);
-  const noteOf = (it: DifferenceItem): DifferenceNote | undefined => ("is" in it ? (common && Object.hasOwn(common.notes, it.is) ? common.notes[it.is] : undefined) : it);
+  const noteOf = (id: string): DifferenceNote | undefined => (common && Object.hasOwn(common.notes, id) ? common.notes[id] : undefined);
+  const typeOf = (it: DifferenceItem) => ("is" in it ? noteOf(commonIds(it)[0])?.t : it.t);
 
   for (const [key, items] of Object.entries(file.verses)) {
     const unit = links?.units.find((u) => u.refs[0] === key);
@@ -634,7 +636,7 @@ export function checkDifferences(file: DifferencesChapter, common: DifferencesCo
       recordProblems(it, say);
       if (!it.n.length && !it.o.length) say("holds no words");
       if ("is" in it) {
-        if (!noteOf(it)) say(`the common note ${it.is} doesn't exist`);
+        for (const id of commonIds(it)) if (!noteOf(id)) say(`the common note ${id} doesn't exist`);
       } else {
         linkProblems(noteTexts(it), d, say, it.status);
         storyFieldProblems(it.story, it.status, d, say);
@@ -648,7 +650,7 @@ export function checkDifferences(file: DifferencesChapter, common: DifferencesCo
         if (!pairDiffers(p)) say(`holds the pair ${label}, the same word in both texts, which has no difference`);
         else if (!covers(it, p)) say(`holds only part of the pair ${label}`);
         else {
-          const t = noteOf(it)?.t;
+          const t = typeOf(it);
           if (p.by === "rule" && t && t !== p.t) say(`is typed ${t}, but covers the pair ${label}, which is ${p.t} by rule`);
         }
       }
@@ -678,7 +680,7 @@ export function checkDifferences(file: DifferencesChapter, common: DifferencesCo
 export function checkCommon(common: DifferencesCommon, d: CheckData, files: readonly DifferencesChapter[]): string[] {
   const out: string[] = [];
   const at = (item: string): Say => (what) => void out.push(`differences common, ${item}: ${what}`);
-  const used = new Set(files.flatMap((f) => Object.values(f.verses).flat()).flatMap((it) => ("is" in it ? [it.is] : [])));
+  const used = new Set(files.flatMap((f) => Object.values(f.verses).flat()).flatMap(commonIds));
   for (const [id, note] of Object.entries(common.notes)) {
     const say = at(id);
     recordProblems(note, say);
