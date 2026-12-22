@@ -64,17 +64,25 @@ test.describe("with the service worker", () => {
     await expect(page.getByRole("alert")).toHaveCount(0);
   });
 
-  test("offline, a chapter not yet written says it is being written", async ({ page, context }) => {
-    // chapter 12 is the last chapter to be written: once it is, this test must change
-    await page.goto("chapter/?n=12&s=lesson");
-    await expect(page.getByText("This lesson is being written.")).toBeVisible();
+  test("offline, a content file the service worker doesn't keep answers 404, which reads as being written", async ({ page, context }) => {
+    // Every content file is kept when the service worker installs, so one it doesn't keep is a chapter not yet written:
+    // with no network it answers 404, which the app reads as "being written" (course.spec.ts), and not a failure, which
+    // would read as "isn't saved on this device". Every chapter of Stage 1 is written, so a file no chapter has stands for one.
+    await page.goto("chapter/?n=1&s=lesson");
     await controlled(page);
     await context.setOffline(true);
-    await page.reload();
-    await expect(page.getByText("This lesson is being written.")).toBeVisible();
-    await expect(page.locator(".steps li").nth(0)).toContainText("Being written");
-    await expect(page.getByRole("alert")).toHaveCount(0);
-    await expect(page.getByText("isn't saved on this device")).toHaveCount(0);
+    const status = (path: string) =>
+      page.evaluate(async (p) => {
+        const scope = (await navigator.serviceWorker.ready).scope;
+        try {
+          return (await fetch(new URL(p, scope))).status;
+        } catch {
+          return "failed";
+        }
+      }, path);
+    expect(await status("content/course/99.json")).toBe(404);
+    // the control: a written chapter's file is kept, and opens offline
+    expect(await status("content/course/01.json")).toBe(200);
   });
 
   test("a downloaded Psalter opens offline", async ({ page, context }) => {
