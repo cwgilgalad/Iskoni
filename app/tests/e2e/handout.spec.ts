@@ -1,6 +1,6 @@
 // Handouts, against the built site with the real data (npm run data first).
 import { expect, test, type Locator } from "@playwright/test";
-import { answered, serveMeanings } from "./meanings";
+import { answered, noMeanings, serveMeanings } from "./meanings";
 
 const LORDS_PRAYER = "handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes";
 // Greek is written with escapes, in NFC, as the data has it
@@ -61,6 +61,8 @@ test("a handout of the Lord's Prayer has the chosen parts and the credits", asyn
 });
 
 test("the word list holds each word of the passage once", async ({ page }) => {
+  // without meanings of ours, each row gives the Greek meaning
+  await noMeanings(page);
   await page.goto("handout/?c=MATT.6&from=9&to=13&parts=old,notes");
   const rows = page.locator(".wordlist tbody tr");
   await expect(rows.first()).toBeVisible();

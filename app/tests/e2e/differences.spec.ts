@@ -9,7 +9,7 @@ import { readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { fingerprint } from "../../scripts/fingerprint.mjs";
-import { settle } from "./meanings";
+import { noMeanings, settle } from "./meanings";
 
 const fixture = (rel: string) => JSON.parse(readFileSync(new URL(`./fixtures/${rel}`, import.meta.url), "utf8"));
 const INDEX = fixture("differences/index.json");
@@ -219,6 +219,8 @@ test("a pair with a word in only one of the texts shows the word and a dash", as
 });
 
 test("today's note lists its word's difference", async ({ page }) => {
+  // without meanings of ours, whose check would also show in the note
+  await noMeanings(page);
   await serve(page);
   await visit(page);
   await word(page, "MATT.6.9:5").click();
@@ -291,7 +293,8 @@ test("differences that can't be fetched leave today's text readable", async ({ p
 test("a chapter the index doesn't list asks for no file of differences", async ({ page }) => {
   const asked: string[] = [];
   page.on("request", (r) => void (r.url().includes("/content/differences/") && asked.push(new URL(r.url()).pathname.replace(/^.*\/content\//, ""))));
-  // the site's own index lists no chapter
+  // an index that lists no chapter
+  await page.route(URLS.index, (route) => route.fulfill({ json: { ...INDEX, chapters: [] } }));
   await visit(page, READ, ["index"]);
   await expect(page.locator(".differences")).toHaveCount(0);
   expect(asked).toEqual(["differences/index.json"]);

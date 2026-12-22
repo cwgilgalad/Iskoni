@@ -1,7 +1,7 @@
 // The reading screen, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
 import { cards, putCards } from "./idb";
-import { answered, serveMeanings, settle } from "./meanings";
+import { answered, noMeanings, serveMeanings, settle } from "./meanings";
 
 const LEGEND =
   "Under each word, its meaning; where it has no checked meaning yet, the Greek word it translates. ≈ marks the Greek its dictionary word usually translates, where the word isn't linked to the Greek text.";
@@ -74,6 +74,8 @@ test("Today's text puts the Elizabeth Bible's verse under each verse", async ({ 
 });
 
 test("Interlinear prints the Greek word under each word, marked as Greek", async ({ page }) => {
+  // without meanings of ours: a checked meaning takes the Greek word's place (the next test)
+  await noMeanings(page);
   await page.goto("read/?c=MATT.6&v=9");
   await page.getByRole("button", { name: "Interlinear" }).click();
   await expect(page.getByRole("button", { name: "Interlinear" })).toHaveAttribute("aria-pressed", "true");

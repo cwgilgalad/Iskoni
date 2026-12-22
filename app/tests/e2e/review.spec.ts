@@ -1,7 +1,7 @@
 // The daily review, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
 import { cards, putCards } from "./idb";
-import { answered, FATHER as FATHER_ID, NOT_CHECKED, serveMeanings } from "./meanings";
+import { answered, FATHER as FATHER_ID, NOT_CHECKED, noMeanings, serveMeanings } from "./meanings";
 
 const FATHER = "w:L18ab257755"; // отьць
 const OUR = "w:Ld9ea5f9060"; // нашь
@@ -38,6 +38,8 @@ test("an empty review says how words join it", async ({ page }) => {
 });
 
 test("a word tapped in the reader comes up in the review", async ({ page }) => {
+  // a word without a meaning of ours: the back gives the Greek one
+  await noMeanings(page);
   await tapOtche(page);
   await page.goto("review/");
   await expect(page.getByText("1 card today · about 1 minute")).toBeVisible();

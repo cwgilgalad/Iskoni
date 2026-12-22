@@ -13,6 +13,12 @@ export const DODSON = "Dodson's Greek–English lexicon, not yet checked";
 /** Serves the fixture of our meanings in place of the site's file. */
 export const serveMeanings = (page: Page, body: object = MEANINGS) => page.route(FILE, (route) => route.fulfill({ json: body }));
 
+/**
+ * Serves our meanings file with no meanings in it, as before any of ours was checked: for the tests about a word without one,
+ * whatever the course has checked since.
+ */
+export const noMeanings = (page: Page) => serveMeanings(page, { ...MEANINGS, words: {} });
+
 /** Makes the meanings file unreachable, as when it isn't saved on this device. */
 export const failMeanings = (page: Page) => page.route(FILE, (route) => route.abort());
 

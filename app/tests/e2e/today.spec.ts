@@ -1,12 +1,13 @@
 // Full notes on today's words, against the built site with the real data (npm run data first). The links are served from a
 // fixture in which Matthew 6:9's unit has hand work, marked ai-checked with its real fingerprint (fixtures/links/MATT/6.json:
-// the build's own output for a hand-made file, marked by scripts/mark-checked.mjs); the site's own links have none, so every
-// unit of them is a draft. A check that something is absent is only worth making once the links (and meanings) have been
+// the build's own output for a hand-made file, marked by scripts/mark-checked.mjs); a test about a verse without checked hand
+// work serves the site's own links with every unit a draft (drafts.ts). A check that something is absent is only worth making once the links (and meanings) have been
 // answered or have failed and the page has drawn: an absent note also reads as absent before its files arrive.
 import { readFileSync } from "node:fs";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { translit } from "../../src/lib/translit";
+import { draftUnits } from "./drafts";
 import { answered, failed, failMeanings, FATHER, NOT_CHECKED, serveMeanings, settle } from "./meanings";
 
 const LINKS = "**/data/treebank/links/MATT/6.json";
@@ -138,7 +139,8 @@ test("a today's word keeps its note when the headwords or the meanings can't be 
 });
 
 test("an unchecked today's word keeps the short note", async ({ page }) => {
-  // the site's own links hold no hand work: every unit is a draft
+  // the site's own links, with every unit a draft
+  await draftUnits(page, "MATT/6");
   await page.goto("read/?c=MATT.6&v=9&today=1");
   await expect(word(page, "MATT.6.9:5")).toHaveText("ѻ҆́ч҃е");
   const [response] = await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);

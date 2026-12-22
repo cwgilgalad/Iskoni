@@ -2,7 +2,8 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { translit } from "../../src/lib/translit";
-import { answered, DODSON, failed, failMeanings, FATHER, NOT_CHECKED, serveMeanings, settle } from "./meanings";
+import { draftUnits } from "./drafts";
+import { answered, DODSON, failed, failMeanings, FATHER, NOT_CHECKED, noMeanings, serveMeanings, settle } from "./meanings";
 
 // Greek is written with escapes, in NFC, as the data has it
 const PATER = "πάτερ"; // πάτερ
@@ -29,6 +30,8 @@ async function openOtche(page: Page): Promise<Locator> {
 }
 
 test("tapping a word opens its note, short answer first", async ({ page }) => {
+  // a word without a meaning of ours: the Greek meaning is its short answer
+  await noMeanings(page);
   await openOtche(page);
   const n = note(page);
   // named for screen readers in Latin letters, like the word itself
@@ -173,6 +176,8 @@ test("a tap outside closes the note, and another word opens its own", async ({ p
 });
 
 test("Report a mistake links to a prefilled issue", async ({ page }) => {
+  // a word without a meaning of ours, so the report names the word alone
+  await noMeanings(page);
   await openOtche(page);
   const link = note(page).getByRole("link", { name: "Report a mistake" });
   // the versions arrive with version.json
@@ -218,6 +223,8 @@ test("a word with an unsettled dictionary form says so", async ({ page }) => {
 });
 
 test("today's word note shows the printed word and its source", async ({ page }) => {
+  // its unit's hand work not yet checked
+  await draftUnits(page, "MATT/6");
   await page.goto("read/?c=MATT.6&v=9&today=1");
   const word = page.locator('button.w[data-id="MATT.6.9:5"]');
   await expect(word).toHaveText("ѻ҆́ч҃е");
