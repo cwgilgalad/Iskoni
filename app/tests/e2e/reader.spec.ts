@@ -118,6 +118,8 @@ test("Interlinear says nothing of our meanings when no word on screen has one", 
 });
 
 test("in the Psalter, Interlinear marks the Greek a word usually translates", async ({ page }) => {
+  // the course's checked meanings stand in for the Greek (по has one since chapter 3); this test is about the Greek
+  await noMeanings(page);
   await page.goto("read/?c=PS.50&v=3");
   await page.getByRole("button", { name: "Interlinear" }).click();
   const pairs = row(page, "Psalm 50:3").locator(".il");
