@@ -37,7 +37,7 @@
               "zogr:3561467"
             ]
           },
-          "note": "John 1:1 in Codex Zographensis, copied more than a century later. Its first word, [Искони](word:Lc4e78f619a), \"in the beginning\", gives this app its name; today's books have Въ нача́лѣ."
+          "note": "John 1:1 in Codex Zographensis, copied more than a century later. Its first word, [Искони](word:Lc4e78f619a), \"in the beginning\", gives this app its name; today's text has Въ нача́лѣ."
         },
         {
           "h": "Rome and after"
@@ -50,14 +50,13 @@
       "checked": {
         "by": "ai",
         "refs": [
-          "Orthodox Encyclopedia (pravenc.ru), s.v. Кирилл (pravenc.ru/text/1840253.html): born in Thessalonica; Rostislav's request and the choice of Constantine, as his Life tells it; the embassy in 863 and arrival in Moravia in spring 864; the letters and the opening words of John; the Gospel first, aprakos or tetr unsettled; the whole church office translated; the dispute in Venice; Adrian II and the Slavonic books; monastic vows taken years earlier as Constantine, then in Rome, when ill, the schema with the name Cyril; died 14 February 869; most scholars take his letters to be Glagolitic; when the two Lives were written",
-          "Orthodox Encyclopedia (pravenc.ru), s.v. Постриг (pravenc.ru/text/2581260.html): the great schema understood as the highest degree of monasticism",
-          "Orthodox Encyclopedia (pravenc.ru), s.v. Мефодий (pravenc.ru/text/2563094.html): the elder brother; arrested in 870 and tried by a synod of Bavarian bishops, freed perhaps in 874; archbishop, his rank confirmed in Rome; died 6 April 885; by his Life, shortly before his death he translated all the biblical books but Maccabees with fast-writing priests; his disciples expelled, their books taken to Bulgaria",
-          "Orthodox Encyclopedia (pravenc.ru), s.v. Библия. IV. Переводы, Church Slavonic section (pravenc.ru/text/209473.html): a short aprakos by tradition, a tetr judged more likely",
-          "The data: Codex Zographensis John 1:1 Искони (zogr:3561467, lemma Lc4e78f619a); today's Въ нача́лѣ"
+          "Православная энциклопедия, s.v. Кирилл (Константин Философ), т. 34, sections Источники, Жизнеописание and Создание славянской письменности (pravenc.ru/text/1840253.html): born in Thessalonica, Methodius the elder brother; the Life of Constantine written in Moravia in the 870s; Rastislav's request for a teacher in their own language, Michael III; embassy in Constantinople in 863, arrival in Moravia spring 864; Искони бе Слово as the first words written; most scholars identify his alphabet with Glagolitic; the Gospel translated first, tetraevangelion or aprakos unclear; the services translated; monastic vows taken early; the Venice synod and the three languages Hebrew, Greek, Latin (Life ch. 16); Adrian II consecrated the Slavonic books; illness, schema with the name Cyril, death 14.02.869",
+          "Православная энциклопедия, s.v. Мефодий, т. 45 (pravenc.ru/text/2563094.html): elder brother, archbishop, arrest in 870 and trial by a synod of Bavarian bishops, imprisonment until 873, death 6.04.885; the Long Life's report of translating all the books of the Bible except Maccabees with fast-writing priests; the disciples expelled took the texts to Bulgaria; the Life written soon after his death",
+          "Leskien, Handbuch (6th ed., 1922), §17.1 p. 27 (the manuscripts belong to the 11th-12th centuries) (archive.org handbuchderaltb00leskuoft, djvu text)",
+          "Data: zogr JOHN 1.1 begins Искони (lemma Lc4e78f619a, искони, linked to Greek Ἐν); Elizabeth text JOHN 1.1 begins Въ началѣ"
         ],
-        "date": "2026-12-17",
-        "hash": "9899b9fae22e9a92"
+        "date": "2026-12-22",
+        "hash": "17f2c8a27f920061"
       }
     },
     {
@@ -162,13 +161,13 @@
           "h": "The nasal vowels"
         },
         {
-          "p": "Most scholars think ѫ was a nasal o and ѧ a nasal e, roughly as in French bon and fin. In Russian speech they became u and ya, and Russian scribes spelled accordingly: бѫдетъ, \"be\", in \"Thy will be done\" ([Matthew 6:10](read:MATT.6.10@zogr)), is бꙋ́детъ in today's books. The letter ѧ was kept, but church readers say it as ya: и҆́мѧ, \"name\", is read imya."
+          "p": "Most scholars think ѫ was a nasal o and ѧ a nasal e, roughly as in French bon and fin. In Russian speech they became u and ya, and Russian scribes spelled accordingly: бѫдетъ, \"be\", in \"Thy will be done\" ([Matthew 6:10](read:MATT.6.10@zogr)), is бꙋ́детъ in today's text. The letter ѧ was kept, but church readers say it as ya: и҆́мѧ, \"name\", is read imya."
         },
         {
           "h": "The short vowels ъ and ь"
         },
         {
-          "p": "The letters ъ and ь stood for very short vowels, and how they sounded is not certain. In time they were dropped at the ends of words and in many other places; where they stayed, they became full vowels, in the Russian books о and е. The manuscripts already show the change in [the word for \"today\"](word:Laf3e524483). Codex Zographensis has дьньсь in one place ([Matthew 6:30](read:MATT.6.30@zogr)) and днесь in another ([Matthew 6:11](read:MATT.6.11@zogr)); Codex Marianus has дьнесь ([Luke 2:11](read:LUKE.2.11@marianus)); today's books have дне́сь. Today's books still write ъ at the end of words such as хлѣ́бъ, \"bread\", but it is not pronounced."
+          "p": "The letters ъ and ь stood for very short vowels, and how they sounded is not certain. In time they were dropped at the ends of words and in many other places; where they stayed, they became full vowels, in the Russian books о and е. The manuscripts already show the change in [the word for \"today\"](word:Laf3e524483). Codex Zographensis has дьньсь in one place ([Matthew 6:30](read:MATT.6.30@zogr)) and днесь in another ([Matthew 6:11](read:MATT.6.11@zogr)); Codex Marianus has дьнесь ([Luke 2:11](read:LUKE.2.11@marianus)); today's text has дне́сь. Today's text still writes ъ at the end of words such as хлѣ́бъ, \"bread\", but it is not pronounced."
         },
         {
           "h": "The letter ѣ"
@@ -184,14 +183,14 @@
       "checked": {
         "by": "ai",
         "refs": [
-          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org): ѫ a nasal o as in French bon, ѧ a nasal e as in fin; how ъ and ь sounded not certain, both short; the exact sound of ѣ in the sources unknown, but its Glagolitic letter also writes ja, so it was a related sound",
-          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org): ъ and ь already dropping at word ends and in open syllables in the manuscripts, with e and o in their place in syllables that became closed",
-          "Дьяченко, Полный церковнославянский словарь (archive.org B-001-027-578-ALL), s.v. Ѣ: an open soft e close to a; s.v. Ъ: in later texts often a letter without a sound",
-          "Orthodox Encyclopedia (pravenc.ru), s.v. Кириллица (pravenc.ru/text/1840455.html): the nasal letters given new values in Old Russian (ѧ for 'a or ja); the Bulgarian, Serbian and Russian recensions",
-          "The data: Zographensis бѫдетъ (Matthew 6:10) and today's бꙋ́детъ; today's и҆́мѧ (Matthew 6:9); дьньсь (Zographensis, Matthew 6:30), днесь (Zographensis, Matthew 6:11), дьнесь (Marianus, Luke 2:11), today's дне́сь; today's хлѣ́бъ"
+          "Leskien, Handbuch (6th ed., 1922), §2 pp. 5-6 (ѧ nasal e as in French fin, ѫ nasal o as in French bon; the sounds of ъ and ь not surely determinable; ѣ's sound not exactly known, its Glagolitic sign also writes ja, so ia or ä), §3 p. 6 (Glagolitic writes ja with the sign of ѣ), §17.1-2 pp. 27-28 (ъ and ь lost at word end and in open syllables, е and о where the syllable closed) (archive.org handbuchderaltb00leskuoft, djvu text)",
+          "Изотов, Старославянский и церковнославянский языки (2001), pp. 15-16 table (ѧ read 'a in church reading; ъ and ѫ not pronounced in church reading; ѣ old 'a) and pp. 17-18 (ъ ь very short vowels, dropped in weak position, о and е in strong; ѫ nasal o became у in Russian and the scribes confused the letters; ѧ nasal e as in French fin became 'a; final ъ written and not pronounced in Church Slavonic) (fonetika.philol.msu.ru PDF, page images)",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 1 (ѧ – я) (azbyka.ru, load-chapter/25457)",
+          "Data: zogr MATT 6.10 бѫдетъ and Elizabeth MATT 6.10 бꙋдетъ; zogr MATT 6.30 дьньсь and MATT 6.11 днесь; marianus LUKE 2.11 дьнесь; Elizabeth MATT 6.11 and LUKE 2.11 днесь, MATT 6.11 хлѣбъ; lemma Laf3e524483 дьньсь",
+          "KJV (ebible.org eng-kjv2006), Matthew 6:10"
         ],
-        "date": "2026-12-17",
-        "hash": "c72424b3f448759f"
+        "date": "2026-12-22",
+        "hash": "2bbf8a739d71042a"
       }
     },
     {
