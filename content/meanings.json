@@ -83,7 +83,17 @@
     "L054d92ec02": {
       "short": "custom",
       "more": "It renders Greek ἔθος: ꙗкоже обꙑчаи естъ июдѣомъ погрѣбати, \"as the manner of the Jews is to bury\" ([John 19:40](read:JOHN.19.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 310 (archive.org, handbuchderaltb00leskuoft, djvu text), entry обꙑчаи",
+          "The course data: John 19:40 in Marianus, and the Greek counts of the lemma (ἔθος five times)",
+          "King James Version (ebible.org, eng-kjv2006, verse text), John 19:40 and Luke 2:27"
+        ],
+        "date": "2026-12-22",
+        "hash": "ad1fa0ee1850e43b"
+      }
     },
     "L05c137666a": {
       "short": "psalm",
@@ -139,7 +149,17 @@
     "L0a5d94ec9f": {
       "short": "no one, no man",
       "more": "It renders Greek οὐδείς, and goes with не: бога никътоже не видѣ николиже, \"No man hath seen God at any time\" ([John 1:18](read:JOHN.1.18@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 298 (s.v. къто: никътоже niemand) and p. 307 (s.v. ни)",
+          "Data: lexicon οὐδείς 73; zogr JOHN 1.18 никътоже linked to οὐδεὶς, with не видѣ, as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 1:18"
+        ],
+        "date": "2026-12-22",
+        "hash": "eb72ffa95f820ec0"
+      }
     },
     "L0b3e34a1f0": {
       "short": "other, another",
@@ -192,7 +212,17 @@
     "L0ec415b8e9": {
       "short": "to wait for, to look for",
       "more": "It renders Greek προσδοκάω and προσδέχομαι: чаѩ оутѣхꙑ и҃здрвꙑ, \"waiting for the consolation of Israel\" ([Luke 2:25](read:LUKE.2.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 347 (чаꙗти: harren, hoffen, with genitive 'auf etwas warten')",
+          "Data: lexicon προσδοκάω 8, προσδέχομαι 5; marianus LUKE 2.25 чаѩ linked to προσδεχόμενος",
+          "KJV (ebible.org eng-kjv2006), Luke 2:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "04d5ed02a21ee9c8"
+      }
     },
     "L0f465db4a8": {
       "short": "to bear; with сѧ, to be born",
@@ -245,7 +275,17 @@
     "L1210a73aec": {
       "short": "how",
       "more": "It renders Greek πῶς: како бѫдетъ се, \"How shall this be\" ([Luke 1:34](read:LUKE.1.34@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 292 (како adv. wie?)",
+          "Data: lexicon πῶς 75; zogr LUKE 1.34 како linked to πῶς, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Luke 1:34"
+        ],
+        "date": "2026-12-22",
+        "hash": "00269f2703654af7"
+      }
     },
     "L1222da487b": {
       "short": "of David, David's",
@@ -848,7 +888,17 @@
     "L2f925380f4": {
       "short": "to prepare, to make ready",
       "more": "It renders Greek ἑτοιμάζω: идѫ оуготовати мѣсто вамъ, \"I go to prepare a place for you\" ([John 14:2](read:JOHN.14.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 281 (s.v. готовати: оуготовати pf. zubereiten)",
+          "Data: lexicon ἑτοιμάζω 27; marianus JOHN 14.2 оуготовати linked to ἑτοιμάσαι, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 14:2"
+        ],
+        "date": "2026-12-22",
+        "hash": "c128cdddff7c6814"
+      }
     },
     "L2fc662eb8c": {
       "short": "tax collector, publican",
@@ -915,7 +965,17 @@
     "L323b5e4065": {
       "short": "to deliver up, to betray",
       "more": "It renders Greek παραδίδωμι: прѣдадѧтъ бо вꙑ на сонъмꙑ, \"for they will deliver you up to the councils\" ([Matthew 10:17](read:MATT.10.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 282 (s.v. дати: прѣдати überliefern, παραδιδόναι, verraten)",
+          "Data: lexicon παραδίδωμι 75; marianus MATT 10.17 прѣдадѧтъ linked to παραδώσουσιν, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Matthew 10:17"
+        ],
+        "date": "2026-12-22",
+        "hash": "d58dd277c2a13b32"
+      }
     },
     "L324739935d": {
       "short": "to fear, to be afraid",
@@ -1112,7 +1172,17 @@
     "L3e5964cab6": {
       "short": "of the law",
       "more": "An adjective made from законъ, \"law\": по обꙑчаѭ законьноумоу, \"after the custom of the law\" ([Luke 2:27](read:LUKE.2.27@marianus)). The Greek has a noun there, τοῦ νόμου.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 287 (законьнъ adj. gesetzlich, zum Gesetze gehörig)",
+          "Data: marianus LUKE 2.27 законьноумоу linked to νόμου (genitive noun); quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Luke 2:27"
+        ],
+        "date": "2026-12-22",
+        "hash": "f34843c3df3a580a"
+      }
     },
     "L3f604e578a": {
       "short": "breast, chest",
@@ -1304,7 +1374,17 @@
     "L450cb14398": {
       "short": "revelation",
       "more": "It renders Greek ἀποκάλυψις: свѣтъ въ окръвение ѩзꙑкъ, \"A light to lighten the Gentiles\" ([Luke 2:32](read:LUKE.2.32@marianus)). Today's text has another word there, ѿкрове́нїе.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), archive.org miklosic-lexicon-palaeoslovenico-graeco-latinum, page image p. 500 (окръвениѥ n., ἀποκάλυψις, revelatio, from the Ostromir Gospel)",
+          "Data: only occurrence marianus LUKE 2.32 окръвение linked to ἀποκάλυψιν; today's word at LUKE.2.32 is a different, prefixed word, as the entry says",
+          "KJV (ebible.org eng-kjv2006), Luke 2:32 (its wording for the phrase)"
+        ],
+        "date": "2026-12-22",
+        "hash": "bc975c084ecd6ff3"
+      }
     },
     "L4519e28ece": {
       "short": "generation; nation, kind",
@@ -1485,7 +1565,17 @@
     "L4b840fec09": {
       "short": "to bless",
       "more": "It renders Greek εὐλογέω: благослови ѩ и съломи, \"he blessed them, and brake\" ([Luke 9:16](read:LUKE.9.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 268 (благословити pf. u. ipf., εὐλογεῖν, segnen)",
+          "Data: lexicon εὐλογέω 11; marianus LUKE 9.16 благослови linked to εὐλόγησεν, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Luke 9:16"
+        ],
+        "date": "2026-12-22",
+        "hash": "7072d3fe8f92010f"
+      }
     },
     "L4baa445449": {
       "short": "to let go; to forgive",
@@ -1579,7 +1669,17 @@
     "L4f0f073e1b": {
       "short": "with прѣжде, before",
       "more": "прѣжде даже renders Greek πρίν: прѣжде даже не бꙑстъ аврамъ, \"Before Abraham was\" ([John 8:58](read:JOHN.8.58@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 282 (даже не 'ehe'), and Leskien §85 p. 115 (прѣжде даже не 'ehe, bis')",
+          "Data: all 20 occurrences stand after прѣжде (one after пръвѣе, PS 118.67); linked Greek πρίν 9; marianus JOHN 8.58 quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 8:58"
+        ],
+        "date": "2026-12-22",
+        "hash": "02f387be80c171ea"
+      }
     },
     "L4fe88be28c": {
       "short": "both, the two",
@@ -1802,7 +1902,17 @@
     "L5d476de960": {
       "short": "good",
       "more": "It renders Greek καλός and ἀγαθός: добро бо дѣло съдѣла, \"she hath wrought a good work\" ([Mark 14:6](read:MARK.14.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 283 (добръ adj. gut)",
+          "Data: lexicon καλός 46, ἀγαθός 19; marianus MARK 14.6 добро linked to καλὸν, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Mark 14:6"
+        ],
+        "date": "2026-12-22",
+        "hash": "3e35910932d0bd48"
+      }
     },
     "L603eb74b4e": {
       "short": "seed; offspring",
@@ -1854,7 +1964,17 @@
     "L630637e75e": {
       "short": "salvation",
       "more": "It renders Greek σωτηρία and σωτήριον: ꙗко видѣсте очи мои съпасение твое, \"For mine eyes have seen thy salvation\" ([Luke 2:30](read:LUKE.2.30@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 337 (съпасениѥ: Errettung, Erlösung)",
+          "Data: lexicon Greek σωτηρία 5, σωτήριον 2; marianus LUKE 2.30 съпасение linked to σωτήριόν, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Luke 2:30"
+        ],
+        "date": "2026-12-22",
+        "hash": "900b543333390e86"
+      }
     },
     "L6396392630": {
       "short": "to come, to arrive",
@@ -2043,7 +2163,17 @@
     "L6c7edde402": {
       "short": "sea",
       "more": "It renders Greek θάλασσα: рече морю мльчи, \"said unto the sea, Peace\" ([Mark 4:39](read:MARK.4.39@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 302 (морѥ n. Meer)",
+          "Data: lexicon θάλασσα 63; zogr MARK 4.39 морю linked to θαλάσσῃ, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Mark 4:39"
+        ],
+        "date": "2026-12-22",
+        "hash": "0de581e7d65c84a8"
+      }
     },
     "L6c9e30a830": {
       "short": "disciple, pupil",
@@ -2078,12 +2208,32 @@
     "L6d2131bbca": {
       "short": "mother",
       "more": "It renders Greek μήτηρ: чьти отъца и матерь, \"Honour thy father and mother\" ([Matthew 15:4](read:MATT.15.4@marianus)). Its other forms have the stem матер-.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 301 (мати f. §44 Mutter) and Leskien §44 p. 71 (stem матер-, nominative мати)",
+          "Data: lexicon μήτηρ 80; marianus MATT 15.4 матерь linked to μητέρα, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Matthew 15:4"
+        ],
+        "date": "2026-12-22",
+        "hash": "ceb3aadb023464ce"
+      }
     },
     "L6d21c17956": {
       "short": "work, deed",
       "more": "It renders Greek ἔργον: вꙑ творите дѣла отъца вашего, \"Ye do the deeds of your father\" ([John 8:41](read:JOHN.8.41@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 285 (дѣло n. §46 Werk)",
+          "Data: lexicon ἔργον 38; marianus JOHN 8.41 дѣла linked to ἔργα, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 8:41"
+        ],
+        "date": "2026-12-22",
+        "hash": "1f25576a78fd3f38"
+      }
     },
     "L6d5938f5b5": {
       "short": "to go",
@@ -2281,7 +2431,17 @@
     "L79bcd815cd": {
       "short": "of Israel",
       "more": "An adjective made from the name: богъ иꙁдраилевъ, \"God of Israel\" ([Luke 1:68](read:LUKE.1.68@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), archive.org miklosic-lexicon-palaeoslovenico-graeco-latinum, page image p. 245 (издраилѥвъ adj. poss., Ἰσραήλ)",
+          "Data: lexicon Ἰσραήλ 21; marianus LUKE 1.68 и҃злвъ shown in full as иꙁдраилевъ (reading spelling corpus)",
+          "KJV (ebible.org eng-kjv2006), Luke 1:68"
+        ],
+        "date": "2026-12-22",
+        "hash": "6db7a08101ae7e75"
+      }
     },
     "L79bcef6e61": {
       "short": "again",
@@ -2579,7 +2739,17 @@
     "L8b2b5075c5": {
       "short": "devout",
       "more": "It renders Greek εὐλαβής: чловѣкъ съ правъденъ и чьстивъ, \"the same man was just and devout\" ([Luke 2:25](read:LUKE.2.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 348 (чьстивъ adj. ehrbar, fromm)",
+          "Data: only occurrence marianus LUKE 2.25 чьстивъ linked to εὐλαβής",
+          "KJV (ebible.org eng-kjv2006), Luke 2:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "577362a5658058d2"
+      }
     },
     "L8b6474fdcb": {
       "short": "that; he, that one",
@@ -2615,7 +2785,17 @@
     "L8dd8019d4d": {
       "short": "to begin",
       "more": "It renders Greek ἄρχω: начѧтъ оумꙑвати ноѕѣ оученикомъ, \"began to wash the disciples' feet\" ([John 13:5](read:JOHN.13.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 306 (начѧти pf. anfangen)",
+          "Data: lexicon ἄρχω 85; marianus JOHN 13.5 начѧтъ linked to ἤρξατο, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 13:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "14ae6a6a3bbd75cc"
+      }
     },
     "L8e07f268f6": {
       "short": "nor, neither",
@@ -2714,7 +2894,17 @@
     "L939cb55137": {
       "short": "just, righteous",
       "more": "It renders Greek δίκαιος: чловѣкъ съ правъденъ, \"the same man was just\" ([Luke 2:25](read:LUKE.2.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 319 (правьдьнъ: gerecht)",
+          "Data: lexicon δίκαιος 21; marianus LUKE 2.25 правъденъ, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Luke 2:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "daa08ea959e03b16"
+      }
     },
     "L95298ed4f4": {
       "short": "when",
@@ -2763,7 +2953,17 @@
     "L98f2ad2ffb": {
       "short": "death",
       "more": "It renders Greek θάνατος: си болѣзнь нѣстъ къ съмръти, \"This sickness is not unto death\" ([John 11:4](read:JOHN.11.4@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 336 (съмрьть f. Tod)",
+          "Data: lexicon θάνατος 30; marianus JOHN 11.4 съмръти linked to θάνατον, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 11:4"
+        ],
+        "date": "2026-12-22",
+        "hash": "261cf1302abbbbe0"
+      }
     },
     "L9924eb3d49": {
       "short": "poor",
@@ -3088,7 +3288,17 @@
     "La9afb2c844": {
       "short": "consolation, comfort",
       "more": "It renders Greek παράκλησις: ꙗко вьсприѩсте оутѣхѫ вашѫ, \"for ye have received your consolation\" ([Luke 6:24](read:LUKE.6.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 344 (оутѣха f. Trost, παράκλησις)",
+          "Data: lexicon παράκλησις 2; marianus LUKE 6.24 оутѣхѫ linked to παράκλησιν, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Luke 6:24"
+        ],
+        "date": "2026-12-22",
+        "hash": "4fc09465b950b9b2"
+      }
     },
     "Lab68be5993": {
       "short": "way, road",
@@ -3323,7 +3533,17 @@
     "Lb9269e4bf1": {
       "short": "to seek",
       "more": "It renders Greek ζητέω: чесо ищета, \"What seek ye?\" ([John 1:38](read:JOHN.1.38@marianus)), said to two disciples.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 292 (искати: suchen, with genitive)",
+          "Data: lexicon ζητέω 76; marianus JOHN 1.38 ищета, 2nd person dual, linked to ζητεῖτε, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 1:38"
+        ],
+        "date": "2026-12-22",
+        "hash": "83645dd768a212ca"
+      }
     },
     "Lba462dd85c": {
       "short": "to hope, to trust",
@@ -3375,7 +3595,17 @@
     "Lbb9688177f": {
       "short": "faith",
       "more": "It renders Greek πίστις: вѣра твоꙗ спасе тѧ, \"Thy faith hath saved thee\" ([Luke 7:50](read:LUKE.7.50@marianus)). With a verb for \"to take\" it renders πιστεύω, \"to believe\": аште бо бисте вѣрѫ имали мосеови, \"For had ye believed Moses\" ([John 5:46](read:JOHN.5.46@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 278 (archive.org, handbuchderaltb00leskuoft, djvu text), entry вѣра, with its phrase for \"to believe\"",
+          "The course data: Luke 7:50 and John 5:46 in Marianus, and the Greek counts of the lemma (πίστις and πιστεύω)",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 7:50 and John 5:46"
+        ],
+        "date": "2026-12-22",
+        "hash": "71d79b917cdc2bfa"
+      }
     },
     "Lbbac5e9b94": {
       "short": "and, but, then",
@@ -3459,7 +3689,17 @@
     "Lc2f499e212": {
       "short": "ten",
       "more": "It renders Greek δέκα, and with на it makes the numbers from eleven to nineteen: оба на десѧте, \"the twelve\", literally \"both on ten\" ([Luke 18:31](read:LUKE.18.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §73 and §74 p. 94 (archive.org, handbuchderaltb00leskuoft, djvu text): десѧть, and the numerals from eleven to nineteen with на десѧте",
+          "The course data: Luke 18:31 in Marianus, and the Greek counts of the lemma (δέκα and δώδεκα)",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 18:31"
+        ],
+        "date": "2026-12-22",
+        "hash": "d97aa8ae56b9c7af"
+      }
     },
     "Lc33019d196": {
       "short": "to stand",
@@ -3568,7 +3808,17 @@
     "Lc9adc1880e": {
       "short": "master, lord; ruler",
       "more": "It renders Greek δεσπότης, and ἡγεμών, \"governor\": прѣдъ владꙑкꙑ же и цѣсарѧ ведени, \"ye shall be brought before governors and kings\" ([Matthew 10:18](read:MATT.10.18@marianus)). Simeon calls on God with its vocative, владꙑко ([Luke 2:29](read:LUKE.2.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 272 (владꙑка m. §58 Herrscher, Herr)",
+          "Data: lexicon ἡγεμών 3, ἐξουσία 2, δεσπότης 1; marianus MATT 10.18 в҃лдкꙑ shown as владꙑкꙑ (corpus), linked to ἡγεμόνας; LUKE 2.29 владꙑко vocative, δέσποτα",
+          "KJV (ebible.org eng-kjv2006), Matthew 10:18 and Luke 2:29"
+        ],
+        "date": "2026-12-22",
+        "hash": "912be8c244fd0ebb"
+      }
     },
     "Lca389afd03": {
       "short": "to hear, to hear and answer",
@@ -3620,7 +3870,17 @@
     "Lca79d953b0": {
       "short": "now",
       "more": "It renders Greek νῦν and ἄρτι: нꙑнѣ вѣмъ ꙗко вѣси вьсѣ, \"Now are we sure that thou knowest all things\" ([John 16:30](read:JOHN.16.30@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 308 (нꙑнѣ adv. jetzt)",
+          "Data: lexicon νῦν 42, ἄρτι 9; marianus JOHN 16.30 нꙑнѣ linked to νῦν, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 16:30"
+        ],
+        "date": "2026-12-22",
+        "hash": "e39c64cf565f6fe3"
+      }
     },
     "Lcaa567c6a6": {
       "short": "to leave; to forgive, to let",
@@ -3655,7 +3915,17 @@
     "Lcd989af591": {
       "short": "parent",
       "more": "It renders Greek γονεύς. In this app's old texts it is always dual or plural, \"parents\": отъвѣштасте же имъ родителѣ его, \"His parents answered them\" ([John 9:20](read:JOHN.9.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 328 (родитель m. parens, dual 'die Eltern')",
+          "Data: all 14 occurrences are dual (9) or plural (5); marianus JOHN 9.20 родителѣ, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 9:20"
+        ],
+        "date": "2026-12-22",
+        "hash": "066e51c2cdd08b35"
+      }
     },
     "Lcdc8ddc378": {
       "short": "to fast",
@@ -3727,7 +3997,17 @@
     "Ld13a492901": {
       "short": "world",
       "more": "It renders Greek κόσμος: азъ есмъ свѣтъ мироу, \"I am the light of the world\" ([John 8:12](read:JOHN.8.12@marianus)). Another word of the same form means \"peace\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 302 (миръ m. Welt, and миръ m. Friede)",
+          "Data: lexicon κόσμος 91; marianus JOHN 8.12 мироу linked to κόσμου, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 8:12"
+        ],
+        "date": "2026-12-22",
+        "hash": "15b39cc3b9bb645b"
+      }
     },
     "Ld2826560e8": {
       "short": "at once, straightway",
@@ -3795,7 +4075,17 @@
     "Ld495956a9c": {
       "short": "mouth",
       "more": "A plural noun that names one mouth, for Greek στόμα: отвръзъ оуста еи, \"when thou hast opened his mouth\" ([Matthew 17:27](read:MATT.17.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 344 (оуста n. plur. tant. Mund)",
+          "Data: lexicon στόμα 26; 94 of 95 tokens tagged plural; marianus MATT 17.27 оуста linked to στόμα, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Matthew 17:27"
+        ],
+        "date": "2026-12-22",
+        "hash": "d95f6f7c9561776d"
+      }
     },
     "Ld4de4b7fe6": {
       "short": "to come to, to draw near",
@@ -4311,7 +4601,17 @@
     "Lf41c4d912c": {
       "short": "light",
       "more": "It renders Greek φῶς: азъ свѣтъ вь миръ придъ, \"I am come a light into the world\" ([John 12:46](read:JOHN.12.46@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text, Glossar p. 329 (свѣтъ m. Licht)",
+          "Data: lexicon φῶς 37; marianus JOHN 12.46 свѣтъ linked to φῶς, quote as the app shows it",
+          "KJV (ebible.org eng-kjv2006), John 12:46"
+        ],
+        "date": "2026-12-22",
+        "hash": "7a498e1045e30bc5"
+      }
     },
     "Lf4b144ab1a": {
       "short": "if",

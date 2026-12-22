@@ -3119,7 +3119,18 @@
           "m": "3s---ol--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit against the treebank's Luke 2:25 in Marianus (words 584629 to 584656) and the 24 words of today's verse: each word is in one pair, and each pair renders the same Greek",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2, table 4: бѣ as the aorist of the verb \"to be\" (today's words 3 and 21)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): the same aorist",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 and §43 (azbyka.ru): the endings of today's words that the unit tags"
+        ],
+        "date": "2026-12-22",
+        "hash": "490bc1be612c9010"
+      }
     },
     "LUKE 2.26": {
       "pairs": [
@@ -3334,7 +3345,19 @@
           "m": "-s---mgpsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 15 tags read against today's verse and the paired marianus tokens; word 2 (LUKE.2.26:2) aorist, word 6 long instrumental, word 9 genitive after не, word 12 the added не, word 15 short genitive masculine with word 14",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, II, Таблица 4 (бѣ as aorist II, imperfect бѧше) and Урок 2, Знаки титла, list (дх҃ъ, хрⷭ҇тосъ, гдⷭ҇ень)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §81 table (бѣ aorist of imperfective aspect)",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 310 (обѣщати pf. versprechen) and p. 312 (отъвѣщати antworten)",
+          "Greek shown beside the verse (public text LUKE 2.26), and KJV Luke 2:26"
+        ],
+        "date": "2026-12-22",
+        "hash": "ac03492f6a792c6f"
+      }
     },
     "LUKE 2.27": {
       "pairs": [
@@ -3593,7 +3616,18 @@
           "m": "3s---ml--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 18 tags read against today's verse and the paired marianus tokens; word 8 aorist dual, word 9 dual nominative, word 13 dative dual, word 16 long dative, word 18 locative",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §107 p. 141 (s-aorist of вести with 3rd dual вѣсте) and §82.1 p. 106 (Mar. long dative -оумоу)",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list (іи҃съ, цр҃ковь)",
+          "Greek shown beside the verse, and KJV Luke 2:27"
+        ],
+        "date": "2026-12-22",
+        "hash": "e06b00ca33f983d2"
+      }
     },
     "LUKE 2.28": {
       "pairs": [
@@ -3768,7 +3802,18 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 12 tags read against today's verse and the paired marianus tokens; word 2 nominative masculine of тъ, word 3 past active participle, word 4 genitive for the object (the treebank's convention), words 6 and 7 dual locative",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 12, list of demonstrative pronouns (той 'тот')",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §78 pp. 98-99 (the anaphoric pronoun, genitive его)",
+          "Greek shown beside the verse (ἐδέξατο, aorist), and KJV Luke 2:28"
+        ],
+        "date": "2026-12-22",
+        "hash": "74ed1d1917ec1ee5"
+      }
     },
     "LUKE 2.29": {
       "pairs": [
@@ -3915,7 +3960,18 @@
           "m": "-s---mi--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 10 tags read against today's verse and the paired marianus tokens; word 2 present of the imperfective отъпоущати, word 5 vocative, word 7 dative of глаголъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 325 (s.v. поустити: отъпоустити pf. entlassen)",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list (нн҃ѣ, влⷣка, гл҃ъ)",
+          "Greek shown beside the verse (ἀπολύεις), and KJV Luke 2:29"
+        ],
+        "date": "2026-12-22",
+        "hash": "23655471608645a3"
+      }
     },
     "LUKE 2.32": {
       "pairs": [
@@ -4048,7 +4104,18 @@
           "m": "-s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 9 tags read against today's verse; word 3 (LUKE.2.32:3) is tagged with the lemma of the old окръвение because the lexicon has no отъкръвениѥ, and difference LUKE 2.32 #3 says so plainly; word 4 dative plural",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, archive.org page image p. 500 (окръвениѥ, ἀποκάλυψις, from the Ostromir Gospel) and p. 536 (отъкръвениѥ, ἀποκάλυψις, from Suprasliensis only, which is not among the app's old texts)",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 349 (ѩзꙑкъ Zunge, Sprache, Volk)",
+          "Greek shown beside the verse, and KJV Luke 2:32"
+        ],
+        "date": "2026-12-22",
+        "hash": "698b7d547faec6d6"
+      }
     }
   }
 }

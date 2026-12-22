@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 11,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "An adjective has two sets of forms. The **short forms** have the endings of nouns like рабъ, гора and дѣло. The **long forms** add the pronoun и, \"he\", to the short form, and the two are written as one word: свѧтꙑи is \"the holy one\". Simeon's verses have both. This chapter also teaches the words for \"this\" and \"that\": сь, тъ and онъ."
@@ -225,7 +225,23 @@
       {
         "p": "The manuscripts also write съ for сь, as in verse 25: чловѣкъ съ, \"the same man\". Today's text has се́й there, with и added at the end, and it adds и to тъ too. In verse 28 тъ is \"he\", Simeon, just named: и тъ приѩтъ е, \"Then took he him up\" ([Luke 2:28](read:LUKE.2.28@marianus)), is и҆ то́й прїе́мь є҆го̀ in today's text."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "The course data: every form of the three tables found with its grammar tag in Marianus, Zographensis or the Sinai Psalter; the quoted words, marked words and readings of Luke 2:25-29 in Marianus",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102-104 (archive.org, handbuchderaltb00leskuoft, djvu text): the long adjective is the short one with the pronoun added, called a postposed article; its paradigms",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §82 pp. 105-107 (archive.org, handbuchderaltb00leskuoft, djvu text): the endings of the long adjective and their variants",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 pp. 97-98 (archive.org, handbuchderaltb00leskuoft, djvu text): the endings of тъ and онъ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §79 pp. 100-101 (archive.org, handbuchderaltb00leskuoft, djvu text): сь and its forms, nominative plural сии and си",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §49 (azbyka.ru): long and short adjectives, the long one with a definite meaning",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 (azbyka.ru): the endings of today's long adjectives",
+        "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 12, I: the pointing words of church texts",
+        "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:25, 2:26, 2:27, 2:28 and 2:29"
+      ],
+      "date": "2026-12-22",
+      "hash": "f423ad6e4222a073"
+    }
   },
   "guide": [
     {
@@ -242,7 +258,17 @@
         "strength": "long form"
       },
       "why": "с҃тꙑмь, свѧтꙑмь written short, is \"Holy\" in \"by the Holy Ghost\". законьноумоу is \"of the law\", with the long dative ending -оумоу. The other adjectives in these verses, such as правъденъ and чьстивъ, are short.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 pp. 102-103 (long forms from the short ones with the pronoun added, dative новоуѥмоу) and §82.1 pp. 105-106 (dative -оуѥмоу, -оумоу in Zogr. and Mar.)",
+          "Data: in marianus LUKE 2.25-32 the only long adjectives are с҃тꙑмь (584663, shown as written, reading свѧтꙑмь) and законьноумоу (584691); правъденъ, чьстивъ, и҃здрвꙑ, свѩтъ and г҃нѣ are short",
+          "KJV (ebible.org eng-kjv2006), Luke 2:26-27"
+        ],
+        "date": "2026-12-22",
+        "hash": "c532534eb66afa54"
+      }
     }
   ],
   "forms": [
@@ -287,7 +313,7 @@
     {
       "id": "find-short",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him.\" Tap the four adjectives in the short form.",
       "show": {
         "c": "LUKE 2",
@@ -311,12 +337,22 @@
           "why": "съ is сь, \"this\", the pointing word."
         }
       ],
-      "other": "Three say what Simeon and the Holy Ghost were. The fourth, written short, says whose the consolation is."
+      "other": "Three say what Simeon and the Holy Ghost were. The fourth, written short, says whose the consolation is.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The course data, Luke 2:25 in Marianus: the marked words are tagged as short adjectives, the participle and the pointing word are not among them",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102-104 (archive.org, handbuchderaltb00leskuoft, djvu text): short and long adjectives side by side",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "e50d9c45bd3d6600"
+      }
     },
     {
       "id": "good-treasure",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"A good man out of the good treasure…\" What form is добраго?",
       "show": {
         "c": "MATT 12",
@@ -352,12 +388,22 @@
           },
           "why": "That is добрꙑ, as in Добрꙑ чловѣкъ, \"A good man\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus MATT 12.35 Добрꙑ (569057, tagged long nominative masculine) чловѣкъ отъ добраго (569060, long genitive), as the app shows them",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 pp. 102-103 (genitive новааго beside short нова) and §82.1 pp. 105-106 (Mar. genitive usually -ааго, seldom -аго)",
+          "KJV (ebible.org eng-kjv2006), Matthew 12:35"
+        ],
+        "date": "2026-12-22",
+        "hash": "66b1d83145c47d4c"
+      }
     },
     {
       "id": "type-holy",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"holy\" in the long form, masculine nominative singular, as in \"the Holy One\".",
       "about": {
         "l": "Lfdef77d170",
@@ -382,12 +428,21 @@
           "why": "That is the neuter."
         }
       ],
-      "other": "Add и to the short form, which ends in ꙑ before it."
+      "other": "Add и to the short form, which ends in ꙑ before it.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 p. 102 (новъи / новꙑи: short form plus и, ъ before и written ꙑ, §25.3)",
+          "Data: свѧтꙑи (marianus, reading spelling corpus) as the long nominative masculine; свѩтъ short; свѧтое neuter"
+        ],
+        "date": "2026-12-22",
+        "hash": "97d740bc93f0af1e"
+      }
     },
     {
       "id": "this-man",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "чловѣкъ съ, in verse 25: what is съ?",
       "show": {
         "c": "LUKE 2",
@@ -411,12 +466,22 @@
           "text": "тъ, \"that\"",
           "why": "тъ begins with т."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: lemma сь, nominative masculine spelled съ 15 times in Marianus and 5 in the Sinai Psalter beside сь; marianus LUKE 2.25 съ (584642) tagged сь, Greek οὗτος; today's word 12, LUKE.2.25:12",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §17 p. 29 (in Marianus ъ can stand, and mostly does, wherever ь is original) and Glossar p. 335 s.v. съ (preposition with instrumental 'with', with genitive 'down from')",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, read from the check-12 download): Урок 12, list of demonstrative pronouns (сей/сій 'этот', той 'тот')"
+        ],
+        "date": "2026-12-22",
+        "hash": "aab4e1ad7f6c2d4f"
+      }
     },
     {
       "id": "greek-devout",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does чьстивъ render?",
       "show": {
         "c": "LUKE 2",
@@ -440,12 +505,21 @@
           "text": "παράκλησιν",
           "why": "That is \"consolation\", оутѣхꙑ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.25 чьстивъ linked to εὐλαβής, правъденъ to δίκαιος, оутѣхꙑ to παράκλησιν",
+          "KJV (ebible.org eng-kjv2006), Luke 2:25 (just and devout ... consolation)"
+        ],
+        "date": "2026-12-22",
+        "hash": "6c6ca46a974e285d"
+      }
     },
     {
       "id": "who-is-he",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "и тъ приѩтъ е: who is тъ, \"he\", in verse 28?",
       "show": {
         "c": "LUKE 2",
@@ -469,12 +543,21 @@
           "text": "God",
           "why": "God is бога, whom Simeon blesses."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.28 тъ (Greek αὐτὸς) subject, е neuter accusative (αὐτὸ, the child), бога object",
+          "KJV (ebible.org eng-kjv2006), Luke 2:28 (Then took he him up in his arms, and blessed God)"
+        ],
+        "date": "2026-12-22",
+        "hash": "38cc4971b8a7c047"
+      }
     },
     {
       "id": "type-of-holy",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"holy\" in the long form, masculine genitive singular, as in the old texts.",
       "about": {
         "l": "Lfdef77d170",
@@ -499,12 +582,21 @@
           "why": "That is the nominative."
         }
       ],
-      "other": "The short genitive is свѧта. Add -аго."
+      "other": "The short genitive is свѧта. Add -аго.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 p. 102 (genitive нова + ѥго, новааго)",
+          "Data: свѧтааго (psal-sin and marianus, reading spelling corpus); свѧта short genitive (corpus); свѧтꙑи nominative"
+        ],
+        "date": "2026-12-22",
+        "hash": "ac7d838ece01caab"
+      }
     },
     {
       "id": "translate-now",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate: нꙑнѣ отъпоустиши раба твоего владꙑко по г҃лоу твоемоу съ миромъ.",
       "show": {
         "c": "LUKE 2",
@@ -512,14 +604,24 @@
         "ms": "marianus"
       },
       "model": "Lord, now lettest thou thy servant depart in peace, according to thy word.",
-      "why": "владꙑко is the vocative of владꙑка, \"master\". г҃лоу is глаголоу written short, the dative of глаголъ, \"word\". The model is the King James Version's wording."
+      "why": "владꙑко is the vocative of владꙑка, \"master\". г҃лоу is глаголоу written short, the dative of глаголъ, \"word\". The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.29 as the app shows it (владꙑко reading spelling corpus, г҃лоу shown as written, reading глаголоу); владꙑко vocative of владꙑка, г҃лоу dative of глаголъ",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §58 pp. 78-79 (владꙑка 'Herrscher' among the masculine a-stems; paradigm vocative in -о)",
+          "KJV (ebible.org eng-kjv2006), Luke 2:29 (the model's wording)"
+        ],
+        "date": "2026-12-22",
+        "hash": "ba9a4deeff568afb"
+      }
     }
   ],
   "check": [
     {
       "id": "check-long",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is the long form of свѧтъ?",
       "review": {
         "l": "Lfdef77d170"
@@ -538,12 +640,21 @@
           "text": "свѧто",
           "why": "That is the short neuter."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 p. 102",
+          "Data: свѧтꙑи long, свѩтъ short nominative masculine, свѧто short neuter (marianus LUKE 1.49)"
+        ],
+        "date": "2026-12-22",
+        "hash": "53b8fec2f3c9513a"
+      }
     },
     {
       "id": "check-gen-long",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is the long genitive of свѧтъ, masculine?",
       "review": {
         "l": "Lfdef77d170"
@@ -571,12 +682,21 @@
           "text": "свѧтꙑимъ",
           "why": "That is the instrumental."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 p. 102",
+          "Data: свѧтааго long genitive, свѧта short genitive, свѧтꙑимъ instrumental (marianus, corpus)"
+        ],
+        "date": "2026-12-22",
+        "hash": "db8f1ec934ec37c6"
+      }
     },
     {
       "id": "check-just",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…the same man was just.\" What form is правъденъ?",
       "show": {
         "c": "LUKE 2",
@@ -616,12 +736,22 @@
           },
           "why": "That would end in -а."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.25 правъденъ (584643) short nominative masculine; праведънꙑи long, attested in Marianus (vocative, Greek δίκαιε); short genitive праведъна",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §68 and §81 p. 102",
+          "KJV (ebible.org eng-kjv2006), Luke 2:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "3d2deb06317f518e"
+      }
     },
     {
       "id": "check-law",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…after the custom of the law.\" What form is законьноумоу?",
       "show": {
         "c": "LUKE 2",
@@ -661,12 +791,22 @@
           },
           "why": "That would end in -ааго."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.27 по обꙑчаѭ (dative) законьноумоу (long dative)",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §81 p. 103 and §82.1 p. 105 (dative -оуѥмоу / -оумоу; short dative -оу, §68)",
+          "KJV (ebible.org eng-kjv2006), Luke 2:27 (after the custom of the law)"
+        ],
+        "date": "2026-12-22",
+        "hash": "401cbb4590e70bd5"
+      }
     },
     {
       "id": "check-of-this",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"of this\", masculine?",
       "review": {
         "l": "Le41eaa363c"
@@ -693,12 +833,21 @@
           "text": "сии",
           "why": "That is \"these\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §79 p. 100 (сь: genitive сего, dative семоу, nominative plural masculine сии) and §77 p. 97 (тъ: того, томоу; онъ declined the same way)",
+          "Data: lemma сь with those forms"
+        ],
+        "date": "2026-12-22",
+        "hash": "71674c8385d83294"
+      }
     },
     {
       "id": "check-that",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which word is \"that one, yonder\"?",
       "review": {
         "l": "L74cb023641"
@@ -717,12 +866,21 @@
           "text": "тъ",
           "why": "тъ is \"that\", the one just named."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §75.1 p. 96 (тъ 'der', онъ 'jener', сь 'dieser') and Glossar s.v. онъ ('jener, er')",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, read from the check-12 download): Урок 12, list of demonstrative pronouns (ѻнъ 'тот', сей 'этот')"
+        ],
+        "date": "2026-12-22",
+        "hash": "c945e26282767f2c"
+      }
     },
     {
       "id": "check-he",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "In verse 28, what does тъ stand for?",
       "show": {
         "c": "LUKE 2",
@@ -749,12 +907,22 @@
           "text": "\"that one, yonder\"",
           "why": "That is онъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.28 тъ, Greek αὐτὸς, Simeon the subject",
+          "KJV (ebible.org eng-kjv2006), Luke 2:28",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §75.1 p. 96 and Glossar s.v. тъ ('jener, der')"
+        ],
+        "date": "2026-12-22",
+        "hash": "7ec77d0aa5a39c3b"
+      }
     },
     {
       "id": "check-salvation",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"For mine eyes have seen thy…\" What is съпасение?",
       "show": {
         "c": "LUKE 2",
@@ -781,12 +949,21 @@
           "text": "glory",
           "why": "That is славѫ, in verse 32."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.30 съпасение linked to σωτήριόν; LUKE 2.32 свѣтъ (φῶς) and славѫ (δόξαν)",
+          "KJV (ebible.org eng-kjv2006), Luke 2:30, 2:32"
+        ],
+        "date": "2026-12-22",
+        "hash": "ba51f4a6df0bfb56"
+      }
     },
     {
       "id": "check-light",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"A light to lighten the Gentiles…\" Tap \"light\".",
       "show": {
         "c": "LUKE 2",
@@ -800,12 +977,21 @@
         "l": "Lf41c4d912c"
       },
       "why": "свѣтъ is \"light\", the first word of the verse.",
-      "other": "It comes first."
+      "other": "It comes first.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 2.32 свѣтъ (787751), first word, linked to φῶς",
+          "KJV (ebible.org eng-kjv2006), Luke 2:32 (A light to lighten the Gentiles)"
+        ],
+        "date": "2026-12-22",
+        "hash": "10a30b2782f1e21a"
+      }
     },
     {
       "id": "check-now",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Lord, now lettest thou…\" Which word is \"now\"?",
       "show": {
         "c": "LUKE 2",
@@ -829,7 +1015,16 @@
           "text": "миромъ",
           "why": "That is \"peace\"; съ миромъ is \"in peace\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The course data, Luke 2:29 in Marianus with its Greek: the words and their tags",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:29"
+        ],
+        "date": "2026-12-22",
+        "hash": "bf810d9a90a71a78"
+      }
     }
   ]
 }

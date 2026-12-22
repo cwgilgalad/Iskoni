@@ -2461,7 +2461,16 @@
           "marianus:584653"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: the nine pairs differ only in accents, breathings and the letter shapes ꙋ and є; stock note accents fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §3 (accents and breathings) and §2 (letters: ꙋ, є, ѡ, ї)"
+          ],
+          "date": "2026-12-22",
+          "hash": "4594e6b9675117ee"
+        }
       },
       {
         "n": [
@@ -2473,7 +2482,15 @@
           "marianus:584641"
         ],
         "is": "human",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: both pairs are чловѣкъ against today's word for 'man' (words 4, 11); stock note human fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "7a63cc51b89cc727"
+        }
       },
       {
         "n": [
@@ -2483,7 +2500,16 @@
           "marianus:584633"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: въ against today's word 5, the jer written о; stock note jers fits",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §17 pp. 27-28 (loss and vocalisation of ъ, ь)"
+          ],
+          "date": "2026-12-22",
+          "hash": "f15a81f6dd74241a"
+        }
       },
       {
         "n": [
@@ -2495,7 +2521,16 @@
         "t": "sound",
         "text": "The same name, Jerusalem, in the locative, written short in both texts. Read in full, today's word has е after its first letter, as the Greek shown beside the verse has ε in Ἱεροσολύμοις; the old one has none.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: и҃лмѣ shown as ироусалимѣ (corpus) against today's word 6; the Greek shown beside the verse (public text LUKE 2.25) has Ἱεροσολύμοις",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (іерⷭ҇лимъ – Иерусалим)"
+          ],
+          "date": "2026-12-22",
+          "hash": "bc473dba68f557d0"
+        }
       },
       {
         "n": [
@@ -2507,7 +2542,17 @@
         "t": "marks",
         "text": "The same name, Simeon. Today's text writes ѡ for о, as Greek has ω in Συμεών, and marks the stress.",
         "story": "alphabets",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: сѵмеонъ against today's word 9; Greek Συμεών",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 1 (Ѡ ѡ read о)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (ѡ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "607af3ce6b83cae7"
+        }
       },
       {
         "n": [
@@ -2519,7 +2564,17 @@
         "t": "forms",
         "text": "Two forms of \"this\". The old text has съ, a spelling of the short сь; today's се́й has the pronoun и, \"he\", added at the end.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: съ tagged сь (nominative masculine) against today's word 12",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §79 pp. 100-101 (сь; Supr. сии from sьjь) and §17 p. 29 (Marianus writes ъ for ь)",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 12 (сей/сій)"
+          ],
+          "date": "2026-12-22",
+          "hash": "353c639afd2483e3"
+        }
       },
       {
         "n": [
@@ -2531,7 +2586,16 @@
         "t": "sound",
         "text": "The same word, \"just\", in its short form. Today's text writes it short, under a titlo. Read in full, it has е where Codex Marianus has ъ; other old spellings have ь there, as правьденъ does.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: правъденъ against today's word 13; правьденъ in Marianus and the Sinai Psalter",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (првⷣнъ – праведен)"
+          ],
+          "date": "2026-12-22",
+          "hash": "7a3cd205bd64970e"
+        }
       },
       {
         "n": [
@@ -2543,7 +2607,17 @@
         "t": "words",
         "text": "Two words for \"devout\", Greek εὐλαβής. Today's word has благо-, \"well\", before the old чьстивъ, and is written short, under a titlo.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: чьстивъ, linked to εὐλαβής, against today's word 15, written under a titlo",
+            "Miklosich, Lexicon palaeoslovenico-graeco-latinum, archive.org page image p. 29 (благочьстивъ, εὐσεβής, pius)",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 348 (чьстивъ ehrbar, fromm)"
+          ],
+          "date": "2026-12-22",
+          "hash": "d30f0b3c339f01cb"
+        }
       },
       {
         "n": [
@@ -2553,7 +2627,16 @@
           "marianus:584647"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: чаѩ against today's word 16, ѩ written ѧ; stock note nasals fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (10) (ѩ replaced by ѧ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "88051b7819f2d8fc"
+        }
       },
       {
         "n": [
@@ -2563,7 +2646,16 @@
           "marianus:584648"
         ],
         "is": "ki",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The treebank's Luke 2:25 in Marianus, word marianus:584648 (genitive singular feminine), and today's word 17, LUKE.2.25:17",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 and the chapter on the older spelling (azbyka.ru): г, к, х stood only before hard vowels, and ы after them gave way to и in the 16th century"
+          ],
+          "date": "2026-12-22",
+          "hash": "c223d47fb85e52e4"
+        }
       },
       {
         "n": [
@@ -2575,7 +2667,17 @@
         "t": "sound",
         "text": "The same word, \"of Israel\", an adjective made from the name, written short in both texts. The old manuscripts spell the name издраиль, with д between з and р; today's text spells it as Greek does, Ἰσραήλ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: и҃здрвꙑ (shown as written) against today's word 18; lemma издраиль",
+            "Miklosich, Lexicon palaeoslovenico-graeco-latinum, archive.org page image p. 245 (издраиль, издраилѥвъ adj. poss.)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §70, example 12 (сынѡвъ ісраилевыхъ, spelled with с)"
+          ],
+          "date": "2026-12-22",
+          "hash": "ecd4adbee936e7ec"
+        }
       },
       {
         "n": [
@@ -2585,7 +2687,16 @@
           "marianus:584652"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: д҃хъ shown as доухъ (corpus) against today's word 20 under a titlo; stock note titlo fits",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (дх҃ъ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "0af3fc923281023d"
+        }
       },
       {
         "n": [
@@ -2597,7 +2708,18 @@
         "t": "sound",
         "text": "The same word, \"holy\", in its short form, written short, under a titlo, in both texts. Read in full, today's word has ѧ, where this app's reading of the old one has ѩ, as the Sinai Psalter spells it in full; Codex Marianus writes only с҃тъ here.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The treebank's Luke 2:25 in Marianus, word marianus:584654 (short nominative, written under a titlo), and today's word 22, LUKE.2.25:22",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102-104 (archive.org, handbuchderaltb00leskuoft, djvu text): the short nominative against the long one",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §49 and §57 (azbyka.ru): short and long forms of today's adjective",
+            "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2: words written under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "2cc38ac6398a4592"
+        }
       },
       {
         "n": [
@@ -2607,7 +2729,15 @@
           "marianus:584656"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: немь, tagged locative, against today's word 24 in -мъ; stock note instr fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "cf475dda34c8f9ee"
+        }
       }
     ],
     "LUKE 2.26": [
@@ -2627,7 +2757,16 @@
           "marianus:584670"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: five pairs differ only in accents, breathings and ꙋ; stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §3 (accents and breathings) and §2 (letters: ꙋ, є, ѡ, ї)"
+          ],
+          "date": "2026-12-22",
+          "hash": "f3618da875332305"
+        }
       },
       {
         "n": [
@@ -2639,7 +2778,18 @@
         "t": "forms",
         "text": "Two forms of \"was\". The old бѣаше is the imperfect; today's бѣ̀ is the aorist, a shorter form of the same verb.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: бѣаше tagged imperfect against today's word 2",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, II, Таблица 4 (бѣ aorist II, imperfect бѧше)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §81 table and §160",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §140 (бѣаше imperfect of бꙑти)"
+          ],
+          "date": "2026-12-22",
+          "hash": "b33b3d3b40853cac"
+        }
       },
       {
         "n": [
@@ -2651,7 +2801,17 @@
         "t": "words",
         "text": "Two words for \"it was revealed\", Greek κεχρηματισμένον. The old отъвѣштано is \"it was answered\"; today's ѡ҆бѣща́нно is \"it was promised\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: отъвѣштано against today's word 4, both for κεχρηματισμένον",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 312 (отъвѣщати antworten) and p. 310 (обѣщати versprechen)",
+            "KJV Luke 2:26"
+          ],
+          "date": "2026-12-22",
+          "hash": "2c5761007a3e0799"
+        }
       },
       {
         "n": [
@@ -2663,7 +2823,15 @@
           "marianus:584663"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: доухомь and с҃тꙑмь, both instrumental in -мь, against today's words 5 and 6 in -мъ; stock note instr fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "103b9059f3da7e08"
+        }
       },
       {
         "n": [
@@ -2675,7 +2843,16 @@
         "t": "sound",
         "text": "The same word, \"death\", in the genitive. Today's text leaves out the short vowel ъ after с, and has е before р, where the old manuscripts have р and the short vowel ъ after it.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: съмръти tagged genitive against today's word 9",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §17 pp. 27-28 and §19 II p. 34 (р, л with a jer between consonants)"
+          ],
+          "date": "2026-12-22",
+          "hash": "47a7c75d14d18770"
+        }
       },
       {
         "n": [
@@ -2685,7 +2862,15 @@
           "marianus:584668"
         ],
         "is": "pre",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: прѣжде against today's word 10, ѣ written е after р; stock note pre fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "5dcba10d5165d8af"
+        }
       },
       {
         "n": [
@@ -2696,7 +2881,16 @@
         "text": "Today's text has не, \"not\", after прѣжде даже, \"before\". The Greek shown beside the verse has no \"not\", and the sense stays \"before he had seen\".",
         "more": "Codex Marianus has the same не elsewhere: прѣжде даже не бꙑстъ аврамъ, \"Before Abraham was\" ([John 8:58](read:JOHN.8.58@marianus)).",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: today's word 12 has no old word; the Greek shown beside the verse reads πρὶν ἢ ἴδῃ, with no negative; marianus JOHN 8.58 прѣжде даже не бꙑстъ аврамъ, as the app shows it",
+            "KJV Luke 2:26 and John 8:58"
+          ],
+          "date": "2026-12-22",
+          "hash": "999e81832338926c"
+        }
       },
       {
         "n": [
@@ -2708,7 +2902,17 @@
         "t": "sound",
         "text": "The same name, Christ, in the genitive, written short in both texts. In full the old word is хръста; today's has и for the old ъ, as Greek has ι in Χριστός.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: х҃а shown as хръста (corpus) against today's word 14",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (хрⷭ҇тосъ – Христос)",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 5, exercise III (хрїста written in full)"
+          ],
+          "date": "2026-12-22",
+          "hash": "b69fb603d475654a"
+        }
       },
       {
         "n": [
@@ -2720,7 +2924,17 @@
         "t": "sound",
         "text": "The same word, \"the Lord's\", written short in both texts. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: г҃нѣ (shown as written) against today's word 15",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §20 p. 39 (one Glagolitic letter for ě and ja, transcribed ѣ)",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (гдⷭ҇ень – Господень)"
+          ],
+          "date": "2026-12-22",
+          "hash": "ed9e10bd0e4078a0"
+        }
       }
     ],
     "LUKE 2.27": [
@@ -2740,7 +2954,16 @@
           "marianus:584688"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: five pairs differ only in accents, breathings and ꙋ (доухомъ shown in full, corpus); stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §3 (accents and breathings) and §2 (letters: ꙋ, є, ѡ, ї)"
+          ],
+          "date": "2026-12-22",
+          "hash": "2a6d6b715730b599"
+        }
       },
       {
         "n": [
@@ -2752,7 +2975,16 @@
         "t": "sound",
         "text": "The same form, \"he came\". Today's text writes прїи-, with і before и, where the old manuscripts have при-.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: приде against today's word 2",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (ї before a vowel)"
+          ],
+          "date": "2026-12-22",
+          "hash": "3a12f4ee7193178e"
+        }
       },
       {
         "n": [
@@ -2764,7 +2996,17 @@
         "t": "sound",
         "text": "The same word, \"temple\", literally \"church\", written short in the old text. Today's text has е before р, as in Russian speech, where the old manuscripts have р and the short vowel ъ after it.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: ц҃рквь shown as цръковь (corpus) against today's word 5, linked to ἱερόν",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (цр҃ковь – Церковь)",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §19 II p. 34"
+          ],
+          "date": "2026-12-22",
+          "hash": "44e5a4f1bdf8038a"
+        }
       },
       {
         "n": [
@@ -2776,7 +3018,16 @@
         "t": "forms",
         "text": "Two forms of \"they brought in\", both dual, for two people: the parents. The old text has the older aorist, with -ѣс-; today's has the newer one, with -о- after the stem.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: вьвѣсте, 3rd dual aorist, against today's word 8, also dual",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §107 p. 141 (s-aorist of вести: вѣсъ, 3rd dual вѣсте) and §92 (aorist types)"
+          ],
+          "date": "2026-12-22",
+          "hash": "e1fe4abfcd00e5b7"
+        }
       },
       {
         "n": [
@@ -2788,7 +3039,16 @@
         "t": "sound",
         "text": "The same form, \"the parents\", the dual: there are two of them. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: родителѣ, nominative dual, against today's word 9",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §20 p. 39"
+          ],
+          "date": "2026-12-22",
+          "hash": "b204d13ba59a2f15"
+        }
       },
       {
         "n": [
@@ -2800,7 +3060,16 @@
         "t": "sound",
         "text": "The same word, \"the child\". Today's text writes а after ч for the old nasal ѧ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: отрочѧ against today's word 10",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (10) (ѧ written а after hushing consonants)"
+          ],
+          "date": "2026-12-22",
+          "hash": "7f8955342c288502"
+        }
       },
       {
         "n": [
@@ -2812,7 +3081,16 @@
         "t": "sound",
         "text": "The same name, Jesus, in the genitive, written short in both texts. In full the old word is исоуса; today's has і and и at the start, for the Ἰη- of Greek Ἰησοῦς.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: и҃са shown as исоуса (corpus) against today's word 11; Greek Ἰησοῦς",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (іи҃съ – Иисус)"
+          ],
+          "date": "2026-12-22",
+          "hash": "26b366ce8817ac1d"
+        }
       },
       {
         "n": [
@@ -2822,7 +3100,15 @@
           "marianus:584687"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: сътворити against today's word 12, ъ written о; stock note jers fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "f11cd551132cb895"
+        }
       },
       {
         "n": [
@@ -2834,7 +3120,16 @@
         "t": "sound",
         "text": "The same word, \"custom\", in the dative. Today's text writes ю for the old nasal ѭ, and ѡ at the start.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: обꙑчаѭ, dative, against today's word 15",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (10) (ѭ replaced by ю, example познаѭ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "c4e483910c97b188"
+        }
       },
       {
         "n": [
@@ -2846,7 +3141,17 @@
         "t": "forms",
         "text": "The same word, \"of the law\", a long adjective in the dative. The old ending is -оумоу, today's -омꙋ; today's text also doubles н, where the old word has ь before it.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: законьноумоу, long dative, against today's word 16",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §82.1 pp. 105-106 (Mar. dative -оумоу)",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 14, I, adjective table (dative добрꙋ short, добромꙋ long)"
+          ],
+          "date": "2026-12-22",
+          "hash": "7f06e3f1e28b7824"
+        }
       },
       {
         "n": [
@@ -2858,7 +3163,16 @@
         "t": "marks",
         "text": "The same word, \"about, concerning\". Today's text writes it ѡ, another letter for o.",
         "story": "alphabets",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: о against today's word 17",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (ѡ) and §3 (breathing)"
+          ],
+          "date": "2026-12-22",
+          "hash": "be30905e36ab7a8b"
+        }
       },
       {
         "n": [
@@ -2868,7 +3182,15 @@
           "marianus:584693"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: немь, tagged locative, against today's word 18; stock note instr fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "607eb965703c469a"
+        }
       }
     ],
     "LUKE 2.28": [
@@ -2888,7 +3210,16 @@
           "marianus:584707"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: five pairs differ only in accents, breathings and є; stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §3 (accents and breathings) and §2 (letters: ꙋ, є, ѡ, ї)"
+          ],
+          "date": "2026-12-22",
+          "hash": "2879b23c131eaf3f"
+        }
       },
       {
         "n": [
@@ -2900,7 +3231,17 @@
         "t": "forms",
         "text": "Two forms of \"he\", literally \"that one\": the old short тъ, and today's то́й, with и added at the end.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: тъ against today's word 2",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 12 (той 'тот')",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §75.1 p. 96 and §77 p. 97 (тъ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "c36b239f2832c485"
+        }
       },
       {
         "n": [
@@ -2912,7 +3253,17 @@
         "t": "forms",
         "text": "Two forms of \"to take\". The old приѩтъ is the aorist, \"he took\", as the Greek shown beside the verse has it; today's прїе́мь is a participle, \"having taken\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: приѩтъ, 3rd singular aorist, against today's word 3, tagged a past active participle",
+            "Greek shown beside the verse (ἐδέξατο)",
+            "KJV Luke 2:28"
+          ],
+          "date": "2026-12-22",
+          "hash": "8320a70b6a7c0a4a"
+        }
       },
       {
         "n": [
@@ -2922,7 +3273,16 @@
           "marianus:584698"
         ],
         "is": "object",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: е, neuter accusative for the child, against today's word 4, the genitive form for the object; stock note object fits",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §78 pp. 98-99 (anaphoric pronoun) and §36 p. 65 (genitive for the accusative with living beings)"
+          ],
+          "date": "2026-12-22",
+          "hash": "197ccc44dc557847"
+        }
       },
       {
         "n": [
@@ -2932,7 +3292,16 @@
           "marianus:584700"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: рѫкоу against today's word 6, ѫ written ꙋ; stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (10)"
+          ],
+          "date": "2026-12-22",
+          "hash": "ab6952ac18c0302f"
+        }
       },
       {
         "n": [
@@ -2944,7 +3313,16 @@
           "marianus:584705"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: благослови and бога shown in full (corpus) against today's words 9 and 10 under a titlo; stock note fits",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (бг҃ъ, бл҃гословенъ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "2d2868ce7441386a"
+        }
       }
     ],
     "LUKE 2.29": [
@@ -2960,7 +3338,16 @@
           "marianus:787734"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: нꙑнѣ, в҃лдко (shown in full, corpus) and г҃лоу against today's words 1, 5 and 7 under a titlo; stock note fits",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (нн҃ѣ, влⷣка, гл҃ъ)"
+          ],
+          "date": "2026-12-22",
+          "hash": "483cae96cf163cd1"
+        }
       },
       {
         "n": [
@@ -2972,7 +3359,17 @@
         "t": "words",
         "text": "Two verbs for \"lettest depart\", Greek ἀπολύεις. The old отъпоустиши is the verb for a single act, \"thou wilt let go\"; today's ѿпꙋща́еши is the one for an act going on, \"thou lettest go\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: отъпоустиши (lemma отъпоустити) against today's word 2 (lemma отъпоущати); Greek ἀπολύεις",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 325 (отъпоустити pf.)",
+            "KJV Luke 2:29"
+          ],
+          "date": "2026-12-22",
+          "hash": "313d01073ba8354e"
+        }
       },
       {
         "n": [
@@ -2988,7 +3385,16 @@
           "marianus:787737"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: four pairs differ only in accents and ꙋ; stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §3 (accents and breathings) and §2 (letters: ꙋ, є, ѡ, ї)"
+          ],
+          "date": "2026-12-22",
+          "hash": "a466e8f0e8c85d06"
+        }
       }
     ],
     "LUKE 2.30": [
@@ -3088,7 +3494,16 @@
           "marianus:787758"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: three pairs differ only in accents and breathings; stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §3 (accents and breathings) and §2 (letters: ꙋ, є, ѡ, ї)"
+          ],
+          "date": "2026-12-22",
+          "hash": "464e36dd50e7444d"
+        }
       },
       {
         "n": [
@@ -3098,7 +3513,15 @@
           "marianus:787752"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: въ against today's word 2; stock note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "1fa62309da396081"
+        }
       },
       {
         "n": [
@@ -3110,7 +3533,16 @@
         "t": "words",
         "text": "Two words for \"revelation\", Greek ἀποκάλυψις. Codex Marianus has окръвение, with о- at the start; today's text has ѿкрове́нїе, with ѿ-, \"from\". This app's old texts have no other example of either word, so today's word is listed under the old one.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: окръвение is the only token of its lemma; the lexicon has no отъкръвениѥ, so the note's account of the tag is true",
+            "Miklosich, Lexicon palaeoslovenico-graeco-latinum, archive.org page image p. 500 (окръвениѥ, ἀποκάλυψις, revelatio) and p. 536 (отъкръвениѥ, ἀποκάλυψις, revelatio, Suprasliensis)"
+          ],
+          "date": "2026-12-22",
+          "hash": "10bab8b4d747627c"
+        }
       },
       {
         "n": [
@@ -3122,7 +3554,17 @@
         "t": "forms",
         "text": "Two cases of \"the Gentiles\", literally \"the tongues\". The old ѩзꙑкъ is the genitive plural, as Greek ἐθνῶν is; today's ꙗ҆зы́кѡмъ is the dative plural, \"to the Gentiles\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: ѩзꙑкъ tagged genitive plural (Greek ἐθνῶν) against today's word 4, dative plural",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 349 (ѩзꙑкъ Zunge, Sprache, Volk; plural 'Heiden')",
+            "KJV Luke 2:32"
+          ],
+          "date": "2026-12-22",
+          "hash": "b4a0be7e67d573dd"
+        }
       },
       {
         "n": [
@@ -3132,7 +3574,16 @@
           "marianus:787756"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: славѫ against today's word 6; stock note fits",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §2 (10)"
+          ],
+          "date": "2026-12-22",
+          "hash": "2e47382c003d5e96"
+        }
       },
       {
         "n": [
@@ -3144,7 +3595,15 @@
         "t": "sound",
         "text": "The same word, \"of the people\", in the genitive plural. The scribe wrote лидии; the usual spelling is людии, as in verse 31.",
         "story": "manuscripts",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: лидии against today's word 7; marianus LUKE 2.31 людии"
+          ],
+          "date": "2026-12-22",
+          "hash": "b653a6bb56016836"
+        }
       },
       {
         "n": [
@@ -3156,7 +3615,17 @@
         "t": "sound",
         "text": "The same name, Israel, in the genitive, written short in both texts. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: и҃лѣ (shown as written) against today's word 9, genitive of издраиль",
+            "Leskien, Handbuch (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §20 p. 39",
+            "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list of words under the titlo (іи҃ль)"
+          ],
+          "date": "2026-12-22",
+          "hash": "b537a3879bda936c"
+        }
       }
     ]
   }
