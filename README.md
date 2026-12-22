@@ -6,15 +6,15 @@ The approved design is in [docs/design](docs/design/2026-12-11-iskoni-design.md)
 
 ## Where it stands
 
-Iskoni isn't released yet, and it has no public site. Version 1.0 will be the design's Stage 1, and everything planned for it is now on `main` (plans 1 to 4):
+Version 1.0, the first release, is the design's Stage 1 (plans 1 to 4). Download it from [Releases](https://github.com/cwgilgalad/Iskoni/releases): `iskoni-v1.0.html` is the whole app in one file, which you open by double-clicking it, and `iskoni-v1.0.zip` is the same app as a folder of pages. There is no public site yet. Version 1.0 has:
 
 - a reader for the four Gospels and the Psalter, with the grammar of every word and, for most words of the Gospels, the Greek word it translates;
 - the dictionary, search, handouts, offline reading and the daily review;
 - the course's first 12 chapters, with the story of the language.
 
-Every lesson, exercise, meaning and note written for them has passed the build's checks and a second AI's check against published sources. No specialist has checked them yet, and the app says so. Releases start with 1.0.
+Every lesson, exercise, meaning and note written for them has passed the build's checks and a second AI's check against published sources. No specialist has checked them yet, and the app says so.
 
-To look at it before then, download a build from CI, as [The private preview](#the-private-preview) describes.
+To look at work newer than the release, download a build from CI, as [The private preview](#the-private-preview) describes.
 
 ## Links
 
