@@ -16,6 +16,8 @@ const seen = (l: Locator) =>
   });
 
 test("a handout of the Lord's Prayer has the chosen parts and the credits", async ({ page }) => {
+  // without meanings of ours, the word list gives the Greek ones, and the credits name Dodson's lexicon
+  await noMeanings(page);
   await page.goto(LORDS_PRAYER);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Matthew 6:9–13");
   await expect(page).toHaveTitle("Matthew 6:9–13 · Handout · Iskoni");
