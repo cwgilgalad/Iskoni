@@ -112,14 +112,14 @@
     },
     "tsar": {
       "t": "sound",
-      "text": "The same word, made from цѣсарь, \"king\", which speech shortened. Today's text has the short form, царь, in the word itself and in words made from it, and usually writes them under a titlo.",
+      "text": "The same word, made from цѣсарь, \"king\", which speech shortened. Today's text has the short form, царь, in the word itself and in words made from it, and often writes them under a titlo.",
       "story": "sounds",
       "status": "draft"
     },
     "ya": {
       "t": "sound",
-      "text": "The same word, with another letter for ya. Today's text writes ꙗ at the start of a word and ѧ after that: old волꙗ is today's во́лѧ.",
-      "more": "ѧ was once a nasal vowel, with a sound of its own. Once speech had turned it into ya, the two letters wrote one sound, and the place in the word came to decide between them.",
+      "text": "The same word, with another letter for ya. Today's text usually writes ꙗ at the start of a word, and ѧ after that: old волꙗ is today's во́лѧ.",
+      "more": "ѧ was once a nasal vowel, with a sound of its own. Once speech had turned it into ya, the two letters wrote one sound, and the place in the word came to decide between them. Two common words still start with ѧ: ѧ҆̀, \"them\", and ѧ҆зы́къ, \"tongue\".",
       "story": "sounds",
       "status": "draft"
     },
@@ -131,7 +131,7 @@
     },
     "liquid": {
       "t": "sound",
-      "text": "The same word. Between two consonants the old text writes р or л with ъ or ь after it; today's text has о or е before it, the way Russian speech came to say such words: дльгꙑ is до́лги, \"debts\".",
+      "text": "The same word. Between two consonants the old text writes р or л with ъ or ь after it; in words like this one today's text has о or е before it, the way Russian speech came to say such words: дльгꙑ is до́лги, \"debts\".",
       "story": "recensions",
       "status": "draft"
     },
@@ -181,6 +181,134 @@
       "t": "sound",
       "text": "The same word, \"every\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
       "story": "sounds",
+      "status": "draft"
+    },
+    "kingdom": {
+      "t": "words",
+      "text": "Two words for \"kingdom\", both made from цѣсарь, \"king\": the old цѣсарьство, and today's црⷭ҇твїе, with a longer ending and written under a titlo. The old manuscripts have both.",
+      "more": "In Matthew 6:10, \"Thy kingdom come\", Codex Zographensis has the longer word too.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "heavenly": {
+      "t": "words",
+      "text": "Two words for \"heavenly\", made from небо, \"heaven\", with different endings. The second is old too: the Sinai Psalter has it.",
+      "more": "The psalter's хлѣба небесънааго is \"the bread of heaven\" ([Psalm 104:40](read:PS.104.40@psal-sin)).",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "tii": {
+      "t": "forms",
+      "text": "Two forms of \"they\", the subject: the old short ти, and today's ті́и, with и added at the end.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "instr": {
+      "t": "sound",
+      "text": "The same form, the instrumental or the locative. Today's text writes its ending -мъ. The old manuscripts write -мь, and often -мъ too.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "tsia": {
+      "t": "sound",
+      "text": "The same words. Today's text writes сѧ together with its verb and leaves out the ъ before it: old -тъ сѧ is -тсѧ. It also writes the old nasal vowels as they came to be said.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "sha": {
+      "t": "sound",
+      "text": "The same form, \"they\" in the past. The old ending -шѧ has a nasal vowel, which came to be said a after ш. Today's text writes it -ша.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "ki": {
+      "t": "forms",
+      "text": "The same form with two endings: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "pre": {
+      "t": "sound",
+      "text": "The same word. Today's text writes е for the old ѣ after р, as in прѣжде, today's пре́жде. Church readers say the two alike.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "mary": {
+      "t": "forms",
+      "text": "Two forms of the name Mary. The old text has the one that follows Greek Μαρία; today's has the one that follows Μαριάμ, as in the Greek shown beside the verse.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "angel": {
+      "t": "sound",
+      "text": "The same word, \"angel\", from Greek ἄγγελος. The old manuscripts write ꙉ, a letter for a soft г in Greek words. Today's text writes г twice, as Greek writes γγ, and shortens the word under a titlo; read in full it is а҆́нгелъ.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "shepherds": {
+      "t": "forms",
+      "text": "The same form, \"the shepherds\" as the subject, with two endings: the old -и, and today's -їе, an ending that людие, \"people\", has in the old texts.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "osha": {
+      "t": "forms",
+      "text": "The same form, \"they\" in the past, made in two ways. The old -ѫ is the older of the two endings. Today's text has -оша, which some old manuscripts have too, as -ошѧ.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "object": {
+      "t": "forms",
+      "text": "The same case, the object, in two forms. The old one looks like the nominative. Today's is the genitive, which stands for the object when it is a person; the old manuscripts often keep to the nominative's form for a young child.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "jesus": {
+      "t": "sound",
+      "text": "The same name, Jesus. Today's text writes it with і and и at the start, for the Ἰη- of Greek Ἰησοῦς, and short, under a titlo.",
+      "story": "old-believers",
+      "status": "draft"
+    },
+    "sta": {
+      "t": "forms",
+      "text": "The same form, \"they two\" in the past, with two endings: the old -сте, and today's -ста.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "osta": {
+      "t": "forms",
+      "text": "Two forms of \"they two\" in the past. The old aorist adds -ете to the stem; today's text has the newer aorist, with -оста.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "brother": {
+      "t": "sound",
+      "text": "The same word, \"brother\". The old manuscripts have братръ, with р after т; today's text has бра́тъ, without it, as Russian speech has it.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "simon": {
+      "t": "marks",
+      "text": "The same name, Simon. Today's text writes і for и and ѡ for о, as Greek has ω in Σίμων, and marks the stress.",
+      "story": "alphabets",
+      "status": "draft"
+    },
+    "dualpart": {
+      "t": "forms",
+      "text": "The same form, the genitive of a participle in the dual, with two endings: the old -ъшюю, and today's -шєю, without the short vowel ъ.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "where": {
+      "t": "sound",
+      "text": "The same word, \"where\", in its later form: today's гдѣ̀ for the old къде. Speech lost the short vowel ъ, and к came to be said г before д. Today's text also writes ѣ at the end.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "kamora": {
+      "t": "marks",
+      "text": "The same form, a plural or a dual. Today's text marks it with ̑, the kamora, which it puts on some plural and dual forms to tell them from singular forms spelled alike, and marks the vowel at the start with a breathing.",
+      "story": "marks",
       "status": "draft"
     }
   }

@@ -278,7 +278,7 @@
           "zogr:3523840"
         ],
         "t": "words",
-        "text": "Two renderings of the rare Greek word ἐπιούσιον, \"daily\". Codex Zographensis has настоѩшт, \"present\", from the verb of настоитъ, \"is at hand\": bread for the present day. Today's насꙋ́щный is built like the Greek word, на for ἐπί and сꙋщ-, \"being\", for οὐσία.",
+        "text": "Two renderings of the rare Greek word ἐπιούσιον, \"daily\". Codex Zographensis has настоѩшт, \"present\", from the verb of настоитъ, \"is at hand\": bread for the present day. The word is cut short because the letters after it were erased. Over them a later hand wrote only an ending, in Cyrillic, to make it the word that Codex Marianus has in Luke's prayer, насѫштънꙑ, as the edition's note says; so \"present\" is a reading of a damaged word. Today's насꙋ́щный is built like the Greek word, на for ἐπί and сꙋщ-, \"being\", for οὐσία.",
         "more": "**One word, three translations.** Codex Marianus has a third: хлѣбъ нашъ наставъшааго дьне ([Matthew 6:11](read:MATT.6.11@marianus)), \"our bread of the day that has come\", as if the Greek were ἡ ἐπιοῦσα, \"the coming day\". The word of today's text is old too: Codex Marianus has насѫштънꙑ in Luke's prayer ([Luke 11:3](read:LUKE.11.3@marianus)). The Greek word is hardly found outside this prayer, and its meaning has been argued over since the early Church: bread for today, for the day to come, or needed to live.",
         "story": "revisions",
         "status": "draft"
@@ -357,7 +357,6 @@
           "MATT.6.13:16",
           "MATT.6.13:17",
           "MATT.6.13:18",
-          "MATT.6.13:19",
           "MATT.6.13:22"
         ],
         "o": [
@@ -370,7 +369,6 @@
           "zogr:3523870",
           "zogr:3523871",
           "zogr:3523872",
-          "zogr:3523873",
           "zogr:3523877"
         ],
         "is": "accents",
@@ -454,7 +452,7 @@
           "zogr:3523875"
         ],
         "t": "forms",
-        "text": "Both texts say \"for ever\", word for word \"into the ages\". Today's text has the plural, вѣ́ки, as Codex Marianus has: вь вѣкꙑ. Codex Zographensis writes вѣк without an ending, and the treebank reads it as the singular.",
+        "text": "Both texts say \"for ever\". Today's text has the plural, вѣ́ки, word for word \"into the ages\", as Codex Marianus has: вь вѣкꙑ. Codex Zographensis has вѣк without an ending, which the treebank reads as the singular, \"into the age\". The edition brackets it, because a later hand erased the word there to write вѣкꙑ.",
         "story": "recensions",
         "status": "draft"
       },
@@ -464,8 +462,20 @@
           "zogr:3523876"
         ],
         "t": "text",
-        "text": "Codex Zographensis adds \"of ages\", for \"for ever and ever\". Part of the word is lost, and the edition gives the lost letters after a bracket. Today's text has only \"for ever\", like Codex Marianus and the Patriarchal Text, the Greek shown beside the verse: εἰς τοὺς αἰῶνας.",
+        "text": "Codex Zographensis adds \"of ages\", for \"for ever and ever\". Part of the word was erased, and the edition gives the erased letters after a bracket. Today's text has only \"for ever\", like Codex Marianus and the Patriarchal Text, the Greek shown beside the verse: εἰς τοὺς αἰῶνας.",
         "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.6.13:19"
+        ],
+        "o": [
+          "zogr:3523873"
+        ],
+        "t": "marks",
+        "text": "The same word, \"glory\", слава. Codex Zographensis writes its в small, above the line, as the edition records it; the treebank's spelling с҃лав, which this app shows, stands for that writing. Today's text writes the word in full, with an accent.",
+        "story": "marks",
         "status": "draft"
       }
     ]

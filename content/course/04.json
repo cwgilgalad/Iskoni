@@ -8,7 +8,7 @@
     },
     {
       "text": "мѣстъ",
-      "why": "a wrong form the exercises offer: a masculine ending on a neuter noun"
+      "why": "a form the exercises offer as a wrong accusative: it is the genitive plural of мѣсто, not its accusative"
     },
     {
       "text": "дѣли",
@@ -19,7 +19,7 @@
     "status": "draft",
     "blocks": [
       {
-        "p": "Most masculine nouns end in -ъ, like рабъ, \"servant\", and most neuter nouns in -о, like дѣло, \"work\". The **nominative** names the subject of a sentence; the **accusative** names the thing acted on. In the singular the two look alike. In the plural the masculine has two forms: раби is \"servants\" as the subject, рабꙑ as the object. This chapter teaches these endings and the present of бꙑти, \"to be\"."
+        "p": "Most masculine nouns end in -ъ, like рабъ, \"servant\", and many neuter nouns in -о, like дѣло, \"work\". The **nominative** names the subject of a sentence; the **accusative** names the thing acted on. In the singular the two look alike. In the plural the masculine has two forms: раби is \"servants\" as the subject, рабꙑ as the object. This chapter teaches these endings and the present of бꙑти, \"to be\"."
       },
       {
         "h": "The nominative: the subject"
@@ -48,7 +48,7 @@
         "h": "The accusative: the object"
       },
       {
-        "p": "In хлѣбъ нашъ насѫштънꙑ даи намъ, \"Give us day by day our daily bread\" ([Luke 11:3](read:LUKE.11.3@marianus)), хлѣбъ is the thing given, so it is accusative, though it looks just like the nominative; the sense tells them apart. The accusative also follows въ and на when they say where to: на небо, \"unto heaven\" ([Luke 18:13](read:LUKE.18.13@marianus)). When the object is a person, the genitive, in -а, often stands instead: видѣ исоуса, \"seeth Jesus\" ([John 1:29](read:JOHN.1.29@marianus)). [Chapter 5](chapter:5) teaches the genitive."
+        "p": "In хлѣбъ нашъ насѫштънꙑ даи намъ, \"Give us … our daily bread\" ([Luke 11:3](read:LUKE.11.3@marianus)), хлѣбъ is the thing given, so it is accusative, though it looks just like the nominative; the sense tells them apart. The accusative also follows въ and на when they say where to: на небо, \"unto heaven\" ([Luke 18:13](read:LUKE.18.13@marianus)). When the object is a man, the genitive, in -а, often stands instead: видѣ исоуса, \"seeth Jesus\" ([John 1:29](read:JOHN.1.29@marianus)). [Chapter 5](chapter:5) teaches the genitive."
       },
       {
         "h": "The endings"
@@ -203,7 +203,7 @@
         }
       },
       {
-        "p": "The form shows the person, so the verb needs no pronoun: иже еси на небесехъ is \"which art in heaven\", said to one. The manuscripts also write есмъ for \"I am\": азъ есмъ пастꙑрь добрꙑ, \"I am the good shepherd\" ([John 10:11](read:JOHN.10.11@marianus)). не, \"not\", joins the verb: нѣстъ, \"is not\", is не and естъ."
+        "p": "The form shows the person, so the verb needs no pronoun: иже еси на небесехъ is \"which art in heaven\", said to one. The manuscripts also write есмъ for \"I am\": азъ есмъ пастꙑрь добрꙑ, \"I am the good shepherd\" ([John 10:11](read:JOHN.10.11@marianus)). не, \"not\", joins every present form but сѫтъ: нѣстъ, \"is not\", is не and естъ, but \"they are not\" is не сѫтъ, as in ѩже не сѫтъ отъ двора сего, \"which are not of this fold\" ([John 10:16](read:JOHN.10.16@marianus))."
       },
       {
         "p": "Today's text writes є҆́смь, є҆сѝ, є҆́сть, є҆смы̀, є҆стѐ, сꙋ́ть. In Luke's prayer it leaves \"art\" out, as the Greek does: и҆́же на нб҃сѣ́хъ, \"which is in the heavens\"."
@@ -596,7 +596,7 @@
       "wrong": [
         {
           "text": "грѣси",
-          "why": "That is the nominative plural, \"sins\" as the subject. х becomes с only before its -и."
+          "why": "That is the nominative plural, \"sins\" as the subject. х becomes с before its -и, but not before -ꙑ."
         },
         {
           "text": "грѣхъ",

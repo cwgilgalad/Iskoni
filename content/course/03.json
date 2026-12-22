@@ -47,7 +47,7 @@
     "status": "draft",
     "blocks": [
       {
-        "p": "The vocative is the form for calling on someone: Отьче нашь, \"Our Father\", in [Matthew 6:9](read:MATT.6.9@zogr). A masculine or feminine noun has a vocative of its own in the singular, as боже, \"O God\", from богъ. Neuter nouns, plurals and most words that go with a noun use the nominative, the form that names the subject. This chapter teaches the vocative's endings, and how -е changes the consonant before it."
+        "p": "The vocative is the form for calling on someone: Отьче нашь, \"Our Father\", in [Matthew 6:9](read:MATT.6.9@zogr). Most masculine and feminine nouns have a vocative of their own in the singular, as боже, \"O God\", from богъ. Neuter nouns, plurals and most words that go with a noun use the nominative, the form that names the subject. This chapter teaches the vocative's endings, and how -е changes the consonant before it."
       },
       {
         "h": "Calling on someone"
@@ -198,13 +198,13 @@
         }
       },
       {
-        "p": "сꙑнъ belongs to a small group of nouns with endings of their own ([Chapter 10](chapter:10)). Its old vocative is сꙑноу, as in сꙑноу давꙑдовъ, \"Son of David\" ([Matthew 15:22](read:MATT.15.22@marianus)); Luke has the same words with сꙑне, which took the common ending ([Luke 18:38](read:LUKE.18.38@marianus)). господь takes -и, an ending of the i-stems ([Chapter 9](chapter:9)). чѧдо is neuter, so its nominative does both jobs."
+        "p": "сꙑнъ belongs to a small group of nouns with endings of their own ([Chapter 10](chapter:10)). Its old vocative is сꙑноу, as in сꙑноу давꙑдовъ, \"Son of David\" ([Matthew 15:22](read:MATT.15.22@marianus)); Luke has the same words with сꙑне, which took the common ending ([Luke 18:38](read:LUKE.18.38@marianus)). господь takes -и, an ending of the i-stems ([Chapter 9](chapter:9)). чѧдо is neuter, so its nominative does both jobs. A few feminine nouns have no ending for calling either: дъшти is both \"daughter\" and \"Daughter!\" ([Mark 5:34](read:MARK.5.34@marianus))."
       },
       {
         "h": "The consonant before -е"
       },
       {
-        "p": "Before the -е of a masculine noun, four consonants change:"
+        "p": "Before the -е of a masculine noun the consonant can change. These four changes are the common ones:"
       },
       {
         "ul": [
@@ -221,7 +221,7 @@
         "h": "The words that go with it"
       },
       {
-        "p": "нашь and мои have no vocative form of their own, so Отьче нашь has the nominative нашь, and дш҃е моꙗ, \"O my soul\" ([Psalm 102:1](read:PS.102.1@psal-sin)), the nominative моꙗ; дш҃е is доуше, from доуша, written short. An adjective usually stands in the nominative too, in its long form ([Chapter 11](chapter:11)): оучителю благꙑ, \"Good Master\" ([Luke 18:18](read:LUKE.18.18@marianus)). A short adjective can take -е: безоумьне, \"thou fool\" ([Luke 12:20](read:LUKE.12.20@marianus)). In the plural the nominative always serves: лицемѣри, \"hypocrites\" ([Luke 11:44](read:LUKE.11.44@marianus))."
+        "p": "нашь and мои have no vocative form of their own, so Отьче нашь has the nominative нашь, and дш҃е моꙗ, \"O my soul\" ([Psalm 102:1](read:PS.102.1@psal-sin)), the nominative моꙗ; дш҃е is доуше, from доуша, written short. An adjective often stands in the nominative too, in its long form ([Chapter 11](chapter:11)): оучителю благꙑ, \"Good Master\" ([Luke 18:18](read:LUKE.18.18@marianus)). A short adjective can take -е: безоумьне, \"thou fool\" ([Luke 12:20](read:LUKE.12.20@marianus)). In the plural the nominative always serves: лицемѣри, \"hypocrites\" ([Luke 11:44](read:LUKE.11.44@marianus))."
       },
       {
         "h": "Today's text and church prayer"
@@ -302,7 +302,7 @@
       "grammar": {
         "case": "vocative"
       },
-      "why": "и҃се сꙑне давꙑдовъ, \"Jesus, Son of David\". и҃се is исоусе, written short: исоусъ and сꙑнъ take the ending -е. давꙑдовъ, \"David's\", is an adjective that goes with сꙑне: it is vocative too, in the nominative's form.",
+      "why": "и҃се сꙑне давꙑдовъ, \"Jesus, thou Son of David\". и҃се is исоусе, written short: исоусъ and сꙑнъ take the ending -е. давꙑдовъ, \"David's\", is an adjective that goes with сꙑне: it is vocative too, in the nominative's form.",
       "wrong": [
         {
           "t": "marianus:599300",
@@ -313,7 +313,7 @@
           "why": "мѧ, \"me\", is accusative: the one to have mercy on, not the one called."
         }
       ],
-      "other": "That word tells the story. The call is what the blind man shouts: \"Jesus, Son of David\"."
+      "other": "That word tells the story. The call is what the blind man shouts: \"Jesus, thou Son of David\"."
     },
     {
       "id": "friend",
@@ -453,7 +453,7 @@
       "id": "teacher",
       "kind": "choose",
       "status": "draft",
-      "prompt": "The disciples call Jesus \"Master\" ([John 1:38](read:JOHN.1.38@marianus)). Which is the vocative of оучитель, \"teacher\"?",
+      "prompt": "The disciples call Jesus \"Master\" ([Mark 4:38](read:MARK.4.38@marianus)). Which is the vocative of оучитель, \"teacher\"?",
       "about": {
         "l": "Le7d5264044",
         "grammar": {

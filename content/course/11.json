@@ -1,0 +1,847 @@
+{
+  "schema": 1,
+  "n": 11,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "An adjective has two sets of forms. The **short forms** have the endings of nouns like рабъ, гора and дѣло. The **long forms** add the pronoun и, \"he\", to the short form, and the two are written as one word: свѧтꙑи is \"the holy one\". Simeon's verses have both. This chapter also teaches the words for \"this\" and \"that\": сь, тъ and онъ."
+      },
+      {
+        "h": "Short and long"
+      },
+      {
+        "table": {
+          "caption": "свѧтъ, \"holy\", in the singular",
+          "head": [
+            "",
+            "Short",
+            "Long"
+          ],
+          "rows": [
+            [
+              "Nominative, masculine",
+              "свѩтъ",
+              "свѧтꙑи"
+            ],
+            [
+              "Genitive, masculine",
+              "свѧта",
+              "свѧтааго"
+            ],
+            [
+              "Instrumental, masculine",
+              "—",
+              "свѧтꙑимъ"
+            ],
+            [
+              "Nominative, neuter",
+              "свѧто",
+              "свѧтое"
+            ],
+            [
+              "Dative, feminine",
+              "—",
+              "свѧтѣи"
+            ]
+          ],
+          "forms": {
+            "l": "Lfdef77d170",
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "neuter"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular",
+                  "gender": "feminine"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "strength": "short form"
+                }
+              },
+              {
+                "grammar": {
+                  "strength": "long form"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The long form is the short one with the pronoun added: the masculine adds и, and the neuter е, as in свѧтое. In the genitive the two run together, and the old texts have -ааго, from -а and его. The manuscripts spell long forms in more than one way, so expect свѧтꙑ beside свѧтꙑи, and -аго beside -ааго. The dash stands for a form that this app's old texts lack. Codex Marianus writes свѩтъ, with ѩ for ѧ."
+      },
+      {
+        "p": "The long form often points to a person or thing that is known, as English \"the\" does. Verse 26 has it for \"by the Holy Ghost\", written short: доухомь с҃тꙑмь. So does verse 27: по обꙑчаѭ законьноумоу, \"after the custom of the law\". The short form often says what someone is: чловѣкъ съ правъденъ и чьстивъ, \"the same man was just and devout\" ([Luke 2:25](read:LUKE.2.25@marianus))."
+      },
+      {
+        "example": {
+          "c": "LUKE 2",
+          "from": 25,
+          "ms": "marianus",
+          "mark": [
+            "marianus:584643",
+            "marianus:584645"
+          ]
+        },
+        "note": "правъденъ and чьстивъ are short forms, masculine nominative singular, and say what Simeon was. The scribe writes правъденъ with ъ, where the usual spelling has ь."
+      },
+      {
+        "p": "In these verses today's text has a long form wherever the old one does, and a short form wherever the old one does: првⷣнъ and бл҃гочⷭ҇ти́въ in verse 25 are short, and зако́нномꙋ in verse 27 is long. Its long ending there is -омꙋ, where the old text has -оумоу."
+      },
+      {
+        "h": "сь, тъ and онъ"
+      },
+      {
+        "p": "Three words point at things. сь is \"this\", close at hand. тъ is \"that\", and often \"he\", the one just named. онъ is \"that one, yonder\". Their endings are close to those of the long adjectives: сего, того and оного beside свѧтааго."
+      },
+      {
+        "table": {
+          "caption": "\"This\" and \"that\"",
+          "head": [
+            "",
+            "сь, \"this\"",
+            "тъ, \"that\"",
+            "онъ, \"that one\""
+          ],
+          "rows": [
+            [
+              "Nominative, masculine",
+              "сь",
+              "тъ",
+              "онъ"
+            ],
+            [
+              "Nominative, feminine",
+              "си",
+              "та",
+              "она"
+            ],
+            [
+              "Accusative, neuter",
+              "се",
+              "то",
+              "оно"
+            ],
+            [
+              "Genitive, masculine",
+              "сего",
+              "того",
+              "оного"
+            ],
+            [
+              "Dative, masculine",
+              "семоу",
+              "томоу",
+              "ономоу"
+            ],
+            [
+              "Nominative plural, masculine",
+              "сии",
+              "ти",
+              "они"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "feminine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative",
+                  "number": "singular",
+                  "gender": "neuter"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "masculine"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "Le41eaa363c"
+              },
+              {
+                "l": "L8b6474fdcb"
+              },
+              {
+                "l": "L74cb023641"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The manuscripts also write съ for сь, as in verse 25: чловѣкъ съ, \"the same man\". Today's text has се́й there, with и added at the end, and it adds и to тъ too. In verse 28 тъ is \"he\", Simeon, just named: и тъ приѩтъ е, \"Then took he him up\" ([Luke 2:28](read:LUKE.2.28@marianus)), is и҆ то́й прїе́мь є҆го̀ in today's text."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 2",
+      "from": 25,
+      "to": 32,
+      "ms": "marianus",
+      "text": "Two adjectives here have the long form, one in verse 26 and one in verse 27. Find them.",
+      "answers": [
+        "marianus:584663",
+        "marianus:584691"
+      ],
+      "grammar": {
+        "strength": "long form"
+      },
+      "why": "с҃тꙑмь, свѧтꙑмь written short, is \"Holy\" in \"by the Holy Ghost\". законьноумоу is \"of the law\", with the long dative ending -оумоу. The other adjectives in these verses, such as правъденъ and чьстивъ, are short.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584642"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584643"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584645"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584649"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584654"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584663"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584672"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584691"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584696"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-short",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"…the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him.\" Tap the four adjectives in the short form.",
+      "show": {
+        "c": "LUKE 2",
+        "from": 25,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:584643",
+        "marianus:584645",
+        "marianus:584649",
+        "marianus:584654"
+      ],
+      "why": "правъденъ, \"just\", чьстивъ, \"devout\", and свѩтъ, \"holy\", are masculine nominative. и҃здрвꙑ, \"of Israel\", is written short; it is feminine genitive, with оутѣхꙑ, \"consolation\".",
+      "wrong": [
+        {
+          "t": "marianus:584647",
+          "why": "чаѩ, \"waiting\", is a participle, a verb's adjective. This task asks for adjectives."
+        },
+        {
+          "t": "marianus:584642",
+          "why": "съ is сь, \"this\", the pointing word."
+        }
+      ],
+      "other": "They say what Simeon was, and what the Holy Ghost was."
+    },
+    {
+      "id": "good-treasure",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"A good man out of the good treasure…\" What form is добраго?",
+      "show": {
+        "c": "MATT 12",
+        "from": 35,
+        "ms": "marianus",
+        "mark": [
+          "marianus:569060"
+        ]
+      },
+      "options": [
+        {
+          "text": "Long form, genitive",
+          "grammar": {
+            "case": "genitive",
+            "strength": "long form"
+          },
+          "right": true,
+          "why": "It follows отъ, \"out of\", and has the long ending, spelled -аго here."
+        },
+        {
+          "text": "Short form, genitive",
+          "grammar": {
+            "case": "genitive",
+            "strength": "short form"
+          },
+          "why": "That is добра."
+        },
+        {
+          "text": "Long form, nominative",
+          "grammar": {
+            "case": "nominative",
+            "strength": "long form"
+          },
+          "why": "That is добрꙑ, as in Добрꙑ чловѣкъ, \"A good man\"."
+        }
+      ]
+    },
+    {
+      "id": "type-holy",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type \"holy\" in the long form, masculine nominative singular, as in \"the Holy One\".",
+      "about": {
+        "l": "Lfdef77d170",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular",
+          "gender": "masculine",
+          "strength": "long form"
+        }
+      },
+      "answers": [
+        "свѧтꙑи"
+      ],
+      "why": "The short свѧтъ and the pronoun и make свѧтꙑи.",
+      "wrong": [
+        {
+          "text": "свѩтъ",
+          "why": "That is the short form."
+        },
+        {
+          "text": "свѧтое",
+          "why": "That is the neuter."
+        }
+      ],
+      "other": "Add и to the short form, which ends in ꙑ before it."
+    },
+    {
+      "id": "this-man",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "чловѣкъ съ, in verse 25: what is съ?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584642"
+        ]
+      },
+      "options": [
+        {
+          "text": "сь, \"this\", spelled with ъ",
+          "right": true,
+          "why": "The manuscripts also write съ for сь. Today's text has се́й."
+        },
+        {
+          "text": "The preposition съ, \"with\"",
+          "why": "That съ takes a noun in the genitive or the instrumental after it, and правъденъ, \"just\", is neither."
+        },
+        {
+          "text": "тъ, \"that\"",
+          "why": "тъ begins with т."
+        }
+      ]
+    },
+    {
+      "id": "greek-devout",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does чьстивъ render?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584645"
+        ]
+      },
+      "options": [
+        {
+          "text": "εὐλαβής",
+          "right": true,
+          "why": "εὐλαβής is \"devout\"."
+        },
+        {
+          "text": "δίκαιος",
+          "why": "That is \"just\", правъденъ."
+        },
+        {
+          "text": "παράκλησιν",
+          "why": "That is \"consolation\", оутѣхꙑ."
+        }
+      ]
+    },
+    {
+      "id": "who-is-he",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "и тъ приѩтъ е: who is тъ, \"he\", in verse 28?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 28,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584696"
+        ]
+      },
+      "options": [
+        {
+          "text": "Simeon, the man just named",
+          "right": true,
+          "why": "тъ points back to him: \"Then took he him up\"."
+        },
+        {
+          "text": "The child",
+          "why": "The child is е, \"him\", the object."
+        },
+        {
+          "text": "God",
+          "why": "God is бога, whom Simeon blesses."
+        }
+      ]
+    },
+    {
+      "id": "type-of-holy",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type \"holy\" in the long form, masculine genitive singular, as in the old texts.",
+      "about": {
+        "l": "Lfdef77d170",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular",
+          "gender": "masculine",
+          "strength": "long form"
+        }
+      },
+      "answers": [
+        "свѧтааго"
+      ],
+      "why": "The old texts have -ааго, from -а and его.",
+      "wrong": [
+        {
+          "text": "свѧта",
+          "why": "That is the short form."
+        },
+        {
+          "text": "свѧтꙑи",
+          "why": "That is the nominative."
+        }
+      ],
+      "other": "The short genitive is свѧта. Add -аго."
+    },
+    {
+      "id": "translate-now",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Translate: нꙑнѣ отъпоустиши раба твоего владꙑко по г҃лоу твоемоу съ миромъ.",
+      "show": {
+        "c": "LUKE 2",
+        "from": 29,
+        "ms": "marianus"
+      },
+      "model": "Lord, now lettest thou thy servant depart in peace, according to thy word.",
+      "why": "владꙑко is the vocative of владꙑка, \"master\". г҃лоу is глаголоу written short, the dative of глаголъ, \"word\". The model is the King James Version's wording."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-long",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is the long form of свѧтъ?",
+      "review": {
+        "l": "Lfdef77d170"
+      },
+      "options": [
+        {
+          "text": "свѧтꙑи",
+          "right": true,
+          "why": "The short form and the pronoun и make it."
+        },
+        {
+          "text": "свѩтъ",
+          "why": "That is the short form."
+        },
+        {
+          "text": "свѧто",
+          "why": "That is the short neuter."
+        }
+      ]
+    },
+    {
+      "id": "check-gen-long",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is the long genitive of свѧтъ, masculine?",
+      "review": {
+        "l": "Lfdef77d170"
+      },
+      "about": {
+        "l": "Lfdef77d170",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular",
+          "gender": "masculine",
+          "strength": "long form"
+        }
+      },
+      "options": [
+        {
+          "text": "свѧтааго",
+          "right": true,
+          "why": "-а and его run together into -ааго."
+        },
+        {
+          "text": "свѧта",
+          "why": "That is the short genitive."
+        },
+        {
+          "text": "свѧтꙑимъ",
+          "why": "That is the instrumental."
+        }
+      ]
+    },
+    {
+      "id": "check-just",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…the same man was just.\" What form is правъденъ?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584643"
+        ]
+      },
+      "review": {
+        "c": "LUKE 2",
+        "t": "marianus:584643"
+      },
+      "options": [
+        {
+          "text": "Short form, nominative",
+          "grammar": {
+            "case": "nominative",
+            "strength": "short form"
+          },
+          "right": true,
+          "why": "It says what Simeon was, with the endings of a noun like рабъ."
+        },
+        {
+          "text": "Long form, nominative",
+          "grammar": {
+            "case": "nominative",
+            "strength": "long form"
+          },
+          "why": "That would end in и, as праведънꙑи does."
+        },
+        {
+          "text": "Short form, genitive",
+          "grammar": {
+            "case": "genitive",
+            "strength": "short form"
+          },
+          "why": "That would end in -а."
+        }
+      ]
+    },
+    {
+      "id": "check-law",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…after the custom of the law.\" What form is законьноумоу?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 27,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584691"
+        ]
+      },
+      "review": {
+        "c": "LUKE 2",
+        "t": "marianus:584691"
+      },
+      "options": [
+        {
+          "text": "Long form, dative",
+          "grammar": {
+            "case": "dative",
+            "strength": "long form"
+          },
+          "right": true,
+          "why": "It goes with обꙑчаѭ, a dative after по, and has the long ending -оумоу."
+        },
+        {
+          "text": "Short form, dative",
+          "grammar": {
+            "case": "dative",
+            "strength": "short form"
+          },
+          "why": "The short dative ends in -оу, without -моу."
+        },
+        {
+          "text": "Long form, genitive",
+          "grammar": {
+            "case": "genitive",
+            "strength": "long form"
+          },
+          "why": "That would end in -ааго."
+        }
+      ]
+    },
+    {
+      "id": "check-of-this",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"of this\", masculine?",
+      "review": {
+        "l": "Le41eaa363c"
+      },
+      "about": {
+        "l": "Le41eaa363c",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular",
+          "gender": "masculine"
+        }
+      },
+      "options": [
+        {
+          "text": "сего",
+          "right": true,
+          "why": "Like того and оного."
+        },
+        {
+          "text": "семоу",
+          "why": "That is \"to this\"."
+        },
+        {
+          "text": "сии",
+          "why": "That is \"these\"."
+        }
+      ]
+    },
+    {
+      "id": "check-that",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which word is \"that one, yonder\"?",
+      "review": {
+        "l": "L74cb023641"
+      },
+      "options": [
+        {
+          "text": "онъ",
+          "right": true,
+          "why": "онъ points far off."
+        },
+        {
+          "text": "сь",
+          "why": "сь is \"this\", close at hand."
+        },
+        {
+          "text": "тъ",
+          "why": "тъ is \"that\", the one just named."
+        }
+      ]
+    },
+    {
+      "id": "check-he",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "In verse 28, what does тъ stand for?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 28,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584696"
+        ]
+      },
+      "review": {
+        "l": "L8b6474fdcb"
+      },
+      "options": [
+        {
+          "text": "\"he\", the man just named",
+          "right": true,
+          "why": "Simeon takes the child up."
+        },
+        {
+          "text": "\"this\", close at hand",
+          "why": "That is сь."
+        },
+        {
+          "text": "\"that one, yonder\"",
+          "why": "That is онъ."
+        }
+      ]
+    },
+    {
+      "id": "check-salvation",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"For mine eyes have seen thy…\" What is съпасение?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 30,
+        "ms": "marianus",
+        "mark": [
+          "marianus:787742"
+        ]
+      },
+      "review": {
+        "l": "L630637e75e"
+      },
+      "options": [
+        {
+          "text": "salvation",
+          "right": true,
+          "why": "It renders Greek σωτήριον."
+        },
+        {
+          "text": "light",
+          "why": "That is свѣтъ, in verse 32."
+        },
+        {
+          "text": "glory",
+          "why": "That is славѫ, in verse 32."
+        }
+      ]
+    },
+    {
+      "id": "check-light",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"A light to lighten the Gentiles…\" Tap \"light\".",
+      "show": {
+        "c": "LUKE 2",
+        "from": 32,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:787751"
+      ],
+      "review": {
+        "l": "Lf41c4d912c"
+      },
+      "why": "свѣтъ is \"light\", the first word of the verse.",
+      "other": "It comes first."
+    },
+    {
+      "id": "check-now",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"Lord, now lettest thou…\" Which word is \"now\"?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 29,
+        "ms": "marianus"
+      },
+      "review": {
+        "l": "Lca79d953b0"
+      },
+      "options": [
+        {
+          "text": "нꙑнѣ",
+          "right": true,
+          "why": "It renders Greek νῦν."
+        },
+        {
+          "text": "владꙑко",
+          "why": "That is \"Lord\", \"master\", in the vocative."
+        },
+        {
+          "text": "миромъ",
+          "why": "That is \"in peace\"."
+        }
+      ]
+    }
+  ]
+}

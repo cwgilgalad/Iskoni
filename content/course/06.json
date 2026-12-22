@@ -140,7 +140,7 @@
         "note": "да придетъ is \"let it come\", and да бѫдетъ \"let it be\". Greek has imperatives here, ἐλθέτω and γενηθήτω, \"let it come\", \"let it be done\"."
       },
       {
-        "p": "да also joins two sentences, as \"that\" or \"so that\": да вьси вѣрѫ имѫтъ, \"that all men might believe\" ([John 1:7](read:JOHN.1.7@zogr)). With не it is \"lest\" or \"that … not\": да не вьнидете въ напасть, \"lest ye enter into temptation\" ([Mark 14:38](read:MARK.14.38@marianus))."
+        "p": "да also joins two sentences, as \"that\" or \"so that\": да вьси вѣрѫ имѫтъ, \"that all men … might believe\" ([John 1:7](read:JOHN.1.7@zogr)). With не it is \"lest\" or \"that … not\": да не вьнидете въ напасть, \"lest ye enter into temptation\" ([Mark 14:38](read:MARK.14.38@marianus))."
       },
       {
         "h": "Commands and requests: the imperative"
@@ -778,7 +778,7 @@
             "number": "singular",
             "mood": "indicative"
           },
-          "why": "\"He will deliver\" is избавитъ, as in [Psalm 48:8](read:PS.48.8@psal-sin)."
+          "why": "That is избавитъ, as in Братръ не избавитъ, \"A brother does not redeem\" ([Psalm 48:8](read:PS.48.8@psal-sin))."
         },
         {
           "text": "1st person singular, indicative",
@@ -820,7 +820,7 @@
       "id": "check-purpose",
       "kind": "choose",
       "status": "draft",
-      "prompt": "What is да in да вьси вѣрѫ имѫтъ, \"that all men might believe\"?",
+      "prompt": "What is да in да вьси вѣрѫ имѫтъ, \"that all men … might believe\"?",
       "show": {
         "c": "JOHN 1",
         "from": 7,

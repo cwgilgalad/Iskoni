@@ -75,8 +75,8 @@
           "marianus:592971"
         ],
         "t": "sound",
-        "text": "The same words, \"in the heavens\", in two spellings of the ending: old небесехъ, today's небесѣ́хъ, which is written short, under a titlo. Church readers say ѣ like е, so the two sound alike.",
-        "more": "[Matthew 6:9](read:MATT.6.9@zogr) has the same pair.",
+        "text": "The same words, \"in the heavens\", with two endings: old -ехъ, which небо shares with words such as слово, and today's -ѣхъ, as in дѣлѣхъ, from дѣло: written out, небесѣ́хъ. Church readers say ѣ like е, so the two sound alike.",
+        "more": "Both texts write the word short here: н҃бсх and нб҃сѣ́хъ. [Matthew 6:9](read:MATT.6.9@zogr) has the same pair, with the old ending in full.",
         "story": "sounds",
         "status": "draft"
       },
@@ -132,7 +132,7 @@
         ],
         "t": "sound",
         "text": "The same word, \"will\". Codex Marianus is written in Glagolitic, which has one letter for both yat and ya, and its edition prints that letter as ѣ: волѣ is волꙗ. Today's text writes ѧ, said ya.",
-        "story": "alphabets",
+        "story": "sounds",
         "status": "draft"
       },
       {
@@ -266,8 +266,8 @@
         "o": [
           "marianus:593007"
         ],
-        "t": "forms",
-        "text": "The same form, \"sins\" as the object, with two endings: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
+        "t": "sound",
+        "text": "The same form, \"sins\" as the object, in another spelling: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
         "story": "recensions",
         "status": "draft"
       },
@@ -280,7 +280,7 @@
         ],
         "t": "sound",
         "text": "The same form, \"we forgive\". The edition prints ѣ for the Glagolitic letter that stands for both yat and ya; today's text writes ѧ, said ya.",
-        "story": "alphabets",
+        "story": "sounds",
         "status": "draft"
       },
       {

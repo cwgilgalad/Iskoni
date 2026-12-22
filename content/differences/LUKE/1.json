@@ -1,0 +1,671 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 1",
+  "verses": {
+    "LUKE 1.46": [
+      {
+        "n": [
+          "LUKE.1.46:1",
+          "LUKE.1.46:2",
+          "LUKE.1.46:4"
+        ],
+        "o": [
+          "marianus:583721",
+          "marianus:583722",
+          "marianus:583725"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.46:3"
+        ],
+        "o": [
+          "marianus:583723"
+        ],
+        "is": "mary",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.46:5",
+          "LUKE.1.46:7"
+        ],
+        "o": [
+          "marianus:583726",
+          "marianus:583728"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.46:6"
+        ],
+        "o": [
+          "marianus:583727"
+        ],
+        "is": "ya",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.47": [
+      {
+        "n": [
+          "LUKE.1.47:1",
+          "LUKE.1.47:4",
+          "LUKE.1.47:5"
+        ],
+        "o": [
+          "marianus:583730",
+          "marianus:583734",
+          "marianus:583735"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.47:2"
+        ],
+        "o": [
+          "marianus:583731",
+          "marianus:583732"
+        ],
+        "t": "sound",
+        "text": "The same form, \"rejoiced\". The old text has a д between the з of the prefix въз- and the р after it; today's text doesn't. Today's text also writes о for the old ъ, and joins сѧ to the verb.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.47:3"
+        ],
+        "o": [
+          "marianus:583733"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.47:6"
+        ],
+        "o": [
+          "marianus:583736"
+        ],
+        "t": "sound",
+        "text": "The same form of богъ. Before -ѣ the г changes: the old text writes ѕ, once said dz, and today's з.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.47:7"
+        ],
+        "o": [
+          "marianus:583737"
+        ],
+        "t": "sound",
+        "text": "The same form, \"Saviour\". Today's text leaves out the short vowel ъ, which speech lost, and writes the word short, under a titlo.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.47:8"
+        ],
+        "o": [
+          "marianus:583738"
+        ],
+        "is": "instr",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.48": [
+      {
+        "n": [
+          "LUKE.1.48:1",
+          "LUKE.1.48:5",
+          "LUKE.1.48:7",
+          "LUKE.1.48:11",
+          "LUKE.1.48:13"
+        ],
+        "o": [
+          "marianus:583740",
+          "marianus:583744",
+          "marianus:758807",
+          "marianus:758811",
+          "marianus:758813"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.48:2",
+          "LUKE.1.48:12"
+        ],
+        "o": [
+          "marianus:583741",
+          "marianus:758812"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.48:4"
+        ],
+        "o": [
+          "marianus:583743"
+        ],
+        "t": "sound",
+        "text": "The same word, \"low estate\". The old съмѣр- has ѣ, as in мѣрѫ, \"measure\". Today's смир- has и, as if the word came from ми́ръ, \"peace\".",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.48:6"
+        ],
+        "o": [
+          "marianus:583745"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.48:9"
+        ],
+        "o": [
+          "marianus:758809"
+        ],
+        "t": "words",
+        "text": "Two ways to say \"from henceforth\". The old отъселѣ is one adverb. Today's text joins ѿ, \"from\", to нн҃ѣ, \"now\", as the Greek does: ἀπὸ τοῦ νῦν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.48:10"
+        ],
+        "o": [
+          "marianus:758810"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"to call blessed\": the old one has no prefix, and today's has ᲂу҆-.",
+        "more": "The longer verb is old too: the Sinai Psalter has it, as in оублажѩтъ, \"shall call blessed\" ([Psalm 71:17](read:PS.71.17@psal-sin)).",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.49": [
+      {
+        "n": [
+          "LUKE.1.49:1",
+          "LUKE.1.49:6",
+          "LUKE.1.49:8",
+          "LUKE.1.49:9"
+        ],
+        "o": [
+          "marianus:758814",
+          "marianus:583762",
+          "marianus:583764",
+          "marianus:583765"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.49:2",
+          "LUKE.1.49:3"
+        ],
+        "o": [
+          "marianus:758815",
+          "marianus:758816"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.49:4"
+        ],
+        "o": [
+          "marianus:758817"
+        ],
+        "t": "forms",
+        "text": "The same word in two numbers. The old величьꙗ is plural, \"great things\", like Greek μεγαλεῖα. Today's вели́чїе is singular, \"greatness\".",
+        "more": "Codex Zographensis has the singular too: величие ([Luke 1:49](read:LUKE.1.49@zogr)).",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.49:5"
+        ],
+        "o": [
+          "marianus:758818"
+        ],
+        "t": "sound",
+        "text": "The same form, \"he that is mighty\". The old ending -ꙑ is short for -ꙑи, and today's text writes it -ый. Today's text also has ь where the old text has ъ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.49:7"
+        ],
+        "o": [
+          "marianus:583763"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.50": [
+      {
+        "n": [
+          "LUKE.1.50:1",
+          "LUKE.1.50:3",
+          "LUKE.1.50:8"
+        ],
+        "o": [
+          "marianus:583767",
+          "marianus:583769",
+          "marianus:583776"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.50:2"
+        ],
+        "o": [
+          "marianus:583768"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.50:5",
+          "LUKE.1.50:6"
+        ],
+        "o": [
+          "marianus:583771",
+          "marianus:583772",
+          "marianus:583773"
+        ],
+        "t": "forms",
+        "text": "Two wordings of \"from generation to generation\". The old text says \"to generation and generation\". Today's says \"to generations of generations\", like the Greek shown beside the verse: εἰς γενεὰς γενεῶν.",
+        "more": "The old wording is also the psalter's: въ родъ и родъ ([Psalm 32:11](read:PS.32.11@psal-sin)).",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.50:7"
+        ],
+        "o": [
+          "marianus:583774",
+          "marianus:583775"
+        ],
+        "t": "sound",
+        "text": "The same form, \"them that fear\", with the old ending -иимъ drawn together. Today's text writes -ымъ after щ in the dative plural, and joins сѧ to the verb.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.51": [
+      {
+        "n": [
+          "LUKE.1.51:1"
+        ],
+        "o": [
+          "marianus:583778"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:2"
+        ],
+        "o": [
+          "marianus:583779"
+        ],
+        "t": "sound",
+        "text": "The same form, \"strength\". Between two consonants the old text writes р with ъ after it, and today's has е before it, the way Russian speech came to say such words. Today's text also writes ꙋ for the old nasal ѫ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:3"
+        ],
+        "o": [
+          "marianus:583780"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:4",
+          "LUKE.1.51:7"
+        ],
+        "o": [
+          "marianus:583781",
+          "marianus:583785"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:5"
+        ],
+        "o": [
+          "marianus:583783"
+        ],
+        "t": "sound",
+        "text": "The same form, \"he hath scattered\". Codex Marianus has а in this word, растачи; today's text has о.",
+        "more": "Codex Zographensis has о as well: расточи ([Luke 1:51](read:LUKE.1.51@zogr)).",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:6"
+        ],
+        "o": [
+          "marianus:583784"
+        ],
+        "t": "sound",
+        "text": "The same form, \"the proud\". Between two consonants the old text writes р with ъ after it, and today's has о before it, as in Russian speech. Today's text also writes ѧ for the old nasal ѩ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:8"
+        ],
+        "o": [
+          "marianus:583786"
+        ],
+        "t": "sound",
+        "text": "The same form, \"heart\". Between two consonants the old text writes р with ъ after it, and today's has е before it, as in Russian speech. Today's text also leaves out the short vowel ъ before ц.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.51:9"
+        ],
+        "o": [
+          "marianus:583787"
+        ],
+        "is": "accents",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.52": [
+      {
+        "n": [
+          "LUKE.1.52:1",
+          "LUKE.1.52:3",
+          "LUKE.1.52:6"
+        ],
+        "o": [
+          "marianus:583789",
+          "marianus:583791",
+          "marianus:583795"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.52:2"
+        ],
+        "o": [
+          "marianus:583790"
+        ],
+        "t": "sound",
+        "text": "The same form, \"the mighty\". Today's text writes ь where the old has ъ, and ѧ for the old nasal ѩ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.52:4"
+        ],
+        "o": [
+          "marianus:583792"
+        ],
+        "is": "pre",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.52:5"
+        ],
+        "o": [
+          "marianus:583794"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.52:7"
+        ],
+        "o": [
+          "marianus:583796"
+        ],
+        "t": "sound",
+        "text": "The same form, \"them of low degree\". Today's text has смир- for the old съмѣр-, as in смире́нїе in verse 48, and writes ѧ for the old nasal ѩ.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.53": [
+      {
+        "n": [
+          "LUKE.1.53:1",
+          "LUKE.1.53:5"
+        ],
+        "o": [
+          "marianus:583798",
+          "marianus:583803",
+          "marianus:583804"
+        ],
+        "t": "forms",
+        "text": "The same words, \"the hungry\" and \"the rich\", with another ending. The old soft ending -ѧѩ is today's -ыѧ, the one that hard adjectives have, as in си̑льныѧ, \"the mighty\".",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.53:2"
+        ],
+        "o": [
+          "marianus:583799"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.53:3",
+          "LUKE.1.53:4"
+        ],
+        "o": [
+          "marianus:583800",
+          "marianus:583802"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.53:6"
+        ],
+        "o": [
+          "marianus:583805"
+        ],
+        "t": "sound",
+        "text": "The same form, \"he hath sent away\". Today's text writes the prefix отъ- with the sign ѿ, which church readers say as ot.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.53:7"
+        ],
+        "o": [
+          "marianus:583806"
+        ],
+        "t": "forms",
+        "text": "The same word, \"empty\", in the accusative plural. The old тъштѧ has the soft ending -ѧ; today's тщы̀ has -ы, the hard one.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.54": [
+      {
+        "n": [
+          "LUKE.1.54:1"
+        ],
+        "o": [
+          "marianus:583808"
+        ],
+        "t": "words",
+        "text": "Two verbs made from \"to take\", with different prefixes: the old приѩти, and today's with вос- before при-. Here both say \"he hath holpen\", for Greek ἀντελάβετο.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.54:2"
+        ],
+        "o": [
+          "marianus:583809"
+        ],
+        "t": "sound",
+        "text": "The same form of the name Israel, written short in both. Its last letter is ya: Glagolitic has one letter for yat and ya, and the edition prints it as ѣ; today's text writes ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.54:3",
+          "LUKE.1.54:4"
+        ],
+        "o": [
+          "marianus:583810",
+          "marianus:583811"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.54:5"
+        ],
+        "o": [
+          "marianus:583813"
+        ],
+        "t": "sound",
+        "text": "The same form, \"to remember\". Codex Marianus nearly always writes this verb with ѣ, помѣн-; today's text has ѧ. Today's text also writes ꙋ for the old nasal ѫ.",
+        "more": "The Sinai Psalter has both spellings, about equally often.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.54:6"
+        ],
+        "o": [
+          "marianus:583814"
+        ],
+        "t": "forms",
+        "text": "The same word in two cases. After \"to remember\" the old text has the accusative, милость, and today's the genitive, read in full ми́лости, like the Greek: ἐλέους.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 1.55": [
+      {
+        "n": [
+          "LUKE.1.55:1",
+          "LUKE.1.55:7",
+          "LUKE.1.55:8",
+          "LUKE.1.55:9",
+          "LUKE.1.55:11"
+        ],
+        "o": [
+          "marianus:583816",
+          "marianus:583823",
+          "marianus:583824",
+          "marianus:583825",
+          "marianus:583827"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.55:2"
+        ],
+        "o": [
+          "marianus:583817"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.55:3",
+          "LUKE.1.55:4"
+        ],
+        "o": [
+          "marianus:583818",
+          "marianus:583819"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.55:5"
+        ],
+        "o": [
+          "marianus:583820"
+        ],
+        "t": "sound",
+        "text": "The same form, \"our\", with another letter after ш. In today's spelling ы after ш marks the plural here, where the singular has и. The two sound alike.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.1.55:6"
+        ],
+        "o": [
+          "marianus:583822"
+        ],
+        "t": "sound",
+        "text": "The same form of the name Abraham. Today's text writes а twice, as Greek does in Ἀβραάμ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ]
+  }
+}

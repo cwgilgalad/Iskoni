@@ -1,0 +1,1028 @@
+{
+  "schema": 1,
+  "n": 9,
+  "cited": [
+    {
+      "text": "шт",
+      "why": "two letters that write one soft sound, not a word"
+    },
+    {
+      "text": "жд",
+      "why": "two letters that write one soft sound, not a word"
+    },
+    {
+      "text": "мꙑсль",
+      "why": "the dictionary form (Словарь старославянского языка), in none of the data's texts in this form"
+    },
+    {
+      "text": "гръдъ",
+      "why": "the dictionary form (Словарь старославянского языка), in none of the data's texts in this form"
+    }
+  ],
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "Nouns such as отьць, \"father\", and землꙗ, \"earth\", are **soft**: their last consonant is soft, and it changes the vowel of many endings. рабъ has рабомь, but отьць has отъцемь; вода has водꙑ, but землꙗ has землѩ. The cases and their uses stay the same. A third group, the **i-stems**, such as милость, \"mercy\", has -и in most forms. This chapter sets all three side by side."
+      },
+      {
+        "h": "Hard and soft"
+      },
+      {
+        "p": "The consonants ц, ч, ш, ж, шт and жд are soft, and so is any consonant with a y sound after it, as in землꙗ and море, \"sea\". After a soft consonant these vowels change:"
+      },
+      {
+        "table": {
+          "caption": "The vowel of the ending",
+          "head": [
+            "Hard",
+            "Soft",
+            "For example"
+          ],
+          "rows": [
+            [
+              "о",
+              "е",
+              "рабомъ, отъцемъ"
+            ],
+            [
+              "ъ",
+              "ь",
+              "рабъ, отьць"
+            ],
+            [
+              "ѣ",
+              "и",
+              "водѣ, земли"
+            ],
+            [
+              "ꙑ",
+              "ѩ or ѧ",
+              "водꙑ, землѩ"
+            ],
+            [
+              "ꙑ, instrumental plural",
+              "и",
+              "рабꙑ, отьци"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Neuter nouns in -е, like море, are the soft partners of nouns in -о: по морю, \"on the sea\" ([Matthew 14:25](read:MATT.14.25@marianus)), при мори, \"by the sea side\" ([Matthew 13:1](read:MATT.13.1@marianus)). So are the many nouns in -ие, like съмѣрение, \"low estate\"."
+      },
+      {
+        "table": {
+          "caption": "Masculine nouns",
+          "head": [
+            "",
+            "рабъ, \"servant\", hard",
+            "отьць, \"father\", soft"
+          ],
+          "rows": [
+            [
+              "Nominative singular",
+              "рабъ",
+              "отьць"
+            ],
+            [
+              "Genitive singular",
+              "раба",
+              "отъца"
+            ],
+            [
+              "Dative singular",
+              "рабоу",
+              "отьцю"
+            ],
+            [
+              "Instrumental singular",
+              "рабомь",
+              "отъцемь"
+            ],
+            [
+              "Nominative plural",
+              "раби",
+              "отьци"
+            ],
+            [
+              "Genitive plural",
+              "рабъ",
+              "отьць"
+            ],
+            [
+              "Dative plural",
+              "рабомъ",
+              "отъцемъ"
+            ],
+            [
+              "Instrumental plural",
+              "рабꙑ",
+              "отьци"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental",
+                  "number": "plural"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L2dea3349da"
+              },
+              {
+                "l": "L18ab257755"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The manuscripts mix ъ and ь before the ц: отъца and отьца are one form. The locative of отьць is отьци: въ отьци, \"in the Father\" ([John 14:10](read:JOHN.14.10@marianus))."
+      },
+      {
+        "table": {
+          "caption": "Feminine nouns in -а and -ꙗ, singular",
+          "head": [
+            "",
+            "вода, \"water\", hard",
+            "землꙗ, \"earth\", soft"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "вода",
+              "землꙗ"
+            ],
+            [
+              "Accusative",
+              "водѫ",
+              "землѭ"
+            ],
+            [
+              "Genitive",
+              "водꙑ",
+              "землѩ"
+            ],
+            [
+              "Dative",
+              "водѣ",
+              "земли"
+            ],
+            [
+              "Locative",
+              "водѣ",
+              "земли"
+            ],
+            [
+              "Instrumental",
+              "водоѭ",
+              "землеѭ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "locative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental",
+                  "number": "singular"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L498c27f048"
+              },
+              {
+                "l": "L72dc459e3e"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "доуша, \"soul\", follows the same soft pattern: доушѫ, доуши, доушеѭ. Codex Marianus often writes ѣ for ꙗ, because Glagolitic has one letter for both, so you will meet землѣ for землꙗ."
+      },
+      {
+        "h": "The i-stems"
+      },
+      {
+        "p": "These nouns end in -ь too, and most of them are feminine. Their genitive, dative and locative singular are all in -и."
+      },
+      {
+        "table": {
+          "caption": "милость, \"mercy\", in the singular; заповѣдь, \"commandment\", in the plural",
+          "head": [
+            "",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "милость",
+              "заповѣди"
+            ],
+            [
+              "Accusative",
+              "милость",
+              "заповѣди"
+            ],
+            [
+              "Genitive",
+              "милости",
+              "заповѣдеи"
+            ],
+            [
+              "Dative",
+              "милости",
+              "заповѣдемъ"
+            ],
+            [
+              "Locative",
+              "милости",
+              "заповѣдехъ"
+            ],
+            [
+              "Instrumental",
+              "милостьѭ",
+              "—"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "locative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L231b6b4805",
+                "grammar": {
+                  "number": "singular"
+                }
+              },
+              {
+                "l": "L1eabeded18",
+                "grammar": {
+                  "number": "plural"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The manuscripts write -ьѭ or -иѭ in the instrumental, and -еи or -ии in the genitive plural. The dash stands for a form that this app's old texts lack; людьми, \"people\", shows the ending ([Luke 24:19](read:LUKE.24.19@marianus))."
+      },
+      {
+        "p": "A few i-stems are masculine, like пѫть, \"way\", and людие, \"people\", which is always plural. The nominative doesn't tell you which kind a noun in -ь is, but the genitive does: отьць has отъца, and пѫть has пѫти. господь, \"Lord\", mixes the kinds: its genitive is often господа."
+      },
+      {
+        "h": "In the Song of the Theotokos"
+      },
+      {
+        "example": {
+          "c": "LUKE 1",
+          "from": 51,
+          "ms": "marianus",
+          "mark": [
+            "marianus:583780",
+            "marianus:583785"
+          ]
+        },
+        "note": "Both marked nouns are instrumental: \"with his arm\" and \"in the imagination\", or thought. мꙑшъцеѭ is soft, with -еѭ for -оѭ. мꙑслиѭ, from мꙑсль, is an i-stem."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 1",
+      "from": 46,
+      "to": 55,
+      "ms": "marianus",
+      "text": "Apart from the names and господь, six nouns here are soft: one each in verses 46, 48, 49 and 55, and two in verse 51. Find them.",
+      "answers": [
+        "marianus:583726",
+        "marianus:583743",
+        "marianus:758817",
+        "marianus:583780",
+        "marianus:583786",
+        "marianus:583819"
+      ],
+      "why": "доуша and мꙑшъцеѭ are feminine, like землꙗ. съмѣрение, величьꙗ and сръдъца are neuter, like море. отъцемъ is masculine. милость and мꙑслиѭ are i-stems, with -и in most forms.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583726"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583743"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:758817"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583768"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583780"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583785"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583786"
+    },
+    {
+      "c": "LUKE 1",
+      "t": "marianus:583819"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "arm-and-thought",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"He hath shewed strength with his arm; he hath scattered the proud in the imagination of their hearts.\" Two nouns here are instrumental. Tap them.",
+      "show": {
+        "c": "LUKE 1",
+        "from": 51,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:583780",
+        "marianus:583785"
+      ],
+      "why": "мꙑшъцеѭ is a soft noun, with -еѭ where вода has -оѭ. мꙑслиѭ is an i-stem, with -иѭ.",
+      "wrong": [
+        {
+          "t": "marianus:583781",
+          "why": "своеѭ, \"his\", is instrumental too, but it isn't a noun. It goes with мꙑшъцеѭ."
+        },
+        {
+          "t": "marianus:583779",
+          "why": "дръжавѫ is accusative: the strength is what he shewed."
+        }
+      ],
+      "other": "The instrumental of these nouns ends in -ѭ."
+    },
+    {
+      "id": "from-the-earth",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "вода has водꙑ, \"of water\". Type \"of the earth\", from землꙗ.",
+      "about": {
+        "l": "L72dc459e3e",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "землѩ",
+        "землѧ"
+      ],
+      "why": "Where a hard noun has -ꙑ, a soft one has a nasal vowel: землѩ, which some manuscripts write землѧ.",
+      "wrong": [
+        {
+          "text": "землѭ",
+          "why": "That is the accusative."
+        }
+      ],
+      "other": "The soft partner of -ꙑ is a nasal vowel."
+    },
+    {
+      "id": "to-my-soul",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And I will say to my soul, Soul, thou hast much goods…\" What form is доуши?",
+      "show": {
+        "c": "LUKE 12",
+        "from": 19,
+        "ms": "marianus",
+        "mark": [
+          "marianus:594390"
+        ]
+      },
+      "options": [
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "He speaks to it. A hard noun would have -ѣ here."
+        },
+        {
+          "text": "Locative singular",
+          "grammar": {
+            "case": "locative",
+            "number": "singular"
+          },
+          "why": "The locative looks the same, but it needs a preposition with most verbs, and no place is meant."
+        },
+        {
+          "text": "Nominative singular",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular"
+          },
+          "why": "That is доуша."
+        }
+      ]
+    },
+    {
+      "id": "on-the-sea",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"Jesus went unto them, walking on the sea.\" по takes the dative here. Why is it морю, when дѣло has дѣлоу?",
+      "show": {
+        "c": "MATT 14",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:570922"
+        ]
+      },
+      "options": [
+        {
+          "text": "море is soft, and дѣло is hard.",
+          "right": true,
+          "why": "After a soft consonant the ending -оу is written -ю."
+        },
+        {
+          "text": "море is feminine.",
+          "why": "It is neuter, like дѣло."
+        },
+        {
+          "text": "морю is plural.",
+          "why": "It is singular: one sea."
+        }
+      ]
+    },
+    {
+      "id": "greek-seats",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does прѣстолъ render in \"from their seats\"?",
+      "show": {
+        "c": "LUKE 1",
+        "from": 52,
+        "ms": "marianus",
+        "mark": [
+          "marianus:583792"
+        ]
+      },
+      "options": [
+        {
+          "text": "θρόνων",
+          "right": true,
+          "why": "It is the genitive plural of θρόνος, \"throne\", after ἀπό, \"from\". прѣстолъ is genitive plural too."
+        },
+        {
+          "text": "δυνάστας",
+          "why": "That is \"the mighty\", силънꙑѩ."
+        },
+        {
+          "text": "ταπεινούς",
+          "why": "That is \"them of low degree\", съмѣренꙑѩ."
+        }
+      ]
+    },
+    {
+      "id": "with-joy",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And they … returned to Jerusalem with great joy.\" What form is радостиѭ?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 52,
+        "ms": "marianus",
+        "mark": [
+          "marianus:817608"
+        ]
+      },
+      "options": [
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "съ, \"with\", takes it, and i-stems have -иѭ or -ьѭ."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "That is радость, like the nominative."
+        },
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "why": "That is радости."
+        }
+      ]
+    },
+    {
+      "id": "keep-commandments",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"If ye love me, keep my commandments.\" Type \"commandments\", from заповѣдь.",
+      "about": {
+        "l": "L1eabeded18",
+        "grammar": {
+          "case": "accusative",
+          "number": "plural"
+        }
+      },
+      "answers": [
+        "заповѣди"
+      ],
+      "why": "It is the accusative plural, the thing kept. In feminine i-stems it looks like the nominative plural.",
+      "wrong": [
+        {
+          "text": "заповѣдь",
+          "why": "That is the singular."
+        },
+        {
+          "text": "заповѣдеи",
+          "why": "That is the genitive plural, \"of the commandments\"."
+        }
+      ],
+      "other": "Nearly every plain form of an i-stem ends in -и."
+    },
+    {
+      "id": "translate-song",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Translate: величитъ доуша моꙗ господа и въздрадова сѧ доухъ мои о бѕ҃ѣ съпасѣ моемь.",
+      "show": {
+        "c": "LUKE 1",
+        "from": 46,
+        "to": 47,
+        "ms": "marianus"
+      },
+      "model": "My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour.",
+      "why": "доуша and доухъ are the subjects. господа is the object. о with the locative tells in whom she rejoices. The model is the King James Version's wording."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-arm",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "What form is мꙑшъцеѭ in \"with his arm\"?",
+      "show": {
+        "c": "LUKE 1",
+        "from": 51,
+        "ms": "marianus",
+        "mark": [
+          "marianus:583780"
+        ]
+      },
+      "review": {
+        "c": "LUKE 1",
+        "t": "marianus:583780"
+      },
+      "options": [
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "A soft noun has -еѭ where a hard one has -оѭ."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "The accusative of мꙑшьца ends in -ѫ."
+        },
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "why": "The dative of мꙑшьца ends in -и."
+        }
+      ]
+    },
+    {
+      "id": "check-to-the-sea",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"And … said unto the sea, Peace, be still.\" Type \"to the sea\" in one word, from море.",
+      "review": {
+        "l": "L6c7edde402"
+      },
+      "about": {
+        "l": "L6c7edde402",
+        "grammar": {
+          "case": "dative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "морю"
+      ],
+      "why": "It is the dative, with -ю where дѣло has -оу.",
+      "wrong": [
+        {
+          "text": "мори",
+          "why": "That is the locative, as in при мори, \"by the sea\"."
+        },
+        {
+          "text": "море",
+          "why": "That is the nominative or the accusative."
+        }
+      ],
+      "other": "Think of the dative дѣлоу, and make it soft."
+    },
+    {
+      "id": "check-of-mercy",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which form of милость can mean \"of mercy\"?",
+      "review": {
+        "l": "L231b6b4805"
+      },
+      "about": {
+        "l": "L231b6b4805",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "милости",
+          "right": true,
+          "why": "The genitive of an i-stem ends in -и."
+        },
+        {
+          "text": "милость",
+          "why": "That is the nominative or the accusative."
+        },
+        {
+          "text": "милостьѭ",
+          "why": "That is \"with mercy\"."
+        }
+      ]
+    },
+    {
+      "id": "check-earth-soft",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "водѣ is to вода as … is to землꙗ. Which form is it?",
+      "review": {
+        "l": "L72dc459e3e"
+      },
+      "about": {
+        "l": "L72dc459e3e",
+        "grammar": {
+          "case": "locative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "земли",
+          "right": true,
+          "why": "Where a hard noun has -ѣ, a soft one has -и."
+        },
+        {
+          "text": "землѩ",
+          "why": "That goes with водꙑ."
+        },
+        {
+          "text": "землѭ",
+          "why": "That goes with водѫ."
+        }
+      ]
+    },
+    {
+      "id": "check-mercy-find",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"And his mercy is on them that fear him from generation to generation.\" Tap the i-stem.",
+      "show": {
+        "c": "LUKE 1",
+        "from": 50,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:583768"
+      ],
+      "review": {
+        "l": "L231b6b4805"
+      },
+      "why": "милость is an i-stem: its genitive is милости.",
+      "wrong": [
+        {
+          "t": "marianus:583771",
+          "why": "родъ is a hard noun, like рабъ."
+        },
+        {
+          "t": "marianus:583773",
+          "why": "родъ is a hard noun, like рабъ."
+        }
+      ],
+      "other": "Look for a noun in -ь."
+    },
+    {
+      "id": "check-fathers",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"As he spake to our fathers…\" What form is отъцемъ?",
+      "show": {
+        "c": "LUKE 1",
+        "from": 55,
+        "ms": "marianus",
+        "mark": [
+          "marianus:583819"
+        ]
+      },
+      "review": {
+        "c": "LUKE 1",
+        "t": "marianus:583819"
+      },
+      "options": [
+        {
+          "text": "Dative plural",
+          "grammar": {
+            "case": "dative",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "It follows къ, \"to\", and нашимъ, \"our\", goes with it."
+        },
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "why": "That form is written nearly alike, but къ takes the dative."
+        },
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "why": "That is отьць or отецъ, and къ takes the dative."
+        }
+      ]
+    },
+    {
+      "id": "check-way",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "The genitive of пѫть, \"way\", is пѫти. What does that tell you?",
+      "review": {
+        "l": "Lab68be5993"
+      },
+      "options": [
+        {
+          "text": "пѫть is an i-stem.",
+          "right": true,
+          "why": "A soft noun like отьць has -а in the genitive: отъца."
+        },
+        {
+          "text": "пѫть is declined like отьць.",
+          "why": "Then its genitive would end in -а or -ꙗ."
+        },
+        {
+          "text": "пѫть is plural.",
+          "why": "It is singular. пѫти can be plural too, but here it is \"of the way\"."
+        }
+      ]
+    },
+    {
+      "id": "check-in-father",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"I am in the Father.\" What does въ отьци show?",
+      "show": {
+        "c": "JOHN 14",
+        "from": 10,
+        "ms": "marianus",
+        "mark": [
+          "marianus:616585",
+          "marianus:616586"
+        ]
+      },
+      "review": {
+        "l": "L18ab257755"
+      },
+      "options": [
+        {
+          "text": "въ with the locative, \"in\"",
+          "right": true,
+          "why": "The locative of a soft noun ends in -и, where рабъ has -ѣ."
+        },
+        {
+          "text": "въ with the accusative, \"into\"",
+          "why": "No movement is meant, and a person's accusative is отъца."
+        },
+        {
+          "text": "The plural, \"in the fathers\"",
+          "why": "отьци can be \"fathers\", but as the subject or the instrumental, and not after въ, \"in\"."
+        }
+      ]
+    },
+    {
+      "id": "check-soul",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"…with all thy soul.\" Type \"with … soul\" in one word, from доуша.",
+      "review": {
+        "l": "L869702ae60"
+      },
+      "about": {
+        "l": "L869702ae60",
+        "grammar": {
+          "case": "instrumental",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "доушеѭ"
+      ],
+      "why": "The soft partner of -оѭ is -еѭ.",
+      "wrong": [
+        {
+          "text": "доушѫ",
+          "why": "That is the accusative."
+        },
+        {
+          "text": "доуши",
+          "why": "That is the dative or the locative."
+        }
+      ],
+      "other": "Think of водоѭ, and make it soft."
+    },
+    {
+      "id": "check-proud",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "растачи гръдꙑѩ: whom did he scatter?",
+      "show": {
+        "c": "LUKE 1",
+        "from": 51,
+        "ms": "marianus",
+        "mark": [
+          "marianus:583783",
+          "marianus:583784"
+        ]
+      },
+      "review": {
+        "l": "Lada928bf76"
+      },
+      "options": [
+        {
+          "text": "the proud",
+          "right": true,
+          "why": "гръдъ is \"proud\"."
+        },
+        {
+          "text": "the hungry",
+          "why": "That is алчѫштѧѩ, in verse 53."
+        },
+        {
+          "text": "the mighty",
+          "why": "That is силънꙑѩ, in verse 52."
+        }
+      ]
+    }
+  ]
+}

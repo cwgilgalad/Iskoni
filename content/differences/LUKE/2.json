@@ -1,0 +1,2062 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 2",
+  "verses": {
+    "LUKE 2.8": [
+      {
+        "n": [
+          "LUKE.2.8:1",
+          "LUKE.2.8:6",
+          "LUKE.2.8:8",
+          "LUKE.2.8:12",
+          "LUKE.2.8:13"
+        ],
+        "o": [
+          "marianus:584320",
+          "marianus:584325",
+          "marianus:584328",
+          "marianus:584332",
+          "marianus:584333"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:2"
+        ],
+        "o": [
+          "marianus:584322"
+        ],
+        "is": "shepherds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:3"
+        ],
+        "o": [
+          "marianus:584321"
+        ],
+        "t": "forms",
+        "text": "The same form, \"they were\". Today's text has the shorter imperfect ending, бѣ́хꙋ for бѣахѫ, and ꙋ for the old nasal ѫ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:5"
+        ],
+        "o": [
+          "marianus:584324"
+        ],
+        "t": "words",
+        "text": "Two ways to say \"the same\". Both add a particle to \"that\": the old text -жде, today's же.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:7"
+        ],
+        "o": [
+          "marianus:584327"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:9"
+        ],
+        "o": [
+          "marianus:584329"
+        ],
+        "t": "sound",
+        "text": "The same form, \"keeping\". Today's text writes е for the old ѣ after р, and ꙋ for the old nasal ѫ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:10"
+        ],
+        "o": [
+          "marianus:584330"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:11"
+        ],
+        "o": [
+          "marianus:584331"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.8:14"
+        ],
+        "o": [
+          "marianus:584334"
+        ],
+        "is": "instr",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.9": [
+      {
+        "n": [
+          "LUKE.2.9:1",
+          "LUKE.2.9:2",
+          "LUKE.2.9:5",
+          "LUKE.2.9:7",
+          "LUKE.2.9:8",
+          "LUKE.2.9:9",
+          "LUKE.2.9:13"
+        ],
+        "o": [
+          "marianus:584336",
+          "marianus:584337",
+          "marianus:584340",
+          "marianus:584342",
+          "marianus:584344",
+          "marianus:584345",
+          "marianus:584350"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:3"
+        ],
+        "o": [
+          "marianus:584338"
+        ],
+        "is": "angel",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:4"
+        ],
+        "o": [
+          "marianus:584339"
+        ],
+        "t": "sound",
+        "text": "The same word, \"of the Lord\", written short in both texts. Today's text has full е before the last letter, where the old word had a short vowel.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:6"
+        ],
+        "o": [
+          "marianus:584341"
+        ],
+        "t": "sound",
+        "text": "The same word, \"upon\". Codex Marianus writes вь here for въ, which is also today's spelling.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:10"
+        ],
+        "o": [
+          "marianus:584346"
+        ],
+        "t": "sound",
+        "text": "The same word, \"of the Lord\", written short in both texts. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:11"
+        ],
+        "o": [
+          "marianus:584347"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:12"
+        ],
+        "o": [
+          "marianus:584348"
+        ],
+        "t": "forms",
+        "text": "The same word, \"them\", as the object. The old ѩ is its own accusative form. Today's и҆̀хъ is the genitive, which stands for the object when it is people.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:14"
+        ],
+        "o": [
+          "marianus:584351",
+          "marianus:584352"
+        ],
+        "t": "sound",
+        "text": "The same form, \"they were afraid\". Today's text writes ѧ for ꙗ inside the word and -ша for the old nasal ending -шѧ, and joins сѧ to the verb.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:15"
+        ],
+        "o": [
+          "marianus:584353"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.9:16"
+        ],
+        "o": [
+          "marianus:584354"
+        ],
+        "t": "forms",
+        "text": "The same form, \"great\", in the instrumental. The old text has the short ending, -емь, and today's the long one, -имъ.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.10": [
+      {
+        "n": [
+          "LUKE.2.10:1",
+          "LUKE.2.10:2",
+          "LUKE.2.10:3",
+          "LUKE.2.10:7",
+          "LUKE.2.10:10",
+          "LUKE.2.10:11",
+          "LUKE.2.10:13",
+          "LUKE.2.10:16"
+        ],
+        "o": [
+          "marianus:584356",
+          "marianus:584357",
+          "marianus:584358",
+          "marianus:787686",
+          "marianus:787689",
+          "marianus:787690",
+          "marianus:787692",
+          "marianus:787695"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.10:4"
+        ],
+        "o": [
+          "marianus:584359"
+        ],
+        "is": "angel",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.10:6"
+        ],
+        "o": [
+          "marianus:584361",
+          "marianus:584362"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.10:9"
+        ],
+        "o": [
+          "marianus:787688"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"to bring good tidings\", both made from благъ, \"good\", and вѣсть, \"news\", as Greek εὐαγγελίζομαι is made from \"good\" and \"message\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.10:12",
+          "LUKE.2.10:14"
+        ],
+        "o": [
+          "marianus:787691",
+          "marianus:787693"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.10:15"
+        ],
+        "o": [
+          "marianus:787694"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.11": [
+      {
+        "n": [
+          "LUKE.2.11:1",
+          "LUKE.2.11:3",
+          "LUKE.2.11:6",
+          "LUKE.2.11:11"
+        ],
+        "o": [
+          "marianus:787696",
+          "marianus:787699",
+          "marianus:787702",
+          "marianus:787707"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:2"
+        ],
+        "o": [
+          "marianus:787697",
+          "marianus:787698"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:4",
+          "LUKE.2.11:10"
+        ],
+        "o": [
+          "marianus:787700",
+          "marianus:787706"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:5"
+        ],
+        "o": [
+          "marianus:787701"
+        ],
+        "t": "sound",
+        "text": "The same word, \"Saviour\". Today's text leaves out the short vowel ъ, which speech lost, and writes the word short, under a titlo.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:7"
+        ],
+        "o": [
+          "marianus:787703"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:8"
+        ],
+        "o": [
+          "marianus:787704"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:9"
+        ],
+        "o": [
+          "marianus:787705"
+        ],
+        "t": "sound",
+        "text": "The same word, \"Lord\", written short in both texts. Today's text ends it in ь; Codex Marianus has ъ here, though it usually has ь too.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.11:12"
+        ],
+        "o": [
+          "marianus:787708"
+        ],
+        "t": "sound",
+        "text": "The same form, \"of David\", an adjective made from the name. Both texts write it short; in full the old one is давꙑдовѣ. Today's text has и in this name where the old one has ꙑ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.12": [
+      {
+        "n": [
+          "LUKE.2.12:1",
+          "LUKE.2.12:2",
+          "LUKE.2.12:3",
+          "LUKE.2.12:4",
+          "LUKE.2.12:5",
+          "LUKE.2.12:10"
+        ],
+        "o": [
+          "marianus:584392",
+          "marianus:584393",
+          "marianus:584394",
+          "marianus:584395",
+          "marianus:584397",
+          "marianus:584402"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.12:6",
+          "LUKE.2.12:7",
+          "LUKE.2.12:8"
+        ],
+        "o": [
+          "marianus:584398",
+          "marianus:584399",
+          "marianus:584400"
+        ],
+        "is": "object",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.13": [
+      {
+        "n": [
+          "LUKE.2.13:1",
+          "LUKE.2.13:7",
+          "LUKE.2.13:11"
+        ],
+        "o": [
+          "marianus:584404",
+          "marianus:584410",
+          "marianus:584415"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:2"
+        ],
+        "o": [
+          "marianus:584405"
+        ],
+        "t": "sound",
+        "text": "The same word, \"suddenly\". Today's text leaves out the short vowel ъ, has one а for the old two, and writes ꙋ for the old nasal ѫ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:3"
+        ],
+        "o": [
+          "marianus:584406"
+        ],
+        "t": "sound",
+        "text": "The same form, \"there was\". The old manuscripts write -тъ, and today's text -ть, as in є҆́сть, \"is\".",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:4",
+          "LUKE.2.13:6"
+        ],
+        "o": [
+          "marianus:584407",
+          "marianus:584409"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:5"
+        ],
+        "o": [
+          "marianus:584408"
+        ],
+        "is": "angel",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:8"
+        ],
+        "o": [
+          "marianus:584411"
+        ],
+        "is": "heavenly",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:9"
+        ],
+        "o": [
+          "marianus:584413"
+        ],
+        "t": "forms",
+        "text": "The same form, \"praising\", with a short ending in the old text and a long one, -ихъ, in today's.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:10"
+        ],
+        "o": [
+          "marianus:584414"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:12"
+        ],
+        "o": [
+          "marianus:584416"
+        ],
+        "t": "sound",
+        "text": "The same form, \"saying\". The old long ending -иихъ is drawn together to -ихъ in today's text, which also writes ю for the old nasal ѭ.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.14": [
+      {
+        "n": [
+          "LUKE.2.14:1",
+          "LUKE.2.14:5",
+          "LUKE.2.14:8"
+        ],
+        "o": [
+          "marianus:584418",
+          "marianus:584423",
+          "marianus:584426"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.14:3"
+        ],
+        "o": [
+          "marianus:584420"
+        ],
+        "t": "sound",
+        "text": "The same form, \"the highest\". Today's text leaves out the short vowel that speech lost, and draws the long ending -иихъ together to -ихъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.14:4",
+          "LUKE.2.14:11"
+        ],
+        "o": [
+          "marianus:584421",
+          "marianus:584430"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.14:7"
+        ],
+        "o": [
+          "marianus:584425"
+        ],
+        "t": "sound",
+        "text": "The same form of землꙗ, \"earth\". Codex Marianus leaves out the л between м and the ending; today's text has it.",
+        "more": "The same codex has it in [John 6:21](read:JOHN.6.21@marianus): на земли.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.14:9"
+        ],
+        "o": [
+          "marianus:584428"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.14:10"
+        ],
+        "o": [
+          "marianus:584429"
+        ],
+        "is": "human",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.15": [
+      {
+        "n": [
+          "LUKE.2.15:1",
+          "LUKE.2.15:3",
+          "LUKE.2.15:6",
+          "LUKE.2.15:8",
+          "LUKE.2.15:10",
+          "LUKE.2.15:14",
+          "LUKE.2.15:16",
+          "LUKE.2.15:20",
+          "LUKE.2.15:21",
+          "LUKE.2.15:28"
+        ],
+        "o": [
+          "marianus:584432",
+          "marianus:584434",
+          "marianus:584437",
+          "marianus:584440",
+          "marianus:584442",
+          "marianus:584446",
+          "marianus:584448",
+          "marianus:584455",
+          "marianus:584456",
+          "marianus:584463"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:2"
+        ],
+        "o": [
+          "marianus:584433"
+        ],
+        "t": "sound",
+        "text": "The same form, \"it came to pass\". The old manuscripts write -тъ, and today's text -ть, as in є҆́сть, \"is\".",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:4"
+        ],
+        "o": [
+          "marianus:584435"
+        ],
+        "is": "osha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:5"
+        ],
+        "o": [
+          "marianus:584436"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:9"
+        ],
+        "o": [
+          "marianus:584438"
+        ],
+        "is": "angel",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:11"
+        ],
+        "o": [
+          "marianus:584443"
+        ],
+        "t": "sound",
+        "text": "The same form, \"men\". The old manuscripts have чловѣци; today's text has челов-, the form of Russian speech, and writes -цы, because ц had become hard.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:12"
+        ],
+        "o": [
+          "marianus:584444"
+        ],
+        "is": "shepherds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:13"
+        ],
+        "o": [
+          "marianus:584445"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:15"
+        ],
+        "o": [
+          "marianus:584447"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:17"
+        ],
+        "o": [
+          "marianus:584450"
+        ],
+        "t": "sound",
+        "text": "The same form, \"let us go\", from прѣ- and ити, \"to go\". Today's text writes е for the old ѣ in both places.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:584451"
+        ],
+        "t": "text",
+        "text": "The old text has оубо, \"now, then\", for the Greek δή. Today's text leaves it out, though the Greek shown beside the verse has the word.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:19"
+        ],
+        "o": [
+          "marianus:584453"
+        ],
+        "t": "sound",
+        "text": "The same name, Bethlehem. Today's text writes ѳ, as Greek writes θ in Βηθλέεμ. Church readers say ѳ as f.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:22"
+        ],
+        "o": [
+          "marianus:584457"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:23"
+        ],
+        "o": [
+          "marianus:584458"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:24"
+        ],
+        "o": [
+          "marianus:584459"
+        ],
+        "t": "sound",
+        "text": "The same form, \"which is come to pass\". Today's text leaves out the short vowel ъ, and draws the ending together.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:25"
+        ],
+        "o": [
+          "marianus:584461"
+        ],
+        "t": "forms",
+        "text": "The same word, \"which\", as the object. The old иже has the nominative's form; today's є҆го́же has the genitive's.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:26"
+        ],
+        "o": [
+          "marianus:584464"
+        ],
+        "t": "sound",
+        "text": "The same word, \"Lord\", written short in both texts, and at two places in the sentence: last in the old text, before the verb in today's, as in the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.15:27"
+        ],
+        "o": [
+          "marianus:584462"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.16": [
+      {
+        "n": [
+          "LUKE.2.16:1",
+          "LUKE.2.16:4",
+          "LUKE.2.16:8",
+          "LUKE.2.16:10",
+          "LUKE.2.16:14"
+        ],
+        "o": [
+          "marianus:584466",
+          "marianus:584471",
+          "marianus:584475",
+          "marianus:584478",
+          "marianus:584482"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.16:2",
+          "LUKE.2.16:5"
+        ],
+        "o": [
+          "marianus:584467",
+          "marianus:584472"
+        ],
+        "is": "osha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.16:3"
+        ],
+        "o": [
+          "marianus:584468",
+          "marianus:584469"
+        ],
+        "t": "words",
+        "text": "Two renderings of the Greek σπεύσαντες, \"making haste\". The old подвигъше сѧ is \"having stirred themselves\"; today's is \"having hurried\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.16:6"
+        ],
+        "o": [
+          "marianus:584473"
+        ],
+        "is": "mary",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.16:9"
+        ],
+        "o": [
+          "marianus:584476"
+        ],
+        "t": "sound",
+        "text": "The same name, Joseph. Codex Marianus writes it with one vowel at the start here; today's text has і҆ѡ́-, like Greek Ἰωσήφ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.16:11",
+          "LUKE.2.16:12"
+        ],
+        "o": [
+          "marianus:584479",
+          "marianus:584480"
+        ],
+        "is": "object",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.16:13"
+        ],
+        "o": [
+          "marianus:584481"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.17": [
+      {
+        "n": [
+          "LUKE.2.17:1"
+        ],
+        "o": [
+          "marianus:584484"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:3"
+        ],
+        "o": [
+          "marianus:584486"
+        ],
+        "t": "sound",
+        "text": "The same form, \"they made known\". Today's text leaves out the short vowel ъ, and writes -ша for the old nasal ending -шѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:4",
+          "LUKE.2.17:8"
+        ],
+        "o": [
+          "marianus:584487",
+          "marianus:584492"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:5"
+        ],
+        "o": [
+          "marianus:584488"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:6"
+        ],
+        "o": [
+          "marianus:584490"
+        ],
+        "t": "forms",
+        "text": "The same participle, \"which was told\", in the locative. Codex Marianus writes it short, and with a short ending; today's text has the long ending -ѣмъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:7"
+        ],
+        "o": [
+          "marianus:584491"
+        ],
+        "t": "sound",
+        "text": "The same form, \"them\", the dative plural. The scribe wrote ь at its end; the usual spelling is имъ, as in today's text.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:9"
+        ],
+        "o": [
+          "marianus:584493"
+        ],
+        "t": "forms",
+        "text": "The same case, the locative, with two endings: the old -е, and today's -и. Today's text also writes а after ч for the old nasal ѧ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.17:10"
+        ],
+        "o": [
+          "marianus:584494"
+        ],
+        "is": "instr",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.18": [
+      {
+        "n": [
+          "LUKE.2.18:1",
+          "LUKE.2.18:5"
+        ],
+        "o": [
+          "marianus:584496",
+          "marianus:584502"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:2"
+        ],
+        "o": [
+          "marianus:584497"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:3"
+        ],
+        "o": [
+          "marianus:584498"
+        ],
+        "t": "sound",
+        "text": "The same form, \"they that heard\". The old ending is spelled -еи, today's -їи, and today's text leaves out the short vowel ъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:4"
+        ],
+        "o": [
+          "marianus:584499",
+          "marianus:584500"
+        ],
+        "t": "sound",
+        "text": "The same form, \"they wondered\". Today's text writes -ша for the old nasal ending -шѧ, and joins сѧ to the verb.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:6"
+        ],
+        "o": [
+          "marianus:584503"
+        ],
+        "t": "sound",
+        "text": "The same form, \"those things which were told\". Today's text doubles the н of this participle.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:7"
+        ],
+        "o": [
+          "marianus:584504"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:8"
+        ],
+        "o": [
+          "marianus:584505"
+        ],
+        "t": "forms",
+        "text": "The same form, \"the shepherds\" in the genitive plural. The old ending is the bare -ь; today's is -ей, like that of the i-stems.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.18:10"
+        ],
+        "o": [
+          "marianus:584507"
+        ],
+        "t": "sound",
+        "text": "The same form, \"them\", the dative plural. The scribe wrote ь at its end; the usual spelling is нимъ, as in today's text.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.19": [
+      {
+        "n": [
+          "LUKE.2.19:1"
+        ],
+        "o": [
+          "marianus:584509"
+        ],
+        "is": "mary",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:3"
+        ],
+        "o": [
+          "marianus:584511"
+        ],
+        "t": "forms",
+        "text": "The same form, the imperfect, \"she kept\". The old ending has two vowels, -ааше, and today's one, -аше. Today's text also writes о for the ъ of съ-.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:4"
+        ],
+        "o": [
+          "marianus:584512"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:5"
+        ],
+        "o": [
+          "marianus:584513"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:6"
+        ],
+        "o": [
+          "marianus:584514"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:7"
+        ],
+        "o": [
+          "marianus:584515"
+        ],
+        "t": "sound",
+        "text": "The same form, \"pondering\". Today's text leaves out the short vowel ъ, and writes ю for the old nasal ѭ, and щ where the edition has ш and т.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:9"
+        ],
+        "o": [
+          "marianus:584517"
+        ],
+        "t": "sound",
+        "text": "The same form, \"heart\" in the locative. Today's text has е before р, as in Russian speech, and writes -цы, because ц had become hard.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.19:10"
+        ],
+        "o": [
+          "marianus:584518"
+        ],
+        "is": "instr",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.20": [
+      {
+        "n": [
+          "LUKE.2.20:1",
+          "LUKE.2.20:5",
+          "LUKE.2.20:8",
+          "LUKE.2.20:12",
+          "LUKE.2.20:14",
+          "LUKE.2.20:15"
+        ],
+        "o": [
+          "marianus:584520",
+          "marianus:584525",
+          "marianus:584529",
+          "marianus:584533",
+          "marianus:584536",
+          "marianus:584537"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:2"
+        ],
+        "o": [
+          "marianus:584521",
+          "marianus:584522"
+        ],
+        "t": "sound",
+        "text": "The same form, \"they returned\". Today's text writes о for the ъ of въз-, and -ша for the old nasal ending -шѧ, and joins сѧ to the verb.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:3"
+        ],
+        "o": [
+          "marianus:584523"
+        ],
+        "is": "shepherds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:4",
+          "LUKE.2.20:6"
+        ],
+        "o": [
+          "marianus:584524",
+          "marianus:584526"
+        ],
+        "t": "sound",
+        "text": "The same forms, \"glorifying\" and \"praising\". Today's text writes щ where the edition has ш and т. Church readers say щ as a long, soft sh.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:7"
+        ],
+        "o": [
+          "marianus:584527"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:9"
+        ],
+        "o": [
+          "marianus:584530"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:10"
+        ],
+        "o": [
+          "marianus:584531"
+        ],
+        "t": "forms",
+        "text": "The same word, \"that, which\", in two numbers: the old еже is singular, and today's ꙗ҆̀же is plural, after \"all the things\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:11",
+          "LUKE.2.20:13"
+        ],
+        "o": [
+          "marianus:584532",
+          "marianus:584534"
+        ],
+        "t": "sound",
+        "text": "The same two verbs, in another order. The old text has \"seen and heard\"; today's has \"heard and seen\", like the Greek. Today's text also writes -ша for the old nasal ending -шѧ.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:16"
+        ],
+        "o": [
+          "marianus:584538"
+        ],
+        "t": "sound",
+        "text": "The same form, \"it was\". The old manuscripts write -тъ, and today's text -ть, as in є҆́сть, \"is\".",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.20:18"
+        ],
+        "o": [
+          "marianus:584540"
+        ],
+        "t": "sound",
+        "text": "The same form, \"them\", the dative plural. The scribe wrote ь at its end; the usual spelling is нимъ, as in today's text.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.25": [
+      {
+        "n": [
+          "LUKE.2.25:1",
+          "LUKE.2.25:2",
+          "LUKE.2.25:3",
+          "LUKE.2.25:7",
+          "LUKE.2.25:8",
+          "LUKE.2.25:10",
+          "LUKE.2.25:14",
+          "LUKE.2.25:19",
+          "LUKE.2.25:21"
+        ],
+        "o": [
+          "marianus:584629",
+          "marianus:584630",
+          "marianus:584631",
+          "marianus:584636",
+          "marianus:584637",
+          "marianus:584640",
+          "marianus:584644",
+          "marianus:584651",
+          "marianus:584653"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:4",
+          "LUKE.2.25:11"
+        ],
+        "o": [
+          "marianus:584632",
+          "marianus:584641"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:5"
+        ],
+        "o": [
+          "marianus:584633"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:6"
+        ],
+        "o": [
+          "marianus:584634"
+        ],
+        "t": "sound",
+        "text": "The same name, Jerusalem, in the locative, written short in both texts. Read in full, today's word has е after its first letter, as the Greek shown beside the verse has ε in Ἱεροσολύμοις; the old one has none.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:9"
+        ],
+        "o": [
+          "marianus:584638"
+        ],
+        "t": "marks",
+        "text": "The same name, Simeon. Today's text writes ѡ for о, as Greek has ω in Συμεών, and marks the stress.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:12"
+        ],
+        "o": [
+          "marianus:584642"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"this\". The old text has съ, a spelling of the short сь; today's се́й has the pronoun и, \"he\", added at the end.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:13"
+        ],
+        "o": [
+          "marianus:584643"
+        ],
+        "t": "sound",
+        "text": "The same word, \"just\", in its short form. Today's text writes it short, under a titlo. Read in full, it has е where Codex Marianus has ъ; other old spellings have ь there, as правьденъ does.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:15"
+        ],
+        "o": [
+          "marianus:584645"
+        ],
+        "t": "words",
+        "text": "Two words for \"devout\", Greek εὐλαβής. Today's word has благо-, \"well\", before the old чьстивъ, and is written short, under a titlo.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:16"
+        ],
+        "o": [
+          "marianus:584647"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:17"
+        ],
+        "o": [
+          "marianus:584648"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:18"
+        ],
+        "o": [
+          "marianus:584649"
+        ],
+        "t": "sound",
+        "text": "The same word, \"of Israel\", an adjective made from the name, written short in both texts. The old manuscripts spell the name издраиль, with д between з and р; today's text spells it as Greek does, Ἰσραήλ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:20"
+        ],
+        "o": [
+          "marianus:584652"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:22"
+        ],
+        "o": [
+          "marianus:584654"
+        ],
+        "t": "sound",
+        "text": "The same word, \"holy\", in its short form. Today's text writes it short, under a titlo; read in full it has ѧ, where Codex Marianus writes ѩ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.25:24"
+        ],
+        "o": [
+          "marianus:584656"
+        ],
+        "is": "instr",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.26": [
+      {
+        "n": [
+          "LUKE.2.26:1",
+          "LUKE.2.26:3",
+          "LUKE.2.26:8",
+          "LUKE.2.26:11",
+          "LUKE.2.26:13"
+        ],
+        "o": [
+          "marianus:584658",
+          "marianus:584660",
+          "marianus:584666",
+          "marianus:584669",
+          "marianus:584670"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:2"
+        ],
+        "o": [
+          "marianus:584659"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"was\". The old бѣаше is the imperfect; today's бѣ̀ is the aorist, a shorter form of the same verb.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:4"
+        ],
+        "o": [
+          "marianus:584661"
+        ],
+        "t": "words",
+        "text": "Two words for \"it was revealed\", Greek κεχρηματισμένον. The old отъвѣштано is \"it was answered\"; today's ѡ҆бѣща́нно is \"it was promised\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:5",
+          "LUKE.2.26:6"
+        ],
+        "o": [
+          "marianus:584662",
+          "marianus:584663"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:9"
+        ],
+        "o": [
+          "marianus:584667"
+        ],
+        "t": "sound",
+        "text": "The same word, \"death\", in the genitive. Today's text leaves out the short vowel ъ after с, and has е before р, where the old manuscripts have р and the short vowel ъ after it.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:10"
+        ],
+        "o": [
+          "marianus:584668"
+        ],
+        "is": "pre",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:12"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has не, \"not\", after прѣжде даже, \"before\". The Greek shown beside the verse has no \"not\", and the sense stays \"before he had seen\".",
+        "more": "Codex Marianus has the same не elsewhere: прѣжде даже не бꙑстъ аврамъ, \"Before Abraham was\" ([John 8:58](read:JOHN.8.58@marianus)).",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:14"
+        ],
+        "o": [
+          "marianus:584671"
+        ],
+        "t": "sound",
+        "text": "The same name, Christ, in the genitive, written short in both texts. In full the old word is хръста; today's has и for the old ъ, as Greek has ι in Χριστός.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.26:15"
+        ],
+        "o": [
+          "marianus:584672"
+        ],
+        "t": "sound",
+        "text": "The same word, \"the Lord's\", written short in both texts. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.27": [
+      {
+        "n": [
+          "LUKE.2.27:1",
+          "LUKE.2.27:3",
+          "LUKE.2.27:6",
+          "LUKE.2.27:7",
+          "LUKE.2.27:13"
+        ],
+        "o": [
+          "marianus:584674",
+          "marianus:584676",
+          "marianus:584680",
+          "marianus:584681",
+          "marianus:584688"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:2"
+        ],
+        "o": [
+          "marianus:584675"
+        ],
+        "t": "sound",
+        "text": "The same form, \"he came\". Today's text writes прїи-, with і before и, where the old manuscripts have при-.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:5"
+        ],
+        "o": [
+          "marianus:584678"
+        ],
+        "t": "sound",
+        "text": "The same word, \"temple\", literally \"church\", written short in the old text. Today's text has е before р, as in Russian speech, where the old manuscripts have р and the short vowel ъ after it.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:8"
+        ],
+        "o": [
+          "marianus:584682"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"they brought in\", both dual, for two people: the parents. The old text has the older aorist, with -ѣс-; today's has the newer one, with -о- after the stem.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:9"
+        ],
+        "o": [
+          "marianus:584683"
+        ],
+        "t": "sound",
+        "text": "The same form, \"the parents\", the dual: there are two of them. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:10"
+        ],
+        "o": [
+          "marianus:584684"
+        ],
+        "t": "sound",
+        "text": "The same word, \"the child\". Today's text writes а after ч for the old nasal ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:11"
+        ],
+        "o": [
+          "marianus:584685"
+        ],
+        "t": "sound",
+        "text": "The same name, Jesus, in the genitive, written short in both texts. In full the old word is исоуса; today's has і and и at the start, for the Ἰη- of Greek Ἰησοῦς.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:12"
+        ],
+        "o": [
+          "marianus:584687"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:15"
+        ],
+        "o": [
+          "marianus:584690"
+        ],
+        "t": "sound",
+        "text": "The same word, \"custom\", in the dative. Today's text writes ю for the old nasal ѭ, and ѡ at the start.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:16"
+        ],
+        "o": [
+          "marianus:584691"
+        ],
+        "t": "forms",
+        "text": "The same word, \"of the law\", a long adjective in the dative. The old ending is -оумоу, today's -омꙋ; today's text also doubles н, where the old word has ь before it.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:17"
+        ],
+        "o": [
+          "marianus:584692"
+        ],
+        "t": "marks",
+        "text": "The same word, \"about, concerning\". Today's text writes it ѡ, another letter for o.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.27:18"
+        ],
+        "o": [
+          "marianus:584693"
+        ],
+        "is": "instr",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.28": [
+      {
+        "n": [
+          "LUKE.2.28:1",
+          "LUKE.2.28:7",
+          "LUKE.2.28:8",
+          "LUKE.2.28:11",
+          "LUKE.2.28:12"
+        ],
+        "o": [
+          "marianus:584695",
+          "marianus:584701",
+          "marianus:584703",
+          "marianus:584706",
+          "marianus:584707"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.28:2"
+        ],
+        "o": [
+          "marianus:584696"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"he\", literally \"that one\": the old short тъ, and today's то́й, with и added at the end.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.28:3"
+        ],
+        "o": [
+          "marianus:584697"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"to take\". The old приѩтъ is the aorist, \"he took\", as the Greek shown beside the verse has it; today's прїе́мь is a participle, \"having taken\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.28:4"
+        ],
+        "o": [
+          "marianus:584698"
+        ],
+        "is": "object",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.28:6"
+        ],
+        "o": [
+          "marianus:584700"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.28:9",
+          "LUKE.2.28:10"
+        ],
+        "o": [
+          "marianus:584704",
+          "marianus:584705"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.29": [
+      {
+        "n": [
+          "LUKE.2.29:1",
+          "LUKE.2.29:5",
+          "LUKE.2.29:7"
+        ],
+        "o": [
+          "marianus:787728",
+          "marianus:787732",
+          "marianus:787734"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.29:2"
+        ],
+        "o": [
+          "marianus:787729"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"lettest depart\", Greek ἀπολύεις. The old отъпоустиши is the verb for a single act, \"thou wilt let go\"; today's ѿпꙋща́еши is the one for an act going on, \"thou lettest go\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.29:3",
+          "LUKE.2.29:4",
+          "LUKE.2.29:8",
+          "LUKE.2.29:10"
+        ],
+        "o": [
+          "marianus:787730",
+          "marianus:787731",
+          "marianus:787735",
+          "marianus:787737"
+        ],
+        "is": "accents",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.30": [
+      {
+        "n": [
+          "LUKE.2.30:1",
+          "LUKE.2.30:3",
+          "LUKE.2.30:4",
+          "LUKE.2.30:6"
+        ],
+        "o": [
+          "marianus:787738",
+          "marianus:787740",
+          "marianus:787741",
+          "marianus:787743"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.30:2"
+        ],
+        "o": [
+          "marianus:787739"
+        ],
+        "t": "sound",
+        "text": "The same form, \"have seen\", a dual: its subject is the two eyes. The old ending is -сте, today's -стѣ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.30:5"
+        ],
+        "o": [
+          "marianus:787742"
+        ],
+        "t": "sound",
+        "text": "The same word, \"salvation\". Today's text writes it short, under a titlo, leaves out the short vowel ъ, and writes ї before е.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.31": [
+      {
+        "n": [
+          "LUKE.2.31:1",
+          "LUKE.2.31:2",
+          "LUKE.2.31:3",
+          "LUKE.2.31:5",
+          "LUKE.2.31:7"
+        ],
+        "o": [
+          "marianus:787744",
+          "marianus:787745",
+          "marianus:787746",
+          "marianus:787748",
+          "marianus:787750"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.31:4"
+        ],
+        "o": [
+          "marianus:787747"
+        ],
+        "t": "sound",
+        "text": "The same word, \"before\". Today's text writes е for the old ѣ after р, and puts the mark ̾, the erok, at the end of the word for the ъ it leaves out.",
+        "story": "marks",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.31:6"
+        ],
+        "o": [
+          "marianus:787749"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "LUKE 2.32": [
+      {
+        "n": [
+          "LUKE.2.32:1",
+          "LUKE.2.32:5",
+          "LUKE.2.32:8"
+        ],
+        "o": [
+          "marianus:787751",
+          "marianus:787755",
+          "marianus:787758"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.32:2"
+        ],
+        "o": [
+          "marianus:787752"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.32:3"
+        ],
+        "o": [
+          "marianus:787753"
+        ],
+        "t": "words",
+        "text": "Two words for \"revelation\", Greek ἀποκάλυψις. Codex Marianus has окръвение, with о- at the start; today's text has ѿкрове́нїе, with ѿ-, \"from\". This app's old texts have no other example of either word, so today's word is listed under the old one.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.32:4"
+        ],
+        "o": [
+          "marianus:787754"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"the Gentiles\", literally \"the tongues\". The old ѩзꙑкъ is the genitive plural, as Greek ἐθνῶν is; today's ꙗ҆зы́кѡмъ is the dative plural, \"to the Gentiles\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.32:6"
+        ],
+        "o": [
+          "marianus:787756"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.32:7"
+        ],
+        "o": [
+          "marianus:787757"
+        ],
+        "t": "sound",
+        "text": "The same word, \"of the people\", in the genitive plural. The scribe wrote лидии; the usual spelling is людии, as in verse 31.",
+        "story": "manuscripts",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.32:9"
+        ],
+        "o": [
+          "marianus:787759"
+        ],
+        "t": "sound",
+        "text": "The same name, Israel, in the genitive, written short in both texts. Its last letter is ya: the edition prints the Glagolitic letter as ѣ, and today's text writes ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ]
+  }
+}

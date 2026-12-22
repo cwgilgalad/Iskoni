@@ -1,8 +1,12 @@
 {
   "schema": 1,
   "chapters": [
+    "MATT 5",
     "MATT 6",
+    "LUKE 1",
+    "LUKE 2",
     "LUKE 11",
-    "LUKE 18"
+    "LUKE 18",
+    "JOHN 1"
   ]
 }

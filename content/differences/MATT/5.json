@@ -1,0 +1,661 @@
+{
+  "schema": 1,
+  "chapter": "MATT 5",
+  "verses": {
+    "MATT 5.3": [
+      {
+        "n": [
+          "MATT.5.3:1",
+          "MATT.5.3:4",
+          "MATT.5.3:5"
+        ],
+        "o": [
+          "zogr:3522878",
+          "zogr:3522881",
+          "zogr:3522882"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.3:2"
+        ],
+        "o": [
+          "zogr:3522879"
+        ],
+        "t": "sound",
+        "text": "The same form, \"the poor\". Today's text writes щ where the edition of the old text has ш and т. Church readers say щ as a long, soft sh.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.3:3"
+        ],
+        "o": [
+          "zogr:3522880"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.3:6"
+        ],
+        "o": [
+          "zogr:3522883"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.3:7"
+        ],
+        "o": [
+          "zogr:3522884"
+        ],
+        "is": "kingdom",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.3:8"
+        ],
+        "o": [
+          "zogr:3522885"
+        ],
+        "is": "heavenly",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.4": [
+      {
+        "n": [
+          "MATT.5.4:1",
+          "MATT.5.4:3"
+        ],
+        "o": [
+          "zogr:3522887",
+          "zogr:3522889"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.4:2"
+        ],
+        "o": [
+          "zogr:3522888"
+        ],
+        "t": "forms",
+        "text": "The same form, \"they that mourn\", with the ending spelled -еи in the old text and -їи in today's. Today's text also writes щ where the edition has ш and т, and ꙋ for the old nasal ѫ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.4:4"
+        ],
+        "o": [
+          "zogr:3522890"
+        ],
+        "is": "tii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.4:5"
+        ],
+        "o": [
+          "zogr:3522891",
+          "zogr:3522892"
+        ],
+        "is": "tsia",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.5": [
+      {
+        "n": [
+          "MATT.5.5:1",
+          "MATT.5.5:3",
+          "MATT.5.5:5"
+        ],
+        "o": [
+          "zogr:3522894",
+          "zogr:3522896",
+          "zogr:3522898"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.5:2"
+        ],
+        "o": [
+          "zogr:3522895"
+        ],
+        "t": "forms",
+        "text": "The same word, \"the meek\". The old text has the short form, кротьци; today's has the long one, with и added.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.5:4"
+        ],
+        "o": [
+          "zogr:3522897"
+        ],
+        "is": "tii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.5:6"
+        ],
+        "o": [
+          "zogr:3522899"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.6": [
+      {
+        "n": [
+          "MATT.5.6:1",
+          "MATT.5.6:3",
+          "MATT.5.6:6"
+        ],
+        "o": [
+          "zogr:3522901",
+          "zogr:3522903",
+          "zogr:3522907"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.6:2",
+          "MATT.5.6:4"
+        ],
+        "o": [
+          "zogr:3522902",
+          "zogr:3522904"
+        ],
+        "t": "sound",
+        "text": "The same forms, \"they which do hunger\" and \"thirst\". Today's text writes щ where the edition has ш and т, and the old nasal vowels as they came to be said: ꙋ for ѫ, and, after ж, а for ѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.6:5"
+        ],
+        "o": [
+          "zogr:3522905"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3522906"
+        ],
+        "t": "text",
+        "text": "The old text has ради, \"for the sake of\", after правъдꙑ. Today's text has the genitive alone, and the Greek has no word for ради.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.6:7"
+        ],
+        "o": [
+          "zogr:3522908"
+        ],
+        "is": "tii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.6:8"
+        ],
+        "o": [
+          "zogr:3522909",
+          "zogr:3522910"
+        ],
+        "is": "tsia",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.7": [
+      {
+        "n": [
+          "MATT.5.7:1",
+          "MATT.5.7:3",
+          "MATT.5.7:5"
+        ],
+        "o": [
+          "zogr:3522912",
+          "zogr:3522914",
+          "zogr:3522916"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.7:2"
+        ],
+        "o": [
+          "zogr:3522913"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.7:4"
+        ],
+        "o": [
+          "zogr:3522915"
+        ],
+        "is": "tii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.7:6"
+        ],
+        "o": [
+          "zogr:3522917"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.8": [
+      {
+        "n": [
+          "MATT.5.8:1",
+          "MATT.5.8:4"
+        ],
+        "o": [
+          "zogr:3522919",
+          "zogr:3522922"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.8:2",
+          "MATT.5.8:6"
+        ],
+        "o": [
+          "zogr:3522920",
+          "zogr:3522924"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.8:3"
+        ],
+        "o": [
+          "zogr:3522921"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.8:5"
+        ],
+        "o": [
+          "zogr:3522923"
+        ],
+        "is": "tii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.8:7"
+        ],
+        "o": [
+          "zogr:3522925"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.9": [
+      {
+        "n": [
+          "MATT.5.9:1",
+          "MATT.5.9:3"
+        ],
+        "o": [
+          "zogr:3522927",
+          "zogr:3522929"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.9:2"
+        ],
+        "o": [
+          "zogr:3522928"
+        ],
+        "t": "words",
+        "text": "Two renderings of the Greek εἰρηνοποιοί, \"peacemakers\". The old text has a participle, \"they that make peace\". Today's has a noun made like the Greek one, from \"peace\" and \"maker\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.9:4"
+        ],
+        "o": [
+          "zogr:3522930"
+        ],
+        "is": "tii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.9:5",
+          "MATT.5.9:6"
+        ],
+        "o": [
+          "zogr:3522931",
+          "zogr:3522932"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.9:7"
+        ],
+        "o": [
+          "zogr:3522933",
+          "zogr:3522934"
+        ],
+        "is": "tsia",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.10": [
+      {
+        "n": [
+          "MATT.5.10:1",
+          "MATT.5.10:4",
+          "MATT.5.10:5",
+          "MATT.5.10:6"
+        ],
+        "o": [
+          "zogr:3522936",
+          "zogr:3522939",
+          "zogr:3522940",
+          "zogr:3522941"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.10:2",
+          "MATT.5.10:3"
+        ],
+        "o": [
+          "zogr:3522937",
+          "zogr:3522938"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.10:7"
+        ],
+        "o": [
+          "zogr:3522942"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.10:8"
+        ],
+        "o": [
+          "zogr:3522943"
+        ],
+        "is": "kingdom",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.10:9"
+        ],
+        "o": [
+          "zogr:3522944"
+        ],
+        "is": "heavenly",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.11": [
+      {
+        "n": [
+          "MATT.5.11:1",
+          "MATT.5.11:2",
+          "MATT.5.11:3",
+          "MATT.5.11:4",
+          "MATT.5.11:5",
+          "MATT.5.11:6",
+          "MATT.5.11:8",
+          "MATT.5.11:12",
+          "MATT.5.11:14",
+          "MATT.5.11:16",
+          "MATT.5.11:17"
+        ],
+        "o": [
+          "zogr:3522946",
+          "zogr:3522947",
+          "zogr:3522948",
+          "zogr:3522949",
+          "zogr:3522950",
+          "zogr:3522951",
+          "zogr:3522954",
+          "zogr:3522958",
+          "zogr:3522960",
+          "zogr:3522962",
+          "zogr:3522963"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.11:7",
+          "MATT.5.11:9"
+        ],
+        "o": [
+          "zogr:3522952",
+          "zogr:3522955"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3522953"
+        ],
+        "t": "text",
+        "text": "The old text has вꙑ, \"you\", as the object of \"persecute\". Neither today's text nor the Greek beside the verse has a word for it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.11:10"
+        ],
+        "o": [
+          "zogr:3522956"
+        ],
+        "is": "every",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.11:11"
+        ],
+        "o": [
+          "zogr:3522957"
+        ],
+        "t": "sound",
+        "text": "The same word, \"evil\". The old short vowel ъ became о, and today's text begins the word with ѕ, which church readers say like з.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.11:15"
+        ],
+        "o": [
+          "zogr:3522961"
+        ],
+        "t": "sound",
+        "text": "The same form, \"lying, speaking falsely\". Today's text leaves out the short vowel ъ, and writes ꙋ for the old nasal ѫ, and щ where the edition has ш and т.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "MATT 5.12": [
+      {
+        "n": [
+          "MATT.5.12:2",
+          "MATT.5.12:4",
+          "MATT.5.12:6",
+          "MATT.5.12:7",
+          "MATT.5.12:10",
+          "MATT.5.12:14",
+          "MATT.5.12:17"
+        ],
+        "o": [
+          "zogr:3522966",
+          "zogr:3522969",
+          "zogr:3522971",
+          "zogr:3522972",
+          "zogr:3522976",
+          "zogr:3522980",
+          "zogr:3522983"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:1",
+          "MATT.5.12:3"
+        ],
+        "o": [
+          "zogr:3522964",
+          "zogr:3522965",
+          "zogr:3522967",
+          "zogr:3522968"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:5"
+        ],
+        "o": [
+          "zogr:3522970"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3522973"
+        ],
+        "t": "text",
+        "text": "The old text has естъ, \"is\": \"great is your reward\". Today's text leaves it out, as the Greek does.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:9"
+        ],
+        "o": [
+          "zogr:3522975"
+        ],
+        "t": "sound",
+        "text": "The same form, \"in heaven\", which is plural in Slavonic, as in Greek. Today's text ends it in -ѣхъ where the old has -ехъ, and church readers say ѣ like е.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:12"
+        ],
+        "o": [
+          "zogr:3522978"
+        ],
+        "t": "sound",
+        "text": "The same form, \"they persecuted\". Today's text leaves out the short vowel ъ, and writes -ша for the old nasal ending -шѧ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:13"
+        ],
+        "o": [
+          "zogr:3522979"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:15"
+        ],
+        "o": [
+          "zogr:3522981"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MATT.5.12:16"
+        ],
+        "o": [
+          "zogr:3522982"
+        ],
+        "is": "pre",
+        "status": "draft"
+      }
+    ]
+  }
+}

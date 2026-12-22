@@ -8,7 +8,7 @@
     },
     {
       "text": "рабѣ",
-      "why": "a wrong form the exercises offer: a feminine ending on a masculine noun"
+      "why": "a form the exercises offer as the wrong answer for the dative: it is the locative singular of рабъ, not its dative"
     },
     {
       "text": "рабамъ",
@@ -29,7 +29,7 @@
         "h": "The genitive: of, from"
       },
       {
-        "p": "English puts \"of\" where the old language changes the noun: коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin)). The genitive also follows some prepositions, such as отъ, \"from\": отъ неприꙗзни, \"from evil\". It stands for the object in two more places. One is after a denied verb: плъти и кости не иматъ, \"hath not flesh and bones\" ([Luke 24:39](read:LUKE.24.39@marianus)). The other is when the object is a person: съпасетъ раба его, \"heal his servant\" ([Luke 7:3](read:LUKE.7.3@marianus))."
+        "p": "English puts \"of\" where the old language changes the noun: коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin)). The genitive also follows some prepositions, such as отъ, \"from\": отъ неприꙗзни, \"from evil\". It often stands for the object too. One place is after a denied verb: плъти и кости не иматъ, \"hath not flesh and bones\" ([Luke 24:39](read:LUKE.24.39@marianus)). Another is when the object is a man, or a male, in the singular: съпасетъ раба его, \"heal his servant\" ([Luke 7:3](read:LUKE.7.3@marianus)). A woman as the object stands in the accusative, as женѫ does."
       },
       {
         "h": "The dative: to, for"
@@ -226,13 +226,13 @@
         }
       },
       {
-        "p": "Nouns like землꙗ and овьца have a soft consonant before the ending, and their endings differ: where гора has -ꙑ, землꙗ has -ѩ, and where гора has -ѣ, землꙗ has -и. [Chapter 9](chapter:9) sets soft and hard nouns side by side. In the genitive plural all these nouns end in -ъ or -ь, with nothing after the consonant: горъ is \"of mountains\", рабъ \"of servants\"."
+        "p": "Nouns like землꙗ and овьца have a soft consonant before the ending, and their endings differ: where гора has -ꙑ, землꙗ has -ѩ, and where гора has -ѣ, землꙗ has -и. [Chapter 9](chapter:9) sets soft and hard nouns side by side. In the genitive plural all these nouns end in -ъ or -ь, with only a short vowel after the consonant: горъ is \"of mountains\", рабъ \"of servants\"."
       },
       {
         "h": "Telling the cases apart"
       },
       {
-        "p": "One form can do several jobs. рабъ is \"a servant\" or \"of servants\", and горꙑ is \"of a mountain\", or \"mountains\" as the subject or the object. The words around it decide: in десѧть рабъ, \"ten servants\", the number takes the genitive plural ([Luke 19:13](read:LUKE.19.13@marianus)). Today's text has the same endings in its own spelling: горы̀, горѣ̀, раба̀, рабꙋ̀."
+        "p": "One form can do several jobs. рабъ is \"a servant\" or \"of servants\", and горꙑ is \"of a mountain\", or \"mountains\" as the subject or the object. The words around it decide: in десѧть рабъ, \"ten servants\", the number takes the genitive plural ([Luke 19:13](read:LUKE.19.13@marianus)). For nouns like гора and рабъ, today's text has the same endings in its own spelling: горы̀, горѣ̀, раба̀, рабꙋ̀."
       }
     ]
   },
@@ -253,7 +253,7 @@
       "grammar": {
         "case": "dative"
       },
-      "why": "намъ, \"to us\", comes twice, with \"give\" and with \"forgive\". дльжьникомъ нашимъ, \"our debtors\", are the ones we forgive. The last is вѣкомъ, \"of ages\", partly lost in the manuscript: this dative goes with a noun, where English says \"of\".",
+      "why": "намъ, \"to us\", comes twice, with \"give\" and with \"forgive\". дльжьникомъ нашимъ, \"our debtors\", are the ones we forgive. The last is вѣкомъ, \"of ages\", partly erased in the manuscript: this dative goes with a noun, where English says \"of\".",
       "status": "draft"
     }
   ],
@@ -339,7 +339,7 @@
       "answers": [
         "женꙑ"
       ],
-      "why": "The genitive singular of nouns in -а ends in -ꙑ.",
+      "why": "The genitive singular of nouns like гора ends in -ꙑ.",
       "wrong": [
         {
           "text": "женѣ",
@@ -372,7 +372,7 @@
         {
           "text": "рабоу",
           "right": true,
-          "why": "-оу is the dative singular ending of masculine and neuter nouns: рабоу моемоу, \"to my servant\" ([Matthew 8:9](read:MATT.8.9@marianus))."
+          "why": "-оу is the dative singular ending of nouns like рабъ and дѣло: рабоу моемоу, \"to my servant\" ([Matthew 8:9](read:MATT.8.9@marianus))."
         },
         {
           "text": "раба",
@@ -384,7 +384,7 @@
         },
         {
           "text": "рабѣ",
-          "why": "-ѣ is the dative ending of feminine nouns, such as горѣ."
+          "why": "-ѣ is the dative ending of nouns like гора, as in горѣ. рабѣ is a form of рабъ, but it is the locative, \"in a servant\": [Chapter 8](chapter:8)."
         }
       ]
     },
@@ -473,7 +473,7 @@
       },
       "options": [
         {
-          "text": "A person as the object often stands in the genitive.",
+          "text": "A man as the object often stands in the genitive.",
           "right": true,
           "why": "раба is the genitive. With a thing the accusative is usual, as in хлѣбъ … даждь намъ, \"give us bread\"."
         },
@@ -505,7 +505,7 @@
         },
         {
           "text": "They are persons.",
-          "why": "Persons often stand in the genitive as objects, but flesh and bones are things."
+          "why": "A man as the object often stands in the genitive, but flesh and bones are things."
         },
         {
           "text": "They tell whose the spirit is.",
@@ -547,7 +547,7 @@
         {
           "text": "землѩ",
           "right": true,
-          "why": "After a soft consonant the genitive ends in -ѩ: коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin))."
+          "why": "Nouns like землꙗ have -ѩ in the genitive: коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin))."
         },
         {
           "text": "землѭ",
@@ -622,7 +622,7 @@
       "answers": [
         "горꙑ"
       ],
-      "why": "The genitive singular of nouns in -а ends in -ꙑ.",
+      "why": "The genitive singular of nouns like гора ends in -ꙑ.",
       "wrong": [
         {
           "text": "горѣ",
@@ -660,7 +660,7 @@
             "number": "singular"
           },
           "right": true,
-          "why": "къ, \"to\", takes the dative, and nouns in -а have -ѣ there."
+          "why": "къ, \"to\", takes the dative, and nouns like гора have -ѣ there."
         },
         {
           "text": "Genitive singular",
@@ -698,7 +698,7 @@
       "answers": [
         "рабомъ"
       ],
-      "why": "The dative plural of masculine and neuter nouns ends in -омъ: къ рабомъ своимъ, \"to his servants\" ([Luke 15:22](read:LUKE.15.22@marianus)).",
+      "why": "The dative plural of nouns like рабъ and дѣло ends in -омъ: къ рабомъ своимъ, \"to his servants\" ([Luke 15:22](read:LUKE.15.22@marianus)).",
       "wrong": [
         {
           "text": "рабоу",
@@ -769,7 +769,7 @@
         },
         {
           "text": "рѫка",
-          "why": "That is the nominative, the hand as the subject. Only neuter nouns and nouns like рабъ have one form for both."
+          "why": "That is the nominative, the hand as the subject. Neuter nouns, nouns like рабъ, and feminine nouns in -ь such as напасть have one form for both."
         }
       ]
     },
@@ -850,7 +850,7 @@
       "answers": [
         "водѣ"
       ],
-      "why": "The dative singular of nouns in -а ends in -ѣ, as in горѣ.",
+      "why": "The dative singular of nouns like гора ends in -ѣ, as in горѣ.",
       "wrong": [
         {
           "text": "водꙑ",
@@ -858,7 +858,7 @@
         },
         {
           "text": "водоу",
-          "why": "-оу is the ending of masculine and neuter nouns, as in рабоу."
+          "why": "-оу is an ending of nouns like рабъ and дѣло, as in рабоу."
         }
       ],
       "other": "Change -а to the ending горѣ has."
