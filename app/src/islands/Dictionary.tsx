@@ -140,7 +140,7 @@ export default function Dictionary() {
       </h1>
       {todays && (
         <p class="todays">
-          Today's books: <Cu text={todays} />
+          Today's text: <Cu text={todays} />
         </p>
       )}
       {!head.settled && (

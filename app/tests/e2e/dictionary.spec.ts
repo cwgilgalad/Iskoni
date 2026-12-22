@@ -69,7 +69,7 @@ test("a dictionary page shows today's headword once its word is checked", async 
   // the same page with the word checked shows today's headword under the old one, which is a word of Matthew 10:21
   await page.route(HEADWORDS, (route) => route.fulfill({ json: { ...data, checked: [FATHER] } }));
   await Promise.all([page.waitForResponse(HEADWORDS), page.goto(`word/?l=${FATHER}`)]);
-  expect(await seen(page.locator(".todays"))).toBe("Today's books: ѻ҆те́цъ");
+  expect(await seen(page.locator(".todays"))).toBe("Today's text: ѻ҆те́цъ");
   const order = await page.locator("h1.headword, .todays, .pos").evaluateAll((els) => els.map((e) => e.className.split(" ")[0]));
   expect(order).toEqual(["headword", "todays", "pos"]);
   // headwords that can't be fetched leave the page as it was
