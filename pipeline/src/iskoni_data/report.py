@@ -11,7 +11,7 @@ from pathlib import Path
 
 from iskoni_data import validate
 from iskoni_data.build import GOSPEL_MANUSCRIPTS, MANUSCRIPTS, BuildContext
-from iskoni_data.course import OutlineChapter
+from iskoni_data.course import Outline
 from iskoni_data.lexicon import LexiconEntry
 from iskoni_data.today import checked_words
 
@@ -83,10 +83,10 @@ def build_report(out: Path, ctx: BuildContext, problems: list[str]) -> dict:
     }
 
 
-def course_summary(outline: Sequence[OutlineChapter], course: Mapping[int, list[dict]],
+def course_summary(outline: Outline, course: Mapping[int, list[dict]],
                    lexicon: Mapping[str, LexiconEntry]) -> dict:
-    """How many words the first stage's chapters and all the chapters teach, and their share of
-    the old words of the Gospels and the Psalter."""
+    """How many words the open chapters and all the chapters teach, and their share of the old
+    words of the Gospels and the Psalter."""
     total = sum(e.freq for e in lexicon.values())
 
     def part(numbers: Sequence[int]) -> dict:
@@ -95,8 +95,8 @@ def course_summary(outline: Sequence[OutlineChapter], course: Mapping[int, list[
         return {"chapters": f"{min(numbers)}–{max(numbers)}" if numbers else "",
                 "words": len(lemmas), "share": round(tokens / total, 4) if total else 0.0}
 
-    return {"stage 1": part([c.n for c in outline if c.stage == 1]),
-            "all": part([c.n for c in outline])}
+    every = [c.n for c in outline.chapters]
+    return {"open chapters": part([n for n in every if n <= outline.open]), "all": part(every)}
 
 
 def _share(linked: int, words: int) -> dict:
@@ -179,10 +179,10 @@ def render_markdown(report: Mapping, titles: Mapping[str, str]) -> str:
                f"frequent {c['lemmas_for_90']:,} cover 90% of the text, {c['lemmas_for_95']:,} "
                f"cover 95%, and {c['lemmas_for_98']:,} cover 98%.")]
 
-    first, every = report["course"]["stage 1"], report["course"]["all"]
+    first, every = report["course"]["open chapters"], report["course"]["all"]
     lines += ["", "## Course words", "",
-              (f"Chapters {first['chapters']} teach {first['words']:,} dictionary words, covering "
-               f"{first['share']:.1%} of the Gospel and Psalter words; chapters "
+              (f"Chapters {first['chapters']} are open and teach {first['words']:,} dictionary "
+               f"words, covering {first['share']:.1%} of the Gospel and Psalter words; chapters "
                f"{every['chapters']} teach {every['words']:,}, covering {every['share']:.1%}.")]
 
     lines += ["", "## Left for reviewers", ""]

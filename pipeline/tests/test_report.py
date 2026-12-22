@@ -99,10 +99,10 @@ def test_the_markdown_report_is_for_people(reported):
     assert "| Greek New Testament (Tischendorf, 1869) |" not in md     # it is not read in full
     assert (f"{report['greek_words_linked']:,} words of the Greek New Testament (Tischendorf, "
             f"1869) are linked to a manuscript word.") in md
-    first, every = report["course"]["stage 1"], report["course"]["all"]
-    assert (f"Chapters 1–12 teach {first['words']:,} dictionary words, covering "
-            f"{first['share']:.1%} of the Gospel and Psalter words; chapters 1–30 teach "
-            f"{every['words']:,}, covering {every['share']:.1%}.") in md
+    first, every = report["course"]["open chapters"], report["course"]["all"]
+    assert (f"Chapters {first['chapters']} are open and teach {first['words']:,} dictionary "
+            f"words, covering {first['share']:.1%} of the Gospel and Psalter words; chapters "
+            f"1–30 teach {every['words']:,}, covering {every['share']:.1%}.") in md
 
 
 @pytest.mark.sources
@@ -126,17 +126,17 @@ def test_shares_of_nothing_are_nothing():
 
 
 def test_the_course_words_are_counted_with_their_share_of_the_text():
-    from iskoni_data.course import OutlineChapter
+    from iskoni_data.course import Outline, OutlineChapter
     from iskoni_data.lexicon import LexiconEntry
     from iskoni_data.report import course_summary
     lexicon = {i: LexiconEntry(i, x, x, "Nb", freq, rank, [], None) for rank, (i, x, freq)
                in enumerate((("L0000000001", "а", 60), ("L0000000002", "б", 30),
                              ("L0000000003", "в", 10)), 1)}
-    outline = [OutlineChapter(1, 1, ()), OutlineChapter(2, 1, ()), OutlineChapter(3, 2, ())]
+    outline = Outline(2, tuple(OutlineChapter(n, ()) for n in (1, 2, 3)))
     course = {1: [{"l": "L0000000001", "c": "MATT 6", "t": "zogr:1"}], 2: [],
               3: [{"l": "L0000000002"}]}
     assert course_summary(outline, course, lexicon) == {
-        "stage 1": {"chapters": "1–2", "words": 1, "share": 0.6},
+        "open chapters": {"chapters": "1–2", "words": 1, "share": 0.6},
         "all": {"chapters": "1–3", "words": 2, "share": 0.9}}
 
 

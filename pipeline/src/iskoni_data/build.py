@@ -49,7 +49,7 @@ from iskoni_data.align.words import (
     carry_grammar,
 )
 from iskoni_data.course import (
-    OutlineChapter,
+    Outline,
     Reading,
     course_words,
     load_outline,
@@ -160,7 +160,7 @@ class BuildContext:
     headwords: dict[str, str] = field(default_factory=dict)      # lemma id -> today's word id
     headwords_checked: list[str] = field(default_factory=list)   # lemma ids whose headword is checked
     glosses: dict[str, dict] = field(default_factory=dict)
-    outline: list[OutlineChapter] = field(default_factory=list)
+    outline: Outline = field(default_factory=lambda: Outline(0, ()))
     course: dict[int, list[dict]] = field(default_factory=dict)  # chapter -> the words it teaches
     greek_missing: list[str] = field(default_factory=list)
     unaccented: list[tuple[str, str]] = field(default_factory=list)   # (verse, Greek word)
@@ -458,8 +458,9 @@ def run_build(repo: Path, cache: Path, out: Path, only: set[str] | None = None) 
     # 8. The words each chapter of the course teaches, from its readings: a partial build reads
     # only the readings of its chapters.
     ctx.outline = load_outline(repo)
-    read = words_by_reading(ctx.outline, ctx.reading_words, None if only is None else built)
-    ctx.course = course_words(ctx.outline, lambda r: read.get(r, []), ctx.lexicon)
+    read = words_by_reading(ctx.outline.chapters, ctx.reading_words,
+                            None if only is None else built)
+    ctx.course = course_words(ctx.outline.chapters, lambda r: read.get(r, []), ctx.lexicon)
 
     # 9. The bundles and search keys.
     data = out / "data"

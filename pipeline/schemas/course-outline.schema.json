@@ -1,12 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "The course's chapters: content/course/outline.json",
-  "description": "CC BY-SA 4.0, ours. The 30 chapters in order, from the approved design's course table: each chapter's part, stage, title, readings and where it is heard in church.",
+  "description": "CC BY-SA 4.0, ours. The 30 chapters in order, from the approved design's course table: each chapter's part, title, readings and where it is heard in church; and how many of them are open to learners.",
   "type": "object",
-  "required": ["schema", "parts", "chapters"],
+  "required": ["schema", "open", "parts", "chapters"],
   "additionalProperties": false,
   "properties": {
     "schema": {"const": 1},
+    "open": {"type": "integer", "minimum": 1, "description": "chapters 1 to this one are open to learners; it goes up by one once every item of the next chapter has passed its checks"},
     "parts": {
       "type": "array",
       "minItems": 1,
@@ -25,12 +26,11 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["n", "part", "stage", "title", "readings"],
+        "required": ["n", "part", "title", "readings"],
         "additionalProperties": false,
         "properties": {
           "n": {"type": "integer", "minimum": 1},
           "part": {"type": "integer", "minimum": 1},
-          "stage": {"enum": [1, 2], "description": "1: the first release; 2: the whole course"},
           "title": {"type": "string", "minLength": 1, "description": "the grammar the chapter teaches"},
           "readings": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/reading"}},
           "church": {"type": "string", "minLength": 1, "description": "where the reading is heard in church"},

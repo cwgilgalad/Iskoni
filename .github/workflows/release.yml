@@ -4,9 +4,9 @@ name: release
 # Publish release), this builds the data and the two copies of Iskoni to download from that tag: the
 # one that is a single HTML file and the one that opens from its folder. It checks both in Chromium,
 # opened as files, and attaches them to the release as iskoni-<tag>.html and iskoni-<tag>.zip. It
-# first runs the gate, which fails on any item of Stage 1 not yet checked. Nothing runs until a
-# release is published. Only the attach job may write to the repository, and it runs no code of the
-# build's.
+# first runs the gate, which fails on any item of the open chapters not yet checked. Nothing runs
+# until a release is published. Only the attach job may write to the repository, and it runs no code
+# of the build's.
 on:
   release:
     types: [published]
@@ -38,7 +38,7 @@ jobs:
         working-directory: app
       - run: npm run data
         working-directory: app
-      # the gate: a release can't carry a Stage 1 with a chapter, meaning, note or difference not yet checked
+      # the gate: a release can't carry an open chapter with a lesson, meaning, note or difference not yet checked
       - run: node scripts/check-course.mjs --gate
         working-directory: app
       - run: npm run standalone

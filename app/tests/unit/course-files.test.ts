@@ -20,8 +20,9 @@ test("the outline has the spec's 30 chapters in four parts", () => {
   expect(o.chapters.map((c: { n: number }) => c.n)).toEqual(Array.from({ length: 30 }, (_, i) => i + 1));
   expect(o.parts.map((p: { title: string }) => p.title))
     .toEqual(["Letters and sounds", "Nouns and prayer", "Verbs and the Gospel story", "Psalms and longer sentences"]);
-  expect(o.chapters.filter((c: { stage: number }) => c.stage === 1).map((c: { n: number }) => c.n))
-    .toEqual(Array.from({ length: 12 }, (_, i) => i + 1));
+  // chapters 1 to `open` are open to learners: those of the first release at least, and never more than there are
+  expect(o.open).toBeGreaterThanOrEqual(12);
+  expect(o.open).toBeLessThanOrEqual(o.chapters.length);
   expect(o.chapters.map((c: { part: number }) => c.part))
     .toEqual([1, 1, ...Array(10).fill(2), ...Array(10).fill(3), ...Array(8).fill(4)]);
   expect(o.chapters[0]).toMatchObject({
@@ -47,6 +48,8 @@ test("the outline has the spec's 30 chapters in four parts", () => {
 
 test("the outline matches its schema", () => {
   expect(validator("course-outline")(outline())).toBe("");
+  const { open: _, ...without } = outline();
+  expect(validator("course-outline")(without)).toContain("must have required property 'open'");
 });
 
 test.skipIf(!hasData)("every reading names a chapter in the catalog, within its verses", () => {

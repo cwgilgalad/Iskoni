@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
-import { formatReport, gateProblems, shareChecked, tally, type ContentFiles, type Need } from "../../src/lib/content-report";
-import type { CourseChapter, DifferencesChapter, DifferencesCommon, LinksChapter, Meanings, Story } from "../../src/lib/types";
+import { courseNeed, formatReport, gateProblems, shareChecked, tally, type ContentFiles, type Need } from "../../src/lib/content-report";
+import type { Catalog, CourseChapter, CourseOutline, CourseWords, DifferencesChapter, DifferencesCommon, LinksChapter, Lexicon, Meanings, Story } from "../../src/lib/types";
 
 const done = (status: "draft" | "ai-checked" | "checked") => ({ status });
 
@@ -63,6 +63,16 @@ const finished: ContentFiles = {
 
 const zero = { draft: 0, "ai-checked": 0, checked: 0, missing: 0 };
 
+test("what the course needs covers the open chapters, or as many as are asked for", () => {
+  const readings = [{ chapter: "LUKE 18", from: 13, to: 13, ms: "marianus" }];
+  const outline = { schema: 1, open: 1, parts: [], chapters: [1, 2, 3].map((n) => ({ n, part: 1, title: "t", readings })) } as unknown as CourseOutline;
+  const course = { schema: 1, chapters: { "1": [{ l: "L1" }], "2": [{ l: "L2" }], "3": [] } } as unknown as CourseWords;
+  const of = (through?: number) =>
+    courseNeed(outline, course, { chapters: [] } as unknown as Catalog, { entries: {} } as unknown as Lexicon, () => links("LUKE 18", unit("LUKE 18.13", ["same"])), through).chapters;
+  expect(of().map((c) => c.n)).toEqual([1]);
+  expect(of(2).map((c) => [c.n, c.words.map((w) => w.l), c.units.length])).toEqual([[1, ["L1"], 1], [2, ["L2"], 0]]);
+});
+
 test("the report counts each kind of item by status, and the missing ones", () => {
   expect(tally(nothing, need)).toEqual({
     lessons: { ...zero, missing: 2 },
@@ -104,9 +114,10 @@ test("the share checked counts drafts and missing items as not passed", () => {
   expect(shareChecked(tally(finished, need))).toBe(100);
 });
 
-test("the report has one line per kind, then the share", () => {
+test("the report names its chapters, then has one line per kind, then the share", () => {
   const t = tally(finished, need);
-  expect(formatReport(t).split("\n")).toEqual([
+  expect(formatReport(t, 2).split("\n")).toEqual([
+    "Chapters 1 to 2 and the story:",
     "lessons  ai-checked 2  checked 0  draft 0  missing 0",
     "guide notes  ai-checked 1  checked 1  draft 0  missing 0",
     "exercises  ai-checked 1  checked 1  draft 0  missing 0",
@@ -117,7 +128,7 @@ test("the report has one line per kind, then the share", () => {
     "differences  ai-checked 2  checked 0  draft 0  missing 0",
     "Notes checked: 100.0%",
   ]);
-  expect(formatReport(tally(nothing, need)).split("\n").pop()).toBe("Notes checked: 0.0%");
+  expect(formatReport(tally(nothing, need), 2).split("\n").pop()).toBe("Notes checked: 0.0%");
 });
 
 test("the gate lists each gap in the chapters it is given", () => {

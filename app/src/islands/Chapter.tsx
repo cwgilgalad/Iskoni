@@ -5,7 +5,7 @@
 // the same. A chapter the learner tested out of has every step done; each step still opens, to be done for itself.
 import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { findWord, formCard } from "../lib/cards";
-import { loadChapter, loadCourseWords, loadOutline, plainText, readingLabel, STEPS, stepsDone, type Step } from "../lib/course";
+import { loadChapter, loadCourseWords, loadOutline, openThrough, plainText, readingLabel, STEPS, stepsDone, type Step } from "../lib/course";
 import { chapterFiles, getJson, loadCatalog } from "../lib/data";
 import { score } from "../lib/exercise";
 import { openProgress, PAGE_ONLY, type ChapterProgress, type Done, type Progress, type StoredCard } from "../lib/progress";
@@ -174,7 +174,8 @@ export default function Chapter() {
     ),
     check: scored(cp.check, fileLine(checks.length ? `${count(checks.length, "question", "questions")}; you can move on either way` : undefined)),
   };
-  const later = outline.chapters.find((c) => c.n === n + 1 && c.stage === 1)?.n;
+  const open = openThrough(outline);
+  const later = outline.chapters.find((c) => c.n === n + 1 && c.n <= open)?.n;
 
   const header = (
     <>
@@ -198,7 +199,7 @@ export default function Chapter() {
     </>
   );
 
-  if (chapter.stage !== 1) {
+  if (n > open) {
     return (
       <div class="chapter">
         {header}

@@ -45,21 +45,27 @@ class Reading(NamedTuple):
 @dataclass(frozen=True)
 class OutlineChapter:
     n: int
-    stage: int
     readings: tuple[Reading, ...]
 
 
-def load_outline(repo: Path) -> list[OutlineChapter]:
-    """The outline's chapters in order, after checking the file against its schema."""
+@dataclass(frozen=True)
+class Outline:
+    open: int                                # chapters 1 to this one are open to learners
+    chapters: tuple[OutlineChapter, ...]
+
+
+def load_outline(repo: Path) -> Outline:
+    """The outline, its chapters in order, after checking the file against its schema."""
     body = json.loads((repo / OUTLINE).read_text("utf-8"))
     BundleWriter(repo, repo / SCHEMAS).validator("course-outline").validate(body)
-    chapters = [OutlineChapter(c["n"], c["stage"],
-                               tuple(Reading(r["chapter"], r.get("from"), r.get("to"), r["ms"])
-                                     for r in c["readings"]))
-                for c in body["chapters"]]
+    chapters = tuple(OutlineChapter(c["n"], tuple(Reading(r["chapter"], r.get("from"), r.get("to"),
+                                                          r["ms"]) for r in c["readings"]))
+                     for c in body["chapters"])
     if [c.n for c in chapters] != list(range(1, len(chapters) + 1)):
         raise ValueError(f"{OUTLINE}: the chapters aren't numbered 1 to {len(chapters)} in order")
-    return chapters
+    if body["open"] > len(chapters):
+        raise ValueError(f"{OUTLINE}: open is {body['open']}, but there are {len(chapters)} chapters")
+    return Outline(body["open"], chapters)
 
 
 def _verse(ref: str) -> int:

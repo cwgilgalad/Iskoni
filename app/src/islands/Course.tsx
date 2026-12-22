@@ -4,7 +4,7 @@
 // marked done and their words put into the review.
 import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { courseWordCard } from "../lib/cards";
-import { loadChapter, loadCourseWords, loadOutline, nextChapter, STEPS, stepsDone } from "../lib/course";
+import { loadChapter, loadCourseWords, loadOutline, nextChapter, openThrough, STEPS, stepsDone } from "../lib/course";
 import { loadCatalog } from "../lib/data";
 import { score } from "../lib/exercise";
 import { openProgress, PAGE_ONLY, type ChapterProgress, type Progress, type StoredCard } from "../lib/progress";
@@ -37,7 +37,7 @@ const chaptersLabel = (ns: number[]) =>
 
 /** Part I's chapters and their check questions, when every one of them has some to ask. */
 async function partOne(outline: CourseOutline): Promise<PartOne | undefined> {
-  const chapters = outline.chapters.filter((c) => c.part === 1 && c.stage === 1).map((c) => c.n);
+  const chapters = outline.chapters.filter((c) => c.part === 1 && c.n <= openThrough(outline)).map((c) => c.n);
   const files = await Promise.all(chapters.map((n) => loadChapter(n)));
   const items = files.map((f, i) => (f?.check ?? []).filter((x) => isShown(x)).map((item) => ({ item, n: chapters[i] })));
   return chapters.length && items.every((list) => list.length) ? { chapters, items: items.flat() } : undefined;
@@ -98,6 +98,7 @@ export default function Course() {
   const { outline, done, progress } = state;
   const by = new Map(done.map((c) => [c.n, c]));
   const next = nextChapter(outline, done);
+  const open = openThrough(outline);
   const kept = progress.kept === "page" && <p class="soft">{PAGE_ONLY}</p>;
 
   if (testing && part) {
@@ -145,7 +146,7 @@ export default function Course() {
               .filter((c) => c.part === p.n)
               .map((c) => (
                 <li key={c.n}>
-                  {c.stage === 1 ? (
+                  {c.n <= open ? (
                     <a href={chapterUrl(c.n)}>
                       {c.n}. <Inline text={c.title} />
                     </a>
@@ -154,7 +155,7 @@ export default function Course() {
                       {c.n}. <Inline text={c.title} />
                     </span>
                   )}
-                  <span class="soft"> · {c.stage === 1 ? `${stepsDone(by.get(c.n)).size} of ${STEPS.length} steps` : "Later"}</span>
+                  <span class="soft"> · {c.n <= open ? `${stepsDone(by.get(c.n)).size} of ${STEPS.length} steps` : "Later"}</span>
                 </li>
               ))}
           </ol>

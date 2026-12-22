@@ -1,5 +1,5 @@
-// The report of how much of Stage 1's content has passed its checks, and the gate that keeps an unfinished Stage 1 out
-// of a release. Every item Stage 1 needs is counted once, by its status: a lesson, a guide note, an exercise, a check
+// The report of how much of the open chapters' content has passed its checks, and the gate that keeps an unfinished one
+// out of a release. Every item the chapters need is counted once, by its status: a lesson, a guide note, an exercise, a check
 // item, a meaning, a section of the story, a unit of today's words (a verse), and a difference. An item that doesn't
 // exist yet counts as missing. `tally` counts them, `gateProblems` names each one that hasn't passed, and both read the
 // same list (`items`), so the report and the gate never disagree.
@@ -13,7 +13,7 @@ export const KINDS: readonly Kind[] = ["lessons", "guide notes", "exercises", "c
 export type Counts = Record<Status | "missing", number>;
 export type Tally = Record<Kind, Counts>;
 
-/** Every content file of ours, and each links chapter of Stage 1 (whose units carry the status of our hand work). */
+/** Every content file of ours, and each links chapter they read (whose units carry the status of our hand work). */
 export type ContentFiles = {
   /** The chapter files, by chapter number; none for a chapter not yet written. */
   chapters: Record<number, CourseChapter | undefined>;
@@ -28,7 +28,7 @@ export type ContentFiles = {
 
 export type NeedReading = { label: string; chapter: string; from?: number; to?: number; ms: Reading["ms"] };
 
-/** What Stage 1 requires of each chapter: its readings, the words it teaches, and the units of today's words its new verses bring in. */
+/** What the course requires of each chapter: its readings, the words it teaches, and the units of today's words its new verses bring in. */
 export type Need = {
   chapters: { n: number; readings: NeedReading[]; words: { l: string; name: string }[]; units: { chapter: string; key: string }[] }[];
   /** The ids of the story's sections. */
@@ -36,13 +36,20 @@ export type Need = {
 };
 
 /**
- * What Stage 1 needs, from the data: the outline's Stage 1 chapters and their readings, each chapter's words in
+ * What chapters 1 to `through` need, from the data: the outline's chapters and their readings, each chapter's words in
  * `course`, the links' units that hold a verse a reading brings in for the first time, and the story's sections.
  */
-export function stageOneNeed(outline: CourseOutline, course: CourseWords, catalog: Catalog, lexicon: Lexicon, links: (chapter: string) => LinksChapter | undefined): Need {
+export function courseNeed(
+  outline: CourseOutline,
+  course: CourseWords,
+  catalog: Catalog,
+  lexicon: Lexicon,
+  links: (chapter: string) => LinksChapter | undefined,
+  through: number = outline.open,
+): Need {
   const seen = new Set<string>();
   const chapters: Need["chapters"] = outline.chapters
-    .filter((c) => c.stage === 1)
+    .filter((c) => c.n <= through)
     .map((c) => {
       const units: Need["chapters"][number]["units"] = [];
       for (const r of c.readings) {
@@ -67,12 +74,12 @@ export function stageOneNeed(outline: CourseOutline, course: CourseWords, catalo
 }
 
 type Passed = Status | "missing";
-/** One thing Stage 1 needs, with its status and the line the gate prints if it hasn't passed; no line when another item already says it. */
+/** One thing the chapters need, with its status and the line the gate prints if it hasn't passed; no line when another item already says it. */
 type Item = { kind: Kind; chapter: number | null; status: Passed; problems: string[] };
 
 const isDraftOrMissing = (s: Passed) => s === "draft" || s === "missing";
 
-/** Every item Stage 1 needs, in the order the gate names them: for each chapter its own items, its meanings, then its units; then the story's sections. */
+/** Every item the chapters need, in the order the gate names them: for each chapter its own items, its meanings, then its units; then the story's sections. */
 function items(files: ContentFiles, need: Need): Item[] {
   const out: Item[] = [];
   const add = (kind: Kind, chapter: number | null, status: Passed, ...problems: string[]) => void out.push({ kind, chapter, status, problems });
@@ -133,7 +140,7 @@ export function tally(files: ContentFiles, need: Need): Tally {
   return t;
 }
 
-/** The share of items that have passed (AI-checked or checked), of all that Stage 1 needs, as a percentage. */
+/** The share of items that have passed (AI-checked or checked), of all that the chapters need, as a percentage. */
 export function shareChecked(t: Tally): number {
   let passed = 0;
   let all = 0;
@@ -144,10 +151,10 @@ export function shareChecked(t: Tally): number {
   return all ? (passed * 100) / all : 0;
 }
 
-/** The report: one line per kind, then the share of notes checked to one decimal place. */
-export function formatReport(t: Tally): string {
+/** The report: which chapters it covers, one line per kind, then the share of notes checked to one decimal place. */
+export function formatReport(t: Tally, through: number): string {
   const lines = KINDS.map((k) => `${k}  ai-checked ${t[k]["ai-checked"]}  checked ${t[k].checked}  draft ${t[k].draft}  missing ${t[k].missing}`);
-  return [...lines, `Notes checked: ${shareChecked(t).toFixed(1)}%`].join("\n");
+  return [`Chapters 1 to ${through} and the story:`, ...lines, `Notes checked: ${shareChecked(t).toFixed(1)}%`].join("\n");
 }
 
 /**

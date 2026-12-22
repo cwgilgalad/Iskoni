@@ -1,11 +1,13 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { chapterFile, groupsInRange, inline, linkTargets, nextChapter, parseLink, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
+import { chapterFile, groupsInRange, inline, linkTargets, nextChapter, openThrough, parseLink, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
 import { chapterUrl, pageUrl } from "../../src/lib/refs";
 import type { Catalog, CourseOutline, OldChapter } from "../../src/lib/types";
 import { hasData, readData } from "./helpers";
 
 const OUTLINE: CourseOutline = JSON.parse(readFileSync(new URL("../../../content/course/outline.json", import.meta.url), "utf8"));
+/** The real outline with chapters 1 to `open` open. */
+const outline = (open: number): CourseOutline => ({ ...OUTLINE, open });
 
 /** The catalog's chapters as the labels need them: psalms carry the number most English Bibles give them. */
 const CATALOG = {
@@ -62,8 +64,18 @@ test("steps done and the next chapter", () => {
   expect(nextChapter(OUTLINE, [{ n: 1, lesson: 1 }])).toBe(1);
   expect(nextChapter(OUTLINE, [all])).toBe(2);
   expect(nextChapter(OUTLINE, [{ ...all, n: 2 }])).toBe(1);
-  // with chapters 1–12 done, the next chapters come later
-  expect(nextChapter(OUTLINE, Array.from({ length: 12 }, (_, i) => ({ ...all, n: i + 1 })))).toBeUndefined();
+});
+
+test("a learner who finished chapter 12 is offered chapter 13 once it opens", () => {
+  const all = { lesson: 1, words: 1, reading: 1, exercises: { at: 1, right: 5, of: 6 }, check: { at: 1, right: 4, of: 10 } };
+  const done = Array.from({ length: 12 }, (_, i) => ({ n: i + 1, ...all }));
+  expect(nextChapter(outline(12), done)).toBeUndefined();
+  expect(nextChapter(outline(13), done)).toBe(13);
+});
+
+test("the review build opens every chapter", () => {
+  expect(openThrough(outline(12), false)).toBe(12);
+  expect(openThrough(outline(12), true)).toBe(30);
 });
 
 test("a chapter tested out has all its steps done, and the course goes on after it", () => {

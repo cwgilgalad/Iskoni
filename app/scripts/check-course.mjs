@@ -2,13 +2,13 @@
 // as `npm test` checks it (tests/unit/course-content.test.ts). The build runs it before it makes any page, so neither
 // the site nor the copy that opens from its folder is built from content that fails it. Without the data that test
 // checks the schema alone, so here the data must be there.
-// It also prints the report of how much of Stage 1's content has passed (tests/unit/course-gate.test.ts), so every
-// build reports the share of notes checked. With --gate it fails on any gap in chapters 1 to 12, so a release can't
-// carry an unfinished Stage 1; --gate 1-3 gates chapters 1 to 3 only, and --gate story the story alone. The story
-// counts in every gate.
-// Usage: node scripts/check-course.mjs [--gate [1-12 | 1-3 | 4 | story]]
+// It also prints the report of how much of the open chapters' content has passed (tests/unit/course-gate.test.ts), so
+// every build reports the share of notes checked. The outline's `open` says how many chapters are open to learners.
+// With --gate it fails on any gap in those, so a release can't carry an unfinished one; --gate 1-3 gates chapters 1 to
+// 3 only, --gate 1-13 those and a chapter not yet open, and --gate story the story alone. The story counts in every gate.
+// Usage: node scripts/check-course.mjs [--gate [1-3 | 4 | story]]
 import { spawnSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -17,7 +17,9 @@ export function missingData(data) {
   return existsSync(join(data, "catalog.json")) ? "" : `No data to check the course against in ${data}: run npm run data first.`;
 }
 
-const GATE_WORDS = 'takes chapters 1 to 12 as 1-3, a chapter as 4, or story';
+const outline = JSON.parse(readFileSync(new URL("../../content/course/outline.json", import.meta.url), "utf8"));
+const LAST = outline.chapters.length;
+const GATE_WORDS = `takes chapters 1 to ${LAST} as 1-3, a chapter as 4, or story`;
 
 /** The chapters a gate value names: `{from, to}`, or null for the story alone. A bad value throws. */
 export function parseGate(value) {
@@ -25,20 +27,20 @@ export function parseGate(value) {
   const m = /^([1-9]\d?)(?:-([1-9]\d?))?$/.exec(value);
   const from = m && Number(m[1]);
   const to = m && Number(m[2] ?? m[1]);
-  if (!m || from > to || to > 12) throw new Error(`--gate ${GATE_WORDS}, not "${value}"`);
+  if (!m || from > to || to > LAST) throw new Error(`--gate ${GATE_WORDS}, not "${value}"`);
   return { from, to };
 }
 
-export const USAGE = "usage: node scripts/check-course.mjs [--gate [1-12 | 1-3 | 4 | story]]";
+export const USAGE = "usage: node scripts/check-course.mjs [--gate [1-3 | 4 | story]]";
 
 /**
- * The value of the gate the arguments ask for, "1-12" for a bare --gate, or undefined for no gate. Only no arguments,
+ * The value of the gate the arguments ask for, the open chapters ("1-12") for a bare --gate, or undefined for no gate. Only no arguments,
  * `--gate`, or `--gate <range|story>` are accepted: anything else throws, so a typo can't skip the gate.
  */
 export function gateValue(argv) {
   if (argv.length === 0) return undefined;
   if (argv[0] !== "--gate" || argv.length > 2 || argv[1]?.startsWith("--")) throw new Error(USAGE);
-  const value = argv[1] ?? "1-12";
+  const value = argv[1] ?? `1-${outline.open}`;
   parseGate(value);
   return value;
 }

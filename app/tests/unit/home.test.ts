@@ -45,8 +45,9 @@ describe("the home page's line about the course", () => {
   const DAY = 86_400_000;
   const outline = {
     schema: 1,
+    open: 2,
     parts: [{ n: 1, title: "Part I" }],
-    chapters: [1, 2, 3].map((n) => ({ n, part: 1, stage: n < 3 ? 1 : 2, title: `Chapter ${n}`, readings: [] })),
+    chapters: [1, 2, 3].map((n) => ({ n, part: 1, title: `Chapter ${n}`, readings: [] })),
   } as unknown as CourseOutline;
   const every = (n: number): ChapterProgress => ({ n, lesson: T, words: T, reading: T, exercises: { at: T, right: 1, of: 1 }, check: { at: T, right: 1, of: 1 } });
 

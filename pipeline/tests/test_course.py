@@ -3,7 +3,13 @@ from dataclasses import dataclass
 
 import pytest
 
-from iskoni_data.course import OutlineChapter, Reading, course_words, words_by_reading
+from iskoni_data.course import (
+    OutlineChapter,
+    Reading,
+    course_words,
+    load_outline,
+    words_by_reading,
+)
 from iskoni_data.ids import lemma_id
 from iskoni_data.lexicon import LexiconEntry
 
@@ -51,7 +57,7 @@ def chapters_of(*read_words):
     for n, ws in enumerate(read_words, 1):
         r = reading(f"MATT {n}", 1, 1)
         found[r] = ws
-        chapters.append(OutlineChapter(n, 1, (r,)))
+        chapters.append(OutlineChapter(n, (r,)))
     return chapters, lambda r: found.get(r, [])
 
 
@@ -112,10 +118,39 @@ def test_a_reading_word_names_its_first_word_in_the_reading():
     matt, luke = reading("MATT 6", 9, 13), reading("LUKE 11", 2, 4, "marianus")
     found = {matt: words((1, "а", "Nb"), (2, "б", "Nb"), (3, "а", "Nb")),
              luke: [Word(Tok("marianus:7", "а", "Nb")), Word(Tok("marianus:8", "в", "Nb"))]}
-    course = course_words([OutlineChapter(1, 1, (matt, luke))], found.__getitem__, MANY)
+    course = course_words([OutlineChapter(1, (matt, luke))], found.__getitem__, MANY)
     assert course[1] == [{"l": lid("а"), "c": "MATT 6", "t": "zogr:1"},
                          {"l": lid("б"), "c": "MATT 6", "t": "zogr:2"},
                          {"l": lid("в"), "c": "LUKE 11", "t": "marianus:8"}]
+
+
+# --- The outline ------------------------------------------------------------------------
+
+def outline_repo(tmp_path, repo, open_, numbers=(1, 2)):
+    """A repository with the outline's schema and an outline of its own."""
+    schemas = tmp_path / "pipeline/schemas"
+    schemas.mkdir(parents=True)
+    (schemas / "course-outline.schema.json").write_bytes(
+        (repo / "pipeline/schemas/course-outline.schema.json").read_bytes())
+    chapters = [{"n": n, "part": 1, "title": "t",
+                 "readings": [{"chapter": "MATT 6", "from": 9, "to": 13, "ms": "zogr"}]}
+                for n in numbers]
+    (tmp_path / "content/course").mkdir(parents=True)
+    (tmp_path / "content/course/outline.json").write_text(json.dumps(
+        {"schema": 1, "open": open_, "parts": [{"n": 1, "title": "t"}], "chapters": chapters}),
+        "utf-8")
+    return tmp_path
+
+
+def test_the_outline_says_which_chapters_are_open(tmp_path, repo_root):
+    outline = load_outline(outline_repo(tmp_path, repo_root, 1))
+    assert outline.open == 1
+    assert outline.chapters == (OutlineChapter(1, (reading(),)), OutlineChapter(2, (reading(),)))
+
+
+def test_the_outline_cannot_open_a_chapter_it_does_not_have(tmp_path, repo_root):
+    with pytest.raises(ValueError, match="open is 3, but there are 2 chapters"):
+        load_outline(outline_repo(tmp_path, repo_root, 3))
 
 
 # --- The readings, checked --------------------------------------------------------------
@@ -123,7 +158,7 @@ def test_a_reading_word_names_its_first_word_in_the_reading():
 def test_the_build_names_each_reading_with_verses_missing():
     good, bad = reading("MATT 6", 9, 13), reading("LUKE 18", 9, 14, "marianus")
     lacking = {good: [], bad: ["LUKE 18.11", "LUKE 18.12"]}
-    chapters = [OutlineChapter(6, 1, (good,)), OutlineChapter(7, 1, (bad,))]
+    chapters = [OutlineChapter(6, (good,)), OutlineChapter(7, (bad,))]
     with pytest.raises(ValueError) as e:
         words_by_reading(chapters, lambda r: ([], lacking[r]), None)
     assert "chapter 7: LUKE 18:9–14 in marianus has no old words for LUKE 18.11, LUKE 18.12" \
@@ -139,8 +174,8 @@ def test_a_partial_build_reads_only_the_readings_of_its_chapters():
         return [], []
 
     psalm = Reading("PS 140", None, None, "psal-sin")
-    words_by_reading([OutlineChapter(1, 1, (reading(), reading("LUKE 11", 2, 4, "marianus"))),
-                      OutlineChapter(27, 2, (psalm,))], read, {"MATT 6", "PS 140"})
+    words_by_reading([OutlineChapter(1, (reading(), reading("LUKE 11", 2, 4, "marianus"))),
+                      OutlineChapter(27, (psalm,))], read, {"MATT 6", "PS 140"})
     assert asked == [reading(), psalm]
 
 

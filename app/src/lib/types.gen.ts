@@ -1047,10 +1047,14 @@ export interface CourseChapter {
 }
 
 /**
- * The course's chapters: content/course/outline.json. CC BY-SA 4.0, ours. The 30 chapters in order, from the approved design's course table: each chapter's part, stage, title, readings and where it is heard in church.
+ * The course's chapters: content/course/outline.json. CC BY-SA 4.0, ours. The 30 chapters in order, from the approved design's course table: each chapter's part, title, readings and where it is heard in church; and how many of them are open to learners.
  */
 export interface CourseOutline {
   schema: 1;
+  /**
+   * chapters 1 to this one are open to learners; it goes up by one once every item of the next chapter has passed its checks
+   */
+  open: number;
   /**
    * @minItems 1
    */
@@ -1064,10 +1068,6 @@ export interface CourseOutline {
   chapters: {
     n: number;
     part: number;
-    /**
-     * 1: the first release; 2: the whole course
-     */
-    stage: 1 | 2;
     /**
      * the grammar the chapter teaches
      */

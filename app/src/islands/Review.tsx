@@ -27,7 +27,7 @@ const OFFLINE_REVIEW =
   "The dictionary isn't saved on this device yet, so your review can't be shown. Connect to the internet and try again.";
 
 /** Without the outline, a card's source doesn't name the chapter whose reading it came from. */
-const NO_OUTLINE: CourseOutline = { schema: 1, parts: [], chapters: [] };
+const NO_OUTLINE: CourseOutline = { schema: 1, open: 0, parts: [], chapters: [] };
 
 /** `meanings` are ours, and none when they can't be fetched: the cards then show the Greek meaning. */
 type Data = { lex: Lexicon; glex: GreekLexicon; wd: Wording; catalog: Catalog; outline: CourseOutline; meanings?: Meanings; settings: Settings };

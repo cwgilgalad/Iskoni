@@ -17,7 +17,7 @@ const serve03 = (page: Page, chapter: object = FIXTURE) =>
 const steps = (page: Page) => page.locator(".steps li");
 const lesson = (page: Page) => page.locator(".lesson");
 
-test("the course lists 30 chapters in four parts, 1–12 open and 13–30 later", async ({ page }) => {
+test("the course lists 30 chapters in four parts, those open as links and the rest as later", async ({ page }) => {
   await page.goto("course/");
   await expect(page).toHaveTitle("The course · Iskoni");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("The course");
@@ -30,16 +30,31 @@ test("the course lists 30 chapters in four parts, 1–12 open and 13–30 later"
   ]);
   const chapters = page.locator(".chapters li");
   await expect(chapters).toHaveCount(30);
-  await expect(page.locator(".chapters li a")).toHaveCount(12);
+  await expect(page.locator(".chapters li a")).toHaveCount(OUTLINE.open);
   await expect(chapters.nth(2).getByRole("link")).toHaveText(`3. ${OUTLINE.chapters[2].title}`);
   await expect(chapters.nth(2).getByRole("link")).toHaveAttribute("href", /\/chapter\/\?n=3$/);
   await expect(chapters.nth(2)).toContainText("0 of 5 steps");
   // a title's Slavonic is tagged, and read to screen readers in Latin letters
   await expect(chapters.nth(12)).toContainText("13. The present tense; ");
   await expect(chapters.nth(12).locator('[lang="cu"]')).toHaveText(["бꙑти", "дати", "ꙗсти", "вѣдѣти", "имѣти"]);
-  await expect(chapters.nth(12)).toContainText("Later");
-  await expect(chapters.nth(29)).toContainText("Later");
+  await expect(chapters.filter({ hasText: "Later" })).toHaveCount(30 - OUTLINE.open);
+  await expect(chapters.nth(OUTLINE.open - 1)).toContainText("0 of 5 steps");
   await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toHaveAttribute("href", /\/chapter\/\?n=1$/);
+});
+
+test("a chapter past the open ones says it comes later, though its file exists", async ({ page }) => {
+  // the outline with chapters 1 to 12 open, and a file for chapter 13
+  await page.route("**/content/course/outline.json", (route) => route.fulfill({ json: { ...OUTLINE, open: 12 } }));
+  await page.route("**/content/course/13.json", (route) => route.fulfill({ json: { ...read("../../../content/course/12.json"), n: 13 } }));
+  await page.goto("chapter/?n=13");
+  await expect(page.getByText("This chapter comes later.")).toBeVisible();
+  await expect(page.getByRole("link", { name: "See the chapters written so far" })).toHaveAttribute("href", /\/course\/$/);
+  await expect(steps(page)).toHaveCount(0);
+  await expect(lesson(page)).toHaveCount(0);
+  // and chapter 12, the last open one, doesn't send the learner on to it
+  await page.goto("chapter/?n=12");
+  await expect(steps(page)).toHaveCount(5);
+  await expect(page.locator('a[href*="chapter/?n=13"]')).toHaveCount(0);
 });
 
 test("the Words step shows the checked meaning", async ({ page }) => {

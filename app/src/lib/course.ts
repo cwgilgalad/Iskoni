@@ -5,6 +5,7 @@ import { DataError, getJson } from "./data";
 import type { ChapterProgress } from "./progress";
 import { chapterLabel, chapterUrl, pageUrl, readUrl } from "./refs";
 import { STANDALONE } from "./standalone";
+import { DRAFTS } from "./status";
 import { CU } from "../../scripts/slavonic.mjs";
 import type { Catalog, CourseChapter, CourseOutline, CourseWords, Manuscript, OldChapter, OldGroup, Reading } from "./types";
 
@@ -34,10 +35,16 @@ export function stepsDone(p?: ChapterProgress): Set<Step> {
   return new Set(p ? STEPS.filter((s) => p.out !== undefined || p[s] !== undefined) : []);
 }
 
-/** The first chapter of those written so far (stage 1) with a step not done. */
+/** The last chapter open to learners, so chapters 1 to this one are; the review build opens every chapter. */
+export function openThrough(outline: CourseOutline, drafts: boolean = DRAFTS): number {
+  return drafts ? outline.chapters[outline.chapters.length - 1].n : outline.open;
+}
+
+/** The first open chapter with a step not done. */
 export function nextChapter(outline: CourseOutline, done: ChapterProgress[]): number | undefined {
   const by = new Map(done.map((c) => [c.n, c]));
-  return outline.chapters.find((c) => c.stage === 1 && stepsDone(by.get(c.n)).size < STEPS.length)?.n;
+  const open = openThrough(outline);
+  return outline.chapters.find((c) => c.n <= open && stepsDone(by.get(c.n)).size < STEPS.length)?.n;
 }
 
 /** A reading as the learner sees it: "Matthew 6:9–10", "Luke 18:13", "Psalm 50 (51):3–11", or a whole "Psalm 140 (141)". */

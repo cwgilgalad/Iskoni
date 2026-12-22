@@ -2,7 +2,7 @@
 // our own content. Only for tests that run where there is data: see `hasData`.
 import { existsSync, readFileSync } from "node:fs";
 import type { ContentFiles, Need } from "../../src/lib/content-report";
-import { stageOneNeed } from "../../src/lib/content-report";
+import { courseNeed } from "../../src/lib/content-report";
 import type { CheckData } from "../../src/lib/course-check";
 import { chapterFiles } from "../../src/lib/data";
 import { markKey } from "../../src/lib/fold";
@@ -78,9 +78,12 @@ export function checkData(): CheckData {
   };
 }
 
-/** What Stage 1 needs, from the real data and outline. */
-export function realNeed(d: CheckData = checkData()): Need {
-  return stageOneNeed(d.outline, readData<CourseWords>("treebank/course.json")!, d.catalog, d.lexicon, d.links);
+/** How many chapters are open to learners. */
+export const openChapters = (): number => readContent<CourseOutline>("course/outline.json").open;
+
+/** What chapters 1 to `through` need, from the real data and outline. */
+export function realNeed(through: number = openChapters(), d: CheckData = checkData()): Need {
+  return courseNeed(d.outline, readData<CourseWords>("treebank/course.json")!, d.catalog, d.lexicon, d.links, through);
 }
 
 /** Our content file content/<rel> if there is one. */
