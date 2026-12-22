@@ -24,6 +24,20 @@ const linksFailed = (page: Page) => page.waitForEvent("requestfailed", (r) => r.
 const note = (page: Page) => page.getByRole("dialog");
 const word = (page: Page, id: string) => page.locator(`button.w[data-id="${id}"]`);
 
+/**
+ * Opens Matthew 6:9 with today's text, taps a word and resolves with what `links` waits for. The wait starts before the
+ * page opens: the reader fetches a chapter's links with the page where the chapter has differences, as Matthew 6 has,
+ * and otherwise only when a note opens, so a wait that starts at the tap can miss them.
+ */
+async function openAndTap<T>(page: Page, id: string, links: (page: Page) => Promise<T>): Promise<T> {
+  const tap = async () => {
+    await page.goto("read/?c=MATT.6&v=9&today=1");
+    await word(page, id).click();
+  };
+  const [answer] = await Promise.all([links(page), tap()]);
+  return answer;
+}
+
 // What a sighted reader sees: the text without what is there only for screen readers
 const seen = (l: Locator) =>
   l.evaluate((el) => {
@@ -41,9 +55,8 @@ async function reported(n: Locator): Promise<string> {
 test("a checked today's word shows its meaning, dictionary form, grammar and the old word it matches", async ({ page }) => {
   await serveLinks(page);
   await serveMeanings(page);
-  await page.goto("read/?c=MATT.6&v=9&today=1");
+  const [links] = await Promise.all([openAndTap(page, "MATT.6.9:5", linksAnswered), answered(page)]);
   await expect(word(page, "MATT.6.9:5")).toHaveText("ѻ҆́ч҃е");
-  const [links] = await Promise.all([linksAnswered(page), answered(page), word(page, "MATT.6.9:5").click()]);
   expect(links.ok()).toBe(true);
   const n = note(page);
   await expect(n.locator(".gloss")).toHaveText("father");
@@ -74,8 +87,7 @@ test("a checked today's word shows its meaning, dictionary form, grammar and the
 test("the old word a today's word matches opens its own note", async ({ page }) => {
   await serveLinks(page);
   await serveMeanings(page);
-  await page.goto("read/?c=MATT.6&v=9&today=1");
-  await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);
+  await openAndTap(page, "MATT.6.9:5", linksAnswered);
   const open = note(page).getByRole("button", { name: translit("Отьче") });
   await expect(open).toBeVisible();
   await open.click();
@@ -90,9 +102,8 @@ test("the old word a today's word matches opens its own note", async ({ page }) 
 
 test("a pair says how today's word and its old words are related", async ({ page }) => {
   await serveLinks(page);
-  await page.goto("read/?c=MATT.6&v=9&today=1");
   // other words stand in the old word's place
-  await Promise.all([linksAnswered(page), word(page, "MATT.6.9:1").click()]);
+  await openAndTap(page, "MATT.6.9:1", linksAnswered);
   expect(await seen(note(page).locator(".pair"))).toBe("In Codex Zographensis: тако");
   await expect(note(page).locator(".grammar")).toHaveText("adverb");
   // two old words are one of today's, each opening its own note
@@ -141,9 +152,8 @@ test("a today's word keeps its note when the headwords or the meanings can't be 
 test("an unchecked today's word keeps the short note", async ({ page }) => {
   // the site's own links, with every unit a draft
   await draftUnits(page, "MATT/6");
-  await page.goto("read/?c=MATT.6&v=9&today=1");
+  const response = await openAndTap(page, "MATT.6.9:5", linksAnswered);
   await expect(word(page, "MATT.6.9:5")).toHaveText("ѻ҆́ч҃е");
-  const [response] = await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);
   expect(response.ok()).toBe(true);
   const n = note(page);
   await expect(n).toContainText(SHORT);
@@ -157,8 +167,7 @@ test("an unchecked today's word keeps the short note", async ({ page }) => {
   const { checked: _checked, ...rest } = FIXTURE.units[0];
   await page.unroute(LINKS);
   await serveLinks(page, { ...FIXTURE, units: [{ ...rest, status: "draft" }, ...FIXTURE.units.slice(1)] });
-  await page.goto("read/?c=MATT.6&v=9&today=1");
-  await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);
+  await openAndTap(page, "MATT.6.9:5", linksAnswered);
   await expect(note(page)).toContainText(SHORT);
   await settle(page);
   await expect(note(page).locator(".gloss")).toHaveCount(0);
@@ -167,17 +176,15 @@ test("an unchecked today's word keeps the short note", async ({ page }) => {
   // the control: the checked unit, served the same way, shows the full note
   await page.unroute(LINKS);
   await serveLinks(page);
-  await page.goto("read/?c=MATT.6&v=9&today=1");
-  await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);
+  await openAndTap(page, "MATT.6.9:5", linksAnswered);
   await expect(note(page).locator(".grammar")).toHaveText("noun · vocative singular");
   await expect(note(page)).not.toContainText(SHORT);
 });
 
 test("a today's word whose links can't be fetched keeps the short note", async ({ page }) => {
   await page.route(LINKS, (route) => route.abort());
-  await page.goto("read/?c=MATT.6&v=9&today=1");
+  await openAndTap(page, "MATT.6.9:5", linksFailed);
   await expect(word(page, "MATT.6.9:5")).toHaveText("ѻ҆́ч҃е");
-  await Promise.all([linksFailed(page), word(page, "MATT.6.9:5").click()]);
   const n = note(page);
   await expect(n).toContainText(SHORT);
   await settle(page);
@@ -189,8 +196,7 @@ test("a today's word whose links can't be fetched keeps the short note", async (
   // the control: once the links can be fetched, the same word shows the full note
   await page.unroute(LINKS);
   await serveLinks(page);
-  await page.goto("read/?c=MATT.6&v=9&today=1");
-  await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);
+  await openAndTap(page, "MATT.6.9:5", linksAnswered);
   await expect(note(page).locator(".grammar")).toHaveText("noun · vocative singular");
 });
 
@@ -208,13 +214,12 @@ test("a word of a verse with no links keeps the short note, and asks for no link
 });
 
 test("today's note passes axe at phone width", async ({ page }) => {
-  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
-  test.setTimeout(60_000);
+  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer: 40 seconds on a slow laptop
+  test.setTimeout(120_000);
   await serveLinks(page);
   await serveMeanings(page);
   await page.setViewportSize({ width: 320, height: 700 });
-  await page.goto("read/?c=MATT.6&v=9&today=1");
-  await Promise.all([linksAnswered(page), word(page, "MATT.6.9:5").click()]);
+  await openAndTap(page, "MATT.6.9:5", linksAnswered);
   const n = note(page);
   await expect(n.locator(".grammar")).toHaveText("noun · vocative singular");
   await n.getByRole("button", { name: "More" }).click();
