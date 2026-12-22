@@ -8,6 +8,7 @@
 .chapters { list-style: none; margin: 0; padding: 0; }
 .chapters li { padding: 0.5rem 0; border-top: 1px solid var(--line); }
 .chapters li:first-child { border-top: 0; }
+.chapters .soft { white-space: nowrap; }
 
 .chapter { overflow-wrap: anywhere; }
 .chapter .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; margin: 0 0 0.5rem; font-size: 0.9rem; }
@@ -71,7 +72,7 @@
 /* Exercises and the check, after the mockup: the prompt, the verses, options as buttons (the right one green, a wrong
    pick red), and the explanation below in the same colours. Focus moved to a prompt, a result or the model answer
    shows no ring: those are places to read from, not controls. */
-.exercise [tabindex="-1"]:focus, .chapter .result:focus, .course .result:focus, .testing h2:focus { outline: none; }
+.exercise [tabindex="-1"]:focus, .chapter .result:focus, .chapter .go:focus, .course .result:focus, .testing h2:focus { outline: none; }
 .exercise .q { margin: 0 0 0.75rem; }
 .exercise .count { margin: 0 0 0.2rem; color: var(--soft); font-size: 0.9rem; }
 .exercise .prompt { margin: 0; font-size: 1.05rem; }
@@ -104,7 +105,7 @@
 .exercise .fb.right { background: var(--ok-bg); border-left: 3px solid var(--ok); }
 .exercise .fb.wrong { background: var(--no-bg); border-left: 3px solid var(--red); }
 .exercise .status { margin: 0 0 0.5rem; font-size: 0.9rem; }
-.exercise .go, .exercises-end .go, .check-end .go, .testing .go { margin: 0.75rem 0; }
+.chapter .go, .course .go { margin: 0.75rem 0; }
 .chapter .result, .course .result { font-size: 1.1rem; }
 .missed { margin: 0 0 0.75rem; padding-left: 1.2rem; }
 .missed li { padding: 0.15rem 0; }

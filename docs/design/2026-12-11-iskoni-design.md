@@ -56,6 +56,7 @@ You left the how to me, so I made these calls. Each one can be changed.
 10. **Working name: Iskoni** (Искони, "in the beginning"). It's the first word of John's Gospel in the oldest manuscripts, where today's books say Въ началѣ, so it also stands for the old-and-new comparison.
 11. **Stages, chapters and readings** as set out below.
 12. **"Report a mistake"** opens a pre-filled GitHub issue, with a copyable report for people who don't use GitHub.
+13. **Every finished task leads on** (added on 22 December 2026, before the first release). A finished lesson, word list or reading links to the next step, a reading opened from the course links back to its chapter, and a finished review links to the course. The menu marks where you are. The cost is one more line on those screens.
 
 ## Why it exists: nothing like it is free
 

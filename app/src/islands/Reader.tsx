@@ -13,7 +13,7 @@ import { loadWording } from "../lib/grammar";
 import { handoutUrl, type Part } from "../lib/handout";
 import type { Level } from "../lib/levels";
 import { loadMeanings, MEANINGS_FILE, meaningsNote, shownMeaning } from "../lib/meanings";
-import { chapterLabel, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
+import { chapterLabel, chapterUrl, pageUrl, readParams, readUrl, rowName, toParam, type ReadParams } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { oldShown } from "../lib/shown";
 import { DEFAULTS, readSettings, settingsStore, writeSettings, type Settings } from "../lib/settings";
@@ -369,9 +369,16 @@ export default function Reader() {
   const titleOf = (id: string) => texts[id]?.title ?? id;
   const ms = params?.ms && chapter.old.includes(params.ms) ? params.ms : undefined;
   let lastMs: Manuscript | undefined;
+  // a reading opened from the course leads back to its chapter, before the passage and after it: it opens at its first verse
+  const back = params?.ch !== undefined && (
+    <p class="back">
+      <a href={chapterUrl(params.ch, "reading")}>Back to chapter {params.ch} of the course</a>
+    </p>
+  );
 
   return (
     <section class="reader" ref={section}>
+      {back}
       <h1>{chapterLabel(chapter)}</h1>
       <Switches
         spelling={settings.spelling}
@@ -507,6 +514,7 @@ export default function Reader() {
           ) : null}
         </Note>
       )}
+      {back}
       <ChapterNav chapters={catalog.chapters} chapter={chapter.key} />
     </section>
   );

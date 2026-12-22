@@ -298,6 +298,9 @@ export default function Review() {
             <a href={`${pageUrl("settings/")}#your-progress`}>Settings</a>.
           </p>
         )}
+        <p class="go">
+          <a href={pageUrl("course/")}>Go on with the course</a>
+        </p>
       </div>
     );
   }

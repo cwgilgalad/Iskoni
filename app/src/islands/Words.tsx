@@ -1,6 +1,6 @@
 // A chapter's new words: the words of its readings no earlier chapter taught, most common first, each with its headword,
 // part of speech and the Greek it usually translates. "Add these N words to my review" adds a word card for each word
-// not yet in the review, and marks the step done.
+// not yet in the review, marks the step done, and shows the way on to the reading.
 import { useEffect, useState } from "preact/hooks";
 import { courseWordCard, lemmaMeaning } from "../lib/cards";
 import { loadGreekLexicon, loadLexicon } from "../lib/data";
@@ -12,6 +12,7 @@ import { pageUrl } from "../lib/refs";
 import type { CourseWord, GreekLexicon, Lexicon, Meanings } from "../lib/types";
 import DataError from "./DataError";
 import Head from "./Head";
+import WayOn from "./WayOn";
 
 const OFFLINE_WORDS =
   "The dictionary isn't saved on this device yet, so this chapter's words can't be shown. Connect to the internet and try again.";
@@ -28,6 +29,7 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
   const [state, setState] = useState<State>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [busy, setBusy] = useState(false);
+  const [ended, setEnded] = useState(false);
   const [said, setSaid] = useState("");
 
   useEffect(() => {
@@ -66,6 +68,7 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
           ? `Added ${count(fresh.length, "word", "words")} to your review.${already ? ` ${count(already, "was", "were")} there already.` : ""}`
           : `${count(words.length, "word was", "words were")} in your review already.`,
       );
+      setEnded(true);
     } catch {
       setSaid("Your review couldn't be saved on this device. Try again.");
     } finally {
@@ -114,11 +117,12 @@ export default function Words({ n, words, progress, done, onDone }: Props) {
           Add these {words.length} words to my review
         </button>
       ) : (
-        <p>These {words.length} words are in your review.</p>
+        !said && <p>These {words.length} words are in your review.</p>
       )}
       <p class="said" role="status">
         {said}
       </p>
+      {done && <WayOn n={n} to="reading" focus={ended} />}
     </div>
   );
 }

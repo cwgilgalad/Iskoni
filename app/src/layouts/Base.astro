@@ -9,6 +9,17 @@ interface Props {
   title: string;
 }
 const { title } = Astro.props;
+
+// The menu marks the page you are on, and the part of the site a page belongs to: a chapter is under the course, and the
+// reading screen under the books. A word's page and the sources belong to no one part.
+const MENU = [
+  { page: "", name: "Read", under: ["read", "handout"] },
+  { page: "course", name: "Course", under: ["chapter", "story"] },
+  { page: "review", name: "Review", under: [] },
+  { page: "search", name: "Search", under: [] },
+  { page: "settings", name: "Settings", under: [] },
+];
+const here = Astro.routePattern.replace(/^\/|\/$/g, "");
 ---
 <!doctype html>
 <html lang="en">
@@ -35,11 +46,9 @@ const { title } = Astro.props;
     <header class="site">
       <a class="mark" href={pageUrl("")} lang="cu">Искони</a>
       <nav aria-label="Main">
-        <a href={pageUrl("")}>Read</a>
-        <a href={pageUrl("course/")}>Course</a>
-        <a href={pageUrl("review/")}>Review</a>
-        <a href={pageUrl("search/")}>Search</a>
-        <a href={pageUrl("settings/")}>Settings</a>
+        {MENU.map(({ page, name, under }) => (
+          <a href={pageUrl(page && `${page}/`)} aria-current={page === here ? "page" : under.includes(here) ? "true" : undefined}>{name}</a>
+        ))}
       </nav>
     </header>
     <main id="main" tabindex="-1">

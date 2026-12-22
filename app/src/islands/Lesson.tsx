@@ -1,5 +1,5 @@
 // A chapter's lesson: its blocks (headings, paragraphs, lists, tables and examples from the readings), what its record
-// says about how it was checked, "Report a mistake", and "Done". A lesson that isn't written, or is a draft outside the
+// says about how it was checked, "Report a mistake", and "Done", then the way on to the new words. A lesson that isn't written, or is a draft outside the
 // review build, is "being written".
 import { useState } from "preact/hooks";
 import { chapterFile } from "../lib/course";
@@ -9,6 +9,7 @@ import type { Catalog, CourseChapter } from "../lib/types";
 import LessonBlockView from "./LessonBlock";
 import ReportLinks from "./ReportLinks";
 import StatusLine from "./StatusLine";
+import WayOn from "./WayOn";
 
 type Props = {
   n: number;
@@ -22,10 +23,11 @@ type Props = {
 
 export default function Lesson({ n, file, title, catalog, spelling, done, onDone }: Props) {
   const [failed, setFailed] = useState(false);
+  const [ended, setEnded] = useState(false);
   const lesson = file?.lesson;
   const markDone = () => {
     setFailed(false);
-    onDone().catch(() => setFailed(true));
+    onDone().then(() => setEnded(true), () => setFailed(true));
   };
   if (!lesson || !isShown(lesson)) return <p>This lesson is being written.</p>;
   return (
@@ -53,6 +55,7 @@ export default function Lesson({ n, file, title, catalog, spelling, done, onDone
       <p class="said" role="status">
         {failed && "This step couldn't be saved on this device. Try again."}
       </p>
+      {done && <WayOn n={n} to="words" focus={ended} />}
     </div>
   );
 }

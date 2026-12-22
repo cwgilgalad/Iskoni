@@ -19,6 +19,7 @@ import { Series } from "./Exercise";
 import Inline from "./Inline";
 import Lesson from "./Lesson";
 import { useReturn } from "./useReturn";
+import WayOn from "./WayOn";
 import Words from "./Words";
 
 const NAMES: Readonly<Record<Step, string>> = {
@@ -358,9 +359,7 @@ function Exercises({ n, items, catalog, spelling, done, onDone }: ExercisesProps
         )
       )}
       {result && !result.saved && <p>Your result couldn't be saved on this device.</p>}
-      <p class="go">
-        <a href={chapterUrl(n, "check")}>Go on to the chapter check</a>
-      </p>
+      <WayOn n={n} to="check" />
       <button type="button" class="secondary" onClick={again}>
         Do them again
       </button>
@@ -379,9 +378,11 @@ type ReadingProps = {
   onDone: () => Promise<void>;
 };
 
-/** The reading: a link to each passage on the reading screen, and "Mark as read", which adds the chapter's forms to review. */
+/** The reading: a link to each passage on the reading screen, and "Mark as read", which adds the chapter's forms to review
+ * and shows the way on to the exercises. */
 function Reading({ n, chapter, catalog, file, onRetry, progress, done, onDone }: ReadingProps) {
   const [busy, setBusy] = useState(false);
+  const [ended, setEnded] = useState(false);
   const [said, setSaid] = useState("");
 
   const markRead = async () => {
@@ -401,6 +402,7 @@ function Reading({ n, chapter, catalog, file, onRetry, progress, done, onDone }:
       await progress.putCards(fresh);
       await onDone();
       setSaid(fresh.length ? `Marked as read. Added ${count(fresh.length, "form", "forms")} to your review.` : "Marked as read.");
+      setEnded(true);
     } catch {
       setSaid("This reading couldn't be marked read: its words couldn't be loaded or saved. Try again.");
     } finally {
@@ -442,7 +444,7 @@ function Reading({ n, chapter, catalog, file, onRetry, progress, done, onDone }:
         </p>
       )}
       {done ? (
-        <p>You marked this reading read.</p>
+        !said && <p>You marked this reading read.</p>
       ) : file.status === "failed" ? (
         <DataError error={file.error} onRetry={onRetry} offlineText={OFFLINE_FORMS} />
       ) : (
@@ -453,6 +455,7 @@ function Reading({ n, chapter, catalog, file, onRetry, progress, done, onDone }:
       <p class="said" role="status">
         {said}
       </p>
+      {done && <WayOn n={n} to="exercises" focus={ended} />}
     </div>
   );
 }
