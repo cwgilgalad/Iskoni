@@ -6,6 +6,8 @@ Our own work here (verse maps, text facts and other tables) is dedicated to the 
 
 `id-migrations.json` moves the id of a dictionary word that a new build no longer has to the id that replaced it (`{"old id": "new id"}`), so that saved words carry over. `iskoni-data build --previous` checks it.
 
+`released-ids.json` holds the ids of every dictionary word and every word of the texts in the versions released so far. Learners' saved cards name words by these ids, so `iskoni-data build` fails if one has vanished. `iskoni-data released-ids TAG` adds the last build's ids to it.
+
 The texts it uses:
 
 | Text | Source | License |

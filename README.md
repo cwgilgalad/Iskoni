@@ -40,6 +40,7 @@ python3 -m venv .venv && .venv/bin/pip install -e "pipeline[dev]"
 
 - `build --only "MATT 6,PS 50"` builds just those chapters, for a quick look.
 - `build --previous OLD/id-manifest.json` also checks that every dictionary word of an earlier build keeps its id, or that `data-src/public/id-migrations.json` moves the id to a new one, so that learners' saved words carry over.
+- Every build of all the chapters also fails if it has lost the id of a word in a released version (`data-src/public/released-ids.json`), because learners' saved cards name words by id and the app doesn't move them.
 
 ## Running the app
 
@@ -81,7 +82,7 @@ The repository holds no built pages: `npm run build` makes them from `app/src`, 
 
 `npm run single` makes a third copy: one HTML file of about 13 MB (`single/iskoni-preview.html`, or `iskoni-<release>.html` when `ISKONI_VERSION` is set) that holds every page, typeface and data file itself. Download it and double-click it: it needs no server, no folder and no internet. It holds no data downloads, and each link is a query on the file (`?page=read&c=MATT.6`), so each page change reloads the file. CI builds it, tests it in the three engines by its file address, and keeps it as the `iskoni-single` artifact.
 
-To publish a release, open Releases on GitHub, then Draft a new release; choose a new tag such as `v1.0`, give it a title and notes, and select Publish release. The `release` workflow then builds the data and both copies from that tag, checks them in Chromium, and attaches them to the release as `iskoni-v1.0.html` (the one file) and `iskoni-v1.0.zip` (the folder). Actions shows its progress. Nothing is built or published until you publish a release.
+To publish a release, first run `iskoni-data build` and `iskoni-data released-ids v1.0`, with the new tag in place of `v1.0`, and commit `data-src/public/released-ids.json`: from then on no build may lose a word that people may have saved. Then open Releases on GitHub, then Draft a new release; choose a new tag such as `v1.0`, give it a title and notes, and select Publish release. The `release` workflow then builds the data and both copies from that tag, checks them in Chromium, and attaches them to the release as `iskoni-v1.0.html` (the one file) and `iskoni-v1.0.zip` (the folder). Actions shows its progress. Nothing is built or published until you publish a release.
 
 ## The course and your progress
 

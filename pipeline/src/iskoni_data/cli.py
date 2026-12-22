@@ -151,8 +151,30 @@ def cmd_today_draft(args: argparse.Namespace) -> int:
 MIGRATIONS = "data-src/public/id-migrations.json"
 
 
+def cmd_released_ids(args: argparse.Namespace) -> int:
+    from iskoni_data.released import add_release, read_released, write_released
+
+    repo = find_repo()
+    path = _in_repo(repo, args.out) / "reports/id-manifest.json"
+    if not path.is_file():
+        raise SystemExit(f"iskoni-data: no ID manifest at {path}; run iskoni-data build first")
+    manifest = json.loads(path.read_text("utf-8"))
+    if manifest["only"] is not None:
+        raise SystemExit(f"iskoni-data: the last build was of {', '.join(manifest['only'])} alone; "
+                         "a release has every chapter, so run iskoni-data build first")
+    try:
+        released = add_release(read_released(repo), manifest, args.release)
+    except ValueError as e:
+        raise SystemExit(f"iskoni-data: {e}") from e
+    written = write_released(repo, released)
+    print(f"{written.relative_to(repo).as_posix()}: the ids of {', '.join(released['releases'])}, "
+          f"{len(released['lemmas']):,} dictionary words among them")
+    return 0
+
+
 def cmd_build(args: argparse.Namespace) -> int:
     from iskoni_data.build import run_build
+    from iskoni_data.released import problems as released_problems
     from iskoni_data.report import write_report
     from iskoni_data.validate import (
         validate_tree,
@@ -188,6 +210,7 @@ def cmd_build(args: argparse.Namespace) -> int:
                      "build has" for lid in vanished_ids(kept, manifest, repo / MIGRATIONS)]
         problems += [f"word id {wid} vanished, and {MIGRATIONS} doesn't move it to an id this "
                      "build has" for wid in vanished_word_ids(kept, manifest, repo / MIGRATIONS)]
+    problems += released_problems(repo, json.loads(manifest.read_text("utf-8")))
     write_report(out, ctx, problems)
     print(f"report: {out / 'reports/build-report.md'}")
     for problem in problems:
@@ -242,6 +265,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("last", metavar="TO", type=int, help="the last verse")
     p.add_argument("--out", default="build", help="the folder the last build wrote (default: build)")
     p.set_defaults(run=cmd_today_draft)
+
+    p = sub.add_parser("released-ids", help="add the last build's ids to those released, which no "
+                                            "later build may lose")
+    p.add_argument("release", metavar="RELEASE", help="the release's tag, like v1.0")
+    p.add_argument("--out", default="build", help="the folder the last build wrote (default: build)")
+    p.set_defaults(run=cmd_released_ids)
 
     p = sub.add_parser("build", help="build the data, check it, and write the report and the "
                                      "ID manifest")
