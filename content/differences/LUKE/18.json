@@ -17,7 +17,16 @@
           "marianus:598774"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: рече, и, ꙗко, и (598760, 598762, 598770, 598774) beside today's words 1, 3, 8 and 11 (LUKE.18.9:1, :3, :8, :11): the same words, differing in accents, breathings and the shape of о; the note accents covers these, its 'more' naming ѡ for о",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Надстрочные знаки 1–2: accents and the breathing, which is not said"
+          ],
+          "date": "2026-12-22",
+          "hash": "92429f96f95e0a59"
+        }
       },
       {
         "n": [
@@ -27,7 +36,16 @@
           "marianus:598763"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: къ (598763) beside today's word 4 (LUKE.18.9:4), with о for ъ",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 pp. 17–18: ъ and ь in a strong place became о and е, in a weak one were dropped"
+          ],
+          "date": "2026-12-22",
+          "hash": "b835fe925164c48d"
+        }
       },
       {
         "n": [
@@ -39,7 +57,18 @@
         "t": "words",
         "text": "Two renderings of the Greek τινας, \"certain\" people. The old text uses единъ, \"one\", which can mean \"a certain\"; today's has дрꙋгі́й, \"other\", in the plural, \"to some\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: единѣмь (598764) for Greek τινας in the Patriarchal Text; today's word 5 (LUKE.18.9:5) is tagged дроугъ, dative plural",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 350, s.v. ѥдинъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images): ѥдини for τινές",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §48.9 (azbyka.ru): є҆ди́нъ as an indefinite pronoun, and дрꙋгі́й in the sense 'иной'",
+            "The King James Version, Luke 18:9: 'unto certain'"
+          ],
+          "date": "2026-12-22",
+          "hash": "0895e90a4b1d4fc2"
+        }
       },
       {
         "n": [
@@ -53,7 +82,16 @@
         "text": "Two verbs for \"to trust\": the old надѣꙗти сѧ, and today's ᲂу҆пова́ти. The second is old too: the Sinai Psalter has it often.",
         "more": "For example, оупъваѭштааго is \"who hopes\" in [Psalm 85:2](read:PS.85.2@psal-sin).",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: оупъвати occurs 77 times in the Sinai Psalter, against 5 in Marianus and 1 in Zographensis; Sinai Psalter, Psalm 85:2 оупъваѭштааго; Brenton 'who hopes in thee'",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 325, s.v. оупъвати, and p. 286, s.v. надѣꙗти сѧ (archive.org, handbuchderaltb00leskuoft, djvu text and page images)"
+          ],
+          "date": "2026-12-22",
+          "hash": "9b60c6550e011a86"
+        }
       },
       {
         "n": [
@@ -66,7 +104,18 @@
         "t": "forms",
         "text": "Two ways to say \"in themselves\". The old text has на, \"on\", with сѧ, the accusative; today's has the instrumental of the same pronoun, собо́ю, without a preposition.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: на сѧ (598767, 598768) for ἐφ’ ἑαυτοῖς; today's word 7 (LUKE.18.9:7) is tagged себе, instrumental",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): accusative сѧ and instrumental собоѭ of the reflexive",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 3, Таблица 6: собо́ю the instrumental",
+            "The King James Version, Luke 18:9: 'trusted in themselves'"
+          ],
+          "date": "2026-12-22",
+          "hash": "46b3184d2fde46c9"
+        }
       },
       {
         "n": [
@@ -76,7 +125,16 @@
           "marianus:598771"
         ],
         "is": "sut",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: сѫтъ (598771) beside today's word 9 (LUKE.18.9:9): ꙋ for ѫ and -ть at the end, as the note sut says",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1: the present of бы́ти, є҆́сть and сꙋ́ть"
+          ],
+          "date": "2026-12-22",
+          "hash": "8e3fe7192f0f358d"
+        }
       },
       {
         "n": [
@@ -86,7 +144,16 @@
           "marianus:598772"
         ],
         "is": "tsy",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: праведъници (598772) beside today's word 10 (LUKE.18.9:10): -цы for -ци and no ъ, as the note tsy says",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 в (azbyka.ru): ц was soft in the old language and is joined to ы and ъ today"
+          ],
+          "date": "2026-12-22",
+          "hash": "341fa3873beaa371"
+        }
       },
       {
         "n": [
@@ -98,7 +165,16 @@
         "t": "forms",
         "text": "The same verb and the same case, the dative plural of a participle, with two endings: the old short -емъ, and today's -ымъ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: оуничъжаѭщемъ (598775), dative plural of a participle, beside today's word 12 (LUKE.18.9:12), with -ымъ",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), the declension of short and full adjectives (то́щымъ): the dative plural in -ымъ"
+          ],
+          "date": "2026-12-22",
+          "hash": "ea826a86f5156ccb"
+        }
       },
       {
         "n": [
@@ -110,7 +186,16 @@
         "t": "forms",
         "text": "The same word, \"others\", as the object. The old text has the accusative, прочѧѩ; today's has the genitive, про́чихъ, as it often does for persons.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: прочѧѩ (598776), tagged accusative plural; today's word 13 (LUKE.18.9:13) is tagged genitive plural",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §22 (azbyka.ru): in the plural the accusative is usually like the nominative but can be like the genitive, with an example for persons; §57: си̑нїѧ (-ихъ) in the accusative plural"
+          ],
+          "date": "2026-12-22",
+          "hash": "24c8b11f26e8114d"
+        }
       },
       {
         "n": [
@@ -120,7 +205,16 @@
           "marianus:598777"
         ],
         "is": "jersnasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: притъчѫ (598777) beside today's word 14 (LUKE.18.9:14): ъ dropped and ꙋ for ѫ, as the note jersnasals says",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §§2–3 pp. 17–18"
+          ],
+          "date": "2026-12-22",
+          "hash": "60eaf28a013d2c9f"
+        }
       },
       {
         "n": [
@@ -130,7 +224,16 @@
           "marianus:598778"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: сиѭ (598778) beside today's word 15 (LUKE.18.9:15): ю for ѭ, as the note nasals says in its 'more', and і for и before a vowel, as the note accents says",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian the nasals became [u] and ['a]"
+          ],
+          "date": "2026-12-22",
+          "hash": "799db8847de6059a"
+        }
       }
     ],
     "LUKE 18.10": [
@@ -142,7 +245,16 @@
           "marianus:598780"
         ],
         "is": "human",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Чловѣка (598780) beside today's word 1 (LUKE.18.10:1): чело- for чло-, as the note human says",
+            "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.vv. человѣкъ (= чоловѣкъ, in Old Russian sources) and чловѣкъ (Ostromir)"
+          ],
+          "date": "2026-12-22",
+          "hash": "200dd63f1e4cc783"
+        }
       },
       {
         "n": [
@@ -152,7 +264,16 @@
           "marianus:598781"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: дъва (598781) beside today's word 2 (LUKE.18.10:2): ъ dropped",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 pp. 17–18"
+          ],
+          "date": "2026-12-22",
+          "hash": "50a08b3e316fd404"
+        }
       },
       {
         "n": [
@@ -164,7 +285,17 @@
         "t": "forms",
         "text": "The same form, \"they two went up\": the aorist, in the dual, the form for two. The old вънидете has an older aorist, and the ending -те; today's внидо́ста has a later one, with -ста.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: вънидете (598782) and today's word 3 (LUKE.18.10:3) are both tagged 3rd dual aorist of вънити",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §92 I p. 131 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the simple aorist with -е-/-о- after the root; p. 119: -те the 3rd dual ending in Marianus",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), pp. 64–65: the simple aorist (идете, 3rd dual) was displaced very early by the sigmatic one, so Church Slavonic has none, and the new thematic aorist has -оста"
+          ],
+          "date": "2026-12-22",
+          "hash": "78cc4857d8f0fcf7"
+        }
       },
       {
         "n": [
@@ -176,7 +307,20 @@
         "t": "sound",
         "text": "The same form, \"into the temple\". The manuscripts spell the short vowels of this word in many ways, as цркъвъ here. Today's це́рковь has full vowels in their place.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: marianus:598784, scribe's spelling under a titlo, reading spelling цркъвъ with status corpus, so the app shows цркъвъ; accusative singular of црькꙑ, Greek ἱερὸν; today's word 5, LUKE.18.10:5, tagged the same accusative singular; type sound",
+            "Data: the reading spellings of црькꙑ in the old texts put the short vowels in many ways (цръкъве, цркъве, црькъви, цръковь, циръковь, цркъвъ and more)",
+            "Alipij (Gamanovich), Grammatika tserkovnoslavyanskogo yazyka, azbyka.ru (text read from the check-12 download): Введение (the short vowels ъ and ь became о and е in strong positions and were lost in weak ones)",
+            "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §17.1-2 pp. 27-28 (ъ and ь dropped inside words or written by tradition; е and о in their place)",
+            "Story section sounds (content/story.json): ъ and ь, where they stayed, became о and е in the Russian books",
+            "KJV (ebible.org eng-kjv2006), Luke 18:10 (into the temple)"
+          ],
+          "date": "2026-12-22",
+          "hash": "5d3feacebad6c4b8"
+        }
       },
       {
         "n": [
@@ -190,7 +334,17 @@
         "text": "Two forms for \"to pray\". After a verb of going the old text has the supine, помолитъ, which tells the purpose; today's text has the infinitive, and joins сѧ to it.",
         "more": "The supine looks like the infinitive with -тъ for -ти. Today's text no longer uses it.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: помолитъ сѧ (598785, 598786) after вънидете, for Greek προσεύξασθαι; today's word 6 (LUKE.18.10:6) is the infinitive with сѧ joined",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §143.8 and note 45 (azbyka.ru): the infinitive of purpose after verbs of motion, where the old language used the supine",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §102 p. 138 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the supine in -тъ beside the infinitive in -ти"
+          ],
+          "date": "2026-12-22",
+          "hash": "38decad2d336832e"
+        }
       },
       {
         "n": [
@@ -204,7 +358,16 @@
           "marianus:598792"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: единъ, а, мꙑтарь (598788, 598790, 598792) beside today's words 7, 9 and 11 (LUKE.18.10:7, :9, :11): the same words, differing in marks and letter shapes (є for е, ы for ꙑ)",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Надстрочные знаки 1–2: accents and the breathing, which is not said"
+          ],
+          "date": "2026-12-22",
+          "hash": "79000c0ce7fcddcb"
+        }
       },
       {
         "n": [
@@ -216,7 +379,16 @@
         "t": "sound",
         "text": "The same word, the Greek Φαρισαῖος. The old text writes ѣ for the Greek αι, and today's е. Church readers say ѣ like е.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: фарисѣи (598789) for Φαρισαῖος, beside today's word 8 (LUKE.18.10:8), with е",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §5 p. 19: ѣ is read in Church Slavonic like е"
+          ],
+          "date": "2026-12-22",
+          "hash": "661c90f6b730cc2f"
+        }
       },
       {
         "n": [
@@ -228,7 +400,20 @@
         "t": "sound",
         "text": "The same form, \"the other\", in another spelling: old -ꙑ, today's -їй. Today's text never writes ы after г, к or х.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Data: marianus:598791 дроугꙑ, nominative singular masculine of the long (definite) adjective дроугъ, Greek ἕτερος; today's word 10, LUKE.18.10:10, tagged the same form; type sound",
+            "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §82.3 pp. 107-108 (the long nominative singular masculine of hard adjectives, -ꙑи, which Marianus writes both -ꙑи and -ꙑ)",
+            "Alipij (Gamanovich), Grammatika tserkovnoslavyanskogo yazyka, azbyka.ru (text read from the check-12 download): §8 г (г, к, х now combine with и where the old language had ы) and Введение (from the 16th century ы after г, к, х gave way to и)",
+            "Data: today's text (Elizabeth Bible, build/data/ponomar/elis), all 88,249 words scanned: none writes ы after г, к or х",
+            "Story section recensions (content/story.json): spelling fitted to local speech; today's books grew out of the Russian recension",
+            "KJV (ebible.org eng-kjv2006), Luke 18:10 (the other a publican)"
+          ],
+          "date": "2026-12-22",
+          "hash": "29096abd3c5ffda2"
+        }
       }
     ],
     "LUKE 18.11": [
@@ -242,7 +427,16 @@
         "t": "sound",
         "text": "The same word, \"Pharisee\", as in verse 10: the old text writes ѣ for the Greek αι, and today's е.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: фарисѣи (598794) beside today's word 1 (LUKE.18.11:1), with е; Greek Φαρισαῖος",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §5 p. 19"
+          ],
+          "date": "2026-12-22",
+          "hash": "e44662be441ee9c4"
+        }
       },
       {
         "n": [
@@ -252,7 +446,15 @@
         "t": "text",
         "text": "Today's text adds же, \"and, but\". The old text has no word for it, and neither has the Patriarchal Text, the Greek shown beside the verse.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word 2 (LUKE.18.11:2) has no partner in Marianus; the Patriarchal Text (named in build/data/catalog.json) reads Ὁ Φαρισαῖος σταθεὶς … without δέ"
+          ],
+          "date": "2026-12-22",
+          "hash": "d86ad771c52f1f99"
+        }
       },
       {
         "n": [
@@ -272,7 +474,17 @@
           "marianus:598821"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Stock note accents (content/differences/common.json): accents, breathings, and the letter shapes ы for ꙑ, ѡ for о, ї for и before a vowel",
+            "Data: marianus:598795 ставъ, 598797 себѣ, 598803 тебѣ, 598806 ꙗко (shown in its reading form), 598810 прочии, 598821 мꙑтарь, against today's words 3, 6, 10, 12, 15 and 23 (LUKE.18.11:3, :6, :10, :12, :15, :23): each pair differs only by accents, breathings, ѡ for о, ї for и before a vowel, or ы for ꙑ; боже is no longer in this group",
+            "Плетнева & Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки (accents and breathings) and Грамматический справочник, Орфография §§3-5 (ї before a vowel) (azbyka.ru, text read from the check-12 download)"
+          ],
+          "date": "2026-12-22",
+          "hash": "b6aefac800ad66b4"
+        }
       },
       {
         "n": [
@@ -282,7 +494,15 @@
         "t": "text",
         "text": "Today's text has си́це, \"thus\", where the Greek has ταῦτα, \"these things\". The old text has no word for it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word 4 (LUKE.18.11:4) has no partner in Marianus; the Patriarchal Text has ταῦτα, and the King James Version 'prayed thus'"
+          ],
+          "date": "2026-12-22",
+          "hash": "65949e7f6f881832"
+        }
       },
       {
         "n": [
@@ -294,7 +514,16 @@
         "t": "sound",
         "text": "The same word, \"in\". The scribe wrote ь here, where ъ is usual: the two short vowels were often mixed up. Today's text always writes въ, or во.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: вь (598796) beside today's въ (LUKE.18.11:5); Marianus writes въ 1,175 times and вь 243; today's text writes the word only as въ or во (and once fused with the pronoun нь)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17.3–4 pp. 28–29 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): ъ and ь interchange in the manuscripts; in Zographensis вь often stands before a soft syllable, and in Marianus ъ may stand wherever ь was"
+          ],
+          "date": "2026-12-22",
+          "hash": "fd969c41daf63c4a"
+        }
       },
       {
         "n": [
@@ -305,7 +534,15 @@
           "marianus:598799"
         ],
         "is": "imperfect",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: молѣаше (598798) and today's word 7 (LUKE.18.11:7), both tagged 3rd singular imperfect of молити, with -ѣаше against a one-vowel ending, as the note imperfect says"
+          ],
+          "date": "2026-12-22",
+          "hash": "7454025cd03ecd5f"
+        }
       },
       {
         "n": [
@@ -315,7 +552,16 @@
           "marianus:598802"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: хвалѫ (598802) beside today's word 9 (LUKE.18.11:9): ꙋ for ѫ, as the note nasals says",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §3 p. 18"
+          ],
+          "date": "2026-12-22",
+          "hash": "532f9ef012eed8d1"
+        }
       },
       {
         "n": [
@@ -325,7 +571,16 @@
           "marianus:598804"
         ],
         "is": "jersnasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: въздаѭ (598804) beside today's word 11 (LUKE.18.11:11): о for ъ and ю for ѭ, as the note jersnasals says",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §§2–3 pp. 17–18"
+          ],
+          "date": "2026-12-22",
+          "hash": "27672288715bfc15"
+        }
       },
       {
         "n": [
@@ -337,7 +592,16 @@
         "t": "sound",
         "text": "The same word, \"I am not\", with another letter at the end: the manuscripts have both -мъ and -мь, and today's text writes -мь.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the old texts have нѣсмъ 17 times and нѣсмь 7; today's text has the first person singular only with -мь (22 times)",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1: не + є҆́смь = нѣ́смь"
+          ],
+          "date": "2026-12-22",
+          "hash": "66501793e21925f8"
+        }
       },
       {
         "n": [
@@ -351,7 +615,15 @@
         "t": "words",
         "text": "Two words for \"as\". The old text has ꙗко; today's has ꙗ҆́коже, the same word with же added. Both are old.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: ꙗко (598808, 598819) beside today's words 14 and 21 (LUKE.18.11:14, :21); the lemma ꙗкоже occurs in Marianus 92 times, in Zographensis 16 and in the Sinai Psalter 11"
+          ],
+          "date": "2026-12-22",
+          "hash": "d4faee77c4b9197d"
+        }
       },
       {
         "n": [],
@@ -361,7 +633,15 @@
         "t": "text",
         "text": "The old text has и, \"also\": \"as other men are, too\". Today's text leaves it out, as the Greek does.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: и (598809) has no partner in today's text; the Patriarchal Text reads ὥσπερ οἱ λοιποὶ τῶν ἀνθρώπων, with no καί there"
+          ],
+          "date": "2026-12-22",
+          "hash": "0755f3d7c498bcca"
+        }
       },
       {
         "n": [
@@ -373,7 +653,18 @@
         "t": "sound",
         "text": "The same form, \"men\". Today's text has чело- for чло-, the form of Russian speech, and -цы for -ци, because ц had become hard.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: чловѣци (598811, reading spelling) beside today's word 16 (LUKE.18.11:16)",
+            "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.vv. человѣкъ (= чоловѣкъ) and чловѣкъ",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), p. 33: ц hardened in Church Slavonic, so отроци became отроцы",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 в (azbyka.ru)"
+          ],
+          "date": "2026-12-22",
+          "hash": "3b6c3ec5242eed84"
+        }
       },
       {
         "n": [
@@ -385,7 +676,16 @@
           "marianus:598814"
         ],
         "is": "tsy",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: хꙑщьници, неправедьници (598813, 598814) beside today's words 17 and 18 (LUKE.18.11:17, :18): -цы for -ци and ь dropped, as the note tsy says",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 в and г (azbyka.ru)"
+          ],
+          "date": "2026-12-22",
+          "hash": "5b84632b0f5abc77"
+        }
       },
       {
         "n": [
@@ -397,7 +697,17 @@
         "t": "forms",
         "text": "The same form, \"adulterers\", with two endings of the nominative plural: old -и, today's -є. The ending -е belonged to a few patterns, such as мꙑтарь, and spread.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: прѣлюбодѣи (598816), nominative plural, beside today's word 19 (LUKE.18.11:19), with -є",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §66 p. 85 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): nouns in -тель and -арь can have the nominative plural in -е, as Marianus мꙑтаре",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §37.6–7 (azbyka.ru): today nouns in -ей take -є in the nominative plural (фарїсе́є), and nouns in -тель -е or -їе"
+          ],
+          "date": "2026-12-22",
+          "hash": "347eea8ba47aa515"
+        }
       },
       {
         "n": [
@@ -409,7 +719,16 @@
         "t": "words",
         "text": "Two words for \"or\": the old ли, and today's и҆лѝ, which is и and ли together. The old manuscripts have или as well.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: ли (598818) beside today's word 20 (LUKE.18.11:20), tagged или; the old texts have или 23 times (Marianus 20, Zographensis 2, Sinai Psalter 1)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 299, s.v. ли (archive.org, handbuchderaltb00leskuoft, djvu text and page images): ли 'oder', and и-ли 'oder'"
+          ],
+          "date": "2026-12-22",
+          "hash": "ff95da196ebdb20f"
+        }
       },
       {
         "n": [
@@ -419,7 +738,16 @@
           "marianus:598820"
         ],
         "is": "sei",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: сь (598820) beside today's word 22 (LUKE.18.11:22), as the note sei says",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 101 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): сь the only nominative-accusative form in Zographensis and Marianus, сии (from сь with the pronoun jь) commoner in Suprasliensis"
+          ],
+          "date": "2026-12-22",
+          "hash": "1696f73d793d6d0f"
+        }
       },
       {
         "n": [
@@ -429,7 +757,18 @@
           "marianus:598801"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Stock note titlo (content/differences/common.json): today's text writes some words short under a titlo; the app writes an old word out only where it is attested in full",
+            "Data: marianus:598801, scribe's spelling under a titlo, reading spelling боже with status corpus, so the app shows боже; vocative of богъ; today's word 8, LUKE.18.11:8, written under a titlo with no other difference; the same pair in LUKE 18.13 is already in the titlo note (#8)",
+            "Плетнева & Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (words under a titlo are read in full) (azbyka.ru, text read from the check-12 download)",
+            "KJV (ebible.org eng-kjv2006), Luke 18:11 (God, I thank thee)"
+          ],
+          "date": "2026-12-22",
+          "hash": "1ed4b50464a6b79d"
+        }
       }
     ],
     "LUKE 18.12": [
@@ -444,7 +783,16 @@
         "t": "sound",
         "text": "The same words, \"I fast\". Today's text writes щ where the edition has ш and т, and ꙋ for the old nasal ѫ, and joins сѧ to its verb.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: поштѫ сѧ (598823, 598824), the reading spelling with ш and т, beside today's word 1 (LUKE.18.12:1), with щ, ꙋ and сѧ joined",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §3 p. 18: ꙋ for the old ѫ"
+          ],
+          "date": "2026-12-22",
+          "hash": "8dab17b64d5aa47d"
+        }
       },
       {
         "n": [
@@ -457,7 +805,16 @@
         "t": "sound",
         "text": "The same words, \"two times\", \"twice\". Today's text writes them as one, and leaves out the short vowel ъ, which speech lost.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: дъва кратꙑ (598825, 598826) beside today's word 2 (LUKE.18.12:2), one word without ъ",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 pp. 17–18"
+          ],
+          "date": "2026-12-22",
+          "hash": "3eecd26fcd9d6b73"
+        }
       },
       {
         "n": [
@@ -469,7 +826,18 @@
         "t": "sound",
         "text": "The same word, the Greek σάββατον: \"sabbath\", and here \"week\". The manuscripts write сѫбота or собота; today's сꙋббѡ́та has ꙋ for ѫ, and two б, like the Greek.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the old texts write the word собот- 55 times and сѫбот- 18; today's text has it with ꙋ and бб; Greek σαββάτου",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 338, s.v. сѫбота (archive.org, handbuchderaltb00leskuoft, djvu text and page images): собота in Marianus, σάββατον",
+            "Дьяченко, Полный церковно-славянский словарь (1899) (archive.org, B-001-027-578-ALL, djvu text), s.v. Суббота: also the whole week, citing Luke 18:12",
+            "The King James Version, Luke 18:12: 'twice in the week'"
+          ],
+          "date": "2026-12-22",
+          "hash": "20393c789720916d"
+        }
       },
       {
         "n": [
@@ -481,7 +849,16 @@
           "marianus:598831"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: десѧтинѫ, даѭ (598830, 598831) beside today's words 5 and 6 (LUKE.18.12:5, :6): ꙋ for ѫ and ю for ѭ, as the note nasals says",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §3 p. 18"
+          ],
+          "date": "2026-12-22",
+          "hash": "4a7e27d7217181f9"
+        }
       },
       {
         "n": [
@@ -491,7 +868,16 @@
           "marianus:598832"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: вьсего (598832) beside today's word 7 (LUKE.18.12:7), without ь",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 pp. 17–18"
+          ],
+          "date": "2026-12-22",
+          "hash": "94642bc2be06e20d"
+        }
       },
       {
         "n": [
@@ -501,7 +887,16 @@
           "marianus:598833"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: елико (598833) beside today's word 8 (LUKE.18.12:8), differing in the breathing, the accent and the shapes є and ѡ",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Надстрочные знаки 1–2: accents and the breathing, which is not said"
+          ],
+          "date": "2026-12-22",
+          "hash": "db1f66de7e0c05c4"
+        }
       },
       {
         "n": [
@@ -513,7 +908,17 @@
         "t": "sound",
         "text": "The same form, \"I possess\". The old nasal ѭ became a vowel said oo, and today's text writes it ꙋ after ж.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: притѧжѭ (598834) beside today's word 9 (LUKE.18.12:9); today's text writes ꙋ after ж 82 times and never ю",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 а (azbyka.ru): after the hushing consonants а and ꙋ are written, not ѧ and ю; ж and ш are hard today",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): the nasals became [u] and ['a] in Old Russian"
+          ],
+          "date": "2026-12-22",
+          "hash": "9bd2a62549bb97ec"
+        }
       }
     ],
     "LUKE 18.13": [
@@ -734,7 +1139,16 @@
           "marianus:598862"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: глаголѭ (598862, reading spelling) beside today's word 1 (LUKE.18.14:1): ю for ѭ, as the note nasals says in its 'more'",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html)"
+          ],
+          "date": "2026-12-22",
+          "hash": "00b298a82fb86341"
+        }
       },
       {
         "n": [
@@ -752,7 +1166,16 @@
           "marianus:598875"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: вамъ, домъ, свои, паче, ꙗко (598863, 598869, 598870, 598872, 598875) beside today's words 2, 8, 9, 10 and 12 (LUKE.18.14:2, :8, :9, :10, :12): the same words, differing in accents and letter shapes",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Надстрочные знаки 1–2: accents and the breathing, which is not said"
+          ],
+          "date": "2026-12-22",
+          "hash": "1722af8ce8066ed0"
+        }
       },
       {
         "n": [
@@ -762,7 +1185,16 @@
         "t": "text",
         "text": "Today's text adds ꙗ҆́кѡ, \"that\": \"I tell you that this man went down\". The old text and the Greek have no word for it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word 3 (LUKE.18.14:3) has no partner in Marianus; the Patriarchal Text reads Λέγω ὑμῖν, κατέβη οὗτος, with no ὅτι",
+            "The King James Version, Luke 18:14: 'I tell you, this man went down'"
+          ],
+          "date": "2026-12-22",
+          "hash": "5bcf24ca418f547c"
+        }
       },
       {
         "n": [
@@ -774,7 +1206,16 @@
           "marianus:598867"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: съниде, оправъданъ (598865, 598867) beside today's words 4 and 6 (LUKE.18.14:4, :6), without ъ",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 pp. 17–18"
+          ],
+          "date": "2026-12-22",
+          "hash": "1c6e804902636486"
+        }
       },
       {
         "n": [
@@ -784,7 +1225,16 @@
           "marianus:598866"
         ],
         "is": "sei",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: сь (598866) beside today's word 5 (LUKE.18.14:5), as the note sei says",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 101 (archive.org, handbuchderaltb00leskuoft, djvu text and page images)"
+          ],
+          "date": "2026-12-22",
+          "hash": "eea30f4a6c7f49df"
+        }
       },
       {
         "n": [
@@ -796,7 +1246,17 @@
         "t": "forms",
         "text": "The same word and case, \"than the other\", with two endings: old -ого, the ending of pronouns, and today's -агѡ, the ending of adjectives.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: оного (598873) and today's word 11 (LUKE.18.14:11), both tagged genitive singular masculine of онъ",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): онъ declines like тъ, genitive того",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 (azbyka.ru): the full adjective's genitive singular in -агѡ (мꙋ́драгѡ); §37 has ѻ҆́нагѡ in Matthew 4:25"
+          ],
+          "date": "2026-12-22",
+          "hash": "8f869427f4f2d9a0"
+        }
       },
       {
         "n": [
@@ -806,7 +1266,16 @@
           "marianus:598876"
         ],
         "is": "every",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: вьсѣкъ (598876) beside today's word 13 (LUKE.18.14:13), as the note every says",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §5 p. 19: Glagolitic had one letter where Cyrillic has ѣ or ꙗ"
+          ],
+          "date": "2026-12-22",
+          "hash": "5dfc22624cb1b4c1"
+        }
       },
       {
         "n": [
@@ -822,7 +1291,16 @@
         "t": "sound",
         "text": "The same words, \"he that exalteth himself\" and \"shall be exalted\". Today's text has воз- for въз-, and joins сѧ to its verb.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: възносѧи сѧ and възнесетъ сѧ (598877, 598878, 598885, 598886) beside today's words 14 and 19 (LUKE.18.14:14, :19), with воз- and сѧ joined",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 pp. 17–18: a strong ъ became о"
+          ],
+          "date": "2026-12-22",
+          "hash": "af8cf848f1698b47"
+        }
       },
       {
         "n": [
@@ -837,7 +1315,17 @@
         "t": "sound",
         "text": "The same verbs, \"to humble\". The old съмѣр- has ѣ, as in мѣрѫ, \"measure\"; today's смир- has и, as if the word came from ми́ръ, \"peace\".",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: съмѣритъ сѧ, съмѣрѣѩи (598879, 598880, 598883) beside today's words 15 and 16 (LUKE.18.14:15, :16), with и",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 304, s.v. мѣра (archive.org, handbuchderaltb00leskuoft, djvu text and page images): съмѣрити is listed under мѣра",
+            "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. съмирити (to reconcile) and СЪМИРИТИСѦ = съмѣритисѧ: Old Russian sources mix the two spellings"
+          ],
+          "date": "2026-12-22",
+          "hash": "469af170d64632ae"
+        }
       },
       {
         "n": [
@@ -849,7 +1337,16 @@
         "t": "words",
         "text": "Two words that join the sentences: the old и, \"and\", and today's же, \"but\", which comes second. The Greek has δέ, \"but\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: и (598882) is linked to Greek δέ; the Patriarchal Text reads ὁ δὲ ταπεινῶν",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 286, s.v. же (archive.org, handbuchderaltb00leskuoft, djvu text and page images): δέ, 'aber'"
+          ],
+          "date": "2026-12-22",
+          "hash": "dd9f273bdd1cc841"
+        }
       },
       {
         "n": [
@@ -861,7 +1358,17 @@
         "t": "forms",
         "text": "Two forms of \"himself\" as the object: the old short сѧ, and today's full себѐ, which makes \"himself\" stand out.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: сѧ (598884) for ἑαυτόν, beside today's word 18 (LUKE.18.14:18), tagged genitive",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the accusatives мѧ, тѧ, сѧ are enclitic, and in a stressed place the genitives мене, тебе, себе stand for them",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 3, Таблица 6: себѐ and сѧ̀ in the accusative"
+          ],
+          "date": "2026-12-22",
+          "hash": "5b0b4acca01a3b1c"
+        }
       }
     ]
   }

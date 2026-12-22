@@ -100,7 +100,16 @@
     "L0cb0307397": {
       "short": "to justify",
       "more": "To hold or show someone to be righteous, for Greek δικαιόω: съниде сь оправъданъ, \"this man went down … justified\" ([Luke 18:14](read:LUKE.18.14@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 311, s.v. оправьдити (archive.org, handbuchderaltb00leskuoft, djvu text and page images): δικαιοῦν",
+          "The data: Marianus, Luke 18:14 съниде сь оправъданъ, for δεδικαιωμένος; the King James Version 'this man went down to his house justified'"
+        ],
+        "date": "2026-12-22",
+        "hash": "5b34e6d86690214b"
+      }
     },
     "L0d759a5555": {
       "short": "merciful",
@@ -174,7 +183,18 @@
     "L1437e91b15": {
       "short": "parable; proverb",
       "more": "It renders Greek παραβολή: притъчѫ сиѭ, \"this parable\" ([Luke 18:9](read:LUKE.18.9@marianus)). In John it renders παροιμία, a proverb or a figure of speech: сиѭ притъчѫ ([John 10:6](read:JOHN.10.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, p. 685 s.v. притъча (παραβολή parabola; αἴνιγμα; παροιμία adagium) (archive.org miklosic-lexicon-palaeoslovenico-graeco-latinum, page image n706)",
+          "Дьяченко, Полный церковно-славянский словарь, s.v. Притча (riddle, dark saying, proverb, figure) (archive.org B-001-027-578-ALL, djvu text)",
+          "Data: lexicon entry притъча (Greek παραβολή 55, παροιμία 4, all four in John: 10.6, 16.25 twice, 16.29); marianus LUKE 18.9 притъчѫ сиѭ linked to παραβολὴν and JOHN 10.6 сиѭ притъчѫ linked to παροιμίαν, both as the app shows them",
+          "KJV (ebible.org eng-kjv2006), Luke 18:9 (this parable), John 10:6 and 16:25, 29 (proverbs, set against speaking plainly)"
+        ],
+        "date": "2026-12-22",
+        "hash": "33ccb8f302c88620"
+      }
     },
     "L144d3b2652": {
       "short": "to give",
@@ -275,7 +295,16 @@
     "L1e83de3a0d": {
       "short": "to lift up, to exalt",
       "more": "It renders Greek ὑψόω: възнесѫ сѩ, \"I will be exalted\" ([Psalm 45:11](read:PS.45.11@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 307, s.v. възнести (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lexicon entry renders ὑψόω 14 times; Sinai Psalter, Psalm 45:11 възнесѫ сѩ; Brenton 'I will be exalted'"
+        ],
+        "date": "2026-12-22",
+        "hash": "080f2d27cfabd4dc"
+      }
     },
     "L1f5c27e689": {
       "short": "great, loud",
@@ -301,7 +330,16 @@
     "L21822d9e2e": {
       "short": "to get, to possess",
       "more": "It renders Greek κτάομαι. These texts have it only in [Luke 18:12](read:LUKE.18.12@marianus): елико притѧжѭ, \"all that I possess\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. притяжати: to acquire, and to have",
+          "The data: the lemma occurs once, Marianus, Luke 18:12 елико притѧжѭ, for κτῶμαι; the King James Version 'all that I possess'"
+        ],
+        "date": "2026-12-22",
+        "hash": "ebd00264ac9fd749"
+      }
     },
     "L21a38f29a5": {
       "short": "enemy",
@@ -371,7 +409,17 @@
     "L24addd8122": {
       "short": "one; a certain",
       "more": "It points to someone without a name, for Greek τις and εἷς: мѫжъ единъ, \"a certain man\" ([Luke 8:27](read:LUKE.8.27@marianus)). The same word is the number \"one\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 350, s.v. ѥдинъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images): ѥдини for τινές",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §48.9 (azbyka.ru): є҆ди́нъ used as an indefinite pronoun",
+          "The data: the lexicon entry renders τις 71 times and εἷς 20; Marianus, Luke 8:27 мѫжъ единъ, for ἀνήρ τις; the King James Version 'a certain man'"
+        ],
+        "date": "2026-12-22",
+        "hash": "d7f9aa0c292b0f08"
+      }
     },
     "L252701ea6a": {
       "short": "I",
@@ -641,7 +689,16 @@
     "L396d35105c": {
       "short": "unjust man",
       "more": "It is праведьникъ, \"righteous man\", with не-, \"not\", and renders Greek ἄδικος. These texts have it only in [Luke 18:11](read:LUKE.18.11@marianus).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 320, s.v. правьдьникъ, and p. 307, s.v. неправьдьнъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lemma occurs once, Marianus, Luke 18:11, for ἄδικοι"
+        ],
+        "date": "2026-12-22",
+        "hash": "69f0efc0ca06bc87"
+      }
     },
     "L39e167578e": {
       "short": "to look up, to look upon",
@@ -651,7 +708,17 @@
     "L3a4addd561": {
       "short": "to give back, to render",
       "more": "In the Gospels it goes with хвала, \"thanks\": хвалѫ тебѣ въздаѭ, \"I thank thee\" ([Luke 18:11](read:LUKE.18.11@marianus)). In the Psalter it means to repay or to render.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: Glossar pp. 281-282 s.v. въздати, въздаꙗти (give back, render) and p. 345 s.v. хвала (praise, thanks)",
+          "Data: lexicon entry въздаꙗти (7 tokens): the three in the Gospels (marianus LUKE 18.11, LUKE 17.16, JOHN 11.41, the last linked to εὐχαριστῶ) all with хвалѫ / хвалѭ; the four in the Sinai Psalter (PS 7.5, 34.12, 37.21, 60.9) without it",
+          "KJV (ebible.org eng-kjv2006), Luke 18:11 (God, I thank thee), Luke 17:16, John 11:41; Brenton (ebible.org eng-Brenton), Psalms 7:5 (requited), 34:12 (rewarded), 37:21 (reward), 60:9 (perform my vows)"
+        ],
+        "date": "2026-12-22",
+        "hash": "cf5f124ba40fef8e"
+      }
     },
     "L3bc81cb99f": {
       "short": "flock, herd",
@@ -731,7 +798,16 @@
     "L41c981e628": {
       "short": "temple; church",
       "more": "In the Gospels it is the temple, for Greek ἱερόν and ναός: въ цръкъве, \"in the temple\" ([John 10:23](read:JOHN.10.23@marianus)). It also renders ἐκκλησία, \"church\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 346, s.v. црькꙑ (archive.org, handbuchderaltb00leskuoft, djvu text and page images): church, for ἐκκλησία, and temple, for ἱερόν",
+          "The data: the lexicon entry renders ἱερόν 43 times, ναός 19 and ἐκκλησία 3; Marianus, John 10:23 въ цръкъве; the King James Version 'in the temple'"
+        ],
+        "date": "2026-12-22",
+        "hash": "d362749e4c84e53a"
+      }
     },
     "L4200ae05ae": {
       "short": "to, towards",
@@ -844,12 +920,32 @@
     "L475841ef24": {
       "short": "tithe, a tenth",
       "more": "десѧтинѫ даꙗти is \"to give a tenth\", for Greek ἀποδεκατόω: десѧтинѫ даѭ, \"I give tithes\" ([Luke 18:12](read:LUKE.18.12@marianus)). It is made from десѧть, \"ten\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 283, s.v. десѧтина (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. десятина: a tenth, citing Luke 18:12",
+          "The data: Marianus, Luke 18:12 десѧтинѫ даѭ for ἀποδεκατῶ, and Luke 11:42 десѧтинѫ даате; the King James Version 'I give tithes'"
+        ],
+        "date": "2026-12-22",
+        "hash": "ba29b6a99a7a11ac"
+      }
     },
     "L480c608b28": {
       "short": "Pharisee",
       "more": "One of a Jewish party strict about the Law; Greek Φαρισαῖος: отъ фарисѣи, \"of the Pharisees\" ([John 1:24](read:JOHN.1.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 344, s.v. фарисеи (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "Дьяченко, Полный церковно-славянский словарь (1899) (archive.org, B-001-027-578-ALL, djvu text), s.v. Фарисеи: a Jewish sect zealous for the Law",
+          "The data: Marianus, John 1:24 отъ фарисѣи; the lexicon entry renders Φαρισαῖος 89 times; the King James Version 'of the Pharisees'"
+        ],
+        "date": "2026-12-22",
+        "hash": "23e7ddc1cc5e1f9b"
+      }
     },
     "L4877d396c7": {
       "short": "to go in, to enter",
@@ -879,7 +975,16 @@
     "L4b29edbe72": {
       "short": "to humble, to abase",
       "more": "It tells of humbling that goes on or is repeated: съмѣрѣѩи сѧ, \"he that humbleth himself\" ([Luke 14:11](read:LUKE.14.11@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 336, s.v. съмѣрꙗти, imperfective (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: Marianus, Luke 14:11 съмѣрѣѩи сѧ; the King James Version 'he that humbleth himself'"
+        ],
+        "date": "2026-12-22",
+        "hash": "e601db44f7585c48"
+      }
     },
     "L4b840fec09": {
       "short": "to bless",
@@ -1039,7 +1144,16 @@
     "L57dedbc8c4": {
       "short": "other, another",
       "more": "It renders Greek ἄλλος and ἕτερος: и дроугꙑ оученикъ, \"and so did another disciple\" ([John 18:15](read:JOHN.18.15@zogr)). дроугъ is also the noun \"friend\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 284, s.v. дроугъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the adjective 'other' and the noun 'friend'",
+          "The data: the lexicon entry renders ἄλλος 37 times and ἕτερος 34; Zographensis, John 18:15 и дроугꙑ оученикъ; the King James Version 'and so did another disciple'"
+        ],
+        "date": "2026-12-22",
+        "hash": "aecefce3ab6ae23d"
+      }
     },
     "L5872585cc9": {
       "short": "hand",
@@ -1275,7 +1389,16 @@
     "L6cf5a063b4": {
       "short": "time, as in three times",
       "more": "It goes with a number: до седмь кратъ, \"till seven times\" ([Matthew 18:21](read:MATT.18.21@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. кратъ: a time, with Mark 14:72 дъва краты",
+          "The data: кратъ stands with numbers, and also with коль and мъногꙑ; Marianus, Matthew 18:21 до седмь кратъ; the King James Version 'till seven times'"
+        ],
+        "date": "2026-12-22",
+        "hash": "fb3116022fd95e25"
+      }
     },
     "L6d2131bbca": {
       "short": "mother",
@@ -1399,7 +1522,18 @@
     "L7927e327a2": {
       "short": "sabbath; week",
       "more": "It renders Greek σάββατον, from Hebrew: въ соботѫ, \"on the sabbath day\" ([John 19:31](read:JOHN.19.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 338, s.v. сѫбота (archive.org, handbuchderaltb00leskuoft, djvu text and page images): собота in Marianus, σάββατον",
+          "Дьяченко, Полный церковно-славянский словарь (1899) (archive.org, B-001-027-578-ALL, djvu text), s.v. Суббота: σάββατον, the seventh day, and the whole week (Luke 18:12)",
+          "Православная энциклопедия, s.v. Суббота (pravenc.ru/text/2897394.html): a Hebrew word, Greek σάββατον",
+          "The data: Marianus, John 19:31 въ соботѫ; the King James Version 'on the sabbath day'"
+        ],
+        "date": "2026-12-22",
+        "hash": "f48f8d88e06cf9ac"
+      }
     },
     "L79abd3327c": {
       "short": "to say",
@@ -1520,7 +1654,16 @@
     "L814378ee82": {
       "short": "praise; thanks",
       "more": "With a verb for \"give back\" it renders Greek εὐχαριστέω, \"to give thanks\": хвалѫ въздавъ, \"gave thanks\" ([Mark 8:6](read:MARK.8.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 345, s.v. хвала, and p. 282, s.v. въздаꙗти (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lexicon entry renders εὐχαριστέω 10 times; Marianus, Mark 8:6 хвалѫ въздавъ, въздавъ with the lemma въздати; the King James Version 'and gave thanks'"
+        ],
+        "date": "2026-12-22",
+        "hash": "f4ca2ab4f48b0c9a"
+      }
     },
     "L8184bb6ac9": {
       "short": "to turn back; with сѧ, to return",
@@ -1582,7 +1725,16 @@
     "L89fa2b882c": {
       "short": "more, rather",
       "more": "It renders Greek μᾶλλον: паче славѫ чловѣчьскѫ, \"the praise of men more\" ([John 12:43](read:JOHN.12.43@marianus)). With a genitive it is \"more than\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 314, s.v. паче (archive.org, handbuchderaltb00leskuoft, djvu text and page images): μᾶλλον",
+          "The data: Marianus, John 12:43 паче славѫ чловѣчьскѫ, and Luke 18:14 паче оного with a genitive for 'rather than the other'; the King James Version, John 12:43 'the praise of men more'"
+        ],
+        "date": "2026-12-22",
+        "hash": "352622a4dc98de4d"
+      }
     },
     "L8ad7981e7f": {
       "short": "who, which, that",
@@ -1793,7 +1945,16 @@
     "L9dc243305b": {
       "short": "mountain, hill",
       "more": "It renders Greek ὄρος: въ горѣ сеи, \"in this mountain\" ([John 4:20](read:JOHN.4.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 280, s.v. гора (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lexicon entry renders ὄρος 51 times; Marianus, John 4:20 въ горѣ сеи; the King James Version 'in this mountain'"
+        ],
+        "date": "2026-12-22",
+        "hash": "2300d0f4bec2d114"
+      }
     },
     "L9e9e3b3dd9": {
       "short": "to put down, to cast down",
@@ -1818,7 +1979,16 @@
     "La0234762ad": {
       "short": "adulterer",
       "more": "It renders Greek μοιχός: съ прѣлюбодѣи, \"with adulterers\" ([Psalm 49:18](read:PS.49.18@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.vv. прѣлюбодѣи and прѣлюбодѣиць, the latter citing Luke 18:11",
+          "The data: Sinai Psalter, Psalm 49:18 съ прѣлюбодѣи; Brenton 'with adulterers'"
+        ],
+        "date": "2026-12-22",
+        "hash": "d91e695d245191f7"
+      }
     },
     "La12096d4dd": {
       "short": "to scatter; to waste",
@@ -1931,7 +2101,16 @@
     "La93e80e044": {
       "short": "to humble, to abase",
       "more": "It renders Greek ταπεινόω. With сѧ: съмѣрихъ сѩ, \"I was brought low\" ([Psalm 114:5](read:PS.114.5@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 304, s.v. мѣра (archive.org, handbuchderaltb00leskuoft, djvu text and page images): съмѣрити",
+          "The data: the lexicon entry renders ταπεινόω 5 times; Sinai Psalter, Psalm 114:5 Съмѣрихъ сѩ; Brenton 'I was brought low'"
+        ],
+        "date": "2026-12-22",
+        "hash": "a13c30822767deaf"
+      }
     },
     "La9682239ec": {
       "short": "place",
@@ -1991,7 +2170,16 @@
     "Laf3b538c3b": {
       "short": "robber, extortioner",
       "more": "It renders Greek ἅρπαξ: влъци хꙑштьници, \"ravening wolves\" ([Matthew 7:15](read:MATT.7.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 346, s.v. хꙑщьникъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lexicon entry renders ἅρπαξ 3 times; Marianus, Matthew 7:15 влъци хꙑштьници; the King James Version 'ravening wolves'"
+        ],
+        "date": "2026-12-22",
+        "hash": "c5630672c5a70bc5"
+      }
     },
     "Laf3e524483": {
       "short": "today",
@@ -2073,7 +2261,16 @@
     "Lb1c51e2c98": {
       "short": "as much as, all that",
       "more": "It renders Greek ὅσος: елико имаши, \"whatsoever thou hast\" ([Mark 10:21](read:MARK.10.21@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §75.5 p. 96 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): ѥликъ quantus",
+          "The data: the lexicon entry renders ὅσος 44 times; Marianus, Mark 10:21 елико имаши; the King James Version 'whatsoever thou hast'"
+        ],
+        "date": "2026-12-22",
+        "hash": "e4840009d66dda65"
+      }
     },
     "Lb20a89c949": {
       "short": "face",
@@ -2098,7 +2295,16 @@
     "Lb7ca2bd9d8": {
       "short": "other, remaining, the rest",
       "more": "It renders Greek λοιπός: о прочиихъ, \"for the rest\" ([Luke 12:26](read:LUKE.12.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 323, s.v. прочии (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lexicon entry renders λοιπός 12 times; Marianus, Luke 12:26 о прочиихъ; the King James Version 'for the rest'"
+        ],
+        "date": "2026-12-22",
+        "hash": "9151b2307ac0a767"
+      }
     },
     "Lb836724563": {
       "short": "with, at; of, from",
@@ -2108,7 +2314,17 @@
     "Lb88b3a62ce": {
       "short": "to despise",
       "more": "To hold as nothing, for Greek ἐξουθενέω. These texts have it only in [Luke 18:9](read:LUKE.18.9@marianus): оуничъжаѭщемъ прочѧѩ, \"despised others\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. оуничьжати: to despise, for ἐξουθενεῖν",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 101 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): оуничьжити cited for Zographensis and Marianus, Luke 18:9",
+          "The data: the lemma occurs once, Marianus, Luke 18:9 оуничъжаѭщемъ прочѧѩ; the King James Version 'despised others'"
+        ],
+        "date": "2026-12-22",
+        "hash": "a438a2c6f9ccb691"
+      }
     },
     "Lb9269e4bf1": {
       "short": "to seek",
@@ -2118,7 +2334,16 @@
     "Lba462dd85c": {
       "short": "to hope, to trust",
       "more": "It has сѧ, and renders Greek ἐλπίζω and πέποιθα: блажени вьси надѣѭщи сѩ на нъ, \"blessed are all they that trust in him\" ([Psalm 2:12](read:PS.2.12@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 286, s.v. надѣꙗти сѧ (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: надѣꙗти always stands with сѧ; the lexicon entry renders ἐλπίζω twice and πείθω once (πεποιθότας, Luke 18:9); Sinai Psalter, Psalm 2:12 надѣѭщи сѩ на нъ; Brenton 'blessed are all they that trust in him'"
+        ],
+        "date": "2026-12-22",
+        "hash": "188caeb8fe1d12ad"
+      }
     },
     "Lba6832410c": {
       "short": "power, strength; mighty work",
@@ -2340,7 +2565,17 @@
     "Lcdc8ddc378": {
       "short": "to fast",
       "more": "It nearly always has сѧ, and renders Greek νηστεύω: тъгда постѧтъ сѧ, \"then shall they fast\" ([Mark 2:20](read:MARK.2.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: Glossar p. 318 s.v. постити сѧ (to fast)",
+          "Data: lexicon entry постити (28 tokens, all Greek νηστεύω); of its tokens in Marianus and Zographensis only the participle постѧще / постѧште at MATT 6.16 stands without сѧ; marianus MARK 2.20 и тъгда постѧтъ сѧ as the app shows it",
+          "KJV (ebible.org eng-kjv2006), Mark 2:20 (and then shall they fast)"
+        ],
+        "date": "2026-12-22",
+        "hash": "05c7b6cf0699961e"
+      }
     },
     "Lcdd29fc535": {
       "short": "thought, mind",
@@ -2360,7 +2595,16 @@
     "Ld04d409d3f": {
       "short": "to pray",
       "more": "It is молити сѧ, \"to pray\", for a single act: помоли сѧ, \"pray\" ([Matthew 6:6](read:MATT.6.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 302, s.v. молити (archive.org, handbuchderaltb00leskuoft, djvu text and page images): помолити сѧ, perfective, προσεύχεσθαι",
+          "The data: помолити always stands with сѧ in these texts; Marianus, Matthew 6:6 помоли сѧ; the King James Version 'pray to thy Father'"
+        ],
+        "date": "2026-12-22",
+        "hash": "c60859661d7990d8"
+      }
     },
     "Ld13a492901": {
       "short": "world",
@@ -2500,7 +2744,17 @@
     "Ldc1d973a84": {
       "short": "righteous man",
       "more": "It renders Greek δίκαιος: праведьникоу, \"to the righteous\" ([Psalm 36:16](read:PS.36.16@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 320, s.v. правьдьникъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. правьдьникъ",
+          "The data: the lexicon entry renders δίκαιος 13 times; Sinai Psalter, Psalm 36:16 праведьникоу; Brenton 'to the righteous'"
+        ],
+        "date": "2026-12-22",
+        "hash": "fd9f59fa3cf3e111"
+      }
     },
     "Lde6a336d65": {
       "short": "glory",
@@ -2706,7 +2960,16 @@
     "Lec2009763b": {
       "short": "to lift up, to exalt",
       "more": "It is възнести, \"to lift up\", for what goes on or is repeated: не възносите рога, \"Lift not up the horn\" ([Psalm 74:5](read:PS.74.5@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 308, s.v. възносити (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: Sinai Psalter, Psalm 74:5 не възносите рога; Brenton 'Lift not up the horn'"
+        ],
+        "date": "2026-12-22",
+        "hash": "d057157467de46b8"
+      }
     },
     "Lecdb2b007f": {
       "short": "but",
@@ -2807,7 +3070,16 @@
     "Lf5086bb0fc": {
       "short": "to come down, to go down",
       "more": "It is ити, \"to go\", with съ-, \"down\", and renders Greek καταβαίνω: и съниде дождъ, \"and the rain descended\" ([Matthew 7:27](read:MATT.7.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 293, s.v. ити (archive.org, handbuchderaltb00leskuoft, djvu text and page images): сънити, perfective, 'come down', καταβαίνειν",
+          "The data: the lexicon entry renders καταβαίνω 27 times; Marianus, Matthew 7:27 и съниде дождъ; the King James Version 'And the rain descended'"
+        ],
+        "date": "2026-12-22",
+        "hash": "e406bf6e320f3e2a"
+      }
     },
     "Lf527c559d9": {
       "short": "for, because",
@@ -2842,7 +3114,16 @@
     "Lf98e2bb43c": {
       "short": "to stand, to come and stand",
       "more": "It renders Greek ἵστημι: ста по срѣдѣ, \"stood in the midst\" ([John 20:19](read:JOHN.20.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, p. 333, s.v. стати (archive.org, handbuchderaltb00leskuoft, djvu text and page images)",
+          "The data: the lexicon entry renders ἵστημι 29 times and ἐφίστημι 4; Marianus, John 20:19 ста по срѣдѣ; the King James Version 'stood in the midst'"
+        ],
+        "date": "2026-12-22",
+        "hash": "7f8b02c645befef2"
+      }
     },
     "Lfae8893f76": {
       "short": "to thirst",

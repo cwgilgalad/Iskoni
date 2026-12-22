@@ -219,7 +219,19 @@
           "m": "-s---fa--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 18.9 tokens marianus:598760-598778 with lemmas, grammar and Greek, against today's words 1-15 (LUKE.18.9:1-15) and their tags and pairs: each of today's words is paired once and in order; words 5 and 6 pair as other words (единѣмь, надѣѭштемъ сѧ), word 7 with на сѧ as another form of себе, word 13 with прочѧѩ",
+          "Data: today's words 6 and 12 (LUKE.18.9:6 and LUKE.18.9:12) now carry the same tag, present active participle, dative plural masculine, long form, as the earlier check asked",
+          "Плетнева & Кравецкий, Церковнославянский язык, azbyka.ru (text read from the check-12 download): Грамматический справочник, Склонение действительных причастий (урок 16, I): the dative plural of the short and of the long participle are written alike (творѧщымъ), so nothing in the form decides between them; Таблица 33 (pronominal endings; accusative plural masculine also in -ихъ)",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §36 p. 65 (for living beings the genitive stands for the accusative), the reading the treebank's genitive tags follow",
+          "KJV (ebible.org eng-kjv2006), Luke 18:9"
+        ],
+        "date": "2026-12-22",
+        "hash": "7ca9ba3fd284de26"
+      }
     },
     "LUKE 18.10": {
       "pairs": [
@@ -381,7 +393,19 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 18.10 tokens marianus:598780-598792 against today's words 1-11 (LUKE.18.10:1-11): each paired once and in order, помолитъ сѧ with today's word 6; tags agree with the old words' lemmas and forms (word 1 nominative dual of чловѣкъ, word 3 3rd dual aorist of вънити, word 6 infinitive of помолити where the old text has the supine)",
+          "Data: today's word 10, LUKE.18.10:10, tagged like дроугꙑ (598791), nominative singular masculine of the long adjective, so its pair type sound is right",
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §82.3 pp. 107-108 (long nominative singular masculine -ꙑи, written -ꙑ as well in Marianus)",
+          "Alipij (Gamanovich), Grammatika tserkovnoslavyanskogo yazyka, azbyka.ru (text read from the check-12 download): §8 г (и in place of the old ы after г, к, х); §143 with note 45 (the infinitive of purpose after verbs of motion, where the old language had the supine)",
+          "KJV (ebible.org eng-kjv2006), Luke 18:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "3ece4d08ed6245cd"
+      }
     },
     "LUKE 18.11": {
       "pairs": [
@@ -714,7 +738,18 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 23 words of today's Luke 18:11 against the 23 of Marianus (598794–598821): each word is paired once and in order; молѣаше сѧ pairs with one of today's words, today's words 2 and 4 (LUKE.18.11:2, :4) have no partner, and и (598809) none in today's text",
+          "The data: each tag agrees with the old word's lemma and form; today's words 14 and 21 (LUKE.18.11:14, :21) are tagged ꙗкоже, an old lemma with 119 uses in these texts, and word 20 (LUKE.18.11:20) или, which Marianus has 20 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 299, s.v. ли (archive.org, handbuchderaltb00leskuoft, djvu text and page images): ли and и-ли 'oder'",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §37.6 (azbyka.ru): nouns in -ей have the nominative plural in -є, so word 19 (LUKE.18.11:19) is the nominative plural of прѣлюбодѣи"
+        ],
+        "date": "2026-12-22",
+        "hash": "eaab289126cb5c50"
+      }
     },
     "LUKE 18.12": {
       "pairs": [
@@ -849,7 +884,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 9 words of today's Luke 18:12 against the 11 of Marianus (598823–598834): each word is paired once and in order, поштѫ сѧ and дъва кратꙑ each pair with one of today's words",
+          "The data: each tag agrees with the old word's lemma and form; today's word 2 (LUKE.18.12:2) takes the tag of кратъ, accusative plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 338, s.v. сѫбота, and p. 283, s.v. десѧтина (archive.org, handbuchderaltb00leskuoft, djvu text and page images)"
+        ],
+        "date": "2026-12-22",
+        "hash": "07bb6aff9891eecf"
+      }
     },
     "LUKE 18.13": {
       "pairs": [
@@ -1437,7 +1482,18 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 19 words of today's Luke 18:14 against the 21 of Marianus (598862–598886): each word is paired once and in order; today's word 3 (LUKE.18.14:3) has no partner, and three verbs with сѧ beside them each pair with one of today's words",
+          "The data: each tag agrees with the old word's lemma and form; today's word 18 (LUKE.18.14:18) is tagged genitive, the full form that stands for the accusative, and word 11 (LUKE.18.14:11) the genitive of онъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): in a stressed place the genitive себе stands for the accusative сѧ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 (azbyka.ru): the genitive singular of full adjectives in -агѡ"
+        ],
+        "date": "2026-12-22",
+        "hash": "87084f638f6509a4"
+      }
     }
   }
 }

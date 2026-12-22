@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 7,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "Pronouns change with the case, as nouns do: азъ, \"I\", is мѧ when it is the object, and мьнѣ, \"to me\", in the dative. This chapter teaches \"I\", \"thou\", \"we\" and \"ye\", the word for \"self\", and \"he\", \"she\" and \"they\". Then come \"my\", \"thy\" and \"one's own\", and иже, \"who, which\"."
@@ -216,7 +216,20 @@
           "dative: тъ естъ емоуже азъ омочъ хлѣбъ подамъ, \"He it is, to whom I shall give a sop, when I have dipped it\" ([John 13:26](read:JOHN.13.26@marianus))"
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §83 pp. 109-110 (азъ, тꙑ, мꙑ, вꙑ and the reflexive, which has no nominative; dative ми, ти, си enclitic; accusatives мѧ, тѧ, сѧ, нꙑ, вꙑ, replaced in stressed position by the genitives); §78 pp. 98-99 (anaphoric pronoun: genitive его, nominatives supplied by онъ, accusative и only after verbs or prepositions, as въ нь; neuter accusative е; feminine ѭ, еѩ, еи; plural ѩ, ихъ, имъ; мои, твои, свои, нашь, вашь declined like мои; иже, the old nominative kept only with -же); §75.4 p. 96 (свои refers back to the subject of the clause, of any person); §89 p. 120 (no passive forms: the reflexive verb with сѧ stands for middle and passive); §36 p. 65 (for male living beings the genitive may stand for the accusative, as in егоже); Glossar p. 345 s.v. хвала (praise, thanks) and pp. 281-282 s.v. въздати, въздаꙗти (give back, render)",
+        "Alipij (Gamanovich), Grammatika tserkovnoslavyanskogo yazyka, azbyka.ru (text read from the check-12 download): §122 (the subject азъ or тꙑ is usually left out, since the verb shows the person, and is said to single out or contrast a person, with Matt. 5:22 азъ же глаголю вамъ); §46 (онъ only in the nominative, и, ѩ, е not in the nominative; той, сей also serve for the 3rd person); §112 (н- of the 3rd-person pronoun after prepositions, къ немꙋ); §73 (passive by adding -сѧ; verbs used only with -сѧ); §130 (possession by a personal pronoun in the genitive, имѧ его); §186 (relative clauses with иже, e.g. премудрость, ейже, dative from its own verb)",
+        "Плетнева & Кравецкий, Церковнославянский язык, Урок 3, Таблицы 6-7 (personal and reflexive pronouns; себе has no nominative; short enclitic datives and accusatives; 3rd person with neuter accusative е) (azbyka.ru, text read from the check-12 download)",
+        "Data, public spellings and tags: marianus MATT 5.44 азъ же глаголѭ вамъ; JOHN 4.39 рече ми; LUKE 18.11 вь себѣ молѣаше сѧ ... хвалѫ тебѣ въздаѭ (marks 598797 себѣ, 598799 сѧ, 598803 тебѣ); LUKE 18.14 въ домъ свои and възнесетъ сѧ (Greek future passive); LUKE 7.3 къ немоу and раба его; LUKE 15.20 оузьрѣ и отецъ его (и = αὐτὸν); LUKE 7.44 домъ твои; zogr MATT 6.9-10 Отьче нашь иже еси на небесехъ, имѧ твое, волꙗ твоꙗ; marianus JOHN 17.5 славоѭ ѭже имѣхъ (ѭже accusative feminine singular); psal-sin PS 104.26 Арона егоже избъра (genitive for accusative); marianus JOHN 13.26 тъ естъ емоуже азъ омочъ хлѣбъ подамъ; себе with 1st and 2nd person subjects at JOHN 8.28, JOHN 17.19, LUKE 4.9",
+        "KJV (ebible.org eng-kjv2006): Matthew 5:44, 6:9; John 4:39, 8:28, 13:26, 17:5, 17:19; Luke 4:9, 7:3, 7:44, 15:20, 18:11, 18:14. Brenton (ebible.org eng-Brenton), Psalm 104:26",
+        "Earlier chapters: content/course/05.json (насъ as the genitive after a denied verb), which the table here agrees with"
+      ],
+      "date": "2026-12-22",
+      "hash": "8dd5d730f9572208"
+    }
   },
   "guide": [
     {
@@ -233,7 +246,18 @@
         "marianus:598833"
       ],
       "why": "тебѣ, \"thee\", is God; сь, \"this\", is the publican; сѧ goes with \"I fast\"; and вьсего елико is \"of all that\". He never says азъ, but every verb in his prayer is in the first person: въздаѭ, нѣсмъ, поштѫ, даѭ, притѧжѭ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 18:11–12: the five answers (598803, 598820, 598824, 598832, 598833) are the only words tagged as pronouns in the Pharisee's own words, which begin after молѣаше сѧ; себѣ (598797) and сѧ (598799) belong to the narrative; сѧ (598824) stands with поштѫ; the five verbs въздаѭ, нѣсмъ, поштѫ, даѭ, притѧжѭ (598804, 598807, 598823, 598831, 598834) are all tagged first person singular, the display forms match, and азъ does not occur",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): тебѣ the dative of тꙑ, сѧ the accusative of the reflexive",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §75 p. 96 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): сь a demonstrative, 'dieser'; ѥликъ quantus",
+          "The King James Version, Luke 18:11–12: 'God, I thank thee … I give tithes of all that I possess'"
+        ],
+        "date": "2026-12-22",
+        "hash": "0dc5f66bb85ed847"
+      }
     }
   ],
   "forms": [
@@ -274,7 +298,7 @@
     {
       "id": "find-my",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"My sheep hear my voice, and I know them, and they follow me.\" Tap the two words for \"my\".",
       "show": {
         "c": "JOHN 10",
@@ -296,12 +320,22 @@
           "why": "ѩ is \"them\", the sheep."
         }
       ],
-      "other": "Look for two words that begin with мо-."
+      "other": "Look for two words that begin with мо-.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 10:27: моѩ (613414) with Овъцѧ and моего (613416) with гласа, both lemma мои; ѩ (613421) is the pronoun и, accusative plural; мьнѣ (613424) follows по",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 p. 98 and p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the paradigm of мои, feminine accusative plural моѩ and masculine genitive моѥго; the pronoun's accusative plural ѩ",
+          "The King James Version, John 10:27: 'My sheep hear my voice, and I know them, and they follow me'"
+        ],
+        "date": "2026-12-22",
+        "hash": "c4375a6ce3dce28c"
+      }
     },
     {
       "id": "to-thee",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type the full form of \"to thee\", as in \"I give thanks to thee\".",
       "about": {
         "l": "L74a5a6d015",
@@ -324,12 +358,21 @@
           "why": "That is \"to you\", said to more than one."
         }
       ],
-      "other": "It is like себѣ, \"to self\", but begins with т-."
+      "other": "It is like себѣ, \"to self\", but begins with т-.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): dative тебѣ with the enclitic ти, genitive тебе, accusative тѧ; вꙑ, dative вамъ; себѣ the dative of the reflexive",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 3, Таблица 6: тебѣ̀ and тѝ dative, тебє̀ genitive, тѧ̀ accusative"
+        ],
+        "date": "2026-12-22",
+        "hash": "40496365263d2770"
+      }
     },
     {
       "id": "took-her",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And from that hour that disciple took her unto his own home.\" What form is ѭ?",
       "show": {
         "c": "JOHN 19",
@@ -368,12 +411,22 @@
           },
           "why": "\"Him\" is и."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 19:27: ѭ (619980) has the lemma и, the object of поѩтъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 p. 98 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the anaphoric pronoun, feminine accusative ѭ, feminine dative ѥи, masculine accusative и",
+          "The King James Version, John 19:27: 'that disciple took her unto his own home'"
+        ],
+        "date": "2026-12-22",
+        "hash": "9fea912544639d3d"
+      }
     },
     {
       "id": "saw-him",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"His father saw him.\" What is the и after оузьрѣ?",
       "show": {
         "c": "LUKE 15",
@@ -398,12 +451,22 @@
           "text": "\"his\"",
           "why": "\"His\" is его, after отецъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 15:20: и (597009) after оузьрѣ (597008) has the lemma и, the pronoun, linked to Greek αὐτόν; его after отецъ is the genitive of the same pronoun; the other и of the verse that mean 'and' (καί) begin clauses",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 p. 98 and p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the accusative и is used only enclitically, as the object after verbs or after prepositions; genitive ѥго",
+          "The King James Version, Luke 15:20: 'his father saw him'"
+        ],
+        "date": "2026-12-22",
+        "hash": "7481917c00eb9292"
+      }
     },
     {
       "id": "whose-house",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"This man went down to his house justified.\" What does свои tell about the house?",
       "show": {
         "c": "LUKE 18",
@@ -428,12 +491,22 @@
           "text": "It is the house of those Jesus speaks to.",
           "why": "\"Your house\" is домъ вашь, or домъ твои to one."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 18:14: домъ (598869) свои (598870), linked to Greek αὐτοῦ; the subject is сь (598866)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §75.4 p. 96 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): свои refers back to the subject of the sentence, also in the 1st and 2nd person; p. 99: твои and вашь go like мои",
+          "The King James Version, Luke 18:14: 'this man went down to his house justified'"
+        ],
+        "date": "2026-12-22",
+        "hash": "903bb0828f264085"
+      }
     },
     {
       "id": "greek-thee",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does тебѣ render?",
       "show": {
         "c": "LUKE 18",
@@ -457,12 +530,21 @@
           "text": "ἑαυτόν",
           "why": "That is \"himself\", which the old text renders себѣ here."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 18:11: тебѣ (598803) is linked to σοι; the Patriarchal Text shown beside the verse reads εὐχαριστῶ σοι and πρὸς ἑαυτόν, and the old text has вь себѣ there",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): тебѣ dative and тѧ accusative of тꙑ"
+        ],
+        "date": "2026-12-22",
+        "hash": "d626f8cc2341449a"
+      }
     },
     {
       "id": "which-work",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"The work which thou wroughtest in their days.\" Why does the old text have еже here, not егоже or ѭже?",
       "show": {
         "c": "PS 43",
@@ -487,12 +569,23 @@
           "text": "дѣло is a person.",
           "why": "For a man as the object the old text has егоже, as in Арона егоже избъра."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Sinai Psalter, Psalm 43:2: дѣло (3583492) and еже (3583493), lemma иже",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the relative forms иже, ѥже, ѭже, built on the anaphoric pronoun with -же",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §22 (azbyka.ru): for animate masculine nouns the accusative is the same as the genitive",
+          "Brenton, Psalm 43:2: 'the work which thou wroughtest in their days'"
+        ],
+        "date": "2026-12-22",
+        "hash": "a6dde9629482b02f"
+      }
     },
     {
       "id": "translate-enemies",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate: азъ же глаголѭ вамъ любите врагꙑ вашѧ.",
       "show": {
         "c": "MATT 5",
@@ -500,14 +593,24 @@
         "ms": "marianus"
       },
       "model": "But I say unto you, Love your enemies.",
-      "why": "азъ is said for contrast: others have said one thing, but *I* say another. вамъ is \"to you\", and вашѧ, \"your\", goes with врагꙑ, \"enemies\", in the accusative plural. The model is the King James Version's wording."
+      "why": "азъ is said for contrast: others have said one thing, but *I* say another. вамъ is \"to you\", and вашѧ, \"your\", goes with врагꙑ, \"enemies\", in the accusative plural. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Matthew 5:44: азъ же глаголѭ вамъ любите врагꙑ вашѧ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): азъ, dative вамъ; p. 98 and p. 99: вашь goes like мои, masculine accusative plural in -ѩ",
+          "The King James Version, Matthew 5:44: 'But I say unto you, Love your enemies'"
+        ],
+        "date": "2026-12-22",
+        "hash": "916ba87d61827268"
+      }
     }
   ],
   "check": [
     {
       "id": "check-me",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which form is \"me\" as the object, as in \"he sent me\"?",
       "review": {
         "l": "L252701ea6a"
@@ -533,12 +636,22 @@
           "text": "азъ",
           "why": "That is \"I\", the subject."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 8:18: посълавꙑи мѧ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): accusative мѧ, dative мьнѣ, nominative азъ",
+          "The King James Version, John 8:18: 'the Father that sent me'"
+        ],
+        "date": "2026-12-22",
+        "hash": "e6867958b579e4e3"
+      }
     },
     {
       "id": "check-to-us",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"to us\".",
       "review": {
         "l": "Le5187c1046"
@@ -564,12 +677,22 @@
           "why": "That is \"to you\"."
         }
       ],
-      "other": "It begins with на- and ends like рабомъ."
+      "other": "It begins with на- and ends like рабомъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): dative намъ, genitive насъ; вꙑ, dative вамъ",
+          "The data: Zographensis, Matthew 6:11: даждь намъ; the King James Version: 'Give us this day'",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 3, Таблица 6: на́мъ dative, на́съ genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "80ebf4be9eed6b1a"
+      }
     },
     {
       "id": "check-you",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I tell you.\" What form is вамъ?",
       "show": {
         "c": "LUKE 18",
@@ -609,12 +732,21 @@
           },
           "why": "That is васъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 18:14: вамъ (598863), linked to ὑμῖν and tagged dative plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): вꙑ, accusative вꙑ, genitive васъ, dative вамъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "8a529a30a1bbc1e6"
+      }
     },
     {
       "id": "check-self",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "хвалитъ сѧ, \"praises himself\". With азъ as the subject, what would сѧ mean?",
       "review": {
         "l": "L43b5ca18ff"
@@ -633,12 +765,22 @@
           "text": "\"me\", someone else's object",
           "why": "\"Me\" as another's object is мѧ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 5:30, 8:28 and 10:18: азъ … о себѣ for Greek ἐμαυτοῦ, 'of myself' in the King James Version, so the reflexive points back to a first-person subject",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): accusative мѧ of азъ and сѧ of the reflexive",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 3, Таблица 6: себє̀ has no nominative"
+        ],
+        "date": "2026-12-22",
+        "hash": "acd8d3e671dfc446"
+      }
     },
     {
       "id": "check-to-him",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"to him\", without a preposition.",
       "review": {
         "l": "L5c59f30e8e"
@@ -669,12 +811,21 @@
           "why": "That is \"to her\"."
         }
       ],
-      "other": "It ends like рабоу."
+      "other": "It ends like рабоу.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 p. 98 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): dative ѥмоу, genitive ѥго, dative plural имъ, feminine dative ѥи",
+          "The data: къ немоу 104 times in Marianus"
+        ],
+        "date": "2026-12-22",
+        "hash": "1b3cb61583c95849"
+      }
     },
     {
       "id": "check-n",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Why is it къ немоу and not къ емоу?",
       "review": {
         "l": "L5c59f30e8e"
@@ -693,12 +844,22 @@
           "text": "немоу is feminine.",
           "why": "\"To her\" after къ is неи."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §47, Примечания к падежам 1 and Примечание 2-е (azbyka.ru): after prepositions the cases of the 3rd-person pronoun take н-; it first belonged to въ, съ, къ and spread to other prepositions",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the accusative и after prepositions, as in вънь",
+          "The data: in Marianus съ нимь 39 times, отъ нихъ 43 times, къ неи 3 times"
+        ],
+        "date": "2026-12-22",
+        "hash": "4cd28dc46ec17546"
+      }
     },
     {
       "id": "check-his",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"his servant\", when the servant belongs to someone who is not the subject?",
       "review": {
         "l": "L2c9314fdda"
@@ -717,12 +878,21 @@
           "text": "раба моего",
           "why": "That is \"my servant\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 7:3: раба его; Sinai Psalter, Psalm 104:26: Посъла мосѣа раба своего, the servant of the subject",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §75.4 p. 96 and §78 p. 98 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): свои refers back to the subject; ѥго the genitive of the anaphoric pronoun"
+        ],
+        "date": "2026-12-22",
+        "hash": "0e60d25c5e4d53a6"
+      }
     },
     {
       "id": "check-thy",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "твои is \"thy\". Type it as it stands with имѧ, \"name\", a neuter noun.",
       "review": {
         "l": "Ld84e28431e"
@@ -749,12 +919,22 @@
           "why": "That goes with a masculine noun: домъ твои."
         }
       ],
-      "other": "The neuter ends in -е."
+      "other": "The neuter ends in -е.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus and Zographensis, Matthew 6:9: имѧ твое; Zographensis, Matthew 6:10: волꙗ твоꙗ; Marianus, Luke 7:44: домъ твои",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 98 and p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): твои goes like мои, neuter моѥ",
+          "The King James Version, Matthew 6:9: 'Hallowed be thy name'"
+        ],
+        "date": "2026-12-22",
+        "hash": "0d214879c564afd2"
+      }
     },
     {
       "id": "check-whom",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Aaron whom he had chosen.\" Which word is \"whom\"?",
       "review": {
         "l": "L8ad7981e7f"
@@ -781,12 +961,23 @@
           "text": "еже",
           "why": "That is \"which\", for a neuter noun."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Sinai Psalter, Psalm 104:26: егоже (3597319) is tagged genitive singular masculine, with Арона",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §22 (azbyka.ru): for animate masculine nouns in the singular the accusative is the same as the genitive; §47.3: егоже, емоуже, with -же unchanged",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the relative forms of the anaphoric pronoun with -же",
+          "Brenton, Psalm 104:26: 'Aaron whom he had chosen'"
+        ],
+        "date": "2026-12-22",
+        "hash": "be2328b5f623c70e"
+      }
     },
     {
       "id": "check-which-art",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "In Отьче нашь иже еси на небесехъ, why is it иже and not егоже?",
       "show": {
         "c": "MATT 6",
@@ -815,7 +1006,18 @@
           "text": "иже has only one form.",
           "why": "It has many: егоже, емоуже, ѭже, еже."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis, Matthew 6:9: Отьче нашь иже (3523815) еси (3523816) на небесехъ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §46 (azbyka.ru): и, ѧ, є have no nominative of their own, but with же they have one and become relative; §47.3: егоже, емоуже",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 99 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): иже, ѥже, ѭже and the other relative forms",
+          "The King James Version, Matthew 6:9: 'Our Father which art in heaven'"
+        ],
+        "date": "2026-12-22",
+        "hash": "513a4d39b31af26b"
+      }
     }
   ]
 }
