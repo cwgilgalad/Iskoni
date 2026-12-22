@@ -16,7 +16,7 @@
     }
   ],
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "Most masculine nouns end in -ъ, like рабъ, \"servant\", and many neuter nouns in -о, like дѣло, \"work\". The **nominative** names the subject of a sentence; the **accusative** names the thing acted on. In the singular the two look alike. In the plural the masculine has two forms: раби is \"servants\" as the subject, рабꙑ as the object. This chapter teaches these endings and the present of бꙑти, \"to be\"."
@@ -208,7 +208,23 @@
       {
         "p": "Today's text writes є҆́смь, є҆сѝ, є҆́сть, є҆смы̀, є҆стѐ, сꙋ́ть. In Luke's prayer it leaves \"art\" out, as the Greek does: и҆́же на нб҃сѣ́хъ, \"which is in the heavens\"."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch (1922), §61 pp. 80–81 (archive.org, handbuchderaltb00leskuoft, page image of p. 81 and djvu text): рабъ, раби, рабꙑ; лѣто, лѣта: nominative and accusative alike in the singular, -и and -ꙑ apart in the masculine plural; §46 p. 72: neuters in -о, дѣло and небо among them",
+        "Leskien, Handbuch (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, djvu text): the neuter has one form for nominative and accusative; for living beings the genitive singular can stand for the accusative",
+        "Leskien, Handbuch (1922), §29.2 pp. 50–51 (archive.org, handbuchderaltb00leskuoft, djvu text): к, г, х become ц, ѕ (з), с before the -и of the masculine nominative plural",
+        "Leskien, Handbuch (1922), §85a p. 116 (archive.org, handbuchderaltb00leskuoft, djvu text): въ and на take the accusative for where to",
+        "Leskien, Handbuch (1922), §140 p. 165 (archive.org, handbuchderaltb00leskuoft, djvu text): the present of бꙑти, singular and plural; §23.2 p. 43: нѣсмь is не and есмь run together",
+        "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, II, Таблица 3 (azbyka.ru, load-chapter/25457/0): today's six forms of the present of бы́ти, and the negative written as one word except in the third person plural",
+        "The data: every quotation is as the app shows it (MATT 6.9 and 6.10 zogr; JOHN 1.29, 10.11, 10.16, 10.34 and LUKE 11.3, 11.4, 18.13 marianus), and the John 10:16 one now runs from ѩже to сего; рабъ, чловѣкъ and дѣло have all twelve forms of the table; враѕи 26 times, грѣси 15; не сѫтъ stands as two words 7 times, and нѣсмь, нѣси, нѣстъ, нѣсмъ, нѣсте are one word; есмъ is \"I am\" 80 times; 369 of 549 masculine nouns end in -ъ",
+        "Today's text, LUKE 11.2: no verb after the relative pronoun; Textus Receptus (ebible.org, grctr, Luke 11:2 and Matthew 6:9): no verb in the Greek phrase",
+        "King James Version (ebible.org, eng-kjv2006): Matthew 6:9–10, Luke 11:3, 11:4, 18:13, John 1:29, 10:11, 10:16, 10:34 hold the words quoted"
+      ],
+      "date": "2026-12-22",
+      "hash": "765a7e001102fe78"
+    }
   },
   "guide": [
     {
@@ -226,7 +242,16 @@
         "mood": "indicative"
       },
       "why": "еси, \"thou art\", is 2nd person singular: the prayer speaks to the Father himself. A prayer that spoke about him would have естъ, \"is\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165: еси is the 2nd person singular of бꙑти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Zographensis, Matthew 6:9, token zogr:3523816 is еси, present indicative, 2nd person singular; KJV \"which art in heaven\""
+        ],
+        "date": "2026-12-22",
+        "hash": "815362975696e8a4"
+      }
     },
     {
       "c": "LUKE 11",
@@ -246,7 +271,17 @@
         "case": "nominative"
       },
       "why": "имѧ твое, цѣсарествие твое and волѣ твоꙗ, \"thy name\", \"thy kingdom\" and \"thy will\", are the subjects of the three requests. иже, \"which\", is the subject of еси. Отъче нашъ is vocative.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 11:2: the seven tokens are all the nominatives of the verse (иже, имѧ твое, цѣсарествие твое, волѣ твоꙗ), and Отъче нашъ is tagged vocative",
+          "Leskien, Handbuch (1922, 5th ed.), §36 p. 65 and §61 pp. 80–82: the neuter nominative and accusative are alike (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий, Грамматика церковнославянского языка, §122: the subject stands in the nominative and answers who or what (azbyka.ru text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "f60b15ea2151336d"
+      }
     }
   ],
   "forms": [
@@ -291,7 +326,7 @@
     {
       "id": "find-subjects",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"The disciple is not above his master, nor the servant above his lord.\" Tap the two nominatives.",
       "show": {
         "c": "MATT 10",
@@ -316,12 +351,21 @@
           "why": "нѣстъ, \"is not\", is the verb. Ask who is not above his master."
         }
       ],
-      "other": "That word isn't a subject. Ask who is not above whom."
+      "other": "That word isn't a subject. Ask who is not above whom.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Matthew 10:24: оученикъ and рабъ are the two nominatives, оучителемь and господиномь instrumental after надъ, нѣстъ the verb; KJV Matthew 10:24",
+          "Leskien, Handbuch (1922, 5th ed.), §85a pp. 115–117: надъ with the instrumental for place (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "077abae08d8e8214"
+      }
     },
     {
       "id": "men",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "чловѣкъ is \"man\". Which form is \"men\" as the subject?",
       "about": {
         "l": "Ld475e26c15",
@@ -348,12 +392,21 @@
           "text": "чловѣкъ",
           "why": "That is the singular, one man."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §61 pp. 80–82 (nominative plural -и, accusative plural -ꙑ), §62 p. 82 and §29 pp. 49–51 (к becomes ц before this -и) (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: чловѣци (17 times) nominative plural, чловѣкꙑ accusative plural, чловѣкъ singular; чловѣки not attested"
+        ],
+        "date": "2026-12-22",
+        "hash": "a29d661ce54bf241"
+      }
     },
     {
       "id": "type-servants",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "рабъ is \"servant\". Type \"servants\" as the object, as in \"he sent his servants\".",
       "about": {
         "l": "L2dea3349da",
@@ -376,12 +429,21 @@
           "why": "That is the singular, one servant."
         }
       ],
-      "other": "Change -ъ to the ending of the accusative plural."
+      "other": "Change -ъ to the ending of the accusative plural.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §61 pp. 80–82: рабъ, nominative plural раби, accusative plural рабꙑ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: рабꙑ 11 times as accusative plural, раби 13 times as nominative plural"
+        ],
+        "date": "2026-12-22",
+        "hash": "c3cd61a7f579ee5d"
+      }
     },
     {
       "id": "bread",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What form is хлѣбъ in \"Give us day by day our daily bread\"?",
       "show": {
         "c": "LUKE 11",
@@ -417,12 +479,22 @@
           },
           "why": "\"Loaves\" as the object would be хлѣбꙑ, with -ꙑ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 11:3, token marianus:592994 хлѣбъ is accusative singular, the object of даи; хлѣбꙑ is the accusative plural (24 times); KJV Luke 11:3",
+          "Leskien, Handbuch (1922, 5th ed.), §61 pp. 80–82: nominative and accusative singular alike in -ъ, accusative plural in -ꙑ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий, Грамматика церковнославянского языка, §133: the direct object of a transitive verb is in the accusative (azbyka.ru text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "635c6c3e2f82c607"
+      }
     },
     {
       "id": "ye-are",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"ye are\", as in \"Ye are the light of the world\".",
       "about": {
         "l": "L2c3ee644a1",
@@ -451,12 +523,21 @@
           "why": "есмъ is \"we are\", or \"I am\"."
         }
       ],
-      "other": "It begins with ес-, and is said to more than one person."
+      "other": "It begins with ес-, and is said to more than one person.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165: the present of бꙑти, есте the 2nd person plural, есмъ the 1st (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Zographensis, Matthew 5:14, вꙑ есте свѣтъ мироу; KJV \"Ye are the light of the world\"; есмъ is also written for the 1st person singular (80 times)"
+        ],
+        "date": "2026-12-22",
+        "hash": "6da599d10289ee72"
+      }
     },
     {
       "id": "greek-are",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does сѫтъ render here?",
       "show": {
         "c": "JOHN 14",
@@ -480,12 +561,21 @@
           "text": "ἐστέ",
           "why": "ἐστέ is \"ye are\", like есте."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 14:2, token marianus:616435 сѫтъ is paired with εἰσίν in the Greek Patriarchal Text; KJV \"In my Father's house are many mansions\"",
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165: естъ, есте, сѫтъ as 3rd singular, 2nd plural and 3rd plural (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "16048f0b05751bc2"
+      }
     },
     {
       "id": "works",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "дѣло is \"work\". Where can дѣла, \"works\", stand?",
       "options": [
         {
@@ -501,12 +591,21 @@
           "text": "Only as the object",
           "why": "дѣла is the nominative plural too. Neuter nouns have one form for both cases."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §36 p. 65 (neuter nominative and accusative alike) and §61 pp. 80–82 (neuter plural -а; masculine раби, рабꙑ) (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: дѣла as nominative plural (John 10:25) and as accusative plural"
+        ],
+        "date": "2026-12-22",
+        "hash": "e47d72774aae404b"
+      }
     },
     {
       "id": "translate-shepherd",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate Jesus' words: азъ есмъ пастꙑрь добрꙑ.",
       "show": {
         "c": "JOHN 10",
@@ -514,14 +613,24 @@
         "ms": "marianus"
       },
       "model": "I am the good shepherd.",
-      "why": "азъ is \"I\", and есмъ, also written есмь, is \"am\". пастꙑрь добрꙑ, \"the good shepherd\", is nominative, since \"am\" joins it to \"I\". The old language has no word for \"the\". The model is the King James Version's wording."
+      "why": "азъ is \"I\", and есмъ, also written есмь, is \"am\". пастꙑрь добрꙑ, \"the good shepherd\", is nominative, since \"am\" joins it to \"I\". The old language has no word for \"the\". The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 10:11, азъ есмъ пастꙑрь добрꙑ, all nominative; Greek ἐγώ εἰμι ὁ ποιμὴν ὁ καλός; KJV \"I am the good shepherd\"; есмъ 80 times and есмь 30 times for \"I am\"",
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165 (есмь) and §81 p. 102, §82 p. 105 (the long adjective) (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий, Грамматика церковнославянского языка, §125: the noun or adjective joined by \"to be\" stands in the nominative (azbyka.ru text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "7178ba078ac1f41c"
+      }
     }
   ],
   "check": [
     {
       "id": "check-object",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which case names the thing acted on?",
       "review": {
         "c": "LUKE 11",
@@ -541,12 +650,21 @@
           "text": "The vocative",
           "why": "The vocative calls on someone, as Отьче does."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий, Грамматика церковнославянского языка, §133 (the direct object in the accusative) and §122 (the subject in the nominative) (azbyka.ru text)",
+          "The data: Marianus, Luke 11:3, хлѣбъ accusative singular; Отьче vocative singular (Zographensis, Matthew 6:9, in full in Marianus, Luke 10:21)"
+        ],
+        "date": "2026-12-22",
+        "hash": "b39f0960bc6b8f26"
+      }
     },
     {
       "id": "check-disciples",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "оученикъ is \"disciple\". Which form is \"disciples\" as the subject?",
       "review": {
         "l": "L6c9e30a830"
@@ -572,12 +690,21 @@
           "text": "оученики",
           "why": "The ending is right, but к becomes ц before it."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §61 pp. 80–82, §62 p. 82 and §29 pp. 49–51: -и with к changed to ц, -ꙑ without a change (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: оученици 117 times as nominative plural, оученикꙑ 18 times as accusative plural; оученики not a nominative plural there"
+        ],
+        "date": "2026-12-22",
+        "hash": "8c9de5f2dde4753b"
+      }
     },
     {
       "id": "check-sins",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "грѣхъ is \"sin\". Type \"sins\" as the object, as in \"forgive us our sins\".",
       "review": {
         "l": "Lafcf1e37e4"
@@ -603,12 +730,23 @@
           "why": "That is the singular, one sin."
         }
       ],
-      "other": "Change -ъ to the ending of the accusative plural."
+      "other": "Change -ъ to the ending of the accusative plural.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): nominative plural раби, accusative plural рабꙑ",
+          "Leskien, Handbuch (1922), §29.2 pp. 50–51 (archive.org, handbuchderaltb00leskuoft, djvu text): х becomes с before the -и of the nominative plural; ꙑ is not a front vowel and changes nothing",
+          "The data: грѣхꙑ accusative plural at LUKE 11.4 marianus; грѣси nominative plural 15 times",
+          "King James Version, Luke 11:4 (ebible.org eng-kjv2006): \"And forgive us our sins\""
+        ],
+        "date": "2026-12-22",
+        "hash": "7ebba7a6f752678a"
+      }
     },
     {
       "id": "check-works",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "дѣло is \"work\". Type \"works\".",
       "review": {
         "l": "L6d21c17956"
@@ -634,12 +772,21 @@
           "why": "-и is a masculine ending. A neuter plural ends in -а."
         }
       ],
-      "other": "Change -о to the ending of the neuter plural."
+      "other": "Change -о to the ending of the neuter plural.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §61 pp. 80–82: the neuter plural in -а for nominative and accusative (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: дѣло singular, дѣла plural in both cases"
+        ],
+        "date": "2026-12-22",
+        "hash": "5c709fec2bcbe441"
+      }
     },
     {
       "id": "check-kingdom",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What form is цѣсарествие in \"Thy kingdom come\"?",
       "show": {
         "c": "LUKE 11",
@@ -679,12 +826,21 @@
           },
           "why": "The prayer calls on the Father. It speaks of the kingdom."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 11:2, token marianus:592980 цѣсарествие is nominative singular, the subject of придетъ; Greek ἐλθέτω ἡ βασιλεία σου; KJV \"Thy kingdom come\"",
+          "Leskien, Handbuch (1922, 5th ed.), §36 p. 65 and §61 pp. 80–82: neuter nominative, accusative and vocative alike (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "3f93adbac0b5614e"
+      }
     },
     {
       "id": "check-gods",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What form is боѕи in \"Ye are gods\"?",
       "show": {
         "c": "JOHN 10",
@@ -724,12 +880,22 @@
           },
           "why": "That is боже, for calling on God."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, John 10:34, token marianus:613554 боѕи is nominative plural; богꙑ accusative plural and боже vocative singular are attested; KJV \"Ye are gods\"",
+          "Leskien, Handbuch (1922, 5th ed.), §62 p. 82 and §29 pp. 49–51: г becomes ѕ before this -и; §61 pp. 80–82: the endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий, Грамматика церковнославянского языка, §125: the noun joined by \"to be\" is nominative (azbyka.ru text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "d51072899bdca96a"
+      }
     },
     {
       "id": "check-art",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"thou art\".",
       "review": {
         "l": "L2c3ee644a1"
@@ -757,12 +923,21 @@
           "why": "естъ is \"he is\" or \"it is\"."
         }
       ],
-      "other": "It is the verb of Отьче нашь иже … на небесехъ."
+      "other": "It is the verb of Отьче нашь иже … на небесехъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165: еси, есте, естъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Zographensis, Matthew 6:9, иже еси на небесехъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "84d218d9a2687f32"
+      }
     },
     {
       "id": "check-are",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"they are\"?",
       "review": {
         "l": "L2c3ee644a1"
@@ -790,12 +965,21 @@
           "text": "есте",
           "why": "есте is \"ye are\", the 2nd person."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165: сѫтъ the 3rd person plural, естъ the 3rd singular, есте the 2nd plural (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Matthew 20:16, мъноѕи бо сѫтъ зъвании; KJV \"for many be called\""
+        ],
+        "date": "2026-12-22",
+        "hash": "a2fbfe91ce31082e"
+      }
     },
     {
       "id": "check-not",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does нѣстъ mean?",
       "review": {
         "l": "L7e9ec6970a"
@@ -814,12 +998,21 @@
           "text": "\"Are not\"",
           "why": "That would be не сѫтъ. нѣстъ holds естъ, the singular."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: нѣстъ renders οὐκ ἔστιν and is the negative 3rd person singular (for example Marianus, Matthew 10:24); \"are not\" is written не сѫтъ, two words, all 7 times",
+          "Алипий, Грамматика церковнославянского языка, §81: не merges with the present of \"to be\" except in the 3rd person plural, не сꙋ́ть (azbyka.ru text)"
+        ],
+        "date": "2026-12-22",
+        "hash": "e6122f8d02403dd5"
+      }
     },
     {
       "id": "check-place",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "мѣсто, \"place\", is neuter. How do you tell its nominative from its accusative?",
       "review": {
         "l": "La9682239ec"
@@ -838,7 +1031,16 @@
           "text": "The accusative is мѣстъ",
           "why": "-ъ is the ending of masculine nouns such as хлѣбъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §36 p. 65 (neuter nominative and accusative alike) and §61 pp. 80–82 (neuter -о, plural -а; masculine -ъ) (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: мѣсто nominative and accusative singular, мѣста plural"
+        ],
+        "date": "2026-12-22",
+        "hash": "21af7d129ce680c0"
+      }
     }
   ]
 }

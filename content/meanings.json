@@ -9,7 +9,17 @@
     "L02258436f5": {
       "short": "to give",
       "more": "It renders Greek δίδωμι, for one act of giving: дастъ имъ власть, \"gave he power\" ([John 1:12](read:JOHN.1.12@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §149 pp. 170–171 (дамь perfective) and the Glossar, s.v. дати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. δίδωμι",
+          "The data: Zographensis, John 1:12, дастъ имъ власть, Greek ἔδωκεν, KJV \"gave he power\""
+        ],
+        "date": "2026-12-22",
+        "hash": "caa66dc23d015ab2"
+      }
     },
     "L02e5768ee8": {
       "short": "to take, to take up",
@@ -54,7 +64,17 @@
     "L09383ab290": {
       "short": "before, in front of",
       "more": "It takes the instrumental when it says where: прѣдъ мъноѭ, \"before me\" ([John 1:27](read:JOHN.1.27@marianus)). It renders Greek ἔμπροσθεν and ἐνώπιον.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §85a pp. 115–117 (прѣдъ with the instrumental for place, the accusative for direction) and the Glossar, s.v. прѣдъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ἔμπροσθεν and ἐνώπιον",
+          "The data: Marianus, John 1:27, прѣдъ мъноѭ, instrumental, Greek ἔμπροσθέν μου, KJV \"before me\"; 182 times with the instrumental"
+        ],
+        "date": "2026-12-22",
+        "hash": "72e4aafe96f27df3"
+      }
     },
     "L0983778c7c": {
       "short": "people",
@@ -138,7 +158,17 @@
     "L100a6b8912": {
       "short": "to know",
       "more": "It renders Greek οἶδα: егоже вꙑ не вѣсте, \"whom ye know not\" ([John 1:26](read:JOHN.1.26@marianus)). Its present is вѣмь, вѣси, вѣстъ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §143 p. 167: the present вѣмь, вѣси, вѣстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. οἶδα",
+          "The data: Marianus, John 1:26, егоже вꙑ не вѣсте, KJV \"whom ye know not\""
+        ],
+        "date": "2026-12-22",
+        "hash": "f8cb972bf6a078f6"
+      }
     },
     "L11fac34a2b": {
       "short": "of heaven, heavenly",
@@ -178,7 +208,17 @@
     "L142ba4919b": {
       "short": "house, household",
       "more": "It renders Greek οἶκος and οἰκία: съ неѭ въ домоу, \"with her in the house\" ([John 11:31](read:JOHN.11.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. домъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. οἶκος and οἰκία",
+          "The data: Marianus, John 11:31, съ неѭ въ домоу, Greek ἐν τῇ οἰκίᾳ, KJV \"with her in the house\""
+        ],
+        "date": "2026-12-22",
+        "hash": "3c185cbfffe9f650"
+      }
     },
     "L1437e91b15": {
       "short": "parable; proverb",
@@ -482,7 +522,16 @@
     "L2bb8aef6bc": {
       "short": "your (of more than one)",
       "more": "It renders Greek ὑμῶν, and always speaks to more than one: въ законѣ вашемъ, \"in your law\" ([John 10:34](read:JOHN.10.34@marianus)). For one person the word is твои.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. вашь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, John 10:34, въ законѣ вашемъ, Greek ἐν τῷ νόμῳ ὑμῶν, KJV \"in your law\"; the pairs are with ὑμῶν and ὑμέτερος apart from a few verses where the Greek texts differ"
+        ],
+        "date": "2026-12-22",
+        "hash": "cd20331fe360335a"
+      }
     },
     "L2c3ee644a1": {
       "short": "to be; to become",
@@ -654,7 +703,16 @@
     "L382524e327": {
       "short": "behold, lo",
       "more": "It points at something, for Greek ἰδού and ἴδε: се агнецъ божии, \"behold the Lamb of God\" ([John 1:29](read:JOHN.1.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. се (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, John 1:29, се агнецъ божии, Greek ἴδε, KJV \"Behold the Lamb of God\"; the lemma is paired with ἰδού and ἴδε"
+        ],
+        "date": "2026-12-22",
+        "hash": "9ce962c7f88c8d7d"
+      }
     },
     "L38ca5f7e50": {
       "short": "that; because; so that",
@@ -847,7 +905,16 @@
     "L4339c9ca04": {
       "short": "to answer",
       "more": "It renders Greek ἀποκρίνομαι, and takes the dative: отъвѣшта имъ иоанъ, \"John answered them\" ([John 1:26](read:JOHN.1.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. отъвѣщати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, John 1:26, отъвѣшта имъ иоанъ, имъ dative, Greek ἀπεκρίθη αὐτοῖς, KJV \"John answered them\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e331d722dbe05094"
+      }
     },
     "L433e5ec0ed": {
       "short": "to rejoice, to be glad",
@@ -915,7 +982,17 @@
     "L470106d612": {
       "short": "much, many",
       "more": "It renders Greek πολύς: мъноѕи бо сѫтъ зъвании, \"for many be called\" ([Matthew 20:16](read:MATT.20.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. мъногъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. πολύς",
+          "The data: Marianus, Matthew 20:16, мъноѕи бо сѫтъ зъвании, Greek πολλοί, KJV \"for many be called\""
+        ],
+        "date": "2026-12-22",
+        "hash": "d6333004f7ef6062"
+      }
     },
     "L475841ef24": {
       "short": "tithe, a tenth",
@@ -950,7 +1027,18 @@
     "L4877d396c7": {
       "short": "to go in, to enter",
       "more": "It is ити, \"to go\", with вън-, \"in\", and renders Greek εἰσέρχομαι: аште кто вьнидетъ, \"if any man enter in\" ([John 10:9](read:JOHN.10.9@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. ити, with вън-ити \"go in\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch (1922, 5th ed.), §35 (11) p. 64: the н belongs to the prefix вън- (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. εἰσέρχομαι",
+          "The data: Marianus, John 10:9, аште кто вьнидетъ, KJV \"if any man enter in\""
+        ],
+        "date": "2026-12-22",
+        "hash": "ce44d7b9c99002d7"
+      }
     },
     "L492857562e": {
       "short": "to fill, to satisfy",
@@ -1053,7 +1141,16 @@
     "L4e64321de4": {
       "short": "(makes a question)",
       "more": "It makes its sentence a question, and stands after the word the question turns on; English has no word for it: можетъ ли что добро бꙑти, \"can there any good thing come\" ([John 1:46](read:JOHN.1.46@marianus)). It can also be \"or\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §84 pp. 110–114: ли as the question particle, never first in the sentence; §85 pp. 114–115: ли as \"or\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, John 1:46, можетъ ли что добро бꙑти, KJV \"Can there any good thing come\"; ли for Greek ἤ in Mark 13:35 (Marianus) and Matthew 7:9"
+        ],
+        "date": "2026-12-22",
+        "hash": "420851a716bca0b9"
+      }
     },
     "L4e82eb65ab": {
       "short": "kingdom",
@@ -1134,12 +1231,31 @@
     "L56889666b6": {
       "short": "what",
       "more": "It asks about a thing, for Greek τί: чъто сътворимъ, \"what shall we do\" ([Luke 3:14](read:LUKE.3.14@marianus)). по чьто is \"why\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. чьто, with по чьто \"why\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Luke 3:14, чъто сътворимъ, Greek τί, KJV \"what shall we do\"; по чьто (and its spellings) 26 times"
+        ],
+        "date": "2026-12-22",
+        "hash": "f57eb37cb9ec79a7"
+      }
     },
     "L5747a3d3da": {
       "short": "day",
       "more": "It renders Greek ἡμέρα: на вьсѣкъ день, \"day by day\" ([Luke 11:3](read:LUKE.11.3@marianus)). The manuscripts spell it дьнь or день.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. дьнь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ἡμέρα",
+          "The data: Marianus, Luke 11:3, на вьсѣкъ день, KJV \"day by day\"; both дьн- and ден- are common spellings"
+        ],
+        "date": "2026-12-22",
+        "hash": "b053d39a9a98b61e"
+      }
     },
     "L57dedbc8c4": {
       "short": "other, another",
@@ -1158,7 +1274,17 @@
     "L5872585cc9": {
       "short": "hand",
       "more": "It renders Greek χείρ: емъ и за рѫкѫ, \"took him by the hand\" ([Mark 9:27](read:MARK.9.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. рѫка (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. χείρ",
+          "The data: Marianus, Mark 9:27, емъ и за рѫкѫ, KJV \"took him by the hand\""
+        ],
+        "date": "2026-12-22",
+        "hash": "f8bd904a46bad61f"
+      }
     },
     "L5b7cc633ad": {
       "short": "to magnify, to make great",
@@ -1305,12 +1431,30 @@
     "L64faf290fb": {
       "short": "to do, to make",
       "more": "It renders Greek ποιέω, for an act seen as a whole: чъто сътворимъ, \"what shall we do\" ([Luke 3:14](read:LUKE.3.14@marianus)). творити, without съ-, is for doing that goes on.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §149 pp. 170–171 (a prefix makes a verb perfective) and the Glossar, s.v. творити, сътворити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Luke 3:14, чъто сътворимъ, Greek τί ποιήσομεν, KJV \"what shall we do\""
+        ],
+        "date": "2026-12-22",
+        "hash": "2bc664e9bafda8a0"
+      }
     },
     "L656ad18a5e": {
       "short": "also, too; even",
       "more": "It renders Greek καί where καί means \"also\" or \"even\", and stands before the word it belongs to: ибо и сами, \"for we also\" ([Luke 11:4](read:LUKE.11.4@marianus)). The same spelling is also the word for \"and\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §85 pp. 114–115: и as \"and\" and as \"also\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Luke 11:4, ибо и сами, Greek καὶ γὰρ αὐτοί, KJV \"for we also\""
+        ],
+        "date": "2026-12-22",
+        "hash": "89aa11f8d662e10e"
+      }
     },
     "L661886ce73": {
       "short": "angel",
@@ -1384,7 +1528,18 @@
     "L6c9e30a830": {
       "short": "disciple, pupil",
       "more": "It renders Greek μαθητής: отъ оученикъ его дъва, \"two of his disciples\" ([John 1:35](read:JOHN.1.35@marianus)). It is made from оучити, \"to teach\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. оученикъ and оучити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий, Грамматика церковнославянского языка, §25: ᲂу҆чени́къ from ᲂу҆чи́ти (azbyka.ru text)",
+          "The data's Greek lexicon (Dodson), s.v. μαθητής",
+          "The data: Marianus, John 1:35, отъ оученикъ его дъва, KJV \"two of his disciples\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e152f6ac8ab78363"
+      }
     },
     "L6cf5a063b4": {
       "short": "time, as in three times",
@@ -1428,7 +1583,16 @@
     "L6e565df7ec": {
       "short": "God's, of God",
       "more": "It is the adjective from богъ, and usually renders Greek θεοῦ: агнецъ божии, \"the Lamb of God\" ([John 1:29](read:JOHN.1.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. божии (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, John 1:29, агнецъ божии, Greek ὁ ἀμνὸς τοῦ Θεοῦ, KJV \"the Lamb of God\"; the lemma is mostly paired with θεοῦ"
+        ],
+        "date": "2026-12-22",
+        "hash": "7136b2670ec1770f"
+      }
     },
     "L71260d53ec": {
       "short": "to revile, to reproach",
@@ -1507,7 +1671,17 @@
     "L74cb023641": {
       "short": "he, that one; that, yonder",
       "more": "It points to someone or something further off, and often means \"he\", for Greek ὁ and ἐκεῖνος: онъ же рече, \"and he said\" ([Luke 12:14](read:LUKE.12.14@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. онъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ἐκεῖνος",
+          "The data: Marianus, Luke 12:14, онъ же рече, Greek ὁ δὲ εἶπεν, KJV \"And he said\"; the lemma is paired with ὁ and ἐκεῖνος"
+        ],
+        "date": "2026-12-22",
+        "hash": "8c7abc599d91d8f7"
+      }
     },
     "L756f55ed49": {
       "short": "to hope, to trust",
@@ -1608,7 +1782,17 @@
     "L7dd7d9e286": {
       "short": "to hear",
       "more": "It renders Greek ἀκούω: имѣѩи оуши слꙑшати да слꙑшитъ, \"he that hath ears to hear, let him hear\" ([Matthew 11:15](read:MATT.11.15@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. слꙑшати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ἀκούω",
+          "The data: Zographensis, Matthew 11:15, имѣѩи оуши слꙑшати да слꙑшитъ, KJV \"He that hath ears to hear, let him hear\""
+        ],
+        "date": "2026-12-22",
+        "hash": "b3ef800467f13a8d"
+      }
     },
     "L7e9ec6970a": {
       "short": "not to be",
@@ -1629,7 +1813,17 @@
     "L7eeba27159": {
       "short": "heart",
       "more": "It renders Greek καρδία: въ сръдъци своемь, \"in his heart\" ([Matthew 24:48](read:MATT.24.48@marianus)). The manuscripts spell it in several ways, often сръдьце.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. срьдьце (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. καρδία",
+          "The data: Marianus, Matthew 24:48, въ сръдъци своемь, KJV \"in his heart\"; сръд- is the most frequent full spelling"
+        ],
+        "date": "2026-12-22",
+        "hash": "0ad3e785da85563d"
+      }
     },
     "L7ffa4126b2": {
       "short": "to call blessed",
@@ -1720,7 +1914,17 @@
     "L869702ae60": {
       "short": "soul; life",
       "more": "It renders Greek ψυχή, which is both the soul and the life: доуша ихъ, \"their soul\" ([Psalm 106:5](read:PS.106.5@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. доуша (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ψυχή",
+          "The data: Psalterium Sinaiticum, Psalm 106:5, доуша ихъ, Greek ἡ ψυχὴ αὐτῶν, Brenton \"their soul\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e91456d9b9891f13"
+      }
     },
     "L89fa2b882c": {
       "short": "more, rather",
@@ -1796,7 +2000,17 @@
     "L8e07f268f6": {
       "short": "nor, neither",
       "more": "It renders Greek οὐδέ and οὔτε, and joins things denied: ни илиꙗ ни пророкъ, \"nor Elias, neither that prophet\" ([John 1:25](read:JOHN.1.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §84 pp. 110–114 and the Glossar, s.v. ни (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. οὐδέ and οὔτε",
+          "The data: Marianus, John 1:25, ни илиꙗ ни пророкъ, KJV \"nor Elias, neither that prophet\""
+        ],
+        "date": "2026-12-22",
+        "hash": "2a3dad4eb3ac3467"
+      }
     },
     "L8e59841eae": {
       "short": "to, up to, until",
@@ -1885,12 +2099,31 @@
     "L95298ed4f4": {
       "short": "when",
       "more": "It renders Greek ὅταν and ὅτε: егда молите сѧ, \"when ye pray\" ([Luke 11:2](read:LUKE.11.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §84 pp. 110–114 and the Glossar, s.v. ѥгда (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Luke 11:2, егда молите сѧ, Greek ὅταν προσεύχησθε, KJV \"When ye pray\"; the lemma is paired with ὅταν and ὅτε"
+        ],
+        "date": "2026-12-22",
+        "hash": "01268a68441b6f30"
+      }
     },
     "L984b9e2faf": {
       "short": "to do, to make",
       "more": "It renders Greek ποιέω, for doing that goes on or is repeated: ꙗже азъ творѭ, \"that I do\" ([John 10:25](read:JOHN.10.25@marianus)). сътворити is for one whole act.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §149 pp. 170–171 and the Glossar, s.v. творити, сътворити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ποιέω",
+          "The data: Marianus, John 10:25, ꙗже азъ творѭ, Greek ἃ ἐγὼ ποιῶ, KJV \"that I do\""
+        ],
+        "date": "2026-12-22",
+        "hash": "c36760a0db2231dd"
+      }
     },
     "L98aed27cf4": {
       "short": "temptation, trial",
@@ -2003,7 +2236,18 @@
     "La19e29b7aa": {
       "short": "word",
       "more": "It renders Greek λόγος: искони бѣаше слово, \"in the beginning was the Word\" ([John 1:1](read:JOHN.1.1@zogr)). Its stem is словес- in most forms ([Chapter 10](chapter:10)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. слово (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch (1922, 5th ed.), §§46–48 pp. 72–73: the stem словес- (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. λόγος",
+          "The data: Zographensis, John 1:1, искони бѣаше слово, KJV \"In the beginning was the Word\""
+        ],
+        "date": "2026-12-22",
+        "hash": "d6f2d0b00e22a8f4"
+      }
     },
     "La1fb07104c": {
       "short": "female servant, handmaid",
@@ -2160,7 +2404,17 @@
     "Lacac31f780": {
       "short": "crowd, multitude; people",
       "more": "It renders Greek ὄχλος: народи мъноѕи, \"great multitudes\" ([Matthew 13:2](read:MATT.13.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. народъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ὄχλος",
+          "The data: Marianus, Matthew 13:2, народи мъноѕи, Greek ὄχλοι πολλοί, KJV \"great multitudes\""
+        ],
+        "date": "2026-12-22",
+        "hash": "eb257c99dc5f38d5"
+      }
     },
     "Lada928bf76": {
       "short": "proud",
@@ -2290,7 +2544,17 @@
     "Lb2946710bc": {
       "short": "age; eternity",
       "more": "It renders Greek αἰών. въ вѣкъ, word for word \"into the age\", is \"for ever\" ([John 6:51](read:JOHN.6.51@marianus)). With не it is \"never\" ([John 10:28](read:JOHN.10.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 278 s.v. вѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text): lifetime, long time, eternity, αἰών; въ вѣкъ \"in eternity\"",
+          "The data: 230 uses, every linked Greek word αἰών (35); въ вѣкъ for εἰς τὸν αἰῶνα at JOHN 6.51 and, with не, at JOHN 10.28",
+          "King James Version (ebible.org eng-kjv2006): John 6:51 \"he shall live for ever\", John 10:28 \"they shall never perish\""
+        ],
+        "date": "2026-12-22",
+        "hash": "8c5d231da2e82910"
+      }
     },
     "Lb7ca2bd9d8": {
       "short": "other, remaining, the rest",
@@ -2650,7 +2914,17 @@
     "Ld475e26c15": {
       "short": "man, human being",
       "more": "It renders Greek ἄνθρωπος, and means any human being: отъ чловѣка, \"out of the man\" ([Luke 8:33](read:LUKE.8.33@marianus)). The plural is чловѣци, \"men\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. чловѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. ἄνθρωπος",
+          "The data: Marianus, Luke 8:33, отъ чловѣка, KJV \"out of the man\"; чловѣци nominative plural"
+        ],
+        "date": "2026-12-22",
+        "hash": "0d906fe87dd925bf"
+      }
     },
     "Ld495956a9c": {
       "short": "mouth",
@@ -2822,12 +3096,31 @@
     "Le4b508ea16": {
       "short": "one; only, alone",
       "more": "It renders Greek εἷς, \"one\", and μόνος, \"alone\": единъ отъ обоѭ, \"one of the two\" ([John 1:40](read:JOHN.1.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §71: ѥдинъ as the numeral one (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data's Greek lexicon (Dodson), s.v. εἷς and μόνος",
+          "The data: Marianus, John 1:40, единъ отъ обоѭ, KJV \"One of the two\"; the lemma is paired with εἷς and μόνος"
+        ],
+        "date": "2026-12-22",
+        "hash": "5102931419d410a5"
+      }
     },
     "Le5187c1046": {
       "short": "we, us",
       "more": "It renders Greek ἡμεῖς. Its other forms are насъ, намъ, нꙑ and нами: даи намъ, \"give us\" ([Luke 11:3](read:LUKE.11.3@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), §83 p. 109: мꙑ, насъ, намъ, нꙑ, нами (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Luke 11:3, даи намъ, Greek δίδου ἡμῖν, KJV \"Give us\""
+        ],
+        "date": "2026-12-22",
+        "hash": "c2126b70ae92cea6"
+      }
     },
     "Le74ae4dfc8": {
       "short": "country, region",

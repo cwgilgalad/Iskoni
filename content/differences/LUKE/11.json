@@ -31,7 +31,16 @@
           "marianus:592990"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the eleven pairs differ only in today's accents, breathings and letter shapes (such as имъ and и҆̀мъ, нашъ and на́шъ, ꙗко and ꙗ҆́кѡ)",
+            "Алипий, Грамматика церковнославянского языка, §2: the letters and their variants (azbyka.ru text)"
+          ],
+          "date": "2026-12-22",
+          "hash": "641d9a4223953056"
+        }
       },
       {
         "n": [
@@ -42,7 +51,15 @@
           "marianus:592963"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus молите сѧ, two tokens, beside today's мо́литесѧ, one word, at Luke 11:2; Greek προσεύχησθε"
+          ],
+          "date": "2026-12-22",
+          "hash": "b9df1f2c31dfb4d4"
+        }
       },
       {
         "n": [
@@ -54,7 +71,17 @@
         "t": "sound",
         "text": "The same word, \"Father\". Codex Marianus writes it in full, with ъ where other manuscripts have ь, Отьче; the short vowel was lost in speech. Today's text writes the word short, under a titlo: ѻ҆́ч҃е is ѻ҆́тче.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus, Luke 11:2, Отъче in full; отьче with ь in the Codex Suprasliensis (14 times in the treebank source) and in Marianus itself at Luke 10:21; today's ѻ҆́ч҃е",
+            "Leskien, Handbuch (1922, 5th ed.), §17 pp. 27–28: ъ and ь being lost and confused in the manuscripts (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "The app's story, section sounds: the short vowels ъ and ь"
+          ],
+          "date": "2026-12-22",
+          "hash": "5b39f6c2e3e91d85"
+        }
       },
       {
         "n": [],
@@ -65,7 +92,15 @@
         "text": "The old text has еси, \"art\": иже еси на небесехъ, \"which art in the heavens\". Today's text of Luke leaves it out, as the Patriarchal Text, the Greek shown beside the verse, has no verb here: ὁ ἐν τοῖς οὐρανοῖς.",
         "more": "In [Matthew 6:9](read:MATT.6.9@zogr) both the old text and today's have the verb, though the Greek has none there either.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus, Luke 11:2, иже еси на н҃бсх; today's и҆́же на нб҃сѣ́хъ; Greek Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, without a verb; at Matthew 6:9 both Zographensis (еси) and today's text (є҆сѝ) have the verb, and the Greek has none"
+          ],
+          "date": "2026-12-22",
+          "hash": "c9607b893f784123"
+        }
       },
       {
         "n": [
@@ -78,7 +113,17 @@
         "text": "The same words, \"in the heavens\", with two endings: old -ехъ, which небо shares with words such as слово, and today's -ѣхъ, as in дѣлѣхъ, from дѣло: written out, небесѣ́хъ. Church readers say ѣ like е, so the two sound alike.",
         "more": "Both texts write the word short here: н҃бсх and нб҃сѣ́хъ. [Matthew 6:9](read:MATT.6.9@zogr) has the same pair, with the old ending in full.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §§46–47 p. 72 (archive.org, handbuchderaltb00leskuoft, page images): небо, слово and other s-stems, locative plural тѣлесьхъ, with -ехъ for -ьхъ (§17.2) and небесехъ in Matthew; §48 p. 73: дѣло declines as an o-stem outside Suprasliensis and the Euchologium; §61 p. 81: o-stem locative plural лѣтѣхъ",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѣ is said [е]",
+            "The data: Marianus н҃бсх at LUKE 11.2 (reading spelling небесехъ), today's нб҃сѣ́хъ, written in full небесѣ́хъ once in today's text; Zographensis небесехъ in full at MATT 6.9 beside today's нб҃сѣ́хъ; дѣлѣхъ 10 times in the Sinai Psalter"
+          ],
+          "date": "2026-12-22",
+          "hash": "f98baf37df1f6512"
+        }
       },
       {
         "n": [
@@ -91,7 +136,17 @@
         "t": "sound",
         "text": "Both texts write \"hallowed be\" short, under a titlo: с҃титъ сѧ and ст҃и́тсѧ. Today's text joins сѧ to the verb, and leaves out the short vowel ъ that now stands inside the word, since it was lost in speech.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus с҃титъ сѧ, two tokens, and today's ст҃и́тсѧ, both under a titlo, at Luke 11:2",
+            "Leskien, Handbuch (1922, 5th ed.), §17 pp. 27–28: the loss of ъ and ь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий, Грамматика церковнославянского языка, §7: ъ and ь are no longer vowels (azbyka.ru text)"
+          ],
+          "date": "2026-12-22",
+          "hash": "3d3228b58960a4bb"
+        }
       },
       {
         "n": [
@@ -101,7 +156,16 @@
           "marianus:592979"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. ити: прити beside при-ити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "The data: Marianus, Luke 11:2, придетъ beside today's прїи́детъ: the common note prii fits this pair"
+          ],
+          "date": "2026-12-22",
+          "hash": "ebe1fd93be075d16"
+        }
       },
       {
         "n": [
@@ -111,7 +175,16 @@
           "marianus:592980"
         ],
         "is": "tsar",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. царь and цѣсарь, each entry pointing to the other (archive.org text)",
+            "The data: Marianus цѣсарествие beside today's црⷭ҇твїе at Luke 11:2: the common note tsar fits this pair"
+          ],
+          "date": "2026-12-22",
+          "hash": "b9a25b5629fbee9b"
+        }
       },
       {
         "n": [
@@ -121,7 +194,17 @@
           "marianus:592984"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §2 pp. 5–6: ѫ a nasal o (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий, Грамматика церковнославянского языка, §2 (10): the old nasal letters, ѫ now written ꙋ (azbyka.ru text)",
+            "The data: Marianus бѫдетъ beside today's бꙋ́детъ at Luke 11:2: the common note nasals fits this pair"
+          ],
+          "date": "2026-12-22",
+          "hash": "a39a0d6e8b576057"
+        }
       },
       {
         "n": [
@@ -133,7 +216,18 @@
         "t": "sound",
         "text": "The same word, \"will\". Codex Marianus is written in Glagolitic, which has one letter for both yat and ya, and its edition prints that letter as ѣ: волѣ is волꙗ. Today's text writes ѧ, said ya.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §20 p. 39 (archive.org, handbuchderaltb00leskuoft, djvu text): Glagolitic writes ѣ and ja with one sign, printed ѣ in Cyrillic transcription",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, exercise 1.6 (azbyka.ru, load-chapter/25457/0): ꙗ and ѧ both read я",
+            "content/story.json, section sounds: Glagolitic used one letter for ѣ and for ja",
+            "The data: Marianus волѣ at LUKE 11.2, shown as the scribe wrote it; today's во́лѧ"
+          ],
+          "date": "2026-12-22",
+          "hash": "dc09fa6f8af930a1"
+        }
       },
       {
         "n": [
@@ -143,7 +237,17 @@
           "marianus:592986"
         ],
         "is": "ya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий, Грамматика церковнославянского языка, §2 (10): ѧ now has the sound of ꙗ (azbyka.ru text)",
+            "Плетнева, Кравецкий, Церковнославянский язык, Урок 1, Таблица 1: ꙗ and ѧ both read [я] (azbyka.ru text)",
+            "The data: Marianus твоꙗ beside today's твоѧ̀ at Luke 11:2: the common note ya fits this pair"
+          ],
+          "date": "2026-12-22",
+          "hash": "2296e112666bce01"
+        }
       },
       {
         "n": [
@@ -156,7 +260,17 @@
         "text": "The same case, the locative, with two endings: old небесе, today's небесѝ, written short as нб҃сѝ.",
         "more": "The manuscripts differ here too: Codex Zographensis has небеси in [Matthew 6:10](read:MATT.6.10@zogr).",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §§46–47 p. 72: locative singular небесе beside небеси (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий, Грамматика церковнославянского языка, §43: не́бо, locative singular небесѝ (azbyka.ru text)",
+            "The data: Marianus, Luke 11:2, н҃бсе beside today's нб҃сѝ; Zographensis, Matthew 6:10, небеси (written н҃си)"
+          ],
+          "date": "2026-12-22",
+          "hash": "b2c992c0ffb46fc4"
+        }
       },
       {
         "n": [
@@ -168,7 +282,17 @@
         "t": "sound",
         "text": "The same form of землꙗ, \"earth\". Codex Marianus leaves out the л between м and the ending; today's text has it, as Codex Zographensis has in Matthew 6:10, земли.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §30 (5) p. 53: the л after м, and земи beside земли in the locative, in Marianus almost always without it (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий, Грамматика церковнославянского языка, §39: землѝ, locative singular (azbyka.ru text)",
+            "The data: Marianus, Luke 11:2, земи; Zographensis, Matthew 6:10, земл҄и; today's землѝ; all locative singular"
+          ],
+          "date": "2026-12-22",
+          "hash": "dd30c6ec6a3f7d8d"
+        }
       }
     ],
     "LUKE 11.3": [

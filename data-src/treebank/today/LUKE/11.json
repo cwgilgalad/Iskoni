@@ -422,7 +422,17 @@
           "m": "-s---fl--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's 29 words of Luke 11:2 (Elizabeth Bible) beside Marianus and the Greek Patriarchal Text: each today's word is paired once with the old word it continues, old еси is left unpaired, and every pair type fits the spellings",
+          "Алипий, Грамматика церковнославянского языка, §34, §39, §43 (небо: today's words 11 and 26, LUKE.11.2:11 and :26) and §81 (бꙑти): the case, number and person tags (azbyka.ru text)",
+          "Leskien, Handbuch (1922, 5th ed.), §61 pp. 80–82, §§46–47 p. 72 and §140 p. 165: the old forms of the same words (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-20",
+        "hash": "c708678f76bc0e4e"
+      }
     },
     "LUKE 11.3": {
       "pairs": [
