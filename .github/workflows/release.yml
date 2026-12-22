@@ -1,10 +1,12 @@
 name: release
 
-# When you publish a release on GitHub (Releases, Draft a new release, a new tag such as v0.1.0,
-# Publish release), this builds the data and the copy of Iskoni that opens from its folder from that
-# tag, checks the copy in Chromium with its pages opened as files, and attaches it to the release as
-# iskoni-<tag>.zip. It first runs the gate, which fails on any item of Stage 1 not yet checked. Nothing runs until a release is published. Only the attach job may write to the
-# repository, and it runs no code of the build's.
+# When you publish a release on GitHub (Releases, Draft a new release, a new tag such as v1.0,
+# Publish release), this builds the data and the two copies of Iskoni to download from that tag: the
+# one that is a single HTML file and the one that opens from its folder. It checks both in Chromium,
+# opened as files, and attaches them to the release as iskoni-<tag>.html and iskoni-<tag>.zip. It
+# first runs the gate, which fails on any item of Stage 1 not yet checked. Nothing runs until a
+# release is published. Only the attach job may write to the repository, and it runs no code of the
+# build's.
 on:
   release:
     types: [published]
@@ -43,14 +45,23 @@ jobs:
         working-directory: app
         env:
           ISKONI_VERSION: ${{ github.event.release.tag_name }}
+      - run: npm run single
+        working-directory: app
+        env:
+          ISKONI_VERSION: ${{ github.event.release.tag_name }}
       - run: npx playwright install --with-deps chromium
         working-directory: app
       - run: npm run e2e:standalone -- --project chromium --project phone --trace off
         working-directory: app
+      - run: npm run e2e:single -- --project chromium --project phone --trace off
+        working-directory: app
+      # both files side by side; a missing one stops the release here
+      - run: mkdir release && cp standalone/iskoni-*.zip single/iskoni-*.html release/
+        working-directory: app
       - uses: actions/upload-artifact@v7
         with:
           name: iskoni-release
-          path: app/standalone/*.zip
+          path: app/release/
           if-no-files-found: error
 
   attach:
@@ -62,7 +73,7 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           name: iskoni-release
-      - run: gh release upload "$TAG" iskoni-*.zip --repo "$GITHUB_REPOSITORY" --clobber
+      - run: gh release upload "$TAG" iskoni-*.html iskoni-*.zip --repo "$GITHUB_REPOSITORY" --clobber
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name }}

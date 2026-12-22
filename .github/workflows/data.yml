@@ -72,7 +72,7 @@ jobs:
       # the copy that opens from its folder, as a release attaches it, tested with its pages opened as files
       - run: npm run standalone
       - run: PW_ALL=1 npm run e2e:standalone -- --trace off
-      # the copy that is one HTML file, tested with the file opened by its address
+      # the copy that is one HTML file, which a release attaches too, tested with the file opened by its address
       - run: npm run single
       - run: PW_ALL=1 npm run e2e:single -- --trace off
       - if: always()
