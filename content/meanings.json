@@ -197,7 +197,19 @@
     "L0f465db4a8": {
       "short": "to bear; with сѧ, to be born",
       "more": "It renders Greek γεννάω and τίκτω: родиши сꙑнъ, \"thou shalt … bring forth a son\" ([Luke 1:31](read:LUKE.1.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (γεννάω 29, τίκτω 7)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. родити (archive.org, handbuchderaltb00leskuoft, djvu text): bear, give birth",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. РОДИТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for τίκτειν, Luke 2:7",
+          "The data: the quotation matches what the app shows at LUKE.1.31@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 1:31, thou shalt … bring forth a son"
+        ],
+        "date": "2026-12-22",
+        "hash": "66ece5524c293714"
+      }
     },
     "L100a6b8912": {
       "short": "to know",
@@ -238,12 +250,36 @@
     "L1222da487b": {
       "short": "of David, David's",
       "more": "An adjective made from the name: сꙑноу давꙑдовъ, \"thou Son of David\" ([Matthew 15:22](read:MATT.15.22@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (Δαυίδ 24) and its adjective tags",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. давꙑдовъ (archive.org, handbuchderaltb00leskuoft, djvu text): a possessive adjective, David's",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ДАВЫДОВЪ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): the adjective, in quotations of Luke 2:4 and Matthew 21",
+          "The data: the quotation matches what the app shows at MATT.15.22@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Matthew 15:22, thou Son of David"
+        ],
+        "date": "2026-12-22",
+        "hash": "ed9ef32200c3a6cf"
+      }
     },
     "L1285fdeb3d": {
       "short": "sign",
       "more": "It renders Greek σημεῖον: се вамъ знамение, \"this shall be a sign unto you\" ([Luke 2:12](read:LUKE.2.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (σημεῖον 51)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. знамениѥ (archive.org, handbuchderaltb00leskuoft, djvu text): sign",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ЗНАМЕНИѤ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): the sense sign",
+          "The data: the quotation matches what the app shows at LUKE.2.12@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:12, this shall be a sign unto you"
+        ],
+        "date": "2026-12-22",
+        "hash": "53b0f59e07ea93ec"
+      }
     },
     "L12b0a37235": {
       "short": "with иже, -ever",
@@ -258,7 +294,19 @@
     "L13a6d3d14d": {
       "short": "to go away",
       "more": "It renders Greek ἀπέρχομαι and ἀναχωρέω: отидѫ отъ нихъ анꙉели, \"the angels were gone away from them\" ([Luke 2:15](read:LUKE.2.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (ἀπέρχομαι 24, ἀναχωρέω 11)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. отъходити (archive.org, handbuchderaltb00leskuoft, djvu text): go away, the partner verb",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ОТЪИТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for ἀπέρχεσθαι, John 4:8, and ἀναχωρεῖν, Matthew 2:14",
+          "The data: the quotation matches what the app shows at LUKE.2.15@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:15, the angels were gone away from them"
+        ],
+        "date": "2026-12-22",
+        "hash": "c515522e4a69f5dc"
+      }
     },
     "L142ba4919b": {
       "short": "house, household",
@@ -356,7 +404,19 @@
     "L18bb28750d": {
       "short": "shepherd",
       "more": "It renders Greek ποιμήν: поражѫ пастꙑрь, \"I will smite the shepherd\" ([Matthew 26:31](read:MATT.26.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (ποιμήν 16)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. пастꙑрь (archive.org, handbuchderaltb00leskuoft, djvu text): shepherd",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ПАСТОУХЪ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): the related noun, for ποιμήν, Luke 2:8",
+          "The data: the quotation matches what the app shows at MATT.26.31@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Matthew 26:31, I will smite the shepherd"
+        ],
+        "date": "2026-12-22",
+        "hash": "0f6c2e2ca3e0748a"
+      }
     },
     "L1a49b38034": {
       "short": "low estate, humbleness",
@@ -437,7 +497,21 @@
     "L1f5c27e689": {
       "short": "great, loud",
       "more": "It renders Greek μέγας: радость велиѭ, \"great joy\" ([Luke 2:10](read:LUKE.2.10@marianus)); гласомь велиемь, \"with a loud voice\" ([Luke 19:37](read:LUKE.19.37@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (μέγας 62, πολύς 1)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. велии (archive.org, handbuchderaltb00leskuoft, djvu text): great",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ВЕЛИИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for μέγας, Luke 7:16",
+          "The data: the quotation matches what the app shows at LUKE.2.10@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:10, great joy",
+          "The data: the quotation matches what the app shows at LUKE.19.37@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 19:37, with a loud voice"
+        ],
+        "date": "2026-12-22",
+        "hash": "a2a47f6ea807b077"
+      }
     },
     "L2026f6b774": {
       "short": "for; for even",
@@ -533,12 +607,34 @@
     "L23c313f084": {
       "short": "joy",
       "more": "It renders Greek χαρά: си оубо радость моꙗ исплъни сѧ, \"this my joy therefore is fulfilled\" ([John 3:29](read:JOHN.3.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the word renders χαρά 25 times; the quotation stands so in Marianus at John 3:29",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 326, радость (archive.org, handbuchderaltb00leskuoft, djvu text): joy",
+          "King James Version (ebible.org, eng-kjv2006, verse text), John 3:29: this my joy therefore is fulfilled"
+        ],
+        "date": "2026-12-22",
+        "hash": "4355792032cfa062"
+      }
     },
     "L23cf05e4f6": {
       "short": "to be awake, to watch",
       "more": "It renders Greek γρηγορέω: бьдите и молите сѧ, \"Watch and pray\" ([Matthew 26:41](read:MATT.26.41@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (γρηγορέω 13, ἀγραυλέω 1, ἀγρυπνέω 1)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. бъдѣти (archive.org, handbuchderaltb00leskuoft, djvu text): watch, be awake",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. БЪДѢТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for γρηγορεῖτε, Matthew 24:42",
+          "The data: the quotation matches what the app shows at MATT.26.41@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Matthew 26:41, Watch and pray"
+        ],
+        "date": "2026-12-22",
+        "hash": "e40aea2445b33dee"
+      }
     },
     "L23f91c04b0": {
       "short": "lowly, humble",
@@ -969,7 +1065,19 @@
     "L3bc81cb99f": {
       "short": "flock, herd",
       "more": "It renders Greek ποίμνη and ἀγέλη: едино стадо и единъ пастꙑрь, \"one fold, and one shepherd\" ([John 10:16](read:JOHN.10.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (ἀγέλη 12, ποίμνη 3, ποίμνιον 1)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. стадо (archive.org, handbuchderaltb00leskuoft, djvu text): herd, flock",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. СТАДО (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for ἀγέλη, Luke 8:32",
+          "The data: the quotation matches what the app shows at JOHN.10.16@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 10:16, one fold, and one shepherd"
+        ],
+        "date": "2026-12-22",
+        "hash": "d9ea1c26cf4d0671"
+      }
     },
     "L3ce72af343": {
       "short": "heaven; the sky",
@@ -1039,7 +1147,19 @@
     "L418c1ffba6": {
       "short": "babe, young child",
       "more": "It renders Greek βρέφος and νήπιος: обрѧщете младенецъ повитъ, \"Ye shall find the babe wrapped in swaddling clothes\" ([Luke 2:12](read:LUKE.2.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (βρέφος 6, νήπιος 3)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. младьньць (archive.org, handbuchderaltb00leskuoft, djvu text): a young one, for νήπιος",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. МЛАДЕНЕЦЪ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for νήπιος, and for βρέφος, Luke 1:41",
+          "The data: the quotation matches what the app shows at LUKE.2.12@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:12, Ye shall find the babe wrapped in swaddling clothes"
+        ],
+        "date": "2026-12-22",
+        "hash": "39b40ece1f466153"
+      }
     },
     "L41c981e628": {
       "short": "temple; church",
@@ -1088,7 +1208,19 @@
     "L42d6609d35": {
       "short": "good will",
       "more": "It renders Greek εὐδοκία: въ чловѣцѣхъ благоволение, \"good will toward men\" ([Luke 2:14](read:LUKE.2.14@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (εὐδοκία 2)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. благоволениѥ (archive.org, handbuchderaltb00leskuoft, djvu text): good pleasure",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. БЛАГОВОЛЕНИѤ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for εὐδοκία, Luke 2:14",
+          "The data: the quotation matches what the app shows at LUKE.2.14@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:14, good will toward men"
+        ],
+        "date": "2026-12-22",
+        "hash": "e20f6535df12b099"
+      }
     },
     "L4339c9ca04": {
       "short": "to answer",
@@ -1306,7 +1438,19 @@
     "L4a2cbc9ddb": {
       "short": "the same",
       "more": "It renders Greek ὁ αὐτός: въ тоижде странѣ, \"in the same country\" ([Luke 2:8](read:LUKE.2.8@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (αὐτός 11, ἐκεῖνος 1); at Luke 2:8 it renders ἐν τῇ αὐτῇ, \"in the same\"",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, djvu text): the pronoun тъ, whose forms the word has before -жде",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ТЪЖДЕ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): sent there to ТЪ",
+          "The data: the quotation matches what the app shows at LUKE.2.8@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:8, in the same country"
+        ],
+        "date": "2026-12-22",
+        "hash": "951e9ddc356f2fad"
+      }
     },
     "L4ad28d16be": {
       "short": "clean, pure",
@@ -1496,12 +1640,36 @@
     "L5524812f61": {
       "short": "one another",
       "more": "It stands twice, in two cases, and renders Greek ἀλλήλων: да любите дроугъ дроуга, \"That ye love one another\" ([John 13:34](read:JOHN.13.34@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (ἀλλήλων 22)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. дроугъ (archive.org, handbuchderaltb00leskuoft, djvu text): дроугъ дроуга, one another",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ДРОУГЪ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): дроугъ дроуга for ἀλλήλους, John 15:12",
+          "The data: the quotation matches what the app shows at JOHN.13.34@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 13:34, That ye love one another"
+        ],
+        "date": "2026-12-22",
+        "hash": "58d35506a402ecb8"
+      }
     },
     "L56203b43aa": {
       "short": "to go over, to pass",
       "more": "It renders Greek μεταβαίνω, παρέρχομαι and διέρχομαι: прѣидетъ отъ съмръти, \"is passed from death\" ([John 5:24](read:JOHN.5.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (μεταβαίνω 10, παρέρχομαι 7, διέρχομαι 3)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. прѣити (archive.org, handbuchderaltb00leskuoft, djvu text): go over, for μεταβαίνειν, and pass by",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ПРѢИТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): go over, move",
+          "The data: the quotation matches what the app shows at JOHN.5.24@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 5:24, is passed from death"
+        ],
+        "date": "2026-12-22",
+        "hash": "cb50f8e59349abe6"
+      }
     },
     "L56889666b6": {
       "short": "what",
@@ -1580,7 +1748,19 @@
     "L5be760b3f6": {
       "short": "suddenly",
       "more": "It renders Greek ἐξαίφνης: да не пришедъ вьнезаапѫ обрѧщетъ вꙑ, \"Lest coming suddenly he find you\" ([Mark 13:36](read:MARK.13.36@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (ἐξαίφνης 3, αἰφνίδιος 1, ἐξάπινα 1)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. вънезаапѫ (archive.org, handbuchderaltb00leskuoft, djvu text): suddenly",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ВЪНЕЗААПОУ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for αἰφνίδιος, and for ἐξαίφνης, Luke 2:13",
+          "The data: the quotation matches what the app shows at MARK.13.36@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Mark 13:36, Lest coming suddenly he find you"
+        ],
+        "date": "2026-12-22",
+        "hash": "fa5f3a504a4f7e84"
+      }
     },
     "L5c59f30e8e": {
       "short": "him, her, it, them",
@@ -1767,7 +1947,17 @@
     "L661886ce73": {
       "short": "angel",
       "more": "It renders Greek ἄγγελος, the word it comes from: отидѫ отъ нихъ анꙉели на небо, \"the angels were gone away from them into heaven\" ([Luke 2:15](read:LUKE.2.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the word renders ἄγγελος 60 times; the quotation stands so in Marianus at Luke 2:15",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 266, ангелъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:15: the angels were gone away from them into heaven"
+        ],
+        "date": "2026-12-22",
+        "hash": "ae041806a9102145"
+      }
     },
     "L6652252544": {
       "short": "chief priest",
@@ -1977,7 +2167,19 @@
     "L73afdc8af8": {
       "short": "with сѧ, to wonder, to marvel",
       "more": "It renders Greek θαυμάζω and ἐκπλήσσομαι: диви сѧ, \"he marvelled\" ([Mark 6:6](read:MARK.6.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (θαυμάζω 25, ἐκπλήσσω 13, ἐξίστημι 6)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. дивити сѧ (archive.org, handbuchderaltb00leskuoft, djvu text): wonder",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ДИВИТИСЯ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for θαυμάζειν, Luke 4:22, and ἐκπλήσσεσθαι, Luke 9:43",
+          "The data: the quotation matches what the app shows at MARK.6.6@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Mark 6:6, he marvelled"
+        ],
+        "date": "2026-12-22",
+        "hash": "a77228fcc3cdbed9"
+      }
     },
     "L73e2a80fc3": {
       "short": "to have, to hold",
@@ -2032,7 +2234,17 @@
     "L76c059ce91": {
       "short": "with сѧ, to be afraid",
       "more": "It often tells of fear that comes on at once, for Greek φοβέομαι: оубоꙗшѧ сѧ ѕѣло, \"were sore afraid\" ([Matthew 17:6](read:MATT.17.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the word renders φοβέω 29 times and πτοέω twice; in Marianus and Zographensis 28 of its 31 forms are aorists, past participles or imperatives; the quotation stands so in Marianus at Matthew 17:6",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 269, оубоꙗти сѧ (archive.org, handbuchderaltb00leskuoft, djvu text): perfective, to take fright, to fall into fear",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Matthew 17:6: were sore afraid"
+        ],
+        "date": "2026-12-22",
+        "hash": "44b1d85c47f95961"
+      }
     },
     "L7927e327a2": {
       "short": "sabbath; week",
@@ -2225,7 +2437,19 @@
     "L8184bb6ac9": {
       "short": "to turn back; with сѧ, to return",
       "more": "With сѧ it renders Greek ὑποστρέφω and ἐπιστρέφω: възвратишѧ сѧ пастꙑри, \"the shepherds returned\" ([Luke 2:20](read:LUKE.2.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (ὑποστρέφω 22, ἐπιστρέφω 9)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. възвратити (archive.org, handbuchderaltb00leskuoft, djvu text): turn back, and with сѧ return",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ВЪЗВРАТИТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): the same two uses",
+          "The data: the quotation matches what the app shows at LUKE.2.20@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:20, the shepherds returned"
+        ],
+        "date": "2026-12-22",
+        "hash": "24fe52dfe981c96f"
+      }
     },
     "L82776d2877": {
       "short": "to lay, to put",
@@ -2813,7 +3037,19 @@
     "La827fb933d": {
       "short": "to lie",
       "more": "It renders Greek κεῖμαι: лежѧштъ въ ꙗслехъ, \"lying in a manger\" ([Luke 2:12](read:LUKE.2.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (κεῖμαι 11, βάλλω 8, κατάκειμαι 5)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. лежати (archive.org, handbuchderaltb00leskuoft, djvu text): lie",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ЛЕЖАТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for κεῖσθαι, Luke 3:9",
+          "The data: the quotation matches what the app shows at LUKE.2.12@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:12, lying in a manger"
+        ],
+        "date": "2026-12-22",
+        "hash": "b81ba0b0f8ef1aed"
+      }
     },
     "La93e80e044": {
       "short": "to humble, to abase",
@@ -2837,7 +3073,17 @@
     "La99f4fe323": {
       "short": "highest; upper, above",
       "more": "It renders Greek ὕψιστος: слава въ вꙑшъниихъ богоу, \"Glory to God in the highest\" ([Luke 2:14](read:LUKE.2.14@marianus)). With отъ, \"from\", it renders ἐκ τῶν ἄνω: азъ отъ вꙑшънихъ есмъ, \"I am from above\" ([John 8:23](read:JOHN.8.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the word renders ὕψιστος 13 times; the quotations stand so in Marianus at Luke 2:14 and John 8:23, where the Greek has ἐκ τῶν ἄνω",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 278, вꙑшьнь (archive.org, handbuchderaltb00leskuoft, djvu text): highest, ὕψιστος",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:14 and John 8:23"
+        ],
+        "date": "2026-12-22",
+        "hash": "2ab3d6e14c747aa5"
+      }
     },
     "La9afb2c844": {
       "short": "consolation, comfort",
@@ -3112,7 +3358,19 @@
     "Lbb2ad2017f": {
       "short": "fear",
       "more": "It renders Greek φόβος: отъ страха възъпишѧ, \"they cried out for fear\" ([Matthew 14:26](read:MATT.14.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (φόβος 16)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. страхъ (archive.org, handbuchderaltb00leskuoft, djvu text): fright, fear",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. СТРАХЪ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for φόβος, Matthew 14:26",
+          "The data: the quotation matches what the app shows at MATT.14.26@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Matthew 14:26, they cried out for fear"
+        ],
+        "date": "2026-12-22",
+        "hash": "b079a44d02824048"
+      }
     },
     "Lbb9688177f": {
       "short": "faith",
@@ -3138,7 +3396,19 @@
     "Lbc7b18e7cb": {
       "short": "child",
       "more": "It renders Greek παιδίον: о отрочѧте семь, \"concerning this child\" ([Luke 2:17](read:LUKE.2.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (παιδίον 24)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. отрочѧ (archive.org, handbuchderaltb00leskuoft, djvu text): little child",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ОТРОЧА (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for παιδίον, Matthew 2:13",
+          "The data: the quotation matches what the app shows at LUKE.2.17@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:17, concerning this child"
+        ],
+        "date": "2026-12-22",
+        "hash": "5ebb37019d0a015f"
+      }
     },
     "Lbed4b0cbd9": {
       "short": "word, saying",
@@ -3244,7 +3514,19 @@
     "Lc75bb5b6d0": {
       "short": "peace",
       "more": "It renders Greek εἰρήνη: миръ мои даѭ вамъ, \"my peace I give unto you\" ([John 14:27](read:JOHN.14.27@marianus)). Another word of the same form means \"world\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (εἰρήνη 28)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. миръ (archive.org, handbuchderaltb00leskuoft, djvu text): peace",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. МИРЪ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for εἰρήνη, Luke 2:14 and 24:36",
+          "The data: the quotation matches what the app shows at JOHN.14.27@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 14:27, my peace I give unto you"
+        ],
+        "date": "2026-12-22",
+        "hash": "5fd4ceddd2e9cf30"
+      }
     },
     "Lc842b07999": {
       "short": "next, of tomorrow",
@@ -3358,7 +3640,17 @@
     "Lcaf42061f1": {
       "short": "to tell, to make known; to interpret",
       "more": "It renders Greek γνωρίζω, and φράζω, \"to explain\": съкажи намъ притъчѫ, \"Declare unto us the parable\" ([Matthew 13:36](read:MATT.13.36@marianus)). It also renders μεθερμηνεύω: еже естъ съказаемо, \"which is, being interpreted\" ([John 1:41](read:JOHN.1.41@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the word renders μεθερμηνεύω 7 times, γνωρίζω 5 times and φράζω 3 times; the quotations stand so in Marianus at Matthew 13:36 (φράζω) and John 1:41 (μεθερμηνευόμενον)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, съказати under казати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Matthew 13:36 and John 1:41"
+        ],
+        "date": "2026-12-22",
+        "hash": "eda760ed33fbc394"
+      }
     },
     "Lcd989af591": {
       "short": "parent",
@@ -3455,7 +3747,19 @@
     "Ld340dde048": {
       "short": "to keep, to guard",
       "more": "It renders Greek φυλάσσω and τηρέω: стрѣгѫще стражѫ нощънѫѭ, \"keeping watch … by night\" ([Luke 2:8](read:LUKE.2.8@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (τηρέω 3, φυλάσσω 2)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. стрѣщи (archive.org, handbuchderaltb00leskuoft, djvu text): guard, keep",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. СТЕРЕЧИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): guard",
+          "The data: the quotation matches what the app shows at LUKE.2.8@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:8, keeping watch … by night"
+        ],
+        "date": "2026-12-22",
+        "hash": "bcb8c8ae49b7c358"
+      }
     },
     "Ld35a7c822e": {
       "short": "therefore, then",
@@ -3555,7 +3859,19 @@
     "Ld8e96f41a9": {
       "short": "to glorify",
       "more": "It renders Greek δοξάζω: славѧште и хвалѧште бога, \"glorifying and praising God\" ([Luke 2:20](read:LUKE.2.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (δοξάζω 13)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. славити (archive.org, handbuchderaltb00leskuoft, djvu text): praise, glorify",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. СЛАВИТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for δοξάζειν, Luke 2:20 and 7:16",
+          "The data: the quotation matches what the app shows at LUKE.2.20@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:20, glorifying and praising God"
+        ],
+        "date": "2026-12-22",
+        "hash": "7a3c1dcfb1637003"
+      }
     },
     "Ld96db37908": {
       "short": "to take, to seize",
@@ -3710,7 +4026,19 @@
     "Le74ae4dfc8": {
       "short": "country, region",
       "more": "It renders Greek χώρα: на странѫ далече, \"into a far country\" ([Luke 15:13](read:LUKE.15.13@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (χώρα 18, περίχωρος 6, μέρος 5)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. страна (archive.org, handbuchderaltb00leskuoft, djvu text): region, foreign region",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. СТРАНА (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): side, and region",
+          "The data: the quotation matches what the app shows at LUKE.15.13@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 15:13, into a far country"
+        ],
+        "date": "2026-12-22",
+        "hash": "73109bccda81441d"
+      }
     },
     "Le781f64a56": {
       "short": "temptation, trial",
@@ -3935,7 +4263,19 @@
     "Lf1ddf33f95": {
       "short": "multitude, great number",
       "more": "It renders Greek πλῆθος: вьсе мьножъство оученикъ, \"the whole multitude of the disciples\" ([Luke 19:37](read:LUKE.19.37@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (πλῆθος 11)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. мъножьство (archive.org, handbuchderaltb00leskuoft, djvu text): multitude",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. МЪНОЖЬСТВО (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): for πλῆθος, John 5:3",
+          "The data: the quotation matches what the app shows at LUKE.19.37@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 19:37, the whole multitude of the disciples"
+        ],
+        "date": "2026-12-22",
+        "hash": "f7c12cca5bf42178"
+      }
     },
     "Lf372e638af": {
       "short": "to deliver, to rescue",
@@ -4042,7 +4382,19 @@
     "Lf8cafb3243": {
       "short": "to praise",
       "more": "It renders Greek αἰνέω: хвалити бога, \"to … praise God\" ([Luke 19:37](read:LUKE.19.37@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: lexicon.json, its Greek counts (αἰνέω 4)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. хвалити (archive.org, handbuchderaltb00leskuoft, djvu text): praise",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ХВАЛИТИ (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): praise",
+          "The data: the quotation matches what the app shows at LUKE.19.37@marianus",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 19:37, to … praise God"
+        ],
+        "date": "2026-12-22",
+        "hash": "f8ad485fa17498cc"
+      }
     },
     "Lf98e2bb43c": {
       "short": "to stand, to come and stand",

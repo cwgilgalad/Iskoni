@@ -467,25 +467,67 @@
       "t": "sound",
       "text": "The same word, \"angel\", from Greek ἄγγελος. The old Gospel manuscripts write ꙉ, a letter for a soft г in Greek words. Today's text writes г twice, as Greek writes γγ, and shortens the word under a titlo; read in full it is а҆́нгелъ.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus writes the word with ꙉ in 47 of 49 places and Zographensis in 13 of 13; the Sinai Psalter mostly has г; the note is used at Luke 2:9, 2:10, 2:13 and 2:15, where today's word has two г under a titlo and the Greek has ἄγγελος",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 p. 5 and §3 pp. 6-8 (archive.org, handbuchderaltb00leskuoft, djvu text): ꙉ stands for a palatal г in foreign words before front vowels, with this word as the example",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 266, ангелъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2 (azbyka.ru): г before г, к and х in foreign words is read as н, with this word as the example",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2, the list of words under a titlo: the word is there with two г under the titlo",
+          "The app's story, section sounds"
+        ],
+        "date": "2026-12-22",
+        "hash": "07adb0993aff81dc"
+      }
     },
     "shepherds": {
       "t": "forms",
       "text": "The same form, \"the shepherds\" as the subject, with two endings: the old -и, and today's -їе, an ending that людие, \"people\", has in the old texts.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the note stands under Luke 2:8, 2:15 and 2:20, all пастꙑри, nominative plural, against today's form in -їе; людие is the nominative plural in Codex Marianus, Codex Zographensis and the Sinai Psalter",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§37-38 (archive.org, handbuchderaltb00leskuoft, djvu text): людие, the nominative plural -ие of the i-stems"
+        ],
+        "date": "2026-12-22",
+        "hash": "05b90d35e8662364"
+      }
     },
     "osha": {
       "t": "forms",
       "text": "The same form, \"they\" in the past, made in two ways. The old -ѫ is the older of the two endings. Today's text has -оша, which some old manuscripts have too, as -ошѧ.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 3 plural in -ѫ stands 146 times in Codex Marianus, 62 in the Sinai Psalter and 15 in Codex Zographensis; -ошѧ is found in Codex Zographensis, about 29 times, so \"some old manuscripts\" is right; the note stands under Luke 2:15 and 2:16",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§92-93 pp. 131-133 and §107 pp. 140-142 (archive.org, handbuchderaltb00leskuoft, djvu text): the older aorist in -ѫ and the later one in -охъ, which Codex Marianus lacks",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §86 (azbyka.ru): today's 3 plural -оша"
+        ],
+        "date": "2026-12-22",
+        "hash": "fc0c78a2b197c02f"
+      }
     },
     "object": {
       "t": "forms",
       "text": "The same case, the object, in two forms. The old one looks like the nominative. Today's is the genitive, which stands for the object when it is a person; the old manuscripts often keep to the nominative's form for a young child.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the note stands under Luke 2:12 and 2:16: младенецъ with its participles in the nominative's form, against today's genitive forms; the accusative of отрочѧ has the nominative's form all 7 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, djvu text): the genitive for the accusative of living beings, and where the old form stays",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §35 (1) (azbyka.ru): the accusative of living beings is usually like the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "f3c9e93077867e3b"
+      }
     },
     "jesus": {
       "t": "sound",
