@@ -154,19 +154,51 @@
       "t": "sound",
       "text": "The same word. Between two consonants the old text writes р or л with ъ or ь after it; in words like this one today's text has о or е before it, the way Russian speech came to say such words: дльгꙑ is до́лги, \"debts\".",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §19 II pp. 34–36 (archive.org, handbuchderaltb00leskuoft, djvu text): Common Slavonic ъr, ьr, ъl, ьl before a consonant written ръ, рь, лъ, ль in the old manuscripts, as in длъгъ and пльнъ; кръвь and плъть, with the jer original after the liquid, behave otherwise",
+          "Срезневский, Материалы для словаря древнерусского языка, т. 1 (1893), стб. 755–756, s.v. дълго (archive text): Old Russian writes the word дълго, длъго and долго, долго in a document of 1389",
+          "content/story.json, section recensions: scribes fitted the books to their own speech, first in pronunciation",
+          "The data: Zographensis дльгꙑ at MATT 6.12 beside today's word 4, MATT.6.12:4"
+        ],
+        "date": "2026-12-22",
+        "hash": "c0ff53f38dcf3f10"
+      }
     },
     "ot": {
       "t": "sound",
       "text": "The same word, \"from\". Today's text writes it with one sign, ѿ, a т over ѡ, and leaves out the ъ, which speech had lost. Church readers say ѿ as ot.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §1 (azbyka.ru): the letter ѿ is called от",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru): the name and the sound of ѿ are от; Таблица 2 puts ѿ beside от among spellings said alike",
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 312, s.v. отъ (archive.org, handbuchderaltb00leskuoft, page images), and §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ no longer spoken at the end of a word",
+          "The data: отъ in the old texts, ѿ in today's"
+        ],
+        "date": "2026-12-22",
+        "hash": "251203a6042ebfa2"
+      }
     },
     "est": {
       "t": "sound",
       "text": "The same word, \"is\", with another letter at the end. The old manuscripts write -тъ here as in other verbs; today's text writes -ть in є҆́сть, \"is\", and a few more, and -тъ in most verbs, as in бꙋ́детъ, \"will be\".",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): є҆́сть, сꙋ́ть, but бꙋ́детъ, бꙋ́дꙋтъ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, II. Настоящее время глагола бы́ти (azbyka.ru): є҆́сть and сꙋ́ть",
+          "The data: the old texts write естъ about 750 times and есть about 9, and third persons of the present end in -тъ almost everywhere; in today's text most verbs have -тъ and only the archaic ones, such as є҆́сть, have -ть"
+        ],
+        "date": "2026-12-22",
+        "hash": "4d07a1a9607d7ae8"
+      }
     },
     "sei": {
       "t": "forms",

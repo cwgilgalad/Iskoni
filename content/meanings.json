@@ -39,7 +39,17 @@
     "L06fdd6d369": {
       "short": "to let go; to forgive",
       "more": "It is отъпоустити, \"to forgive\", for what goes on or is repeated: ꙗко и мꙑ отъпоуштаемъ, \"as we forgive\" ([Matthew 6:12](read:MATT.6.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 325, s.v. отъпоустити, of which this verb is the imperfective partner (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Matthew 6:12: отъпоуштаемъ for ἀφήκαμεν",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:12: \"as we forgive\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e43127f0c00b1526"
+      }
     },
     "L09383ab290": {
       "short": "before, in front of",
@@ -49,7 +59,18 @@
     "L0983778c7c": {
       "short": "people",
       "more": "It has only plural forms, and renders Greek λαός: за люди, \"for the people\" ([John 11:50](read:JOHN.11.50@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 300, s.v. людиѥ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, John 11:50: люди for λαοῦ",
+          "King James Version (ebible.org, eng-kjv2006), John 11:50: \"for the people\"",
+          "The data: every form of the lemma in the old texts is plural"
+        ],
+        "date": "2026-12-22",
+        "hash": "331c520376621361"
+      }
     },
     "L0a5d94ec9f": {
       "short": "no one, no man",
@@ -188,12 +209,32 @@
     "L1d99f8ce82": {
       "short": "then",
       "more": "It renders Greek τότε: тъгда глагола емоу исоусъ, \"then said Jesus unto him\" ([Matthew 26:52](read:MATT.26.52@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 341, s.v. тъгда (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Matthew 26:52: тъгда for τότε",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 26:52: \"then said Jesus unto him\""
+        ],
+        "date": "2026-12-22",
+        "hash": "3a521c6cfacb9505"
+      }
     },
     "L1dc67a7dea": {
       "short": "or",
       "more": "It renders Greek ἤ: ли сестрꙑ ли отъца, \"or sisters, or father\" ([Matthew 19:29](read:MATT.19.29@marianus)). Another ли makes a question.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 299 s.v. ли (archive.org, handbuchderaltb00leskuoft, djvu text): \"oder\", ли — ли, and the question particle",
+          "The data: 161 uses, Greek ἤ 129; ли сестрꙑ ли отъца at MATT 19.29 marianus; the question ли is the app's entry L4e64321de4",
+          "King James Version (ebible.org eng-kjv2006), Matthew 19:29: \"or sisters, or father\""
+        ],
+        "date": "2026-12-22",
+        "hash": "bbae41eb4cc8f0b6"
+      }
     },
     "L1e298bd137": {
       "short": "to fill",
@@ -296,7 +337,17 @@
     "L2a4177be47": {
       "short": "nation; tongue, language",
       "more": "It renders Greek ἔθνος, \"nation\", and γλῶσσα, \"tongue\": мѣсто и ѩзꙑкъ нашъ, \"our place and nation\" ([John 11:48](read:JOHN.11.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 350, s.v. ѩзꙑкъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, John 11:48: ѩзꙑкъ for ἔθνος",
+          "King James Version (ebible.org, eng-kjv2006), John 11:48: \"our place and nation\""
+        ],
+        "date": "2026-12-22",
+        "hash": "697aca05bb99b88c"
+      }
     },
     "L2bb8aef6bc": {
       "short": "your (of more than one)",
@@ -428,7 +479,17 @@
     "L34687b804c": {
       "short": "to go out, to come out",
       "more": "It is ити, \"to go\", with из-, \"out\", and renders Greek ἐξέρχομαι: изиде сѣѩи, \"a sower went out\" ([Luke 8:5](read:LUKE.8.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 293, s.v. изити (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Luke 8:5: изиде for ἐξῆλθεν",
+          "King James Version (ebible.org, eng-kjv2006), Luke 8:5: \"a sower went out\""
+        ],
+        "date": "2026-12-22",
+        "hash": "5c58ddc0ba3235a0"
+      }
     },
     "L36aa3ab795": {
       "short": "to drive out; to persecute",
@@ -438,7 +499,17 @@
     "L36ee4c8fb2": {
       "short": "to lead in, to bring in",
       "more": "It renders Greek εἰσάγω and εἰσφέρω: въведе петра, \"brought in Peter\" ([John 18:16](read:JOHN.18.16@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 271, s.v. въвести (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, John 18:16: въведе for εἰσήγαγεν",
+          "King James Version (ebible.org, eng-kjv2006), John 18:16: \"brought in Peter\""
+        ],
+        "date": "2026-12-22",
+        "hash": "7efd82e59584d977"
+      }
     },
     "L382524e327": {
       "short": "behold, lo",
@@ -463,7 +534,17 @@
     "L3954a0c908": {
       "short": "spirit",
       "more": "It renders Greek πνεῦμα: видѣхъ доухъ, \"I saw the Spirit\" ([John 1:32](read:JOHN.1.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 285, s.v. доухъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, John 1:32: доухъ for πνεῦμα",
+          "King James Version (ebible.org, eng-kjv2006), John 1:32: \"I saw the Spirit\""
+        ],
+        "date": "2026-12-22",
+        "hash": "bf2cae8788f4fa5c"
+      }
     },
     "L396d35105c": {
       "short": "unjust man",
@@ -538,7 +619,17 @@
     "L409cbd913b": {
       "short": "as, like",
       "more": "It begins a clause that compares, for Greek ὡς and ὥσπερ: ꙗко ѵпокрити творѧтъ, \"as the hypocrites do\" ([Matthew 6:2](read:MATT.6.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 349 s.v. ꙗко (archive.org, handbuchderaltb00leskuoft, djvu text): \"wie\", ὡς",
+          "The data: 36 uses, Greek ὡς 14 and ὥσπερ 7; ꙗко for ὥσπερ at MATT 6.2 marianus, ꙗко ѵпокрити творѧтъ",
+          "King James Version (ebible.org eng-kjv2006), Matthew 6:2: \"as the hypocrites do\""
+        ],
+        "date": "2026-12-22",
+        "hash": "4220b06a87b02b20"
+      }
     },
     "L418c1ffba6": {
       "short": "babe, young child",
@@ -568,7 +659,17 @@
     "L428350ccd0": {
       "short": "amen; verily, truly",
       "more": "It is the Greek ἀμήν, from Hebrew. It ends a prayer, and opens a solemn saying: аминь бо глаголѭ вамъ, \"for verily I say unto you\" ([Matthew 10:23](read:MATT.10.23@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 266, s.v. аминь (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, Matthew 10:23: аминь for ἀμὴν",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 10:23: \"for verily I say unto you\""
+        ],
+        "date": "2026-12-22",
+        "hash": "9996176fe8785fa5"
+      }
     },
     "L42d6609d35": {
       "short": "good will",
@@ -696,7 +797,18 @@
     "L4baa445449": {
       "short": "to let go; to forgive",
       "more": "It renders Greek ἀπολύω, \"to release\", and ἀφίημι, \"to forgive\": вьсъ длъгъ твои отъпоустихъ тебѣ, \"I forgave thee all that debt\" ([Matthew 18:32](read:MATT.18.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 325, s.v. отъпоустити (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Matthew 18:32: отъпоустихъ for ἀφῆκά",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 18:32: \"I forgave thee all that debt\"",
+          "The data: the lemma is paired with ἀπολύω and ἀφίημι in the Gospels"
+        ],
+        "date": "2026-12-22",
+        "hash": "9f7bf73a4fe95c42"
+      }
     },
     "L4c2383cef7": {
       "short": "and, but",
@@ -887,7 +999,17 @@
     "L62c591c32b": {
       "short": "evil; the evil one, the devil",
       "more": "It renders Greek ὁ πονηρός and ὁ διάβολος: да съблюдеши ѩ отъ неприꙗзни, \"that thou shouldest keep them from the evil\" ([John 17:15](read:JOHN.17.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 307, s.v. неприꙗзнь (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, John 17:15: неприꙗзни for πονηροῦ",
+          "King James Version (ebible.org, eng-kjv2006), John 17:15: \"that thou shouldest keep them from the evil\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e3565cf55a26fe2a"
+      }
     },
     "L630637e75e": {
       "short": "salvation",
@@ -1214,7 +1336,18 @@
     "L7e9ec6970a": {
       "short": "not to be",
       "more": "It is не, \"not\", joined to the present of бꙑти: нѣсмь, \"I am not\", нѣси, \"thou art not\", нѣстъ, \"is not\": нѣстъ оученикъ надъ оучителемь, \"the disciple is not above his master\" ([Matthew 10:24](read:MATT.10.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Matthew 10:24: Нѣстъ for Οὐκ",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 10:24: \"the disciple is not above his master\"",
+          "Leskien, Handbuch (1922, 5th ed.), §140 p. 165 (archive.org, handbuchderaltb00leskuoft, page images): the present of бꙑти, есмь",
+          "The data: every form of this lemma is a present: нѣсмь, нѣси, нѣстъ and the rest"
+        ],
+        "date": "2026-12-22",
+        "hash": "4a9e4188b90054a6"
+      }
     },
     "L7eeba27159": {
       "short": "heart",
@@ -1229,7 +1362,17 @@
     "L8063145f4f": {
       "short": "to send",
       "more": "It renders Greek ἀποστέλλω and πέμπω: посъли нꙑ, \"send us\" ([Mark 5:12](read:MARK.5.12@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 336, s.v. посълати (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, Mark 5:12: посъли for πέμψον",
+          "King James Version (ebible.org, eng-kjv2006), Mark 5:12: \"send us\""
+        ],
+        "date": "2026-12-22",
+        "hash": "ceee1e44f4fecbb4"
+      }
     },
     "L814378ee82": {
       "short": "praise; thanks",
@@ -1265,7 +1408,18 @@
     "L8592cc970d": {
       "short": "debtor",
       "more": "It renders Greek ὀφειλέτης and χρεοφειλέτης, one who owes: дъва длъжьника, \"two debtors\" ([Luke 7:41](read:LUKE.7.41@marianus)). It is made from длъгъ, \"debt\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 283 s.v. длъжьникъ (archive.org, handbuchderaltb00leskuoft, djvu text): \"Schuldner\", beside длъгъ and длъжьнъ",
+          "Алипий, Грамматика церковно-славянского языка, §25 (azbyka.ru): nouns of the doer in -н-ик-ъ made from nouns, as книжникъ from книга",
+          "The data: ὀφειλέτης 3, χρεοφειλέτης 2; дъва длъжьника for χρεοφειλέται at LUKE 7.41 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 7:41: \"two debtors\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e84f1372d7874b46"
+      }
     },
     "L8620f19167": {
       "short": "strength, power",
@@ -1395,7 +1549,17 @@
     "L98aed27cf4": {
       "short": "temptation, trial",
       "more": "It renders Greek πειρασμός: да не вьнидете въ напасть, \"lest ye enter into temptation\" ([Mark 14:38](read:MARK.14.38@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 305, s.v. напасть (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Mark 14:38: напасть for πειρασμόν",
+          "King James Version (ebible.org, eng-kjv2006), Mark 14:38: \"lest ye enter into temptation\""
+        ],
+        "date": "2026-12-22",
+        "hash": "14c08503270186c9"
+      }
     },
     "L98f2ad2ffb": {
       "short": "death",
@@ -1528,7 +1692,17 @@
     "La6db30a897": {
       "short": "to rise, to stand up",
       "more": "It renders Greek ἐγείρομαι and ἀνίστημι, of getting up and of rising from the dead: въстанѣте идѣмъ, \"Rise, let us be going\" ([Matthew 26:46](read:MATT.26.46@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 333, s.v. въстати (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Matthew 26:46: въстанѣте for ἐγείρεσθε",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 26:46: \"Rise, let us be going\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e1539ec654812f9a"
+      }
     },
     "La80bdaf161": {
       "short": "for, because of; behind",
@@ -1563,7 +1737,17 @@
     "Lab68be5993": {
       "short": "way, road",
       "more": "It renders Greek ὁδός: исправите пѫть, \"make straight the way\" ([John 1:23](read:JOHN.1.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 326, s.v. пѫть (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, John 1:23: пѫть for ὁδὸν",
+          "King James Version (ebible.org, eng-kjv2006), John 1:23: \"make straight the way\""
+        ],
+        "date": "2026-12-22",
+        "hash": "921443dcc1201bce"
+      }
     },
     "Lab8811847c": {
       "short": "lord, master; the Lord",
@@ -1598,7 +1782,17 @@
     "Laf3e524483": {
       "short": "today",
       "more": "It renders Greek σήμερον: дьнесь съ мъноѭ бѫдеши, \"to day shalt thou be with me\" ([Luke 23:43](read:LUKE.23.43@marianus)). It is дьнь, \"day\", with сь, \"this\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 285, s.v. дьньсь (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Luke 23:43: дьнесь for σήμερον",
+          "King James Version (ebible.org, eng-kjv2006), Luke 23:43: \"to day shalt thou be with me\""
+        ],
+        "date": "2026-12-22",
+        "hash": "b474dc7ae8fc8911"
+      }
     },
     "Laf976730be": {
       "short": "for, because",
@@ -1624,12 +1818,33 @@
     "Lb047552c9d": {
       "short": "bread; loaf",
       "more": "It renders Greek ἄρτος: пѧть хлѣбъ, \"the five loaves\" ([Luke 9:16](read:LUKE.9.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 345, s.v. хлѣбъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Luke 9:16: хлѣбъ for ἄρτους",
+          "King James Version (ebible.org, eng-kjv2006), Luke 9:16: \"the five loaves\""
+        ],
+        "date": "2026-12-22",
+        "hash": "71d76b89fbf01a96"
+      }
     },
     "Lb0d5f2b0a0": {
       "short": "to be present, to be at hand",
       "more": "It is made from стоꙗти, \"to stand\". настоитъ жѧтва is \"the harvest is come\" ([Mark 4:29](read:MARK.4.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 333, s.v. стоꙗти (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Mark 4:29: настоитъ for παρέστηκεν",
+          "King James Version (ebible.org, eng-kjv2006), Mark 4:29: \"the harvest is come\"",
+          "Дьяченко, Полный церковно-славянский словарь (1899), p. 333, s.v. настоꙗти (archive.org, B-001-027-578-ALL, djvu text): to have come, to be present"
+        ],
+        "date": "2026-12-22",
+        "hash": "0a173f9276d75fae"
+      }
     },
     "Lb1c51e2c98": {
       "short": "as much as, all that",
@@ -1674,7 +1889,18 @@
     "Lba6832410c": {
       "short": "power, strength; mighty work",
       "more": "It renders Greek δύναμις: доухомь и силоѭ, \"in the spirit and power\" ([Luke 1:17](read:LUKE.1.17@marianus)). In the plural it is often \"hosts\" or \"mighty works\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 330, s.v. сила (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Luke 1:17: силоѭ for δυνάμει",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:17: \"in the spirit and power\"",
+          "The data: силꙑ in the plural for δυνάμεις, KJV \"mighty works\" (Marianus, Matthew 11:20), and господь силъ in the Sinai Psalter, Brenton \"the Lord of hosts\" (Psalm 45:8)"
+        ],
+        "date": "2026-12-22",
+        "hash": "d1d5811c4979cb23"
+      }
     },
     "Lbb2ad2017f": {
       "short": "fear",
@@ -1783,7 +2009,18 @@
     "Lc9206b7724": {
       "short": "for the sake of, because of",
       "more": "It takes the genitive, and stands after its word: чловѣка ради, \"for man\" ([Mark 2:27](read:MARK.2.27@zogr)). It renders Greek διά and ἕνεκα. сего ради is \"therefore\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 326, s.v. ради (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, Mark 2:27: ради for διὰ",
+          "King James Version (ebible.org, eng-kjv2006), Mark 2:27: \"for man\"",
+          "The data: the lemma follows its genitive everywhere but in a few places where a particle comes between; сего ради for διὰ τοῦτο"
+        ],
+        "date": "2026-12-22",
+        "hash": "36d51fbf1031208c"
+      }
     },
     "Lc9adc1880e": {
       "short": "master, lord; ruler",
@@ -1803,7 +2040,18 @@
     "Lca60f9bbee": {
       "short": "debt",
       "more": "It renders Greek ὀφείλημα and δάνειον: длъгъ отъпоусти емоу, \"forgave him the debt\" ([Matthew 18:27](read:MATT.18.27@marianus)). In the Lord's Prayer the debts are sins.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 283 s.v. длъгъ (archive.org, handbuchderaltb00leskuoft, djvu text): \"Schuld\"",
+          "The data: ὀφείλημα at MATT 6.12, δάνειον at MATT 18.27 marianus, длъгъ отъпоусти емоу",
+          "King James Version (ebible.org eng-kjv2006), Matthew 18:27: \"forgave him the debt\"",
+          "Православная энциклопедия, s.v. «Отче наш» (pravenc.ru/text/2581755.html), part III «Долги»: the debts of Matthew 6:12 are the sins of Luke 11:4, a debt before God"
+        ],
+        "date": "2026-12-22",
+        "hash": "ed06066249c098f9"
+      }
     },
     "Lca79d953b0": {
       "short": "now",
@@ -1972,7 +2220,17 @@
     "Lde6a336d65": {
       "short": "glory",
       "more": "It renders Greek δόξα: видѣхомъ славѫ его, \"we beheld his glory\" ([John 1:14](read:JOHN.1.14@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 331, s.v. слава (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, John 1:14: славѫ for δόξαν",
+          "King James Version (ebible.org, eng-kjv2006), John 1:14: \"we beheld his glory\""
+        ],
+        "date": "2026-12-22",
+        "hash": "1c6fc08fcd4b86ab"
+      }
     },
     "Le1316b99c9": {
       "short": "with сѧ, to be rich",
@@ -2066,7 +2324,17 @@
     "Le8a284c0eb": {
       "short": "who",
       "more": "It asks about a person, for Greek τίς: тꙑ къто еси, \"who art thou\" ([John 1:19](read:JOHN.1.19@zogr)). Other forms are кого, \"whom, of whom\", and комоу, \"to whom\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 298, s.v. къто (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, John 1:19: къто for τίς",
+          "King James Version (ebible.org, eng-kjv2006), John 1:19: \"who art thou\""
+        ],
+        "date": "2026-12-22",
+        "hash": "19306ffca684bcac"
+      }
     },
     "Le96e8d5db9": {
       "short": "after; along, through; according to",
@@ -2087,7 +2355,17 @@
     "Leaf74cc281": {
       "short": "can, to be able",
       "more": "It renders Greek δύναμαι: можеши мѧ ищистити, \"thou canst make me clean\" ([Matthew 8:2](read:MATT.8.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 302, s.v. мощи (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Matthew 8:2: можеши for δύνασαί",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 8:2: \"thou canst make me clean\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e5611b5fec3906c4"
+      }
     },
     "Leaf914fe1c": {
       "short": "to save",
@@ -2141,7 +2419,18 @@
     "Led8c5013db": {
       "short": "every, each; all manner of",
       "more": "It renders Greek πᾶς: вьсѣкъ зълъ глаголъ, \"all manner of evil\" ([Matthew 5:11](read:MATT.5.11@zogr)). The manuscripts spell it with ѣ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 278, s.v. вьсѣкъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Zographensis, Matthew 5:11: вьсѣкъ for πᾶν",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 5:11: \"all manner of evil\"",
+          "The data: the manuscripts' spellings have ѣ after the с"
+        ],
+        "date": "2026-12-22",
+        "hash": "46949b6a219a18ee"
+      }
     },
     "Lee2c3f617a": {
       "short": "son",
@@ -2171,7 +2460,17 @@
     "Lf372e638af": {
       "short": "to deliver, to rescue",
       "more": "It renders Greek ῥύομαι, and takes отъ for what one is delivered from: избави доушѫ моѭ отъ нечъстива, \"deliver my soul from the ungodly\" ([Psalm 16:13](read:PS.16.13@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 290, s.v. избавити (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Sinai Psalter, Psalm 16:13: избави",
+          "Brenton's Septuagint (ebible.org, eng-Brenton), Psalm 16:13: \"deliver my soul from the ungodly\""
+        ],
+        "date": "2026-12-22",
+        "hash": "845ec15ad4171b8f"
+      }
     },
     "Lf3ed74208d": {
       "short": "before; first",
@@ -2260,7 +2559,17 @@
     "Lfd52c7ead6": {
       "short": "to receive, to take",
       "more": "It renders Greek λαμβάνω and δέχομαι: приемъ же пѧть хлѣбъ, \"then he took the five loaves\" ([Luke 9:16](read:LUKE.9.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 351, s.v. приѩти (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Luke 9:16: приемъ for λαβὼν",
+          "King James Version (ebible.org, eng-kjv2006), Luke 9:16: \"then he took the five loaves\""
+        ],
+        "date": "2026-12-22",
+        "hash": "5bac559e3b736e27"
+      }
     },
     "Lfdef77d170": {
       "short": "holy",

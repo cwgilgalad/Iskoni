@@ -521,7 +521,18 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 6 words of today's Matthew 6:11 (the Elizabeth Bible) against the 6 of Zographensis (3523838–3523843): each word is paired once and in order",
+          "The data: each tag agrees with the old word's own lemma and form in the treebank; today's word 3 (MATT.6.11:3) has the lemma and the adjective tag of насѫштънꙑ in Marianus, Luke 11:3, accusative singular masculine with today's word 1 (MATT.6.11:1)",
+          "Дьяченко, Полный церковно-славянский словарь (1899), p. 333, s.v. насꙋщный (archive.org, B-001-027-578-ALL, djvu text): the rendering of ἐπιούσιος",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §47 (azbyka.ru): today's word 5 (MATT.6.11:5), dative plural"
+        ],
+        "date": "2026-12-20",
+        "hash": "05275bbe2878e9d8"
+      }
     },
     "MATT 6.12": {
       "pairs": [
@@ -682,7 +693,18 @@
           "m": "1p---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 11 words of today's Matthew 6:12 (the Elizabeth Bible) against the 11 of Zographensis (3523844–3523854): each word is paired once and in order",
+          "The data: each tag agrees with the old word's lemma and form; today's word 2 (MATT.6.12:2) is the imperative of оставити, as остави in Marianus, Luke 11:4, and today's word 9 (MATT.6.12:9) the first person plural present of оставлꙗти, for ἀφίεμεν in the Patriarchal Text",
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 333, s.v. оставити, and p. 283, s.vv. длъгъ and длъжьникъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 a (azbyka.ru): today's word 11 (MATT.6.12:11), with ы, is the dative plural"
+        ],
+        "date": "2026-12-20",
+        "hash": "9debf19c79967f77"
+      }
     },
     "MATT 6.13": {
       "pairs": [
@@ -1004,7 +1026,18 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 22 words of today's Matthew 6:13 (the Elizabeth Bible) against the 23 of Zographensis (3523855–3523877): each word is paired once and in order, and вѣкомъ (3523876) has no partner",
+          "The data: each tag agrees with the old word's lemma and form, but for today's word 4 (MATT.6.13:4), the genitive that serves as the object, and word 21 (MATT.6.13:21), accusative plural",
+          "Leskien, Handbuch (1922, 5th ed.), Glossar pp. 300–301, s.v. лѫкавъ (archive.org, handbuchderaltb00leskuoft, page images): an adjective, also used for the Evil One, so today's word 11 (MATT.6.13:11) is its long genitive singular",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §47 (azbyka.ru): the genitive and accusative of the first person plural; §81: today's word 14 (MATT.6.13:14), third person singular"
+        ],
+        "date": "2026-12-20",
+        "hash": "bf90c5117672a0b5"
+      }
     }
   }
 }
