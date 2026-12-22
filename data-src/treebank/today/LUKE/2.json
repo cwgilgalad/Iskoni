@@ -3973,6 +3973,225 @@
         "hash": "23655471608645a3"
       }
     },
+    "LUKE 2.30": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787738"
+          ],
+          "n": [
+            "LUKE.2.30:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787739"
+          ],
+          "n": [
+            "LUKE.2.30:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787740"
+          ],
+          "n": [
+            "LUKE.2.30:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787741"
+          ],
+          "n": [
+            "LUKE.2.30:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787742"
+          ],
+          "n": [
+            "LUKE.2.30:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787743"
+          ],
+          "n": [
+            "LUKE.2.30:6"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.30:1": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.2.30:2": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "3daia----i"
+        },
+        "LUKE.2.30:3": {
+          "l": "La2d8c6e697",
+          "p": "Nb",
+          "m": "-d---nn--i"
+        },
+        "LUKE.2.30:4": {
+          "l": "L6c75a91f4e",
+          "p": "Ps",
+          "m": "1d---rn--i"
+        },
+        "LUKE.2.30:5": {
+          "l": "L630637e75e",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.30:6": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---na--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:787738–787743 beside today's words 1–6 (LUKE.2.30:1–6), one to one and in the same order, with the Greek (greek-nt:733555–733562); the lemma ids looked up in lexicon.json: ꙗко, видѣти, око, мои, съпасениѥ, твои; the pair types are marks for words 1, 3, 4 and 6, and sound for words 2 and 5, as the spellings show",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §80, last paragraph, and §44 (azbyka.ru): word 2 is a third person dual aorist with a neuter subject, and word 3 the nominative dual of the word for \"eye\", so word 4 is dual too",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 11, Таблица 29: \"eyes\" as a dual; Урок 2, Знаки титла: word 5 is \"salvation\", here an accusative singular with word 6 in agreement",
+          "King James Version (ebible.org, eng-kjv2006): Luke 2:30, the sense of the verse"
+        ],
+        "date": "2026-12-22",
+        "hash": "b6e76ecb8d8b1a2d"
+      }
+    },
+    "LUKE 2.31": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787744"
+          ],
+          "n": [
+            "LUKE.2.31:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787745"
+          ],
+          "n": [
+            "LUKE.2.31:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787746"
+          ],
+          "n": [
+            "LUKE.2.31:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787747"
+          ],
+          "n": [
+            "LUKE.2.31:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787748"
+          ],
+          "n": [
+            "LUKE.2.31:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787749"
+          ],
+          "n": [
+            "LUKE.2.31:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787750"
+          ],
+          "n": [
+            "LUKE.2.31:7"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.31:1": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.31:2": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "2spia----i"
+        },
+        "LUKE.2.31:3": {
+          "l": "L2f925380f4",
+          "p": "V-",
+          "m": "-sspamn-si"
+        },
+        "LUKE.2.31:4": {
+          "l": "L09383ab290",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.31:5": {
+          "l": "Lb20a89c949",
+          "p": "Nb",
+          "m": "-s---ni--i"
+        },
+        "LUKE.2.31:6": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---qg--i"
+        },
+        "LUKE.2.31:7": {
+          "l": "L0983778c7c",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:787744–787750 beside today's words 1–7 (LUKE.2.31:1–7), one to one and in the same order, with the Greek (greek-nt:733563–733569); the lemma ids looked up in lexicon.json: иже, бꙑти, оуготовати, прѣдъ, лице, вьсь, людиѥ; the pair types are marks for words 1, 2, 3, 5 and 7, and sound for words 4 and 6, as the spellings show",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §88 (azbyka.ru): words 2 and 3 are a perfect, the present of \"to be\" with the participle in -лъ; §34: word 5 is an instrumental singular; §41: word 7 belongs to a noun with a plural only",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Acts 5:26 in the exercises: the form of word 7 as a genitive plural, which word 6 agrees with",
+          "Leskien, Handbuch (1922), §85a p. 117 (archive.org, handbuchderaltb00leskuoft, djvu text): the preposition with the instrumental for a place; §§37–38 p. 67: the genitive plural of людиѥ and its class",
+          "King James Version (ebible.org, eng-kjv2006): Luke 2:31, the sense of the verse"
+        ],
+        "date": "2026-12-22",
+        "hash": "32cb2fc458ce3558"
+      }
+    },
     "LUKE 2.32": {
       "pairs": [
         {

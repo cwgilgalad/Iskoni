@@ -4,19 +4,23 @@
     "accents": {
       "t": "marks",
       "text": "Today's text marks the stress of nearly every word with an accent, and a vowel at the start of a word with a breathing, which isn't pronounced. The old manuscripts have almost none of these marks.",
-      "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel, є for е, and, for оу, ᲂу at the start of a word and ꙋ elsewhere.",
+      "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel or й, є for е, and, for оу, ᲂу at the start of a word and ꙋ elsewhere. In today's text й is an и that follows a vowel and is said in one syllable with it.",
       "story": "marks",
       "status": "ai-checked",
       "checked": {
         "by": "ai",
         "refs": [
-          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): three accents; a breathing over a vowel at the start of a word, not said; Грамматический справочник, Орфография §§3–5 (azbyka.ru, load-chapter/25457/0): ї before a vowel, ᲂу at the start of a word and ꙋ inside or at the end",
-          "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the old texts usually mark no stress; §3 p. 18: оу at the start, ꙋ elsewhere",
-          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), Введение and §3 (azbyka.ru): the two shapes of the letter у; accents and breathings",
-          "The data: in today's text ᲂу stands only at the start of a word and ꙋ never does; the 99,735 words of the old texts carry one accent mark in all, and 423 words of Marianus a breathing"
+          "Православная энциклопедия, s.v. И, the part on Й (pravenc.ru/text/200119.html): Church Slavonic uses й consistently after a vowel, for an i that makes no syllable of its own; the sign is и with a mark of shortness from Greek, in Moscow books from the later 17th c.",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §10 p. 20 (fonetika.philol.msu.ru, PDF): the old language wrote the vowel and the consonant with the same letters, and Church Slavonic has й for the consonant; §§3, 7 and 8 pp. 18 and 20: ᲂу and ꙋ, ѻ and ѡ, є; §15 pp. 21–22: accents, and a breathing on a vowel at the start of a word; letter table pp. 15–16: ꙑ is ы",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Грамматический справочник, Орфография §§1 and 3–5: ї stands before vowels and before й, with си́нїй as the example; the places of є, ѻ, ѡ, ᲂу and ꙋ; Урок 2, Надстрочные знаки 1–2: the accents, and the breathing, which isn't said; Урок 1, Таблица 2: the letters of each pair are read alike",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): й is the short и or yot, a half-vowel; Введение: и with the sign of shortness came into use in the 14th c.; §§2–3: the use of the letters, the accents and the breathing",
+          "Leskien, Handbuch (1922), §5 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): the i letters have one sound, and о and ѡ one; §9 p. 10: the manuscripts write no accents",
+          "The data, today's Gospels and Psalms: й stands 2,956 times (1,924 and 1,032), always after a vowel and never before one; the и-sound before й is always written ї (514 times), and before a vowel it is ї but for nine words such as приѡбрѧ́щетъ; every word that starts with a vowel has a breathing; the words without an accent are 46 short forms such as и҆ and въ, and words under a titlo",
+          "The data, the old texts: 423 of 99,735 words have a breathing and one has an accent",
+          "The data, where the note is used: in all 291 pairs of the course the old word and today's differ only in what the note names; й comes in four, мо́й (LUKE 1.47 #1), вѡ́й (LUKE 2.13 #1), люді́й (LUKE 2.31 #1) and сво́й (LUKE 18.14 #2)"
         ],
-        "date": "2026-12-20",
-        "hash": "21a6c6eadc9bc42a"
+        "date": "2026-12-22",
+        "hash": "2f9890a5e2113590"
       }
     },
     "nasals": {

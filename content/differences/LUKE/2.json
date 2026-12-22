@@ -3412,7 +3412,17 @@
           "marianus:787743"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: ꙗко, очи, мои, твое (marianus:787738, 787740, 787741, 787743) beside today's words 1, 3, 4 and 6 (LUKE.2.30:1, :3, :4, :6): the same letters but for accents, breathings and the letter shapes that the common note lists (a second shape of о in words 1 and 3)",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Надстрочные знаки 1–2: the accents, and the breathing over a vowel at the start of a word, which is not said; Грамматический справочник, Орфография §4: the two other shapes of о",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§2–3 (azbyka.ru): the letter shapes, accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "e79b909d15518dea"
+        }
       },
       {
         "n": [
@@ -3424,7 +3434,19 @@
         "t": "sound",
         "text": "The same form, \"have seen\", a dual: its subject is the two eyes. The old ending is -сте, today's -стѣ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §§86–87 pp. 118–119 (archive.org, handbuchderaltb00leskuoft, djvu text): the third person dual in -те, the only ending in Marianus; §38 pp. 67–68: око has the dual очи",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §80, last paragraph (azbyka.ru): today's dual endings of the verb go by gender, with -та for masculine and -тѣ for feminine and neuter, in the aorist too; §44: the dual of the word for \"eye\"; §48, exercise: Luke 24:31 has the same dual ending with \"eyes\"",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1, Таблица 3, and Урок 11, Таблица 29: the dual endings, and \"eyes\" as a dual",
+            "The data: видѣсте (marianus:787739), third person dual aorist, with очи (787740), a dual; Greek εἶδον (greek-nt:733556); today's word 2 (LUKE.2.30:2) ends in -стѣ",
+            "King James Version (ebible.org, eng-kjv2006): Luke 2:30 has \"have seen\""
+          ],
+          "date": "2026-12-22",
+          "hash": "92f279c76be0c614"
+        }
       },
       {
         "n": [
@@ -3436,7 +3458,18 @@
         "t": "sound",
         "text": "The same word, \"salvation\". Today's text writes it short, under a titlo, leaves out the short vowel ъ, and writes ї before е.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Знаки титла: the word for \"salvation\" in the list of words under a titlo, in the same short spelling; Грамматический справочник, Орфография §3: ї before a vowel",
+            "Leskien, Handbuch (1922), glossary, s.v. съпасениѥ, and §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): the meaning, and the loss of ъ inside a word",
+            "The data: съпасение (marianus:787742), Greek σωτήριόν (greek-nt:733561), beside today's word 5 (LUKE.2.30:5), which is written short under a titlo, has no ъ and has ї before е",
+            "King James Version (ebible.org, eng-kjv2006): Luke 2:30 has \"salvation\""
+          ],
+          "date": "2026-12-22",
+          "hash": "d8f686918b4e8b4d"
+        }
       }
     ],
     "LUKE 2.31": [
@@ -3456,7 +3489,19 @@
           "marianus:787750"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: еже, еси, оуготовалъ, лицемъ and людии (marianus:787744, 787745, 787746, 787748, 787750) beside today's є҆́же, є҆сѝ, ᲂу҆гото́валъ, лице́мъ and люді́й (LUKE.2.31:1, :2, :3, :5, :7): the same words and forms, and every difference is one that the common note accents names: accents, breathings, є for е, ᲂу for оу, ї before й, and й",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Грамматический справочник, Орфография §§1, 3 and 5: є and ᲂу at the start of a word, and ї before й; Урок 2, Надстрочные знаки 1–2: the accents, and the breathing, which isn't said",
+            "Православная энциклопедия, s.v. И, the part on Й (pravenc.ru/text/200119.html): й after a vowel is an i that makes no syllable of its own, as at the end of люді́й",
+            "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §10 p. 20 (fonetika.philol.msu.ru, PDF): the old language wrote this sound with the same letters as the vowel, as the old людии does, and Church Slavonic writes it й",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§2–3 and 7 (azbyka.ru): the letter shapes, accents and breathings, and й as a half-vowel"
+          ],
+          "date": "2026-12-22",
+          "hash": "b0238fa9d9c885d8"
+        }
       },
       {
         "n": [
@@ -3468,7 +3513,19 @@
         "t": "sound",
         "text": "The same word, \"before\". Today's text writes е for the old ѣ after р, and puts the mark ̾, the erok, at the end of the word for the ъ it leaves out.",
         "story": "marks",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §3 (azbyka.ru): the erok stands in place of ъ; §7: some editions write it after prepositions",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1, note to Таблица 1, and the reading exercise there, no. 11: the erok in place of ъ, with this preposition among the examples",
+            "Leskien, Handbuch (1922), §85a p. 117 (archive.org, handbuchderaltb00leskuoft, djvu text): прѣдъ, \"before\", with the instrumental for a place",
+            "The data: прѣдъ (marianus:787747), Greek κατὰ (greek-nt:733565), beside today's word 4 (LUKE.2.31:4), which has е for ѣ and the erok at its end; the note agrees with the common note on this prefix",
+            "King James Version (ebible.org, eng-kjv2006): Luke 2:31 has \"before the face\""
+          ],
+          "date": "2026-12-22",
+          "hash": "8a2f76716e0cc260"
+        }
       },
       {
         "n": [
@@ -3478,7 +3535,17 @@
           "marianus:787749"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ь lost inside a word, with a form of this same word among the examples, and ъ kept in writing at the end",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1, Таблица 1: ъ at the end of a word is not said",
+            "The data: вьсѣхъ (marianus:787749) beside today's word 6 (LUKE.2.31:6): the ь inside is left out, the ъ at the end is kept, and nothing else differs but the accent"
+          ],
+          "date": "2026-12-22",
+          "hash": "e2581034c54f8136"
+        }
       }
     ],
     "LUKE 2.32": [

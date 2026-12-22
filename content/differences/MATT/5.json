@@ -641,20 +641,20 @@
           "zogr:3522921"
         ],
         "t": "sound",
-        "text": "The same form, the instrumental, \"in heart\". Today's text writes the word short, under a titlo; written out, it has ер where the old сръдцемь has ръ. It ends the instrumental in -мъ, where the old text has -мь.",
+        "text": "The same form, the instrumental, \"in heart\". Today's text writes the word short, under a titlo; written out, it has -ер- where the old сръдцемь has -ръ-. It ends the instrumental in -мъ, where the old text has -мь.",
         "story": "sounds",
         "status": "ai-checked",
         "checked": {
           "by": "ai",
           "refs": [
-            "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): instrumental singular in -мь: рабомь, лѣтомь, мѫжемь",
-            "Алипий (Гаманович), Грамматика церковно-славянского языка, §34 (azbyka.ru): today's instrumental singular in -мъ, neuter -емъ in the soft type",
-            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the word for \"heart\" in the list of words under a titlo",
-            "The data: old сръдцемь (zogr), instrumental singular, against today's word 3 of Matthew 5:8, which is written short under a titlo and has ер and -мъ when written out",
+            "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): the instrumental singular in -мь: рабомь, лѣтомь",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §34 (azbyka.ru): today's instrumental singular in -мъ, with -емъ in the soft type of the neuter",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 2, Знаки титла: the word for \"heart\" in the list of words under a titlo, written out beside it",
+            "The data: сръдцемь (zogr:3522921), instrumental singular, shown as the scribe wrote it, Greek greek-nt:268644, beside today's word 3 (MATT.5.8:3), which is short under a titlo and, written out by the build's rule, has -ер- and ends in -мъ; -ер- and -ръ- in the note are the letters of the two words",
             "King James Version (ebible.org, eng-kjv2006): Matthew 5:8 has \"pure in heart\""
           ],
           "date": "2026-12-22",
-          "hash": "c59bc923694d5de1"
+          "hash": "bb5b1d33b79c175b"
         }
       },
       {
