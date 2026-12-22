@@ -138,3 +138,14 @@ def test_the_course_words_are_counted_with_their_share_of_the_text():
     assert course_summary(outline, course, lexicon) == {
         "stage 1": {"chapters": "1–2", "words": 1, "share": 0.6},
         "all": {"chapters": "1–3", "words": 2, "share": 0.9}}
+
+
+@pytest.mark.sources
+def test_the_report_says_how_many_of_todays_words_are_checked(reported):
+    from iskoni_data.today import checked_words
+    out, ctx, report = reported
+    n, words = len(checked_words(ctx.units)), len(ctx.news)
+    assert n >= 14                         # the 14 words of Matthew 6:9 have passed their check
+    assert report["todays_checked"] == {"checked": n, "words": words, "share": round(n / words, 4)}
+    text = (out / "reports/build-report.md").read_text("utf-8")
+    assert f"Today's words checked: {n:,} of {words:,} ({n / words:.1%})" in text

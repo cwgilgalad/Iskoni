@@ -5,6 +5,7 @@ import { DataError, getJson } from "./data";
 import type { ChapterProgress } from "./progress";
 import { chapterLabel, chapterUrl, pageUrl, readUrl } from "./refs";
 import { STANDALONE } from "./standalone";
+import { CU } from "../../scripts/slavonic.mjs";
 import type { Catalog, CourseChapter, CourseOutline, CourseWords, Manuscript, OldChapter, OldGroup, Reading } from "./types";
 
 /** A chapter's five steps, in textbook order, as the address names them (chapter/?n=3&s=lesson). */
@@ -14,10 +15,13 @@ export const STEPS: readonly Step[] = ["lesson", "words", "reading", "exercises"
 export const loadOutline = () => getJson<CourseOutline>("course/outline.json", "content");
 export const loadCourseWords = () => getJson<CourseWords>("treebank/course.json");
 
+/** Where a chapter's own file is in the repository: chapterFile(3) is "content/course/03.json". */
+export const chapterFile = (n: number): string => `content/course/${String(n).padStart(2, "0")}.json`;
+
 /** A chapter's own file, content/course/NN.json: null while it isn't written. Any other failure is thrown. */
 export async function loadChapter(n: number): Promise<CourseChapter | null> {
   try {
-    return await getJson<CourseChapter>(`course/${String(n).padStart(2, "0")}.json`, "content");
+    return await getJson<CourseChapter>(chapterFile(n).slice("content/".length), "content");
   } catch (e) {
     // The copy that opens from its folder carries every file there is, so a file it can't read isn't written.
     if (e instanceof DataError && (e.status === 404 || STANDALONE)) return null;
@@ -62,7 +66,7 @@ export type Inline = { text: string; lang?: "cu" | "grc"; em?: true; strong?: tr
 const MARKUP = /\*\*(.+?)\*\*|\*(.+?)\*|\[([^\]]+)\]\(([^)\s]+)\)/gu;
 // Cyrillic and its extensions, the vertical tilde, and Glagolitic; then Greek. A run is words of one script with their
 // marks and the spaces between them.
-const CU = "\\u0400-\\u052F\\u1C80-\\u1C8F\\u2DE0-\\u2DFF\\uA640-\\uA69F\\u2E2F\\u2C00-\\u2C5F\\u{1E000}-\\u{1E02F}";
+export { CU };
 const GRC = "\\u0370-\\u03FF\\u1F00-\\u1FFF";
 const run = (letters: string) => `[${letters}][${letters}\\p{M}]*(?:\\s+[${letters}][${letters}\\p{M}]*)*`;
 const SCRIPT = new RegExp(`(${run(CU)})|(${run(GRC)})`, "gu");
@@ -86,9 +90,10 @@ function scripts(text: string, style: Style): Inline[] {
 export type Link =
   | { kind: "read"; chapter: string; verse?: number; ms?: Manuscript }
   | { kind: "word"; l: string }
-  | { kind: "chapter"; n: number };
+  | { kind: "chapter"; n: number }
+  | { kind: "story"; id: string };
 
-/** A link's target read: read:MATT.6.9@zogr, read:PS.140, word:L18ab257755 or chapter:3; undefined for anything else. */
+/** A link's target read: read:MATT.6.9@zogr, read:PS.140, word:L18ab257755, chapter:3 or story:sounds; undefined for anything else. */
 export function parseLink(to: string): Link | undefined {
   const read = /^read:([A-Z]+)\.([1-9]\d*)(?:\.(\d+))?(?:@(marianus|zogr|psal-sin))?$/.exec(to);
   if (read) {
@@ -98,7 +103,9 @@ export function parseLink(to: string): Link | undefined {
   const word = /^word:(L[0-9a-f]{10})$/.exec(to);
   if (word) return { kind: "word", l: word[1] };
   const chapter = /^chapter:([1-9]\d*)$/.exec(to);
-  return chapter ? { kind: "chapter", n: Number(chapter[1]) } : undefined;
+  if (chapter) return { kind: "chapter", n: Number(chapter[1]) };
+  const story = /^story:([a-z]+(?:-[a-z]+)*)$/.exec(to);
+  return story ? { kind: "story", id: story[1] } : undefined;
 }
 
 /** Where a lesson's link goes on the site; nowhere for a target parseLink doesn't know. */
@@ -107,6 +114,7 @@ function target(to: string): string | undefined {
   if (!link) return undefined;
   if (link.kind === "word") return pageUrl(`word/?l=${link.l}`);
   if (link.kind === "chapter") return chapterUrl(link.n);
+  if (link.kind === "story") return pageUrl(`story/#${link.id}`);
   return readUrl({ chapter: link.chapter, ...(link.verse !== undefined ? { verse: link.verse } : {}), ...(link.ms ? { ms: link.ms } : {}) });
 }
 

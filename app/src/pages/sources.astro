@@ -6,6 +6,8 @@ import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import Base from "../layouts/Base.astro";
 import { pageUrl } from "../lib/refs";
+import { SINGLE } from "../lib/standalone";
+import { fileUrl } from "../lib/status";
 import Sources from "../islands/Sources";
 import "../styles/sources.css";
 
@@ -79,11 +81,12 @@ const downloads = [
     </ul>
 
     <h2>Typefaces</h2>
-    <p>All four are under the SIL Open Font License 1.1, and this site serves them itself.</p>
+    <p>All five are under the SIL Open Font License 1.1, and this site serves them itself.</p>
     <ul class="list">
       <li>Monomakh, for the old texts, by the Monomakh Project Authors: <a href={pageUrl("fonts/Monomakh-OFL.txt")}>Monomakh license</a>.</li>
       <li>Ponomar, for today's text, by the Ponomar Project Authors: <a href={pageUrl("fonts/Ponomar-OFL.txt")}>Ponomar typeface license</a>.</li>
       <li>Noto Serif, the plain Slavonic typeface, by the Noto Project Authors: <a href={pageUrl("fonts/NotoSerif-OFL.txt")}>Noto Serif license</a>.</li>
+      <li>Noto Sans Glagolitic, for the Glagolitic letters, by the Noto Project Authors: <a href={pageUrl("fonts/NotoSansGlagolitic-OFL.txt")}>Noto Sans Glagolitic license</a>.</li>
       <li>Gentium Plus, for English and Greek, by SIL International: <a href={pageUrl("fonts/GentiumPlus-OFL.txt")}>Gentium Plus license</a>.</li>
     </ul>
 
@@ -106,7 +109,20 @@ const downloads = [
       <li>An AI drafts the lessons, exercises and notes from the scholarly data above.</li>
       <li>Each time the app is built, every Slavonic form and grammar label in them is checked against that data.</li>
       <li>
-        A second AI checks each chapter against published grammars and dictionaries, and records the ones it used.
+        A second AI checks each chapter against published grammars and dictionaries, and records the ones it used. Read
+        <a href={fileUrl("docs/checking/ai-check.md")}>the second AI's brief</a>. It reads only these free, public sources:
+        <ul class="list">
+          <li><a href="https://gorazd.org/elektronicky-slovnik-jazyka-staroslovenskeho/" lang="cs">Slovník jazyka staroslověnského</a>, the dictionary of Old Church Slavonic</li>
+          <li>Miklosich, <a href="https://archive.org/details/miklosic-lexicon-palaeoslovenico-graeco-latinum"><i lang="la">Lexicon palaeoslovenico-graeco-latinum</i></a> (1862–65), scanned</li>
+          <li>Sreznevsky, <a href="https://archive.org/details/I.I.Sreznevsky.DrevnerusskySlovar" lang="ru"><i>Материалы для словаря древнерусского языка</i></a> (1893–1912), scanned</li>
+          <li>Leskien, <a href="https://archive.org/details/handbuchderaltb00leskuoft"><i lang="de">Handbuch der altbulgarischen (altkirchenslavischen) Sprache</i></a>, its public-domain editions, scanned</li>
+          <li><span lang="ru">Дьяченко</span>, <a href="https://archive.org/details/B-001-027-578-ALL" lang="ru"><i>Полный церковно-славянский словарь</i></a> (1899), scanned, for today's words</li>
+          <li><span lang="ru">Плетнева</span> and <span lang="ru">Кравецкий</span>, <a href="https://azbyka.ru/otechnik/Aleksandr-Kraveckij/uchebnoe-rukovodstvo-po-tserkovnoslavjanskomu-jazyku/" lang="ru"><i>Церковнославянский язык</i></a>, for today's church reading</li>
+          <li><span lang="ru">Изотов</span>, <a href="https://fonetika.philol.msu.ru/~slavphil/books/stsl_csl_web.pdf" lang="ru"><i>Старославянский и церковнославянский языки: грамматика, упражнения, тексты</i></a> (2001), for the old and the church pronunciation</li>
+          <li><span lang="ru">Алипий (Гаманович)</span>, <a href="https://azbyka.ru/otechnik/Spravochniki/grammatika-tserkovnoslavjanskogo-jazyka-gamanovich/" lang="ru"><i>Грамматика церковно-славянского языка</i></a> (1964; reprinted 1991), for today's church reading</li>
+          <li><a href="https://pravenc.ru/" lang="ru">Православная энциклопедия</a>, for history and liturgy</li>
+          <li>The data itself, and the Greek texts</li>
+        </ul>
       </li>
       <li>
         No specialist has checked them yet, so each one says "Not yet checked by a specialist". A specialist can mark
@@ -116,11 +132,14 @@ const downloads = [
     </ul>
 
     <h2>Download the data</h2>
-    <p>The data is open. Each download holds one folder of it, under one license, with that license inside.</p>
+    <p>
+      The data is open.{SINGLE ? " The data downloads aren't part of this one-file copy. " : " Each download holds one folder of it, under one license, with that license inside."}
+      {SINGLE && "The folders of the data, each under one license, are:"}
+    </p>
     <ul class="list downloads">
       {downloads.map((d) => (
         <li>
-          <a href={pageUrl(`downloads/iskoni-data-${d.folder}.zip`)} download>{d.name}</a> ({size(`iskoni-data-${d.folder}.zip`)}): {d.what}. {d.license}: read the <a href={pageUrl(`data/${d.folder}/${d.notice}`)}>{d.noticeName}</a>.
+          {SINGLE ? d.name : <a href={pageUrl(`downloads/iskoni-data-${d.folder}.zip`)} download>{d.name}</a>}{SINGLE ? "" : ` (${size(`iskoni-data-${d.folder}.zip`)})`}: {d.what}. {d.license}: read the <a href={pageUrl(`data/${d.folder}/${d.notice}`)}>{d.noticeName}</a>.
         </li>
       ))}
       <li>

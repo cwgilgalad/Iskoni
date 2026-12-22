@@ -1,0 +1,1103 @@
+{
+  "schema": 1,
+  "n": 10,
+  "lesson": {
+    "status": "ai-checked",
+    "blocks": [
+      {
+        "p": "Some nouns are longer than their nominative shows. небо is \"heaven\", but \"from heaven\" is съ небесе ([John 12:28](read:JOHN.12.28@marianus)): -ес- comes in before the ending. These are the **consonant stems**, whose stem ends in a consonant. имѧ, \"name\", adds -ен-, and мати, \"mother\", adds -ер-. сꙑнъ, \"son\", belongs to another small group, the **u-stems**, with endings such as -ове. This chapter teaches both."
+      },
+      {
+        "h": "The longer stem"
+      },
+      {
+        "table": {
+          "caption": "Consonant stems in the singular",
+          "head": [
+            "",
+            "имѧ, \"name\"",
+            "слово, \"word\"",
+            "мати, \"mother\""
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "имѧ",
+              "слово",
+              "мати"
+            ],
+            [
+              "Accusative",
+              "имѧ",
+              "слово",
+              "матерь"
+            ],
+            [
+              "Genitive",
+              "имене",
+              "словесе",
+              "матере"
+            ],
+            [
+              "Dative",
+              "имени",
+              "словеси",
+              "матери"
+            ],
+            [
+              "Locative",
+              "имени",
+              "словеси",
+              "—"
+            ],
+            [
+              "Instrumental",
+              "именемь",
+              "словомь",
+              "материѭ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "locative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental",
+                  "number": "singular"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L5caacd9385"
+              },
+              {
+                "l": "La19e29b7aa"
+              },
+              {
+                "l": "L6d2131bbca"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The sign of the group is the genitive in -е: имене моего ради, \"for my name's sake\" ([Matthew 19:29](read:MATT.19.29@marianus)). The manuscripts also write -и there, and in the locative they have both: на небесе and на небеси are \"in heaven\". The dash stands for a form that this app's old texts lack. слово and небо can also take the endings of дѣло, as in словомь."
+      },
+      {
+        "p": "So when you meet a form such as словеси, take off the ending and the -ес- to find the word: слово. Greek has nouns of the same kind, which also hide part of the stem in the nominative: ὄνομα, \"name\", has the genitive ὀνόματος."
+      },
+      {
+        "p": "In the plural the longer stem stands in nearly every form, though the Sinai Psalter also has неба, \"heavens\" ([Psalm 49:4](read:PS.49.4@psal-sin)):"
+      },
+      {
+        "table": {
+          "caption": "слово and небо in the plural",
+          "head": [
+            "",
+            "слово",
+            "небо, \"heaven\""
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "словеса",
+              "небеса"
+            ],
+            [
+              "Accusative",
+              "словеса",
+              "небеса"
+            ],
+            [
+              "Genitive",
+              "словесъ",
+              "небесъ"
+            ],
+            [
+              "Locative",
+              "словесехъ",
+              "небесехъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "locative",
+                  "number": "plural"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "La19e29b7aa"
+              },
+              {
+                "l": "L3ce72af343"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "Other nouns of this kind:"
+      },
+      {
+        "ul": [
+          "with -ен-: врѣмѧ, \"time\", and сѣмѧ, \"seed\"",
+          "with -ес-: чюдо, \"wonder\", as in чюдеса ([Matthew 21:15](read:MATT.21.15@marianus))",
+          "with -ѧт-: отрочѧ, \"child\", as in о отрочѧте семь, \"concerning this child\" ([Luke 2:17](read:LUKE.2.17@marianus))",
+          "with -ер-: дъшти, \"daughter\""
+        ]
+      },
+      {
+        "h": "сꙑнъ and домъ"
+      },
+      {
+        "table": {
+          "caption": "сꙑнъ, \"son\", beside рабъ, \"servant\"",
+          "head": [
+            "",
+            "сꙑнъ",
+            "рабъ"
+          ],
+          "rows": [
+            [
+              "Genitive singular",
+              "сꙑна",
+              "раба"
+            ],
+            [
+              "Dative singular",
+              "сꙑнови",
+              "рабоу"
+            ],
+            [
+              "Nominative plural",
+              "сꙑнове",
+              "раби"
+            ],
+            [
+              "Genitive plural",
+              "сꙑновъ",
+              "рабъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "plural"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "Lee2c3f617a"
+              },
+              {
+                "l": "L2dea3349da"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "сꙑнъ has kept the old endings -ови, -ове and -овъ, but elsewhere it mostly follows рабъ: its genitive is сꙑна, and its dative can be сꙑноу. домъ, \"house\", is a u-stem too. Its genitive and locative are домоу: въ домоу отъца моего, \"In my Father's house\" ([John 14:2](read:JOHN.14.2@marianus)). The dative -ови spread to other nouns for persons, as in богови, \"to God\"."
+      },
+      {
+        "h": "In the story of the shepherds"
+      },
+      {
+        "example": {
+          "c": "LUKE 2",
+          "from": 15,
+          "ms": "marianus",
+          "mark": [
+            "marianus:584439",
+            "marianus:584440"
+          ]
+        },
+        "note": "на небо, \"into heaven\", has the short form, because the accusative looks like the nominative. \"In heaven\" would be на небесе."
+      }
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "The data: every form in the four tables stands in the app's old texts in the case and number its row names; мати has no locative there; небесе and небеси both stand as locatives; the accusative plural неба is only in the Sinai Psalter (4 times); the genitive in -и is common in the Sinai Psalter; the quotations stand so in Marianus at John 12:28, Matthew 19:29, Matthew 21:15, Luke 2:17, John 14:2 and Luke 2:15, and in the Sinai Psalter at Psalm 49:4",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§39-43 pp. 68-70 (archive.org, handbuchderaltb00leskuoft, djvu text): the stems in -н-: genitive -е, beside it -и, mostly in the Psalter; locative -е and -и",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§44-45 p. 71 (archive.org, handbuchderaltb00leskuoft, page image): мати and дъшти, stem in -ер-; accusative матерь",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, page image): the stems in -ес-; locative -е and -и; dative and instrumental also as in the o-stems; the plural nearly always with -ес-",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §49 pp. 73-74 (archive.org, handbuchderaltb00leskuoft, djvu text): the stems in -ѧт-, отрочѧ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§56-57 pp. 76-78 (archive.org, handbuchderaltb00leskuoft, djvu text): the u-stems сꙑнъ and домъ; genitive сꙑна usual, genitive and locative домоу, plural -ове and -овъ kept; §63 pp. 82-83: -ови spreads to other nouns, as in богови",
+        "King James Version (ebible.org, eng-kjv2006, verse text), John 12:28, Matthew 19:29, Luke 2:17, John 14:2, Luke 2:15",
+        "Brenton's Septuagint (ebible.org, eng-Brenton, verse text), Psalm 49:4: heaven, for the Greek accusative"
+      ],
+      "date": "2026-12-22",
+      "hash": "53dc0266bc352201"
+    }
+  },
+  "guide": [
+    {
+      "c": "LUKE 2",
+      "from": 8,
+      "to": 20,
+      "ms": "marianus",
+      "text": "Two nouns here are consonant stems, one in verse 15 and one in verse 17. Find them, and say which syllable each one adds.",
+      "answers": [
+        "marianus:584440",
+        "marianus:584493"
+      ],
+      "why": "небо, \"heaven\", adds -ес- in most other forms, as in съ небесе, \"from heaven\". отрочѧте is the locative of отрочѧ, \"child\", and shows its -ѧт-.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:584440 небо (Luke 2:15, accusative singular, Greek οὐρανός) and marianus:584493 отрочѧте (Luke 2:17, locative singular, Greek παιδίον) are the only consonant-stem nouns shown in Luke 2:8-20 in Codex Marianus; both answers are right",
+          "The data: небесе is the genitive of небо 38 times in the old texts, and отрочѧте stands as genitive 3 times and as locative once",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, djvu text): the s-stems, небо with небес- in the other cases",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §49 pp. 73-74 (archive.org, handbuchderaltb00leskuoft, djvu text): отрочѧ with the stem отрочѧт-"
+        ],
+        "date": "2026-12-22",
+        "hash": "aab81ea7710eaa6e"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584334"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584353"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584440"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584443"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584444"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584493"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584505"
+    },
+    {
+      "c": "LUKE 2",
+      "t": "marianus:584517"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "glorify-thy-name",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "\"Father, glorify thy name. Then came there a voice from heaven.\" Tap the two consonant stems.",
+      "show": {
+        "c": "JOHN 12",
+        "from": 28,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:615255",
+        "marianus:615262"
+      ],
+      "why": "имѧ, \"name\", would show its -ен- in имене, \"of the name\". небесе shows the -ес- of небо, \"heaven\".",
+      "wrong": [
+        {
+          "t": "marianus:615253",
+          "why": "отьче, \"Father\", is from отьць, a soft noun like those of Chapter 9."
+        },
+        {
+          "t": "marianus:615260",
+          "why": "гласъ, \"voice\", is a hard noun, like рабъ."
+        }
+      ],
+      "other": "Look for \"name\" and for \"heaven\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 12:28 in Codex Marianus: marianus:615255 имѧ (Greek ὄνομα) and marianus:615262 небесе (οὐρανός), the only consonant stems in the verse; marianus:615253 отьче is from отьць, and marianus:615260 гласъ is a hard masculine",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§40-41 pp. 68-70 (archive.org, handbuchderaltb00leskuoft, djvu text): имѧ, genitive имене",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, djvu text): небо, genitive небесе",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 12:28, Father, glorify thy name. Then came there a voice from heaven"
+        ],
+        "date": "2026-12-22",
+        "hash": "ddfc4f718b5430d2"
+      }
+    },
+    {
+      "id": "from-heaven",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "\"…from heaven.\" Type the form of небо in -е that follows съ.",
+      "about": {
+        "l": "L3ce72af343",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "небесе"
+      ],
+      "why": "съ, \"down from\", takes the genitive, and the stem небес- shows. The Gospels have небесе, and the Sinai Psalter often небеси.",
+      "wrong": [
+        {
+          "text": "небо",
+          "why": "That is the nominative or the accusative: на небо is \"into heaven\"."
+        },
+        {
+          "text": "небеса",
+          "why": "That is the plural, \"the heavens\"."
+        }
+      ],
+      "other": "Put -ес- in before the ending -е. The Sinai Psalter also has -и, небеси.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:615261-615262 съ небесе (Greek ἐκ τοῦ οὐρανοῦ); as genitive singular the lexicon form counts give небесе 38 times, and небеси 10 times, those in the Sinai Psalter",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, djvu text): the genitive in -е, with -и beside it",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 12:28, from heaven"
+        ],
+        "date": "2026-12-22",
+        "hash": "4322db30d788d148"
+      }
+    },
+    {
+      "id": "this-child",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "\"…concerning this child.\" What form is отрочѧте?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 17,
+        "ms": "marianus",
+        "mark": [
+          "marianus:584493"
+        ]
+      },
+      "options": [
+        {
+          "text": "Locative singular",
+          "grammar": {
+            "case": "locative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "о, \"about\", takes the locative, and consonant stems have -е there."
+        },
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "why": "The genitive looks the same, but о doesn't take it."
+        },
+        {
+          "text": "Nominative singular",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular"
+          },
+          "why": "That is отрочѧ, without the -т-."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:584493 отрочѧте in Luke 2:17 after о, tagged locative singular; the genitive has the same form 3 times, and the nominative is отрочѧ (10 times)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §49 pp. 73-74 (archive.org, handbuchderaltb00leskuoft, djvu text): отрочѧ, genitive and locative отрочѧте",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:17, concerning this child"
+        ],
+        "date": "2026-12-22",
+        "hash": "d519bec2080328a9"
+      }
+    },
+    {
+      "id": "children-of-light",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "\"…that ye may be the children of light.\" Why does сꙑнъ have the form сꙑнове?",
+      "show": {
+        "c": "JOHN 12",
+        "from": 36,
+        "ms": "marianus",
+        "mark": [
+          "marianus:615413"
+        ]
+      },
+      "options": [
+        {
+          "text": "It is the nominative plural of a u-stem.",
+          "right": true,
+          "why": "рабъ has раби, and сꙑнъ has сꙑнове."
+        },
+        {
+          "text": "It is the dative singular, \"to the son\".",
+          "why": "That is сꙑнови, with -и."
+        },
+        {
+          "text": "It is the genitive plural, \"of the sons\".",
+          "why": "That is сꙑновъ."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:615413 сꙑнове in John 12:36, nominative plural (Greek υἱοί); сꙑнови is the dative singular 7 times and сꙑновъ the genitive plural 20 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§56-57 pp. 76-78 (archive.org, handbuchderaltb00leskuoft, djvu text): the u-stem endings -ови, -ове, -овъ",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 12:36, that ye may be the children of light"
+        ],
+        "date": "2026-12-22",
+        "hash": "87630b6973f0cb34"
+      }
+    },
+    {
+      "id": "greek-mother",
+      "kind": "greek",
+      "status": "ai-checked",
+      "prompt": "Which Greek word does мати render?",
+      "show": {
+        "c": "JOHN 19",
+        "from": 27,
+        "ms": "marianus",
+        "mark": [
+          "marianus:619972"
+        ]
+      },
+      "options": [
+        {
+          "text": "μήτηρ",
+          "right": true,
+          "why": "ἡ μήτηρ σου is \"thy mother\". Greek μήτηρ is a consonant stem too, with -ερ- in μητέρα."
+        },
+        {
+          "text": "μαθητῇ",
+          "why": "That is \"to the disciple\", оученикоу."
+        },
+        {
+          "text": "ὥρας",
+          "why": "That is \"hour\", часа."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:619972 мати in John 19:27, linked to Greek μήτηρ; the other options are the words linked to оученикоу and часа in the same verse",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§44-45 p. 71 (archive.org, handbuchderaltb00leskuoft, djvu text): мати, stem матер-",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 19:27, Behold thy mother!"
+        ],
+        "date": "2026-12-22",
+        "hash": "55e24fca7b546674"
+      }
+    },
+    {
+      "id": "mothers-womb",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "\"Can he enter the second time into his mother's womb?\" What form is матере?",
+      "show": {
+        "c": "JOHN 3",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606145"
+        ]
+      },
+      "options": [
+        {
+          "text": "The genitive, \"of his mother\"",
+          "right": true,
+          "why": "Consonant stems have -е in the genitive."
+        },
+        {
+          "text": "The accusative, \"his mother\" as the object",
+          "why": "That is матерь."
+        },
+        {
+          "text": "The dative, \"to his mother\"",
+          "why": "That is матери."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:606145 матере in John 3:4, genitive singular (Greek μητρός); матерь is the accusative 23 times, and матери the dative 13 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§44-45 p. 71 (archive.org, handbuchderaltb00leskuoft, djvu text): мати, genitive матере, accusative матерь",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 3:4, can he enter the second time into his mother's womb"
+        ],
+        "date": "2026-12-22",
+        "hash": "bf621d954b5a2345"
+      }
+    },
+    {
+      "id": "his-words",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "\"There was a division … again among the Jews for these sayings\" (John 10:19). The old text says \"for these words\". Type \"words\", the plural of слово.",
+      "about": {
+        "l": "La19e29b7aa",
+        "grammar": {
+          "case": "accusative",
+          "number": "plural"
+        }
+      },
+      "answers": [
+        "словеса"
+      ],
+      "why": "The stem словес- shows, and neuter plurals end in -а. The nominative and the accusative are alike.",
+      "wrong": [
+        {
+          "text": "словесе",
+          "why": "That is the genitive singular, \"of the word\"."
+        },
+        {
+          "text": "слово",
+          "why": "That is the singular."
+        }
+      ],
+      "other": "Put -ес- in before the plural ending -а.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus has словеса, tagged accusative plural, at John 10:19; словесе is tagged genitive singular",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, page image): the paradigm of слово",
+          "King James Version (ebible.org, eng-kjv2006, verse text), John 10:19: the quotation is word for word, with the omission marked"
+        ],
+        "date": "2026-12-22",
+        "hash": "95df6495dcd10225"
+      }
+    },
+    {
+      "id": "translate-glory",
+      "kind": "translate",
+      "status": "ai-checked",
+      "prompt": "Translate: слава въ вꙑшъниихъ богоу и на земи миръ въ чловѣцѣхъ благоволение.",
+      "show": {
+        "c": "LUKE 2",
+        "from": 14,
+        "ms": "marianus"
+      },
+      "model": "Glory to God in the highest, and on earth peace, good will toward men.",
+      "why": "богоу is dative, \"to God\". вꙑшъниихъ, земи and чловѣцѣхъ are locative. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 2:14 in Codex Marianus, word by word against its Greek: богоу dative; вꙑшъниихъ, земи and чловѣцѣхъ tagged locative; the prompt gives the words in full, as the reading forms have them",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:14, the model is its wording, letter for letter",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. благоволениѥ (archive.org, handbuchderaltb00leskuoft, djvu text): good will, good pleasure"
+        ],
+        "date": "2026-12-22",
+        "hash": "47d6f169c7e78e01"
+      }
+    }
+  ],
+  "check": [
+    {
+      "id": "check-from-heaven",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "\"Then came there a voice from heaven.\" What form is небесе?",
+      "show": {
+        "c": "JOHN 12",
+        "from": 28,
+        "ms": "marianus",
+        "mark": [
+          "marianus:615262"
+        ]
+      },
+      "review": {
+        "l": "L3ce72af343"
+      },
+      "options": [
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "It follows съ, \"down from\"."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "That is небо."
+        },
+        {
+          "text": "Locative plural",
+          "grammar": {
+            "case": "locative",
+            "number": "plural"
+          },
+          "why": "That is небесехъ."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:615262 небесе after съ in John 12:28, tagged genitive singular; небо is the accusative 18 times, and небесехъ the locative plural 28 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, djvu text): the cases of небо",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 12:28, Then came there a voice from heaven"
+        ],
+        "date": "2026-12-22",
+        "hash": "a1e10764bfdd4bb5"
+      }
+    },
+    {
+      "id": "check-names-sake",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "\"…for my name's sake.\" Type the form of имѧ in -е that goes with ради.",
+      "review": {
+        "l": "L5caacd9385"
+      },
+      "about": {
+        "l": "L5caacd9385",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "имене"
+      ],
+      "why": "ради takes the genitive, and имѧ shows its stem имен- there.",
+      "wrong": [
+        {
+          "text": "имѧ",
+          "why": "That is the nominative or the accusative."
+        },
+        {
+          "text": "именемь",
+          "why": "That is the instrumental."
+        }
+      ],
+      "other": "Put -ен- in before the ending -е. Some manuscripts have -и, имени.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Matthew 19:29 in Codex Marianus has имене моего ради; as genitive the old texts have имене 9 times and имени 17 times, as the note for other answers says; именемь is the instrumental 20 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§40-41 pp. 68-70 (archive.org, handbuchderaltb00leskuoft, djvu text): имѧ, genitive имене, instrumental именемь",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Matthew 19:29, for my name's sake"
+        ],
+        "date": "2026-12-22",
+        "hash": "eb1ebe9ebb3e9de1"
+      }
+    },
+    {
+      "id": "check-words",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which of these is \"words\"?",
+      "review": {
+        "l": "La19e29b7aa"
+      },
+      "options": [
+        {
+          "text": "словеса",
+          "right": true,
+          "why": "The stem is словес-, and the neuter plural ends in -а."
+        },
+        {
+          "text": "словесе",
+          "why": "That is \"of the word\"."
+        },
+        {
+          "text": "словомь",
+          "why": "That is \"with a word\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the lexicon forms of слово: словеса nominative and accusative plural 49 times, словесе genitive singular 20 times, словомь instrumental singular 5 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, djvu text): слово, plural словеса"
+        ],
+        "date": "2026-12-22",
+        "hash": "3e7f7742692cac3f"
+      }
+    },
+    {
+      "id": "check-sons",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which is \"the sons\", as the subject?",
+      "review": {
+        "l": "Lee2c3f617a"
+      },
+      "options": [
+        {
+          "text": "сꙑнове",
+          "right": true,
+          "why": "A u-stem has -ове here."
+        },
+        {
+          "text": "сꙑновъ",
+          "why": "That is \"of the sons\"."
+        },
+        {
+          "text": "сꙑнови",
+          "why": "That is \"to the son\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the lexicon forms of сꙑнъ: сꙑнове nominative plural 31 times, сꙑновъ genitive plural 20 times, сꙑнови dative singular 7 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§56-57 pp. 76-78 (archive.org, handbuchderaltb00leskuoft, djvu text): the u-stem nominative plural -ове"
+        ],
+        "date": "2026-12-22",
+        "hash": "872b5786e5bbc29d"
+      }
+    },
+    {
+      "id": "check-to-the-son",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "\"Hosanna to the Son of David.\" What form is сꙑнови?",
+      "show": {
+        "c": "MATT 21",
+        "from": 15,
+        "ms": "marianus",
+        "mark": [
+          "marianus:575263"
+        ]
+      },
+      "review": {
+        "l": "Lee2c3f617a"
+      },
+      "options": [
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "-ови is the old u-stem ending."
+        },
+        {
+          "text": "Nominative plural",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural"
+          },
+          "why": "That is сꙑнове, with -е."
+        },
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "why": "That is сꙑна."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:575263 сꙑнови in Matthew 21:15, dative singular (Greek τῷ υἱῷ); сꙑна is the genitive 54 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§56-57 pp. 76-78 (archive.org, handbuchderaltb00leskuoft, djvu text): the u-stem dative -ови",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Matthew 21:15, Hosanna to the Son of David"
+        ],
+        "date": "2026-12-22",
+        "hash": "91df20e9da6569eb"
+      }
+    },
+    {
+      "id": "check-mother",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Type \"mother\" as the subject, as in \"his mother kept all these sayings\".",
+      "review": {
+        "l": "L6d2131bbca"
+      },
+      "about": {
+        "l": "L6d2131bbca",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "мати"
+      ],
+      "why": "The nominative is short. The -ер- shows in the other cases.",
+      "wrong": [
+        {
+          "text": "матерь",
+          "why": "That is the accusative."
+        },
+        {
+          "text": "матере",
+          "why": "That is the genitive."
+        }
+      ],
+      "other": "The nominative doesn't have -ер-.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the lexicon forms of мати: мати nominative 41 times, матерь accusative 23 times, матере genitive 8 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§44-45 p. 71 (archive.org, handbuchderaltb00leskuoft, djvu text): мати, stem матер-",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:51, his mother kept all these sayings"
+        ],
+        "date": "2026-12-22",
+        "hash": "238ecf02e99d3bcc"
+      }
+    },
+    {
+      "id": "check-mother-object",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "\"Honour thy father and mother\" (Matthew 15:4). Which form is \"mother\" here, the object?",
+      "review": {
+        "l": "L6d2131bbca"
+      },
+      "about": {
+        "l": "L6d2131bbca",
+        "grammar": {
+          "case": "accusative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "матерь",
+          "right": true,
+          "why": "The stem матер- and the ending -ь make the accusative."
+        },
+        {
+          "text": "мати",
+          "why": "That is the subject."
+        },
+        {
+          "text": "материѭ",
+          "why": "That is the instrumental."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus has матерь, tagged accusative singular, at Matthew 15:4; мати is the nominative and материѭ the instrumental",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §45 p. 71 (archive.org, handbuchderaltb00leskuoft, page image): accusative матерь in Marianus and Zographensis, with Matthew 15:4 named",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Matthew 15:4: Honour thy father and mother"
+        ],
+        "date": "2026-12-22",
+        "hash": "8cfae80bf5ca5bdf"
+      }
+    },
+    {
+      "id": "check-house",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "\"In my Father's house are many mansions.\" What form is домоу?",
+      "show": {
+        "c": "JOHN 14",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:616430"
+        ]
+      },
+      "review": {
+        "l": "L142ba4919b"
+      },
+      "options": [
+        {
+          "text": "Locative singular",
+          "grammar": {
+            "case": "locative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "It follows въ, \"in\". The u-stem домъ has -оу where рабъ has -ѣ."
+        },
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "why": "The dative looks the same, but въ doesn't take it."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "That is домъ: въ домъ is \"into the house\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:616429-616430 въ домоу in John 14:2, locative singular (Greek ἐν τῇ οἰκίᾳ); домоу is the locative 32 times and the dative 10 times, and домъ the accusative 85 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§56-57 pp. 76-78 (archive.org, handbuchderaltb00leskuoft, djvu text): домъ among the u-stems, with -оу in the locative",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): John 14:2, In my Father's house are many mansions"
+        ],
+        "date": "2026-12-22",
+        "hash": "2c5271da7a8c39b7"
+      }
+    },
+    {
+      "id": "check-into-heaven",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "\"…as the angels were gone away from them into heaven.\" Tap \"heaven\".",
+      "show": {
+        "c": "LUKE 2",
+        "from": 15,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:584440"
+      ],
+      "review": {
+        "c": "LUKE 2",
+        "t": "marianus:584440"
+      },
+      "why": "небо is accusative after на, \"into\", and looks like the nominative.",
+      "other": "It follows на.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:584439-584440 на небо in Luke 2:15, accusative singular (Greek εἰς τὸν οὐρανόν); небо is also the nominative 9 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§46-48 pp. 72-73 (archive.org, handbuchderaltb00leskuoft, djvu text): the accusative of небо like the nominative",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:15, as the angels were gone away from them into heaven"
+        ],
+        "date": "2026-12-22",
+        "hash": "1665bf7fbdbb6033"
+      }
+    },
+    {
+      "id": "check-joy",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "\"I bring you good tidings…\" What tidings are радость велиѭ?",
+      "show": {
+        "c": "LUKE 2",
+        "from": 10,
+        "ms": "marianus",
+        "mark": [
+          "marianus:787690",
+          "marianus:787691"
+        ]
+      },
+      "review": {
+        "l": "L23c313f084"
+      },
+      "options": [
+        {
+          "text": "\"great joy\"",
+          "right": true,
+          "why": "радость is \"joy\", and велии is \"great\"."
+        },
+        {
+          "text": "\"great fear\"",
+          "why": "\"Fear\" is страхъ, in verse 9."
+        },
+        {
+          "text": "\"a great sign\"",
+          "why": "\"Sign\" is знамение, in verse 12."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:787690-787691 радость велиѭ in Luke 2:10 (Greek χαρὰν μεγάλην); страхъ stands in Luke 2:9 and знамение in Luke 2:12, as the two notes say",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. радость; велии (archive.org, handbuchderaltb00leskuoft, djvu text): joy; great",
+          "King James Version (Project Gutenberg 10, read in the app's own text data): Luke 2:10, I bring you good tidings of great joy"
+        ],
+        "date": "2026-12-22",
+        "hash": "e9682cbcce8efd2f"
+      }
+    }
+  ]
+}

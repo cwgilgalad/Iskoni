@@ -5,7 +5,6 @@ import { fileURLToPath } from "node:url";
 import { expect, test as base, type Page } from "@playwright/test";
 
 // Greek is written with escapes, in NFC, as the data has it
-const PATER = "πάτερ"; // πάτερ
 const PATER_LEMMA = "πατήρ"; // πατήρ
 
 /** Every page of every test must load without an error and without asking anything of the internet. */
@@ -53,7 +52,8 @@ test("a word's note and its dictionary page read their data from the folder", as
   await page.goto("read.html?c=MATT.6&v=9");
   await words(page, "Matthew 6:9").nth(5).click();
   const note = page.getByRole("dialog");
-  await expect(note.locator(".gloss")).toHaveText(`Greek ${PATER} (${PATER_LEMMA}): father, Father, ancestor`);
+  // our checked meaning of отьць (chapter 2), from the folder's content/meanings.json
+  await expect(note.locator(".gloss")).toHaveText("father");
   const dict = note.locator(".dict a");
   await expect(dict).toHaveAttribute("href", /^word\.html\?l=L18ab257755$/);
   await dict.click();

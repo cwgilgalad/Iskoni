@@ -397,7 +397,7 @@ class VerseMap:
             lines.append("    ]" + ("," if n + 1 < len(chapters) else ""))
         lines += ["  }", "}"]
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("\n".join(lines) + "\n", "utf-8")
+        path.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
 
 
 # --- Generating the maps ----------------------------------------------------------------
@@ -521,5 +521,5 @@ def write_report(maps: list[VerseMap], repo: Path, cache: Path, path: Path) -> i
             listed += len(odd)
             lines.append("")
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n".join(lines), "utf-8")
+    path.write_text("\n".join(lines), "utf-8", newline="\n")
     return listed

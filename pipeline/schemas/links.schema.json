@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json",
-  "description": "CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. Optional fields are left out when empty.",
+  "description": "CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. A unit made by hand (data-src/treebank/today) carries its status and check. Optional fields are left out when empty.",
   "type": "object",
   "required": ["schema", "chapter", "units"],
   "additionalProperties": false,
@@ -14,6 +14,22 @@
     "oldId": {"type": "string", "pattern": "^(marianus|zogr|psal-sin):[0-9]+$"},
     "newId": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS)\\.[0-9]+\\.[0-9]+:[0-9]+$"},
     "score": {"type": "number", "minimum": 0, "maximum": 1},
+    "status": {"description": "present when the unit has hand work (data-src/treebank/today); a unit without it is a draft", "enum": ["draft", "ai-checked", "checked"]},
+    "checked": {
+      "description": "who checked the item, when, and against what",
+      "type": "object",
+      "required": ["by", "refs", "date", "hash"],
+      "additionalProperties": false,
+      "properties": {
+        "by": {"enum": ["ai", "specialist"]},
+        "name": {"type": "string", "minLength": 1},
+        "refs": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "hash": {"description": "the unit's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked", "type": "string", "pattern": "^[0-9a-f]{16}$"}
+      },
+      "if": {"properties": {"by": {"const": "specialist"}}},
+      "then": {"required": ["name"]}
+    },
     "unit": {
       "type": "object",
       "required": ["refs", "old", "pairs"],
@@ -23,13 +39,16 @@
                  "items": {"type": "string", "pattern": "^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*\\.[0-9]+$"}},
         "old": {"enum": ["marianus", "zogr", "psal-sin"]},
         "pairs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/pair"}},
+        "status": {"$ref": "#/$defs/status"},
+        "checked": {"$ref": "#/$defs/checked"},
         "tags": {
-          "description": "today's word id -> the grammar its linked old word carries over. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says",
+          "description": "today's word id -> its grammar. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says. A unit with hand work gives every word its own",
           "type": "object",
           "propertyNames": {"$ref": "#/$defs/newId"},
           "additionalProperties": {
             "type": "object",
-            "required": ["l", "p", "m", "from", "s", "t"],
+            "description": "from is the old word the grammar comes from, and is left out for a today's word with no old match",
+            "required": ["l", "p", "m", "s", "t"],
             "additionalProperties": false,
             "properties": {
               "l": {"type": "string", "pattern": "^L[0-9a-f]{10}$"},
@@ -37,8 +56,8 @@
               "m": {"type": "string"},
               "from": {"$ref": "#/$defs/oldId"},
               "s": {"$ref": "#/$defs/score"},
-              "t": {"enum": ["same", "marks", "sound", "forms", "words"],
-                    "description": "the type of the pair the grammar came from; forms (another form of the word) and words (another word) mean the grammar carried over is a guess to flag"}
+              "t": {"enum": ["same", "marks", "sound", "forms", "words", "text"],
+                    "description": "the type of the pair the word is in; on carried grammar, forms (another form of the word) and words (another word) mean it is a guess to flag; text means no old word matches"}
             }
           }
         }
@@ -52,7 +71,7 @@
         "o": {"type": "array", "items": {"$ref": "#/$defs/oldId"}},
         "n": {"type": "array", "items": {"$ref": "#/$defs/newId"}},
         "t": {"enum": ["same", "marks", "sound", "forms", "words", "text"]},
-        "by": {"enum": ["rule", "suggested"]},
+        "by": {"enum": ["rule", "suggested", "hand"]},
         "s": {"$ref": "#/$defs/score"}
       }
     }

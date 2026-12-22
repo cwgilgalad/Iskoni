@@ -62,3 +62,32 @@ p.old { margin: 0; font-family: var(--font-old); font-size: clamp(1.3rem, 1rem +
 
 /* The way to a handout of this chapter, or of the verse in the address. */
 .make-handout { margin: -0.5rem 0 1rem; font-size: 0.9rem; }
+
+/* A guide note: a box after the row of the verses it is about, in the verse column */
+.guide { margin: -0.4rem 0 1.25rem 2.75rem; padding: 0.6rem 0.8rem; border: 1px solid var(--line); border-left: 3px solid var(--red); border-radius: 0.5rem; background: var(--card); }
+.guide p { margin: 0 0 0.5rem; }
+.guide .status { font-size: 0.85rem; margin-bottom: 0.4rem; }
+.guide .answers { margin: 0.5rem 0; padding-left: 1.2rem; font-size: 1.3rem; }
+.guide [hidden] { display: none; }
+.guide .secondary {
+  font: inherit; min-height: 2.75rem; padding: 0.25rem 0.9rem; border: 1px solid var(--line); border-radius: 999px;
+  background: none; color: var(--ink); cursor: pointer;
+}
+.guide .secondary[aria-expanded="true"] { border-color: var(--ink); }
+
+/* The differences of a verse: a button under today's line, and the numbered list it opens. Today's words that belong to
+   one are underlined while it is open, each with its number. */
+.differences { margin: 0.1rem 0 0; }
+.differences .dnote { margin: 0.2rem 0; font-size: 0.85rem; }
+.dlist { margin: 0.3rem 0 0; padding-left: 1.4rem; }
+.dlist .diff { margin: 0 0 0.9rem; padding-left: 0.2rem; overflow-wrap: anywhere; }
+.dlist .diff::marker { color: var(--red); font-weight: bold; }
+.dlist p { margin: 0 0 0.3rem; }
+.dlist .dtype { font-size: 0.8rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--soft); }
+.dlist .dpair { font-size: 1.25rem; line-height: 1.6; }
+.dlist .dpair .oldw .cu { font-family: var(--font-old); }
+.dlist .dpair .newt .cu { font-family: var(--font-today); }
+.dlist .more { font: inherit; font-size: 0.85rem; padding: 0.3rem 0; border: 0; background: none; color: var(--red); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.dlist .status { font-size: 0.85rem; }
+.passage .w.dif { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.dn { margin-left: 1px; font-family: var(--serif); font-size: 0.7em; font-weight: bold; color: var(--red); }

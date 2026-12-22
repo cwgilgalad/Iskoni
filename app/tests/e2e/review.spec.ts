@@ -1,6 +1,7 @@
 // The daily review, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
 import { cards, putCards } from "./idb";
+import { answered, FATHER as FATHER_ID, NOT_CHECKED, noMeanings, serveMeanings } from "./meanings";
 
 const FATHER = "w:L18ab257755"; // отьць
 const OUR = "w:Ld9ea5f9060"; // нашь
@@ -37,6 +38,8 @@ test("an empty review says how words join it", async ({ page }) => {
 });
 
 test("a word tapped in the reader comes up in the review", async ({ page }) => {
+  // a word without a meaning of ours: the back gives the Greek one
+  await noMeanings(page);
   await tapOtche(page);
   await page.goto("review/");
   await expect(page.getByText("1 card today · about 1 minute")).toBeVisible();
@@ -57,6 +60,24 @@ test("a word tapped in the reader comes up in the review", async ({ page }) => {
   await expect(card(page).getByRole("link", { name: "Report a mistake" })).toBeVisible();
   await expect(page.getByRole("button", { name: /^Missed it/ })).toContainText("again in 1 minute");
   await expect(page.getByRole("button", { name: /^Got it/ })).toContainText("again in 10 minutes");
+});
+
+test("a review card shows the checked meaning", async ({ page }) => {
+  await tapOtche(page);
+  await serveMeanings(page);
+  await Promise.all([answered(page), page.goto("review/")]);
+  await page.getByRole("button", { name: "Start" }).click();
+  await expect(card(page).locator("mark [lang=cu]")).toHaveText("Отьче");
+  await expect(card(page)).not.toContainText("father");
+  await page.getByRole("button", { name: "Show answer" }).click();
+  await expect(card(page).locator(".meaning")).toHaveText("father");
+  await expect(card(page).locator(".meaning + .src")).toHaveText(NOT_CHECKED);
+  await expect(card(page)).not.toContainText("Dodson");
+  await expect(card(page)).not.toContainText("Usually translates");
+  // the report names the file to correct and the word
+  const href = await card(page).getByRole("link", { name: "Report a mistake" }).getAttribute("href");
+  const where = /\nWhere: (.*)\n/.exec(new URL(href!).searchParams.get("body")!)![1];
+  expect(where).toBe(`Daily review (${FATHER_ID}, zogr:3523813, content/meanings.json)`);
 });
 
 test("the review works from the keyboard", async ({ page }) => {

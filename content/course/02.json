@@ -1,0 +1,1004 @@
+{
+  "schema": 1,
+  "n": 2,
+  "lesson": {
+    "status": "ai-checked",
+    "blocks": [
+      {
+        "p": "The old scribes shortened holy names, and everyday words too, marking each with a titlo, a small mark above the word, and they wrote numbers as letters under the same mark. Read a word under a titlo in full; a letter standing alone under a titlo is usually a number. This chapter reads the opening of the Lord's Prayer, [Matthew 6:9](read:MATT.6.9@zogr), as the scribe of Codex Zographensis wrote it, and shows the Glagolitic letters behind the Cyrillic of its edition."
+      },
+      {
+        "h": "The titlo"
+      },
+      {
+        "p": "Two words of this verse are written short: Ѡ҃че, \"Father\", for Отьче, and с҃титъ, \"hallowed be\", for свѧтитъ. The titlo tells you that letters are missing; say the whole word."
+      },
+      {
+        "example": {
+          "c": "MATT 6",
+          "from": 9,
+          "ms": "zogr",
+          "mark": [
+            "zogr:3523813",
+            "zogr:3523820"
+          ]
+        },
+        "note": "Turn on Manuscript spelling to see the titlo over both marked words."
+      },
+      {
+        "p": "The old scribes kept no fixed rule about which words to shorten, or how. Codex Zographensis shortens everyday words, such as г҃ла, \"he said\", for глагола ([Mark 4:13](read:MARK.4.13@zogr)), and in this app's data it writes the words for God, Lord, father and son short every time: \"father\" 43 times out of 43, whoever the father is, as in \"bury my father\", погрети о҃ца моего ([Matthew 8:21](read:MATT.8.21@zogr))."
+      },
+      {
+        "p": "Today's text follows firmer rules. It writes holy names short, and some everyday words too, but it writes a holy name in full when it names something that isn't holy: in [Psalm 81:1](read:PS.81.1@psal-sin) God is Бг҃ъ, but \"gods\" is бо́ги, where the Sinai Psalter writes both short. God the Father is ѻ҆́ч҃е in this verse, but the father in Matthew 8:21, a man, is ѻ҆тца̀, in full. Some words have a letter titlo, which sets one of the missing letters above the line, as гдⷭ҇ь, \"Lord\", with с. Church readers say every word under a titlo in full: ѻ҆́ч҃е is Отче, *OT-che*."
+      },
+      {
+        "table": {
+          "caption": "Holy names, as Codex Zographensis and today's text write them",
+          "head": [
+            "Word",
+            "Codex Zographensis",
+            "Today's text"
+          ],
+          "rows": [
+            [
+              "God",
+              "б҃ъ",
+              "бг҃ъ"
+            ],
+            [
+              "Lord",
+              "г҃ь",
+              "гдⷭ҇ь"
+            ],
+            [
+              "Jesus",
+              "и҃с",
+              "і҆и҃съ"
+            ],
+            [
+              "Father",
+              "о҃ць",
+              "ѻ҆ц҃ъ"
+            ],
+            [
+              "Son",
+              "с҃нъ",
+              "сн҃ъ"
+            ],
+            [
+              "Spirit",
+              "д҃хъ",
+              "дх҃ъ"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Reading spelling"
+      },
+      {
+        "p": "This app's reading spelling writes a short word out only where the old manuscripts spell the same word, in the same form, in full: Ѡ҃че becomes Отьче, and Codex Marianus writes it in full in this verse. Other short words stay as the scribe wrote them until a full form is checked: с҃титъ stays as it is, and its note, under More, says why. Numbers stay as written too. Turn on Manuscript spelling to see every titlo."
+      },
+      {
+        "h": "Other marks"
+      },
+      {
+        "p": "The edition of Codex Zographensis prints a few other marks. A hook over л, н or р, as in вол҄ѣ, \"will\", and земл҄и, \"earth\", in [Matthew 6:10](read:MATT.6.10@zogr), shows that the consonant was soft, said with a y sound blended in. In this app's data it is the edition's commonest mark after the titlo. Reading spelling leaves it out, and writes ꙗ where Glagolitic's one letter for ѣ and ya means ya: вол҄ѣ becomes волꙗ. The old manuscripts mark almost no stress ([Accents, breathings and the titlo](story:marks)); for the stress, look at today's text."
+      },
+      {
+        "h": "Letters as numbers"
+      },
+      {
+        "p": "Neither alphabet had digits ([Glagolitic and Cyrillic](story:alphabets)), and Church Slavonic still writes numbers with letters under a titlo. In Cyrillic, letters taken from Greek keep their Greek values: а҃ is 1, в҃ 2, г҃ 3, і҃ 10, к҃ 20 and р҃ 100, and ѯ҃ and ѱ҃, from Greek ξ and ψ, are 60 and 700. Some letters Greek lacks, such as б and ж, have none. From 11 to 19 the units come first, as в҃і, 12; from 21 on, the tens do. Russian church tradition names the two i-letters by their numbers: и is the \"eight i\" and і the \"ten i\"."
+      },
+      {
+        "p": "Glagolitic counts its letters in their own order: ⰰ 1, ⰱ 2, ⰲ 3, ⰳ 4, ⰴ 5, and so on. In Codex Zographensis, printed in Cyrillic letters, the numbers keep their Glagolitic values: д҃ is 5 and б҃ is 2, and \"the five loaves and the two fishes\" is д҃ хлѣбъ ꙇ б҃ рꙑбѣ ([Mark 6:41](read:MARK.6.41@zogr)). Today's text writes these numbers as words: пѧ́ть хлѣ̑бъ и҆ двѣ̀ ры̑бѣ."
+      },
+      {
+        "table": {
+          "caption": "Numbers in Glagolitic, as the edition prints them, and in Cyrillic",
+          "head": [
+            "Number",
+            "Glagolitic",
+            "Printed as",
+            "Cyrillic"
+          ],
+          "rows": [
+            [
+              "1",
+              "ⰰ",
+              "а҃",
+              "а҃"
+            ],
+            [
+              "2",
+              "ⰱ",
+              "б҃",
+              "в҃"
+            ],
+            [
+              "3",
+              "ⰲ",
+              "в҃",
+              "г҃"
+            ],
+            [
+              "4",
+              "ⰳ",
+              "г҃",
+              "д҃"
+            ],
+            [
+              "5",
+              "ⰴ",
+              "д҃",
+              "є҃"
+            ],
+            [
+              "40",
+              "ⰽ",
+              "к҃",
+              "м҃"
+            ],
+            [
+              "60",
+              "ⰿ",
+              "м҃",
+              "ѯ҃"
+            ],
+            [
+              "100",
+              "ⱃ",
+              "р҃",
+              "р҃"
+            ],
+            [
+              "700",
+              "ⱉ",
+              "ѡ҃",
+              "ѱ҃"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Glagolitic beside Cyrillic"
+      },
+      {
+        "p": "Codex Zographensis and Codex Marianus are written in Glagolitic ([Glagolitic and Cyrillic](story:alphabets)). The editions this app uses print each Glagolitic letter as the Cyrillic letter for the same sound: ⰰ as а, ⰱ as б, ⰴ as д. Where Cyrillic has no one counterpart, they use a stand-in: ꙇ, a sign made for one of Glagolitic's i-letters, said like и, as in ꙇже, \"which\"; and ѣ for the one letter that writes both ѣ and ya."
+      },
+      {
+        "p": "Glagolitic has no letters for ks and ps, which Cyrillic took from Greek as ѯ and ѱ. So Codex Marianus spells the sounds out: \"of Alexander\" is алексѧдровоу ([Mark 15:21](read:MARK.15.21@marianus)), where today's text has а҆леѯа́ндровꙋ, and \"in the psalms\" is п҃слъмѣхъ ([Luke 24:44](read:LUKE.24.44@marianus)), where today's text has ѱалмѣ́хъ. Church readers say ѯ as ks and ѱ as ps: ѱало́мъ, \"psalm\", is *psa-LOM*, its p said, unlike in English *psalm*."
+      }
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "The data: the rule for reading spelling is now as the app does it: every reading form with the status corpus is written in full, in the same form, in some old manuscript (2,838 forms compared), and all others stay as the scribe wrote them; Ѡ҃че in Matthew 6:9 shows as Отьче, с҃титъ stays",
+        "The data: Zographensis writes God 32 of 32 times, Lord 34 of 34, father 43 of 43 and son 40 of 40 under a titlo; погрети о҃ца моего at Matthew 8:21 beside today's ѻ҆тца̀ in full; г҃ла at Mark 4:13; д҃ and б҃ at Mark 6:41; 817 titla against 458 hooks (л, н, р) as the next commonest mark",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла; Урок 3, Таблица 5; Орфография §3 (azbyka.ru, load-chapter/25457/0): which words are short today and which, as pagan gods, in full; the values of the Cyrillic letters; the names of the two i-letters",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), Введение; §3; §5 (azbyka.ru): the old titla differ from today's; titla over holy and frequent words; numbers, with the units first from 11 to 19",
+        "Изотов, Старославянский и церковнославянский языки (2001), pp. 15–16, letter table (fonetika.philol.msu.ru, PDF): the Glagolitic values 1–5, 10, 40, 60, 100 and 700, and Cyrillic ѯ 60 and ѱ 700, which Glagolitic lacks",
+        "Leskien, Handbuch (1922), §4 p. 8 and §9 pp. 10–11 (archive.org, handbuchderaltb00leskuoft, page images): the stroke marks a word written short; the manuscripts set no accents",
+        "King James Version (ebible.org, eng-kjv2006), Matthew 6:9, 8:21, Mark 6:41 and 15:21"
+      ],
+      "date": "2026-12-20",
+      "hash": "af33175196c88373"
+    }
+  },
+  "guide": [
+    {
+      "c": "MATT 6",
+      "from": 9,
+      "to": 9,
+      "ms": "zogr",
+      "text": "With Manuscript spelling on, which words are written under a titlo?",
+      "answers": [
+        "zogr:3523813",
+        "zogr:3523820"
+      ],
+      "why": "Ѡ҃че, \"Father\", and с҃титъ, \"hallowed be\". Reading spelling writes the first out as Отьче, since the manuscripts spell that form in full, as Codex Marianus does in this verse; it leaves с҃титъ as written until its full form, свѧтитъ, is checked. Today's text has three words under a titlo here, ѻ҆́ч҃е, нб҃сѣ́хъ, \"in the heavens\", and ст҃и́тсѧ, and church readers say all three in full.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis, Matthew 6:9: Ѡ҃че (3523813; reading form Отьче, status corpus) and с҃титъ (3523820; свѧтитъ, status rule, which the public app doesn't show) are the only two words of the verse under a titlo",
+          "The data: Marianus has Ѡ҅тьче in full in this verse; no old text in the data has свѧтитъ in full; today's text has three words under a titlo here: ѻ҆́ч҃е, нб҃сѣ́хъ and ст҃и́тсѧ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): words for holy things are written short under a titlo, simple or with a letter; бо́гъ and бо́зи without a titlo are pagan gods",
+          "Изотов, Старославянский и церковнославянский языки (2001), §16 p. 22 (fonetika.philol.msu.ru, PDF): the titlo in both languages marks words written short"
+        ],
+        "date": "2026-12-20",
+        "hash": "de2a98d17d658871"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523810"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523812"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523813"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523814"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523815"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523820"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523822"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523823"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-numbers",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "Tap the two numbers in this verse.",
+      "show": {
+        "c": "MARK 6",
+        "from": 41,
+        "ms": "zogr"
+      },
+      "answers": [
+        "zogr:3536798",
+        "zogr:3536801"
+      ],
+      "why": "д҃, 5, and б҃, 2: \"the five loaves and the two fishes\". Each is a letter standing alone under a titlo. Codex Zographensis gives its letters their Glagolitic values, in which д is 5 and б is 2.",
+      "wrong": [
+        {
+          "t": "zogr:3536806",
+          "why": "небо, \"heaven\", is a word: Codex Zographensis writes it short, н҃бо, and reading spelling writes it out. The numbers here are letters standing alone under a titlo."
+        },
+        {
+          "t": "zogr:3536807",
+          "why": "б҃гви begins like the number б҃, but it goes on: it is a word written short, \"blessed\", which reading spelling leaves as written."
+        }
+      ],
+      "other": "That word has no titlo. Look for a letter standing alone under one.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis, Mark 6:41: д҃ (3536798) and б҃ (3536801) are the only single letters under a titlo; н҃бо (3536806) is written out as небо, status corpus; б҃гви (3536807) has no written-out form and stays; no other word of the verse has a titlo; the Greek has πέντε and δύο",
+          "Leskien, Handbuch (1922), §1 letter table pp. 4–5 (archive.org, handbuchderaltb00leskuoft, page images) and §7 p. 9 (archive.org, handbuchderaltb00leskuoft, djvu text): each alphabet's number values side by side: Glagolitic ⰱ 2, ⰲ 3, ⰳ 4, ⰴ 5, ⰽ 40, ⰿ 60, ⱃ 100, ⱉ 700; Cyrillic в 2, г 3, д 4, е 5, і 10, к 20, м 40, ѯ 60, р 100, ѱ 700, and no value for б and ж"
+        ],
+        "date": "2026-12-20",
+        "hash": "311dfeb600fe12bf"
+      }
+    },
+    {
+      "id": "glagolitic-five",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Codex Zographensis writes д҃ here for \"five\". Why does д stand for 5?",
+      "show": {
+        "c": "MARK 6",
+        "from": 41,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3536798"
+        ]
+      },
+      "options": [
+        {
+          "text": "Its letters have Glagolitic values, counted in order: а 1, б 2, в 3, г 4, д 5.",
+          "right": true,
+          "why": "Glagolitic counts its letters in their own order, and the edition prints the fifth, ⰴ, as д. With Cyrillic values д҃ is 4, and 5 is є҃."
+        },
+        {
+          "text": "д҃ is 5 in Cyrillic too.",
+          "why": "Cyrillic values follow Greek, in which δ is 4: Cyrillic д҃ is 4, and 5 is є҃."
+        },
+        {
+          "text": "It is the word пѧть, \"five\", written short.",
+          "why": "пѧть begins with п, so д҃ can't be that word written short: it is the letter д standing alone under a titlo, a number. Tischendorf's Greek has πέντε, \"five\", here."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §1 letter table pp. 4–5 (archive.org, handbuchderaltb00leskuoft, page images) and §7 p. 9 (archive.org, handbuchderaltb00leskuoft, djvu text): each alphabet's number values side by side: Glagolitic ⰱ 2, ⰲ 3, ⰳ 4, ⰴ 5, ⰽ 40, ⰿ 60, ⱃ 100, ⱉ 700; Cyrillic в 2, г 3, д 4, е 5, і 10, к 20, м 40, ѯ 60, р 100, ѱ 700, and no value for б and ж",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 5 (azbyka.ru, load-chapter/25457/0): а҃ 1, в҃ 2, г҃ 3, д҃ 4, є҃ 5, и҃ 8, і҃ 10, к҃ 20, м҃ 40, ѯ҃ 60, р҃ 100, у҃ 400, ѱ҃ 700; 11 to 19 put the units first (в҃і), from 21 on the tens come first",
+          "The data: Mark 6:41: д҃ in Zographensis, πέντε in the Tischendorf Greek it is linked to; today's text has пѧ́ть",
+          "Изотов, Старославянский и церковнославянский языки (2001), letter table pp. 15–16 (fonetika.philol.msu.ru, PDF): the first five Glagolitic letters count 1 to 5 in order; б has no Cyrillic value"
+        ],
+        "date": "2026-12-20",
+        "hash": "09cb35b2a9cd73a6"
+      }
+    },
+    {
+      "id": "twelve",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Codex Zographensis writes \"twelve baskets\" with б҃ꙇ, which has Glagolitic values. How is 12 written with Cyrillic values, which Church Slavonic uses today?",
+      "show": {
+        "c": "MARK 6",
+        "from": 43,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3536833"
+        ]
+      },
+      "options": [
+        {
+          "text": "в҃і",
+          "right": true,
+          "why": "в, from Greek beta, is 2 and і is 10, and from 11 to 19 the units come first. Codex Zographensis puts them first here too: in б҃ꙇ, б is 2 and ꙇ is 10 with Glagolitic values."
+        },
+        {
+          "text": "б҃і",
+          "why": "б is 2 with Glagolitic values, as in Codex Zographensis. With Cyrillic values б has no number, and 2 is в҃."
+        },
+        {
+          "text": "і҃в",
+          "why": "From 21 on the tens come first, but from 11 to 19 the units do: 12 is в҃і."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis, Mark 6:43, б҃ꙇ with the units first; at Mark 5:42 the same manuscript has ꙇ҃б, so \"here too\" is the right limit",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 5 (azbyka.ru, load-chapter/25457/0): в҃ 2, і҃ 10, and the units first from 11 to 19",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §5 (azbyka.ru): а҃і and the numbers after it",
+          "Изотов, Старославянский и церковнославянский языки (2001), pp. 15–16, letter table (fonetika.philol.msu.ru, PDF): б is 2 only with Glagolitic values"
+        ],
+        "date": "2026-12-20",
+        "hash": "a8affbe52e5278ae"
+      }
+    },
+    {
+      "id": "type-father",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Codex Zographensis writes \"Father\" short: Ѡ҃че. Type the word in full, as reading spelling writes it.",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523813"
+        ]
+      },
+      "answers": [
+        "Отьче"
+      ],
+      "why": "Отьче, the form of отьць, \"father\", for calling on someone. The titlo stands for т and ь. Codex Marianus writes the word in full in this verse.",
+      "wrong": [
+        {
+          "text": "Отче",
+          "why": "That is how church readers say today's ѻ҆́ч҃е. The old word has ь between т and ч, a short vowel that was later lost in speech."
+        },
+        {
+          "text": "Ѡче",
+          "why": "That is the word with its titlo dropped. The titlo shows that letters are missing: т and ь, after Ѡ."
+        }
+      ],
+      "other": "Write the whole word: the titlo over Ѡ҃че stands for two letters, between Ѡ and ч.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): nouns in -ьць have a vocative in -е with ч before it, отьць: отьче",
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь fell silent at the ends of words and in open syllables inside them, while scribes went on writing them at word ends",
+          "The data: Matthew 6:9: Ѡ҃че in Zographensis, reading form Отьче (status corpus); Ѡ҅тьче in full in Marianus; today's full spelling ѻ҆́тче in Luke 15:21",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла, list of words (azbyka.ru, load-chapter/25457/0): ѻ҆́ч҃е among the words written short"
+        ],
+        "date": "2026-12-20",
+        "hash": "2218116623d71feb"
+      }
+    },
+    {
+      "id": "greek-hallowed",
+      "kind": "greek",
+      "status": "ai-checked",
+      "prompt": "Which Greek word does с҃титъ сѧ, \"hallowed be\", render?",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523820"
+        ]
+      },
+      "options": [
+        {
+          "text": "ἁγιασθήτω",
+          "right": true,
+          "why": "ἁγιασθήτω, \"let it be hallowed\", stands both in Tischendorf's text, to which the old words are linked, and in the Patriarchal Text. It is a command to a third person, which the old text gives with да and the present: да с҃титъ сѧ."
+        },
+        {
+          "text": "γενηθήτω",
+          "why": "γενηθήτω, \"let it be done\", is in the next verse, rendered да бѫдетъ: \"Thy will be done\"."
+        },
+        {
+          "text": "προσεύχεσθε",
+          "why": "προσεύχεσθε, \"pray\", is молите сѧ, earlier in this verse."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Matthew 6:9: ἁγιασθήτω in the Tischendorf Greek (269724, linked to с҃титъ) and in the Patriarchal Text (public/text/MATT/6.json); Matthew 6:10: γενηθήτω, rendered да бѫдетъ; προσεύχεσθε (269714) linked to молите",
+          "Leskien, Handbuch (1922), Glossar p. 282, s.v. да (archive.org, handbuchderaltb00leskuoft, page images), with §85: да before a third person takes the place of the imperative; §89 p. 120 (archive.org, handbuchderaltb00leskuoft, djvu text): the verb with сѧ serves as a passive"
+        ],
+        "date": "2026-12-20",
+        "hash": "6cd58c1c86cb9465"
+      }
+    },
+    {
+      "id": "holy-father",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Codex Marianus writes о҃тче, \"Father\", short here, where the prodigal son speaks to his father. How does today's text write it?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 21,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597032"
+        ]
+      },
+      "options": [
+        {
+          "text": "ѻ҆́тче, in full",
+          "right": true,
+          "why": "Today's text writes \"father\" short for God the Father, as ѻ҆́ч҃е in the Lord's Prayer, but here, of a man, in full."
+        },
+        {
+          "text": "ѻ҆́ч҃е, under a titlo",
+          "why": "That is how it writes the word in the Lord's Prayer, for God the Father. Here a son speaks to his own father, and today's text writes the word in full."
+        },
+        {
+          "text": "о҃тче, just as Codex Marianus does",
+          "why": "Today's text doesn't copy the old manuscripts' titlos. Codex Marianus follows no such rule: it writes \"father\" short here, of a man, but in full in the Lord's Prayer."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:21: о҃тче in Marianus, ѻ҆́тче in full in today's text; Matthew 6:9: ѻ҆́ч҃е in today's text, Ѡ҅тьче in full in Marianus",
+          "The data: today's text in the Gospels and Psalms: ѻ҆ц҃ъ, ѻ҆ц҃а̀, ѻ҆́ч҃е and the like are God the Father, while human fathers are written in full",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): words for holy things are written short under a titlo, simple or with a letter; бо́гъ and бо́зи without a titlo are pagan gods",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §3 note on titlos (azbyka.ru): only words for revered things, or very common words, go under a titlo"
+        ],
+        "date": "2026-12-20",
+        "hash": "d54f4fae8617eaa4"
+      }
+    },
+    {
+      "id": "no-psi",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Codex Marianus writes \"psalms\" as п҃слъмѣхъ, with п and с, where today's text has ѱалмѣ́хъ. Why no ѱ?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 44,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604757"
+        ]
+      },
+      "options": [
+        {
+          "text": "Codex Marianus is written in Glagolitic, which has no letter for ps.",
+          "right": true,
+          "why": "Cyrillic took ѱ from Greek ψ, but Glagolitic has no such letter, so the scribe spelled the two sounds out. Written in full, the word is пъсалъмѣхъ."
+        },
+        {
+          "text": "The titlo stands for ѱ.",
+          "why": "The titlo shows letters left out, here ъ and а: written in full, the word is пъсалъмѣхъ, as reading spelling gives it. The p and the s are both written."
+        },
+        {
+          "text": "The word is a Slavonic one, and Slavonic words are written with п and с.",
+          "why": "The word comes from Greek ψαλμός. Today's text writes ѱ only in words from Greek, and п and с in Slavonic words; Codex Marianus writes п and с here because its alphabet has no ѱ."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001), letter table pp. 15–16 and §12 p. 21 (fonetika.philol.msu.ru, PDF): Glagolitic has no letter for ѱ; ѱ is said пс and belongs in words from Greek",
+          "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §8 (azbyka.ru, load-chapter/25457/0): ѱ only in words from Greek, пс in Slavonic ones",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2.8 (azbyka.ru): ѱ only in foreign words",
+          "Leskien, Handbuch (1922), §1 letter table pp. 4–5 (archive.org, handbuchderaltb00leskuoft, page images): no Glagolitic letter beside ѱ",
+          "The data: Luke 24:44: п҃слъмѣхъ in Marianus, reading form пъсалъмѣхъ (status corpus), today's ѱалмѣ́хъ, Greek ψαλμοῖς; in today's text every word with ѱ is of the ψαλμός or ψαλτήριον family"
+        ],
+        "date": "2026-12-20",
+        "hash": "3560c53d68dd9985"
+      }
+    },
+    {
+      "id": "translate-prayer",
+      "kind": "translate",
+      "status": "ai-checked",
+      "prompt": "Translate the verse: тако оубо молите сѧ вꙑ Ѡ҃че нашь ꙇже еси на небесехъ да с҃титъ сѧ ꙇмѧ твое.",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr"
+      },
+      "model": "After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.",
+      "why": "тако оубо, \"thus, therefore\", is the King James Version's \"After this manner therefore\"; молите сѧ вꙑ is \"pray ye\", and вꙑ, \"ye\", is more than one person. Ѡ҃че нашь, read Отьче нашь, is \"Our Father\", Отьче being the form for calling on someone; ꙇже еси на небесехъ is \"which art in the heavens\", \"in heaven\" in the King James Version. да с҃титъ сѧ ꙇмѧ твое, \"let thy name be hallowed\", is \"Hallowed be thy name\", and твое, \"thy\", is for one person. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the King James Version of Matthew 6:9 in public/text/MATT/6.json, word for word the model; Zographensis Matthew 6:9 with its tags: молите a plural command, вꙑ plural, Ѡ҃че vocative, небесехъ locative plural, твое singular",
+          "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): вꙑ is the plural pronoun; Glossar (archive.org, handbuchderaltb00leskuoft, djvu text): тако p. 338, оубо p. 342, иже p. 290, твои p. 339, имѧ p. 291",
+          "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): отьче is the vocative of отьць"
+        ],
+        "date": "2026-12-20",
+        "hash": "52ee6fc143be71d2"
+      }
+    }
+  ],
+  "check": [
+    {
+      "id": "check-titlo",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "What does the mark over Ѡ҃че, \"Father\", tell the reader?",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523813"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523813"
+      },
+      "options": [
+        {
+          "text": "Letters are left out: say the whole word, Отьче.",
+          "right": true,
+          "why": "The titlo marks a word written short. Church readers, too, say every word under a titlo in full: today's ѻ҆́ч҃е is Отче."
+        },
+        {
+          "text": "The word is stressed here.",
+          "why": "Stress is shown by accents, which the old manuscripts almost never mark. Today's ѻ҆́ч҃е has both: an accent over ѻ, and a titlo."
+        },
+        {
+          "text": "The letter under it is a number.",
+          "why": "The titlo marks numbers too, but a number stands on its own, as д҃, 5, does in [Mark 6:41](read:MARK.6.41@zogr). Ѡ҃че is a word written short."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): words for holy things are written short under a titlo, simple or with a letter; бо́гъ and бо́зи without a titlo are pagan gods",
+          "Leskien, Handbuch (1922), §4 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): a stroke over a word shows that it is shortened",
+          "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 and §16 p. 22 (fonetika.philol.msu.ru, PDF): the old texts usually don't mark stress; the titlo marks short words",
+          "The data: Matthew 6:9: ѻ҆́ч҃е has an accent over ѻ and a titlo; Mark 6:41: д҃ alone is 5"
+        ],
+        "date": "2026-12-20",
+        "hash": "9dba5fd8cbebd80c"
+      }
+    },
+    {
+      "id": "check-written-out",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Reading spelling leaves с҃титъ, \"hallowed be\", as the scribe wrote it. Type it in full.",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523820"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523820"
+      },
+      "answers": [
+        "свѧтитъ"
+      ],
+      "why": "свѧтитъ, \"hallows\"; with сѧ, \"is hallowed\". The titlo stands for в and ѧ. No manuscript in this app writes this form in full, so the app's own full form waits to be checked, and reading spelling keeps the scribe's.",
+      "wrong": [
+        {
+          "text": "ститъ",
+          "why": "That is the word with its titlo dropped. The titlo shows that letters are missing: в and ѧ, after с."
+        },
+        {
+          "text": "свѣтитъ",
+          "why": "свѣтитъ means \"shines\", another verb. Here Tischendorf's Greek has ἁγιασθήτω, \"let it be hallowed\"."
+        }
+      ],
+      "other": "The titlo over с҃титъ stands for two letters, between с and т.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis Matthew 6:9 с҃титъ, reading form свѧтитъ, status rule, which pipeline/src/iskoni_data/text/abbrev.py keeps out of PUBLIC; свѧтитъ stands in full nowhere in the old texts; свѣтитъ in Zographensis Matthew 5:15 is a different verb, linked to the Greek for giving light",
+          "Leskien, Handbuch (1922), Glossar p. 330, s.v. свѧтити (archive.org, handbuchderaltb00leskuoft, djvu text): to make holy",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. святитися (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), which quotes the same petition from Luke 11:2 with the verb in full; s.v. свѣтити and свѣтитися (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text): to give light, to shine"
+        ],
+        "date": "2026-12-20",
+        "hash": "a989f7fdf42a3232"
+      }
+    },
+    {
+      "id": "check-holy",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Today's text writes \"angels\" short in [Matthew 18:10](read:MATT.18.10@marianus), а҆́гг҃ли, but in full here, а҆́ггелѡмъ, \"his angels\". Why?",
+      "show": {
+        "c": "MATT 25",
+        "from": 41,
+        "ms": "marianus",
+        "mark": [
+          "marianus:579025"
+        ]
+      },
+      "review": {
+        "l": "L661886ce73"
+      },
+      "options": [
+        {
+          "text": "These are the devil's angels, and today's text writes fallen angels in full.",
+          "right": true,
+          "why": "Today's text writes God's angels under a titlo and fallen ones in full, and church readers even say the word otherwise: the first г is n in а҆́гг҃лъ, an angel of God, but g in а҆́ггелъ, a fallen one. Codex Marianus writes both short, as а҃нꙉломъ here: the old scribes had no such rule."
+        },
+        {
+          "text": "Plural forms are written in full.",
+          "why": "а҆́гг҃ли in Matthew 18:10 is plural too, and has a titlo."
+        },
+        {
+          "text": "Today's text shortens a word or not, as it pleases.",
+          "why": "That is closer to the old scribes, who had no fixed rule: Codex Marianus writes both short. Today's text follows one: God's angels short, fallen ones in full."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, note 7, and Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): а҆́гг҃лъ under a titlo is an angel of God, said with нг; а҆́ггелъ in full is an evil spirit, said with гг",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2.1 and the note on titlos in §3 (azbyka.ru): the evil spirit is written without a titlo, and its first г is not said н",
+          "Изотов, Старославянский и церковнославянский языки (2001), §§13 and 16 pp. 21–22 (fonetika.philol.msu.ru, PDF): the same two spellings and readings; Old Church Slavonic had no such fixed rules",
+          "The data: Matthew 25:41: а҃нꙉломъ in Marianus, а҆́ггелѡмъ in today's text, the devil's; Matthew 18:10: а҆́гг҃ли; all 49 uses of the word in Marianus are short"
+        ],
+        "date": "2026-12-20",
+        "hash": "834d243637180dec"
+      }
+    },
+    {
+      "id": "check-hook",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "What does the hook over л in земл҄и, \"earth\", show?",
+      "show": {
+        "c": "MATT 6",
+        "from": 10,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523837"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523837"
+      },
+      "options": [
+        {
+          "text": "The л was soft, said with a y sound blended in.",
+          "right": true,
+          "why": "The edition marks a soft л, н or р with a hook. Reading spelling leaves it out: земли."
+        },
+        {
+          "text": "Letters are left out.",
+          "why": "That is the titlo, as in Ѡ҃че. The hook over a consonant marks it soft; nothing is missing from земл҄и."
+        },
+        {
+          "text": "The stress falls here.",
+          "why": "Stress is shown by accents, which the old manuscripts almost never mark. The hook marks a soft consonant."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §3B.2 p. 7 (archive.org, handbuchderaltb00leskuoft, djvu text): the hook over л, н and р marks them as palatal",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), Введение (azbyka.ru): the same sign for soft р, л and н, as in вол҄а",
+          "Изотов, Старославянский и церковнославянский языки (2001), §18 p. 22 (fonetika.philol.msu.ru, PDF): a sign over a letter for softness",
+          "The data: Zographensis Matthew 6:10: земл҄и (3523837), reading form земли; the hook stands on 453 words of Zographensis, nearly always over л (238), н (190) or р (20), and only the titlo is commoner"
+        ],
+        "date": "2026-12-20",
+        "hash": "1b226156d40e18db"
+      }
+    },
+    {
+      "id": "check-glagolitic-i",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Manuscript spelling shows ꙇже, \"which\". What is ꙇ?",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523815"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523815"
+      },
+      "options": [
+        {
+          "text": "A sign the editions use for one of Glagolitic's i-letters, said like и",
+          "right": true,
+          "why": "Glagolitic has more than one letter for i, all said alike. The editions print one of them as ꙇ, and reading spelling writes it и: иже, today's и҆́же."
+        },
+        {
+          "text": "A vowel of its own, said differently from и",
+          "why": "ꙇ is said just like и. It shows which Glagolitic letter the scribe wrote, not another sound."
+        },
+        {
+          "text": "і, the dotted i, which today's text writes before a vowel",
+          "why": "ꙇ looks like і, but it stands for another Glagolitic letter, and it comes before consonants too, as here. All of them are said like и."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §1 letter table pp. 4–5 (archive.org, handbuchderaltb00leskuoft, page images), §5 p. 8 and §6 pp. 8–9 (archive.org, handbuchderaltb00leskuoft, djvu text): Glagolitic has several i-letters with one sound; editors print them и, і and ꙇ, the last a sign made for editions",
+          "Изотов, Старославянский и церковнославянский языки (2001), letter table pp. 15–16 and §10 p. 20 (fonetika.philol.msu.ru, PDF): the i-letters have the same sound",
+          "The data: Matthew 6:9: ꙇже in Zographensis, reading form иже, today's и҆́же"
+        ],
+        "date": "2026-12-20",
+        "hash": "ead892dc84b96512"
+      }
+    },
+    {
+      "id": "check-ten",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "і, the dotted i, is said like и. As a number, what is і҃?",
+      "review": {
+        "l": "Lc2f499e212"
+      },
+      "options": [
+        {
+          "text": "10",
+          "right": true,
+          "why": "і, the \"ten i\", has the value of Greek ι, 10. и, the \"eight i\", is 8."
+        },
+        {
+          "text": "8",
+          "why": "That is и҃: и is the \"eight i\". і is the \"ten i\"."
+        },
+        {
+          "text": "20",
+          "why": "That is к҃, from Greek κ. і҃ is 10."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 5 (azbyka.ru, load-chapter/25457/0): а҃ 1, в҃ 2, г҃ 3, д҃ 4, є҃ 5, и҃ 8, і҃ 10, к҃ 20, м҃ 40, ѯ҃ 60, р҃ 100, у҃ 400, ѱ҃ 700; 11 to 19 put the units first (в҃і), from 21 on the tens come first",
+          "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §3 (azbyka.ru, load-chapter/25457/0): и is called the octal i and і the decimal i",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §5 (azbyka.ru): и҃ 8, і҃ 10, к҃ 20",
+          "Leskien, Handbuch (1922), §1 letter table pp. 4–5 (archive.org, handbuchderaltb00leskuoft, page images) and §7 p. 9 (archive.org, handbuchderaltb00leskuoft, djvu text): each alphabet's number values side by side: Glagolitic ⰱ 2, ⰲ 3, ⰳ 4, ⰴ 5, ⰽ 40, ⰿ 60, ⱃ 100, ⱉ 700; Cyrillic в 2, г 3, д 4, е 5, і 10, к 20, м 40, ѯ 60, р 100, ѱ 700, and no value for б and ж",
+          "Writer's question 3: right to follow the majority; three sources give и 8, і 10, and Изотов's reversed pair (p. 15) needs no mention here"
+        ],
+        "date": "2026-12-20",
+        "hash": "21d8c4374f0a6590"
+      }
+    },
+    {
+      "id": "check-forty",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Codex Zographensis writes \"forty days\" with к҃, using Glagolitic values. With Cyrillic values, which Church Slavonic uses today, what is к҃?",
+      "show": {
+        "c": "MATT 4",
+        "from": 2,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3522474"
+        ]
+      },
+      "review": {
+        "c": "MATT 4",
+        "t": "zogr:3522474"
+      },
+      "options": [
+        {
+          "text": "20",
+          "right": true,
+          "why": "Cyrillic values follow Greek, in which κ is 20; 40 is м҃. With Glagolitic values, which Codex Zographensis uses, к is 40."
+        },
+        {
+          "text": "40",
+          "why": "That is its Glagolitic value, as in Codex Zographensis here. Cyrillic values follow Greek: к҃ is 20, and 40 is м҃."
+        },
+        {
+          "text": "None: к has no number in Cyrillic",
+          "why": "Letters taken from Greek keep the Greek values, and к, from κ, is 20. Some letters Greek lacks, such as б and ж, have none."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 5 (azbyka.ru, load-chapter/25457/0): а҃ 1, в҃ 2, г҃ 3, д҃ 4, є҃ 5, и҃ 8, і҃ 10, к҃ 20, м҃ 40, ѯ҃ 60, р҃ 100, у҃ 400, ѱ҃ 700; 11 to 19 put the units first (в҃і), from 21 on the tens come first",
+          "Leskien, Handbuch (1922), §1 letter table pp. 4–5 (archive.org, handbuchderaltb00leskuoft, page images) and §7 p. 9 (archive.org, handbuchderaltb00leskuoft, djvu text): each alphabet's number values side by side: Glagolitic ⰱ 2, ⰲ 3, ⰳ 4, ⰴ 5, ⰽ 40, ⰿ 60, ⱃ 100, ⱉ 700; Cyrillic в 2, г 3, д 4, е 5, і 10, к 20, м 40, ѯ 60, р 100, ѱ 700, and no value for б and ж",
+          "The data: Matthew 4:2: к҃ (3522474) in Zographensis, linked to the Greek τεσσεράκοντα (268088)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §5 (azbyka.ru): к҃ 20, м҃ 40, and a note that Cyrillic follows Greek while Glagolitic follows its own order"
+        ],
+        "date": "2026-12-20",
+        "hash": "3bfb472321d5192a"
+      }
+    },
+    {
+      "id": "check-ksi",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Today's text writes \"of Alexander\" as а҆леѯа́ндровꙋ. How do church readers say ѯ?",
+      "show": {
+        "c": "MARK 15",
+        "from": 21,
+        "ms": "marianus",
+        "mark": [
+          "marianus:550533"
+        ]
+      },
+      "review": {
+        "c": "MARK 15",
+        "t": "marianus:550533"
+      },
+      "options": [
+        {
+          "text": "ks",
+          "right": true,
+          "why": "ѯ, ksi, is ks, as Greek ξ is. Codex Marianus spells the two sounds with к and с, алексѧдровоу, since Glagolitic has no letter for them."
+        },
+        {
+          "text": "z, like з",
+          "why": "ѯ looks a little like з, but it is ksi, said ks."
+        },
+        {
+          "text": "ps",
+          "why": "That is ѱ, psi. ѯ, ksi, is ks."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѯ is said кс; Грамматический справочник, Орфография §7 (azbyka.ru, load-chapter/25457/0): ѯ in words from Greek",
+          "Изотов, Старославянский и церковнославянский языки (2001), §12 p. 21 and letter table pp. 15–16 (fonetika.philol.msu.ru, PDF): ѯ is кс; Glagolitic has no such letter",
+          "The data: Mark 15:21: алексѧдровоу (550533) in Marianus, а҆леѯа́ндровꙋ in today's text"
+        ],
+        "date": "2026-12-20",
+        "hash": "3fc8c30d30b23940"
+      }
+    },
+    {
+      "id": "check-psi",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do church readers say the ѱ of ѱало́мъ, \"psalm\"?",
+      "review": {
+        "l": "L05c137666a"
+      },
+      "options": [
+        {
+          "text": "ps, with the p said",
+          "right": true,
+          "why": "ѱ, psi, is ps, as Greek ψ is: ѱало́мъ is *psa-LOM*. Codex Marianus, written in Glagolitic, which has no such letter, spells \"psalms\" with п and с: п҃слъмѣхъ."
+        },
+        {
+          "text": "s, as in English *psalm*",
+          "why": "English leaves the p of *psalm* silent, but church readers say it: *psa-LOM*."
+        },
+        {
+          "text": "ks",
+          "why": "That is ѯ, ksi. ѱ, psi, is ps."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѱ is said пс; Грамматический справочник, Правила чтения (azbyka.ru, load-chapter/25457/0): every word is said as written",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): ѱ is in sound a compound of two consonants; §6.3: words are read as they are written",
+          "Изотов, Старославянский и церковнославянский языки (2001), §12 p. 21 (fonetika.philol.msu.ru, PDF): ѱ is пс",
+          "The data: today's ѱало́мъ, stressed on its second syllable; п҃слъмѣхъ in Marianus, Luke 24:44"
+        ],
+        "date": "2026-12-20",
+        "hash": "67f7122f875d1247"
+      }
+    },
+    {
+      "id": "check-izhitsa",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Today's text writes \"gospel\" as є҆ѵⷢ҇лїе, under a letter titlo. How do church readers say its ѵ?",
+      "review": {
+        "l": "Laf6c7b3987"
+      },
+      "options": [
+        {
+          "text": "v, since it follows е",
+          "right": true,
+          "why": "ѵ, izhitsa, is said v after а or е, and ee elsewhere, as in мѵ́ро, \"ointment\". Codex Marianus even writes в in this word: е҃внꙉлие."
+        },
+        {
+          "text": "ee, as in мѵ́ро",
+          "why": "That is how ѵ is said after other letters. After а or е it is v."
+        },
+        {
+          "text": "oo, like у",
+          "why": "ѵ looks a little like у, but it is izhitsa, which stands for Greek υ. Church readers say it ee, or v after а or е, as here."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, note *** (azbyka.ru, load-chapter/25457/0): ѵ is в after а and е, and и elsewhere; Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): є҆ѵⷢ҇лїе with a letter titlo",
+          "Изотов, Старославянский и церковнославянский языки (2001), §9 p. 20 (fonetika.philol.msu.ru, PDF): the same rule for ѵ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2.9 (azbyka.ru): the same rule for ѵ",
+          "The data: today's є҆ѵⷢ҇лїе (8 times) and мѵ́ро (5 times); е҃внꙉлие in Marianus"
+        ],
+        "date": "2026-12-20",
+        "hash": "cf40a72557ac3109"
+      }
+    },
+    {
+      "id": "check-uk",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Today's text writes оубо, \"therefore\", as ᲂу҆̀бо, with ᲂу at the start. How does it write the same sound inside or at the end of a word?",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523809"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523809"
+      },
+      "options": [
+        {
+          "text": "ꙋ",
+          "right": true,
+          "why": "Today's text writes ᲂу at the start of a word and ꙋ elsewhere, as in рꙋ́фовꙋ, \"of Rufus\", in [Mark 15:21](read:MARK.15.21@marianus). Both are said oo."
+        },
+        {
+          "text": "оу, as the old manuscripts do",
+          "why": "The old manuscripts write оу anywhere in a word. Today's text keeps the two-letter form only at the start."
+        },
+        {
+          "text": "у",
+          "why": "Church Slavonic uses у alone only as a number, у҃, 400."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Орфография §5 (azbyka.ru, load-chapter/25457/0): ᲂу at the start of a word, ꙋ in the middle and at the end, у alone only as the number 400 under a titlo",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §5 (azbyka.ru): у҃ is 400",
+          "The data: today's text has рꙋ́фовꙋ at Mark 15:21 and no у standing alone; the old texts write оу anywhere in a word"
+        ],
+        "date": "2026-12-20",
+        "hash": "8415b77661e01133"
+      }
+    }
+  ]
+}

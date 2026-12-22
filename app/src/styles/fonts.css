@@ -25,6 +25,15 @@
 }
 
 @font-face {
+  font-family: "Iskoni Glagolitic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/NotoSansGlagolitic.woff2") format("woff2");
+  unicode-range: U+2C00-2C5F, U+1E000-1E02F;
+}
+
+@font-face {
   font-family: "Gentium Plus";
   font-style: normal;
   font-weight: 400;
@@ -133,7 +142,7 @@
 }
 
 :root {
-  --font-old: "Iskoni Old", "Iskoni Plain", serif;
-  --font-today: "Iskoni Today", "Iskoni Plain", serif;
-  --font-plain: "Iskoni Plain", serif;
+  --font-old: "Iskoni Old", "Iskoni Plain", "Iskoni Glagolitic", serif;
+  --font-today: "Iskoni Today", "Iskoni Plain", "Iskoni Glagolitic", serif;
+  --font-plain: "Iskoni Plain", "Iskoni Glagolitic", serif;
 }

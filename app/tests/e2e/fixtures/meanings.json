@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "words": {
+    "L18ab257755": {
+      "short": "father",
+      "more": "Of a human father, and of God as Father, as in *Отьче нашь*, \"our Father\".",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "62d4d754223e47d9"
+      }
+    }
+  }
+}

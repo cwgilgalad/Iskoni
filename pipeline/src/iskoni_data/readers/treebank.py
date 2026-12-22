@@ -160,6 +160,19 @@ def read_spellings(path: Path) -> Iterator[tuple[str, str, str]]:
             el.clear()
 
 
+def read_lemmas(path: Path) -> set[tuple[str, str]]:
+    """(lemma, part of speech) of every dictionary word of a treebank file."""
+    found = set()
+    for _, el in ET.iterparse(path):
+        if el.tag == "token":
+            if el.get("empty-token-sort") is None and el.get("lemma"):
+                found.add((cyrillic(el.get("lemma")), el.get("part-of-speech", "")))
+            el.clear()
+        elif el.tag == "sentence":
+            el.clear()
+    return found
+
+
 def read_source_info(path: Path) -> TextInfo:
     """The header fields of the file's first <source>: title, license, editors and so on."""
     depth = 0

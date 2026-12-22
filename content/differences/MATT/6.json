@@ -1,0 +1,702 @@
+{
+  "schema": 1,
+  "chapter": "MATT 6",
+  "verses": {
+    "MATT 6.9": [
+      {
+        "n": [
+          "MATT.6.9:1"
+        ],
+        "o": [
+          "zogr:3523808"
+        ],
+        "t": "words",
+        "text": "Two words for \"thus\": the old text has тако, today's си́це. Both render οὕτως, the Greek word that stands here both in Tischendorf's text, to which the old words are linked, and in the Patriarchal Text, shown beside the verse.",
+        "more": "сице is an old word too: Codex Marianus has it, as in [John 21:1](read:JOHN.21.1@marianus), where it also renders οὕτως.",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: тако in Zographensis and Marianus, си́це in today's text; οὕτως in the Tischendorf Greek (269712) and Οὕτως in the Patriarchal Text (public/text/MATT/6.json); сице for οὕτως in Marianus, John 21:1",
+            "Leskien, Handbuch (1922), Glossar pp. 330 and 338, s.v. сице and тако (archive.org, handbuchderaltb00leskuoft, djvu text): both mean \"so\"",
+            "Православная энциклопедия, s.v. Книжная справа (pravenc.ru/text/1841566.html): the wording of the books was corrected again and again",
+            "Writer's question 5: revisions is the right section, since one word gives way to another of the same meaning; the note rightly says that сице is old too and claims no date or reviser for the change"
+          ],
+          "date": "2026-12-20",
+          "hash": "f120b70dccb60af4"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:2",
+          "MATT.6.9:4",
+          "MATT.6.9:7",
+          "MATT.6.9:8",
+          "MATT.6.9:13",
+          "MATT.6.9:14"
+        ],
+        "o": [
+          "zogr:3523809",
+          "zogr:3523812",
+          "zogr:3523815",
+          "zogr:3523816",
+          "zogr:3523822",
+          "zogr:3523823"
+        ],
+        "is": "accents",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the six pairs: оубо / ᲂу҆̀бо, вꙑ / вы̀, ꙇже / и҆́же, еси / є҆сѝ, ꙇмѧ / и҆́мѧ, твое / твоѐ; they differ only in accents, breathings and letter shapes, which common:accents names",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): accents and breathings, the latter not said"
+          ],
+          "date": "2026-12-20",
+          "hash": "bbd15a4991231533"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:3"
+        ],
+        "o": [
+          "zogr:3523810",
+          "zogr:3523811"
+        ],
+        "is": "sia",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: молите сѧ (3523810, 3523811) in Zographensis, моли́тесѧ in today's text, the same form of the same verb",
+            "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): сѧ is the short reflexive pronoun, which leans on the word before it"
+          ],
+          "date": "2026-12-20",
+          "hash": "a49d77a4c6af639c"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:5"
+        ],
+        "o": [
+          "zogr:3523813"
+        ],
+        "t": "sound",
+        "text": "Both texts write \"Father\" short, under a titlo: Ѡ҃че and ѻ҆́ч҃е. Written out, the old word is Отьче and today's is ѻ҆́тче: the short vowel ь was lost in speech, and today's text leaves it out.",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Ѡ҃че, reading form Отьче (status corpus), and ѻ҆́ч҃е; today's text has ѻ҆́тче in full in Luke 15:21",
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь fell silent at the ends of words and in open syllables inside them, while scribes went on writing them at word ends",
+            "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): the vocative отьче",
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped"
+          ],
+          "date": "2026-12-20",
+          "hash": "449ab4a18ef8c651"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:6"
+        ],
+        "o": [
+          "zogr:3523814"
+        ],
+        "t": "sound",
+        "text": "The same word, \"our\", with another letter at the end. ш was soft in the old language, and ь follows it; in church reading ш is hard, and today's text writes ъ. Church readers say neither letter at the end of a word.",
+        "more": "Codex Marianus already writes нашъ in this verse.",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 p. 18 (fonetika.philol.msu.ru, PDF): ш was soft in the old language, with ь after it, and is hard in Church Slavonic, with ъ, in this very word; ъ and ь at the end are written but not said",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): ъ and ь no longer have sounds of their own and only mark the consonant before them as hard or soft",
+            "The data: нашь in Zographensis, нашъ in Marianus and на́шъ in today's text, Matthew 6:9"
+          ],
+          "date": "2026-12-20",
+          "hash": "2776327674cc761b"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:10"
+        ],
+        "o": [
+          "zogr:3523818"
+        ],
+        "t": "sound",
+        "text": "The same word, \"in the heavens\". The old text has it in full, with an ending of its own, -ехъ; today's text writes it short, under a titlo, with -ѣхъ, the ending of words such as дѣло, \"work\": written out, небесѣ́хъ. Church readers say ѣ like е, so the two sound alike.",
+        "more": "дѣло has this ending in the old manuscripts too: дѣлѣхъ, \"in the works\".",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §§46–48 pp. 72–73 (archive.org, handbuchderaltb00leskuoft, page images): небо, stem небес-, has its own locative plural in -ьхъ, written -ехъ; nouns of this class pass over to the о-class; §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): the о-class ending -ѣхъ, as in лѣтѣхъ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §43 with its note on neuters (azbyka.ru): -ѣхъ in the locative plural, with небесѣ́хъ as an example",
+            "Изотов, Старославянский и церковнославянский языки (2001), §5 p. 19 (fonetika.philol.msu.ru, PDF): church readers say ѣ like е",
+            "The data: небесехъ in Zographensis, нб҃сѣ́хъ in today's text, which has небесѣ́хъ in full once and дѣ́лѣхъ 9 times; дѣлѣхъ in the Sinai Psalter 10 times, as in Psalm 9:17",
+            "Writer's question 2: the text is right that the ending itself changed, and it says that the two sound alike, so sounds, which treats ѣ, is the best section for it"
+          ],
+          "date": "2026-12-20",
+          "hash": "c78a21c3a2f909d0"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.9:12"
+        ],
+        "o": [
+          "zogr:3523820",
+          "zogr:3523821"
+        ],
+        "t": "sound",
+        "text": "Both texts write \"hallowed be\" short, under a titlo: с҃титъ сѧ and ст҃и́тсѧ. Today's text joins сѧ to the verb, and leaves out the short vowel ъ that now stands inside the word, since it was lost in speech.",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: с҃титъ сѧ and ст҃и́тсѧ, both under a titlo and the same form of the same verb",
+            "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь fell silent at the ends of words and in open syllables inside them, while scribes went on writing them at word ends",
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ was dropped inside a word"
+          ],
+          "date": "2026-12-20",
+          "hash": "83a1056968283487"
+        }
+      }
+    ],
+    "MATT 6.10": [
+      {
+        "n": [
+          "MATT.6.10:2"
+        ],
+        "o": [
+          "zogr:3523825"
+        ],
+        "is": "prii",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: придетъ (3523825) and прїи́детъ, the same word; the note on при- and ити fits: the old texts write one и before д in every form of this verb"
+          ],
+          "date": "2026-12-20",
+          "hash": "82ef4c5ece22183c"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.10:3"
+        ],
+        "o": [
+          "zogr:3523826"
+        ],
+        "is": "tsar",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: ц҃рствие (3523826, shown as цѣсарествие) and црⷭ҇твїе, the same noun with and without the longer stem; the link to the note on цѣсарь and царь is the right one",
+            "Leskien, Handbuch (1922), Glossar p. 346: цѣсарь, цѣсарьствиѥ (archive.org, handbuchderaltb00leskuoft, page images)"
+          ],
+          "date": "2026-12-20",
+          "hash": "966182917ff03b1d"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.10:4",
+          "MATT.6.10:9",
+          "MATT.6.10:12",
+          "MATT.6.10:14"
+        ],
+        "o": [
+          "zogr:3523827",
+          "zogr:3523832",
+          "zogr:3523835",
+          "zogr:3523837"
+        ],
+        "is": "accents",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: твое, ꙗко, и and земли against твоѐ, ꙗ҆́кѡ, и҆ and землѝ: only accents, breathings and letter shapes differ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §3 (azbyka.ru): accents and breathings"
+          ],
+          "date": "2026-12-20",
+          "hash": "27b151949589c70a"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.10:6"
+        ],
+        "o": [
+          "zogr:3523829"
+        ],
+        "is": "nasals",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: бѫдетъ and бꙋ́детъ: ѫ against ꙋ is the only difference besides the accent",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): [ǫ] became [u]"
+          ],
+          "date": "2026-12-20",
+          "hash": "48e45b46eed22c97"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.10:7",
+          "MATT.6.10:8"
+        ],
+        "o": [
+          "zogr:3523830",
+          "zogr:3523831"
+        ],
+        "is": "ya",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: волꙗ and твоꙗ against во́лѧ and твоѧ̀: ꙗ against ѧ, neither of them at the start of a word",
+            "Плетнева and Кравецкий, Церковнославянский язык, Орфография §6 (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-20",
+          "hash": "e1193935f087405c"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.10:11"
+        ],
+        "o": [
+          "zogr:3523834"
+        ],
+        "is": "titlo",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: небеси, in full in Zographensis, against нб҃сѝ under a titlo",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-20",
+          "hash": "810cff7e2623a94b"
+        }
+      }
+    ],
+    "MATT 6.11": [
+      {
+        "n": [
+          "MATT.6.11:1",
+          "MATT.6.11:4",
+          "MATT.6.11:5",
+          "MATT.6.11:6"
+        ],
+        "o": [
+          "zogr:3523838",
+          "zogr:3523841",
+          "zogr:3523842",
+          "zogr:3523843"
+        ],
+        "is": "accents",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: хлѣбъ, даждь, намъ and днесь in Zographensis against хлѣ́бъ, да́ждь, на́мъ and дне́сь in today's text: only the accents differ"
+          ],
+          "date": "2026-12-22",
+          "hash": "9284b955b187f36b"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.11:2"
+        ],
+        "o": [
+          "zogr:3523839"
+        ],
+        "t": "sound",
+        "text": "The same word, \"our\", with another letter at the end, as in verse 9: ш was soft in the old language, and ь follows it; today's text writes ъ. Church readers say neither letter at the end of a word.",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §17, 4 p. 28 (archive.org, handbuchderaltb00leskuoft, djvu text): after ш and the other soft consonants several manuscripts already replace an old ь with ъ, with the word нашъ as the example",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): in today's Church Slavonic ъ and ь have no syllable of their own and only mark the consonant before them as hard or soft",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, notes * and ** (azbyka.ru): no sound is given for ъ and ь",
+            "The data: нашь in Zographensis and на́шъ in today's text, Matthew 6:9 and 6:11; story section sounds tells of final ъ"
+          ],
+          "date": "2026-12-22",
+          "hash": "9a5f913efd362cf6"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.11:3"
+        ],
+        "o": [
+          "zogr:3523840"
+        ],
+        "t": "words",
+        "text": "Two renderings of the rare Greek word ἐπιούσιον, \"daily\". Codex Zographensis has настоѩшт, \"present\", from the verb of настоитъ, \"is at hand\": bread for the present day. The word is cut short because the letters after it were erased. Over them a later hand wrote only an ending, in Cyrillic, to make it the word that Codex Marianus has in Luke's prayer, насѫштънꙑ, as the edition's note says; so \"present\" is a reading of a damaged word. Today's насꙋ́щный is built like the Greek word, на for ἐπί and сꙋщ-, \"being\", for οὐσία.",
+        "more": "**One word, three translations.** Codex Marianus has a third: хлѣбъ нашъ наставъшааго дьне ([Matthew 6:11](read:MATT.6.11@marianus)), \"our bread of the day that has come\", as if the Greek were ἡ ἐπιοῦσα, \"the coming day\". The word of today's text is old too: Codex Marianus has насѫштънꙑ in Luke's prayer ([Luke 11:3](read:LUKE.11.3@marianus)). The Greek word is hardly found outside this prayer, and its meaning has been argued over since the early Church: bread for today, for the day to come, or needed to live.",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Jagić, Quattuor evangeliorum codex glagoliticus olim Zographensis (1879), p. 5, text of Matth. 6.11 and its note (after настоꙗшт, over erased Glagolitic letters, a later hand wrote ънꙑ in Cyrillic so that the word would read насѫштьнꙑ) (archive.org quattuorevangeli00jagiuoft, page image)",
+            "Miklosich, Lexicon palaeoslovenico-graeco-latinum, p. 414 s.v. настоꙗти (imminere, adesse; настоꙗ = παρών) and s.v. настати (adesse; хлѣбъ нашъ наставъшааго дьне = τὸν ἐπιούσιον), p. 415 s.v. насѫштьнъ (ἐπιούσιος) (archive.org miklosic-lexicon-palaeoslovenico-graeco-latinum, page images n435-n436)",
+            "Дьяченко, Полный церковно-славянский словарь, s.v. Настоитъ (наступаетъ, приближается) and Насущный (ἐπιούσιος, нужный для существованія; Матѳ. 6, 11, Лук. 11, 3) (archive.org B-001-027-578-ALL, djvu text)",
+            "Православная энциклопедия, s.v. «Отче наш», section II. ἐπιούσιος (pravenc.ru/text/2581755.html): the word occurs only in this prayer; readings as ἐπι + οὐσία (needed for existence), for the current day, and for the coming day from ἡ ἐπιοῦσα; interpreted since Origen and Jerome",
+            "Data: zogr MATT 6.11 настоѩшт (lemma настоꙗти, Greek ἐπιούσιον); marianus MATT 6.11 наставъшааго дьне and LUKE 11.3 насѫштънꙑ; Elizabeth MATT 6.11 word 3; link pair by hand, type words",
+            "KJV (ebible.org eng-kjv2006), Matthew 6:11 (daily bread)"
+          ],
+          "date": "2026-12-22",
+          "hash": "2137a40829ad27ea"
+        }
+      }
+    ],
+    "MATT 6.12": [
+      {
+        "n": [
+          "MATT.6.12:1",
+          "MATT.6.12:3",
+          "MATT.6.12:5",
+          "MATT.6.12:6",
+          "MATT.6.12:7",
+          "MATT.6.12:8"
+        ],
+        "o": [
+          "zogr:3523844",
+          "zogr:3523846",
+          "zogr:3523848",
+          "zogr:3523849",
+          "zogr:3523850",
+          "zogr:3523851"
+        ],
+        "is": "accents",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: и, намъ, ꙗко, and мꙑ with the other words of the group in Zographensis against their partners in today's Matthew 6:12: they differ only in accents, breathings and letter shapes"
+          ],
+          "date": "2026-12-22",
+          "hash": "7093c01face13ed2"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.12:2",
+          "MATT.6.12:9"
+        ],
+        "o": [
+          "zogr:3523845",
+          "zogr:3523852"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"forgive\", ἀφίημι in Greek. The old text has отъпоустити and отъпоущати, \"to let go\"; today's has ѡ҆ста́вити and ѡ҆ставлѧ́ти, \"to leave\". Both make one verb for a single act, \"forgive us\", and another for what is done again and again, \"as we forgive\".",
+        "more": "оставити is old too: Codex Marianus has остави in Luke's prayer ([Luke 11:4](read:LUKE.11.4@marianus)).",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), Glossar p. 325, s.v. отъпоустити, and p. 333, s.v. оставити (archive.org, handbuchderaltb00leskuoft, page images)",
+            "The data: отъпоусти and отъпоуштаемъ in Zographensis against ѡ҆ста́ви and ѡ҆ставлѧ́емъ, for ἄφες and ἀφήκαμεν or ἀφίεμεν; остави in Marianus, Luke 11:4",
+            "Православная энциклопедия, s.v. Отче наш (pravenc.ru/text/2581755.html): the petition about debts and its Greek verb"
+          ],
+          "date": "2026-12-22",
+          "hash": "ad6b22efe7f7a14b"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.12:4",
+          "MATT.6.12:10"
+        ],
+        "o": [
+          "zogr:3523847",
+          "zogr:3523853"
+        ],
+        "is": "liquid",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §19 II pp. 34–35 (archive.org, handbuchderaltb00leskuoft, djvu text): words of the длъгъ kind, where the vowel stood before the liquid",
+            "The data: дльгꙑ and дльжьникомъ in Zographensis against до́лги and должникѡ́мъ in today's text, so the common note fits these two words"
+          ],
+          "date": "2026-12-22",
+          "hash": "7d6c707a1599af5a"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.12:11"
+        ],
+        "o": [
+          "zogr:3523854"
+        ],
+        "t": "sound",
+        "text": "The same form, \"our\", with another letter after ш: нашимъ is today's на́шымъ. In today's spelling ы after ш marks the plural here, where the singular has и. The two sound alike.",
+        "story": "sounds",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 a (azbyka.ru): after ж, ш and their like ы is written in the plural and dual only to tell the cases apart, на́шимъ singular and на́шымъ plural, and is said as и",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 9, II, notes under Таблица 23 (azbyka.ru): и and ы after these consonants tell forms apart",
+            "The data: нашимъ (3523854) dative plural, against на́шымъ"
+          ],
+          "date": "2026-12-22",
+          "hash": "729344e4885fd812"
+        }
+      }
+    ],
+    "MATT 6.13": [
+      {
+        "n": [
+          "MATT.6.13:1",
+          "MATT.6.13:4",
+          "MATT.6.13:6",
+          "MATT.6.13:8",
+          "MATT.6.13:12",
+          "MATT.6.13:13",
+          "MATT.6.13:16",
+          "MATT.6.13:17",
+          "MATT.6.13:18",
+          "MATT.6.13:22"
+        ],
+        "o": [
+          "zogr:3523855",
+          "zogr:3523858",
+          "zogr:3523860",
+          "zogr:3523862",
+          "zogr:3523866",
+          "zogr:3523867",
+          "zogr:3523870",
+          "zogr:3523871",
+          "zogr:3523872",
+          "zogr:3523877"
+        ],
+        "is": "accents",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/differences/common.json, note accents: stress accents, breathings, and ѡ for о",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки (azbyka.ru, load-chapter/25457/0): accents, and a breathing over a vowel at the start of a word",
+            "The data: the ten Zographensis words of the pair (3523855 to 3523877) match today's words 1, 4, 6, 8, 12, 13, 16, 17, 18 and 22 of MATT 6.13 letter for letter but for accents, breathings, a capital and ѡ for о"
+          ],
+          "date": "2026-12-22",
+          "hash": "46d8095a5c72602c"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:3",
+          "MATT.6.13:7",
+          "MATT.6.13:20"
+        ],
+        "o": [
+          "zogr:3523857",
+          "zogr:3523861",
+          "zogr:3523874"
+        ],
+        "is": "jers",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь were lost in many places, with о and е where the syllable was closed",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): in today's Church Slavonic ъ and ь are no longer vowels",
+            "The data: въведи, нъ and въ in Zographensis against the words with о, or with no vowel, in today's Matthew 6:13"
+          ],
+          "date": "2026-12-22",
+          "hash": "6ebabb137220bced"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:9"
+        ],
+        "o": [
+          "zogr:3523863"
+        ],
+        "t": "forms",
+        "text": "Two forms for \"us\" as the object. The old text has the accusative, нꙑ; today's text uses the genitive, на́съ, as it often does for persons.",
+        "more": "The old text has the genitive earlier in the verse, не въведи насъ, because the verb there is denied: after не the object stands in the genitive.",
+        "story": "recensions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): accusative plural нꙑ, or the genitive насъ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §47 (azbyka.ru): today's accusative is ны̀ or на́съ, so \"often\" is right; §133: a genitive object with a denied verb",
+            "The data: Zographensis, Matthew 6:13: насъ (3523858) genitive with не въведи, нꙑ (3523863) accusative with избави; today's text has на́съ in both places"
+          ],
+          "date": "2026-12-22",
+          "hash": "49300562599c7d03"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:10"
+        ],
+        "o": [
+          "zogr:3523864"
+        ],
+        "is": "ot",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §1 (azbyka.ru) and Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru): ѿ is called and said от",
+            "The data: отъ (3523864) in Zographensis, ѿ in today's text"
+          ],
+          "date": "2026-12-22",
+          "hash": "12402c9a10b8a4f7"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:11"
+        ],
+        "o": [
+          "zogr:3523865"
+        ],
+        "t": "words",
+        "text": "Two renderings of τοῦ πονηροῦ, \"evil\" or \"the evil one\". The old неприꙗзнь is a noun, \"evil\", and is a name for the devil too. Today's лꙋка́вагѡ is an adjective, \"the crafty, the wicked\", and can mean the evil one or evil itself.",
+        "more": "The old text has неприꙗзнь for the devil in [Matthew 4:1](read:MATT.4.1@zogr), where the Greek has διάβολος.",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922, 5th ed.), Glossar p. 307, s.v. неприꙗзнь (archive.org, handbuchderaltb00leskuoft, page images): evil, and the devil; pp. 300–301, s.v. лѫкавъ: an adjective, also used for the Evil One",
+            "The data: неприꙗзни (3523865) for τοῦ πονηροῦ; Zographensis, Matthew 4:1, неприꙗзнь for διάβολος",
+            "Православная энциклопедия, s.v. Отче наш (pravenc.ru/text/2581755.html), part IV of the commentary: the Greek word can be neuter, \"evil\", or masculine, \"the evil one\""
+          ],
+          "date": "2026-12-22",
+          "hash": "f6dd9ff5bbc24971"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:14"
+        ],
+        "o": [
+          "zogr:3523868"
+        ],
+        "is": "est",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): є҆́сть and сꙋ́ть, but бꙋ́детъ and бꙋ́дꙋтъ",
+            "The data: естъ (3523868) against є҆́сть; the old texts write естъ about 750 times and есть about 9"
+          ],
+          "date": "2026-12-22",
+          "hash": "be468db64b2d3545"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:15"
+        ],
+        "o": [
+          "zogr:3523869"
+        ],
+        "is": "tsar",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: ц҃рствие (3523869) in Zographensis, whose reading form is spelled out, against today's црⷭ҇твїе, the same noun; the link to the common note on this family of words is the right one",
+            "Leskien, Handbuch (1922, 5th ed.), Glossar p. 346, s.vv. цѣсарь and цѣсарьствиѥ (archive.org, handbuchderaltb00leskuoft, djvu text)"
+          ],
+          "date": "2026-12-22",
+          "hash": "4f1c28ace1251584"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:21"
+        ],
+        "o": [
+          "zogr:3523875"
+        ],
+        "t": "forms",
+        "text": "Both texts say \"for ever\". Today's text has the plural, вѣ́ки, word for word \"into the ages\", as Codex Marianus has: вь вѣкꙑ. Codex Zographensis has вѣк without an ending, which the treebank reads as the singular, \"into the age\". The edition brackets it, because a later hand erased the word there to write вѣкꙑ.",
+        "story": "recensions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Jagić, Quattuor evangeliorum codex glagoliticus olim Zographensis (1879), p. 5, text and note (archive.org, quattuorevangeli00jagiuoft, page image): the codex first had въ вѣк вѣкомъ; a corrector erased the bracketed letters and added ꙑ to make въ вѣкꙑ",
+            "Leskien, Handbuch (1922), Glossar p. 278 s.v. вѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text): въ вѣкъ singular and въ вѣкꙑ plural",
+            "The data: Zographensis вѣк (3523875) tagged accusative singular; Marianus вь вѣкꙑ; today's word 21, MATT.6.13:21, plural",
+            "King James Version (ebible.org eng-kjv2006), Matthew 6:13: \"for ever\""
+          ],
+          "date": "2026-12-22",
+          "hash": "0955d9457d0dcfff"
+        }
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3523876"
+        ],
+        "t": "text",
+        "text": "Codex Zographensis adds \"of ages\", for \"for ever and ever\". Part of the word was erased, and the edition gives the erased letters after a bracket. Today's text has only \"for ever\", like Codex Marianus and the Patriarchal Text, the Greek shown beside the verse: εἰς τοὺς αἰῶνας.",
+        "story": "revisions",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Jagić, Quattuor evangeliorum codex glagoliticus olim Zographensis (1879), p. 5, text and note (archive.org, quattuorevangeli00jagiuoft, page image): въ (вѣк) вѣк(омъ), the first hand's въ вѣк вѣкомъ, the bracketed letters erased",
+            "Leskien, Handbuch (1922), Glossar p. 278 s.v. вѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text): вѣкомъ dative plural in въ вѣкꙑ вѣкомъ",
+            "The data: Zographensis вѣк[омъ (3523876); Marianus вь вѣкꙑ only; today's text has no second word; the Greek beside the verse (Antoniades, Patriarchal Text) ends εἰς τοὺς αἰῶνας"
+          ],
+          "date": "2026-12-22",
+          "hash": "699ff352dbdd9672"
+        }
+      },
+      {
+        "n": [
+          "MATT.6.13:19"
+        ],
+        "o": [
+          "zogr:3523873"
+        ],
+        "t": "marks",
+        "text": "The same word, \"glory\", слава. Codex Zographensis writes its в small, above the line, as the edition records it; the treebank's spelling с҃лав, which this app shows, stands for that writing. Today's text writes the word in full, with an accent.",
+        "story": "marks",
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Jagić, Quattuor evangeliorum codex glagoliticus olim Zographensis (1879), p. 5, note to Matth. 6.13 (слава written so that its в stands small above сла) (archive.org quattuorevangeli00jagiuoft, page image)",
+            "Data: zogr:3523873 ms с҃лав, reading form слава with status rule, so the public app shows с҃лав (app/src/lib/shown.ts); Elizabeth MATT 6.13 word 19 written in full with an accent; link pair by hand, type marks"
+          ],
+          "date": "2026-12-22",
+          "hash": "d0b2f37b07d12e9d"
+        }
+      }
+    ]
+  }
+}

@@ -50,7 +50,7 @@ export interface Catalog {
 }
 
 /**
- * One chapter of the course: content/course/NN.json. CC BY-SA 4.0, ours. A chapter's lesson, the forms its reading adds to review, its exercises and its check. Each lesson, exercise and check item carries its status: drafts show only in the review build. Data is named by id only: lemma ids, token ids and chapter keys.
+ * One chapter of the course: content/course/NN.json. CC BY-SA 4.0, ours. A chapter's lesson, its guide notes, the forms its reading adds to review, its exercises and its check. Each lesson, guide note, exercise and check item carries its status: drafts show only in the review build. Data is named by id only: lemma ids, token ids and chapter keys.
  */
 export interface CourseChapter {
   schema: 1;
@@ -68,6 +68,10 @@ export interface CourseChapter {
        */
       refs: string[];
       date: string;
+      /**
+       * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
     };
     /**
      * @minItems 1
@@ -107,6 +111,30 @@ export interface CourseChapter {
              * @minItems 1
              */
             rows: string[][];
+            /**
+             * what the cells are, so that the build checks each against the data's forms; a null row or column holds labels
+             */
+            forms?: {
+              l?: string;
+              rows?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+              cols?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+            };
           };
         }
       | {
@@ -131,6 +159,57 @@ export interface CourseChapter {
     )[];
   };
   /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  /**
+   * one note for each reading of the chapter: a small task on the reading screen. Answers are words of the passage, and are revealed with their explanation
+   */
+  guide?: {
+    c: string;
+    from: number;
+    to?: number;
+    ms: "marianus" | "zogr" | "psal-sin";
+    /**
+     * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+     */
+    text: string;
+    /**
+     * @minItems 1
+     */
+    answers?: string[];
+    /**
+     * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+     */
+    grammar?: {
+      [k: string]: string;
+    };
+    /**
+     * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+     */
+    why?: string;
+    status: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+      /**
+       * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
+    };
+  }[];
+  /**
    * words of the reading that join review as form cards when the reading is marked read
    */
   forms?: {
@@ -153,6 +232,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -221,6 +304,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -299,6 +386,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -361,6 +452,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -431,6 +526,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -487,6 +586,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -542,6 +645,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -610,6 +717,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -688,6 +799,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -750,6 +865,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -820,6 +939,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -876,6 +999,10 @@ export interface CourseChapter {
            */
           refs: string[];
           date: string;
+          /**
+           * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+           */
+          hash: string;
         };
         /**
          * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
@@ -999,6 +1126,158 @@ export interface CourseWords {
 }
 
 /**
+ * Differences that recur: content/differences/common.json. CC BY-SA 4.0, ours. Explanations shared by differences of many verses, by id, such as the accents and breathings of a verse. Each carries its status: drafts show only in the review build.
+ */
+export interface DifferencesCommon {
+  schema: 1;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  notes: {
+    [k: string]: {
+      /**
+       * the five types of difference: Sound and spelling, Marks, Forms, Words, Text
+       */
+      t: "sound" | "marks" | "forms" | "words" | "text";
+      /**
+       * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+       */
+      text: string;
+      /**
+       * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+       */
+      more?: string;
+      /**
+       * a section of the story of the language (content/story.json)
+       */
+      story: string;
+      status: "draft" | "ai-checked" | "checked";
+      /**
+       * who checked the item, when, and against what
+       */
+      checked?: {
+        by: "ai" | "specialist";
+        name?: string;
+        /**
+         * @minItems 1
+         */
+        refs: string[];
+        date: string;
+        /**
+         * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+         */
+        hash: string;
+      };
+    };
+  };
+}
+
+/**
+ * The chapters that have differences: content/differences/index.json. CC BY-SA 4.0, ours. Which chapters have a differences file, so that the reader asks only for those that exist.
+ */
+export interface DifferencesIndex {
+  schema: 1;
+  chapters: string[];
+}
+
+/**
+ * Differences between old and today's words in one chapter: content/differences/<BOOK>/<n>.json. CC BY-SA 4.0, ours. The numbered differences of a chapter's verses, each a set of today's and old words named by id, with a type, a short explanation and the section of the story that accounts for it, or the id of a common note that has these. Keyed by the first verse of the links unit. Each carries its status: drafts show only in the review build.
+ */
+export interface DifferencesChapter {
+  schema: 1;
+  chapter: string;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  verses: {
+    /**
+     * @minItems 1
+     */
+    [k: string]: (
+      | {
+          /**
+           * today's word ids
+           */
+          n: string[];
+          /**
+           * old word ids
+           */
+          o: string[];
+          /**
+           * the five types of difference: Sound and spelling, Marks, Forms, Words, Text
+           */
+          t: "sound" | "marks" | "forms" | "words" | "text";
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          text: string;
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          more?: string;
+          /**
+           * a section of the story of the language (content/story.json)
+           */
+          story: string;
+          status: "draft" | "ai-checked" | "checked";
+          /**
+           * who checked the item, when, and against what
+           */
+          checked?: {
+            by: "ai" | "specialist";
+            name?: string;
+            /**
+             * @minItems 1
+             */
+            refs: string[];
+            date: string;
+            /**
+             * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+             */
+            hash: string;
+          };
+        }
+      | {
+          /**
+           * today's word ids
+           */
+          n: string[];
+          /**
+           * old word ids
+           */
+          o: string[];
+          is: string;
+          status: "draft" | "ai-checked" | "checked";
+          /**
+           * who checked the item, when, and against what
+           */
+          checked?: {
+            by: "ai" | "specialist";
+            name?: string;
+            /**
+             * @minItems 1
+             */
+            refs: string[];
+            date: string;
+            /**
+             * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+             */
+            hash: string;
+          };
+        }
+    )[];
+  };
+}
+
+/**
  * Today's words of one chapter: data/ponomar/elis/<BOOK>/<n>.json. GPL-3.0. The Elizabeth Bible, one unit per group of its verse map, in order. Optional fields are left out when empty.
  */
 export interface ElisChapter {
@@ -1104,10 +1383,14 @@ export interface Headwords {
   today: {
     [k: string]: string;
   };
+  /**
+   * The lemma ids whose headword is a word of a checked unit of today's words (data-src/treebank/today): the app prints today's headword only for these. The rest show the old headword.
+   */
+  checked: string[];
 }
 
 /**
- * Dictionary words: data/treebank/lexicon.json. CC BY-NC-SA 4.0. One entry per lemma and part of speech of the manuscripts. Optional fields are left out when empty.
+ * Dictionary words: data/treebank/lexicon.json. CC BY-NC-SA 4.0. One entry per lemma and part of speech of the manuscripts, and of today's words that only Codex Suprasliensis has. Optional fields are left out when empty.
  */
 export interface Lexicon {
   schema: 1;
@@ -1125,6 +1408,9 @@ export interface Lexicon {
        * part of speech
        */
       p: string;
+      /**
+       * how many words of the manuscripts; 0 for a word of today's text they lack
+       */
       freq: number;
       /**
        * 1 = most frequent
@@ -1138,12 +1424,16 @@ export interface Lexicon {
        * the Greek lemma it usually translates
        */
       usually?: string;
+      /**
+       * the text of the treebank that has the word, when the manuscripts lack it
+       */
+      src?: "supr";
     };
   };
 }
 
 /**
- * Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json. CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. Optional fields are left out when empty.
+ * Links between old and today's words in one chapter: data/treebank/links/<BOOK>/<n>.json. CC BY-NC-SA 4.0. One unit per set of verses linked together: the read manuscript's words and the Elizabeth Bible's words, referred to by id only. A unit made by hand (data-src/treebank/today) carries its status and check. Optional fields are left out when empty.
  */
 export interface LinksChapter {
   schema: 1;
@@ -1164,26 +1454,92 @@ export interface LinksChapter {
       o: string[];
       n: string[];
       t: "same" | "marks" | "sound" | "forms" | "words" | "text";
-      by: "rule" | "suggested";
+      by: "rule" | "suggested" | "hand";
       s: number;
     }[];
     /**
-     * today's word id -> the grammar its linked old word carries over. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says
+     * present when the unit has hand work (data-src/treebank/today); a unit without it is a draft
+     */
+    status?: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+      /**
+       * the unit's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
+    };
+    /**
+     * today's word id -> its grammar. Carried grammar is a draft until a reviewer checks it: it is the old word's, and fits today's word only as far as the pair's type says. A unit with hand work gives every word its own
      */
     tags?: {
+      /**
+       * from is the old word the grammar comes from, and is left out for a today's word with no old match
+       */
       [k: string]: {
         l: string;
         p: string;
         m: string;
-        from: string;
+        from?: string;
         s: number;
         /**
-         * the type of the pair the grammar came from; forms (another form of the word) and words (another word) mean the grammar carried over is a guess to flag
+         * the type of the pair the word is in; on carried grammar, forms (another form of the word) and words (another word) mean it is a guess to flag; text means no old word matches
          */
-        t: "same" | "marks" | "sound" | "forms" | "words";
+        t: "same" | "marks" | "sound" | "forms" | "words" | "text";
       };
     };
   }[];
+}
+
+/**
+ * Checked meanings of the course's words: content/meanings.json. CC BY-SA 4.0, ours. A short English meaning for a dictionary word, by lemma id, and a longer note where its senses need one, written from the Greek and the contexts and never copied from a dictionary. Each carries its status: drafts show only in the review build.
+ */
+export interface Meanings {
+  schema: 1;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  words: {
+    [k: string]: {
+      /**
+       * the main sense in plain English, at most 40 characters
+       */
+      short: string;
+      /**
+       * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+       */
+      more?: string;
+      status: "draft" | "ai-checked" | "checked";
+      /**
+       * who checked the item, when, and against what
+       */
+      checked?: {
+        by: "ai" | "specialist";
+        name?: string;
+        /**
+         * @minItems 1
+         */
+        refs: string[];
+        date: string;
+        /**
+         * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+         */
+        hash: string;
+      };
+    };
+  };
 }
 
 /**
@@ -1343,5 +1699,184 @@ export interface SearchShard {
      * @minItems 1
      */
     [k: string]: string[];
+  };
+}
+
+/**
+ * The story of the language: content/story.json. CC BY-SA 4.0, ours. The sections of the story of the language, in a fixed order, each a heading and lessons' blocks with its own status. It describes rather than takes sides. Drafts show only in the review build.
+ */
+export interface Story {
+  schema: 1;
+  title: string;
+  /**
+   * Slavonic words this file uses that the data's texts lack, and why
+   */
+  cited?: {
+    text: string;
+    why: string;
+  }[];
+  /**
+   * @minItems 1
+   */
+  sections: {
+    /**
+     * names the section's anchor, and the target of story:<id> links
+     */
+    id: string;
+    /**
+     * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+     */
+    h: string;
+    /**
+     * @minItems 1
+     */
+    blocks: (
+      | {
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          h: string;
+        }
+      | {
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          p: string;
+        }
+      | {
+          /**
+           * @minItems 1
+           *
+           * Items: text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          ul: string[];
+        }
+      | {
+          table: {
+            /**
+             * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+             */
+            caption?: string;
+            /**
+             * @minItems 1
+             */
+            head: string[];
+            /**
+             * @minItems 1
+             */
+            rows: string[][];
+            /**
+             * what the cells are, so that the build checks each against the data's forms; a null row or column holds labels
+             */
+            forms?: {
+              l?: string;
+              rows?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+              cols?: ({
+                l?: string;
+                /**
+                 * grammar in the words of content/grammar/wording.json, by the names of the morphology's positions
+                 */
+                grammar?: {
+                  [k: string]: string;
+                };
+              } | null)[];
+            };
+          };
+        }
+      | {
+          /**
+           * verses of a manuscript, some words marked
+           */
+          example: {
+            c: string;
+            from: number;
+            to?: number;
+            ms: "marianus" | "zogr" | "psal-sin";
+            /**
+             * @minItems 1
+             */
+            mark?: string[];
+          };
+          /**
+           * text with *em*, **strong** and [links](read:MATT.6.9@zogr)
+           */
+          note?: string;
+        }
+    )[];
+    status: "draft" | "ai-checked" | "checked";
+    /**
+     * who checked the item, when, and against what
+     */
+    checked?: {
+      by: "ai" | "specialist";
+      name?: string;
+      /**
+       * @minItems 1
+       */
+      refs: string[];
+      date: string;
+      /**
+       * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+       */
+      hash: string;
+    };
+  }[];
+}
+
+/**
+ * Hand-made pairs and grammar of today's words in one chapter: data-src/treebank/today/<BOOK>/<n>.json. CC BY-NC-SA 4.0, like the treebank it extends. A unit here replaces the build's pairs and tags for the links unit that starts at the same verse. Its pairs hold each of the unit's old and today's words exactly once, and its tags give every today's word its dictionary word and grammar. Words are named by id only. Each unit carries its status: a draft never reaches the public app, and a unit that was checked must still be the unit that was checked.
+ */
+export interface TodayWork {
+  schema: 1;
+  chapter: string;
+  /**
+   * unit key (the unit's first verse) -> the unit
+   */
+  units: {
+    [k: string]: {
+      /**
+       * @minItems 1
+       */
+      pairs: {
+        o: string[];
+        n: string[];
+        t: "same" | "marks" | "sound" | "forms" | "words" | "text";
+      }[];
+      /**
+       * today's word id -> its dictionary word, part of speech and morphology
+       */
+      tags: {
+        [k: string]: {
+          l: string;
+          p: string;
+          m: string;
+        };
+      };
+      status: "draft" | "ai-checked" | "checked";
+      /**
+       * who checked the item, when, and against what
+       */
+      checked?: {
+        by: "ai" | "specialist";
+        name?: string;
+        /**
+         * @minItems 1
+         */
+        refs: string[];
+        date: string;
+        /**
+         * the item's fingerprint when it was checked: the first 16 hex digits of the SHA-256 of its canonical JSON, without status and checked
+         */
+        hash: string;
+      };
+    };
   };
 }

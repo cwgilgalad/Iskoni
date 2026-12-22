@@ -1,6 +1,9 @@
 // Word notes, against the built site with the real data (npm run data first).
+import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { translit } from "../../src/lib/translit";
+import { draftUnits } from "./drafts";
+import { answered, DODSON, failed, failMeanings, FATHER, NOT_CHECKED, noMeanings, serveMeanings, settle } from "./meanings";
 
 // Greek is written with escapes, in NFC, as the data has it
 const PATER = "πάτερ"; // πάτερ
@@ -27,6 +30,8 @@ async function openOtche(page: Page): Promise<Locator> {
 }
 
 test("tapping a word opens its note, short answer first", async ({ page }) => {
+  // a word without a meaning of ours: the Greek meaning is its short answer
+  await noMeanings(page);
   await openOtche(page);
   const n = note(page);
   // named for screen readers in Latin letters, like the word itself
@@ -43,6 +48,59 @@ test("tapping a word opens its note, short answer first", async ({ page }) => {
   expect(order).toEqual(["head", "gloss", "dict", "grammar"]);
   await expect(n.locator(".detail")).toHaveCount(0);
   await expect(n.getByRole("button", { name: "More" })).toHaveAttribute("aria-expanded", "false");
+});
+
+/** The text of a report's "Where" line, from the link a note offers. */
+async function reported(n: Locator): Promise<string> {
+  const url = new URL((await n.getByRole("link", { name: "Report a mistake" }).getAttribute("href"))!);
+  return /\nWhere: (.*)\n/.exec(url.searchParams.get("body")!)![1];
+}
+
+test("a word note shows the checked meaning and says a specialist hasn't checked it", async ({ page }) => {
+  // axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
+  test.setTimeout(60_000);
+  await serveMeanings(page);
+  await page.goto("read/?c=MATT.6&v=9");
+  const otche = words(page, "Matthew 6:9").nth(5);
+  await expect(otche).toHaveText("Отьче");
+  const [response] = await Promise.all([answered(page), otche.click()]);
+  expect(response.ok()).toBe(true);
+  const n = note(page);
+  // the short answer is ours, with what its check says, and not Dodson's
+  await expect(n.locator(".gloss")).toHaveText("father");
+  await expect(n.locator(".gloss + .status")).toContainText(NOT_CHECKED);
+  await expect(n.locator(".status").getByRole("link", { name: "How the course is checked" })).toBeVisible();
+  await expect(n).not.toContainText(DODSON);
+  await expect(n.locator(".gloss [lang=grc]")).toHaveCount(0);
+  // the Greek and our longer note wait in More
+  await n.getByRole("button", { name: "More" }).click();
+  const detail = n.locator(".detail");
+  await expect(detail).toContainText("Greek πάτερ, from πατήρ");
+  expect(await seen(detail)).toContain("Meaning Of a human father, and of God as Father, as in Отьче нашь, \"our Father\".");
+  await expect(detail.locator("em [lang=cu]")).toHaveText("Отьче нашь");
+  // the report names the file to correct and the word's id, with the word's own
+  expect(await reported(n)).toBe(`Matthew 6:9 (zogr:3523813, ${FATHER}, content/meanings.json)`);
+  for (const scheme of ["light", "dark"] as const) {
+    await page.emulateMedia({ colorScheme: scheme });
+    const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+    expect(violations.map((v) => `${v.id}: ${v.nodes.map((x) => x.target.join(" ")).join(" | ")}`), scheme).toEqual([]);
+  }
+});
+
+test("a word note whose meanings can't be fetched shows the Greek meaning", async ({ page }) => {
+  await failMeanings(page);
+  await page.goto("read/?c=MATT.6&v=9");
+  const otche = words(page, "Matthew 6:9").nth(5);
+  await expect(otche).toHaveText("Отьче");
+  await Promise.all([failed(page), otche.click()]);
+  const n = note(page);
+  await expect(n.locator(".gloss")).toHaveText(`Greek ${PATER} (${PATER_LEMMA}): father, Father, ancestor`);
+  await settle(page);
+  await expect(n.locator(".gloss + .src")).toHaveText(DODSON);
+  // no error, no status of ours, and a report that names no file of ours
+  await expect(n.getByRole("alert")).toHaveCount(0);
+  await expect(n.locator(".status")).toHaveCount(0);
+  expect(await reported(n)).toBe("Matthew 6:9 (zogr:3523813)");
 });
 
 test("on a wide screen the note opens next to the word", async ({ page, isMobile }) => {
@@ -118,6 +176,8 @@ test("a tap outside closes the note, and another word opens its own", async ({ p
 });
 
 test("Report a mistake links to a prefilled issue", async ({ page }) => {
+  // a word without a meaning of ours, so the report names the word alone
+  await noMeanings(page);
   await openOtche(page);
   const link = note(page).getByRole("link", { name: "Report a mistake" });
   // the versions arrive with version.json
@@ -163,6 +223,8 @@ test("a word with an unsettled dictionary form says so", async ({ page }) => {
 });
 
 test("today's word note shows the printed word and its source", async ({ page }) => {
+  // its unit's hand work not yet checked
+  await draftUnits(page, "MATT/6");
   await page.goto("read/?c=MATT.6&v=9&today=1");
   const word = page.locator('button.w[data-id="MATT.6.9:5"]');
   await expect(word).toHaveText("ѻ҆́ч҃е");

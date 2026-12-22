@@ -1,6 +1,10 @@
 // The reading screen, against the built site with the real data (npm run data first).
 import { expect, test, type Page } from "@playwright/test";
 import { cards, putCards } from "./idb";
+import { answered, noMeanings, serveMeanings, settle } from "./meanings";
+
+const LEGEND =
+  "Under each word, its meaning; where it has no checked meaning yet, the Greek word it translates. ≈ marks the Greek its dictionary word usually translates, where the word isn't linked to the Greek text.";
 
 const BASE = (process.env.ISKONI_BASE ?? "/").replace(/\/?$/, "/");
 
@@ -50,11 +54,11 @@ test("the Manuscript switch shows the edition's letters", async ({ page }) => {
   await expect(otche).toHaveText("Отьче");
 });
 
-test("Today's text puts the service-book verse under each verse", async ({ page }) => {
+test("Today's text puts the Elizabeth Bible's verse under each verse", async ({ page }) => {
   // the address can ask for it, as search results do, without changing the setting
   await page.goto("read/?c=PS.50&v=3&today=1");
   const v3 = row(page, "Psalm 50:3");
-  await expect(v3.locator(".today .label")).toHaveText("Today's service books (1751) [1]");
+  await expect(v3.locator(".today .label")).toHaveText("Elizabeth Bible (1751) [1]");
   await expect(page.getByRole("button", { name: "Today's text" })).toHaveAttribute("aria-pressed", "true");
 
   await page.goto("read/?c=MATT.6&v=9");
@@ -64,12 +68,14 @@ test("Today's text puts the service-book verse under each verse", async ({ page 
   await expect(page.getByRole("button", { name: "Today's text" })).toHaveAttribute("aria-pressed", "true");
   await expect(v9.locator(".today")).toContainText("на́шъ");
   // the same verse number in both, so no number in brackets
-  await expect(v9.locator(".today .label")).toHaveText("Today's service books (1751)");
+  await expect(v9.locator(".today .label")).toHaveText("Elizabeth Bible (1751)");
   await expect(page.locator(".row .today")).toHaveCount(34);
   expect((await saved(page)).today).toBe(true);
 });
 
 test("Interlinear prints the Greek word under each word, marked as Greek", async ({ page }) => {
+  // without meanings of ours: a checked meaning takes the Greek word's place (the next test)
+  await noMeanings(page);
   await page.goto("read/?c=MATT.6&v=9");
   await page.getByRole("button", { name: "Interlinear" }).click();
   await expect(page.getByRole("button", { name: "Interlinear" })).toHaveAttribute("aria-pressed", "true");
@@ -82,7 +88,38 @@ test("Interlinear prints the Greek word under each word, marked as Greek", async
   expect(greek.y).toBeGreaterThanOrEqual(word.y + word.height - 1);
 });
 
+test("Interlinear prints the checked meaning under the word", async ({ page }) => {
+  await serveMeanings(page);
+  await page.goto("read/?c=MATT.6&v=9");
+  await expect(words(page, "Matthew 6:9").nth(5)).toHaveText("Отьче");
+  await Promise.all([answered(page), page.getByRole("button", { name: "Interlinear" }).click()]);
+  const pairs = row(page, "Matthew 6:9").locator(".il");
+  // Отьче's dictionary word has a meaning of ours: it replaces the Greek, without the ≈ mark
+  await expect(pairs.nth(5).locator(".gk")).toHaveText("father");
+  await expect(pairs.nth(5).locator('.gk [lang="grc"]')).toHaveCount(0);
+  await expect(pairs.nth(5).locator(".approx")).toHaveCount(0);
+  // a word without one still shows its Greek
+  await expect(pairs.nth(6).locator(".gk")).toHaveText(/\S/);
+  await expect(pairs.nth(6).locator('.gk [lang="grc"]')).toHaveCount(1);
+  await expect(page.locator(".legend").first()).toHaveText(LEGEND);
+  // one line says how the meanings of ours were checked
+  await expect(page.locator(".legend.meanings-note")).toHaveText("Meanings: Not yet checked by a specialist");
+});
+
+test("Interlinear says nothing of our meanings when no word on screen has one", async ({ page }) => {
+  await serveMeanings(page, { schema: 1, words: {} });
+  await page.goto("read/?c=MATT.6&v=9");
+  await expect(words(page, "Matthew 6:9").nth(5)).toHaveText("Отьче");
+  await Promise.all([answered(page), page.getByRole("button", { name: "Interlinear" }).click()]);
+  await expect(row(page, "Matthew 6:9").locator(".il").nth(5).locator(".gk")).toHaveText(PATER);
+  await settle(page);
+  await expect(page.locator(".legend").first()).toHaveText(LEGEND);
+  await expect(page.locator(".meanings-note")).toHaveCount(0);
+});
+
 test("in the Psalter, Interlinear marks the Greek a word usually translates", async ({ page }) => {
+  // the course's checked meanings stand in for the Greek (по has one since chapter 3); this test is about the Greek
+  await noMeanings(page);
   await page.goto("read/?c=PS.50&v=3");
   await page.getByRole("button", { name: "Interlinear" }).click();
   const pairs = row(page, "Psalm 50:3").locator(".il");
@@ -91,7 +128,7 @@ test("in the Psalter, Interlinear marks the Greek a word usually translates", as
   await expect(pairs.nth(0).locator('.gk [lang="grc"]')).toHaveText(ELEEO);
   await expect(pairs.nth(3).locator("button.w")).toHaveText("по");
   await expect(pairs.nth(3).locator(".gk")).toHaveCount(0);
-  await expect(page.locator(".legend")).toContainText("≈");
+  await expect(page.locator(".legend").first()).toContainText("≈");
 });
 
 test("a translation stays hidden until asked", async ({ page }) => {

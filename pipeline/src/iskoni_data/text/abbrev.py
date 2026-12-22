@@ -50,6 +50,7 @@ EDITION_TITLOS = "\ua66f\u0346"   # the Suprasliensis edition's titlo: vzmet, br
 _ABBREVIATION_MARKS = frozenset({TITLO, POKRYTIE, *EDITION_TITLOS, *SUPERSCRIPTS})
 _ENDING_LETTERS = "ъьаꙗоеѥиꙑѫѧ"     # the letters a dictionary form ends in
 _VOWELS = frozenset("".join(mark_key(c) for c in _ENDING_LETTERS + "ѣоуюѭѩ"))
+_JERS = tuple(mark_key(c) for c in "ъь")
 _SUPERSCRIPT_LETTERS = str.maketrans(SUPERSCRIPTS)
 _EDITORIAL = "()[]{}"      # an editor's restoration, not the scribe's spelling
 
@@ -85,6 +86,11 @@ class _FullSpellings:
             return []
         found = [(form, count) for form, m, count in self.by_ends.get((k[0], k[-1]), ())
                  if 1 <= len(m) - len(k) <= 5 and _is_subsequence(k, m)]
+        if not found and len(k) > 1 and k[-1] not in _JERS:
+            found = [(form, count) for jer in _JERS
+                     for form, m, count in self.by_ends.get((k[0], jer), ())
+                     if m[-2] == k[-1] and 1 <= len(m) - len(k) <= 5
+                     and _is_subsequence(k, m)]
         return sorted(found, key=lambda fc: (-fc[1], fc[0]))
 
     def todays_candidates(self, abbr: str) -> list[tuple[str, int]]:
@@ -124,7 +130,10 @@ def candidates(abbr: str, plain: Counter[str]) -> list[tuple[str, int]]:
     """Full spellings that `abbr` can shorten, the most frequent first.
 
     A full spelling qualifies when its mark key starts and ends with the abbreviation's first
-    and last letters, holds all its letters in order, and is one to five letters longer.
+    and last letters, holds all its letters in order, and is one to five letters longer. When
+    none does, the abbreviation may have left out the word's last ъ or ь as well, as и҃с does
+    for исоусъ: then a full spelling whose last letter but that one is the abbreviation's last
+    qualifies.
     """
     return _FullSpellings(plain).candidates(abbr)
 
@@ -263,7 +272,7 @@ class AbbrevTable:
                  "expansion": row.expansion, "count": str(row.count), "status": row.status,
                  "source": row.source}
             lines.append("\t".join(f[name] for name in header))
-        path.write_text("\n".join(lines) + "\n", "utf-8")
+        path.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
 
     def rows(self) -> Iterator[AbbrevRow]:
         return iter(list(self._rows.values()))

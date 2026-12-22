@@ -5,16 +5,22 @@ import type {
   CourseChapter,
   CourseOutline,
   CourseWords,
+  DifferencesChapter,
+  DifferencesCommon,
+  DifferencesIndex,
   ElisChapter,
   FormsShard,
   GreekLexicon,
   Headwords,
   Lexicon,
   LinksChapter,
+  Meanings,
   Occurrences,
   OldChapter,
   PublicChapter,
   SearchShard,
+  Story,
+  TodayWork,
 } from "./types.gen";
 
 export type {
@@ -22,16 +28,22 @@ export type {
   CourseChapter,
   CourseOutline,
   CourseWords,
+  DifferencesChapter,
+  DifferencesCommon,
+  DifferencesIndex,
   ElisChapter,
   FormsShard,
   GreekLexicon,
   Headwords,
   Lexicon,
   LinksChapter,
+  Meanings,
   Occurrences,
   OldChapter,
   PublicChapter,
   SearchShard,
+  Story,
+  TodayWork,
 };
 
 export type CatalogText = Catalog["texts"][string];
@@ -47,6 +59,17 @@ export type ElisWord = ElisUnit["w"][number];
 
 export type PublicVerse = PublicChapter["texts"][string][number];
 
+/** One of our meanings of a dictionary word: its short sense, a longer note if it needs one, and its status. */
+export type MeaningEntry = Meanings["words"][string];
+/** One unit of our hand work on today's words (data-src/treebank/today): its pairs, its tags and its status. */
+export type TodayUnit = TodayWork["units"][string];
+/** One section of the story of the language. */
+export type StorySection = Story["sections"][number];
+/** One difference of a verse, as the file holds it: its words, and either its own note or the id of a common one. */
+export type DifferenceItem = DifferencesChapter["verses"][string][number];
+/** A note of a difference: its type, its explanation, and the section of the story that accounts for it. */
+export type DifferenceNote = DifferencesCommon["notes"][string];
+export type DiffType = DifferenceNote["t"];
 export type LexiconEntry = Lexicon["entries"][string];
 export type GreekMeaning = GreekLexicon["entries"][string];
 
@@ -57,6 +80,12 @@ export type CourseWord = CourseWords["chapters"][string][number];
 export type Status = CourseChapter["lesson"]["status"];
 export type Checked = NonNullable<CourseChapter["lesson"]["checked"]>;
 export type LessonBlock = CourseChapter["lesson"]["blocks"][number];
+/** A table block of a lesson, and what its `forms` say its cells are. */
+export type LessonTable = Extract<LessonBlock, { table: unknown }>["table"];
+export type TableForms = NonNullable<LessonTable["forms"]>;
+export type TableCell = NonNullable<NonNullable<TableForms["rows"]>[number]>;
+/** A Slavonic word a file uses that the data's texts lack, with the reason. */
+export type Cited = NonNullable<CourseChapter["cited"]>[number];
 export type Exercise = CourseChapter["exercises"][number];
 export type ExerciseKind = Exercise["kind"];
 export type Passage = NonNullable<Exercise["show"]>;
@@ -65,3 +94,6 @@ export type ReviewRef = NonNullable<Exercise["review"]>;
 export type CheckItem = Exercise & { review: ReviewRef };
 /** Grammar in our words, by the names of the morphology's positions: {"case": "vocative"}. */
 export type Grammar = NonNullable<Extract<Exercise, { kind: "find" }>["grammar"]>;
+
+/** One guide note of a chapter file: a task on one of the chapter's readings. */
+export type GuideNote = NonNullable<CourseChapter["guide"]>[number];

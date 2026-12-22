@@ -3,6 +3,7 @@
 import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import { cards } from "./idb";
+import { answered, serveMeanings, settle } from "./meanings";
 
 const read = (path: string) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const FIXTURE = read("./fixtures/course/03.json");
@@ -41,7 +42,34 @@ test("the course lists 30 chapters in four parts, 1–12 open and 13–30 later"
   await expect(page.getByRole("link", { name: "Continue with chapter 1" })).toHaveAttribute("href", /\/chapter\/\?n=1$/);
 });
 
+test("the Words step shows the checked meaning", async ({ page }) => {
+  await serveMeanings(page);
+  const [response] = await Promise.all([answered(page), page.goto("chapter/?n=2&s=words")]);
+  expect(response.ok()).toBe(true);
+  const words = page.locator(".words li");
+  await expect(words).toHaveCount(COURSE.chapters["2"].length);
+  // отьць, the fifth word of chapter 2, has our meaning; the others keep the Greek one, and the step says so
+  await expect(words.nth(4).locator("a [lang=cu]")).toHaveText("отьць");
+  await expect(words.nth(4).locator(".meaning")).toHaveText("father");
+  await expect(words.nth(4).locator('[lang="grc"]')).toHaveCount(0);
+  await expect(words.nth(3).locator('.meaning [lang="grc"]')).toHaveCount(1);
+  await expect(page.getByText("Where a word has no checked meaning yet, its meaning is the Greek it usually translates, from Dodson's lexicon, not yet checked."))
+    .toBeVisible();
+  await expect(page.getByText("Meanings: Not yet checked by a specialist")).toBeVisible();
+});
+
+test("the Words step says nothing of our meanings when none is shown", async ({ page }) => {
+  await serveMeanings(page, { schema: 1, words: {} });
+  await Promise.all([answered(page), page.goto("chapter/?n=2&s=words")]);
+  await expect(page.locator(".words li")).toHaveCount(COURSE.chapters["2"].length);
+  await expect(page.locator(".words li").nth(4).locator('.meaning [lang="grc"]')).toHaveCount(1);
+  await settle(page);
+  await expect(page.getByText(/^Meanings: /)).toHaveCount(0);
+  await expect(page.getByText("The meanings are the Greek each word usually translates, from Dodson's lexicon, not yet checked.")).toBeVisible();
+});
+
 test("a chapter's new words join the review", async ({ page }) => {
+  await serveMeanings(page, { schema: 1, words: {} });
   const n = COURSE.chapters["1"].length;
   await page.goto("chapter/?n=1&s=words");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(OUTLINE.chapters[0].title);
@@ -65,6 +93,8 @@ test("a chapter's new words join the review", async ({ page }) => {
 });
 
 test("a chapter with no content file says its lesson is being written", async ({ page }) => {
+  // chapter 1's file is written now, so here it answers 404, as an unwritten chapter's does
+  await page.route("**/content/course/01.json", (route) => route.fulfill({ status: 404 }));
   await page.goto("chapter/?n=1");
   await expect(page).toHaveTitle(`${OUTLINE.chapters[0].title} · Chapter 1 · Iskoni`);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(OUTLINE.chapters[0].title);
@@ -81,7 +111,7 @@ test("a chapter with no content file says its lesson is being written", async ({
   await expect(steps(page).nth(2)).toContainText("Luke 18:13");
   await steps(page).nth(2).getByRole("link", { name: "Reading" }).click();
   await expect(page).toHaveURL(/chapter\/\?n=1&s=reading$/);
-  await expect(page.getByRole("link", { name: "Luke 18:13" })).toHaveAttribute("href", /\/read\/\?c=LUKE\.18&v=13&ms=marianus$/);
+  await expect(page.getByRole("link", { name: "Luke 18:13" })).toHaveAttribute("href", /\/read\/\?c=LUKE\.18&v=13&ms=marianus&ch=1$/);
   await page.goBack();
   await expect(page.getByText("This lesson is being written.")).toBeVisible();
 });
@@ -135,7 +165,7 @@ test("an AI-checked lesson says it is not yet checked by a specialist", async ({
 test("marking the reading read adds its forms to review", async ({ page }) => {
   await serve03(page);
   await page.goto("chapter/?n=3&s=reading");
-  await expect(page.getByRole("link", { name: "Matthew 6:9–10" })).toHaveAttribute("href", /\/read\/\?c=MATT\.6&v=9&ms=zogr$/);
+  await expect(page.getByRole("link", { name: "Matthew 6:9–10" })).toHaveAttribute("href", /\/read\/\?c=MATT\.6&v=9&ms=zogr&ch=3$/);
   await page.getByRole("button", { name: "Mark as read" }).click();
   await expect(page.getByRole("status")).toHaveText("Marked as read. Added 2 forms to your review.");
   expect(Object.keys(await cards(page)).sort()).toEqual(["f:zogr:3523813", "f:zogr:3523814"]);

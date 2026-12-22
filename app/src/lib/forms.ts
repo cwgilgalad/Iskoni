@@ -114,6 +114,7 @@ export function ordinal(n: number): string {
 
 /** "335 times · the 41st most common word" */
 export function frequency(freq: number, rank: number): string {
+  if (!freq) return "in today's text, but not in this app's old texts";
   return `${times(freq)} · ${rank === 1 ? "the most common word" : `the ${ordinal(rank)} most common word`}`;
 }
 

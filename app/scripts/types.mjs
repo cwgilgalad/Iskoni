@@ -13,6 +13,9 @@ const SCHEMAS = join(APP, "../pipeline/schemas");
 const NAMES = {
   catalog: "Catalog",
   course: "CourseWords",
+  differences: "DifferencesChapter",
+  "differences-common": "DifferencesCommon",
+  "differences-index": "DifferencesIndex",
   "course-chapter": "CourseChapter",
   "course-outline": "CourseOutline",
   elis: "ElisChapter",
@@ -20,11 +23,14 @@ const NAMES = {
   "greek-lexicon": "GreekLexicon",
   headwords: "Headwords",
   lexicon: "Lexicon",
+  meanings: "Meanings",
   links: "LinksChapter",
   occurrences: "Occurrences",
   old: "OldChapter",
   public: "PublicChapter",
   search: "SearchShard",
+  story: "Story",
+  today: "TodayWork",
 };
 
 // Each {"$ref": "#/$defs/x"} replaced by a copy of $defs.x, and each 2020-12 tuple ("prefixItems")

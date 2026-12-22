@@ -16,8 +16,8 @@ const DICTIONARY = /^(?:treebank\/(?:occ|forms|search)|ponomar\/search)\//;
 
 /**
  * What each download holds, with its size: the Gospels' and the Psalter's chapter files (as the
- * catalog names them; the links between old and new words aren't read by the app), and the
- * dictionary with search. The catalog and both dictionaries' entries come with the app.
+ * catalog names them, with the links between old and today's words that give today's words their
+ * full notes), and the dictionary with search. The catalog and both dictionaries' entries come with the app.
  */
 export function collections(catalog: Catalog, files: DataFile[]): Record<CollectionName, Collection> {
   const size = new Map(files.map((f) => [f.path, f.size]));

@@ -3,7 +3,7 @@ name: release
 # When you publish a release on GitHub (Releases, Draft a new release, a new tag such as v0.1.0,
 # Publish release), this builds the data and the copy of Iskoni that opens from its folder from that
 # tag, checks the copy in Chromium with its pages opened as files, and attaches it to the release as
-# iskoni-<tag>.zip. Nothing runs until a release is published. Only the attach job may write to the
+# iskoni-<tag>.zip. It first runs the gate, which fails on any item of Stage 1 not yet checked. Nothing runs until a release is published. Only the attach job may write to the
 # repository, and it runs no code of the build's.
 on:
   release:
@@ -35,6 +35,9 @@ jobs:
       - run: npm ci
         working-directory: app
       - run: npm run data
+        working-directory: app
+      # the gate: a release can't carry a Stage 1 with a chapter, meaning, note or difference not yet checked
+      - run: node scripts/check-course.mjs --gate
         working-directory: app
       - run: npm run standalone
         working-directory: app

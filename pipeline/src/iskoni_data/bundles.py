@@ -45,6 +45,12 @@ def _inline(node: object, defs: Mapping[str, object]) -> object:
     return node
 
 
+def load_validator(schemas: Path, schema: str) -> Draft202012Validator:
+    """The validator of schemas/<schema>.schema.json, its references inlined."""
+    loaded = json.loads((schemas / f"{schema}.schema.json").read_text("utf-8"))
+    return Draft202012Validator(_inline(loaded, loaded.get("$defs", {})))
+
+
 class BundleWriter:
     """Writes the bundles under one folder (out/data), each validated against its schema."""
 
@@ -56,9 +62,7 @@ class BundleWriter:
 
     def validator(self, schema: str) -> Draft202012Validator:
         if schema not in self._validators:
-            path = self.schemas / f"{schema}.schema.json"
-            loaded = json.loads(path.read_text("utf-8"))
-            self._validators[schema] = Draft202012Validator(_inline(loaded, loaded.get("$defs", {})))
+            self._validators[schema] = load_validator(self.schemas, schema)
         return self._validators[schema]
 
     def write(self, rel: str, schema: str, body: Mapping[str, object]) -> Path:
@@ -68,7 +72,7 @@ class BundleWriter:
         self.validator(schema).validate(data)
         path = self.root / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(dumps(data), "utf-8")
+        path.write_text(dumps(data), "utf-8", newline="\n")
         self.written.append(path)
         return path
 
@@ -136,13 +140,14 @@ def pair(p: Pair) -> dict:
 
 
 def tag(t: CarriedTag) -> dict:
-    return {"l": t.lemma_id, "p": t.pos, "m": t.morph, "from": t.source,
-            "s": round(t.score, SCORE_DIGITS), "t": t.type}
+    """A tag; `from` is left out for a word with no old match."""
+    return _with({"l": t.lemma_id, "p": t.pos, "m": t.morph, "s": round(t.score, SCORE_DIGITS),
+                  "t": t.type}, **{"from": t.source})
 
 
 def lexicon_entry(e: LexiconEntry) -> dict:
     return _with({"lemma": e.lemma, "hw": e.hw, "p": e.pos, "freq": e.freq, "rank": e.rank},
-                 greek=[[g, n] for g, n in e.greek], usually=e.usually)
+                 greek=[[g, n] for g, n in e.greek], usually=e.usually, src=e.src)
 
 
 def occurrence_shard(lid: str) -> str:

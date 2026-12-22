@@ -64,6 +64,27 @@ test.describe("with the service worker", () => {
     await expect(page.getByRole("alert")).toHaveCount(0);
   });
 
+  test("offline, a content file the service worker doesn't keep answers 404, which reads as being written", async ({ page, context }) => {
+    // Every content file is kept when the service worker installs, so one it doesn't keep is a chapter not yet written:
+    // with no network it answers 404, which the app reads as "being written" (course.spec.ts), and not a failure, which
+    // would read as "isn't saved on this device". Every chapter of Stage 1 is written, so a file no chapter has stands for one.
+    await page.goto("chapter/?n=1&s=lesson");
+    await controlled(page);
+    await context.setOffline(true);
+    const status = (path: string) =>
+      page.evaluate(async (p) => {
+        const scope = (await navigator.serviceWorker.ready).scope;
+        try {
+          return (await fetch(new URL(p, scope))).status;
+        } catch {
+          return "failed";
+        }
+      }, path);
+    expect(await status("content/course/99.json")).toBe(404);
+    // the control: a written chapter's file is kept, and opens offline
+    expect(await status("content/course/01.json")).toBe(200);
+  });
+
   test("a downloaded Psalter opens offline", async ({ page, context }) => {
     await page.goto("settings/");
     await controlled(page);
@@ -118,14 +139,16 @@ test.describe("with the service worker", () => {
 });
 
 test("a download that fails says how many files, and Try again finishes it", async ({ page }) => {
+  // it saves the Psalter's files twice over, which takes a slow computer more than the usual 30 seconds
+  test.setTimeout(180_000);
   // no service worker here: the panel keeps the files itself, so a page route sees every request
   let fail = true;
   await page.route("**/data/public/text/PS/11*.json", (route) => (fail ? route.abort() : route.continue()));
   await page.goto("settings/");
   const panel = offlinePanel(page);
   await panel.getByRole("button", { name: "Download the Psalter" }).click();
-  // Psalms 11 and 110 to 119
-  await expect(panel.getByRole("alert")).toContainText("11 files couldn't be saved.");
+  // Psalms 11 and 110 to 119; the panel says so once it has tried every file of the Psalter
+  await expect(panel.getByRole("alert")).toContainText("11 files couldn't be saved.", { timeout: 60_000 });
   fail = false;
   await panel.getByRole("button", { name: "Try again" }).click();
   await expect(panel.getByRole("status")).toHaveText("The Psalter is saved for offline reading.", { timeout: 60_000 });

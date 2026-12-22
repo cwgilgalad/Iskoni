@@ -1,5 +1,5 @@
 {
-  "about": "The typefaces, pinned to google/fonts at one commit by URL and sha256. scripts/fonts.mjs builds public/fonts and src/styles/fonts.css from them; tests/unit/fonts.test.ts checks that they show every letter and mark in the data.",
+  "about": "The typefaces, pinned to google/fonts at one commit by URL and sha256. scripts/fonts.mjs builds public/fonts and src/styles/fonts.css from them; tests/unit/fonts.test.ts checks that they show every letter and mark in the data and in our content. A font with a unicodeRange loads only for those code points and is subset to all of them it has.",
   "fonts": [
     {
       "family": "Iskoni Old",
@@ -33,6 +33,18 @@
       "license": {
         "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notoserif/OFL.txt",
         "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      }
+    },
+    {
+      "family": "Iskoni Glagolitic",
+      "file": "NotoSansGlagolitic",
+      "roles": ["glagolitic"],
+      "unicodeRange": "U+2C00-2C5F, U+1E000-1E02F",
+      "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosansglagolitic/NotoSansGlagolitic-Regular.ttf",
+      "sha256": "6472cfa8cda3efd3c680a007af9b55dc02469104a068bf9fd08f934a1fb27310",
+      "license": {
+        "url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/notosansglagolitic/OFL.txt",
+        "sha256": "246cab0cc2102b5f601447ab1d48f79d2ca2b23cc72ed7968efcbaa9bf9cccfe"
       }
     }
   ],

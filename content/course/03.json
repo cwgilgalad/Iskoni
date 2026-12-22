@@ -1,0 +1,1086 @@
+{
+  "schema": 1,
+  "n": 3,
+  "cited": [
+    {
+      "text": "дроуге",
+      "why": "a wrong form the exercises offer: the ending -е without the change of consonant before it"
+    },
+    {
+      "text": "чловѣке",
+      "why": "a wrong form the exercises offer: the ending -е without the change of consonant before it"
+    },
+    {
+      "text": "боге",
+      "why": "a wrong form the exercises offer: the ending -е without the change of consonant before it"
+    },
+    {
+      "text": "наставьнике",
+      "why": "a wrong form the exercises offer: the ending -е without the change of consonant before it"
+    },
+    {
+      "text": "оучителе",
+      "why": "a wrong form the exercises offer: the ending of nouns in -ъ on a noun in a soft consonant and -ь"
+    },
+    {
+      "text": "господе",
+      "why": "a wrong form the exercises offer: the ending of nouns in -ъ, where господь takes -и"
+    },
+    {
+      "text": "жене",
+      "why": "a wrong form the exercises offer: the ending after a soft consonant on a noun whose last consonant is hard"
+    },
+    {
+      "text": "дѣвиче",
+      "why": "a wrong form the exercises offer: the change of ц before the masculine -е, made in a feminine noun"
+    },
+    {
+      "text": "наставьникоу",
+      "why": "the dative of наставьникъ"
+    },
+    {
+      "text": "хотѣти",
+      "why": "the infinitive of хощеши, its dictionary form"
+    }
+  ],
+  "lesson": {
+    "status": "ai-checked",
+    "blocks": [
+      {
+        "p": "The vocative is the form for calling on someone: Отьче нашь, \"Our Father\", in [Matthew 6:9](read:MATT.6.9@zogr). Most masculine and feminine nouns have a vocative of their own in the singular, as боже, \"O God\", from богъ. Neuter nouns, plurals and most words that go with a noun use the nominative, the form that names the subject. This chapter teaches the vocative's endings, and how -е changes the consonant before it."
+      },
+      {
+        "h": "Calling on someone"
+      },
+      {
+        "p": "English marks a call with a comma or with \"O\"; the old language marks it in the noun. отьць is the father you speak about, and отьче the father you speak to. Greek does the same: Отьче stands for πάτερ, the vocative of πατήρ, and господи, \"O Lord\", for κύριε."
+      },
+      {
+        "example": {
+          "c": "MATT 6",
+          "from": 9,
+          "to": 10,
+          "ms": "zogr",
+          "mark": [
+            "zogr:3523813",
+            "zogr:3523814"
+          ]
+        },
+        "note": "The prayer calls on the Father, then speaks of his name, his kingdom and his will. имѧ твое, цѣсарествие твое and волꙗ твоꙗ are nominatives: each is the subject of its verb."
+      },
+      {
+        "h": "The endings"
+      },
+      {
+        "p": "The ending depends on the noun's pattern. Most masculine nouns in -ъ take -е. Those like оучитель, in -ь after a soft consonant, take -ю, but отьць takes -е. Feminine nouns in -а take -о, or -е after a soft consonant, as дѣвица does."
+      },
+      {
+        "table": {
+          "caption": "The nominative and the vocative singular",
+          "head": [
+            "Meaning",
+            "Nominative",
+            "Vocative",
+            "Ending"
+          ],
+          "rows": [
+            [
+              "\"God\"",
+              "богъ",
+              "боже",
+              "-е"
+            ],
+            [
+              "\"man\"",
+              "чловѣкъ",
+              "чловѣче",
+              "-е"
+            ],
+            [
+              "\"father\"",
+              "отьць",
+              "отьче",
+              "-е"
+            ],
+            [
+              "\"teacher\"",
+              "оучитель",
+              "оучителю",
+              "-ю"
+            ],
+            [
+              "\"king\"",
+              "цѣсарь",
+              "цѣсарю",
+              "-ю"
+            ],
+            [
+              "\"son\"",
+              "сꙑнъ",
+              "сꙑне, сꙑноу",
+              "-е or -оу"
+            ],
+            [
+              "\"Lord\"",
+              "господь",
+              "господи",
+              "-и"
+            ],
+            [
+              "\"woman\"",
+              "жена",
+              "жено",
+              "-о"
+            ],
+            [
+              "\"maid\"",
+              "дѣвица",
+              "дѣвице",
+              "-е"
+            ],
+            [
+              "\"child\"",
+              "чѧдо",
+              "чѧдо",
+              "none"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "l": "L8ec9f1516d"
+              },
+              {
+                "l": "Ld475e26c15"
+              },
+              {
+                "l": "L18ab257755"
+              },
+              {
+                "l": "Le7d5264044"
+              },
+              {
+                "l": "L909839aa96"
+              },
+              {
+                "l": "Lee2c3f617a"
+              },
+              {
+                "l": "Lab8811847c"
+              },
+              {
+                "l": "L17c6c184a3"
+              },
+              {
+                "l": "L8903d053e1"
+              },
+              {
+                "l": "L5831a4083d"
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "vocative",
+                  "number": "singular"
+                }
+              },
+              null
+            ]
+          }
+        }
+      },
+      {
+        "p": "сꙑнъ belongs to a small group of nouns with endings of their own ([Chapter 10](chapter:10)). Its old vocative is сꙑноу, as in сꙑноу давꙑдовъ, \"Son of David\" ([Matthew 15:22](read:MATT.15.22@marianus)); Luke has the same words with сꙑне, which took the common ending ([Luke 18:38](read:LUKE.18.38@marianus)). господь takes -и, an ending of the i-stems ([Chapter 9](chapter:9)). чѧдо is neuter, so its nominative does both jobs. A few feminine nouns have no ending for calling either: дъшти is both \"daughter\" and \"Daughter!\" ([Mark 5:34](read:MARK.5.34@marianus))."
+      },
+      {
+        "h": "The consonant before -е"
+      },
+      {
+        "p": "Before the -е of a masculine noun the consonant can change. These four changes are the common ones:"
+      },
+      {
+        "ul": [
+          "**к becomes ч**: чловѣкъ, чловѣче, \"man\" ([Luke 12:14](read:LUKE.12.14@marianus))",
+          "**г becomes ж**: богъ, боже, and дроугъ, дроуже, \"friend\" ([Luke 11:5](read:LUKE.11.5@marianus))",
+          "**х becomes ш**: доухъ, \"spirit\", has доуше, written short as д҃ше ([Mark 5:8](read:MARK.5.8@marianus))",
+          "**ц becomes ч**: отьць, отьче"
+        ]
+      },
+      {
+        "p": "Verbs change к the same way: рекѫтъ is \"they shall say\", but речетъ \"he shall say\". The feminine -е changes nothing: дѣвица has дѣвице."
+      },
+      {
+        "h": "The words that go with it"
+      },
+      {
+        "p": "нашь and мои have no vocative form of their own, so Отьче нашь has the nominative нашь, and дш҃е моꙗ, \"O my soul\" ([Psalm 102:1](read:PS.102.1@psal-sin)), the nominative моꙗ; дш҃е is доуше, from доуша, written short. An adjective often stands in the nominative too, in its long form ([Chapter 11](chapter:11)): оучителю благꙑ, \"Good Master\" ([Luke 18:18](read:LUKE.18.18@marianus)). A short adjective can take -е: безоумьне, \"thou fool\" ([Luke 12:20](read:LUKE.12.20@marianus)). In the plural the nominative always serves: лицемѣри, \"hypocrites\" ([Luke 11:44](read:LUKE.11.44@marianus))."
+      },
+      {
+        "h": "Today's text and church prayer"
+      },
+      {
+        "p": "Today's text keeps the vocative: ѻ҆́ч҃е на́шъ, said *OT-che nash*, and бж҃е, гдⷭ҇и and же́но. So does church prayer: \"Lord, have mercy\" is гдⷭ҇и поми́лꙋй, *GOS-po-dee po-MEE-looy*. The Sinai Psalter has the same call: Помилоуи мѩ господи, \"Pity me, O Lord\" ([Psalm 6:3](read:PS.6.3@psal-sin))."
+      }
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch (6th ed., 1922), §36 p. 65 (plural and neuter vocative = nominative), §§37-38 pp. 66-67 (i-stems, господь; singular -и), §39 p. 69 (consonant stems have no vocative form), §44 p. 71 (мати, дъшти), §56 p. 77 page image (сꙑнъ, vocative сꙑноу), §57 p. 77 (u-stems inflected like o-stems), §58 p. 79 page image (жено, доуше, ja-stems after ц), §61 p. 81 page image (рабе; коню, краю), §62 p. 82 (nouns in -ьць take -е with ч: отьче), §29.1 and §29.3 pp. 49-51 (к г х before е; рекѫ/речеши; богъ/боже; отьць/отьче), §68 pp. 86-87 (adjective vocative as a rule = nominative, some in -е), §75 p. 96 and §78 p. 98 page image (нашь, мои inflect as pronouns; no vocative row), §81 p. 102 (long adjective paradigm, no vocative row) (archive.org handbuchderaltb00leskuoft, djvu text and page images)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §6.3 (read о as о, е not as ё) and the note on господи as the vocative in -и (azbyka.ru)",
+        "Плетнева и Кравецкий, Церковнославянский язык, Урок 3, exercise 3 (Гдⷭ҇и, помилꙋй мѧ), the titlo list (гдⷭ҇ь – Господь), and the exercises with Помѧни мѧ, господи and Ѽ жено (azbyka.ru, load-chapter/25457)",
+        "Data: zogr MATT 6.9-10 (Отьче/πάτερ vocative, имѧ, цѣсарествие, волꙗ as nominatives), marianus MATT 15.22, LUKE 18.38, MARK 5.34, MARK 5.8, LUKE 12.14, LUKE 11.5, LUKE 12.20, LUKE 18.18, LUKE 11.44; psal-sin PS 102.1 and PS 6.3 (public spellings checked against abbrev PUBLIC rule); рекѫтъ/речетъ in the old texts (ἐροῦσιν); Elizabeth text MATT 6.9 and the forms бж҃е, гдⷭ҇и, жено, помилꙋй",
+        "KJV (ebible.org eng-kjv2006): Matt 6:9, 15:22, Luke 11:44, 12:20, 18:18; Brenton (ebible.org eng-Brenton): Ps 6:3, 102:1"
+      ],
+      "date": "2026-12-22",
+      "hash": "1ff64591c2fd51c8"
+    }
+  },
+  "guide": [
+    {
+      "c": "MATT 6",
+      "from": 9,
+      "to": 10,
+      "ms": "zogr",
+      "text": "Отьче is vocative. Which other word in verse 9 is too? Tap a word to see its grammar.",
+      "answers": [
+        "zogr:3523813",
+        "zogr:3523814"
+      ],
+      "grammar": {
+        "case": "vocative"
+      },
+      "why": "нашь, \"our\". It goes with Отьче, so it is vocative too, though it looks just like the nominative. имѧ твое, \"thy name\", isn't called on: it is the subject of \"hallowed be\", and nominative.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis, Matthew 6:9: Ѡ҃че (3523813) and нашь (3523814) are the only vocatives of the verse; имѧ твое is nominative",
+          "Leskien, Handbuch (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:9"
+        ],
+        "date": "2026-12-22",
+        "hash": "36445fc6ac54f647"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523813"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523814"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523822"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523823"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523826"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523827"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523830"
+    },
+    {
+      "c": "MATT 6",
+      "t": "zogr:3523831"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-the-call",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "A blind man calls on Jesus. Tap every word in the vocative.",
+      "show": {
+        "c": "LUKE 18",
+        "from": 38,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:599297",
+        "marianus:599298",
+        "marianus:599299"
+      ],
+      "grammar": {
+        "case": "vocative"
+      },
+      "why": "и҃се сꙑне давꙑдовъ, \"Jesus, thou Son of David\". и҃се is исоусе, written short: исоусъ and сꙑнъ take the ending -е. давꙑдовъ, \"David's\", is an adjective that goes with сꙑне: it is vocative too, in the nominative's form.",
+      "wrong": [
+        {
+          "t": "marianus:599300",
+          "why": "помилоуи, \"have mercy\", is a command. Commands are verbs, and verbs like this one have no case."
+        },
+        {
+          "t": "marianus:599301",
+          "why": "мѧ, \"me\", is accusative: the one to have mercy on, not the one called."
+        }
+      ],
+      "other": "That word tells the story. The call is what the blind man shouts: \"Jesus, thou Son of David\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §68 p. 87 (archive.org, handbuchderaltb00leskuoft, djvu text): the vocative of a short adjective is as a rule the same as its nominative, so давꙑдовъ in the nominative's form",
+          "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): vocative рабе, the ending -е of nouns in -ъ",
+          "The data: LUKE 18.38 marianus shows и҃се (rule, so the scribe's spelling) сꙑне давꙑдовъ, all three tagged vocative singular; помилоуи 2nd singular imperative; мѧ accusative of азъ",
+          "King James Version, Luke 18:38 (ebible.org eng-kjv2006): \"Jesus, thou Son of David, have mercy on me\"; Luke 18:35 \"a certain blind man\""
+        ],
+        "date": "2026-12-22",
+        "hash": "c7e0434a65567abb"
+      }
+    },
+    {
+      "id": "friend",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "дроугъ is \"friend\". How do you call on a friend?",
+      "about": {
+        "l": "L7601b9c11e",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "дроуже",
+          "right": true,
+          "why": "дроугъ takes -е, and г becomes ж before it. The word is in [Luke 11:5](read:LUKE.11.5@marianus), \"Friend, lend me three loaves\"."
+        },
+        {
+          "text": "дроуге",
+          "why": "The ending is right, but г can't stay before this -е: it becomes ж, as in богъ, боже."
+        },
+        {
+          "text": "дроугоу",
+          "why": "дроугоу is the dative, \"to a friend\". Nouns in -ъ take -е for calling."
+        },
+        {
+          "text": "дроугъ",
+          "why": "That is the nominative, the friend you speak about. A masculine noun in the singular has a form of its own for calling."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §29 pp. 49–50 (archive.org, handbuchderaltb00leskuoft, djvu text): г becomes ж before this -е",
+          "Leskien, Handbuch (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: дроуже 5 times, and nothing else, as the vocative of дроугъ; дроугоу is its dative; Marianus, Luke 11:5",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "fa270d28b818d530"
+      }
+    },
+    {
+      "id": "type-man",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "чловѣкъ is \"man\". Type the form for calling on him, as in \"Man, who made me a judge?\"",
+      "about": {
+        "l": "Ld475e26c15",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "чловѣче"
+      ],
+      "why": "чловѣкъ takes -е, and к becomes ч before it: чловѣче ([Luke 12:14](read:LUKE.12.14@marianus)).",
+      "wrong": [
+        {
+          "text": "чловѣке",
+          "why": "The ending is right, but к becomes ч before it: чловѣче."
+        },
+        {
+          "text": "чловѣкоу",
+          "why": "That is the dative, \"to a man\". A masculine noun in -ъ takes -е for calling."
+        },
+        {
+          "text": "чловѣкъ",
+          "why": "That is the nominative, the man you speak about. Calling on him takes -е."
+        }
+      ],
+      "other": "Take off -ъ, change к as it changes before -е, and add -е.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §29 pp. 49–50 (archive.org, handbuchderaltb00leskuoft, djvu text): к becomes ч before this -е",
+          "Leskien, Handbuch (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: чловѣче 5 times as the vocative; чловѣкоу 37 times as the dative; Marianus, Luke 12:14",
+          "King James Version (ebible.org, eng-kjv2006), Luke 12:14"
+        ],
+        "date": "2026-12-22",
+        "hash": "c343c32efc061e62"
+      }
+    },
+    {
+      "id": "woman",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "What form is жено?",
+      "show": {
+        "c": "JOHN 19",
+        "from": 26,
+        "ms": "marianus",
+        "mark": [
+          "marianus:619961"
+        ]
+      },
+      "options": [
+        {
+          "text": "Vocative singular",
+          "grammar": {
+            "case": "vocative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "жена, \"woman\", takes -о for calling: жено, \"Woman, behold thy son\"."
+        },
+        {
+          "text": "Nominative singular",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular"
+          },
+          "why": "The nominative is жена, with -а. With -о the word calls on her."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "The accusative is женѫ, with -ѫ, for a woman something is done to."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the vocative in -о, the accusative in -ѫ",
+          "The data: Marianus, John 19:26, жено, vocative singular, for γύναι; жено 10 times, женѫ 32",
+          "King James Version (ebible.org, eng-kjv2006), John 19:26"
+        ],
+        "date": "2026-12-22",
+        "hash": "8116eea4b340dd84"
+      }
+    },
+    {
+      "id": "greek-father",
+      "kind": "greek",
+      "status": "ai-checked",
+      "prompt": "Which Greek word does Отъче render here?",
+      "show": {
+        "c": "LUKE 11",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:592966"
+        ]
+      },
+      "options": [
+        {
+          "text": "πάτερ",
+          "right": true,
+          "why": "πάτερ is the vocative of πατήρ, \"father\". Codex Marianus spells Отьче with ъ here."
+        },
+        {
+          "text": "πατρός",
+          "why": "πατρός is the genitive of the same word, \"of the father\". Отъче calls on him."
+        },
+        {
+          "text": "κύριε",
+          "why": "κύριε, \"Lord\", is a vocative too, but the old text renders it господи."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Luke 11:2, Отъче, vocative singular, linked to πάτερ; господи stands for κύριε",
+          "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): отьче"
+        ],
+        "date": "2026-12-22",
+        "hash": "f456ff9dddf67372"
+      }
+    },
+    {
+      "id": "teacher",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "The disciples call Jesus \"Master\" ([Mark 4:38](read:MARK.4.38@marianus)). Which is the vocative of оучитель, \"teacher\"?",
+      "about": {
+        "l": "Le7d5264044",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "оучителю",
+          "right": true,
+          "why": "Masculine nouns in -ь after a soft consonant take -ю: оучителю, and цѣсарю from цѣсарь, \"king\"."
+        },
+        {
+          "text": "оучителе",
+          "why": "-е is the ending of nouns in -ъ, such as рабъ, рабе, \"servant\". оучитель ends in -ь after a soft л, and takes -ю."
+        },
+        {
+          "text": "оучителꙗ",
+          "why": "That is the genitive, \"of the teacher\", and for a person also the accusative."
+        },
+        {
+          "text": "оучитель",
+          "why": "That is the nominative, the teacher you speak about."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): jo-stem vocative краю, коню beside рабе; §62 p. 82: отьць and кънѧѕь take -е",
+          "Leskien, Handbuch (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, djvu text): for living beings the genitive singular can stand for the accusative",
+          "The data: оучителю vocative at MARK 4.38 marianus (Greek διδάσκαλε), 37 vocatives of оучитель all оучителю; цѣсарю 5 times",
+          "King James Version, Mark 4:38 (ebible.org eng-kjv2006): \"they awake him, and say unto him, Master, carest thou not that we perish?\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e77e04e7b4c5b006"
+      }
+    },
+    {
+      "id": "child",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "The father says чѧдо, \"Son\", to the elder brother. The nominative is чѧдо too. How can one form do both jobs?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 31,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597234"
+        ]
+      },
+      "options": [
+        {
+          "text": "чѧдо is neuter, and neuter nouns have no vocative of their own.",
+          "right": true,
+          "why": "Only masculine and feminine nouns have one, in the singular. Here the sense shows the call: чѧдо тꙑ вьсегда съ мьноѭ еси, \"Son, thou art ever with me\"."
+        },
+        {
+          "text": "It isn't a call: чѧдо is the subject of еси, \"art\".",
+          "why": "The subject of еси is тꙑ, \"thou\". чѧдо stands outside the sentence, calling on the son."
+        },
+        {
+          "text": "The -о is the vocative ending, as in жено.",
+          "why": "The -о of жено replaces the -а of жена. чѧдо has -о already: it is the neuter nominative's own ending."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, page images): in neuter nouns one form serves as nominative, accusative and vocative",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 11 (azbyka.ru, load-chapter/25457/0): neuter nouns have no vocative of their own",
+          "The data: Marianus, Luke 15:31, чѧдо тꙑ вьсегда съ мьноѭ еси",
+          "King James Version (ebible.org, eng-kjv2006), Luke 15:31"
+        ],
+        "date": "2026-12-22",
+        "hash": "f91ceec3fc2ee2fd"
+      }
+    },
+    {
+      "id": "translate-leper",
+      "kind": "translate",
+      "status": "ai-checked",
+      "prompt": "Translate the leper's words: господи аште хощеши можеши мѧ ищистити.",
+      "show": {
+        "c": "MATT 8",
+        "from": 2,
+        "ms": "marianus"
+      },
+      "model": "Lord, if thou wilt, thou canst make me clean.",
+      "why": "господи, the vocative of господь, is \"Lord\". аште хощеши is \"if thou wilt\", from хотѣти, \"to want\"; можеши is \"thou canst\"; and мѧ ищистити is \"make me clean\", with мѧ, \"me\", before its verb. Both verbs are \"thou\" forms, for one person. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus, Matthew 8:2: господи for κύριε, аште хощеши for ἐὰν θέλῃς, можеши for δύνασαι, мѧ accusative, ищистити for καθαρίσαι",
+          "Leskien, Handbuch (1922), Glossar p. 266: аште (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §38 p. 68 (archive.org, handbuchderaltb00leskuoft, page images): господи",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 8:2"
+        ],
+        "date": "2026-12-22",
+        "hash": "a1962b5e98b407cc"
+      }
+    }
+  ],
+  "check": [
+    {
+      "id": "check-use",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "What is the vocative for?",
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523813"
+      },
+      "options": [
+        {
+          "text": "Calling on someone",
+          "right": true,
+          "why": "Отьче, \"Father\", calls on him. The vocative stands for the one spoken to."
+        },
+        {
+          "text": "Naming the subject of the sentence",
+          "why": "That is the nominative: отьць is the father who does something."
+        },
+        {
+          "text": "Showing whose something is",
+          "why": "That is the genitive, \"of the father\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, page images): the cases and what serves for calling",
+          "The data: Zographensis, Matthew 6:9, Отьче, vocative singular, for πάτερ"
+        ],
+        "date": "2026-12-22",
+        "hash": "fd7f70cbb320a511"
+      }
+    },
+    {
+      "id": "check-god",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "богъ is \"God\". Type the form for calling on him.",
+      "review": {
+        "l": "L8ec9f1516d"
+      },
+      "about": {
+        "l": "L8ec9f1516d",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "боже"
+      ],
+      "why": "богъ takes -е, and г becomes ж before it: боже, as in the publican's prayer ([Luke 18:13](read:LUKE.18.13@marianus)).",
+      "wrong": [
+        {
+          "text": "боге",
+          "why": "The ending is right, but г becomes ж before it."
+        },
+        {
+          "text": "богоу",
+          "why": "That is the dative, \"to God\"."
+        }
+      ],
+      "other": "Take off -ъ, change г as it changes before -е, and add -е.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §29 pp. 49–50 (archive.org, handbuchderaltb00leskuoft, djvu text): боже",
+          "Leskien, Handbuch (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: боже is the vocative, богоу the dative (56 times); Marianus, Luke 18:13"
+        ],
+        "date": "2026-12-22",
+        "hash": "2003df0c8176e33c"
+      }
+    },
+    {
+      "id": "check-lord",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which is the vocative of господь, \"Lord\"?",
+      "review": {
+        "l": "Lab8811847c"
+      },
+      "about": {
+        "l": "Lab8811847c",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "господи",
+          "right": true,
+          "why": "господь takes -и, unlike the nouns in -ъ: господи, \"O Lord\"."
+        },
+        {
+          "text": "господе",
+          "why": "-е is for nouns such as рабъ, рабе. господь takes -и."
+        },
+        {
+          "text": "господю",
+          "why": "That is the dative, \"to the Lord\". Its -ю is a vocative ending only for nouns like оучитель."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §37–38 pp. 66–68 (archive.org, handbuchderaltb00leskuoft, page images): the vocative in -и, and господь with the dative господю",
+          "The data: господи 399 times as the vocative; no господе"
+        ],
+        "date": "2026-12-22",
+        "hash": "2cb24c5ebddeacb3"
+      }
+    },
+    {
+      "id": "check-woman",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "жена is \"woman\". Type the form for calling on her.",
+      "review": {
+        "l": "L17c6c184a3"
+      },
+      "about": {
+        "l": "L17c6c184a3",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "жено"
+      ],
+      "why": "Feminine nouns in -а take -о: жено ([John 19:26](read:JOHN.19.26@marianus)).",
+      "wrong": [
+        {
+          "text": "жене",
+          "why": "-е is for feminine nouns whose last consonant is soft, as in дѣвица, дѣвице. The н of жена is hard, so it takes -о."
+        },
+        {
+          "text": "жена",
+          "why": "That is the nominative, the woman you speak about."
+        }
+      ],
+      "other": "Change the -а of жена to the vocative ending of feminine nouns.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): -о after a hard consonant, -е after a soft one",
+          "The data: жено 10 times, дѣвице twice; Marianus, John 19:26"
+        ],
+        "date": "2026-12-22",
+        "hash": "91335aebb0eb4b46"
+      }
+    },
+    {
+      "id": "check-king",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "The soldiers mock Jesus as \"King of the Jews\" ([John 19:3](read:JOHN.19.3@marianus)). How do they say \"King\"?",
+      "review": {
+        "l": "L909839aa96"
+      },
+      "about": {
+        "l": "L909839aa96",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "options": [
+        {
+          "text": "цѣсарю",
+          "right": true,
+          "why": "цѣсарь ends in -ь after a soft р, so it takes -ю, like оучителю."
+        },
+        {
+          "text": "цѣсаре",
+          "why": "-е is for nouns in -ъ. After the soft р of цѣсарь the ending is -ю."
+        },
+        {
+          "text": "цѣсари",
+          "why": "-и is the ending of господи. цѣсарь goes with оучитель, and takes -ю."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the vocative in -ю after a soft consonant; §66 for -арь",
+          "The data: Marianus, John 19:3, цѣсарю, vocative singular, for βασιλεύς; цѣсарю 5 times",
+          "King James Version (ebible.org, eng-kjv2006), John 19:3"
+        ],
+        "date": "2026-12-22",
+        "hash": "c7f1b37f1d31683a"
+      }
+    },
+    {
+      "id": "check-father",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "отьць, \"father\", has ц. Why does отьче have ч?",
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523813"
+      },
+      "options": [
+        {
+          "text": "ц becomes ч before the vocative's -е.",
+          "right": true,
+          "why": "к, г, х and ц change before this -е, to ч, ж, ш and ч: чловѣче, боже, отьче."
+        },
+        {
+          "text": "отьче is another word.",
+          "why": "It is the vocative of the same word: отьць, отьче, like чловѣкъ, чловѣче."
+        },
+        {
+          "text": "ц and ч are two ways to write one sound.",
+          "why": "They are two sounds, ts and ch. The sound itself changes before this -е."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): nouns in -ьць take -е with ч, as отьче",
+          "Leskien, Handbuch (1922), §29 pp. 49–50 (archive.org, handbuchderaltb00leskuoft, djvu text): к, г, х before -е",
+          "The data: отьче about 30 times as the vocative"
+        ],
+        "date": "2026-12-22",
+        "hash": "9f5743f03b58f088"
+      }
+    },
+    {
+      "id": "check-master",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Simon calls Jesus \"Master\" ([Luke 5:5](read:LUKE.5.5@marianus)). наставьникъ is \"master\". Type its vocative.",
+      "review": {
+        "l": "Ld900aa810c"
+      },
+      "about": {
+        "l": "Ld900aa810c",
+        "grammar": {
+          "case": "vocative",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "наставьниче"
+      ],
+      "why": "наставьникъ takes -е, and к becomes ч before it, as in чловѣче.",
+      "wrong": [
+        {
+          "text": "наставьнике",
+          "why": "The ending is right, but к becomes ч before it."
+        },
+        {
+          "text": "наставьникоу",
+          "why": "That is the dative, \"to the master\"."
+        }
+      ],
+      "other": "Take off -ъ, change к as it changes before -е, and add -е.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 305: наставьникъ, for ἐπιστάτης (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §29 pp. 49–50 (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: Marianus, Luke 5:5, наставьниче; with наставъниче, 6 times in all",
+          "King James Version (ebible.org, eng-kjv2006), Luke 5:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "af3abd0d62c0e076"
+      }
+    },
+    {
+      "id": "check-our",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "What form is нашь here?",
+      "show": {
+        "c": "MATT 6",
+        "from": 9,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3523814"
+        ]
+      },
+      "review": {
+        "c": "MATT 6",
+        "t": "zogr:3523814"
+      },
+      "options": [
+        {
+          "text": "Vocative singular",
+          "grammar": {
+            "case": "vocative",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "It goes with Отьче, so it is vocative. Its form is the nominative's: possessives have no vocative of their own."
+        },
+        {
+          "text": "Nominative singular",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular"
+          },
+          "why": "The form is the same, but нашь takes its case from its noun, and Отьче is vocative."
+        },
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "why": "\"Of our\" would be нашего. Here нашь goes with Отьче, the one called on."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Zographensis, Matthew 6:9, нашь, vocative singular with Отьче; the vocative of нашь and мои always has the nominative's form; нашего is the genitive (23 times)",
+          "Leskien, Handbuch (1922), Glossar p. 306: нашь (archive.org, handbuchderaltb00leskuoft, page images)"
+        ],
+        "date": "2026-12-22",
+        "hash": "de5c506da14d1d68"
+      }
+    },
+    {
+      "id": "check-son",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "A woman calls on Jesus: господи сꙑноу давꙑдовъ. What is сꙑноу?",
+      "show": {
+        "c": "MATT 15",
+        "from": 22,
+        "ms": "marianus",
+        "mark": [
+          "marianus:571445"
+        ]
+      },
+      "review": {
+        "c": "MATT 15",
+        "t": "marianus:571445"
+      },
+      "options": [
+        {
+          "text": "The old vocative of сꙑнъ, \"Son\"",
+          "right": true,
+          "why": "сꙑнъ belongs to a small group of nouns whose vocative ends in -оу. The Gospels also have сꙑне, with the common ending."
+        },
+        {
+          "text": "The dative, \"to the son\"",
+          "why": "The dative can look like this too, but here сꙑноу stands beside господи, \"O Lord\": both call on Jesus."
+        },
+        {
+          "text": "A mistake for сꙑне",
+          "why": "сꙑноу is the older form. сꙑне took its -е from the many nouns like рабъ, рабе."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §56–57 pp. 76–78 (archive.org, handbuchderaltb00leskuoft, page images): сꙑнъ, vocative сꙑноу, with forms after the common pattern beside it",
+          "The data: Marianus, Matthew 15:22, господи сꙑноу давꙑдовъ, vocative; сꙑне 10 times and сꙑноу 5; the dative is сꙑноу 9 times and сꙑнови 7",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 15:22"
+        ],
+        "date": "2026-12-22",
+        "hash": "167dec7b31aff81f"
+      }
+    },
+    {
+      "id": "check-hypocrites",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Jesus calls on the Pharisees: лицемѣри, \"hypocrites\". Why does the word end like a nominative?",
+      "show": {
+        "c": "LUKE 11",
+        "from": 44,
+        "ms": "marianus",
+        "mark": [
+          "marianus:593823"
+        ]
+      },
+      "review": {
+        "c": "LUKE 11",
+        "t": "marianus:593823"
+      },
+      "options": [
+        {
+          "text": "It is plural, and the plural has no vocative of its own.",
+          "right": true,
+          "why": "In the plural the nominative serves for calling. Calling on one hypocrite is лицемѣре, with -е ([Luke 6:42](read:LUKE.6.42@marianus))."
+        },
+        {
+          "text": "-и is its vocative ending, as in господи.",
+          "why": "господи is singular. лицемѣри calls on many, and its -и is the nominative plural's."
+        },
+        {
+          "text": "It is the subject of a verb, not a call.",
+          "why": "вамъ, \"unto you\", shows that Jesus speaks to them: лицемѣри calls on them."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, page images): in the plural the nominative serves for calling",
+          "Leskien, Handbuch (1922), Glossar p. 299: лицемѣръ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 8 (azbyka.ru, load-chapter/25457/0): the plural vocative is the same as the nominative",
+          "The data: Marianus, Luke 11:44, лицемѣри, vocative plural, with вамъ in the verse; Luke 6:42, лицемѣре",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:44"
+        ],
+        "date": "2026-12-22",
+        "hash": "e7bc067268631087"
+      }
+    },
+    {
+      "id": "check-maid",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Jesus calls the sleeping girl дѣвице, \"Damsel\" ([Mark 5:41](read:MARK.5.41@marianus)). Why not дѣвиче?",
+      "review": {
+        "l": "L8903d053e1"
+      },
+      "options": [
+        {
+          "text": "ц changes before the masculine -е only.",
+          "right": true,
+          "why": "отьць has отьче, but feminine дѣвица keeps its ц: дѣвице."
+        },
+        {
+          "text": "ц never changes.",
+          "why": "It does in отьць, отьче. The change belongs to the masculine ending."
+        },
+        {
+          "text": "дѣвице isn't a vocative.",
+          "why": "It is: feminine nouns in -а after a soft consonant take -е, and Jesus is speaking to her."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the feminine vocative in -е after a soft consonant, with no change",
+          "Leskien, Handbuch (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): masculine -ьць with ч",
+          "The data: Marianus, Mark 5:41, дѣвице, vocative singular",
+          "King James Version (ebible.org, eng-kjv2006), Mark 5:41"
+        ],
+        "date": "2026-12-22",
+        "hash": "f9220e89164397ae"
+      }
+    }
+  ]
+}

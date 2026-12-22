@@ -68,7 +68,7 @@ const chapter = (): any => ({
   n: 3,
   lesson: {
     status: "ai-checked",
-    checked: { by: "ai", refs: ["Lunt 2001, §4.2"], date: "2026-12-20" },
+    checked: { by: "ai", refs: ["Lunt 2001, §4.2"], date: "2026-12-20", hash: "0123456789abcdef" },
     blocks: [
       { h: "Calling on God" },
       { p: "The *vocative* calls: Отьче." },
@@ -129,4 +129,18 @@ test("every option explains itself, one option is right, and every check item sa
   const unknownStatus = chapter();
   unknownStatus.exercises[0].status = "approved";
   expect(check(unknownStatus)).not.toBe("");
+});
+
+test("a guide note's answers need their explanation, and its grammar needs answers", () => {
+  const check = validator("course-chapter");
+  const note = () => ({ c: "MATT 6", from: 9, to: 10, ms: "zogr", text: "Which words call?", status: "draft" });
+  const withGuide = (g: object) => ({ ...chapter(), guide: [g] });
+  expect(check(withGuide(note()))).toBe("");
+  const full = { ...note(), answers: ["zogr:3523813"], grammar: { case: "vocative" }, why: "It calls." };
+  expect(check(withGuide(full))).toBe("");
+  const { why: _why, ...noWhy } = full;
+  expect(check(withGuide(noWhy))).not.toBe("");
+  expect(check(withGuide({ ...note(), grammar: { case: "vocative" } }))).not.toBe("");
+  expect(check(withGuide({ ...note(), status: "approved" }))).not.toBe("");
+  expect(check(withGuide({ ...note(), extra: 1 }))).not.toBe("");
 });

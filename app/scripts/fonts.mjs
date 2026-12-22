@@ -1,19 +1,21 @@
 // Builds public/fonts and src/styles/fonts.css from fonts.json. Run it by hand when a pin changes:
 //   npm run data && NODE_USE_ENV_PROXY=1 npm run fonts
 // It downloads each pinned file into .cache/fonts, checks its sha256, and subsets each Slavonic font
-// to the letters and marks the data uses plus printable ASCII. Its output is committed, so builds
+// to the letters and marks the data and our content (../content) use, plus printable ASCII; a font pinned with a
+// unicodeRange is subset to every code point in that range instead. Its output is committed, so builds
 // need no network. Gentium Plus is copied unchanged from its npm package.
 import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import subsetFont from "subset-font";
-import { codePoints } from "./codepoints.mjs";
+import { codePoints, contentCodePoints } from "./codepoints.mjs";
 
 const APP = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = join(APP, ".cache/fonts");
 const OUT = join(APP, "public/fonts");
 const DATA = join(APP, "public/data");
+const CONTENT = join(APP, "../content");
 
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
@@ -36,6 +38,14 @@ async function pinned({ url, sha256: want }) {
 export function reservedFontName(ofl) {
   const notice = ofl.split("This Font Software is licensed")[0];
   return /Reserved Font Names?\b/i.test(notice);
+}
+
+/** The code points of a CSS unicode-range, such as "U+2C00-2C5F, U+1E000-1E02F". */
+function* inRange(range) {
+  for (const part of range.split(",")) {
+    const [lo, hi] = part.trim().replace(/^U\+/i, "").split("-");
+    for (let cp = parseInt(lo, 16); cp <= parseInt(hi ?? lo, 16); cp++) yield cp;
+  }
 }
 
 const ASCII = Array.from({ length: 0x7f - 0x20 }, (_, i) => String.fromCharCode(0x20 + i)).join("");
@@ -63,6 +73,7 @@ async function main() {
   mkdirSync(CACHE, { recursive: true });
   mkdirSync(OUT, { recursive: true });
   const uses = codePoints(DATA);
+  const { slavonic } = contentCodePoints(CONTENT);
   const css = [
     "/* Written by scripts/fonts.mjs from fonts.json. Each font's license is beside it in /fonts. */",
   ];
@@ -72,15 +83,19 @@ async function main() {
     if (reservedFontName(license)) {
       throw new Error(`${font.file}: its license reserves a font name, so it may not be subset; ship it unchanged`);
     }
-    const letters = new Set(ASCII + DOTTED_CIRCLE);
-    for (const role of font.roles) for (const cp of uses[role].keys()) letters.add(String.fromCodePoint(cp));
+    const letters = new Set(font.unicodeRange ? [] : ASCII + DOTTED_CIRCLE);
+    for (const role of font.roles) for (const cp of uses[role]?.keys() ?? []) letters.add(String.fromCodePoint(cp));
+    if (font.roles.some((role) => role === "old" || role === "today")) {
+      for (const cp of slavonic.keys()) letters.add(String.fromCodePoint(cp));
+    }
+    if (font.unicodeRange) for (const cp of inRange(font.unicodeRange)) letters.add(String.fromCodePoint(cp));
     const woff2 = await subsetFont(await pinned(font), [...letters].join(""), {
       targetFormat: "woff2",
       ...(font.axes ? { variationAxes: font.axes } : {}),
     });
     writeFileSync(join(OUT, `${font.file}.woff2`), woff2);
     writeFileSync(join(OUT, `${font.file}-OFL.txt`), license);
-    css.push(face(font.family, `${font.file}.woff2`));
+    css.push(face(font.family, `${font.file}.woff2`, { range: font.unicodeRange }));
     console.log(`fonts: ${font.family} (${font.file}) ${letters.size} characters, ${Math.round(woff2.length / 1024)} KB`);
   }
 
@@ -99,9 +114,9 @@ async function main() {
   css.push(
     [
       ":root {",
-      '  --font-old: "Iskoni Old", "Iskoni Plain", serif;',
-      '  --font-today: "Iskoni Today", "Iskoni Plain", serif;',
-      '  --font-plain: "Iskoni Plain", serif;',
+      '  --font-old: "Iskoni Old", "Iskoni Plain", "Iskoni Glagolitic", serif;',
+      '  --font-today: "Iskoni Today", "Iskoni Plain", "Iskoni Glagolitic", serif;',
+      '  --font-plain: "Iskoni Plain", "Iskoni Glagolitic", serif;',
       "}",
     ].join("\n"),
   );

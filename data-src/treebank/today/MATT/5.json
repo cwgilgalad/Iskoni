@@ -1,0 +1,1477 @@
+{
+  "schema": 1,
+  "chapter": "MATT 5",
+  "units": {
+    "MATT 5.3": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522878"
+          ],
+          "n": [
+            "MATT.5.3:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522879"
+          ],
+          "n": [
+            "MATT.5.3:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522880"
+          ],
+          "n": [
+            "MATT.5.3:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522881"
+          ],
+          "n": [
+            "MATT.5.3:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522882"
+          ],
+          "n": [
+            "MATT.5.3:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522883"
+          ],
+          "n": [
+            "MATT.5.3:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522884"
+          ],
+          "n": [
+            "MATT.5.3:7"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3522885"
+          ],
+          "n": [
+            "MATT.5.3:8"
+          ],
+          "t": "words"
+        }
+      ],
+      "tags": {
+        "MATT.5.3:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.3:2": {
+          "l": "L9924eb3d49",
+          "p": "A-",
+          "m": "-p---mnpwi"
+        },
+        "MATT.5.3:3": {
+          "l": "L3954a0c908",
+          "p": "Nb",
+          "m": "-s---mi--i"
+        },
+        "MATT.5.3:4": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.3:5": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mg--i"
+        },
+        "MATT.5.3:6": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "MATT.5.3:7": {
+          "l": "L2ff61ca21c",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "MATT.5.3:8": {
+          "l": "L806c47985d",
+          "p": "A-",
+          "m": "-s---nnpwi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.3 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522878–3522885 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–8 (MATT.5.3:1–8): word 1 a short adjective, words 2 and 8 long adjectives, word 3 instrumental singular, word 5 genitive plural of тъ, word 7 tagged цѣсарьствиѥ (L2ff61ca21c) and word 8 небесьнъ (L806c47985d), both in the lexicon",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): instrumental singular -омь"
+        ],
+        "date": "2026-12-22",
+        "hash": "9c1d94e15c836a29"
+      }
+    },
+    "MATT 5.4": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522887"
+          ],
+          "n": [
+            "MATT.5.4:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522888"
+          ],
+          "n": [
+            "MATT.5.4:2"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522889"
+          ],
+          "n": [
+            "MATT.5.4:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522890"
+          ],
+          "n": [
+            "MATT.5.4:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522891",
+            "zogr:3522892"
+          ],
+          "n": [
+            "MATT.5.4:5"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.5.4:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.4:2": {
+          "l": "L8673eac17e",
+          "p": "V-",
+          "m": "-pppamn-wi"
+        },
+        "MATT.5.4:3": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.4:4": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.4:5": {
+          "l": "L617e04cfa6",
+          "p": "V-",
+          "m": "3ppia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.4 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522887–3522892 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–5 (MATT.5.4:1–5): word 2 a long present active participle, nominative plural, word 4 nominative plural of тъ, word 5 joined to сѧ and paired with two old tokens",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 103–104 (archive.org, handbuchderaltb00leskuoft, page images): the long present active participle, nominative plural masculine -штеи or -штии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "d2d31719ae37e87e"
+      }
+    },
+    "MATT 5.5": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522894"
+          ],
+          "n": [
+            "MATT.5.5:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522895"
+          ],
+          "n": [
+            "MATT.5.5:2"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522896"
+          ],
+          "n": [
+            "MATT.5.5:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522897"
+          ],
+          "n": [
+            "MATT.5.5:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522898"
+          ],
+          "n": [
+            "MATT.5.5:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522899"
+          ],
+          "n": [
+            "MATT.5.5:6"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.5.5:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.5:2": {
+          "l": "L7d9293b715",
+          "p": "A-",
+          "m": "-p---mnpwi"
+        },
+        "MATT.5.5:3": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.5:4": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.5:5": {
+          "l": "Lef0e7d2efa",
+          "p": "V-",
+          "m": "3ppia----i"
+        },
+        "MATT.5.5:6": {
+          "l": "L72dc459e3e",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.5 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522894–3522899 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–6 (MATT.5.5:1–6): word 2 a long adjective where the old one is short, word 6 accusative singular feminine, as in the Greek",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): ja-stem accusative -ѭ"
+        ],
+        "date": "2026-12-22",
+        "hash": "79221ec637135b15"
+      }
+    },
+    "MATT 5.6": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522901"
+          ],
+          "n": [
+            "MATT.5.6:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522902"
+          ],
+          "n": [
+            "MATT.5.6:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522903"
+          ],
+          "n": [
+            "MATT.5.6:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522904"
+          ],
+          "n": [
+            "MATT.5.6:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522905"
+          ],
+          "n": [
+            "MATT.5.6:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522906"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "zogr:3522907"
+          ],
+          "n": [
+            "MATT.5.6:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522908"
+          ],
+          "n": [
+            "MATT.5.6:7"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522909",
+            "zogr:3522910"
+          ],
+          "n": [
+            "MATT.5.6:8"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.5.6:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.6:2": {
+          "l": "L25ce1042f4",
+          "p": "V-",
+          "m": "-pppamn-wi"
+        },
+        "MATT.5.6:3": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.5.6:4": {
+          "l": "Lfae8893f76",
+          "p": "V-",
+          "m": "-pppamn-wi"
+        },
+        "MATT.5.6:5": {
+          "l": "Lc5974529ee",
+          "p": "Nb",
+          "m": "-s---fg--i"
+        },
+        "MATT.5.6:6": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.6:7": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.6:8": {
+          "l": "L492857562e",
+          "p": "V-",
+          "m": "3ppia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.6 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522901–3522910 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–8 (MATT.5.6:1–8): words 2 and 4 long present active participles, word 5 genitive singular as in the old text, the old ради (zogr:3522906) unpaired, as a text item, word 8 joined to сѧ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 103–104 (archive.org, handbuchderaltb00leskuoft, page images): the long present active participle, nominative plural masculine -штеи or -штии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "091aefae2e5c1f67"
+      }
+    },
+    "MATT 5.7": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522912"
+          ],
+          "n": [
+            "MATT.5.7:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522913"
+          ],
+          "n": [
+            "MATT.5.7:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522914"
+          ],
+          "n": [
+            "MATT.5.7:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522915"
+          ],
+          "n": [
+            "MATT.5.7:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522916"
+          ],
+          "n": [
+            "MATT.5.7:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522917"
+          ],
+          "n": [
+            "MATT.5.7:6"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.5.7:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.7:2": {
+          "l": "L0d759a5555",
+          "p": "A-",
+          "m": "-p---mnpwi"
+        },
+        "MATT.5.7:3": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.7:4": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.7:5": {
+          "l": "L0405b2d3b5",
+          "p": "V-",
+          "m": "-puppmn-si"
+        },
+        "MATT.5.7:6": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3pfia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.7 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522912–3522917 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–6 (MATT.5.7:1–6): word 2 a long adjective, word 5 a short past passive participle, word 6 future of бꙑти as in the old text",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "67b7f50d6dca49c0"
+      }
+    },
+    "MATT 5.8": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522919"
+          ],
+          "n": [
+            "MATT.5.8:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522920"
+          ],
+          "n": [
+            "MATT.5.8:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522921"
+          ],
+          "n": [
+            "MATT.5.8:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522922"
+          ],
+          "n": [
+            "MATT.5.8:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522923"
+          ],
+          "n": [
+            "MATT.5.8:5"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522924"
+          ],
+          "n": [
+            "MATT.5.8:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522925"
+          ],
+          "n": [
+            "MATT.5.8:7"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.5.8:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.8:2": {
+          "l": "L4ad28d16be",
+          "p": "A-",
+          "m": "-p---mnpwi"
+        },
+        "MATT.5.8:3": {
+          "l": "L7eeba27159",
+          "p": "Nb",
+          "m": "-s---ni--i"
+        },
+        "MATT.5.8:4": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.8:5": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.8:6": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "MATT.5.8:7": {
+          "l": "Lc8e7735364",
+          "p": "V-",
+          "m": "3ppia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.8 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522919–3522925 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–7 (MATT.5.8:1–7): word 2 a long adjective, word 3 instrumental singular neuter (a Greek dative), word 6 genitive for the object as the old one is tagged",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §36 p. 64 (archive.org, handbuchderaltb00leskuoft, djvu text): the genitive for the accusative of a living male being"
+        ],
+        "date": "2026-12-22",
+        "hash": "8eb0d8c6cb9f4a76"
+      }
+    },
+    "MATT 5.9": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522927"
+          ],
+          "n": [
+            "MATT.5.9:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522928"
+          ],
+          "n": [
+            "MATT.5.9:2"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3522929"
+          ],
+          "n": [
+            "MATT.5.9:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522930"
+          ],
+          "n": [
+            "MATT.5.9:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3522931"
+          ],
+          "n": [
+            "MATT.5.9:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522932"
+          ],
+          "n": [
+            "MATT.5.9:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522933",
+            "zogr:3522934"
+          ],
+          "n": [
+            "MATT.5.9:7"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.5.9:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.9:2": {
+          "l": "La504a835f3",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.9:3": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.9:4": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.9:5": {
+          "l": "Lee2c3f617a",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.9:6": {
+          "l": "L6e565df7ec",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.9:7": {
+          "l": "L228a6f0989",
+          "p": "V-",
+          "m": "3ppia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1 to 7 of Matthew 5:9 against zogr:3522927 to zogr:3522934: every pair joins words of the same place and sense, each tag agrees with the form, and today's word 6, MATT.5.9:6, is now nominative plural, in agreement with today's word 5 and as its old partner zogr:3522932",
+          "Leskien, Handbuch (1922), Glossar p. 302 (archive.org, handbuchderaltb00leskuoft, djvu text): миротворьць, a noun, \"peacemaker\": the headword of today's word 2, MATT.5.9:2, against the old participle съмирѣѭштии",
+          "Leskien, Handbuch (1922), §81 pp. 102–104 (archive.org, handbuchderaltb00leskuoft, page image): long adjectives and participles in the masculine nominative plural",
+          "Textus Receptus (ebible.org, grctr): Matthew 5:9: the subject and its predicate are nominative plural",
+          "King James Version (ebible.org, eng-kjv2006): Matthew 5:9 has \"peacemakers\" and \"the children of God\""
+        ],
+        "date": "2026-12-22",
+        "hash": "76575929c711959a"
+      }
+    },
+    "MATT 5.10": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522936"
+          ],
+          "n": [
+            "MATT.5.10:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522937"
+          ],
+          "n": [
+            "MATT.5.10:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522938"
+          ],
+          "n": [
+            "MATT.5.10:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522939"
+          ],
+          "n": [
+            "MATT.5.10:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522940"
+          ],
+          "n": [
+            "MATT.5.10:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522941"
+          ],
+          "n": [
+            "MATT.5.10:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522942"
+          ],
+          "n": [
+            "MATT.5.10:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522943"
+          ],
+          "n": [
+            "MATT.5.10:8"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3522944"
+          ],
+          "n": [
+            "MATT.5.10:9"
+          ],
+          "t": "words"
+        }
+      ],
+      "tags": {
+        "MATT.5.10:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.10:2": {
+          "l": "L36aa3ab795",
+          "p": "V-",
+          "m": "-puppmn-si"
+        },
+        "MATT.5.10:3": {
+          "l": "Lc5974529ee",
+          "p": "Nb",
+          "m": "-s---fg--i"
+        },
+        "MATT.5.10:4": {
+          "l": "Lc9206b7724",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.5.10:5": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.10:6": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-p---mg--i"
+        },
+        "MATT.5.10:7": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "MATT.5.10:8": {
+          "l": "L2ff61ca21c",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "MATT.5.10:9": {
+          "l": "L806c47985d",
+          "p": "A-",
+          "m": "-s---nnpwi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.10 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522936–3522944 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–9 (MATT.5.10:1–9): word 2 a short past passive participle, nominative plural, word 3 genitive singular before word 4, ради, word 6 genitive plural of тъ, words 8 and 9 tagged as in MATT 5.3",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a p. 117 (archive.org, handbuchderaltb00leskuoft, djvu text): ради with the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "ef5735e52dd7ed44"
+      }
+    },
+    "MATT 5.11": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522946"
+          ],
+          "n": [
+            "MATT.5.11:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522947"
+          ],
+          "n": [
+            "MATT.5.11:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522948"
+          ],
+          "n": [
+            "MATT.5.11:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522949"
+          ],
+          "n": [
+            "MATT.5.11:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522950"
+          ],
+          "n": [
+            "MATT.5.11:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522951"
+          ],
+          "n": [
+            "MATT.5.11:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522952"
+          ],
+          "n": [
+            "MATT.5.11:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522953"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "zogr:3522954"
+          ],
+          "n": [
+            "MATT.5.11:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522955"
+          ],
+          "n": [
+            "MATT.5.11:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522956"
+          ],
+          "n": [
+            "MATT.5.11:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522957"
+          ],
+          "n": [
+            "MATT.5.11:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522958"
+          ],
+          "n": [
+            "MATT.5.11:12"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522959"
+          ],
+          "n": [
+            "MATT.5.11:13"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3522960"
+          ],
+          "n": [
+            "MATT.5.11:14"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522961"
+          ],
+          "n": [
+            "MATT.5.11:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522962"
+          ],
+          "n": [
+            "MATT.5.11:16"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522963"
+          ],
+          "n": [
+            "MATT.5.11:17"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "MATT.5.11:1": {
+          "l": "L66b2e189bb",
+          "p": "A-",
+          "m": "-p---mnpsi"
+        },
+        "MATT.5.11:2": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "2ppia----i"
+        },
+        "MATT.5.11:3": {
+          "l": "L95298ed4f4",
+          "p": "Dq",
+          "m": "---------n"
+        },
+        "MATT.5.11:4": {
+          "l": "L71260d53ec",
+          "p": "V-",
+          "m": "3ppia----i"
+        },
+        "MATT.5.11:5": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---pd--i"
+        },
+        "MATT.5.11:6": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.5.11:7": {
+          "l": "L36aa3ab795",
+          "p": "V-",
+          "m": "3ppia----i"
+        },
+        "MATT.5.11:8": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.5.11:9": {
+          "l": "L79abd3327c",
+          "p": "V-",
+          "m": "3ppia----i"
+        },
+        "MATT.5.11:10": {
+          "l": "Led8c5013db",
+          "p": "A-",
+          "m": "-s---mapsi"
+        },
+        "MATT.5.11:11": {
+          "l": "L1877b3d6e2",
+          "p": "A-",
+          "m": "-s---mapsi"
+        },
+        "MATT.5.11:12": {
+          "l": "Lbed4b0cbd9",
+          "p": "Nb",
+          "m": "-s---ma--i"
+        },
+        "MATT.5.11:13": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.5.11:14": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---pa--i"
+        },
+        "MATT.5.11:15": {
+          "l": "La174d7da43",
+          "p": "V-",
+          "m": "-pppamn-si"
+        },
+        "MATT.5.11:16": {
+          "l": "L252701ea6a",
+          "p": "Pp",
+          "m": "1s---mg--i"
+        },
+        "MATT.5.11:17": {
+          "l": "Lc9206b7724",
+          "p": "R-",
+          "m": "---------n"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.11 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522946–3522963 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–17 (MATT.5.11:1–17): word 5 dative after поносити, word 14 accusative after на, words 10 and 11 accusative singular masculine agreeing with word 12, word 15 a short present active participle, nominative plural, word 16 genitive before word 17; the old вꙑ (zogr:3522953) unpaired, as a text item",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 308 (archive.org, handbuchderaltb00leskuoft, djvu text): поносити with the dative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): на with the accusative, ради with the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "554b4c3c835ce79e"
+      }
+    },
+    "MATT 5.12": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3522964",
+            "zogr:3522965"
+          ],
+          "n": [
+            "MATT.5.12:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522966"
+          ],
+          "n": [
+            "MATT.5.12:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522967",
+            "zogr:3522968"
+          ],
+          "n": [
+            "MATT.5.12:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522969"
+          ],
+          "n": [
+            "MATT.5.12:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522970"
+          ],
+          "n": [
+            "MATT.5.12:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522971"
+          ],
+          "n": [
+            "MATT.5.12:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522972"
+          ],
+          "n": [
+            "MATT.5.12:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522973"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "zogr:3522974"
+          ],
+          "n": [
+            "MATT.5.12:8"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3522975"
+          ],
+          "n": [
+            "MATT.5.12:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522976"
+          ],
+          "n": [
+            "MATT.5.12:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522977"
+          ],
+          "n": [
+            "MATT.5.12:11"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3522978"
+          ],
+          "n": [
+            "MATT.5.12:12"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522979"
+          ],
+          "n": [
+            "MATT.5.12:13"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522980"
+          ],
+          "n": [
+            "MATT.5.12:14"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3522981"
+          ],
+          "n": [
+            "MATT.5.12:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522982"
+          ],
+          "n": [
+            "MATT.5.12:16"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3522983"
+          ],
+          "n": [
+            "MATT.5.12:17"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "MATT.5.12:1": {
+          "l": "L433e5ec0ed",
+          "p": "V-",
+          "m": "2ppma----i"
+        },
+        "MATT.5.12:2": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.5.12:3": {
+          "l": "L68f1d6df28",
+          "p": "V-",
+          "m": "2ppma----i"
+        },
+        "MATT.5.12:4": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.5.12:5": {
+          "l": "Lebd108eb29",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "MATT.5.12:6": {
+          "l": "L2bb8aef6bc",
+          "p": "Ps",
+          "m": "2s---fn--i"
+        },
+        "MATT.5.12:7": {
+          "l": "L470106d612",
+          "p": "A-",
+          "m": "-s---fnpsi"
+        },
+        "MATT.5.12:8": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.5.12:9": {
+          "l": "L3ce72af343",
+          "p": "Nb",
+          "m": "-p---nl--i"
+        },
+        "MATT.5.12:10": {
+          "l": "La37fb0bb08",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.5.12:11": {
+          "l": "Laf976730be",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.5.12:12": {
+          "l": "L36aa3ab795",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "MATT.5.12:13": {
+          "l": "L03686b051f",
+          "p": "Nb",
+          "m": "-p---ma--i"
+        },
+        "MATT.5.12:14": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-p---mn--i"
+        },
+        "MATT.5.12:15": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3piia----i"
+        },
+        "MATT.5.12:16": {
+          "l": "Lf3ed74208d",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.5.12:17": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---pg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1 to 17 of Matthew 5:12 against zogr:3522964 to zogr:3522983: every pair joins words of the same place and sense, and each tag agrees with the form; today's words 1 and 3 each join a verb and its сѧ; old естъ, zogr:3522973, has no partner today; today's word 9, MATT.5.12:9, is locative plural, and today's word 13, MATT.5.12:13, accusative plural",
+          "Leskien, Handbuch (1922), §47 p. 72 and §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): the locative plural небесехъ and the accusative plural рабꙑ",
+          "Textus Receptus (ebible.org, grctr): Matthew 5:12: no verb with \"great is your reward\", \"in the heavens\" in the plural, and \"the prophets\" in the accusative plural",
+          "King James Version (ebible.org, eng-kjv2006): Matthew 5:12 has \"in heaven\" and \"the prophets which were before you\""
+        ],
+        "date": "2026-12-22",
+        "hash": "a48341db6f885f55"
+      }
+    }
+  }
+}

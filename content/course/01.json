@@ -1,0 +1,1261 @@
+{
+  "schema": 1,
+  "n": 1,
+  "lesson": {
+    "status": "ai-checked",
+    "blocks": [
+      {
+        "p": "This chapter teaches the letters of the old manuscripts, as this app's reading spelling writes them, with their names and two pronunciations: the old one, as scholars reconstruct it, and today's church reading. By the end you can sound out the publican's prayer in [Luke 18:13](read:LUKE.18.13@marianus)."
+      },
+      {
+        "h": "Two pronunciations"
+      },
+      {
+        "p": "Nobody recorded how the scribes spoke. The old sounds are worked out from the manuscripts' spelling and the later Slavic languages, and some remain uncertain ([The sounds that changed](story:sounds)). The church sounds here are those of Russian church reading, the way today's text is read; readers elsewhere say some letters their own way. Today's text, in this course and in the reader, is the [Elizabeth Bible](story:elizabeth), the Church Slavonic Bible of 1751."
+      },
+      {
+        "p": "Church reading keeps every vowel clear: о is always o, never the a of everyday Russian. Most consonants are soft before е, и, ѣ, ь, ю, ꙗ and ѧ, said with a light y blended in, like the n of British *new*. Until the early 1900s the rule was to say г like the ch of *loch* with the voice on, and some readers still do, including some [Old Believers](story:old-believers)."
+      },
+      {
+        "h": "The letters"
+      },
+      {
+        "p": "The letters follow an old order, with ꙉ, a Glagolitic letter that editions carry into Cyrillic, at the end. The names are those church readers use or, for letters today's text lacks, those scholars use. \"Same\" means church reading keeps the old sound."
+      },
+      {
+        "table": {
+          "caption": "The letters, their names and their two pronunciations",
+          "head": [
+            "Letter",
+            "Name",
+            "Old sound",
+            "Church sound"
+          ],
+          "rows": [
+            [
+              "а",
+              "az",
+              "a (*father*)",
+              "same"
+            ],
+            [
+              "б",
+              "buki",
+              "b",
+              "same"
+            ],
+            [
+              "в",
+              "vedi",
+              "v",
+              "same"
+            ],
+            [
+              "г",
+              "glagol",
+              "g (*go*)",
+              "same"
+            ],
+            [
+              "д",
+              "dobro",
+              "d",
+              "same"
+            ],
+            [
+              "е",
+              "yest",
+              "e (*bet*)",
+              "e; ye at the start or after a vowel"
+            ],
+            [
+              "ж",
+              "zhivete",
+              "s (*pleasure*)",
+              "same, but hard"
+            ],
+            [
+              "ѕ",
+              "zelo",
+              "dz (*adze*)",
+              "z"
+            ],
+            [
+              "з",
+              "zemlya",
+              "z",
+              "same"
+            ],
+            [
+              "и",
+              "izhe",
+              "ee (*see*)",
+              "same"
+            ],
+            [
+              "і",
+              "i (dotted i)",
+              "as и",
+              "as и"
+            ],
+            [
+              "к",
+              "kako",
+              "k",
+              "same"
+            ],
+            [
+              "л",
+              "lyudi",
+              "l",
+              "same"
+            ],
+            [
+              "м",
+              "myslete",
+              "m",
+              "same"
+            ],
+            [
+              "н",
+              "nash",
+              "n",
+              "same"
+            ],
+            [
+              "о",
+              "on",
+              "o (*or*)",
+              "o, even unstressed"
+            ],
+            [
+              "п",
+              "pokoy",
+              "p",
+              "same"
+            ],
+            [
+              "р",
+              "rtsy",
+              "r, rolled",
+              "same"
+            ],
+            [
+              "с",
+              "slovo",
+              "s (*sun*)",
+              "same"
+            ],
+            [
+              "т",
+              "tverdo",
+              "t",
+              "same"
+            ],
+            [
+              "оу",
+              "uk",
+              "oo (*food*)",
+              "same; written ꙋ inside a word"
+            ],
+            [
+              "ф",
+              "fert",
+              "f",
+              "same"
+            ],
+            [
+              "х",
+              "kher",
+              "ch (Scottish *loch*)",
+              "same"
+            ],
+            [
+              "ѡ",
+              "omega",
+              "as о",
+              "same"
+            ],
+            [
+              "щ",
+              "shcha",
+              "sht (*ashtray*)",
+              "long soft sh (*fresh sheep*)"
+            ],
+            [
+              "ц",
+              "tsy",
+              "ts (*cats*)",
+              "same, but hard"
+            ],
+            [
+              "ч",
+              "cherv",
+              "ch (*church*)",
+              "same"
+            ],
+            [
+              "ш",
+              "sha",
+              "sh (*ship*)",
+              "same, but hard"
+            ],
+            [
+              "ъ",
+              "yer (back yer)",
+              "very short, perhaps u (*but*)",
+              "silent"
+            ],
+            [
+              "ꙑ",
+              "yery",
+              "perhaps i (*bit*), tongue drawn back",
+              "i (*bit*), tongue drawn back"
+            ],
+            [
+              "ь",
+              "yer' (front yer)",
+              "very short, perhaps i (*bit*)",
+              "silent; softens the consonant before it"
+            ],
+            [
+              "ѣ",
+              "yat",
+              "uncertain: near ya, or a (*cat*)",
+              "as е"
+            ],
+            [
+              "ю",
+              "yu",
+              "yoo (*you*)",
+              "same"
+            ],
+            [
+              "ꙗ",
+              "ya (iotated a)",
+              "ya (*yard*)",
+              "same"
+            ],
+            [
+              "ѥ",
+              "iotated e",
+              "ye (*yes*)",
+              "same; written е today"
+            ],
+            [
+              "ѧ",
+              "little yus",
+              "nasal e (French *fin*)",
+              "ya"
+            ],
+            [
+              "ѫ",
+              "big yus",
+              "nasal o (French *bon*)",
+              "oo; written ꙋ today"
+            ],
+            [
+              "ѩ",
+              "iotated little yus",
+              "y and nasal e",
+              "ya; written ѧ today"
+            ],
+            [
+              "ѭ",
+              "iotated big yus",
+              "y and nasal o",
+              "yoo; written ю today"
+            ],
+            [
+              "ѯ",
+              "ksi",
+              "ks",
+              "same"
+            ],
+            [
+              "ѱ",
+              "psi",
+              "ps",
+              "same"
+            ],
+            [
+              "ѳ",
+              "fita",
+              "uncertain: th (*thin*), f or t",
+              "f"
+            ],
+            [
+              "ѵ",
+              "izhitsa",
+              "Greek υ, perhaps French *u*",
+              "ee; v after а or е"
+            ],
+            [
+              "ꙉ",
+              "djerv",
+              "soft g, in Greek words",
+              "g; written г today"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "The names are old words: азъ means \"I\", добро \"good\", слово \"word\". They come from lists of the letters copied from the 11th century on, which vary a little. Manuscript spelling, a switch away in the reader, shows a few letters in other shapes, such as ꙇ for и."
+      },
+      {
+        "h": "Letters modern Russian lacks"
+      },
+      {
+        "p": "Readers who know Russian know most of these letters. These are the ones Russian books lack, or use another way:"
+      },
+      {
+        "ul": [
+          "**ѣ**, yat, had a vowel of its own. Church readers say it like е: мьнѣ, \"to me\", is today's мнѣ̀, *mnye*.",
+          "**ѫ** and **ѧ**, the yuses, were nasal vowels, which Russian speech turned into oo and ya: бѫди, \"be\", is today's бꙋ́ди.",
+          "**ъ** and **ь** were very short vowels. Russian keeps them as signs, and church readers don't say them. Where they stayed as vowels, today's text writes о and е: нъ, \"but\", is но.",
+          "**ꙑ** is ы in an older shape, ъ joined to і.",
+          "**ѡ**, from Greek omega, is another o. Today's text uses it often, as in ꙗ҆́кѡ, \"as\", and joins it with т as ѿ, \"from\".",
+          "**оу** is one sound, oo, written with two letters as in Greek ου.",
+          "**ѳ**, **ѯ**, **ѱ** and **ѵ** came from Greek, for Greek words and for numbers: мѵро, \"ointment\"; today's ѱало́мъ, \"psalm\".",
+          "**і** sounds like и. Today's text writes it before a vowel, as in ѻ҆́чїю, \"eyes\"."
+        ]
+      },
+      {
+        "h": "Sounding out a word"
+      },
+      {
+        "p": "Read a word letter by letter, then join the sounds. бѫди, \"be\", is б, ѫ, д, и: the old way, roughly *bon-dee*, with the o said through the nose as in French *bon*; the church way, as today's text spells it, бꙋ́ди, *BOO-dee*. Today's text marks the stress with an accent; the old manuscripts don't, so the old stress is less certain."
+      },
+      {
+        "p": "мьнѣ, \"to me\", had two syllables the old way: m, a very short i, n, ѣ. Church readers say today's мнѣ̀ as one, *mnye*. грѣшъникоу, \"sinner\", is today's грѣ́шникꙋ, *GRYESH-nee-koo*."
+      },
+      {
+        "example": {
+          "c": "LUKE 18",
+          "from": 13,
+          "ms": "marianus",
+          "mark": [
+            "marianus:598856",
+            "marianus:598857",
+            "marianus:598858",
+            "marianus:598859",
+            "marianus:598860"
+          ]
+        },
+        "note": "The publican's prayer, \"God be merciful to me a sinner\". Sound out the marked words both ways."
+      }
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 with notes *, ** and *** (azbyka.ru, load-chapter/25457/0): ѣ is [е], ы [ы], ѳ [ф], ѯ [кс] and г [г]; ю is named ю; ѵ is [в] after а or е and [и] elsewhere; ъ and ь have no sound of their own and mark the consonant before them as hard or soft",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 2 and exercises 1.2, 1.4 and 1.10 (azbyka.ru, load-chapter/25457/0): е, є and ѣ are read alike, as are ф and ѳ, and в and ѵ; ѵ is в in па́ѵелъ and є҆ѵа́ггелїе",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѧ is named юс малый, ꙗ я, і и, оу ук, ѡ омега, ъ ер, ь ерь and ы еры, so the lesson's names for the letters today's text has, little yus among them, are church names; ѿ counts as a letter of its own, от",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, on ѣ (azbyka.ru, load-chapter/25457/0): in western Ukraine a stressed ѣ is read as и in ordinary church texts, so readers elsewhere say some letters their own way",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Надстрочные знаки, 1. Знаки ударения (azbyka.ru, load-chapter/25457/0): Church Slavonic marks the stress with three signs taken from Greek, which don't change how a word is said; the first manuscript with stress marks is the Chudov New Testament of the mid-14th c.",
+        "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Правила чтения (azbyka.ru, load-chapter/25457/0): no vowel is reduced and every word is said as written; ши and шы are both read [шы], and щи and щы both [щи], so ш is hard and щ soft",
+        "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §§3–6 (azbyka.ru, load-chapter/25457/0): ї before vowels and й, and also for Greek ι, ει and οι and in вїно̀ and мі́ръ, \"world\"; ѡ in ꙗ҆́кѡ, in words from Greek and in some endings, and ѿ as prefix and preposition; ᲂу at the start of a word and ꙋ inside or at the end; ꙗ at the start and ѧ inside or at the end, but for ѧ҆зы́къ and the pronoun ѧ҆̀",
+        "Изотов, Старославянский и церковнославянский языки (2001), letter table pp. 15–16 (fonetika.philol.msu.ru, PDF): ж, ш and ц soft in the old language and hard in church reading; щ old [шт’], church щ; ꙑ is ы in both; ѣ old [’а], church like е; ѳ old [ф] or [т], church [ф]; the church name of ю is ю",
+        "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения pp. 17–21 (fonetika.philol.msu.ru, PDF): the old sounds can't be known for certain (p. 17); vowels are said clearly, stressed or not (§1 p. 17); [ц], [ж] and [ш] were soft in Old Church Slavonic and are hard in Church Slavonic (§2 p. 18); church ѣ is read like е (§5 p. 19); ѵ is [в] after а and е, else [и] (§9 p. 20); ѳ is [ф], at times [т] (§12 p. 21); щ was [шт’] and is a long soft [ш’] in Church Slavonic, as in Russian (§14 p. 21)",
+        "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): Church Slavonic marks the stress with three signs, while the old texts usually don't mark it at all",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§1, 2.9, 6.3, 7 and 8 (azbyka.ru): ю is named ю; ѵ is said в after а and е, else и; о is never said as а; ѳ is said as ф; ж and ш are hard and щ and ч soft today, while ц was soft only in the old language",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §6.4 (azbyka.ru): still prescribes the voiced fricative г for church reading, which bears out \"some readers still do\"",
+        "Православная энциклопедия, s.v. Г (pravenc.ru/text/161185.html): the fricative [γ] was the Church Slavonic norm until the early 20th c., and some Old Believers keep it to this day; today's Church Slavonic г is [г]",
+        "Православная энциклопедия, s.v. Библия. IV. Переводы, the Slavonic translation (pravenc.ru/text/209473.html): the last revision was finished in 1750 and the edition came out at the end of 1751, with a second edition in 1756; it is called the Elizabeth Bible",
+        "Православная энциклопедия, s.v. Елизавета Петровна (pravenc.ru/text/189799.html): the Elizabeth Bible came out at the end of 1751, and its first copy was presented to the empress on her birthday",
+        "Leskien, Handbuch (1922), §1 p. 3 and letter table p. 5 (archive.org, handbuchderaltb00leskuoft, page images): letters taken straight from Greek had the Greek sound of the time, and ѳ is Greek ϑ, which leaves th as one possible old sound beside Изотов's f and t",
+        "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, page images): the exact sound of ꙑ can't be determined, so its old sound is rightly hedged",
+        "Leskien, Handbuch (1922), §9 pp. 10–11 (archive.org, handbuchderaltb00leskuoft, djvu text): the manuscripts set no accent marks, so the stress of words isn't handed down and can't be inferred with certainty",
+        "The data: today's text is elis, which data-src/public/texts.toml calls the Elizabeth Bible, the Church Slavonic Bible in its 1751 revision; the reader loads it from ponomar/elis (app/src/lib/today.ts) and labels its line Elizabeth Bible (1751) (app/src/islands/Row.tsx); content/story.json has the section elizabeth, ai-checked, which says this is the text the app shows as today's text, so the link story:elizabeth resolves",
+        "The data: in the Elizabeth Bible's 88,249 words ѥ, ѫ, ѩ, ѭ and ꙉ never appear and ꙑ is always written ы, while every other letter of the table appears, so the five letters given scholars' names are the ones it lacks",
+        "The data: the Elizabeth Bible's ѻ҆́чїю, но, бꙋ́ди, мнѣ̀ and грѣ́шникꙋ (LUKE.18.13:8, :12, :19, :20, :21), whose accents and letters give BOO-dee, mnye and GRYESH-nee-koo; ꙗ҆́кѡ 1,350 times and Ꙗ҆́кѡ 117, ѿ 1,880 times, and ѱало́мъ in the Psalms; Marianus мѵро (4 times)",
+        "The data: in the Elizabeth Bible і or ї stands before a vowel or й 5,883 times, before another consonant 688 times (in words and names that came through Greek, and in мі́ръ and вїно̀ with their kin) and at the end of a word 22 times (in Semitic words that came through Greek, such as равві̀), so the lesson gives the main rule, as Плетнева and Кравецкий do",
+        "The data: 64,403 of the Elizabeth Bible's 88,249 words carry a stress mark, and the rest are 19,368 words of one syllable, 4,459 words under a titlo and the prepositions предо, и҆зо and подо (19 times); the old texts' 99,735 words carry one such mark in all"
+      ],
+      "date": "2026-12-19",
+      "hash": "5a43495e8bca3fe3"
+    }
+  },
+  "guide": [
+    {
+      "c": "LUKE 18",
+      "from": 13,
+      "to": 13,
+      "ms": "marianus",
+      "text": "Sound the verse out, first the old way, then the church way. Which words hold ѣ?",
+      "answers": [
+        "marianus:797223",
+        "marianus:598859",
+        "marianus:598860"
+      ],
+      "why": "хотѣаше, \"would\", мьнѣ, \"to me\", and грѣшъникоу, \"sinner\". Church readers say ѣ like е: today's text keeps it in мнѣ̀, *mnye*, and грѣ́шникꙋ, *GRYESH-nee-koo*. In manuscript spelling биѣаше, \"smote\", shows the letter too. Codex Marianus is written in Glagolitic, which has one letter for ѣ and for ya; here it means ya, so the reading spelling writes биꙗаше.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, Таблица 2 and exercise 1.2 (azbyka.ru, load-chapter/25457/0): ѣ is read [е], like е and є",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §5 p. 19 and letter table p. 16 (fonetika.philol.msu.ru, PDF): in Church Slavonic ѣ is read like е; the old ѣ was near the vowel of мясо, and Glagolitic had one letter for both ѣ and ꙗ",
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): the sound of ѣ in the sources can't be given exactly, and its Glagolitic letter also writes ja",
+          "The data: Marianus хотѣаше, мьнѣ and грѣшъникоу (797223, 598859, 598860) with ѣ, and биѣаше (598851), whose reading spelling is биꙗаше; today's хотѧ́ше, мнѣ̀ and грѣ́шникꙋ (LUKE.18.13:6, :20, :21), with ѣ kept in the last two"
+        ],
+        "date": "2026-12-19",
+        "hash": "a5a15189b1fa3a93"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 18",
+      "t": "marianus:797219"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:797221"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:797223"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:797225"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598856"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598858"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598859"
+    },
+    {
+      "c": "LUKE 18",
+      "t": "marianus:598860"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nasal-o",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which letter do scholars reconstruct as a nasal o, as in French *bon*?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598858"
+        ]
+      },
+      "options": [
+        {
+          "text": "ѫ",
+          "right": true,
+          "why": "ѫ, big yus, was a nasal o. In Russian speech it became oo, so today's text writes бѫди as бꙋ́ди."
+        },
+        {
+          "text": "ѧ",
+          "why": "ѧ, little yus, was the other nasal vowel, a nasal e, as in French *fin*. Church readers say it ya."
+        },
+        {
+          "text": "оу",
+          "why": "оу is a plain oo, one sound written with two letters. ѫ came to be said the same way, which is why today's text writes ꙋ for it."
+        },
+        {
+          "text": "ѡ",
+          "why": "ѡ, from Greek omega, is a plain o, said like о, with no nasal sound."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): ѫ a nasal o as in French bon, ѧ a nasal e as in French fin; оу one simple u despite its two letters",
+          "Leskien, Handbuch (1922), §5 p. 8 (archive.org): о and ѡ have one value, o",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u] and [ę] became ['a], so scribes wrote ѫ and оу, ѧ and ꙗ for one another; in today's Church Slavonic ꙗ and ѧ are two spellings of one sound, used by rule",
+          "Православная энциклопедия, s.v. О (pravenc.ru/text/2578023.html): in Church Slavonic о is always [o]; ѡ, called omega, has the same sound",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2, and Грамматический справочник, Орфография §5а (azbyka.ru, load-chapter/25457/0): оу, named ук, is read [у]; ᲂу and ꙋ are read alike, ᲂу at the start of a word and ꙋ inside or at the end",
+          "The data: Marianus бѫди (marianus:598858) beside the Elizabeth Bible's бꙋ́ди (LUKE.18.13:19); across its 88,249 words ѫ never appears and ꙋ never starts a word (9,181 times), while оу only starts one, as ᲂу (2,111 times)"
+        ],
+        "date": "2026-12-19",
+        "hash": "6ece042eea8df762"
+      }
+    },
+    {
+      "id": "yat-in-church",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do church readers say the ѣ of мьнѣ, \"to me\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598859"
+        ]
+      },
+      "options": [
+        {
+          "text": "like е: *mnye*",
+          "right": true,
+          "why": "Church readers say ѣ like е, so today's мнѣ̀ is read *mnye*. Its old sound is uncertain."
+        },
+        {
+          "text": "like ꙗ: *mnya*",
+          "why": "The old sound may have been close to ya, as the Glagolitic spelling suggests, but church readers say ѣ like е."
+        },
+        {
+          "text": "not at all, like ь",
+          "why": "ѣ looks like ь with a bar across its stem, but it is a full vowel. The letter church readers don't say here is the ь after м, which today's text leaves out: мнѣ̀."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, Таблица 2 and exercise 1.2 (azbyka.ru, load-chapter/25457/0): ѣ is read [е], like е and є",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §5 p. 19 and letter table p. 16 (fonetika.philol.msu.ru, PDF): in Church Slavonic ѣ is read like е; the old ѣ was near the vowel of мясо, and Glagolitic had one letter for both ѣ and ꙗ",
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): the sound of ѣ in the sources can't be given exactly, and its Glagolitic letter also writes ja",
+          "The data: Marianus мьнѣ (598859) beside the Elizabeth Bible's мнѣ̀ (LUKE.18.13:20), which leaves out the ь"
+        ],
+        "date": "2026-12-19",
+        "hash": "7a5cf940887e16f2"
+      }
+    },
+    {
+      "id": "find-iotated-nasal",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "Tap a word with ѩ, the nasal e with a y sound before it.",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:797221",
+        "marianus:598853"
+      ],
+      "why": "стоѩ, \"standing\", and своѩ, \"his\", both have ѩ. Church readers say it ya, and today's text writes ѧ: стоѧ̀, своѧ̑.",
+      "wrong": [
+        {
+          "t": "marianus:598854",
+          "why": "глаголѧ ends in ѧ, the plain nasal e, with no y sound before it. ѩ has a stroke joined at its left, like і."
+        },
+        {
+          "t": "marianus:598858",
+          "why": "бѫди has ѫ, the nasal o. ѩ is the nasal e with a y sound before it."
+        }
+      ],
+      "other": "That word has no ѩ. Look for ѧ with a stroke joined at its left, like і.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), letter table pp. 4–5 and §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѩ the iotated nasal e, written as ѧ joined to і; ѧ the plain nasal e (§2 pp. 5–6)",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): the iotated yuses fell out of use in the 12th c.; in Old Russian ѧ and ѩ took the sound ['a]/[ja]; today's alphabet keeps ѧ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2 (azbyka.ru, load-chapter/25457/0): ѧ, named юс малый, is read [я], like ꙗ",
+          "The data: Marianus стоѩ (marianus:797221) and своѩ (marianus:598853) with ѩ, глаголѧ (598854) with ѧ, бѫди (598858) with ѫ; the Elizabeth Bible's стоѧ̀ and своѧ̑ (LUKE.18.13:4, :15); across its 88,249 words ѩ never appears and ѧ stands 9,771 times"
+        ],
+        "date": "2026-12-19",
+        "hash": "ca95250e8e8a9851"
+      }
+    },
+    {
+      "id": "find-yery",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "Tap the word with ꙑ.",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:797219"
+      ],
+      "why": "мꙑтарь, \"publican\", has ꙑ, said like the i of *bit* with the tongue drawn back. Today's text writes it ы: Мыта́рь.",
+      "wrong": [
+        {
+          "t": "marianus:598850",
+          "why": "нъ ends in ъ, a very short vowel. ꙑ is written ъ joined to і, and is a full vowel."
+        },
+        {
+          "t": "marianus:598859",
+          "why": "мьнѣ has ь, a very short vowel, and ѣ. ꙑ is written ъ joined to і."
+        }
+      ],
+      "other": "That word has no ꙑ. Look for ъ joined to і.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, djvu text): ꙑ one vowel despite its two letters; ъ and ь short vowels",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ы (archive.org B-001-027-578-ALL, djvu text): ꙑ, named еры, is ъ joined to і; its old sound close to modern Russian ы, if not the same, so the why's sound holds for church reading and as the likely old value",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ы, named еры, is read [ы]",
+          "The data: Marianus мꙑтарь (marianus:797219), нъ (598850), мьнѣ (598859); the Elizabeth Bible's Мыта́рь (LUKE.18.13:1); it writes ы 5,695 times and never ꙑ"
+        ],
+        "date": "2026-12-19",
+        "hash": "0b352656ca670853"
+      }
+    },
+    {
+      "id": "type-big-yus",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Today's text writes бѫди, \"be\", as бꙋ́ди. Type the old letter that ꙋ stands for here.",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598858"
+        ]
+      },
+      "answers": [
+        "ѫ"
+      ],
+      "why": "ѫ, a nasal o, came to be said oo in Russian speech, and Russian scribes spelled it as they said it.",
+      "wrong": [
+        {
+          "text": "оу",
+          "why": "оу and ꙋ both spell oo, and ꙋ is today's way of writing it. But бѫди has another letter here, the nasal ѫ."
+        },
+        {
+          "text": "ѧ",
+          "why": "ѧ is the other nasal vowel, a nasal e, which became ya, not oo."
+        }
+      ],
+      "other": "Look at бѫди in the verse: the letter after б.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): ѫ a nasal o, ѧ a nasal e",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u], so scribes wrote ѫ and оу for one another, and [ę] became ['a]",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Оу (archive.org B-001-027-578-ALL, djvu text): оу and ꙋ are two shapes of one letter, both said u",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2, and Грамматический справочник, Орфография §5а (azbyka.ru, load-chapter/25457/0): оу, named ук, is read [у]; ᲂу and ꙋ are read alike, ᲂу at the start of a word and ꙋ inside or at the end",
+          "The data: Marianus бѫди (598858) and the Elizabeth Bible's бꙋ́ди (LUKE.18.13:19); across its 88,249 words ѫ never appears, ꙋ never starts a word (9,181 times) and оу only starts one, as ᲂу (2,111 times), so ꙋ is its way of writing oo inside a word"
+        ],
+        "date": "2026-12-19",
+        "hash": "6ff7a3f1c3431fd0"
+      }
+    },
+    {
+      "id": "greek-of-publican",
+      "kind": "greek",
+      "status": "ai-checked",
+      "prompt": "Which Greek word does мꙑтарь translate?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:797219"
+        ]
+      },
+      "options": [
+        {
+          "text": "τελώνης",
+          "right": true,
+          "why": "τελώνης is a collector of taxes and tolls, the King James Version's \"publican\". мꙑтарь renders it in most places, but Codex Zographensis sometimes has another word in Matthew, мьздоимьци, \"publicans\"."
+        },
+        {
+          "text": "ἁμαρτωλός",
+          "why": "ἁμαρτωλός, \"sinner\", is the last word of the prayer, грѣшъникоу in the old text."
+        },
+        {
+          "text": "Φαρισαῖος",
+          "why": "Φαρισαῖος, \"Pharisee\", is the other man of the parable, in the verses before."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: τελώνης is linked 29 times in the app's old texts, 24 of them to мꙑтарь (Marianus 20, Zographensis 4); Zographensis has мьздоимьци in Matthew 5:46 and 9:10, мъздоимьци in 9:11 and мъздоимьцемъ in 11:19, where the King James Version says \"publicans\"; the King James Version calls the man of Luke 18:13 \"the publican\"; Dodson (the data's greek-lexicon) glosses τελώνης as a collector of taxes",
+          "Срезневский, Материалы для словаря древнерусского языка, т. 2, s.v. МЬЗДОИМЬЦЬ, cols. 227–228 (archive.org I.I.Sreznevsky.DrevnerusskySlovar, djvu text): first sense a publican, for τελῶναι, with мьздоимьци in the Ostromir Gospel's Mark 2:15",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Мытарь, Мытница and Мыто (archive.org B-001-027-578-ALL, djvu text): мытарь, for τελώνης, a tax collector; мыто a toll or tax, and a мытница the place it is taken"
+        ],
+        "date": "2026-12-19",
+        "hash": "f1898c78268a9bc5"
+      }
+    },
+    {
+      "id": "final-yer",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Church readers say милостивъ, \"merciful\", as *MEE-lo-steev*. What happens to its last letter, ъ?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598857"
+        ]
+      },
+      "options": [
+        {
+          "text": "It isn't said.",
+          "right": true,
+          "why": "Church readers don't say ъ at the end of a word. Today's text still writes it there, as in млⷭ҇тивъ, the short way it writes this word."
+        },
+        {
+          "text": "It is said as a short u.",
+          "why": "That may be close to its old sound, a very short vowel, but church readers don't say it."
+        },
+        {
+          "text": "It is said as o.",
+          "why": "ъ became o only where it stayed as a full vowel, as in нъ, \"but\", today's но. At the end of милостивъ it was lost."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ a short vowel of uncertain sound, perhaps ö-like",
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org): ъ and ь were being lost at word ends by the 11th–12th c., though writing kept them there; where a syllable closed, o came for ъ (von from вънъ)",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ъ (archive.org B-001-027-578-ALL, djvu text): a sound in the earliest period, later often only a letter, as at the end of Russian words",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and its note * (azbyka.ru, load-chapter/25457/0): ъ has no sound of its own and only marks the consonant before it as hard",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped and strong ones became о and е",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §171 and §202 (azbyka.ru): the vocatives многоми́лостиве, всеми́лостиве and ми́лостиве, stressed on ми́, bear out MEE-lo-steev",
+          "The data: Marianus милостивъ (598857) beside the Elizabeth Bible's млⷭ҇тивъ (LUKE.18.13:18), which the data reads ми́лостивъ; the Elizabeth Bible writes this word under a titlo all 7 times, and its other forms too, never in full; нъ (598850) beside its но (:12); 18,034 of its 88,249 words end in ъ, 16,381 written in full and 1,653 under a titlo"
+        ],
+        "date": "2026-12-19",
+        "hash": "bed6814c8a945d01"
+      }
+    },
+    {
+      "id": "translate-prayer",
+      "kind": "translate",
+      "status": "ai-checked",
+      "prompt": "Translate the publican's prayer: боже милостивъ бѫди мьнѣ грѣшъникоу.",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598856",
+          "marianus:598857",
+          "marianus:598858",
+          "marianus:598859",
+          "marianus:598860"
+        ]
+      },
+      "model": "God be merciful to me a sinner.",
+      "why": "боже calls on God, \"O God\"; милостивъ бѫди is \"be merciful\"; мьнѣ is \"to me\"; and грѣшъникоу, \"a sinner\", is in the same case as мьнѣ, the dative, so the two go together: \"to me, a sinner\". The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus боже милостивъ бѫди мьнѣ грѣшъникоу (598856–598860), tagged vocative, nominative adjective, imperative, dative of азъ and dative of грѣшьникъ; the King James Version of Luke 18:13 in the data's public texts ends \"God be merciful to me a sinner\"",
+          "Leskien, Handbuch (1922), Glossar s.v. богъ, милостивъ, бꙑти, азъ, грѣшьникъ (archive.org, handbuchderaltb00leskuoft, djvu text): God, merciful, to be, I, sinner"
+        ],
+        "date": "2026-12-18",
+        "hash": "ea870f3e369467ef"
+      }
+    }
+  ],
+  "check": [
+    {
+      "id": "check-yat",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do church readers say ѣ, as in грѣшъникоу, \"sinner\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598860"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598860"
+      },
+      "options": [
+        {
+          "text": "like е",
+          "right": true,
+          "why": "Church readers say ѣ like е: today's text spells the word грѣ́шникꙋ, said *GRYESH-nee-koo*."
+        },
+        {
+          "text": "like ꙗ, ya",
+          "why": "The old sound may have been close to ya, but church readers say ѣ like е."
+        },
+        {
+          "text": "not at all",
+          "why": "ѣ looks like ь with a bar across its stem, but it is a full vowel, not a silent letter."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, Таблица 2 and exercise 1.2 (azbyka.ru, load-chapter/25457/0): ѣ is read [е], like е and є",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §5 p. 19 and letter table p. 16 (fonetika.philol.msu.ru, PDF): in Church Slavonic ѣ is read like е; the old ѣ was near the vowel of мясо, and Glagolitic had one letter for both ѣ and ꙗ",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 p. 18 (fonetika.philol.msu.ru, PDF): ш is hard in Church Slavonic, as in GRYESH",
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): the sound of ѣ in the sources can't be given exactly, and its Glagolitic letter also writes ja",
+          "The data: Marianus грѣшъникоу (598860) beside the Elizabeth Bible's грѣ́шникꙋ (LUKE.18.13:21), stressed on ѣ"
+        ],
+        "date": "2026-12-19",
+        "hash": "69e69341b64f10a0"
+      }
+    },
+    {
+      "id": "check-big-yus",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do scholars reconstruct the old sound of ѫ, as in бѫди, \"be\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598858"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598858"
+      },
+      "options": [
+        {
+          "text": "a nasal o, as in French *bon*",
+          "right": true,
+          "why": "ѫ was a nasal o. Church readers say it oo, and today's text writes бꙋ́ди."
+        },
+        {
+          "text": "oo, as in *food*",
+          "why": "That is how church readers say it, and why today's text writes бꙋ́ди. The old sound was a nasal o."
+        },
+        {
+          "text": "a nasal e, as in French *fin*",
+          "why": "That was ѧ, the other nasal vowel. ѫ was a nasal o."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): ѫ a nasal o as in French bon, ѧ a nasal e as in French fin",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u], so ѫ was written for оу and оу for ѫ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2, and Грамматический справочник, Орфография §5а (azbyka.ru, load-chapter/25457/0): оу, named ук, is read [у]; ᲂу and ꙋ are read alike, ᲂу at the start of a word and ꙋ inside or at the end",
+          "The data: Marianus бѫди (598858) and the Elizabeth Bible's бꙋ́ди (LUKE.18.13:19); ѫ never appears in its 88,249 words"
+        ],
+        "date": "2026-12-19",
+        "hash": "14cd455df7c408e6"
+      }
+    },
+    {
+      "id": "check-little-yus",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do church readers say ѧ, as in глаголѧ, \"saying\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598854"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598854"
+      },
+      "options": [
+        {
+          "text": "ya",
+          "right": true,
+          "why": "Church readers say ѧ ya: today's глаго́лѧ is *gla-GO-lya*."
+        },
+        {
+          "text": "a nasal e",
+          "why": "That is the old sound, as scholars reconstruct it. Church readers say ya."
+        },
+        {
+          "text": "oo",
+          "why": "That is the church sound of ѫ, the other nasal vowel."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 (archive.org, handbuchderaltb00leskuoft, djvu text): ѧ a nasal e as in French fin; ѫ a nasal o",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ę] became ['a], and ѧ took that sound; in today's Church Slavonic ꙗ and ѧ are two spellings of one sound",
+          "The data: Marianus глаголѧ (598854) and today's глаго́лѧ (LUKE.18.13:16), stressed on the second syllable"
+        ],
+        "date": "2026-12-18",
+        "hash": "4d80e6a22e904a4e"
+      }
+    },
+    {
+      "id": "check-iotated-yus",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Today's text writes стоѩ, \"standing\", as стоѧ̀. Type the letter it writes for the old ѩ.",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:797221"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:797221"
+      },
+      "answers": [
+        "ѧ"
+      ],
+      "why": "Today's text writes ѧ for ѩ inside a word, and church readers say it ya: *sto-YA*.",
+      "wrong": [
+        {
+          "text": "ꙗ",
+          "why": "ꙗ is also said ya, but today's text uses it only at the start of a word. Inside one it writes ѧ."
+        },
+        {
+          "text": "я",
+          "why": "я is the modern Russian letter for ya. Today's text writes ѧ, the shape of the old little yus."
+        }
+      ],
+      "other": "Look at стоѧ̀, today's spelling: the letter after о.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), letter table pp. 4–5 and §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѩ the iotated nasal e",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): ѧ and ѩ took the sound ['a]/[ja] in Old Russian; the shape of modern я comes from a cursive ѧ, fixed in the alphabet of 1710; ꙗ and ѧ are spelled by rule in today's Church Slavonic",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2 (azbyka.ru, load-chapter/25457/0): ѧ, named юс малый, is read [я], like ꙗ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §6а (azbyka.ru, load-chapter/25457/0): ꙗ is written at the start of a word and ѧ inside or at the end, ѧ҆зы́къ and the pronoun ѧ҆̀ excepted",
+          "The data: Marianus стоѩ (797221) and the Elizabeth Bible's стоѧ̀ (LUKE.18.13:4), stressed on its last syllable; across its 88,249 words ѩ and я never appear, ꙗ only starts words (2,130 times), and ѧ stands 9,771 times, 9,607 of them inside a word and the rest at the start of ѧ҆̀ and ѧ҆зы́къ"
+        ],
+        "date": "2026-12-19",
+        "hash": "1e66e246f4d19a5e"
+      }
+    },
+    {
+      "id": "check-back-yer",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "What was ъ in the old pronunciation, as in нъ, \"but\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598850"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598850"
+      },
+      "options": [
+        {
+          "text": "a very short vowel",
+          "right": true,
+          "why": "ъ and ь were very short vowels, though how they sounded isn't certain. Here ъ stayed and became a full o: today's text writes но."
+        },
+        {
+          "text": "a silent letter",
+          "why": "That is how church readers treat ъ at the end of a word today. In the old pronunciation it was a vowel."
+        },
+        {
+          "text": "a full o",
+          "why": "That came later. Where ъ stayed as a vowel it became o, as in today's но."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь short vowels whose sound is not certain",
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org): o came for ъ where the syllable closed (von from вънъ); ъ and ь lost at word ends",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ъ (archive.org B-001-027-578-ALL, djvu text): a sound in the earliest period, later often a mere letter",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped and strong ones became о and е",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and its note * (azbyka.ru, load-chapter/25457/0): ъ has no sound of its own and only marks the consonant before it as hard",
+          "The data: Marianus нъ (598850) and the Elizabeth Bible's но (LUKE.18.13:12)"
+        ],
+        "date": "2026-12-19",
+        "hash": "b3162004d1063a0b"
+      }
+    },
+    {
+      "id": "check-front-yer",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "What do church readers do with the ь of мьнѣ, \"to me\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:598859"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:598859"
+      },
+      "options": [
+        {
+          "text": "They don't say it.",
+          "right": true,
+          "why": "The very short vowel was lost here, and today's text leaves it out: мнѣ̀, *mnye*."
+        },
+        {
+          "text": "They say it as a short i.",
+          "why": "That may be close to its old sound. Church readers don't say it, and today's text writes мнѣ̀."
+        },
+        {
+          "text": "They say it as е.",
+          "why": "ь became е only where it stayed as a full vowel. Here it was lost: мнѣ̀."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь were lost in many places by the 11th–12th c., мьнѣ being spoken mne",
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, page images): ь was probably a short close e, near the short i of German bitte, so a short i may be close to its old sound",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped and strong ones became о and е; Church Slavonic leaves out the weak ones inside a word",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, Таблица 2 and exercise 1.2 (azbyka.ru, load-chapter/25457/0): ѣ is read [е], like е and є",
+          "The data: Marianus мьнѣ (598859) beside the Elizabeth Bible's мнѣ̀ (LUKE.18.13:20)"
+        ],
+        "date": "2026-12-19",
+        "hash": "e124f73d2d4650ca"
+      }
+    },
+    {
+      "id": "check-yery",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do church readers say ꙑ, as in мꙑтарь, \"publican\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:797219"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:797219"
+      },
+      "options": [
+        {
+          "text": "like the i of *bit*, with the tongue drawn back",
+          "right": true,
+          "why": "That is the sound of Russian ы, and today's text writes it ы: Мыта́рь. The old sound was probably much the same, though it can't be known exactly."
+        },
+        {
+          "text": "as two sounds, a short u and ee",
+          "why": "ꙑ is written as two parts, ъ and і, but it is one vowel."
+        },
+        {
+          "text": "like ee",
+          "why": "That is и. ꙑ is said further back in the mouth."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ы, named еры, is read [ы]",
+          "Изотов, Старославянский и церковнославянский языки (2001), letter table p. 16 (fonetika.philol.msu.ru, PDF): ꙑ is ы in both the old and the church reading",
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, page images): ꙑ is one vowel despite its two letters, and its exact sound can't be determined",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Ы (archive.org B-001-027-578-ALL, djvu text): its old sound close to Russian ы, if not the same",
+          "The data: Marianus мꙑтарь (797219) beside the Elizabeth Bible's Мыта́рь (LUKE.18.13:1); it writes ы 5,695 times and never ꙑ"
+        ],
+        "date": "2026-12-19",
+        "hash": "9155f7ec9ad5459a"
+      }
+    },
+    {
+      "id": "check-omega",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which of these letters is said just like о?",
+      "review": {
+        "l": "L7b44de47f2"
+      },
+      "options": [
+        {
+          "text": "ѡ",
+          "right": true,
+          "why": "ѡ, omega, comes from Greek and is another o. Today's text uses it often, as in ꙗ҆́кѡ, \"as\"."
+        },
+        {
+          "text": "ѫ",
+          "why": "ѫ was a nasal o, and church readers say it oo."
+        },
+        {
+          "text": "ꙋ",
+          "why": "ꙋ is oo, today's way of writing оу inside a word."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Православная энциклопедия, s.v. О (pravenc.ru/text/2578023.html): in Church Slavonic о is [o], and ѡ, called omega, has the same sound",
+          "Leskien, Handbuch (1922), §5 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): о and ѡ have one value, o",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2, and Грамматический справочник, Орфография §4в (azbyka.ru, load-chapter/25457/0): ѡ, named омега, is read [о], like о; it is written in ꙗ҆́кѡ, in words from Greek and in some endings",
+          "The data: the Elizabeth Bible's ꙗ҆́кѡ, \"as\" (1,350 times, and Ꙗ҆́кѡ 117), with ѡ in 6,785 of its 88,249 words; the review word, lexicon L7b44de47f2, headword ѡ, usually ὦ, is written ѡ in every old form, and the gloss its card shows for ὦ (Dodson, the data's greek-lexicon) is the exclamation O, which suits a learner (open question 6)"
+        ],
+        "date": "2026-12-19",
+        "hash": "b76b4c5a84e4f0ce"
+      }
+    },
+    {
+      "id": "check-zelo",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How do scholars reconstruct the old sound of ѕ, as in ѕѣло, \"very\"?",
+      "review": {
+        "l": "L4d50414076"
+      },
+      "options": [
+        {
+          "text": "dz, as in *adze*",
+          "right": true,
+          "why": "ѕ was dz. Church readers say it z, like з."
+        },
+        {
+          "text": "z",
+          "why": "That is the church sound. The old sound was dz."
+        },
+        {
+          "text": "s",
+          "why": "ѕ looks like Latin s, but it was dz in the old pronunciation and is z in church reading."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, djvu text): ѕ was dz, which fell together with z (§31a)",
+          "Православная энциклопедия, s.v. З (pravenc.ru/text/2509415.html): in Church Slavonic ѕ has the sound of з, in a short list of words such as ѕѣлѡ̀, \"very\"",
+          "The data: the review word, lexicon L4d50414076, headword ѕѣло, usually λίαν and then σφόδρα, is written with ѕ in nearly all its old forms; today's ѕѣлѡ̀; the gloss its card shows for λίαν (Dodson, the data's greek-lexicon) means very, which suits a learner (open question 6)"
+        ],
+        "date": "2026-12-18",
+        "hash": "5d0bf9155fc306b0"
+      }
+    },
+    {
+      "id": "check-yu",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How is ю said, as in очию, \"eyes\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:797225"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:797225"
+      },
+      "options": [
+        {
+          "text": "yoo, as in *you*",
+          "right": true,
+          "why": "ю is yoo in both pronunciations: today's ѻ҆́чїю is *O-chee-yoo*."
+        },
+        {
+          "text": "oo, as in *food*",
+          "why": "That is оу. ю has a y sound before the oo."
+        },
+        {
+          "text": "a nasal yoo",
+          "why": "That was ѭ, the nasal o with a y sound before it."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), letter table pp. 4–5 and §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ю is ju; ѭ the iotated nasal o; оу one simple u (§2 p. 5)",
+          "Православная энциклопедия, s.v. И (pravenc.ru/text/200119.html): і is said [и] and written before vowels",
+          "The data: Marianus очию (797225) and today's ѻ҆́чїю (LUKE.18.13:8), stressed on the first syllable"
+        ],
+        "date": "2026-12-18",
+        "hash": "14ca0ff9c803e1fe"
+      }
+    },
+    {
+      "id": "check-kher",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "How is х said, as in хотѣаше, \"would\"?",
+      "show": {
+        "c": "LUKE 18",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:797223"
+        ]
+      },
+      "review": {
+        "c": "LUKE 18",
+        "t": "marianus:797223"
+      },
+      "options": [
+        {
+          "text": "like the ch of Scottish *loch*",
+          "right": true,
+          "why": "х is said with the back of the tongue raised, as in *loch*, in both pronunciations."
+        },
+        {
+          "text": "like the h of *hat*",
+          "why": "х is stronger than h, with the back of the tongue raised, as in *loch*."
+        },
+        {
+          "text": "like ks",
+          "why": "х only looks like Latin x. The letter for ks is ѯ."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, djvu text): х said like German ch",
+          "Leskien, Handbuch (1922), letter table pp. 4–5 (archive.org): ѯ is ks",
+          "The data: Marianus хотѣаше (797223) and today's хотѧ́ше (LUKE.18.13:6), both with х"
+        ],
+        "date": "2026-12-18",
+        "hash": "172ec6c93dd2f0a7"
+      }
+    },
+    {
+      "id": "check-fita",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Besides ф, which letter do church readers say as f?",
+      "review": {
+        "l": "Lec8525ef16"
+      },
+      "options": [
+        {
+          "text": "ѳ",
+          "right": true,
+          "why": "ѳ, fita, from Greek θ, is f in church reading: today's ѳѡма̀, \"Thomas\", is *fo-MA*."
+        },
+        {
+          "text": "ѵ",
+          "why": "ѵ, izhitsa, from Greek υ, is said ee, or v after а and е."
+        },
+        {
+          "text": "ѯ",
+          "why": "ѯ, ksi, also from Greek, is ks."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, Таблица 2 and exercise 1.4 (azbyka.ru, load-chapter/25457/0): ѳ is read [ф], like ф; ѯ is [кс]",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 note *** and exercise 1.10 (azbyka.ru, load-chapter/25457/0): ѵ is [в] after а or е, and [и] elsewhere",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §§9 and 12, pp. 20–21 (fonetika.philol.msu.ru, PDF): ѵ is [в] after а and е, else [и]; ѳ, ѯ and ѱ stand in Greek words and are said [ф], [кс] and [пс]",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2.9 and §7 (azbyka.ru): ѵ is said в after а and е, from Greek αυ and ευ, and и elsewhere; ѳ is said as ф",
+          "The data: today's ѳѡма̀, \"Thomas\", six times in the Gospels (MATT 10.3; JOHN 11.16, 14.5, 20.26, 20.28, 21.2), stressed on its last syllable; the review card, lexicon Lec8525ef16, headword ѳома, for Θωμᾶς"
+        ],
+        "date": "2026-12-19",
+        "hash": "d93f9ad335688218"
+      }
+    }
+  ]
+}

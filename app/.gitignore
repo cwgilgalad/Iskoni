@@ -9,3 +9,5 @@ public/downloads/
 test-results/
 playwright-report/
 playwright-report-standalone/
+/single/
+playwright-report-single/

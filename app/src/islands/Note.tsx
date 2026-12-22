@@ -70,7 +70,7 @@ export default function Note({ wordId, kind, within, form, report, onClose, chil
     if (word && word.bottom > room) scrollBy({ top: word.bottom - room });
   }, [wordId]);
 
-  // Escape, or a tap outside the note (a word's tap opens that word's note instead)
+  // Escape, or a tap outside the note (a word's tap, or a full note's old word, opens that word's note instead)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape") return;
@@ -80,7 +80,7 @@ export default function Note({ wordId, kind, within, form, report, onClose, chil
     const onClick = (e: MouseEvent) => {
       if (box.current && e.composedPath().includes(box.current)) return;
       const target = e.target instanceof Element ? e.target : null;
-      if (target?.closest("button.w")) return;
+      if (target?.closest("button.w, button.oldw")) return;
       // focus goes back to the word unless the tap was on something that takes focus itself
       onClose(!target?.closest("a[href], button, input, select, textarea, [tabindex]"));
     };

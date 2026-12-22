@@ -1,0 +1,1379 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 1",
+  "units": {
+    "LUKE 1.46": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583721"
+          ],
+          "n": [
+            "LUKE.1.46:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583722"
+          ],
+          "n": [
+            "LUKE.1.46:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583723"
+          ],
+          "n": [
+            "LUKE.1.46:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:583725"
+          ],
+          "n": [
+            "LUKE.1.46:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583726"
+          ],
+          "n": [
+            "LUKE.1.46:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583727"
+          ],
+          "n": [
+            "LUKE.1.46:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583728"
+          ],
+          "n": [
+            "LUKE.1.46:7"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.1.46:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.46:2": {
+          "l": "L79abd3327c",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.46:3": {
+          "l": "Le83091756f",
+          "p": "Ne",
+          "m": "-s---fn--i"
+        },
+        "LUKE.1.46:4": {
+          "l": "L5b7cc633ad",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "LUKE.1.46:5": {
+          "l": "L869702ae60",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "LUKE.1.46:6": {
+          "l": "L6c75a91f4e",
+          "p": "Ps",
+          "m": "1s---fn--i"
+        },
+        "LUKE.1.46:7": {
+          "l": "Lab8811847c",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.46 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583721 to marianus:583728 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.46:1 to 7 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 3 (LUKE.1.46:3) is the form of the name that ends in a consonant, as in the Greek beside it, and the old token has the one in -ꙗ: the type forms fits; both are the subject, so the nominative tag is right",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ"
+        ],
+        "date": "2026-12-22",
+        "hash": "e6598f1fcce5a978"
+      }
+    },
+    "LUKE 1.47": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583730"
+          ],
+          "n": [
+            "LUKE.1.47:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583731",
+            "marianus:583732"
+          ],
+          "n": [
+            "LUKE.1.47:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583733"
+          ],
+          "n": [
+            "LUKE.1.47:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583734"
+          ],
+          "n": [
+            "LUKE.1.47:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583735"
+          ],
+          "n": [
+            "LUKE.1.47:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583736"
+          ],
+          "n": [
+            "LUKE.1.47:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583737"
+          ],
+          "n": [
+            "LUKE.1.47:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583738"
+          ],
+          "n": [
+            "LUKE.1.47:8"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.1.47:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.47:2": {
+          "l": "Ld7b4ab6479",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.47:3": {
+          "l": "L3954a0c908",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.1.47:4": {
+          "l": "L6c75a91f4e",
+          "p": "Ps",
+          "m": "1s---mn--i"
+        },
+        "LUKE.1.47:5": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.1.47:6": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---ml--i"
+        },
+        "LUKE.1.47:7": {
+          "l": "L468797ce9a",
+          "p": "Nb",
+          "m": "-s---ml--i"
+        },
+        "LUKE.1.47:8": {
+          "l": "L6c75a91f4e",
+          "p": "Ps",
+          "m": "1s---ol--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.47 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583730 to marianus:583738 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.47:1 to 8 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 2 (LUKE.1.47:2) is one joined word paired with the verb and сѧ, and its tag is the verb's; words 6 and 7 are locative singular after today's word 5",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "71bca780e2eb2e2a"
+      }
+    },
+    "LUKE 1.48": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583740"
+          ],
+          "n": [
+            "LUKE.1.48:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583741"
+          ],
+          "n": [
+            "LUKE.1.48:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583742"
+          ],
+          "n": [
+            "LUKE.1.48:3"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:583743"
+          ],
+          "n": [
+            "LUKE.1.48:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583744"
+          ],
+          "n": [
+            "LUKE.1.48:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583745"
+          ],
+          "n": [
+            "LUKE.1.48:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:758807"
+          ],
+          "n": [
+            "LUKE.1.48:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:758808"
+          ],
+          "n": [
+            "LUKE.1.48:8"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:758809"
+          ],
+          "n": [
+            "LUKE.1.48:9"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:758810"
+          ],
+          "n": [
+            "LUKE.1.48:10"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:758811"
+          ],
+          "n": [
+            "LUKE.1.48:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:758812"
+          ],
+          "n": [
+            "LUKE.1.48:12"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:758813"
+          ],
+          "n": [
+            "LUKE.1.48:13"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.1.48:1": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.1.48:2": {
+          "l": "L9a7925bebd",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.48:3": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.1.48:4": {
+          "l": "L1a49b38034",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.1.48:5": {
+          "l": "La1fb07104c",
+          "p": "Nb",
+          "m": "-s---fg--i"
+        },
+        "LUKE.1.48:6": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3s---fg--i"
+        },
+        "LUKE.1.48:7": {
+          "l": "L382524e327",
+          "p": "I-",
+          "m": "---------n"
+        },
+        "LUKE.1.48:8": {
+          "l": "Laf976730be",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.1.48:9": {
+          "l": "Lca79d953b0",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.1.48:10": {
+          "l": "L0e50cfcf4b",
+          "p": "V-",
+          "m": "3ppia----i"
+        },
+        "LUKE.1.48:11": {
+          "l": "L252701ea6a",
+          "p": "Pp",
+          "m": "1s---qa--i"
+        },
+        "LUKE.1.48:12": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---mn--i"
+        },
+        "LUKE.1.48:13": {
+          "l": "L4519e28ece",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.48 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583740 to marianus:758813 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.48:1 to 13 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 9 (LUKE.1.48:9) is a preposition joined to the adverb нꙑнѣ and is tagged with that adverb, and word 10 has the prefix оу- and is tagged оублажити, a verb the Sinai Psalter has (Psalm 71:17): both are other words than the old ones, so words fits",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 30, блажити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): the unprefixed verb",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 312 and p. 330, отъселѣ (archive.org, handbuchderaltb00leskuoft, djvu text): one adverb"
+        ],
+        "date": "2026-12-22",
+        "hash": "be663ddf0ed4d9fd"
+      }
+    },
+    "LUKE 1.49": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:758814"
+          ],
+          "n": [
+            "LUKE.1.49:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:758815"
+          ],
+          "n": [
+            "LUKE.1.49:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:758816"
+          ],
+          "n": [
+            "LUKE.1.49:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:758817"
+          ],
+          "n": [
+            "LUKE.1.49:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:758818"
+          ],
+          "n": [
+            "LUKE.1.49:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583762"
+          ],
+          "n": [
+            "LUKE.1.49:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583763"
+          ],
+          "n": [
+            "LUKE.1.49:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583764"
+          ],
+          "n": [
+            "LUKE.1.49:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583765"
+          ],
+          "n": [
+            "LUKE.1.49:9"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.1.49:1": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.1.49:2": {
+          "l": "L64faf290fb",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.49:3": {
+          "l": "L252701ea6a",
+          "p": "Pp",
+          "m": "1s---qd--i"
+        },
+        "LUKE.1.49:4": {
+          "l": "Ld004e59d27",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.1.49:5": {
+          "l": "Lf610737e58",
+          "p": "A-",
+          "m": "-s---mnpwi"
+        },
+        "LUKE.1.49:6": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.49:7": {
+          "l": "Lfdef77d170",
+          "p": "A-",
+          "m": "-s---nnpsi"
+        },
+        "LUKE.1.49:8": {
+          "l": "L5caacd9385",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "LUKE.1.49:9": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.49 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:758814 to marianus:583765 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.49:1 to 9 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 4 (LUKE.1.49:4) is neuter singular against the old plural, marked as forms; word 5 is the long nominative singular masculine; the adjective in word 7 is short in both",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, djvu text): the long adjective, nominative singular masculine"
+        ],
+        "date": "2026-12-22",
+        "hash": "90a4120d36f4bea5"
+      }
+    },
+    "LUKE 1.50": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583767"
+          ],
+          "n": [
+            "LUKE.1.50:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583768"
+          ],
+          "n": [
+            "LUKE.1.50:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583769"
+          ],
+          "n": [
+            "LUKE.1.50:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583770"
+          ],
+          "n": [
+            "LUKE.1.50:4"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:583771"
+          ],
+          "n": [
+            "LUKE.1.50:5"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:583772"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "marianus:583773"
+          ],
+          "n": [
+            "LUKE.1.50:6"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:583774",
+            "marianus:583775"
+          ],
+          "n": [
+            "LUKE.1.50:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583776"
+          ],
+          "n": [
+            "LUKE.1.50:8"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.1.50:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.50:2": {
+          "l": "L231b6b4805",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "LUKE.1.50:3": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---mg--i"
+        },
+        "LUKE.1.50:4": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.1.50:5": {
+          "l": "L4519e28ece",
+          "p": "Nb",
+          "m": "-p---ma--i"
+        },
+        "LUKE.1.50:6": {
+          "l": "L4519e28ece",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        },
+        "LUKE.1.50:7": {
+          "l": "L324739935d",
+          "p": "V-",
+          "m": "-pppamd-wi"
+        },
+        "LUKE.1.50:8": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.50 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583767 to marianus:583776 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.50:1 to 8 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's words 5 and 6 (LUKE.1.50:5 and 6) are the accusative plural and the genitive plural of родъ, against two accusative singulars in the old text, marked as forms; word 7 is the participle joined with сѧ, dative plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §82 pp. 105–107 (archive.org, handbuchderaltb00leskuoft, djvu text): the long participle and its contracted endings"
+        ],
+        "date": "2026-12-22",
+        "hash": "63220099fe777a9d"
+      }
+    },
+    "LUKE 1.51": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583778"
+          ],
+          "n": [
+            "LUKE.1.51:1"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583779"
+          ],
+          "n": [
+            "LUKE.1.51:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583780"
+          ],
+          "n": [
+            "LUKE.1.51:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583781"
+          ],
+          "n": [
+            "LUKE.1.51:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583783"
+          ],
+          "n": [
+            "LUKE.1.51:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583784"
+          ],
+          "n": [
+            "LUKE.1.51:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583785"
+          ],
+          "n": [
+            "LUKE.1.51:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583786"
+          ],
+          "n": [
+            "LUKE.1.51:8"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583787"
+          ],
+          "n": [
+            "LUKE.1.51:9"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.1.51:1": {
+          "l": "L64faf290fb",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.51:2": {
+          "l": "L8620f19167",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        },
+        "LUKE.1.51:3": {
+          "l": "L2569572f9d",
+          "p": "Nb",
+          "m": "-s---fi--i"
+        },
+        "LUKE.1.51:4": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3s---fi--i"
+        },
+        "LUKE.1.51:5": {
+          "l": "La12096d4dd",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.51:6": {
+          "l": "Lada928bf76",
+          "p": "A-",
+          "m": "-p---mapwi"
+        },
+        "LUKE.1.51:7": {
+          "l": "Lcdd29fc535",
+          "p": "Nb",
+          "m": "-s---fi--i"
+        },
+        "LUKE.1.51:8": {
+          "l": "L7eeba27159",
+          "p": "Nb",
+          "m": "-s---ng--i"
+        },
+        "LUKE.1.51:9": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.51 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583778 to marianus:583787 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.51:1 to 9 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 6 (LUKE.1.51:6) is the long accusative plural masculine, words 3, 4 and 7 the instrumental singular, word 8 the genitive singular, as the old tokens are",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "2da314c67f2b3262"
+      }
+    },
+    "LUKE 1.52": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583789"
+          ],
+          "n": [
+            "LUKE.1.52:1"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583790"
+          ],
+          "n": [
+            "LUKE.1.52:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583791"
+          ],
+          "n": [
+            "LUKE.1.52:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583792"
+          ],
+          "n": [
+            "LUKE.1.52:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583794"
+          ],
+          "n": [
+            "LUKE.1.52:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583795"
+          ],
+          "n": [
+            "LUKE.1.52:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583796"
+          ],
+          "n": [
+            "LUKE.1.52:7"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.1.52:1": {
+          "l": "L9e9e3b3dd9",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.52:2": {
+          "l": "Lf610737e58",
+          "p": "A-",
+          "m": "-p---mapwi"
+        },
+        "LUKE.1.52:3": {
+          "l": "La21a461f55",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.1.52:4": {
+          "l": "L305364d98d",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        },
+        "LUKE.1.52:5": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.52:6": {
+          "l": "L1e83de3a0d",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.52:7": {
+          "l": "L23f91c04b0",
+          "p": "A-",
+          "m": "-p---mapwi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.52 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583789 to marianus:583796 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.52:1 to 7 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's words 2 and 7 (LUKE.1.52:2 and 7) are long accusative plurals, word 4 the genitive plural after the preposition, as the old tokens are",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, djvu text): the long adjective, accusative plural masculine"
+        ],
+        "date": "2026-12-22",
+        "hash": "d2034f7d8c5bc8ea"
+      }
+    },
+    "LUKE 1.53": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583798"
+          ],
+          "n": [
+            "LUKE.1.53:1"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:583799"
+          ],
+          "n": [
+            "LUKE.1.53:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583800"
+          ],
+          "n": [
+            "LUKE.1.53:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583802"
+          ],
+          "n": [
+            "LUKE.1.53:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583803",
+            "marianus:583804"
+          ],
+          "n": [
+            "LUKE.1.53:5"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:583805"
+          ],
+          "n": [
+            "LUKE.1.53:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583806"
+          ],
+          "n": [
+            "LUKE.1.53:7"
+          ],
+          "t": "forms"
+        }
+      ],
+      "tags": {
+        "LUKE.1.53:1": {
+          "l": "L25ce1042f4",
+          "p": "V-",
+          "m": "-pppama-wi"
+        },
+        "LUKE.1.53:2": {
+          "l": "L1e298bd137",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.53:3": {
+          "l": "Lca3fd86928",
+          "p": "A-",
+          "m": "-p---mgpsi"
+        },
+        "LUKE.1.53:4": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.53:5": {
+          "l": "Le1316b99c9",
+          "p": "V-",
+          "m": "-pppama-wi"
+        },
+        "LUKE.1.53:6": {
+          "l": "L4baa445449",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.53:7": {
+          "l": "L438555b032",
+          "p": "A-",
+          "m": "-p---papsi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.53 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583798 to marianus:583806 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.53:1 to 7 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's words 1, 5 and 7 (LUKE.1.53:1, 5 and 7) are accusative plurals with the hard ending against the old soft one, marked as forms; word 5 is joined with сѧ; word 3 is the genitive plural",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 notes 3 and 5 (azbyka.ru): adjectives on a sibilant mix the two declensions",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §68 pp. 86–87 (archive.org, handbuchderaltb00leskuoft, djvu text): тъшть among the soft adjectives"
+        ],
+        "date": "2026-12-22",
+        "hash": "83cf3645bb119433"
+      }
+    },
+    "LUKE 1.54": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583808"
+          ],
+          "n": [
+            "LUKE.1.54:1"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:583809"
+          ],
+          "n": [
+            "LUKE.1.54:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583810"
+          ],
+          "n": [
+            "LUKE.1.54:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583811"
+          ],
+          "n": [
+            "LUKE.1.54:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583813"
+          ],
+          "n": [
+            "LUKE.1.54:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583814"
+          ],
+          "n": [
+            "LUKE.1.54:6"
+          ],
+          "t": "forms"
+        }
+      ],
+      "tags": {
+        "LUKE.1.54:1": {
+          "l": "L97ac1c296f",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.54:2": {
+          "l": "L4ec53be1ac",
+          "p": "Ne",
+          "m": "-s---mg--i"
+        },
+        "LUKE.1.54:3": {
+          "l": "Leb47aab9ca",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.1.54:4": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3s---og--i"
+        },
+        "LUKE.1.54:5": {
+          "l": "Lc5df6de544",
+          "p": "V-",
+          "m": "--pna----i"
+        },
+        "LUKE.1.54:6": {
+          "l": "L231b6b4805",
+          "p": "Nb",
+          "m": "-s---fg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.54 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583808 to marianus:583814 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.54:1 to 6 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 1 (LUKE.1.54:1) has one prefix more than the old verb and is tagged въсприѩти, which the lexicon has: words fits; word 6 is the genitive singular (the Greek beside it is genitive) against the old accusative, marked as forms",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "869b1cbceb5cefb5"
+      }
+    },
+    "LUKE 1.55": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:583816"
+          ],
+          "n": [
+            "LUKE.1.55:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583817"
+          ],
+          "n": [
+            "LUKE.1.55:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583818"
+          ],
+          "n": [
+            "LUKE.1.55:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583819"
+          ],
+          "n": [
+            "LUKE.1.55:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583820"
+          ],
+          "n": [
+            "LUKE.1.55:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583822"
+          ],
+          "n": [
+            "LUKE.1.55:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:583823"
+          ],
+          "n": [
+            "LUKE.1.55:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583824"
+          ],
+          "n": [
+            "LUKE.1.55:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583825"
+          ],
+          "n": [
+            "LUKE.1.55:9"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:583826"
+          ],
+          "n": [
+            "LUKE.1.55:10"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:583827"
+          ],
+          "n": [
+            "LUKE.1.55:11"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.1.55:1": {
+          "l": "L01bfd9e336",
+          "p": "Dq",
+          "m": "---------n"
+        },
+        "LUKE.1.55:2": {
+          "l": "L2ce5d15f97",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.1.55:3": {
+          "l": "L4200ae05ae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.1.55:4": {
+          "l": "L18ab257755",
+          "p": "Nb",
+          "m": "-p---md--i"
+        },
+        "LUKE.1.55:5": {
+          "l": "Ld9ea5f9060",
+          "p": "Ps",
+          "m": "1p---qd--i"
+        },
+        "LUKE.1.55:6": {
+          "l": "La533f7d3b9",
+          "p": "Ne",
+          "m": "-s---md--i"
+        },
+        "LUKE.1.55:7": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.1.55:8": {
+          "l": "L603eb74b4e",
+          "p": "Nb",
+          "m": "-s---nd--i"
+        },
+        "LUKE.1.55:9": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---mg--i"
+        },
+        "LUKE.1.55:10": {
+          "l": "L8e59841eae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.1.55:11": {
+          "l": "Lb2946710bc",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.55 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583816 to marianus:583827 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.55:1 to 11 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 4 (LUKE.1.55:4) is the dative plural and word 5 agrees with it; words 6 and 8 are dative singular; word 11 is the genitive singular after word 10",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "147688c1e36e9548"
+      }
+    }
+  }
+}

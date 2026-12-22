@@ -42,7 +42,7 @@ license = "CC BY-NC-SA 4.0"
 title = "Elizabeth Bible"
 date = "1751"
 script = "Cyrillic"
-role = "Today's text: the Church Slavonic Bible read in services"
+role = "Today's text: the Church Slavonic Bible in its 1751 revision"
 license = "GPL-3.0"
 
 [texts.kjv]

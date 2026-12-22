@@ -54,6 +54,8 @@ npm run e2e       # end-to-end tests against the built site, in Chromium, at des
 node scripts/budget.mjs dist   # the first visit under 250 KB and everything offline under 15 MB, compressed
 npm run standalone       # checks the course, then writes the copy that opens from its folder, and its zip, to standalone/
 npm run e2e:standalone   # end-to-end tests of that copy, its pages opened as files
+npm run single           # checks the course, then writes the copy that is one HTML file to single/
+npm run e2e:single       # end-to-end tests of that file, opened by its address
 ```
 
 The end-to-end tests include accessibility checks (axe, WCAG 2.1 AA, light and dark), marks drawn on their letters in each Slavonic typeface, no requests to anyone else, and reduced motion. `PW_ALL=1 npm run e2e` runs them in Firefox, WebKit and WebKit as an iPhone too, as CI does; install those browsers once with `npx playwright install firefox webkit`.
@@ -74,6 +76,8 @@ The `pages` workflow publishes the site on GitHub Pages. It runs only by hand, o
 
 The repository holds no built pages: `npm run build` makes them from `app/src`, with the data. `npm run standalone` makes a second copy of the site for people to download: unzip it, open `index.html` (double-click it), and it works with no server, no install and no internet. A browser reading files from disk runs no module scripts, fetches no files and keeps no service worker, so in that copy each page is a file (`read.html`), one classic script (`app.js`) brings each page to life, each data file is read from a script of the same name that hands its bytes, whole, to the page, and there is nothing to download for offline reading. Every CI run builds it, tests it in the three engines with its pages opened as files, and keeps its zip as the `iskoni-standalone` artifact.
 
+`npm run single` makes a third copy: one HTML file of about 12 MB (`single/iskoni-preview.html`, or `iskoni-<release>.html` when `ISKONI_VERSION` is set) that holds every page, typeface and data file itself. Download it and double-click it: it needs no server, no folder and no internet. It holds no data downloads, and each link is a query on the file (`?page=read&c=MATT.6`), so each page change reloads the file. CI builds it, tests it in the three engines by its file address, and keeps it as the `iskoni-single` artifact.
+
 To publish a release, open Releases on GitHub, then Draft a new release; choose a new tag such as `v0.1.0`, give it a title and notes, and select Publish release. The `release` workflow then builds the data and the copy from that tag, checks the copy in Chromium, and attaches it to the release as `iskoni-v0.1.0.zip` (it takes about ten minutes; Actions shows its progress). Nothing is built or published until you publish a release.
 
 ## The course and your progress
@@ -88,7 +92,9 @@ To publish a release, open Releases on GitHub, then Draft a new release; choose 
 
 Once you have 20 cards, the end of a review reminds you to save a file if you haven't saved one for 30 days. It reminds you at most once in 30 days.
 
-**How course content is checked.** The lessons, exercises and checks are ours, in `content/course/` (CC BY-SA 4.0). Each one carries a status:
+**Where the course lives.** The course is ours, in `content/` (CC BY-SA 4.0): each chapter's lesson, guide notes, exercises, check items and forms in `content/course/<nn>.json`; the meanings of the course's words in `content/meanings.json`; the notes on each difference between an old text and today's, verse by verse, in `content/differences/<book>/<chapter>.json`, with the notes many verses share in `content/differences/common.json`; and the story of the texts in `content/story.json`. Today's words in each chapter's new verses are paired with the old words and given their grammar by hand, in `data-src/treebank/today/<book>/<chapter>.json`, in place of the build's own pairing. Those files extend the treebank's grammar, so they share its license, and name today's words by number, never quoting them.
+
+**How course content is checked.** Each item carries a status:
 
 - `draft`: written, not yet checked. It shows only in the review build, marked "Draft: not checked".
 - `ai-checked`: drafted from the scholarly data, then checked by a second AI against published sources. It shows, marked "Not yet checked by a specialist".
@@ -101,7 +107,11 @@ Each course file is checked against its schema and against the data:
 - every form, Greek word or grammar label that an exercise calls right is right in the data, and every one it calls wrong is wrong;
 - no item claims more checking than its record shows.
 
+An item becomes AI-checked in three steps. The build checks it as above. A second AI, which didn't write it, checks it against published grammars, dictionaries and church-reading textbooks, following `docs/checking/ai-check.md`, and writes a verdicts file naming the references it opened. Then `node app/scripts/mark-checked.mjs <file> <verdicts.json>`, run from the repository root, marks the items that passed, and nothing else. Each record holds a **fingerprint** of what was checked: an item changed later no longer matches it, and the build fails until the item is checked again.
+
 `npm test` runs these checks, those against the data once the data is there. `npm run build` and `npm run standalone` run them before they make any page, and stop if the data is missing or a file fails, so neither the site nor a release is ever built from content that fails them.
+
+**The report and the gate.** Every build prints a report of what Stage 1 (chapters 1 to 12) needs and how much of it has passed: one line for each of lessons, guide notes, exercises, check items, meanings, story sections, today's verses and differences, counting those that are AI-checked, checked, draft or missing, then `Notes checked: <share>%`, the items that have passed out of all that Stage 1 needs. What Stage 1 needs comes from the data: the outline's chapters and their readings, each chapter's words, the units of today's words that its new verses bring in, and the story's ten sections. A unit of today's words with no hand work counts as missing. `node scripts/check-course.mjs --gate`, run from `app/`, fails on any gap in chapters 1 to 12, naming each one; `--gate 1-3` gates chapters 1 to 3 only, and `--gate story` the story alone. The story counts in every gate. The `release` workflow runs the gate before it builds the copy, so a release can't carry an unfinished Stage 1.
 
 Every lesson, exercise, review card and word note has a **Report a mistake** link, which opens an issue on GitHub.
 
@@ -112,7 +122,8 @@ Every lesson, exercise, review card and word note has a **Report a mistake** lin
 Each source keeps its own license, in its own files. No file mixes material under two licenses, and the browser puts them together at run time.
 
 ```
-data-src/treebank/    CC BY-NC-SA 4.0  our fixes, abbreviation table and shortened spellings for the old texts, Greek aliases
+data-src/treebank/    CC BY-NC-SA 4.0  our fixes, abbreviation table and shortened spellings for the old texts, Greek aliases, and our hand-made
+                                       pairs and grammar for today's words (today/)
 data-src/ponomar/     GPL-3.0          our abbreviation table for today's text
 data-src/public/      public domain    verse maps, stored translation lines, text facts (CC0)
 build/data/treebank/  CC BY-NC-SA 4.0  old texts, grammar, Greek links and meanings, and the grammar carried to today's words

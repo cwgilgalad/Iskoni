@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { groupsInRange, inline, nextChapter, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
-import { chapterUrl } from "../../src/lib/refs";
+import { chapterFile, groupsInRange, inline, linkTargets, nextChapter, parseLink, readingLabel, STEPS, stepsDone } from "../../src/lib/course";
+import { chapterUrl, pageUrl } from "../../src/lib/refs";
 import type { Catalog, CourseOutline, OldChapter } from "../../src/lib/types";
 import { hasData, readData } from "./helpers";
 
@@ -78,4 +78,19 @@ test.skipIf(!hasData)("a range's groups", () => {
   expect(groupsInRange(ch, "zogr", 9).map((g) => g.refs)).toEqual([["MATT 6.9"]]);
   expect(groupsInRange(ch, "zogr")).toHaveLength(ch.manuscripts.zogr.length);
   expect(groupsInRange(ch, "psal-sin", 9, 10)).toEqual([]);
+});
+
+test("a chapter's file is content/course/NN.json", () => {
+  expect(chapterFile(3)).toBe("content/course/03.json");
+  expect(chapterFile(12)).toBe("content/course/12.json");
+});
+
+test("a story link goes to its section", () => {
+  expect(parseLink("story:sounds")).toEqual({ kind: "story", id: "sounds" });
+  expect(parseLink("story:old-believers")).toEqual({ kind: "story", id: "old-believers" });
+  for (const bad of ["story:", "story:Sounds", "story:-x", "story:a_b", "story:a b"]) expect(parseLink(bad), bad).toBeUndefined();
+  expect(linkTargets("See [the sounds](story:sounds).")).toEqual(["story:sounds"]);
+  const pieces = inline("See [the sounds that changed](story:sounds), and [odd](story:Odd).");
+  expect(pieces.find((p) => p.text === "the sounds that changed")?.href).toBe(pageUrl("story/#sounds"));
+  expect(pieces.find((p) => p.text === "odd")?.href).toBeUndefined();
 });

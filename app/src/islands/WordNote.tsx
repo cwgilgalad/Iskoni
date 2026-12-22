@@ -3,15 +3,16 @@
 // manuscript's word, the treebank's tag, and every source with its status.
 import { useState } from "preact/hooks";
 import { describe, type Wording } from "../lib/grammar";
-import {
-  DODSON, editionOf, greekFact, headword, meaningParts, otherManuscript, ownNumbers, readingSource, UNSETTLED, type Part,
-} from "../lib/notes";
+import { glossFor, MEANINGS_FILE, shownMeaning } from "../lib/meanings";
+import { editionOf, greekFact, headword, otherManuscript, ownNumbers, readingSource, UNSETTLED, type Part } from "../lib/notes";
 import { pageUrl, rowName } from "../lib/refs";
 import type { Row } from "../lib/rows";
 import { oldShown } from "../lib/shown";
-import type { Catalog, GreekLexicon, Lexicon, Manuscript, OldChapter, OldWord } from "../lib/types";
+import type { Catalog, GreekLexicon, Lexicon, Manuscript, Meanings, OldChapter, OldWord } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
+import Inline from "./Inline";
+import StatusLine from "./StatusLine";
 import type { Lazy } from "./useLazy";
 
 export const OFFLINE_NOTE =
@@ -28,9 +29,11 @@ type Props = {
   lex: Lazy<Lexicon>;
   glex: Lazy<GreekLexicon>;
   wording: Lazy<Wording>;
+  /** Our meanings: a note waits until they have been fetched or have failed, and without them shows the Greek meaning. */
+  meanings: Lazy<Meanings>;
 };
 
-const parts = (ps: Part[]) => ps.map((p) => (p.lang ? <span lang={p.lang}>{p.text}</span> : p.text));
+export const parts = (ps: Part[]) => ps.map((p) => (p.lang ? <span lang={p.lang}>{p.text}</span> : p.text));
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export default function WordNote(p: Props) {
@@ -43,11 +46,14 @@ export default function WordNote(p: Props) {
   const lex = p.lex.value;
   const glex = p.glex.value;
   const wd = p.wording.value;
-  if (!lex || !glex || !wd) return <p class="soft" role="status">Loading…</p>;
+  // our meanings are optional: a file that can't be fetched leaves the Greek meaning, with no error
+  if (!lex || !glex || !wd || (!p.meanings.value && p.meanings.error === undefined)) return <p class="soft" role="status">Loading…</p>;
 
   const { word, ms, texts } = p;
   const titleOf = (id: string) => texts[id]?.title ?? id;
   const fact = greekFact(word, p.old, lex, glex, wd);
+  const ours = shownMeaning(p.meanings.value, word.l);
+  const gloss = glossFor(ours, fact);
   const hw = headword(lex.entries[word.l]);
   const wordPage = pageUrl(`word/?l=${encodeURIComponent(word.l)}`);
   const text = texts[ms];
@@ -60,8 +66,8 @@ export default function WordNote(p: Props) {
 
   return (
     <>
-      <p class="gloss">{parts(meaningParts(fact))}</p>
-      {fact?.brief && <p class="src">{DODSON}</p>}
+      <p class="gloss">{parts(gloss.parts)}</p>
+      {ours ? <StatusLine item={ours} path={MEANINGS_FILE} /> : gloss.label && <p class="src">{gloss.label}</p>}
       <p class="dict">
         {hw.settled ? (
           <>
@@ -81,6 +87,11 @@ export default function WordNote(p: Props) {
       </button>
       {more && (
         <div class="detail" id={detailId}>
+          {ours?.more && (
+            <p class="line">
+              <span class="lab">Meaning</span> <Inline text={ours.more} />
+            </p>
+          )}
           {fact && (
             <p class="line">
               <span class="lab">Greek</span>{" "}
@@ -100,6 +111,7 @@ export default function WordNote(p: Props) {
               )}
               {fact.grammar && ` · ${fact.grammar}`}
               {fact.strongs && ` · Strong's G${fact.strongs}`}
+              {ours && fact.brief && ` · Dodson's lexicon: ${fact.brief}`}
             </p>
           )}
           <p class="line">
@@ -127,6 +139,7 @@ export default function WordNote(p: Props) {
             <span class="lab">Sources</span>
             <ul>
               <li>Grammar, dictionary form and Greek link: PROIEL/TOROT treebank (CC BY-NC-SA 4.0)</li>
+              {ours && <li>Meaning: written for Iskoni from the Greek and the contexts (CC BY-SA 4.0)</li>}
               {fact?.brief && <li>Greek meaning: Dodson's Greek–English lexicon (CC0), not yet checked</li>}
               {reading && <li>Reading spelling: {reading}</li>}
             </ul>

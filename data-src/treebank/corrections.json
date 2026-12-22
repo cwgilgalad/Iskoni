@@ -1,5 +1,29 @@
 [
  {
+  "token": "marianus:543128",
+  "field": "morph",
+  "from": "-p---na--i",
+  "to": "-p---fa--i",
+  "note": "MARK 6.56 вь вьси ли въ градꙑ, Greek εἰς κώμας ἢ πόλεις: вьсь, \"village\", is feminine, as Codex Zographensis's вьси is tagged here",
+  "reported": ""
+ },
+ {
+  "token": "marianus:580149",
+  "field": "pos",
+  "from": "Nb",
+  "to": "Px",
+  "note": "MATT 26.56 оученици вьси оставльше и, Greek οἱ μαθηταὶ πάντες ἀφέντες αὐτόν: вьсь, \"all\", not the noun for \"village\"",
+  "reported": ""
+ },
+ {
+  "token": "marianus:598832",
+  "field": "pos",
+  "from": "Nb",
+  "to": "Px",
+  "note": "LUKE 18.12 десѧтинѫ даѭ вьсего елико притѧжѭ, Greek ἀποδεκατῶ πάντα ὅσα κτῶμαι: вьсь, \"all\", not the noun for \"village\"",
+  "reported": ""
+ },
+ {
   "token": "psal-sin:3575393",
   "field": "lemma",
   "from": "FIXME",
@@ -53,6 +77,22 @@
   "from": "3ppia----i",
   "to": "3spia----i",
   "note": "PS 35.2 Сѩтъ: 3rd singular, like φησίν and its subject законопрѣстѫпънїкъ. The LMU corpus also tags it singular (2nd or 3rd singular aorist, or 3rd singular present); the present is kept, as φησίν is present.",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3592282",
+  "field": "morph",
+  "from": "-s---mn--i",
+  "to": "-p---mg--i",
+  "note": "PS 81.1 бъ ста въ сонъмѣ б҃ъ, Greek Ὁ θεὸς ἔστη ἐν συναγωγῇ θεῶν: the second б҃ъ is \"of gods\", as the Greek and today's богѡ́въ have it. The genitive plural of богъ is written like its nominative singular.",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3594233",
+  "field": "pos",
+  "from": "Nb",
+  "to": "Px",
+  "note": "PS 89.9 вьси дьни наши, Greek πᾶσαι αἱ ἡμέραι ἡμῶν: вьсь, \"all\", not the noun for \"village\"",
   "reported": ""
  },
  {
@@ -157,6 +197,14 @@
   "from": "страницы",
   "to": "",
   "note": "PS 137.8, after прѣзьри: Archimandrite Porfiry's note of 1850, that he read the psalter and numbered its pages (1850 года Июля 14 дня Читалъ сию псалтирь Архимандр Порфирий и переметилъ страницы). It is not the psalm's text, so its words are dropped",
+  "reported": ""
+ },
+ {
+  "token": "zogr:3522932",
+  "field": "morph",
+  "from": "-s---mnpsi",
+  "to": "-p---mnpsi",
+  "note": "MATT 5.9 сꙑнове божии, Greek υἱοὶ θεοῦ: божии goes with сꙑнове, a plural, as at LUKE 20.36",
   "reported": ""
  }
 ]

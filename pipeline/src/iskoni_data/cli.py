@@ -133,6 +133,21 @@ def cmd_maps(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_today_draft(args: argparse.Namespace) -> int:
+    from iskoni_data.today import Refusal, draft_units
+
+    repo = find_repo()
+    try:
+        path, keys, left = draft_units(repo, _in_repo(repo, args.out), args.chapter, args.first,
+                                       args.last)
+    except Refusal as e:
+        print(f"iskoni-data: {e}", file=sys.stderr)
+        return 1
+    print(f"{path.relative_to(repo)}: wrote {len(keys)} draft unit{'' if len(keys) == 1 else 's'} "
+          f"({', '.join(keys)}); left out {left} tag{'' if left == 1 else 's'} to give by hand")
+    return 0
+
+
 MIGRATIONS = "data-src/public/id-migrations.json"
 
 
@@ -219,6 +234,14 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--write", action="store_true", help="write the maps (otherwise just count)")
     p.add_argument("--cache", default=".cache/sources")
     p.set_defaults(run=cmd_maps)
+
+    p = sub.add_parser("today-draft", help="write the last build's units of today's words for some "
+                                           "verses into the chapter's hand-made file, as drafts")
+    p.add_argument("chapter", metavar="CHAPTER", help="a chapter like 'MATT 6'")
+    p.add_argument("first", metavar="FROM", type=int, help="the first verse")
+    p.add_argument("last", metavar="TO", type=int, help="the last verse")
+    p.add_argument("--out", default="build", help="the folder the last build wrote (default: build)")
+    p.set_defaults(run=cmd_today_draft)
 
     p = sub.add_parser("build", help="build the data, check it, and write the report and the "
                                      "ID manifest")

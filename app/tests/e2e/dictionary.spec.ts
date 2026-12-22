@@ -1,5 +1,8 @@
 // Dictionary pages, against the built site with the real data (npm run data first).
+import { readFileSync } from "node:fs";
+import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Locator, type Page } from "@playwright/test";
+import { answered, failed, failMeanings, FATHER, NOT_CHECKED, serveMeanings, settle } from "./meanings";
 
 const PATER_LEMMA = "πατήρ"; // πατήρ
 
@@ -13,6 +16,71 @@ const seen = (l: Locator) =>
 const exactly = (text: string) => new RegExp(`^${text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`);
 const group = (page: Page, chapter: string) =>
   page.locator("details.occ").filter({ has: page.locator("summary .ch", { hasText: exactly(chapter) }) });
+
+test('a dictionary page shows the checked meaning above "Usually translates"', async ({ page }) => {
+  await serveMeanings(page);
+  const [response] = await Promise.all([answered(page), page.goto(`word/?l=${FATHER}`)]);
+  expect(response.ok()).toBe(true);
+  const meaning = page.locator(".meaning");
+  await expect(meaning.locator(".ours")).toHaveText("Meaning: father");
+  await expect(meaning.locator(".ours + .status")).toContainText(NOT_CHECKED);
+  expect(await seen(meaning.locator(".more-meaning"))).toBe('Of a human father, and of God as Father, as in Отьче нашь, "our Father".');
+  // above the Greek: our meaning, then "Usually translates", then Dodson's label
+  const order = await meaning.locator(".ours, .status, .usually, .src").evaluateAll((els) => els.map((e) => e.className.split(" ")[0]));
+  expect(order).toEqual(["ours", "status", "usually", "src"]);
+  await expect(meaning.locator(".usually")).toContainText("Usually translates Greek πατήρ: father, Father, ancestor");
+  // the report names the file to correct, with the word's id
+  const href = await page.getByRole("link", { name: "Report a mistake" }).getAttribute("href");
+  expect(/\nWhere: (.*)\n/.exec(new URL(href!).searchParams.get("body")!)![1]).toBe(`Dictionary (${FATHER}, content/meanings.json)`);
+});
+
+test("a dictionary page whose meanings can't be fetched shows the Greek meaning", async ({ page }) => {
+  await failMeanings(page);
+  await Promise.all([failed(page), page.goto(`word/?l=${FATHER}`)]);
+  await expect(page.locator(".usually")).toContainText("Usually translates Greek πατήρ");
+  await settle(page);
+  await expect(page.locator(".ours")).toHaveCount(0);
+  await expect(page.locator(".meaning .status")).toHaveCount(0);
+  await expect(page.getByRole("alert")).toHaveCount(0);
+  const href = await page.getByRole("link", { name: "Report a mistake" }).getAttribute("href");
+  expect(/\nWhere: (.*)\n/.exec(new URL(href!).searchParams.get("body")!)![1]).toBe(`Dictionary (${FATHER})`);
+});
+
+test("the dictionary page with our meaning passes axe in light and dark", async ({ page }) => {
+  await serveMeanings(page);
+  await Promise.all([answered(page), page.goto(`word/?l=${FATHER}`)]);
+  await expect(page.locator(".ours")).toHaveText("Meaning: father");
+  for (const scheme of ["light", "dark"] as const) {
+    await page.emulateMedia({ colorScheme: scheme });
+    const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+    expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(" | ")}`), scheme).toEqual([]);
+  }
+});
+
+test("a dictionary page shows today's headword once its word is checked", async ({ page }) => {
+  const HEADWORDS = "**/data/treebank/headwords.json";
+  const data = JSON.parse(readFileSync(new URL("../../public/data/treebank/headwords.json", import.meta.url), "utf8"));
+  // no hand work is checked yet: only the old headword shows. Wait for the headwords to be answered and the page to draw.
+  const [first] = await Promise.all([page.waitForResponse(HEADWORDS), page.goto(`word/?l=${FATHER}`)]);
+  expect(first.ok()).toBe(true);
+  expect(await seen(page.locator("h1.headword"))).toBe("отьць");
+  await settle(page);
+  await expect(page.locator(".todays")).toHaveCount(0);
+  // the same page with the word checked shows today's headword under the old one, which is a word of Matthew 10:21
+  await page.route(HEADWORDS, (route) => route.fulfill({ json: { ...data, checked: [FATHER] } }));
+  await Promise.all([page.waitForResponse(HEADWORDS), page.goto(`word/?l=${FATHER}`)]);
+  expect(await seen(page.locator(".todays"))).toBe("Today's text: ѻ҆те́цъ");
+  const order = await page.locator("h1.headword, .todays, .pos").evaluateAll((els) => els.map((e) => e.className.split(" ")[0]));
+  expect(order).toEqual(["headword", "todays", "pos"]);
+  // headwords that can't be fetched leave the page as it was
+  await page.unroute(HEADWORDS);
+  await page.route(HEADWORDS, (route) => route.abort());
+  await Promise.all([page.waitForEvent("requestfailed", (r) => r.url().includes("/treebank/headwords.json")), page.goto(`word/?l=${FATHER}`)]);
+  expect(await seen(page.locator("h1.headword"))).toBe("отьць");
+  await settle(page);
+  await expect(page.locator(".todays")).toHaveCount(0);
+  await expect(page.getByRole("alert")).toHaveCount(0);
+});
 
 test("the dictionary page for отьць", async ({ page }) => {
   await page.goto("word/?l=L18ab257755");

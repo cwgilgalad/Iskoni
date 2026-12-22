@@ -1,0 +1,4340 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 2",
+  "units": {
+    "LUKE 2.8": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584320"
+          ],
+          "n": [
+            "LUKE.2.8:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584322"
+          ],
+          "n": [
+            "LUKE.2.8:2"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584321"
+          ],
+          "n": [
+            "LUKE.2.8:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584323"
+          ],
+          "n": [
+            "LUKE.2.8:4"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584324"
+          ],
+          "n": [
+            "LUKE.2.8:5"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:584325"
+          ],
+          "n": [
+            "LUKE.2.8:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584327"
+          ],
+          "n": [
+            "LUKE.2.8:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584328"
+          ],
+          "n": [
+            "LUKE.2.8:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584329"
+          ],
+          "n": [
+            "LUKE.2.8:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584330"
+          ],
+          "n": [
+            "LUKE.2.8:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584331"
+          ],
+          "n": [
+            "LUKE.2.8:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584332"
+          ],
+          "n": [
+            "LUKE.2.8:12"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584333"
+          ],
+          "n": [
+            "LUKE.2.8:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584334"
+          ],
+          "n": [
+            "LUKE.2.8:14"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.8:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.8:2": {
+          "l": "L18bb28750d",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "LUKE.2.8:3": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3piia----i"
+        },
+        "LUKE.2.8:4": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.8:5": {
+          "l": "L4a2cbc9ddb",
+          "p": "Pd",
+          "m": "-s---fl--i"
+        },
+        "LUKE.2.8:6": {
+          "l": "Le74ae4dfc8",
+          "p": "Nb",
+          "m": "-s---fl--i"
+        },
+        "LUKE.2.8:7": {
+          "l": "L23cf05e4f6",
+          "p": "V-",
+          "m": "-pppamn-si"
+        },
+        "LUKE.2.8:8": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.8:9": {
+          "l": "Ld340dde048",
+          "p": "V-",
+          "m": "-pppamn-si"
+        },
+        "LUKE.2.8:10": {
+          "l": "Lfbaee2ea46",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        },
+        "LUKE.2.8:11": {
+          "l": "La45d111194",
+          "p": "A-",
+          "m": "-s---fapwi"
+        },
+        "LUKE.2.8:12": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.8:13": {
+          "l": "L3bc81cb99f",
+          "p": "Nb",
+          "m": "-s---nl--i"
+        },
+        "LUKE.2.8:14": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3s---ol--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.8 in data-src/treebank/today/LUKE/2.json: each of its 14 pairs and 14 tags checked against the old tokens marianus:584320 to 584334 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.8:1 to 14 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§87, 98 (azbyka.ru): the imperfect 3 plural in -хꙋ, and the active participles nominative plural in -ще",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§94-95 pp. 134-135 (archive.org, handbuchderaltb00leskuoft, djvu text): the imperfect and its drawn-together endings"
+        ],
+        "date": "2026-12-22",
+        "hash": "d1b517d75ecb13c8"
+      }
+    },
+    "LUKE 2.9": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584336"
+          ],
+          "n": [
+            "LUKE.2.9:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584337"
+          ],
+          "n": [
+            "LUKE.2.9:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584338"
+          ],
+          "n": [
+            "LUKE.2.9:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584339"
+          ],
+          "n": [
+            "LUKE.2.9:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584340"
+          ],
+          "n": [
+            "LUKE.2.9:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584341"
+          ],
+          "n": [
+            "LUKE.2.9:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584342"
+          ],
+          "n": [
+            "LUKE.2.9:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584344"
+          ],
+          "n": [
+            "LUKE.2.9:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584345"
+          ],
+          "n": [
+            "LUKE.2.9:9"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584346"
+          ],
+          "n": [
+            "LUKE.2.9:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584347"
+          ],
+          "n": [
+            "LUKE.2.9:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584348"
+          ],
+          "n": [
+            "LUKE.2.9:12"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584350"
+          ],
+          "n": [
+            "LUKE.2.9:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584351",
+            "marianus:584352"
+          ],
+          "n": [
+            "LUKE.2.9:14"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584353"
+          ],
+          "n": [
+            "LUKE.2.9:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584354"
+          ],
+          "n": [
+            "LUKE.2.9:16"
+          ],
+          "t": "forms"
+        }
+      ],
+      "tags": {
+        "LUKE.2.9:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.9:2": {
+          "l": "L382524e327",
+          "p": "I-",
+          "m": "---------n"
+        },
+        "LUKE.2.9:3": {
+          "l": "L661886ce73",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.9:4": {
+          "l": "L9c5971fac6",
+          "p": "A-",
+          "m": "-s---mnpsi"
+        },
+        "LUKE.2.9:5": {
+          "l": "Lf98e2bb43c",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.9:6": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.9:7": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---ml--i"
+        },
+        "LUKE.2.9:8": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.9:9": {
+          "l": "Lde6a336d65",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "LUKE.2.9:10": {
+          "l": "L9c5971fac6",
+          "p": "A-",
+          "m": "-s---fnpsi"
+        },
+        "LUKE.2.9:11": {
+          "l": "L233e834f81",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.9:12": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---mg--i"
+        },
+        "LUKE.2.9:13": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.9:14": {
+          "l": "L76c059ce91",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.9:15": {
+          "l": "Lbb2ad2017f",
+          "p": "Nb",
+          "m": "-s---mi--i"
+        },
+        "LUKE.2.9:16": {
+          "l": "L1f5c27e689",
+          "p": "A-",
+          "m": "-s---oipsi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the verse in Marianus (marianus:584336 to 584354) and today's words 1 to 16: every word on both sides stands in one pair, today's word 14 with marianus:584351 and 584352; today's word 12 is the genitive of the pronoun for the object, against the old accusative marianus:584348, so the pair is one of forms; today's word 16 is the instrumental with another ending",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), the tables of the personal pronoun of the 3rd person and of the long adjectives: the forms of today's words 12 and 16",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§77-78 pp. 97-98 (archive.org, handbuchderaltb00leskuoft, djvu text): the accusative plural ѩ",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:9"
+        ],
+        "date": "2026-12-22",
+        "hash": "d760cebdfe4708be"
+      }
+    },
+    "LUKE 2.10": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584356"
+          ],
+          "n": [
+            "LUKE.2.10:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584357"
+          ],
+          "n": [
+            "LUKE.2.10:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584358"
+          ],
+          "n": [
+            "LUKE.2.10:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584359"
+          ],
+          "n": [
+            "LUKE.2.10:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584360"
+          ],
+          "n": [
+            "LUKE.2.10:5"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584361",
+            "marianus:584362"
+          ],
+          "n": [
+            "LUKE.2.10:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787686"
+          ],
+          "n": [
+            "LUKE.2.10:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787687"
+          ],
+          "n": [
+            "LUKE.2.10:8"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:787688"
+          ],
+          "n": [
+            "LUKE.2.10:9"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:787689"
+          ],
+          "n": [
+            "LUKE.2.10:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787690"
+          ],
+          "n": [
+            "LUKE.2.10:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787691"
+          ],
+          "n": [
+            "LUKE.2.10:12"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787692"
+          ],
+          "n": [
+            "LUKE.2.10:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787693"
+          ],
+          "n": [
+            "LUKE.2.10:14"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787694"
+          ],
+          "n": [
+            "LUKE.2.10:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787695"
+          ],
+          "n": [
+            "LUKE.2.10:16"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.10:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.10:2": {
+          "l": "L79abd3327c",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.10:3": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---md--i"
+        },
+        "LUKE.2.10:4": {
+          "l": "L661886ce73",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.10:5": {
+          "l": "L674cbe41ab",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.10:6": {
+          "l": "L324739935d",
+          "p": "V-",
+          "m": "2ppma----i"
+        },
+        "LUKE.2.10:7": {
+          "l": "L382524e327",
+          "p": "I-",
+          "m": "---------n"
+        },
+        "LUKE.2.10:8": {
+          "l": "Laf976730be",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.10:9": {
+          "l": "L0cc09073ed",
+          "p": "V-",
+          "m": "1spia----i"
+        },
+        "LUKE.2.10:10": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---qd--i"
+        },
+        "LUKE.2.10:11": {
+          "l": "L23c313f084",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        },
+        "LUKE.2.10:12": {
+          "l": "L1f5c27e689",
+          "p": "A-",
+          "m": "-s---fapsi"
+        },
+        "LUKE.2.10:13": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---fn--i"
+        },
+        "LUKE.2.10:14": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3sfia----i"
+        },
+        "LUKE.2.10:15": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---qd--i"
+        },
+        "LUKE.2.10:16": {
+          "l": "L0983778c7c",
+          "p": "Nb",
+          "m": "-p---md--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.10 in data-src/treebank/today/LUKE/2.json: each of its 16 pairs and 16 tags checked against the old tokens marianus:584356 to 787695 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.10:1 to 16 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§82, 86 (azbyka.ru): the endings of the present and the aorist"
+        ],
+        "date": "2026-12-22",
+        "hash": "dbda3bb51d1cdd4e"
+      }
+    },
+    "LUKE 2.11": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787696"
+          ],
+          "n": [
+            "LUKE.2.11:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787697",
+            "marianus:787698"
+          ],
+          "n": [
+            "LUKE.2.11:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787699"
+          ],
+          "n": [
+            "LUKE.2.11:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787700"
+          ],
+          "n": [
+            "LUKE.2.11:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787701"
+          ],
+          "n": [
+            "LUKE.2.11:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787702"
+          ],
+          "n": [
+            "LUKE.2.11:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787703"
+          ],
+          "n": [
+            "LUKE.2.11:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787704"
+          ],
+          "n": [
+            "LUKE.2.11:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787705"
+          ],
+          "n": [
+            "LUKE.2.11:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787706"
+          ],
+          "n": [
+            "LUKE.2.11:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787707"
+          ],
+          "n": [
+            "LUKE.2.11:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787708"
+          ],
+          "n": [
+            "LUKE.2.11:12"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.11:1": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.2.11:2": {
+          "l": "L0f465db4a8",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.11:3": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---qd--i"
+        },
+        "LUKE.2.11:4": {
+          "l": "Laf3e524483",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.11:5": {
+          "l": "L468797ce9a",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.11:6": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.11:7": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "LUKE.2.11:8": {
+          "l": "L9674688004",
+          "p": "Ne",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.11:9": {
+          "l": "Lab8811847c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.11:10": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.11:11": {
+          "l": "L29a118e22a",
+          "p": "Nb",
+          "m": "-s---ml--i"
+        },
+        "LUKE.2.11:12": {
+          "l": "L1222da487b",
+          "p": "A-",
+          "m": "-s---mlpsi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.11 in data-src/treebank/today/LUKE/2.json: each of its 12 pairs and 12 tags checked against the old tokens marianus:787696 to 787708 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.11:1 to 12 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§49, 53 (azbyka.ru): the possessive adjectives, and the short adjectives, declined like nouns, locative -ѣ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §86 (azbyka.ru): the aorist 3 singular"
+        ],
+        "date": "2026-12-22",
+        "hash": "bc637e71ef32b547"
+      }
+    },
+    "LUKE 2.12": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584392"
+          ],
+          "n": [
+            "LUKE.2.12:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584393"
+          ],
+          "n": [
+            "LUKE.2.12:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584394"
+          ],
+          "n": [
+            "LUKE.2.12:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584395"
+          ],
+          "n": [
+            "LUKE.2.12:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584397"
+          ],
+          "n": [
+            "LUKE.2.12:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584398"
+          ],
+          "n": [
+            "LUKE.2.12:6"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584399"
+          ],
+          "n": [
+            "LUKE.2.12:7"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584400"
+          ],
+          "n": [
+            "LUKE.2.12:8"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584401"
+          ],
+          "n": [
+            "LUKE.2.12:9"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584402"
+          ],
+          "n": [
+            "LUKE.2.12:10"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.12:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.12:2": {
+          "l": "Le41eaa363c",
+          "p": "Pd",
+          "m": "-s---nn--i"
+        },
+        "LUKE.2.12:3": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---qd--i"
+        },
+        "LUKE.2.12:4": {
+          "l": "L1285fdeb3d",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "LUKE.2.12:5": {
+          "l": "L9f9c4ed21d",
+          "p": "V-",
+          "m": "2ppia----i"
+        },
+        "LUKE.2.12:6": {
+          "l": "L418c1ffba6",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.12:7": {
+          "l": "Lc44dcf12f6",
+          "p": "V-",
+          "m": "-suppmg-si"
+        },
+        "LUKE.2.12:8": {
+          "l": "La827fb933d",
+          "p": "V-",
+          "m": "-sppamg-si"
+        },
+        "LUKE.2.12:9": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.12:10": {
+          "l": "Lebff427da1",
+          "p": "Nb",
+          "m": "-p---fl--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.12 in data-src/treebank/today/LUKE/2.json: each of its 10 pairs and 10 tags checked against the old tokens marianus:584392 to 584402 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.12:1 to 10 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §35 (1) (azbyka.ru): the accusative of living beings is usually like the genitive",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §98 (azbyka.ru): the active participles"
+        ],
+        "date": "2026-12-22",
+        "hash": "8e75d1dc8e7fa3a9"
+      }
+    },
+    "LUKE 2.13": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584404"
+          ],
+          "n": [
+            "LUKE.2.13:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584405"
+          ],
+          "n": [
+            "LUKE.2.13:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584406"
+          ],
+          "n": [
+            "LUKE.2.13:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584407"
+          ],
+          "n": [
+            "LUKE.2.13:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584408"
+          ],
+          "n": [
+            "LUKE.2.13:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584409"
+          ],
+          "n": [
+            "LUKE.2.13:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584410"
+          ],
+          "n": [
+            "LUKE.2.13:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584411"
+          ],
+          "n": [
+            "LUKE.2.13:8"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:584413"
+          ],
+          "n": [
+            "LUKE.2.13:9"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584414"
+          ],
+          "n": [
+            "LUKE.2.13:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584415"
+          ],
+          "n": [
+            "LUKE.2.13:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584416"
+          ],
+          "n": [
+            "LUKE.2.13:12"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.13:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.13:2": {
+          "l": "L5be760b3f6",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.13:3": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.13:4": {
+          "l": "La21a461f55",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.13:5": {
+          "l": "L661886ce73",
+          "p": "Nb",
+          "m": "-s---mi--i"
+        },
+        "LUKE.2.13:6": {
+          "l": "Lf1ddf33f95",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "LUKE.2.13:7": {
+          "l": "La6764343f2",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        },
+        "LUKE.2.13:8": {
+          "l": "L806c47985d",
+          "p": "A-",
+          "m": "-p---qgpwi"
+        },
+        "LUKE.2.13:9": {
+          "l": "Lf8cafb3243",
+          "p": "V-",
+          "m": "-pppamg-wi"
+        },
+        "LUKE.2.13:10": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.13:11": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.13:12": {
+          "l": "L2ce5d15f97",
+          "p": "V-",
+          "m": "-pppamg-wi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.13 in data-src/treebank/today/LUKE/2.json: each of its 12 pairs and 12 tags checked against the old tokens marianus:584404 to 584416 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.13:1 to 12 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§57, 98 (azbyka.ru): the long endings of adjectives and participles, genitive plural -ихъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "02726c4556b37539"
+      }
+    },
+    "LUKE 2.14": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584418"
+          ],
+          "n": [
+            "LUKE.2.14:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584419"
+          ],
+          "n": [
+            "LUKE.2.14:2"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584420"
+          ],
+          "n": [
+            "LUKE.2.14:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584421"
+          ],
+          "n": [
+            "LUKE.2.14:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584423"
+          ],
+          "n": [
+            "LUKE.2.14:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584424"
+          ],
+          "n": [
+            "LUKE.2.14:6"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584425"
+          ],
+          "n": [
+            "LUKE.2.14:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584426"
+          ],
+          "n": [
+            "LUKE.2.14:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584428"
+          ],
+          "n": [
+            "LUKE.2.14:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584429"
+          ],
+          "n": [
+            "LUKE.2.14:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584430"
+          ],
+          "n": [
+            "LUKE.2.14:11"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.14:1": {
+          "l": "Lde6a336d65",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "LUKE.2.14:2": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.14:3": {
+          "l": "La99f4fe323",
+          "p": "A-",
+          "m": "-p---nlpwi"
+        },
+        "LUKE.2.14:4": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---md--i"
+        },
+        "LUKE.2.14:5": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.14:6": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.14:7": {
+          "l": "L72dc459e3e",
+          "p": "Nb",
+          "m": "-s---fl--i"
+        },
+        "LUKE.2.14:8": {
+          "l": "Lc75bb5b6d0",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.14:9": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.14:10": {
+          "l": "Ld475e26c15",
+          "p": "Nb",
+          "m": "-p---ml--i"
+        },
+        "LUKE.2.14:11": {
+          "l": "L42d6609d35",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.14 in data-src/treebank/today/LUKE/2.json: each of its 11 pairs and 11 tags checked against the old tokens marianus:584418 to 584430 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.14:1 to 11 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 (azbyka.ru): the long adjective, locative plural -ихъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "d8ab657d068f3e1f"
+      }
+    },
+    "LUKE 2.15": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584432"
+          ],
+          "n": [
+            "LUKE.2.15:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584433"
+          ],
+          "n": [
+            "LUKE.2.15:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584434"
+          ],
+          "n": [
+            "LUKE.2.15:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584435"
+          ],
+          "n": [
+            "LUKE.2.15:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584436"
+          ],
+          "n": [
+            "LUKE.2.15:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584437"
+          ],
+          "n": [
+            "LUKE.2.15:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584439"
+          ],
+          "n": [
+            "LUKE.2.15:7"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584440"
+          ],
+          "n": [
+            "LUKE.2.15:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584438"
+          ],
+          "n": [
+            "LUKE.2.15:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584442"
+          ],
+          "n": [
+            "LUKE.2.15:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584443"
+          ],
+          "n": [
+            "LUKE.2.15:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584444"
+          ],
+          "n": [
+            "LUKE.2.15:12"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584445"
+          ],
+          "n": [
+            "LUKE.2.15:13"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584446"
+          ],
+          "n": [
+            "LUKE.2.15:14"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584447"
+          ],
+          "n": [
+            "LUKE.2.15:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584448"
+          ],
+          "n": [
+            "LUKE.2.15:16"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584450"
+          ],
+          "n": [
+            "LUKE.2.15:17"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584451"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "marianus:584452"
+          ],
+          "n": [
+            "LUKE.2.15:18"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584453"
+          ],
+          "n": [
+            "LUKE.2.15:19"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584455"
+          ],
+          "n": [
+            "LUKE.2.15:20"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584456"
+          ],
+          "n": [
+            "LUKE.2.15:21"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584457"
+          ],
+          "n": [
+            "LUKE.2.15:22"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584458"
+          ],
+          "n": [
+            "LUKE.2.15:23"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584459"
+          ],
+          "n": [
+            "LUKE.2.15:24"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584461"
+          ],
+          "n": [
+            "LUKE.2.15:25"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584464"
+          ],
+          "n": [
+            "LUKE.2.15:26"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584462"
+          ],
+          "n": [
+            "LUKE.2.15:27"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584463"
+          ],
+          "n": [
+            "LUKE.2.15:28"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.15:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:2": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.15:3": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:4": {
+          "l": "L13a6d3d14d",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.15:5": {
+          "l": "L64878ba138",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:6": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---mg--i"
+        },
+        "LUKE.2.15:7": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:8": {
+          "l": "L3ce72af343",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.15:9": {
+          "l": "L661886ce73",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "LUKE.2.15:10": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:11": {
+          "l": "Ld475e26c15",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "LUKE.2.15:12": {
+          "l": "L18bb28750d",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "LUKE.2.15:13": {
+          "l": "L79abd3327c",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.15:14": {
+          "l": "L5524812f61",
+          "p": "Pc",
+          "m": "-s---qn--i"
+        },
+        "LUKE.2.15:15": {
+          "l": "L4200ae05ae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:16": {
+          "l": "L5524812f61",
+          "p": "Pc",
+          "m": "-s---qd--i"
+        },
+        "LUKE.2.15:17": {
+          "l": "L56203b43aa",
+          "p": "V-",
+          "m": "1ppma----i"
+        },
+        "LUKE.2.15:18": {
+          "l": "L8e59841eae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:19": {
+          "l": "L6a664a67e1",
+          "p": "Ne",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.15:20": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.15:21": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "1ppma----i"
+        },
+        "LUKE.2.15:22": {
+          "l": "Lbed4b0cbd9",
+          "p": "Nb",
+          "m": "-s---ma--i"
+        },
+        "LUKE.2.15:23": {
+          "l": "Le41eaa363c",
+          "p": "Pd",
+          "m": "-s---ma--i"
+        },
+        "LUKE.2.15:24": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "-supama-wi"
+        },
+        "LUKE.2.15:25": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.15:26": {
+          "l": "Lab8811847c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.15:27": {
+          "l": "Lcaf42061f1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.15:28": {
+          "l": "Le5187c1046",
+          "p": "Pp",
+          "m": "1p---qd--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.15 in data-src/treebank/today/LUKE/2.json: each of its 29 pairs and 28 tags checked against the old tokens marianus:584432 to 584464 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.15:1 to 28 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §86 (azbyka.ru): the aorist 3 plural -ша and -оша",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §93 (azbyka.ru): the 1 plural of the imperative in -емъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "bb2bfce4ee475423"
+      }
+    },
+    "LUKE 2.16": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584466"
+          ],
+          "n": [
+            "LUKE.2.16:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584467"
+          ],
+          "n": [
+            "LUKE.2.16:2"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584468",
+            "marianus:584469"
+          ],
+          "n": [
+            "LUKE.2.16:3"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:584471"
+          ],
+          "n": [
+            "LUKE.2.16:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584472"
+          ],
+          "n": [
+            "LUKE.2.16:5"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584473"
+          ],
+          "n": [
+            "LUKE.2.16:6"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584474"
+          ],
+          "n": [
+            "LUKE.2.16:7"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584475"
+          ],
+          "n": [
+            "LUKE.2.16:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584476"
+          ],
+          "n": [
+            "LUKE.2.16:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584478"
+          ],
+          "n": [
+            "LUKE.2.16:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584479"
+          ],
+          "n": [
+            "LUKE.2.16:11"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584480"
+          ],
+          "n": [
+            "LUKE.2.16:12"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584481"
+          ],
+          "n": [
+            "LUKE.2.16:13"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584482"
+          ],
+          "n": [
+            "LUKE.2.16:14"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.16:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.16:2": {
+          "l": "L6396392630",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.16:3": {
+          "l": "L2c0b0e3918",
+          "p": "V-",
+          "m": "-pupamn-si"
+        },
+        "LUKE.2.16:4": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.16:5": {
+          "l": "L9f9c4ed21d",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.16:6": {
+          "l": "Le83091756f",
+          "p": "Ne",
+          "m": "-s---fa--i"
+        },
+        "LUKE.2.16:7": {
+          "l": "Lbbac5e9b94",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.16:8": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.16:9": {
+          "l": "L284fbc72a9",
+          "p": "Ne",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.16:10": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.16:11": {
+          "l": "L418c1ffba6",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.16:12": {
+          "l": "La827fb933d",
+          "p": "V-",
+          "m": "-sppamg-si"
+        },
+        "LUKE.2.16:13": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.16:14": {
+          "l": "Lebff427da1",
+          "p": "Nb",
+          "m": "-p---fl--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.16 in data-src/treebank/today/LUKE/2.json: each of its 14 pairs and 14 tags checked against the old tokens marianus:584466 to 584482 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.16:1 to 14 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §86 (azbyka.ru): the aorist 3 plural -оша",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §98 (azbyka.ru): the past active participle in -ше"
+        ],
+        "date": "2026-12-22",
+        "hash": "626a986cd9d94044"
+      }
+    },
+    "LUKE 2.17": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584484"
+          ],
+          "n": [
+            "LUKE.2.17:1"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584485"
+          ],
+          "n": [
+            "LUKE.2.17:2"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584486"
+          ],
+          "n": [
+            "LUKE.2.17:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584487"
+          ],
+          "n": [
+            "LUKE.2.17:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584488"
+          ],
+          "n": [
+            "LUKE.2.17:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584490"
+          ],
+          "n": [
+            "LUKE.2.17:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584491"
+          ],
+          "n": [
+            "LUKE.2.17:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584492"
+          ],
+          "n": [
+            "LUKE.2.17:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584493"
+          ],
+          "n": [
+            "LUKE.2.17:9"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584494"
+          ],
+          "n": [
+            "LUKE.2.17:10"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.17:1": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "-pupamn-si"
+        },
+        "LUKE.2.17:2": {
+          "l": "Lbbac5e9b94",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.17:3": {
+          "l": "Lcaf42061f1",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.17:4": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.17:5": {
+          "l": "Lbed4b0cbd9",
+          "p": "Nb",
+          "m": "-s---ml--i"
+        },
+        "LUKE.2.17:6": {
+          "l": "L2ce5d15f97",
+          "p": "V-",
+          "m": "-suppol-wi"
+        },
+        "LUKE.2.17:7": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---md--i"
+        },
+        "LUKE.2.17:8": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.17:9": {
+          "l": "Lbc7b18e7cb",
+          "p": "Nb",
+          "m": "-s---nl--i"
+        },
+        "LUKE.2.17:10": {
+          "l": "Le41eaa363c",
+          "p": "Pd",
+          "m": "-s---ol--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the verse in Marianus (marianus:584484 to 584494) and today's words 1 to 10: ten pairs, each word once; today's word 6 has the same ending as marianus:584490 and differs only in spelling; today's word 9 is a locative in -и against the old one in -е (marianus:584493)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §49 pp. 73-74 (archive.org, handbuchderaltb00leskuoft, djvu text): the locative of отрочѧ in -е and -и",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), the table of the nouns with a longer stem: the locative of this word in -и",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:17"
+        ],
+        "date": "2026-12-22",
+        "hash": "36bbe5bff516b2ea"
+      }
+    },
+    "LUKE 2.18": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584496"
+          ],
+          "n": [
+            "LUKE.2.18:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584497"
+          ],
+          "n": [
+            "LUKE.2.18:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584498"
+          ],
+          "n": [
+            "LUKE.2.18:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584499",
+            "marianus:584500"
+          ],
+          "n": [
+            "LUKE.2.18:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584502"
+          ],
+          "n": [
+            "LUKE.2.18:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584503"
+          ],
+          "n": [
+            "LUKE.2.18:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584504"
+          ],
+          "n": [
+            "LUKE.2.18:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584505"
+          ],
+          "n": [
+            "LUKE.2.18:8"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584506"
+          ],
+          "n": [
+            "LUKE.2.18:9"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584507"
+          ],
+          "n": [
+            "LUKE.2.18:10"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.18:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.18:2": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---mn--i"
+        },
+        "LUKE.2.18:3": {
+          "l": "L7dd7d9e286",
+          "p": "V-",
+          "m": "-pupamn-wi"
+        },
+        "LUKE.2.18:4": {
+          "l": "L73afdc8af8",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.18:5": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.18:6": {
+          "l": "L2ce5d15f97",
+          "p": "V-",
+          "m": "-puppnl-wi"
+        },
+        "LUKE.2.18:7": {
+          "l": "L64878ba138",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.18:8": {
+          "l": "L18bb28750d",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        },
+        "LUKE.2.18:9": {
+          "l": "L4200ae05ae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.18:10": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---md--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the verse in Marianus (marianus:584496 to 584507) and today's words 1 to 10: every word on both sides stands in one pair, today's word 4 with marianus:584499 and 584500; today's words 3 and 8 have other endings than marianus:584498 and 584505; today's word 6 has the same ending as marianus:584503 and differs only in spelling",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §98 (azbyka.ru): the long past participle, nominative plural",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 2:18"
+        ],
+        "date": "2026-12-22",
+        "hash": "5fc153c0d1976bb5"
+      }
+    },
+    "LUKE 2.19": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584509"
+          ],
+          "n": [
+            "LUKE.2.19:1"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584510"
+          ],
+          "n": [
+            "LUKE.2.19:2"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584511"
+          ],
+          "n": [
+            "LUKE.2.19:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584512"
+          ],
+          "n": [
+            "LUKE.2.19:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584513"
+          ],
+          "n": [
+            "LUKE.2.19:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584514"
+          ],
+          "n": [
+            "LUKE.2.19:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584515"
+          ],
+          "n": [
+            "LUKE.2.19:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584516"
+          ],
+          "n": [
+            "LUKE.2.19:8"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584517"
+          ],
+          "n": [
+            "LUKE.2.19:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584518"
+          ],
+          "n": [
+            "LUKE.2.19:10"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.19:1": {
+          "l": "Le83091756f",
+          "p": "Ne",
+          "m": "-s---fn--i"
+        },
+        "LUKE.2.19:2": {
+          "l": "Lbbac5e9b94",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.19:3": {
+          "l": "L75d6b3cec3",
+          "p": "V-",
+          "m": "3siia----i"
+        },
+        "LUKE.2.19:4": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---pa--i"
+        },
+        "LUKE.2.19:5": {
+          "l": "Lbed4b0cbd9",
+          "p": "Nb",
+          "m": "-p---ma--i"
+        },
+        "LUKE.2.19:6": {
+          "l": "Le41eaa363c",
+          "p": "Pd",
+          "m": "-p---pa--i"
+        },
+        "LUKE.2.19:7": {
+          "l": "L58c1f0e94a",
+          "p": "V-",
+          "m": "-sppafn-si"
+        },
+        "LUKE.2.19:8": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.19:9": {
+          "l": "L7eeba27159",
+          "p": "Nb",
+          "m": "-s---nl--i"
+        },
+        "LUKE.2.19:10": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3s---ol--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.19 in data-src/treebank/today/LUKE/2.json: each of its 10 pairs and 10 tags checked against the old tokens marianus:584509 to 584518 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.19:1 to 10 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§87, 98 (azbyka.ru): the imperfect, and the active participle, feminine"
+        ],
+        "date": "2026-12-22",
+        "hash": "78ccb4d63431ee27"
+      }
+    },
+    "LUKE 2.20": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584520"
+          ],
+          "n": [
+            "LUKE.2.20:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584521",
+            "marianus:584522"
+          ],
+          "n": [
+            "LUKE.2.20:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584523"
+          ],
+          "n": [
+            "LUKE.2.20:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584524"
+          ],
+          "n": [
+            "LUKE.2.20:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584525"
+          ],
+          "n": [
+            "LUKE.2.20:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584526"
+          ],
+          "n": [
+            "LUKE.2.20:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584527"
+          ],
+          "n": [
+            "LUKE.2.20:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584529"
+          ],
+          "n": [
+            "LUKE.2.20:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584530"
+          ],
+          "n": [
+            "LUKE.2.20:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584531"
+          ],
+          "n": [
+            "LUKE.2.20:10"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584534"
+          ],
+          "n": [
+            "LUKE.2.20:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584533"
+          ],
+          "n": [
+            "LUKE.2.20:12"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584532"
+          ],
+          "n": [
+            "LUKE.2.20:13"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584536"
+          ],
+          "n": [
+            "LUKE.2.20:14"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584537"
+          ],
+          "n": [
+            "LUKE.2.20:15"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584538"
+          ],
+          "n": [
+            "LUKE.2.20:16"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584539"
+          ],
+          "n": [
+            "LUKE.2.20:17"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584540"
+          ],
+          "n": [
+            "LUKE.2.20:18"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.20:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.20:2": {
+          "l": "L8184bb6ac9",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.20:3": {
+          "l": "L18bb28750d",
+          "p": "Nb",
+          "m": "-p---mn--i"
+        },
+        "LUKE.2.20:4": {
+          "l": "Ld8e96f41a9",
+          "p": "V-",
+          "m": "-pppamn-si"
+        },
+        "LUKE.2.20:5": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.20:6": {
+          "l": "Lf8cafb3243",
+          "p": "V-",
+          "m": "-pppamn-si"
+        },
+        "LUKE.2.20:7": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.20:8": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.20:9": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---nl--i"
+        },
+        "LUKE.2.20:10": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-p---na--i"
+        },
+        "LUKE.2.20:11": {
+          "l": "L7dd7d9e286",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.20:12": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.20:13": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "LUKE.2.20:14": {
+          "l": "L01bfd9e336",
+          "p": "Dq",
+          "m": "---------n"
+        },
+        "LUKE.2.20:15": {
+          "l": "L2ce5d15f97",
+          "p": "V-",
+          "m": "-suppnn-si"
+        },
+        "LUKE.2.20:16": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.20:17": {
+          "l": "L4200ae05ae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.20:18": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3p---md--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 2.20 in data-src/treebank/today/LUKE/2.json: each of its 18 pairs and 18 tags checked against the old tokens marianus:584520 to 584540 (build/data/treebank/old/LUKE/2.json, marianus), their Greek in the links, and today's words LUKE.2.20:1 to 18 in build/data/ponomar/elis/LUKE/2.json; none is left out",
+          "The data: the lexicon entries that the tags name have the same headwords and parts of speech as the old words' own tags",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§86, 98 (azbyka.ru): the aorist 3 plural -ша, and the active participles, nominative plural",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §100 (azbyka.ru): the past passive participle"
+        ],
+        "date": "2026-12-22",
+        "hash": "4c0b9ef882bc99fc"
+      }
+    },
+    "LUKE 2.25": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584629"
+          ],
+          "n": [
+            "LUKE.2.25:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584630"
+          ],
+          "n": [
+            "LUKE.2.25:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584631"
+          ],
+          "n": [
+            "LUKE.2.25:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584632"
+          ],
+          "n": [
+            "LUKE.2.25:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584633"
+          ],
+          "n": [
+            "LUKE.2.25:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584634"
+          ],
+          "n": [
+            "LUKE.2.25:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584636"
+          ],
+          "n": [
+            "LUKE.2.25:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584637"
+          ],
+          "n": [
+            "LUKE.2.25:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584638"
+          ],
+          "n": [
+            "LUKE.2.25:9"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584640"
+          ],
+          "n": [
+            "LUKE.2.25:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584641"
+          ],
+          "n": [
+            "LUKE.2.25:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584642"
+          ],
+          "n": [
+            "LUKE.2.25:12"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584643"
+          ],
+          "n": [
+            "LUKE.2.25:13"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584644"
+          ],
+          "n": [
+            "LUKE.2.25:14"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584645"
+          ],
+          "n": [
+            "LUKE.2.25:15"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:584647"
+          ],
+          "n": [
+            "LUKE.2.25:16"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584648"
+          ],
+          "n": [
+            "LUKE.2.25:17"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584649"
+          ],
+          "n": [
+            "LUKE.2.25:18"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584651"
+          ],
+          "n": [
+            "LUKE.2.25:19"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584652"
+          ],
+          "n": [
+            "LUKE.2.25:20"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584653"
+          ],
+          "n": [
+            "LUKE.2.25:21"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584654"
+          ],
+          "n": [
+            "LUKE.2.25:22"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584655"
+          ],
+          "n": [
+            "LUKE.2.25:23"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584656"
+          ],
+          "n": [
+            "LUKE.2.25:24"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.25:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:2": {
+          "l": "L382524e327",
+          "p": "I-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:3": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.25:4": {
+          "l": "Ld475e26c15",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.25:5": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:6": {
+          "l": "La7b70369c4",
+          "p": "Ne",
+          "m": "-s---ml--i"
+        },
+        "LUKE.2.25:7": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---md--i"
+        },
+        "LUKE.2.25:8": {
+          "l": "L5caacd9385",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "LUKE.2.25:9": {
+          "l": "Le975464e03",
+          "p": "Ne",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.25:10": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:11": {
+          "l": "Ld475e26c15",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.25:12": {
+          "l": "Le41eaa363c",
+          "p": "Pd",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.25:13": {
+          "l": "L939cb55137",
+          "p": "A-",
+          "m": "-s---mnpsi"
+        },
+        "LUKE.2.25:14": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:15": {
+          "l": "L851103531b",
+          "p": "A-",
+          "m": "-s---mnpsi"
+        },
+        "LUKE.2.25:16": {
+          "l": "L0ec415b8e9",
+          "p": "V-",
+          "m": "-sppamn-si"
+        },
+        "LUKE.2.25:17": {
+          "l": "La9afb2c844",
+          "p": "Nb",
+          "m": "-s---fg--i"
+        },
+        "LUKE.2.25:18": {
+          "l": "L79bcd815cd",
+          "p": "A-",
+          "m": "-s---fgpsi"
+        },
+        "LUKE.2.25:19": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:20": {
+          "l": "L3954a0c908",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.25:21": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.25:22": {
+          "l": "Lfdef77d170",
+          "p": "A-",
+          "m": "-s---mnpsi"
+        },
+        "LUKE.2.25:23": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.25:24": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---ol--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit against the treebank's Luke 2:25 in Marianus (words 584629 to 584656) and the 24 words of today's verse: each word is in one pair, and each pair renders the same Greek",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2, table 4: бѣ as the aorist of the verb \"to be\" (today's words 3 and 21)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): the same aorist",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 and §43 (azbyka.ru): the endings of today's words that the unit tags"
+        ],
+        "date": "2026-12-22",
+        "hash": "490bc1be612c9010"
+      }
+    },
+    "LUKE 2.26": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584658"
+          ],
+          "n": [
+            "LUKE.2.26:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584659"
+          ],
+          "n": [
+            "LUKE.2.26:2"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584660"
+          ],
+          "n": [
+            "LUKE.2.26:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584661"
+          ],
+          "n": [
+            "LUKE.2.26:4"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:584662"
+          ],
+          "n": [
+            "LUKE.2.26:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584663"
+          ],
+          "n": [
+            "LUKE.2.26:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584665"
+          ],
+          "n": [
+            "LUKE.2.26:7"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584666"
+          ],
+          "n": [
+            "LUKE.2.26:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584667"
+          ],
+          "n": [
+            "LUKE.2.26:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584668"
+          ],
+          "n": [
+            "LUKE.2.26:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584669"
+          ],
+          "n": [
+            "LUKE.2.26:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [],
+          "n": [
+            "LUKE.2.26:12"
+          ],
+          "t": "text"
+        },
+        {
+          "o": [
+            "marianus:584670"
+          ],
+          "n": [
+            "LUKE.2.26:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584671"
+          ],
+          "n": [
+            "LUKE.2.26:14"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584672"
+          ],
+          "n": [
+            "LUKE.2.26:15"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.26:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.26:2": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.26:3": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---md--i"
+        },
+        "LUKE.2.26:4": {
+          "l": "L21bd371046",
+          "p": "V-",
+          "m": "-suppnn-si"
+        },
+        "LUKE.2.26:5": {
+          "l": "L3954a0c908",
+          "p": "Nb",
+          "m": "-s---mi--i"
+        },
+        "LUKE.2.26:6": {
+          "l": "Lfdef77d170",
+          "p": "A-",
+          "m": "-s---oipwi"
+        },
+        "LUKE.2.26:7": {
+          "l": "L674cbe41ab",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.26:8": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "--pna----i"
+        },
+        "LUKE.2.26:9": {
+          "l": "L98f2ad2ffb",
+          "p": "Nb",
+          "m": "-s---fg--i"
+        },
+        "LUKE.2.26:10": {
+          "l": "Lf3ed74208d",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.26:11": {
+          "l": "L4f0f073e1b",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.2.26:12": {
+          "l": "L674cbe41ab",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.26:13": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "LUKE.2.26:14": {
+          "l": "L9674688004",
+          "p": "Ne",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.26:15": {
+          "l": "L9c5971fac6",
+          "p": "A-",
+          "m": "-s---mgpsi"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 15 tags read against today's verse and the paired marianus tokens; word 2 (LUKE.2.26:2) aorist, word 6 long instrumental, word 9 genitive after не, word 12 the added не, word 15 short genitive masculine with word 14",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, II, Таблица 4 (бѣ as aorist II, imperfect бѧше) and Урок 2, Знаки титла, list (дх҃ъ, хрⷭ҇тосъ, гдⷭ҇ень)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (azbyka.ru text, check-12 download): §81 table (бѣ aorist of imperfective aspect)",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 310 (обѣщати pf. versprechen) and p. 312 (отъвѣщати antworten)",
+          "Greek shown beside the verse (public text LUKE 2.26), and KJV Luke 2:26"
+        ],
+        "date": "2026-12-22",
+        "hash": "ac03492f6a792c6f"
+      }
+    },
+    "LUKE 2.27": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584674"
+          ],
+          "n": [
+            "LUKE.2.27:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584675"
+          ],
+          "n": [
+            "LUKE.2.27:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584676"
+          ],
+          "n": [
+            "LUKE.2.27:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584677"
+          ],
+          "n": [
+            "LUKE.2.27:4"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584678"
+          ],
+          "n": [
+            "LUKE.2.27:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584680"
+          ],
+          "n": [
+            "LUKE.2.27:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584681"
+          ],
+          "n": [
+            "LUKE.2.27:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584682"
+          ],
+          "n": [
+            "LUKE.2.27:8"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584683"
+          ],
+          "n": [
+            "LUKE.2.27:9"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584684"
+          ],
+          "n": [
+            "LUKE.2.27:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584685"
+          ],
+          "n": [
+            "LUKE.2.27:11"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584687"
+          ],
+          "n": [
+            "LUKE.2.27:12"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584688"
+          ],
+          "n": [
+            "LUKE.2.27:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584689"
+          ],
+          "n": [
+            "LUKE.2.27:14"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584690"
+          ],
+          "n": [
+            "LUKE.2.27:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584691"
+          ],
+          "n": [
+            "LUKE.2.27:16"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584692"
+          ],
+          "n": [
+            "LUKE.2.27:17"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584693"
+          ],
+          "n": [
+            "LUKE.2.27:18"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.27:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.27:2": {
+          "l": "L6396392630",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.27:3": {
+          "l": "L3954a0c908",
+          "p": "Nb",
+          "m": "-s---mi--i"
+        },
+        "LUKE.2.27:4": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.27:5": {
+          "l": "L41c981e628",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        },
+        "LUKE.2.27:6": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.27:7": {
+          "l": "L95298ed4f4",
+          "p": "Dq",
+          "m": "---------n"
+        },
+        "LUKE.2.27:8": {
+          "l": "L36ee4c8fb2",
+          "p": "V-",
+          "m": "3daia----i"
+        },
+        "LUKE.2.27:9": {
+          "l": "Lcd989af591",
+          "p": "Nb",
+          "m": "-d---mn--i"
+        },
+        "LUKE.2.27:10": {
+          "l": "Lbc7b18e7cb",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.27:11": {
+          "l": "L2744bbebce",
+          "p": "Ne",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.27:12": {
+          "l": "L64faf290fb",
+          "p": "V-",
+          "m": "--pna----i"
+        },
+        "LUKE.2.27:13": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3d---md--i"
+        },
+        "LUKE.2.27:14": {
+          "l": "Le96e8d5db9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.27:15": {
+          "l": "L054d92ec02",
+          "p": "Nb",
+          "m": "-s---md--i"
+        },
+        "LUKE.2.27:16": {
+          "l": "L3e5964cab6",
+          "p": "A-",
+          "m": "-s---odpwi"
+        },
+        "LUKE.2.27:17": {
+          "l": "Lfe4abb97e9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.27:18": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---ml--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 18 tags read against today's verse and the paired marianus tokens; word 8 aorist dual, word 9 dual nominative, word 13 dative dual, word 16 long dative, word 18 locative",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §107 p. 141 (s-aorist of вести with 3rd dual вѣсте) and §82.1 p. 106 (Mar. long dative -оумоу)",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list (іи҃съ, цр҃ковь)",
+          "Greek shown beside the verse, and KJV Luke 2:27"
+        ],
+        "date": "2026-12-22",
+        "hash": "e06b00ca33f983d2"
+      }
+    },
+    "LUKE 2.28": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:584695"
+          ],
+          "n": [
+            "LUKE.2.28:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584696"
+          ],
+          "n": [
+            "LUKE.2.28:2"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584697"
+          ],
+          "n": [
+            "LUKE.2.28:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584698"
+          ],
+          "n": [
+            "LUKE.2.28:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:584699"
+          ],
+          "n": [
+            "LUKE.2.28:5"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:584700"
+          ],
+          "n": [
+            "LUKE.2.28:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:584701"
+          ],
+          "n": [
+            "LUKE.2.28:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584703"
+          ],
+          "n": [
+            "LUKE.2.28:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584704"
+          ],
+          "n": [
+            "LUKE.2.28:9"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584705"
+          ],
+          "n": [
+            "LUKE.2.28:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584706"
+          ],
+          "n": [
+            "LUKE.2.28:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:584707"
+          ],
+          "n": [
+            "LUKE.2.28:12"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.28:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.28:2": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-s---mn--i"
+        },
+        "LUKE.2.28:3": {
+          "l": "Lfd52c7ead6",
+          "p": "V-",
+          "m": "-supamn-si"
+        },
+        "LUKE.2.28:4": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---ng--i"
+        },
+        "LUKE.2.28:5": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.28:6": {
+          "l": "L5872585cc9",
+          "p": "Nb",
+          "m": "-d---fl--i"
+        },
+        "LUKE.2.28:7": {
+          "l": "L2c9314fdda",
+          "p": "Pt",
+          "m": "3d---ql--i"
+        },
+        "LUKE.2.28:8": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.28:9": {
+          "l": "L4b840fec09",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "LUKE.2.28:10": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.28:11": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.28:12": {
+          "l": "L79abd3327c",
+          "p": "V-",
+          "m": "3saia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 12 tags read against today's verse and the paired marianus tokens; word 2 nominative masculine of тъ, word 3 past active participle, word 4 genitive for the object (the treebank's convention), words 6 and 7 dual locative",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 12, list of demonstrative pronouns (той 'тот')",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: §78 pp. 98-99 (the anaphoric pronoun, genitive его)",
+          "Greek shown beside the verse (ἐδέξατο, aorist), and KJV Luke 2:28"
+        ],
+        "date": "2026-12-22",
+        "hash": "74ed1d1917ec1ee5"
+      }
+    },
+    "LUKE 2.29": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787728"
+          ],
+          "n": [
+            "LUKE.2.29:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787729"
+          ],
+          "n": [
+            "LUKE.2.29:2"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:787730"
+          ],
+          "n": [
+            "LUKE.2.29:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787731"
+          ],
+          "n": [
+            "LUKE.2.29:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787732"
+          ],
+          "n": [
+            "LUKE.2.29:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787733"
+          ],
+          "n": [
+            "LUKE.2.29:6"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:787734"
+          ],
+          "n": [
+            "LUKE.2.29:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787735"
+          ],
+          "n": [
+            "LUKE.2.29:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787736"
+          ],
+          "n": [
+            "LUKE.2.29:9"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "marianus:787737"
+          ],
+          "n": [
+            "LUKE.2.29:10"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.29:1": {
+          "l": "Lca79d953b0",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "LUKE.2.29:2": {
+          "l": "L06fdd6d369",
+          "p": "V-",
+          "m": "2spia----i"
+        },
+        "LUKE.2.29:3": {
+          "l": "L2dea3349da",
+          "p": "Nb",
+          "m": "-s---mg--i"
+        },
+        "LUKE.2.29:4": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---og--i"
+        },
+        "LUKE.2.29:5": {
+          "l": "Lc9adc1880e",
+          "p": "Nb",
+          "m": "-s---mv--i"
+        },
+        "LUKE.2.29:6": {
+          "l": "Le96e8d5db9",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.29:7": {
+          "l": "Lbed4b0cbd9",
+          "p": "Nb",
+          "m": "-s---md--i"
+        },
+        "LUKE.2.29:8": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---od--i"
+        },
+        "LUKE.2.29:9": {
+          "l": "La21a461f55",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.29:10": {
+          "l": "Lc75bb5b6d0",
+          "p": "Nb",
+          "m": "-s---mi--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 10 tags read against today's verse and the paired marianus tokens; word 2 present of the imperfective отъпоущати, word 5 vocative, word 7 dative of глаголъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 325 (s.v. поустити: отъпоустити pf. entlassen)",
+          "Плетнева & Кравецкий, Церковнославянский язык (azbyka.ru text, check-12 download): Урок 2, Знаки титла, list (нн҃ѣ, влⷣка, гл҃ъ)",
+          "Greek shown beside the verse (ἀπολύεις), and KJV Luke 2:29"
+        ],
+        "date": "2026-12-22",
+        "hash": "23655471608645a3"
+      }
+    },
+    "LUKE 2.30": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787738"
+          ],
+          "n": [
+            "LUKE.2.30:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787739"
+          ],
+          "n": [
+            "LUKE.2.30:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787740"
+          ],
+          "n": [
+            "LUKE.2.30:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787741"
+          ],
+          "n": [
+            "LUKE.2.30:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787742"
+          ],
+          "n": [
+            "LUKE.2.30:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787743"
+          ],
+          "n": [
+            "LUKE.2.30:6"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.30:1": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "LUKE.2.30:2": {
+          "l": "Leb67a23259",
+          "p": "V-",
+          "m": "3daia----i"
+        },
+        "LUKE.2.30:3": {
+          "l": "La2d8c6e697",
+          "p": "Nb",
+          "m": "-d---nn--i"
+        },
+        "LUKE.2.30:4": {
+          "l": "L6c75a91f4e",
+          "p": "Ps",
+          "m": "1d---rn--i"
+        },
+        "LUKE.2.30:5": {
+          "l": "L630637e75e",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.30:6": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---na--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:787738–787743 beside today's words 1–6 (LUKE.2.30:1–6), one to one and in the same order, with the Greek (greek-nt:733555–733562); the lemma ids looked up in lexicon.json: ꙗко, видѣти, око, мои, съпасениѥ, твои; the pair types are marks for words 1, 3, 4 and 6, and sound for words 2 and 5, as the spellings show",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §80, last paragraph, and §44 (azbyka.ru): word 2 is a third person dual aorist with a neuter subject, and word 3 the nominative dual of the word for \"eye\", so word 4 is dual too",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 11, Таблица 29: \"eyes\" as a dual; Урок 2, Знаки титла: word 5 is \"salvation\", here an accusative singular with word 6 in agreement",
+          "King James Version (ebible.org, eng-kjv2006): Luke 2:30, the sense of the verse"
+        ],
+        "date": "2026-12-22",
+        "hash": "b6e76ecb8d8b1a2d"
+      }
+    },
+    "LUKE 2.31": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787744"
+          ],
+          "n": [
+            "LUKE.2.31:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787745"
+          ],
+          "n": [
+            "LUKE.2.31:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787746"
+          ],
+          "n": [
+            "LUKE.2.31:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787747"
+          ],
+          "n": [
+            "LUKE.2.31:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787748"
+          ],
+          "n": [
+            "LUKE.2.31:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787749"
+          ],
+          "n": [
+            "LUKE.2.31:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787750"
+          ],
+          "n": [
+            "LUKE.2.31:7"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "LUKE.2.31:1": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.31:2": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "2spia----i"
+        },
+        "LUKE.2.31:3": {
+          "l": "L2f925380f4",
+          "p": "V-",
+          "m": "-sspamn-si"
+        },
+        "LUKE.2.31:4": {
+          "l": "L09383ab290",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.31:5": {
+          "l": "Lb20a89c949",
+          "p": "Nb",
+          "m": "-s---ni--i"
+        },
+        "LUKE.2.31:6": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---qg--i"
+        },
+        "LUKE.2.31:7": {
+          "l": "L0983778c7c",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:787744–787750 beside today's words 1–7 (LUKE.2.31:1–7), one to one and in the same order, with the Greek (greek-nt:733563–733569); the lemma ids looked up in lexicon.json: иже, бꙑти, оуготовати, прѣдъ, лице, вьсь, людиѥ; the pair types are marks for words 1, 2, 3, 5 and 7, and sound for words 4 and 6, as the spellings show",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §88 (azbyka.ru): words 2 and 3 are a perfect, the present of \"to be\" with the participle in -лъ; §34: word 5 is an instrumental singular; §41: word 7 belongs to a noun with a plural only",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Acts 5:26 in the exercises: the form of word 7 as a genitive plural, which word 6 agrees with",
+          "Leskien, Handbuch (1922), §85a p. 117 (archive.org, handbuchderaltb00leskuoft, djvu text): the preposition with the instrumental for a place; §§37–38 p. 67: the genitive plural of людиѥ and its class",
+          "King James Version (ebible.org, eng-kjv2006): Luke 2:31, the sense of the verse"
+        ],
+        "date": "2026-12-22",
+        "hash": "32cb2fc458ce3558"
+      }
+    },
+    "LUKE 2.32": {
+      "pairs": [
+        {
+          "o": [
+            "marianus:787751"
+          ],
+          "n": [
+            "LUKE.2.32:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787752"
+          ],
+          "n": [
+            "LUKE.2.32:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787753"
+          ],
+          "n": [
+            "LUKE.2.32:3"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "marianus:787754"
+          ],
+          "n": [
+            "LUKE.2.32:4"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "marianus:787755"
+          ],
+          "n": [
+            "LUKE.2.32:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787756"
+          ],
+          "n": [
+            "LUKE.2.32:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787757"
+          ],
+          "n": [
+            "LUKE.2.32:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "marianus:787758"
+          ],
+          "n": [
+            "LUKE.2.32:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "marianus:787759"
+          ],
+          "n": [
+            "LUKE.2.32:9"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "LUKE.2.32:1": {
+          "l": "Lf41c4d912c",
+          "p": "Nb",
+          "m": "-s---ma--i"
+        },
+        "LUKE.2.32:2": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "LUKE.2.32:3": {
+          "l": "L450cb14398",
+          "p": "Nb",
+          "m": "-s---na--i"
+        },
+        "LUKE.2.32:4": {
+          "l": "L2a4177be47",
+          "p": "Nb",
+          "m": "-p---md--i"
+        },
+        "LUKE.2.32:5": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "LUKE.2.32:6": {
+          "l": "Lde6a336d65",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        },
+        "LUKE.2.32:7": {
+          "l": "L0983778c7c",
+          "p": "Nb",
+          "m": "-p---mg--i"
+        },
+        "LUKE.2.32:8": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2p---qg--i"
+        },
+        "LUKE.2.32:9": {
+          "l": "L4ec53be1ac",
+          "p": "Ne",
+          "m": "-s---mg--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: all 9 tags read against today's verse; word 3 (LUKE.2.32:3) is tagged with the lemma of the old окръвение because the lexicon has no отъкръвениѥ, and difference LUKE 2.32 #3 says so plainly; word 4 dative plural",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, archive.org page image p. 500 (окръвениѥ, ἀποκάλυψις, from the Ostromir Gospel) and p. 536 (отъкръвениѥ, ἀποκάλυψις, from Suprasliensis only, which is not among the app's old texts)",
+          "Leskien, Handbuch der altbulgarischen Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft djvu text: Glossar p. 349 (ѩзꙑкъ Zunge, Sprache, Volk)",
+          "Greek shown beside the verse, and KJV Luke 2:32"
+        ],
+        "date": "2026-12-22",
+        "hash": "698b7d547faec6d6"
+      }
+    }
+  }
+}

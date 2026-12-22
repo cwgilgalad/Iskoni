@@ -1,0 +1,100 @@
+[
+ {
+  "item": {
+   "id": "e1",
+   "kind": "choose",
+   "status": "draft",
+   "prompt": "Отьче нашь",
+   "n": 3
+  },
+  "canonical": "{\"id\":\"e1\",\"kind\":\"choose\",\"n\":3,\"prompt\":\"Отьче нашь\"}",
+  "fingerprint": "8cc622dbd94fa7a7"
+ },
+ {
+  "item": {
+   "b": 2,
+   "a": 1,
+   "status": "ai-checked",
+   "checked": {
+    "by": "ai",
+    "refs": [
+     "x"
+    ],
+    "date": "2027-01-01",
+    "hash": "0123456789abcdef"
+   }
+  },
+  "canonical": "{\"a\":1,\"b\":2}",
+  "fingerprint": "43258cff783fe703"
+ },
+ {
+  "item": {
+   "text": "ст҃и́тсѧ ѫ ѣ",
+   "marks": "́҃"
+  },
+  "canonical": "{\"marks\":\"́҃\",\"text\":\"ст҃и́тсѧ ѫ ѣ\"}",
+  "fingerprint": "41201bf9ee6bccfb"
+ },
+ {
+  "item": {
+   "letter": "𞀀𞀯",
+   "name": "Glagolitic az"
+  },
+  "canonical": "{\"letter\":\"𞀀𞀯\",\"name\":\"Glagolitic az\"}",
+  "fingerprint": "7435bf42040e3554"
+ },
+ {
+  "item": {
+   "rows": [
+    [
+     1,
+     2
+    ],
+    [
+     "a",
+     [
+      "b",
+      null
+     ]
+    ],
+    []
+   ],
+   "flag": true,
+   "off": false,
+   "none": null
+  },
+  "canonical": "{\"flag\":true,\"none\":null,\"off\":false,\"rows\":[[1,2],[\"a\",[\"b\",null]],[]]}",
+  "fingerprint": "96383699869b85f5"
+ },
+ {
+  "item": {
+   "nested": {
+    "status": "kept",
+    "checked": "kept",
+    "z": {
+     "y": 1,
+     "x": []
+    }
+   },
+   "𐀀": 1,
+   "Ａ": 2
+  },
+  "canonical": "{\"nested\":{\"checked\":\"kept\",\"status\":\"kept\",\"z\":{\"x\":[],\"y\":1}},\"Ａ\":2,\"𐀀\":1}",
+  "fingerprint": "18e8dbbfd58b6e00"
+ },
+ {
+  "item": {
+   "quote": "a \"b\" \\ c\n\t",
+   "empty": "",
+   "zero": 0,
+   "neg": -7
+  },
+  "canonical": "{\"empty\":\"\",\"neg\":-7,\"quote\":\"a \\\"b\\\" \\\\ c\\n\\t\",\"zero\":0}",
+  "fingerprint": "b9544663c1b9764f"
+ },
+ {
+  "item": {},
+  "canonical": "{}",
+  "fingerprint": "44136fa355b3678a"
+ }
+]

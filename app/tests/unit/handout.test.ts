@@ -7,12 +7,13 @@ import {
   handoutUrl,
   listMeaning,
   passageLabel,
+  type Part,
   rowsInRange,
   showsToday,
   wordList,
 } from "../../src/lib/handout";
 import type { Row } from "../../src/lib/rows";
-import type { CatalogText, OldWord } from "../../src/lib/types";
+import type { CatalogText, Meanings, OldWord } from "../../src/lib/types";
 
 const word = (id: string, rd: string, l: string, m = "-s---mn--i", extra: Partial<OldWord> = {}): OldWord => ({
   id: `zogr:${id}`,
@@ -210,5 +211,56 @@ describe("the credits", () => {
     expect(handoutCredits({ rows: [gap], parts: ["old"], texts, spelling: "reading", english: "kjv" })).toEqual([
       { what: "Today's text", text: "Elizabeth Bible, 1751 (Ponomar project, GPL-3.0)." },
     ]);
+  });
+});
+
+describe("the credits for our meanings", () => {
+  const treebank = { license: "CC BY-NC-SA 4.0", role: "", script: "Glagolitic" };
+  const texts: Record<string, CatalogText> = {
+    zogr: { ...treebank, title: "Codex Zographensis", date: "about 1000" },
+    "greek-nt": { ...treebank, title: "Greek New Testament (Tischendorf, 1869)", date: "1869", script: "Greek" },
+  };
+  const ai = { by: "ai" as const, refs: ["a grammar"], date: "2026-12-16", hash: "0123456789abcdef" };
+  const meanings: Meanings = { schema: 1, words: { Lfather: { short: "father", status: "ai-checked", checked: ai } } };
+  const linked = word("1", "Отьче", "Lfather", "-s---mv--i", { g: "greek-nt:1" });
+  const other = word("2", "нашь", "Lours", "-s---mv--i", { g: "greek-nt:2" });
+  const verse = row([9], [linked, other]);
+  const credit = (parts: Part[], more: object = {}, rows = [verse]) =>
+    handoutCredits({ rows, parts, texts, spelling: "reading", english: "kjv", meanings, ...more });
+  const what = (parts: Part[], more: object = {}, rows = [verse]) => credit(parts, more, rows).map((c) => c.what);
+  const MEANINGS = { what: "Meanings", text: "Iskoni, CC BY-SA 4.0. Not yet checked by a specialist." };
+
+  test("our meanings are credited with their status when Interlinear or the word list prints them", () => {
+    expect(credit(["old", "il"])).toContainEqual(MEANINGS);
+    expect(credit(["old", "notes"])).toContainEqual(MEANINGS);
+    // the word list prints them without the old text
+    expect(credit(["notes"])).toContainEqual(MEANINGS);
+  });
+
+  test("there is no credit for meanings when none is printed", () => {
+    expect(what(["old"])).not.toContain("Meanings");
+    expect(what(["old", "il"], { meanings: undefined })).not.toContain("Meanings");
+    expect(what(["old", "il"], { meanings: { schema: 1, words: {} } })).not.toContain("Meanings");
+    // Interlinear needs the old text; a word whose dictionary word has no meaning of ours prints none
+    expect(what(["il"])).not.toContain("Meanings");
+    expect(what(["old", "il"], {}, [row([10], [other])])).not.toContain("Meanings");
+    // a draft is not printed in the public build
+    const draft: Meanings = { schema: 1, words: { Lfather: { short: "father", status: "draft" } } };
+    expect(what(["old", "il", "notes"], { meanings: draft })).not.toContain("Meanings");
+  });
+
+  test("Greek under the words is credited only when a printed word shows Greek", () => {
+    expect(what(["old", "il"])).toContain("Greek under the words"); // нашь shows its Greek
+    const both = row([9], [linked, word("3", "Отьче", "Lfather", "-s---mv--i", { g: "greek-nt:3" })]);
+    expect(what(["old", "il"], {}, [both])).not.toContain("Greek under the words");
+    expect(what(["old", "il"], { meanings: undefined }, [both])).toContain("Greek under the words");
+  });
+
+  test("the word list names Dodson's meanings only when it prints one", () => {
+    const list = (more: object) => credit(["old", "notes"], more).find((c) => c.what === "Word list")!.text;
+    expect(list({})).toContain("Greek meanings: Dodson's Greek–English lexicon (CC0), not yet checked.");
+    expect(list({ dodson: false })).not.toContain("Dodson");
+    expect(list({ dodson: false })).toBe(
+      "Dictionary forms and grammar: PROIEL/TOROT treebank, CC BY-NC-SA 4.0. Grammar in plain words: Iskoni, CC BY-SA 4.0.");
   });
 });

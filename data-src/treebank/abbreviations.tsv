@@ -11,7 +11,7 @@ form	lemma	morph	expansion	source	count	status
 ан҃глі	ангелъ	-p---mn--i	анг҄ели	supr	1	corpus
 ан҃г҃лъ	ангелъ	-p---mg--i	а҅нг҄елъ	supr	1	corpus
 аш҃те	аще	---------n	ащште		1	rule
-а҃нгл	ангелъ	-s---mn--i	ангелъ		1	rule
+а҃нгл	ангелъ	-s---mn--i	а҅нг҄елъ	supr	1	corpus
 а҃ньꙉлъ			аньꙉелъ		1	draft
 а҃ньꙉлꙑ			аньꙉелꙑ		1	draft
 а҃нꙉи	ангелъ	-p---mn--i	анꙉели		2	corpus
@@ -61,9 +61,10 @@ form	lemma	morph	expansion	source	count	status
 бж҃і	божии	-p---mnpsi	божі		1	rule
 бж҃і	божии	-s---mnpsi	божеꙇ҅		1	corpus
 бж҃іе	божии	-s---napsi	божіе		1	rule
+бж҃іи	божии	-p---mnpsi	божіи		1	rule
 бж҃іи	божии	-p---qgpsi	божіи		1	rule
 бж҃іи	божии	-s---mapsi	божии	supr	2	corpus
-бж҃іи	божии	-s---mnpsi	божии	supr	3	corpus
+бж҃іи	божии	-s---mnpsi	божии	supr	2	corpus
 бж҃іхъ	божии	-p---mlpwi	божіхъ		1	rule
 бж҃іѣ	божии	-s---mgpsi	божіѣ		2	rule
 бж҃їѣ	божии	-s---mgpsi	божіѣ		1	rule
@@ -191,8 +192,9 @@ form	lemma	morph	expansion	source	count	status
 б҃мь	богъ	-s---mi--i	богомь҆	supr	7	corpus
 б҃оу	богъ	-s---md--i	богоу	supr	41	corpus
 б҃у	богъ	-s---md--i	богоу	supr	2	corpus
+б҃ъ	богъ	-p---mg--i	богъ	supr	1	corpus
 б҃ъ	богъ	-s---ma--i	богъ	supr	2	corpus
-б҃ъ	богъ	-s---mn--i	богъ		163	corpus
+б҃ъ	богъ	-s---mn--i	богъ		162	corpus
 б҃ъіⷭ҇	бꙑти	3saia----i	бꙑъіс		1	rule
 б҃ь	богъ	-s---mn--i	богь		1	rule
 б҃ѕѣ	богъ	-s---ml--i	богѕѣ		3	rule
@@ -224,6 +226,7 @@ form	lemma	morph	expansion	source	count	status
 гж҃дѩ	господжа	-s---fg--i	господждѩ		1	rule
 гла҃ахѫ	глаголати	3piia----i	глаголаахѫ	supr	1	corpus
 гла҃съ	гласъ	-s---mn--i	гласъ		1	rule
+глаⷭ҇	гласъ	-s---ma--i	гласъ		1	corpus
 глш҃ѩ	глаголати	3paia----i	глашѩ		1	corpus
 гл҃а	глаголати	3saia----i	глагола	supr	7	corpus
 гл҃аахъ	глаголати	1siia----i	глаголаахъ	supr	3	corpus
@@ -367,7 +370,7 @@ form	lemma	morph	expansion	source	count	status
 г҃лсъ	гласъ	-s---ma--i	гласъ		2	corpus
 г҃лсъ	гласъ	-s---mn--i	гласъ		2	corpus
 г҃лте	глаголати	2ppia----i	глаголете		10	corpus
-г҃лте	глаголати	2ppma----i	глагол̑яте	supr	3	corpus
+г҃лте	глаголати	2ppma----i	глаголите		3	exception
 г҃лти	глаголати	--pna----i	глаголати	supr	11	corpus
 г҃лтъ	глаголати	3ppia----i	глагол҄ѫтъ	supr	2	corpus
 г҃лтъ	глаголати	3spia----i	глаголетъ		13	corpus
@@ -456,6 +459,7 @@ form	lemma	morph	expansion	source	count	status
 г҃нѣ	господьнь	-s---fnpsi	господьнѣ		7	rule
 г҃нѣ	господьнь	-s---ogpsi	господьнѣ		1	rule
 г҃нѭ	господьнь	-s---fapsi	господьнѭ		3	rule
+г҃рад	градъ	-s---ma--i	градъ		1	corpus
 г҃спдиноу	господинъ	-s---md--i	господиноу		1	corpus
 г҃ъ	господь	-s---mn--i	господъ		64	rule
 г҃ъ	господьнь	-s---mapsi	господьнъ		1	rule
@@ -596,7 +600,7 @@ form	lemma	morph	expansion	source	count	status
 ил҃ю	издраиль	-s---md--i	издраилю		1	corpus
 ил҃ѣ	издраиль	-s---mg--i	издраилѣ		1	rule
 исс҃а	исоусъ	-s---mg--i	їсоуса	supr	1	corpus
-ис҃	исоусъ	-s---mn--i	исоусъ		9	rule
+ис҃	исоусъ	-s---mn--i	ꙇсоусъ		9	corpus
 иіл҃во	издраилѥвъ	-s---nnpsi	издраилѥво		1	rule
 иі҃лева	издраилѥвъ	-s---mgpsi	и҅ꙁдраи҅л҄ева	supr	1	corpus
 и҃̆злвъ	издраилѥвъ	-p---qgpsi	издраилѥвъ		1	rule
@@ -627,7 +631,7 @@ form	lemma	morph	expansion	source	count	status
 и҃мѣхъ	иѥроусалимъ	-p---ml--i	иѥроусалимѣхъ		1	rule
 и҃мѣⷯ҇	иѥроусалимъ	-s---ml--i	иѥроусалимѣх		1	rule
 и҃рслмъ	иѥроусалимъ	-s---ma--i	иероусалимъ		1	corpus
-и҃с	исоусъ	-s---mn--i	исоусъ		231	rule
+и҃с	исоусъ	-s---mn--i	ꙇсоусъ		231	corpus
 и҃са	исоусъ	-s---mg--i	їсоуса	supr	53	corpus
 и҃сва	исоусовъ	-s---fnpsi	исоусова		2	rule
 и҃сва	исоусовъ	-s---ogpsi	исоусова		2	rule
@@ -660,7 +664,7 @@ form	lemma	morph	expansion	source	count	status
 и҃҅смь	исоусъ	-s---mi--i	исоусмь		1	rule
 и҃҅съ	исоусъ	-s---mn--i	ꙇсоусъ		1	corpus
 к҃нцъ	коньць	-p---mg--i	конецъ		1	corpus
-к҃оц	коньць	-s---mn--i	коньць		3	rule
+к҃оц	коньць	-s---mn--i	коньцъ	supr	3	corpus
 к҃рста	крьстъ	-s---mg--i	кръста	supr	8	corpus
 к҃рститель	крьститель	-s---mn--i	кръститель		1	corpus
 к҃рстителѣ	крьститель	-s---mg--i	кръстителѣ		4	corpus
@@ -770,7 +774,7 @@ form	lemma	morph	expansion	source	count	status
 н҃бскꙑѩ	небесьскъ	-p---fnpwi	небескꙑѩ҅		2	corpus
 н҃бскꙑѩ	небесьскъ	-p---papwi	небесьскꙑѩ		1	rule
 н҃бсскꙑими	небесьскъ	-p---qipwi	небесьскꙑими		1	rule
-н҃бсх	небо	-p---nl--i	небсх		1	rule
+н҃бсх	небо	-p---nl--i	небесехъ		1	corpus
 н҃бсхъ	небо	-p---nl--i	небесехъ		11	corpus
 н҃бсции	небесьскъ	-p---mnpwi	небесьскции		1	rule
 н҃бсцѣемъ	небесьскъ	-s---olpwi	небесьскцѣемъ		1	rule
@@ -780,7 +784,7 @@ form	lemma	morph	expansion	source	count	status
 н҃бсⷯ҇ъ	небо	-p---nl--i	небесехъ		1	corpus
 н҃бхъ	небо	-p---nl--i	небесехъ		2	corpus
 н҃ебескꙑ	небесьскъ	-s---mnpwi	небесьскꙑ		1	rule
-н҃ебс	небо	-p---ng--i	небс		1	rule
+н҃ебс	небо	-p---ng--i	небесъ		1	corpus
 н҃ебса	небо	-p---na--i	небеса	supr	1	corpus
 н҃ебсе	небо	-s---ng--i	небесе		5	corpus
 н҃ебсе	небо	-s---nl--i	небесе		3	corpus
@@ -800,7 +804,7 @@ form	lemma	morph	expansion	source	count	status
 н҃си	небо	-s---nl--i	небеси	supr	1	corpus
 нⷠ҇скааго	небесьскъ	-s---ogpwi	небесъскааго	supr	1	corpus
 ог҃ню	огнь	-s---md--i	огню		1	rule
-от҃ц	отьць	-s---mn--i	отьць		1	rule
+от҃ц	отьць	-s---mn--i	отецъ		1	corpus
 от҃цъ	отьць	-s---mn--i	отецъ		1	corpus
 от҃ць	отьць	-s---mn--i	о҅ть҆ць҆	supr	1	corpus
 отⷰ҇ъ	отьць	-s---mn--i	отецъ		1	corpus
@@ -857,6 +861,7 @@ form	lemma	morph	expansion	source	count	status
 пъс҃лмъ	псалъмъ	-s---mn--i	пъсаломъ		3	corpus
 пъ҃лмъ	псалъмъ	-s---mn--i	пъсаломъ		1	corpus
 п҃огꙑбнетъ	погꙑбнѫти	3spia----i	погыбʼнетъ	supr	1	corpus
+п҃рк	пророкъ	-s---ma--i	пророкъ	supr	1	corpus
 п҃рка	пророкъ	-s---mg--i	пророка		6	corpus
 п҃ркмъ	пророкъ	-p---md--i	пророкомъ	supr	2	corpus
 п҃ркмъ	пророкъ	-s---mi--i	пророкомъ		2	corpus
@@ -891,7 +896,7 @@ form	lemma	morph	expansion	source	count	status
 св҃тѣмъ	свѧтъ	-s---nlpwi	свѧтѣмъ		1	rule
 св҃тѣі	свѧтъ	-s---flpwi	свѩтѣтѣї		1	corpus
 св҃тѣї	свѧтъ	-s---fdpwi	свꙙтѣи	supr	1	corpus
-св҃тꙑ-м	свѧтъ	-s---mipwi	свѧтꙑм		1	rule
+св҃тꙑ-м	свѧтъ	-s---mipwi	свꙙтꙑи҅мъ	supr	1	corpus
 св҃тꙑхъ	свѧтъ	-p---flpwi	свꙙтꙑи҅хъ	supr	1	corpus
 св҃тꙑѩ	свѧтъ	-p---mapwi	свѧтꙑѩ		1	rule
 сестⷬ҇ъ	сестра	-p---fg--i	сестръ		1	rule
@@ -1043,7 +1048,7 @@ form	lemma	morph	expansion	source	count	status
 с҃вщаѩи	свѧщати	-sppamn-wi	свѧщаѩи		1	rule
 с҃дцмь	срьдьце	-s---ni--i	сръдьцемь		1	corpus
 с҃лав	слава	-s---fn--i	слава		1	rule
-с҃н	сꙑнъ#1	-s---mn--i	сꙑнъ		1	rule
+с҃н	сꙑнъ#1	-s---mn--i	сꙑнъ		1	corpus
 с҃на	сꙑнъ#1	-d---ma--i	сꙑна		3	rule
 с҃на	сꙑнъ#1	-d---mn--i	сꙑна		3	corpus
 с҃на	сꙑнъ#1	-s---mg--i	сꙑна	supr	48	corpus
@@ -1076,7 +1081,7 @@ form	lemma	morph	expansion	source	count	status
 с҃пениѣ	съпасениѥ	-s---ng--i	съпасениѣ		1	corpus
 с҃пенъ	съпасти#1	-suppmn-si	съпасенъ		1	corpus
 с҃пи	съпасти#1	2spma----i	съпаси		1	corpus
-с҃пн	съпасти#1	-suppmn-si	съпасн		1	rule
+с҃пн	съпасти#1	-suppmn-si	съпасенъ		1	corpus
 с҃пнъ	съпасти#1	-suppmn-si	съпасенъ		1	corpus
 с҃пні-е	съпасениѥ	-s---na--i	съпасение		1	corpus
 с҃псе	съпасти#1	3saia----i	спасе		3	corpus
@@ -1087,7 +1092,7 @@ form	lemma	morph	expansion	source	count	status
 с҃псние	съпасениѥ	-s---nn--i	съпасение		2	rule
 с҃псниѣ	съпасениѥ	-s---ng--i	съпасениѣ		2	corpus
 с҃пснъ	съпасти#1	-suppmn-si	съпасенъ		4	corpus
-с҃пст	съпасти#1	3spia----i	съпаст		1	rule
+с҃пст	съпасти#1	3spia----i	съпасетъ		1	corpus
 с҃псти	съпасти#1	--pna----i	съпасти		5	corpus
 с҃пстъ	съпасти#1	---u--a--i	съпастъ	supr	3	corpus
 с҃пстъ	съпасти#1	3spia----i	съпасетъ		4	corpus
@@ -1200,7 +1205,7 @@ form	lemma	morph	expansion	source	count	status
 цр҃ѩ	цѣсарь	-s---mg--i	цѣсарѩ		1	rule
 цр҃ѭ	цѣсарѥвъ	-s---fapsi	цѣсарѥвѭ		1	rule
 цср҃ва	цѣсарьство	-p---na--i	цѣсарьства		1	rule
-цс҃р	цѣсарь	-s---mn--i	цѣсар	supr	1	corpus
+цс҃р	цѣсарь	-s---mn--i	цѣсарь		1	corpus
 цѣ҃рю	цѣсарь	-s---md--i	цѣсарю		1	corpus
 цѣ҃рі	цѣсарь	-p---mn--i	цѣсарі		2	rule
 цѣ҃ст҃ва	цѣсарьство	-p---na--i	цѣсарьства		1	rule
@@ -1253,7 +1258,7 @@ form	lemma	morph	expansion	source	count	status
 ц҃р҃ствіѣ	цѣсарьствиѥ	-s---ng--i	цѣсарьствіѣ		1	rule
 ц҃р҃ю	цѣсарь	-s---mv--i	цѣсарю	supr	1	corpus
 ц҃р҃ѩ	цѣсарь	-p---ma--i	цѣсарѩ		1	rule
-ц҃ср	цѣсарь	-s---mn--i	цѣсар	supr	1	corpus
+ц҃ср	цѣсарь	-s---mn--i	цѣсарь		1	corpus
 ц҃сре	цѣсарь	-p---mn--i	цѣсаре	supr	2	corpus
 ц҃срествие	цѣсарьствиѥ	-s---nn--i	цѣсарествие		2	corpus
 ц҃сри	цѣсарь	-p---mi--i	цѣсарі		1	corpus
@@ -1369,7 +1374,7 @@ form	lemma	morph	expansion	source	count	status
 ч҃кꙑ	чловѣкъ	-p---mi--i	чловѣкꙑ	supr	3	corpus
 ч҃кꙑ	чловѣчьскъ	-s---mnpwi	чловѣчьскꙑ		1	rule
 ч҃лва	чловѣкъ	-s---mg--i	чловѣка		1	corpus
-ч҃лвк	чловѣкъ	-s---mn--i	чловѣкъ		1	rule
+ч҃лвк	чловѣкъ	-s---mn--i	чловѣкъ		1	corpus
 ч҃лвка	чловѣкъ	-d---mn--i	чловѣка	supr	1	corpus
 ч҃лвка	чловѣкъ	-s---mg--i	чловѣка		19	corpus
 ч҃лвкмъ	чловѣкъ	-p---md--i	чловѣкомъ		3	corpus
@@ -1531,7 +1536,7 @@ form	lemma	morph	expansion	source	count	status
 ꙇ҃мъ	иѥроусалимъ	-s---ma--i	иѥроусалимъ		2	rule
 ꙇ҃мѣхъ	иѥроусалимъ	-p---ml--i	иѥроусалимѣхъ		1	rule
 ꙇ҃рме	иѥроусалимъ	-s---mv--i	иѥроусалиме		1	rule
-ꙇ҃с	исоусъ	-s---mn--i	исоусъ		58	rule
+ꙇ҃с	исоусъ	-s---mn--i	ꙇсоусъ		58	corpus
 ꙇ҃са	исоусъ	-s---mg--i	їсоуса	supr	12	corpus
 ꙇ҃сви	исоусъ	-s---md--i	їсоусови	supr	2	corpus
 ꙇ҃свъ	исоусовъ	-s---mapsi	и҅сѵсовъ		1	corpus
@@ -1544,5 +1549,5 @@ form	lemma	morph	expansion	source	count	status
 ꙇ҃сѣ	исоусъ	-s---ml--i	исоусѣ	supr	2	corpus
 ꙇ҃с҃ъ	исоусъ	-s---mn--i	ꙇсоусъ		1	corpus
 ꙇ҃҅мъ	иѥроусалимъ	-s---ma--i	иѥроусалимъ		1	rule
-ꙇ҃҅с	исоусъ	-s---mn--i	исоусъ		3	rule
+ꙇ҃҅с	исоусъ	-s---mn--i	ꙇсоусъ		3	corpus
 ꙇ҃҅съ	исоусъ	-s---mn--i	ꙇсоусъ		2	corpus

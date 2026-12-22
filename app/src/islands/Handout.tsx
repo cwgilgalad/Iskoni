@@ -21,14 +21,16 @@ import {
   type HandoutParams,
   type Part,
 } from "../lib/handout";
+import { loadMeanings, shownMeaning } from "../lib/meanings";
 import { greekFact, headword, interlinearGreek, UNSETTLED } from "../lib/notes";
 import { chapterLabel, pageUrl, readUrl, rowName } from "../lib/refs";
 import { buildRows, englishText, type Layers, type Row as RowData } from "../lib/rows";
 import { DEFAULTS, readSettings, settingsStore, type Settings } from "../lib/settings";
 import { oldShown } from "../lib/shown";
-import type { Catalog, CatalogChapter, ElisChapter, GreekLexicon, Lexicon, OldChapter, OldWord, PublicChapter } from "../lib/types";
+import type { Catalog, CatalogChapter, ElisChapter, GreekLexicon, Lexicon, Meanings, OldChapter, OldWord, PublicChapter } from "../lib/types";
 import Cu from "./Cu";
 import DataError from "./DataError";
+import InterlinearKey from "./InterlinearKey";
 import TableWrap from "./TableWrap";
 import { GAP_NOTE, trailing } from "./Row";
 import { useLazy, type Lazy } from "./useLazy";
@@ -107,6 +109,8 @@ export default function Handout() {
   const lexicon = useLazy(loadLexicon, hasOld && (has("il") || has("notes")));
   const greekLexicon = useLazy(loadGreekLexicon, hasOld && has("notes"));
   const wording = useLazy(loadWording, hasOld && has("notes"));
+  // our meanings, which Interlinear and the word list print in place of the Greek; without them the Greek shows
+  const meanings = useLazy(loadMeanings, hasOld && (has("il") || has("notes")));
 
   const label = data && bounds && range ? passageLabel(data.chapter, range, bounds) : "No such verses";
   useEffect(() => {
@@ -142,7 +146,13 @@ export default function Handout() {
     history.replaceState(history.state, "", handoutUrl({ ...next, chapter: chapter.key }));
   };
   const english = englishText(chapter.key, settings.english);
-  const credits = handoutCredits({ rows: chosen, parts, texts: catalog.texts, spelling: settings.spelling, english });
+  // the word list's Greek meanings are credited to Dodson only if it prints one, once it is known which it prints
+  const dodson =
+    !(has("notes") && hasOld && layers.old && lexicon.value && greekLexicon.value && wording.value) ||
+    wordList(chosen, settings.spelling).some(
+      ({ word }) => !shownMeaning(meanings.value, word.l) && !!greekFact(word, layers.old!, lexicon.value!, greekLexicon.value!, wording.value!)?.brief,
+    );
+  const credits = handoutCredits({ rows: chosen, parts, texts: catalog.texts, spelling: settings.spelling, english, meanings: meanings.value, dodson });
   const address = new URL(handoutUrl({ ...p, chapter: chapter.key }), location.href).href;
   // what each verse holds, said once at the top when there is more than one kind of line
   const lines = [
@@ -205,19 +215,18 @@ export default function Handout() {
           {lines.length > 1 && <p class="key">In each verse: {lines.length === 2 ? lines.join(" and ") : `${lines.slice(0, -1).join(", ")} and ${lines[lines.length - 1]}`}.</p>}
           {has("il") && hasOld && (
             <p class="key">
-              Under each word, the Greek word it translates. <span class="approx">≈</span> marks the Greek its dictionary word usually translates,
-              where the word isn't linked to the Greek text.
+              <InterlinearKey />
             </p>
           )}
           {has("il") && hasOld && lexicon.error !== undefined && <DataError error={lexicon.error} onRetry={lexicon.retry} offlineText={OFFLINE_WORDS} />}
           <div class="hverses">
             {chosen.map((row, i) => (
               <Verse key={row.refs.length ? row.refs.join(" ") : `own ${i} ${row.label}`} chapter={chapter.key} row={row} parts={parts}
-                spelling={settings.spelling} old={layers.old} lex={lexicon.value} />
+                spelling={settings.spelling} old={layers.old} lex={lexicon.value} meanings={meanings.value} />
             ))}
           </div>
           {has("notes") && hasOld && layers.old && (
-            <WordList rows={chosen} spelling={settings.spelling} old={layers.old} lex={lexicon} glex={greekLexicon} wd={wording} />
+            <WordList rows={chosen} spelling={settings.spelling} old={layers.old} lex={lexicon} glex={greekLexicon} wd={wording} meanings={meanings.value} />
           )}
         </>
       ) : (
@@ -253,9 +262,10 @@ type VerseProps = {
   spelling: Settings["spelling"];
   old?: OldChapter;
   lex?: Lexicon;
+  meanings?: Meanings;
 };
 
-function Verse({ chapter, row, parts, spelling, old, lex }: VerseProps) {
+function Verse({ chapter, row, parts, spelling, old, lex, meanings }: VerseProps) {
   const showOld = parts.includes("old") && row.old !== null;
   const gap = parts.includes("old") && row.gap;
   const today = showsToday(row, parts);
@@ -265,12 +275,14 @@ function Verse({ chapter, row, parts, spelling, old, lex }: VerseProps) {
   const oldWord = (w: OldWord) => {
     const shown = <Cu text={oldShown(w, spelling)} />;
     if (!parts.includes("il")) return <>{w.b}{shown}{w.a}</>;
-    const greek = old ? interlinearGreek(w, old, lex) : undefined;
+    const ours = shownMeaning(meanings, w.l);
+    const greek = ours || !old ? undefined : interlinearGreek(w, old, lex);
     const [cling, space] = trailing(w.a);
     return (
       <>
         <span class="il">
           <span>{w.b}{shown}{cling}</span>
+          {ours && <small class="gk">{ours.short}</small>}
           {greek && (
             <small class="gk">
               {greek.how === "usually" && <span class="approx">≈ </span>}
@@ -323,12 +335,14 @@ type WordListProps = {
   lex: Lazy<Lexicon>;
   glex: Lazy<GreekLexicon>;
   wd: Lazy<Wording>;
+  meanings?: Meanings;
 };
 
-function WordList({ rows, spelling, old, lex, glex, wd }: WordListProps) {
+function WordList({ rows, spelling, old, lex, glex, wd, meanings }: WordListProps) {
   const failed = lex.error ?? glex.error ?? wd.error;
   const retry = () => [lex, glex, wd].forEach((l) => l.error !== undefined && l.retry());
   const ready = lex.value && glex.value && wd.value;
+  const listed = wordList(rows, spelling);
   return (
     <section class="wordlist" aria-labelledby="wordlist-title">
       <h2 id="wordlist-title">Words</h2>
@@ -349,9 +363,10 @@ function WordList({ rows, spelling, old, lex, glex, wd }: WordListProps) {
                 </tr>
               </thead>
               <tbody>
-                {wordList(rows, spelling).map(({ word, shown }) => {
+                {listed.map(({ word, shown }) => {
                   const hw = headword(lex.value!.entries[word.l]);
-                  const meaning = listMeaning(greekFact(word, old, lex.value!, glex.value!, wd.value!));
+                  const ours = shownMeaning(meanings, word.l);
+                  const meaning = ours ? [{ text: ours.short }] : listMeaning(greekFact(word, old, lex.value!, glex.value!, wd.value!));
                   return (
                     <tr key={word.id}>
                       <td>
@@ -375,10 +390,12 @@ function WordList({ rows, spelling, old, lex, glex, wd }: WordListProps) {
               </tbody>
             </table>
           </TableWrap>
-          <p class="soft">
-            Meanings: Dodson's Greek–English lexicon, not yet checked. ≈ marks the Greek the dictionary word usually translates, where the word
-            isn't linked to the Greek text.
-          </p>
+          {listed.some(({ word }) => !shownMeaning(meanings, word.l)) && (
+            <p class="soft">
+              Greek meanings: Dodson's Greek–English lexicon, not yet checked. ≈ marks the Greek the dictionary word usually translates, where the
+              word isn't linked to the Greek text.
+            </p>
+          )}
         </>
       )}
     </section>

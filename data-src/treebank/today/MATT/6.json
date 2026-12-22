@@ -1,0 +1,1043 @@
+{
+  "schema": 1,
+  "chapter": "MATT 6",
+  "units": {
+    "MATT 6.9": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3523808"
+          ],
+          "n": [
+            "MATT.6.9:1"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3523809"
+          ],
+          "n": [
+            "MATT.6.9:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523810",
+            "zogr:3523811"
+          ],
+          "n": [
+            "MATT.6.9:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523812"
+          ],
+          "n": [
+            "MATT.6.9:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523813"
+          ],
+          "n": [
+            "MATT.6.9:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523814"
+          ],
+          "n": [
+            "MATT.6.9:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523815"
+          ],
+          "n": [
+            "MATT.6.9:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523816"
+          ],
+          "n": [
+            "MATT.6.9:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523817"
+          ],
+          "n": [
+            "MATT.6.9:9"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523818"
+          ],
+          "n": [
+            "MATT.6.9:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523819"
+          ],
+          "n": [
+            "MATT.6.9:11"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523820",
+            "zogr:3523821"
+          ],
+          "n": [
+            "MATT.6.9:12"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523822"
+          ],
+          "n": [
+            "MATT.6.9:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523823"
+          ],
+          "n": [
+            "MATT.6.9:14"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "MATT.6.9:1": {
+          "l": "Le220961d8f",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.9:2": {
+          "l": "Ld35a7c822e",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.9:3": {
+          "l": "L4c591bd047",
+          "p": "V-",
+          "m": "2ppma----i"
+        },
+        "MATT.6.9:4": {
+          "l": "Ld50b415d0b",
+          "p": "Pp",
+          "m": "2p---pn--i"
+        },
+        "MATT.6.9:5": {
+          "l": "L18ab257755",
+          "p": "Nb",
+          "m": "-s---mv--i"
+        },
+        "MATT.6.9:6": {
+          "l": "Ld9ea5f9060",
+          "p": "Ps",
+          "m": "1s---mv--i"
+        },
+        "MATT.6.9:7": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---mn--i"
+        },
+        "MATT.6.9:8": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "2spia----i"
+        },
+        "MATT.6.9:9": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.6.9:10": {
+          "l": "L3ce72af343",
+          "p": "Nb",
+          "m": "-p---nl--i"
+        },
+        "MATT.6.9:11": {
+          "l": "L45dfbcd884",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.9:12": {
+          "l": "Le7ea555d9b",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "MATT.6.9:13": {
+          "l": "L5caacd9385",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "MATT.6.9:14": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---nn--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 14 words of today's Matthew 6:9 (ponomar/elis/MATT/6.json) against the 16 of Zographensis (3523808–3523823): every word of both is paired once and in order, with сѧ (3523811, 3523821) joined to its verb in today's words 3 and 12 (MATT.6.9:3, MATT.6.9:12)",
+          "The data: each tag agrees with the old word's own lemma, part of speech and form in the treebank; today's word 1 (MATT.6.9:1) has the lemma сице, an adverb, as Marianus has it in John 21:1",
+          "The data: types: today's word 1, for тако, is another word; words 2, 3, 4, 7, 8, 13 and 14 differ only in marks, letter shapes or joining; words 5, 6, 10 and 12 differ in a vowel letter; words 9 and 11 are the same (MATT.6.9:1–14)",
+          "Leskien, Handbuch (1922), Glossar (archive.org, handbuchderaltb00leskuoft, djvu text): сице p. 330, тако p. 338, молити p. 302, иже p. 290; §46 p. 72 (archive.org, handbuchderaltb00leskuoft, page images): небо and its locative plural; §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): the vocative отьче",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §43 (azbyka.ru): небесѣхъ, with -ѣхъ, as the locative plural"
+        ],
+        "date": "2026-12-20",
+        "hash": "8ace50f5b44853ec"
+      }
+    },
+    "MATT 6.10": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3523824"
+          ],
+          "n": [
+            "MATT.6.10:1"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523825"
+          ],
+          "n": [
+            "MATT.6.10:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523826"
+          ],
+          "n": [
+            "MATT.6.10:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523827"
+          ],
+          "n": [
+            "MATT.6.10:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523828"
+          ],
+          "n": [
+            "MATT.6.10:5"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523829"
+          ],
+          "n": [
+            "MATT.6.10:6"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523830"
+          ],
+          "n": [
+            "MATT.6.10:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523831"
+          ],
+          "n": [
+            "MATT.6.10:8"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523832"
+          ],
+          "n": [
+            "MATT.6.10:9"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523833"
+          ],
+          "n": [
+            "MATT.6.10:10"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523834"
+          ],
+          "n": [
+            "MATT.6.10:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523835"
+          ],
+          "n": [
+            "MATT.6.10:12"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523836"
+          ],
+          "n": [
+            "MATT.6.10:13"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523837"
+          ],
+          "n": [
+            "MATT.6.10:14"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "MATT.6.10:1": {
+          "l": "L45dfbcd884",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.10:2": {
+          "l": "L6396392630",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "MATT.6.10:3": {
+          "l": "L2ff61ca21c",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "MATT.6.10:4": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---nn--i"
+        },
+        "MATT.6.10:5": {
+          "l": "L45dfbcd884",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.10:6": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3sfia----i"
+        },
+        "MATT.6.10:7": {
+          "l": "L7bb3cf1fd2",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "MATT.6.10:8": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---fn--i"
+        },
+        "MATT.6.10:9": {
+          "l": "L2d709f7e5a",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.10:10": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.6.10:11": {
+          "l": "L3ce72af343",
+          "p": "Nb",
+          "m": "-s---nl--i"
+        },
+        "MATT.6.10:12": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.6.10:13": {
+          "l": "Le151456374",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.6.10:14": {
+          "l": "L72dc459e3e",
+          "p": "Nb",
+          "m": "-s---fl--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 14 pairs compared, word for word, with Zographensis, Matthew 6:10, and the Elizabeth text, today's words 1 to 14 (MATT.6.10:1–14): every word is linked to its own counterpart, in the same order, and the types and grammar fit",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): црⷭ҇твїе and нб҃сѝ are read in full",
+          "Leskien, Handbuch (1922), §46–48 pp. 72–73 (archive.org, handbuchderaltb00leskuoft, page images): небеси, locative singular"
+        ],
+        "date": "2026-12-20",
+        "hash": "1d31cc8e7edbbeff"
+      }
+    },
+    "MATT 6.11": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3523838"
+          ],
+          "n": [
+            "MATT.6.11:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523839"
+          ],
+          "n": [
+            "MATT.6.11:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523840"
+          ],
+          "n": [
+            "MATT.6.11:3"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3523841"
+          ],
+          "n": [
+            "MATT.6.11:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523842"
+          ],
+          "n": [
+            "MATT.6.11:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523843"
+          ],
+          "n": [
+            "MATT.6.11:6"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "MATT.6.11:1": {
+          "l": "Lb047552c9d",
+          "p": "Nb",
+          "m": "-s---ma--i"
+        },
+        "MATT.6.11:2": {
+          "l": "Ld9ea5f9060",
+          "p": "Ps",
+          "m": "1s---ma--i"
+        },
+        "MATT.6.11:3": {
+          "l": "L8d45ebc6cf",
+          "p": "A-",
+          "m": "-s---mapwi"
+        },
+        "MATT.6.11:4": {
+          "l": "L02258436f5",
+          "p": "V-",
+          "m": "2spma----i"
+        },
+        "MATT.6.11:5": {
+          "l": "Le5187c1046",
+          "p": "Pp",
+          "m": "1p---pd--i"
+        },
+        "MATT.6.11:6": {
+          "l": "Laf3e524483",
+          "p": "Df",
+          "m": "---------n"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 6 words of today's Matthew 6:11 (the Elizabeth Bible) against the 6 of Zographensis (3523838–3523843): each word is paired once and in order",
+          "The data: each tag agrees with the old word's own lemma and form in the treebank; today's word 3 (MATT.6.11:3) has the lemma and the adjective tag of насѫштънꙑ in Marianus, Luke 11:3, accusative singular masculine with today's word 1 (MATT.6.11:1)",
+          "Дьяченко, Полный церковно-славянский словарь (1899), p. 333, s.v. насꙋщный (archive.org, B-001-027-578-ALL, djvu text): the rendering of ἐπιούσιος",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §47 (azbyka.ru): today's word 5 (MATT.6.11:5), dative plural"
+        ],
+        "date": "2026-12-20",
+        "hash": "05275bbe2878e9d8"
+      }
+    },
+    "MATT 6.12": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3523844"
+          ],
+          "n": [
+            "MATT.6.12:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523845"
+          ],
+          "n": [
+            "MATT.6.12:2"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3523846"
+          ],
+          "n": [
+            "MATT.6.12:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523847"
+          ],
+          "n": [
+            "MATT.6.12:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523848"
+          ],
+          "n": [
+            "MATT.6.12:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523849"
+          ],
+          "n": [
+            "MATT.6.12:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523850"
+          ],
+          "n": [
+            "MATT.6.12:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523851"
+          ],
+          "n": [
+            "MATT.6.12:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523852"
+          ],
+          "n": [
+            "MATT.6.12:9"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3523853"
+          ],
+          "n": [
+            "MATT.6.12:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523854"
+          ],
+          "n": [
+            "MATT.6.12:11"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "MATT.6.12:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.6.12:2": {
+          "l": "L679f2309a4",
+          "p": "V-",
+          "m": "2spma----i"
+        },
+        "MATT.6.12:3": {
+          "l": "Le5187c1046",
+          "p": "Pp",
+          "m": "1p---pd--i"
+        },
+        "MATT.6.12:4": {
+          "l": "Lca60f9bbee",
+          "p": "Nb",
+          "m": "-p---ma--i"
+        },
+        "MATT.6.12:5": {
+          "l": "Ld9ea5f9060",
+          "p": "Ps",
+          "m": "1p---ma--i"
+        },
+        "MATT.6.12:6": {
+          "l": "L409cbd913b",
+          "p": "Dq",
+          "m": "---------n"
+        },
+        "MATT.6.12:7": {
+          "l": "L656ad18a5e",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.12:8": {
+          "l": "Le5187c1046",
+          "p": "Pp",
+          "m": "1p---pn--i"
+        },
+        "MATT.6.12:9": {
+          "l": "Lcaa567c6a6",
+          "p": "V-",
+          "m": "1ppia----i"
+        },
+        "MATT.6.12:10": {
+          "l": "L8592cc970d",
+          "p": "Nb",
+          "m": "-p---md--i"
+        },
+        "MATT.6.12:11": {
+          "l": "Ld9ea5f9060",
+          "p": "Ps",
+          "m": "1p---md--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 11 words of today's Matthew 6:12 (the Elizabeth Bible) against the 11 of Zographensis (3523844–3523854): each word is paired once and in order",
+          "The data: each tag agrees with the old word's lemma and form; today's word 2 (MATT.6.12:2) is the imperative of оставити, as остави in Marianus, Luke 11:4, and today's word 9 (MATT.6.12:9) the first person plural present of оставлꙗти, for ἀφίεμεν in the Patriarchal Text",
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 333, s.v. оставити, and p. 283, s.vv. длъгъ and длъжьникъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 a (azbyka.ru): today's word 11 (MATT.6.12:11), with ы, is the dative plural"
+        ],
+        "date": "2026-12-20",
+        "hash": "9debf19c79967f77"
+      }
+    },
+    "MATT 6.13": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3523855"
+          ],
+          "n": [
+            "MATT.6.13:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523856"
+          ],
+          "n": [
+            "MATT.6.13:2"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523857"
+          ],
+          "n": [
+            "MATT.6.13:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523858"
+          ],
+          "n": [
+            "MATT.6.13:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523859"
+          ],
+          "n": [
+            "MATT.6.13:5"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3523860"
+          ],
+          "n": [
+            "MATT.6.13:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523861"
+          ],
+          "n": [
+            "MATT.6.13:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523862"
+          ],
+          "n": [
+            "MATT.6.13:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523863"
+          ],
+          "n": [
+            "MATT.6.13:9"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3523864"
+          ],
+          "n": [
+            "MATT.6.13:10"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523865"
+          ],
+          "n": [
+            "MATT.6.13:11"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3523866"
+          ],
+          "n": [
+            "MATT.6.13:12"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523867"
+          ],
+          "n": [
+            "MATT.6.13:13"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523868"
+          ],
+          "n": [
+            "MATT.6.13:14"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523869"
+          ],
+          "n": [
+            "MATT.6.13:15"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523870"
+          ],
+          "n": [
+            "MATT.6.13:16"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523871"
+          ],
+          "n": [
+            "MATT.6.13:17"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523872"
+          ],
+          "n": [
+            "MATT.6.13:18"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523873"
+          ],
+          "n": [
+            "MATT.6.13:19"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3523874"
+          ],
+          "n": [
+            "MATT.6.13:20"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3523875"
+          ],
+          "n": [
+            "MATT.6.13:21"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3523876"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "zogr:3523877"
+          ],
+          "n": [
+            "MATT.6.13:22"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "MATT.6.13:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.6.13:2": {
+          "l": "L674cbe41ab",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "MATT.6.13:3": {
+          "l": "L36ee4c8fb2",
+          "p": "V-",
+          "m": "2spma----i"
+        },
+        "MATT.6.13:4": {
+          "l": "Le5187c1046",
+          "p": "Pp",
+          "m": "1p---pg--i"
+        },
+        "MATT.6.13:5": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.6.13:6": {
+          "l": "L98aed27cf4",
+          "p": "Nb",
+          "m": "-s---fa--i"
+        },
+        "MATT.6.13:7": {
+          "l": "Lecdb2b007f",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.6.13:8": {
+          "l": "Lf372e638af",
+          "p": "V-",
+          "m": "2spma----i"
+        },
+        "MATT.6.13:9": {
+          "l": "Le5187c1046",
+          "p": "Pp",
+          "m": "1p---pg--i"
+        },
+        "MATT.6.13:10": {
+          "l": "L64878ba138",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.6.13:11": {
+          "l": "Le338989cad",
+          "p": "A-",
+          "m": "-s---ogpwi"
+        },
+        "MATT.6.13:12": {
+          "l": "L38ca5f7e50",
+          "p": "G-",
+          "m": "---------n"
+        },
+        "MATT.6.13:13": {
+          "l": "Ld84e28431e",
+          "p": "Ps",
+          "m": "2s---nn--i"
+        },
+        "MATT.6.13:14": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "MATT.6.13:15": {
+          "l": "L2ff61ca21c",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "MATT.6.13:16": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.6.13:17": {
+          "l": "Lba6832410c",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "MATT.6.13:18": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "MATT.6.13:19": {
+          "l": "Lde6a336d65",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "MATT.6.13:20": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "MATT.6.13:21": {
+          "l": "Lb2946710bc",
+          "p": "Nb",
+          "m": "-p---ma--i"
+        },
+        "MATT.6.13:22": {
+          "l": "L428350ccd0",
+          "p": "I-",
+          "m": "---------n"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 22 words of today's Matthew 6:13 (the Elizabeth Bible) against the 23 of Zographensis (3523855–3523877): each word is paired once and in order, and вѣкомъ (3523876) has no partner",
+          "The data: each tag agrees with the old word's lemma and form, but for today's word 4 (MATT.6.13:4), the genitive that serves as the object, and word 21 (MATT.6.13:21), accusative plural",
+          "Leskien, Handbuch (1922, 5th ed.), Glossar pp. 300–301, s.v. лѫкавъ (archive.org, handbuchderaltb00leskuoft, page images): an adjective, also used for the Evil One, so today's word 11 (MATT.6.13:11) is its long genitive singular",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §47 (azbyka.ru): the genitive and accusative of the first person plural; §81: today's word 14 (MATT.6.13:14), third person singular"
+        ],
+        "date": "2026-12-20",
+        "hash": "bf90c5117672a0b5"
+      }
+    }
+  }
+}

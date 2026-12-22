@@ -46,6 +46,9 @@ test("the sources page credits every text in the catalog", async ({ page, reques
   const marianus = entries.filter({ has: page.getByRole("heading", { name: "Codex Marianus", exact: true }) });
   await expect(marianus).toContainText("Vatroslav Jagić");
   await expect(marianus).toContainText("Hanne Eckhoff (editor)");
+  // Today's text is the Elizabeth Bible, and the page says so
+  const elis = entries.filter({ has: page.getByRole("heading", { name: "Elizabeth Bible", exact: true }) });
+  await expect(elis).toContainText("Today's text: the Church Slavonic Bible in its 1751 revision.");
   // the other sources, the typefaces, the app's license and ours
   const main = page.locator("main");
   for (const name of ["Robinson–Pierpont", "Dodson's Greek–English lexicon", "Monomakh", "Noto Serif", "Gentium Plus", "SIL Open Font License", "GPL-3.0", "CC BY-SA 4.0"]) {
@@ -99,4 +102,13 @@ test("the sources page links the license notices of the code the app includes", 
     expect(text).toMatch(new RegExp(`^Package: ${name} \\S+ \\(MIT\\)$`, "m"));
   }
   expect(text).toContain("The above copyright notice and this permission notice shall be included");
+});
+
+test("the Sources page names the sources the second AI checks against", async ({ page }) => {
+  await page.goto("sources/");
+  const checked = page.locator("main");
+  await expect(checked.getByRole("link", { name: "Slovník jazyka staroslověnského" })).toHaveAttribute("href", /gorazd\.org/);
+  await expect(checked.getByRole("link", { name: "Православная энциклопедия" })).toHaveAttribute("href", /pravenc\.ru/);
+  await expect(checked.getByRole("link", { name: "Православная энциклопедия" })).toHaveAttribute("lang", "ru");
+  await expect(checked.getByRole("link", { name: /the second AI's brief/ })).toHaveAttribute("href", /\/docs\/checking\/ai-check\.md$/);
 });

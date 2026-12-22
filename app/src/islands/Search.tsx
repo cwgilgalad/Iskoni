@@ -35,7 +35,7 @@ type Shards = { letter: string; words: SearchShard; verses: SearchShard };
 
 /** Keeps the query in the address without adding to the history, so a reload or a shared link keeps the search. */
 function keepAddress(query: string) {
-  const url = pageUrl("search/") + (query ? `?${new URLSearchParams({ q: query })}` : "");
+  const url = pageUrl(`search/${query ? `?${new URLSearchParams({ q: query })}` : ""}`);
   if (url === location.pathname + location.search) return;
   try {
     history.replaceState(history.state, "", url);
@@ -61,9 +61,9 @@ export default function Search() {
   const [shardError, setShardError] = useState<unknown>();
   const [attempt, setAttempt] = useState(0);
 
-  // the address's query, once the page runs
+  // what the reader typed before the page ran, else the address's query
   useEffect(() => {
-    const q = new URLSearchParams(location.search).get("q");
+    const q = box.current?.value || new URLSearchParams(location.search).get("q");
     if (q) setQuery(q);
   }, []);
 
@@ -254,7 +254,7 @@ function WordList({ hits, wd }: { hits: WordHit[]; wd: Wording }) {
               {hw.homograph && <sup>{hw.homograph}</sup>}
             </a>{" "}
             <span class="soft">
-              {wd.pos[entry.p] ?? entry.p} · {times(entry.freq)}
+              {wd.pos[entry.p] ?? entry.p} · {entry.freq ? times(entry.freq) : "in today's text only"}
             </span>
           </li>
         );

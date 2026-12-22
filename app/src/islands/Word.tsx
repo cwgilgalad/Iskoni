@@ -5,16 +5,25 @@
 import { wordClass, type Level } from "../lib/levels";
 import { translit } from "../lib/translit";
 
-type Props = { id: string; text: string; selected: boolean; level?: Level; onOpen: () => void };
+type Props = {
+  id: string;
+  text: string;
+  selected: boolean;
+  level?: Level;
+  /** The numbers of the differences the word belongs to, while the list of them is open: the word is underlined and its name says them. */
+  differences?: number[];
+  onOpen: () => void;
+};
 
-export default function Word({ id, text, selected, level = "new", onOpen }: Props) {
+export default function Word({ id, text, selected, level = "new", differences, onOpen }: Props) {
+  const marked = differences && differences.length > 0;
   return (
     <button
       type="button"
-      class={wordClass(level, selected)}
+      class={marked ? `${wordClass(level, selected)} dif` : wordClass(level, selected)}
       data-id={id}
       lang="cu"
-      aria-label={`${text} (${translit(text)})`}
+      aria-label={`${text} (${translit(text)})${marked ? `, ${differences.length === 1 ? "difference" : "differences"} ${differences.join(" and ")}` : ""}`}
       tabIndex={-1}
       onClick={onOpen}
     >

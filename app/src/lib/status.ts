@@ -3,6 +3,8 @@
 // PUBLIC_ISKONI_DRAFTS=1. An item a second AI has checked against published sources shows, saying
 // that no specialist has checked it yet (your choice of 15 December 2026); a specialist can mark it
 // checked later. A note never claims more checking than its record shows.
+import { pageUrl } from "./refs";
+import { REPO } from "./report";
 import type { Checked, Status } from "./types";
 
 export type { Checked, Status };
@@ -31,4 +33,20 @@ export function stepNote(items: readonly { status: Status }[], drafts: boolean =
   if (shown.some((i) => i.status === "draft")) return "Includes drafts";
   if (shown.some((i) => i.status === "ai-checked")) return "Not yet checked by a specialist";
   return "Checked by a specialist";
+}
+
+/** The address of one of the repository's files, on the main branch. */
+export function fileUrl(path: string): string {
+  return `${REPO}/blob/main/${path}`;
+}
+
+/** The parts of an item's status line: its note, where the course's checking is explained, and, for a draft in the review build, the file to correct. */
+export function statusParts(
+  item: { status: Status; checked?: Checked },
+  path: string,
+  drafts: boolean = DRAFTS,
+): { note: string; how?: string; fix?: { href: string; path: string } } {
+  const note = statusNote(item);
+  if (item.status === "draft") return drafts ? { note, fix: { href: fileUrl(path), path } } : { note };
+  return { note, how: pageUrl("sources/#checked") };
 }

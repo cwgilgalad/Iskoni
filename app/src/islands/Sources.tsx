@@ -1,6 +1,7 @@
 // The catalog's texts on the sources page, each with what it gives, its date, its license and the
 // credits of its source file. The rest of the page is fixed, in sources.astro.
-import { dataUrl, loadCatalog } from "../lib/data";
+import { loadCatalog } from "../lib/data";
+import { pageUrl } from "../lib/refs";
 import { creditLines, licenseFile, textGroups } from "../lib/sources";
 import DataError from "./DataError";
 import { useLazy } from "./useLazy";
@@ -25,7 +26,7 @@ export default function Sources() {
                   <h3>{t.title}</h3>
                   <p>{/[.!?]$/.test(t.role) ? t.role : `${t.role}.`}</p>
                   <p class="soft">
-                    {t.date} · {file ? <a href={dataUrl(file)}>{t.license}</a> : t.license}
+                    {t.date} · {file ? <a href={pageUrl(`data/${file}`)}>{t.license}</a> : t.license}
                   </p>
                   {lines.length > 0 && (
                     <dl class="credits">

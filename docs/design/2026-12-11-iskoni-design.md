@@ -18,7 +18,7 @@ status: Approved 2026-12-11
 ## In short: read the oldest manuscripts, with help on every word
 
 - **What it is.** It's a free web app for learning Old Church Slavonic, the language of the oldest Slavonic manuscripts, by reading them: the Gospels, the Psalms, prayers and sermons. Every word has a note. A traditional course of about 30 chapters leads you in, and a few minutes of review a day keeps what you've learned.
-- **Old and new together.** Wherever a passage is still read in church, today's service-book text opens under it, with a note on every word. Each difference between the two is explained.
+- **Old and new together.** Wherever a passage is still read in church, the Church Slavonic Bible of 1751 (the Elizabeth Bible) opens under it, with a note on every word. Each difference between the two is explained.
 - **Who it's for.** It's for priests, laypeople and scholars, and for anyone interested in Orthodox theology, history and liturgy. They'll use it for prayer, for understanding the tradition, for preparing for catechesis, and for scholarship.
 - **How it's built.** It's a website that runs entirely in your browser, with no accounts, no server, and no ads or tracking. It works offline and installs on a phone like an app. It's built from free scholarly data, and hosting it costs nothing.
 - **What comes first.** Stage 1 covers the first 12 chapters (the alphabet, then nouns and prayer, with the Lord's Prayer and the Beatitudes) and a reader for all four Gospels and the Psalter.
@@ -116,7 +116,7 @@ The manuscripts were written in Glagolitic, the first Slavonic alphabet, except 
 
 | Source | What it gives | License |
 |---|---|---|
-| Ponomar project | The Elizabeth Bible of 1751, the Church Slavonic Bible read in services today, complete, with accents and the Gospel reading divisions (зачала). Also a table of the daily Gospel and Epistle through the Paschal cycle, and common prayers in Church Slavonic (for Stage 4). | GPL-3.0 |
+| Ponomar project | The Elizabeth Bible of 1751, the revised Church Slavonic Bible, complete, with accents and the Gospel reading divisions (зачала). The Scripture in today's service books keeps older wording in places, so the app calls this text the Elizabeth Bible, never the service books. Also a table of the daily Gospel and Epistle through the Paschal cycle, and common prayers in Church Slavonic (for Stage 4). | GPL-3.0 |
 | King James Version; World English Bible | Gospel translations, traditional and modern | Public domain (the King James text is under Crown copyright in the UK only) |
 | Brenton's English Septuagint (1851); its 2012 update (LXX2012) | Psalm translations, traditional and modern, numbered like the Slavonic Psalter | Public domain |
 | Patriarchal Text (Antoniades, 1904/1912) | Greek Gospel verses | Public domain |
@@ -166,7 +166,7 @@ The reading screen follows the mockup you approved ([open it](mockups/reading-v1
 
 - **The passage comes first, in large type.** Words you haven't learned have a faint dotted underline, and the dots fade as you learn each word.
 - **Tap a word** (or click it, or select it and press Enter) to open its note beside it. On a phone, the note slides up from the bottom. The short answer comes first: the meaning, the dictionary form, and the grammar in plain words. **More** adds the history of the form, the Greek word, the exact manuscript spelling, the same word in the other manuscript, and the sources.
-- **Three switches:** reading spelling or manuscript spelling; **Today's text**, which puts the service-book version under each verse; and **Interlinear**, which prints a short meaning under every word, for prayer and handouts. Words without a checked meaning show their Greek word there instead, marked as such.
+- **Three switches:** reading spelling or manuscript spelling; **Today's text**, which puts the Elizabeth Bible's verse under each verse; and **Interlinear**, which prints a short meaning under every word, for prayer and handouts. Words without a checked meaning show their Greek word there instead, marked as such.
 - **Translations stay hidden** until you ask for them, one verse at a time, so you try each verse yourself first.
 - **A guide note** with each reading gives one small task tied to the chapter's grammar.
 - **Words you tap join your review** automatically. This can be turned off.
@@ -337,7 +337,7 @@ content/         CC BY-SA 4.0     our lessons, notes, meanings, exercises, gramm
 app/             GPL-3.0          the code
 ```
 
-The treebank's license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can't be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today's words and the list of today's headwords are derived from the treebank, so they live under `data/treebank/` and name today's words by ID only, while the text itself stays in `data/ponomar/`. A "Sources and licenses" page credits everything, and the app can never be sold.
+The treebank's license forbids commercial use and requires derived work to be shared on the same terms. GPL and CC BY-SA material can't be merged into it in one file. So no file mixes material under two licenses, and the browser puts them together at run time. The grammar carried to today's words and the list of today's headwords are derived from the treebank, so they live under `data/treebank/` and name today's words by ID only, while the text itself stays in `data/ponomar/`. Our hand-made pairs and grammar for today's words, for the verses the course reads, share the treebank's license for the same reason: they live in `data-src/treebank/today/`, and name today's words by number only. A "Sources and licenses" page credits everything, and the app can never be sold.
 
 ### Quality: checked before shown
 
@@ -347,6 +347,7 @@ The treebank's license forbids commercial use and requires derived work to be sh
 - **Statuses live in the content files.** A reviewer (the second AI, or later a specialist) marks an item by editing its file on GitHub, or a specialist sends a list to the maintainer, who records it.
 - **The release gate:** a chapter ships only when everything in it has passed the checks. The reader shows whatever has passed so far, plus the Greek-based meanings.
 - **Reviewers record the reference** they checked against, and never copy from copyrighted dictionaries.
+- **An item's record holds a fingerprint** of what was checked, so an item changed later fails the build until it is checked again.
 - **"Report a mistake"** is on every note.
 - **Errors in the source data** are corrected in a local corrections file, with a note, and reported to the treebank's editors.
 - **Each build reports** counts, the share of old and new words matched, and the share of notes checked.

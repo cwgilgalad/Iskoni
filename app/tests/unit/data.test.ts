@@ -77,10 +77,18 @@ test("files are found under the base path, in the data or our content", () => {
 test("a chapter's files are the ones the catalog says exist", () => {
   const files = { old: true, links: true, elis: true, public: false };
   expect(chapterFiles({ key: "MATT 6", verses: 34, old: ["marianus", "zogr"], gaps: [], files }))
-    .toEqual({ old: "treebank/old/MATT/6.json", elis: "ponomar/elis/MATT/6.json" });
+    .toEqual({ old: "treebank/old/MATT/6.json", links: "treebank/links/MATT/6.json", elis: "ponomar/elis/MATT/6.json" });
   expect(chapterFiles({ key: "PS 50", hebrew: "51", verses: 21, old: [], gaps: [],
     files: { old: false, links: false, elis: true, public: true } }))
     .toEqual({ elis: "ponomar/elis/PS/50.json", public: "public/text/PS/50.json" });
+});
+
+test("chapterFiles names the links file", () => {
+  const chapter = (key: string, links: boolean) => ({ key, verses: 34, old: [], gaps: [], files: { old: links, links, elis: true, public: true } }) as never;
+  expect(chapterFiles(chapter("MATT 6", true)).links).toBe("treebank/links/MATT/6.json");
+  expect(chapterFiles(chapter("PS 50", true)).links).toBe("treebank/links/PS/50.json");
+  // a chapter with no links file (the gaps, or no old text) names none
+  expect("links" in chapterFiles(chapter("MATT 1", false))).toBe(false);
 });
 
 test("shards are named as the pipeline names them", () => {

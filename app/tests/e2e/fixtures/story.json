@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "title": "The story of the language",
+  "sections": [
+    {
+      "id": "mission",
+      "h": "The mission of 863",
+      "blocks": [
+        {
+          "h": "A first heading"
+        },
+        {
+          "p": "Constantine-Cyril and Methodius, and the sounds in [the sounds that changed](story:sounds). The prayer begins *Отьче нашь*."
+        },
+        {
+          "example": {
+            "c": "MATT 6",
+            "from": 9,
+            "ms": "zogr"
+          },
+          "note": "Matthew 6:9"
+        }
+      ],
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "3e24e0838ebb7893"
+      }
+    },
+    {
+      "id": "alphabets",
+      "h": "Two alphabets",
+      "blocks": [
+        {
+          "p": "What Two alphabets covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "manuscripts",
+      "h": "The manuscripts we read",
+      "blocks": [
+        {
+          "p": "What The manuscripts we read covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "sounds",
+      "h": "The sounds that changed",
+      "blocks": [
+        {
+          "p": "Some sounds changed."
+        },
+        {
+          "ul": [
+            "one",
+            "two"
+          ]
+        },
+        {
+          "table": {
+            "caption": "Sounds",
+            "head": [
+              "Old",
+              "Today"
+            ],
+            "rows": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        }
+      ],
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "fixture for the end-to-end tests"
+        ],
+        "date": "2026-12-16",
+        "hash": "c9c69a4dca614d86"
+      }
+    },
+    {
+      "id": "recensions",
+      "h": "Bulgarian, Serbian and Russian",
+      "blocks": [
+        {
+          "p": "What Bulgarian, Serbian and Russian covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "marks",
+      "h": "Accents and breathings",
+      "blocks": [
+        {
+          "p": "What Accents and breathings covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "revisions",
+      "h": "Revising the books",
+      "blocks": [
+        {
+          "p": "What Revising the books covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "old-believers",
+      "h": "The Old Believers' books",
+      "blocks": [
+        {
+          "p": "What The Old Believers' books covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "elizabeth",
+      "h": "The Elizabeth Bible",
+      "blocks": [
+        {
+          "p": "What The Elizabeth Bible covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "today",
+      "h": "The books used today",
+      "blocks": [
+        {
+          "p": "What The books used today covers, in a sentence."
+        }
+      ],
+      "status": "draft"
+    }
+  ]
+}

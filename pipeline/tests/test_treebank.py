@@ -7,6 +7,7 @@ import pytest
 from iskoni_data.readers.treebank import (
     load_corrections,
     read_greek,
+    read_lemmas,
     read_spellings,
     read_treebank,
 )
@@ -179,4 +180,14 @@ def test_porfirys_note_of_1850_is_not_read_as_psalm_137(pinned, repo_root):
     verse = [t.form for t in read_treebank(root / "torot/psal-sin.xml", corrections)
              if t.citation == "137.8"]
     assert verse[-4:] == ["рѫкоу", "твоею", "не", "прѣзьри"]   # the psalm's last words
-    assert corrections.unused() == []
+    # every correction to the psalter is for a word it has; the build checks the other files' too
+    assert not [fix for fix in corrections.unused() if fix.startswith("psal-sin:")]
+
+
+def test_read_lemmas_gives_each_dictionary_word_of_a_file_once(tmp_path):
+    path = tmp_path / "t.xml"
+    path.write_text("<t>" + "".join(
+        f'<token form="{f}" lemma="{lemma}" part-of-speech="Nb"/>'
+        for f, lemma in (("миротворьцъ", "миротворьць"), ("миръ", "миръ"), ("мира", "миръ")))
+        + '<token empty-token-sort="C"/></t>', "utf-8")
+    assert read_lemmas(path) == {("миротворьць", "Nb"), ("миръ", "Nb")}

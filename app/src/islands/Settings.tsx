@@ -1,7 +1,7 @@
 // The settings page. Each choice is saved on this device (localStorage, no cookies) and applies at
 // once: the attributes on <html> change here, and boot.js sets them on every page before the first
 // paint.
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import { DEFAULTS, NEW_PER_DAY, readSettings, settingsAttributes, settingsStore, writeSettings, type Settings as Saved } from "../lib/settings";
 import OfflinePanel from "./OfflinePanel";
 import ProgressPanel from "./ProgressPanel";
@@ -69,10 +69,40 @@ function Choice({ legend, name, options, value, onPick }: ChoiceProps) {
   );
 }
 
+const RADIO_NAMES = ["size", "theme", "face", "english", "spelling"] as const;
+const CHECKBOX_NAMES = ["today", "interlinear", "tapped"] as const;
+
+/**
+ * What the reader changed in the form before this island ran. The server renders the form with the
+ * defaults, so a control that differs from them was changed by the reader, and no handler saw it.
+ */
+export function changedBeforeReady(form: HTMLFormElement): Partial<Saved> {
+  const patch: Record<string, unknown> = {};
+  for (const name of RADIO_NAMES) {
+    const picked = form.querySelector<HTMLInputElement>(`input[type="radio"][name="${name}"]:checked`);
+    if (picked && picked.value !== DEFAULTS[name]) patch[name] = picked.value;
+  }
+  for (const name of CHECKBOX_NAMES) {
+    const box = form.querySelector<HTMLInputElement>(`input[type="checkbox"]#${name}`);
+    if (box && box.checked !== DEFAULTS[name]) patch[name] = box.checked;
+  }
+  const select = form.querySelector<HTMLSelectElement>("select#new-per-day");
+  if (select && Number(select.value) !== DEFAULTS.newPerDay && NEW_PER_DAY.includes(Number(select.value) as Saved["newPerDay"])) {
+    patch.newPerDay = Number(select.value);
+  }
+  return patch as Partial<Saved>;
+}
+
 export default function Settings() {
   const [s, setS] = useState<Saved>(DEFAULTS);
-  // the saved settings exist only in the browser: read after the first render, as the server rendered it
-  useEffect(() => setS(readSettings(settingsStore())), []);
+  const form = useRef<HTMLFormElement>(null);
+  // the saved settings exist only in the browser: read after the first render, as the server rendered it.
+  // A choice made before this ran is saved first, so the render does not set it back.
+  useEffect(() => {
+    const early = form.current ? changedBeforeReady(form.current) : {};
+    if (Object.keys(early).length > 0) change(early);
+    else setS(readSettings(settingsStore()));
+  }, []);
 
   const change = (patch: Partial<Saved>) => {
     // read again first, so what the reader saved meanwhile (the last chapter) is kept
@@ -84,7 +114,8 @@ export default function Settings() {
 
   return (
     <>
-    <form class="settings" onSubmit={(e) => e.preventDefault()}>
+    {/* autocomplete off: the browser neither saves nor restores these controls, so an old choice it would restore isn't taken for a new one */}
+    <form class="settings" autocomplete="off" ref={form} onSubmit={(e) => e.preventDefault()}>
       <p class="soft">Saved on this device only, and used at once.</p>
       <Choice legend="Text size" name="size" options={SIZES} value={s.size} onPick={(v) => change({ size: v as Saved["size"] })} />
       <Choice legend="Theme" name="theme" options={THEMES} value={s.theme} onPick={(v) => change({ theme: v as Saved["theme"] })} />

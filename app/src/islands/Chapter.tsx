@@ -403,12 +403,18 @@ function Reading({ n, chapter, catalog, file, onRetry, progress, done, onDone }:
     }
   };
 
+  /** The guide notes of a reading that are shown: those of this chapter's file for the same verses of the same manuscript. */
+  const guideFor = (r: OutlineChapter["readings"][number]) =>
+    (file.status === "ready" ? (file.file?.guide ?? []) : []).filter(
+      (g) => isShown(g) && g.c === r.chapter && g.ms === r.ms && g.from === r.from && (g.to ?? g.from) === (r.to ?? r.from),
+    );
+
   return (
     <div class="reading-step">
       <ul class="readings">
         {chapter.readings.map((r) => (
           <li key={`${r.chapter}:${r.from ?? ""}`}>
-            <a href={readUrl({ chapter: r.chapter, ...(r.from !== undefined ? { verse: r.from } : {}), ms: r.ms })}>
+            <a href={readUrl({ chapter: r.chapter, ...(r.from !== undefined ? { verse: r.from } : {}), ms: r.ms, ch: n })}>
               {readingLabel(r, catalog)}
             </a>
             {r.name && (
@@ -417,6 +423,11 @@ function Reading({ n, chapter, catalog, file, onRetry, progress, done, onDone }:
                 <Inline text={r.name} />
               </>
             )}
+            {guideFor(r).map((g, i) => (
+              <p key={i} class="guide-line">
+                <strong>Guide:</strong> <Inline text={g.text} />
+              </p>
+            ))}
           </li>
         ))}
       </ul>

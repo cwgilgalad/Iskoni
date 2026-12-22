@@ -30,14 +30,19 @@ export function dataScript(key, json) {
   return `__iskoniData(${JSON.stringify(key)},${json});\n`;
 }
 
+/** A built page without its module scripts and Astro's inline loaders, which a file can't run. */
+export function withoutLoaders(html) {
+  return html
+    .replace(/<script type="module"[^>]*>[\s\S]*?<\/script>/g, "")
+    .replace(/<script>([\s\S]*?)<\/script>/g, (all, body) => (/astro/i.test(body) ? "" : all));
+}
+
 /**
  * A built page as the copy needs it: without the module scripts and Astro's inline loaders, which a
  * file can't run, with Astro's files reached from beside the page, and with app.js.
  */
 export function pageHtml(html) {
-  return html
-    .replace(/<script type="module"[^>]*>[\s\S]*?<\/script>/g, "")
-    .replace(/<script>([\s\S]*?)<\/script>/g, (all, body) => (/astro/i.test(body) ? "" : all))
+  return withoutLoaders(html)
     .replaceAll('="/_astro/', '="_astro/')
     .replace("</head>", '<script src="app.js" defer></script></head>');
 }
@@ -56,6 +61,7 @@ export function appDefines(env, content = []) {
   return {
     "import.meta.env.PUBLIC_ISKONI_STANDALONE": '"1"',
     "import.meta.env.PUBLIC_ISKONI_DRAFTS": env.PUBLIC_ISKONI_DRAFTS === "1" ? '"1"' : '""',
+    "import.meta.env.PUBLIC_ISKONI_SINGLE": env.PUBLIC_ISKONI_SINGLE === "1" ? '"1"' : '""',
     "import.meta.env.PUBLIC_ISKONI_CONTENT": JSON.stringify(JSON.stringify(content)),
     "import.meta.env.BASE_URL": '"/"',
     "import.meta.env.PROD": "true",
@@ -79,7 +85,7 @@ Report a mistake: https://github.com/cwgilgalad/Iskoni/issues
 `;
 
 /** Every file under `root`, as sorted paths relative to it with "/" separators. */
-function files(root) {
+export function files(root) {
   const out = [];
   const walk = (dir) => {
     for (const name of readdirSync(dir)) {

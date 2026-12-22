@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "notes": {
+    "accents": {
+      "t": "marks",
+      "text": "Today's text marks the stress of nearly every word with an accent, and a vowel at the start of a word with a breathing, which isn't pronounced. The old manuscripts have almost none of these marks.",
+      "more": "Today's text also writes some letters in another shape, with the same sound: ы for ꙑ, ѻ or ѡ for о, ї for и before a vowel or й, є for е, and, for оу, ᲂу at the start of a word and ꙋ elsewhere. In today's text й is an и that follows a vowel and is said in one syllable with it.",
+      "story": "marks",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Православная энциклопедия, s.v. И, the part on Й (pravenc.ru/text/200119.html): Church Slavonic uses й consistently after a vowel, for an i that makes no syllable of its own; the sign is и with a mark of shortness from Greek, in Moscow books from the later 17th c.",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §10 p. 20 (fonetika.philol.msu.ru, PDF): the old language wrote the vowel and the consonant with the same letters, and Church Slavonic has й for the consonant; §§3, 7 and 8 pp. 18 and 20: ᲂу and ꙋ, ѻ and ѡ, є; §15 pp. 21–22: accents, and a breathing on a vowel at the start of a word; letter table pp. 15–16: ꙑ is ы",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Грамматический справочник, Орфография §§1 and 3–5: ї stands before vowels and before й, with си́нїй as the example; the places of є, ѻ, ѡ, ᲂу and ꙋ; Урок 2, Надстрочные знаки 1–2: the accents, and the breathing, which isn't said; Урок 1, Таблица 2: the letters of each pair are read alike",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): й is the short и or yot, a half-vowel; Введение: и with the sign of shortness came into use in the 14th c.; §§2–3: the use of the letters, the accents and the breathing",
+          "Leskien, Handbuch (1922), §5 p. 8 (archive.org, handbuchderaltb00leskuoft, djvu text): the i letters have one sound, and о and ѡ one; §9 p. 10: the manuscripts write no accents",
+          "The data, today's Gospels and Psalms: й stands 2,956 times (1,924 and 1,032), always after a vowel and never before one; the и-sound before й is always written ї (514 times), and before a vowel it is ї but for nine words such as приѡбрѧ́щетъ; every word that starts with a vowel has a breathing; the words without an accent are 46 short forms such as и҆ and въ, and words under a titlo",
+          "The data, the old texts: 423 of 99,735 words have a breathing and one has an accent",
+          "The data, where the note is used: in all 291 pairs of the course the old word and today's differ only in what the note names; й comes in four, мо́й (LUKE 1.47 #1), вѡ́й (LUKE 2.13 #1), люді́й (LUKE 2.31 #1) and сво́й (LUKE 18.14 #2)"
+        ],
+        "date": "2026-12-22",
+        "hash": "2f9890a5e2113590"
+      }
+    },
+    "nasals": {
+      "t": "sound",
+      "text": "The old nasal vowels were lost in Russian speech, and today's text spells these words as they came to be said: ѫ, once a nasal o, as ꙋ, said oo, and ѩ, a nasal e with a y sound before it, as ѧ, said ya.",
+      "more": "At the start of a word today's text writes оу for ѫ, and ѧ or ꙗ for ѩ. It writes ю for ѭ, a nasal o with a y sound before it, and keeps ѧ for the plain nasal e, also said ya.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §2 pp. 5–6 and §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѫ a nasal o, ѧ a nasal e, ѭ and ѩ the same with j before them",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u] and [ę] became ['a], so ѫ (ѭ) came to stand for [u] ([ju]) and ѧ (ѩ) for ['a] ([ja]), and scribes mixed ѫ with оу, ѭ with ю, ѧ with ꙗ",
+          "The data: the build's links pair old ѫ inside a word with today's ꙋ (бѫди → бꙋ́ди) and at the start with оу (ѫдицѫ → ᲂу҆́дицꙋ), ѩ with ѧ inside (стоѩ → стоѧ̀) and with ѧ or ꙗ at the start (ѩзꙑкъ → ѧ҆зы́къ, ꙗ҆зы́къ), ѭ with ю (глаголѭтъ → глаго́лютъ), and ѧ with ѧ (глаголѧ → глаго́лѧ); story sounds is the right link"
+        ],
+        "date": "2026-12-18",
+        "hash": "f489b33ea6b0892d"
+      }
+    },
+    "imperfect": {
+      "t": "forms",
+      "text": "The same form, the imperfect, with a shorter ending. The old imperfect has two vowels together in its ending, as in -ѣаше, -ꙗаше and -ааше; today's text has one, as in -ѧше and -аше.",
+      "more": "The imperfect tells of an action in the past that went on for a time or was repeated.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §§94–95 pp. 134–135 (archive.org, handbuchderaltb00leskuoft, djvu text): the imperfect endings -ахъ, -ѣахъ, -аахъ, the two vowels contracted to one in all sources as a younger stage",
+          "Leskien, Handbuch (1922), §150 p. 172 (archive.org): the imperfect presents a past action as going on",
+          "The data: хотѣаше and биꙗаше beside today's хотѧ́ше and бїѧ́ше (Luke 18:13); Marianus отъпоуштааше in Mark 15:6, a release repeated at every feast, shows the imperfect for a repeated action",
+          "Open question 7: the link to story recensions is right, since the shorter ending is a later stage of speech that the scribes wrote down, as that section describes, and not a correction against the Greek"
+        ],
+        "date": "2026-12-18",
+        "hash": "e016a2a6f062a718"
+      }
+    },
+    "jers": {
+      "t": "sound",
+      "text": "The old short vowels ъ and ь were lost in speech in many places, and inside a word today's text usually leaves them out there. Where they stayed, they became full vowels, which today's text writes о for ъ and е for ь.",
+      "more": "At the end of a word today's text still writes ъ, as in хлѣ́бъ, \"bread\", or ь, as in Мыта́рь, \"publican\", but neither is said there as a vowel.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ and ь were lost in many places, with о and е where a syllable closed",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ъ and ь were dropped and strong ones became о and е; at the end of a word Church Slavonic writes ь after a soft consonant and ъ after a hard one, and says neither",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §7 (azbyka.ru): in today's Church Slavonic ъ and ь only mark a consonant as hard or soft; where they once stood inside a word, о and е now come and go (со́нъ, сна̀)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 notes * and ** (azbyka.ru, load-chapter/25457/0): ъ and ь have no sound of their own and mark the consonant before them as hard or soft",
+          "The data: today's хлѣ́бъ, 38 times (its lexicon entry, usually ἄρτος, which Dodson glosses as bread), and Мыта́рь (LUKE.18.13:1); the note links to story sounds, which tells of the short vowels and of final ъ in хлѣ́бъ"
+        ],
+        "date": "2026-12-19",
+        "hash": "49835f2f40ff6f4c"
+      }
+    },
+    "titlo": {
+      "t": "marks",
+      "text": "Today's text writes some words short, under a titlo, and they are read in full. The old manuscripts shorten words too, but not always the same words or in the same way. This app's reading spelling writes such a word out only where the old manuscripts also spell it, in the same form, in full, and keeps the rest as written.",
+      "more": "[Chapter 2](chapter:2) teaches the titlo and the words most often written under it.",
+      "story": "marks",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: reading forms with the status corpus are written in full, in the same form, in an old manuscript, and the rest show the scribe's spelling",
+          "The data: the two lists differ: today's text has нб҃сѝ where Zographensis has небеси (Matthew 6:10), and Zographensis has г҃ла where today's text writes the word in other ways",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): words under a titlo are read in full",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), Введение (azbyka.ru): the old titla differ from today's"
+        ],
+        "date": "2026-12-20",
+        "hash": "9bf7c04c43e878ae"
+      }
+    },
+    "sia": {
+      "t": "marks",
+      "text": "When сѧ comes right after its verb, today's text writes the two as one word, with one accent; the edition of the old text prints сѧ as a word of its own. молите сѧ, \"pray\", is today's моли́тесѧ.",
+      "more": "сѧ is the short form of себе, \"oneself\". With a verb it often has no English word of its own, as in \"pray\", or it makes the verb passive, as in \"be hallowed\".",
+      "story": "marks",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: in today's text 2,319 words end in a joined сѧ, with one accent; сѧ stands alone 14 times, always before its verb, after a preposition or with another word between, as in John 5:18 ра́венъ сѧ̀ творѧ̀; the editions of the old texts print it as a word of its own",
+          "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): сѧ is the short accusative beside себе; §89 p. 120 (archive.org, handbuchderaltb00leskuoft, djvu text): the passive with сѧ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 3, Таблица 6 (azbyka.ru, load-chapter/25457/0): сѧ̀ is the short accusative of себѐ",
+          "Изотов, Старославянский и церковнославянский языки (2001), §20 pp. 22–23 (fonetika.philol.msu.ru, PDF): the old manuscripts don't part words by spaces, so the division is the edition's, as the note says",
+          "Writer's question 1: marks is the best section there is, since joining the two is a matter of writing, not of sound or wording"
+        ],
+        "date": "2026-12-20",
+        "hash": "dc02eb18a2813a67"
+      }
+    },
+    "tsar": {
+      "t": "sound",
+      "text": "The same word, made from цѣсарь, \"king\", which speech shortened. Today's text has the short form, царь, in the word itself and in words made from it, and often writes them under a titlo.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, т. 3, стб. 1461–1462 s.v. цѣсарь = цьсарь, \"ср. царь\", and стб. 1434 s.v. царь, \"ср. цѣсарь\" (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text)",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Царь: Old Slavonic цѣсарь, Latin caesar (archive.org, B-001-027-578-ALL, djvu text)",
+          "The data: today's text has no form of цѣсарь; words of царь (царь, царство, царица and the rest) stand 101 times in full and about 180 times under a titlo (црⷭ҇твїе, цр҃ь), so \"often\" holds",
+          "content/story.json, section sounds: the short vowels dropped in later speech, which fits the shortening"
+        ],
+        "date": "2026-12-22",
+        "hash": "457f5326b07c1637"
+      }
+    },
+    "ya": {
+      "t": "sound",
+      "text": "The same word, with another letter for ya. Today's text usually writes ꙗ at the start of a word, and ѧ after that: old волꙗ is today's во́лѧ.",
+      "more": "ѧ was once a nasal vowel, with a sound of its own. Once speech had turned it into ya, the two letters wrote one sound, and the place in the word came to decide between them. Two common words still start with ѧ: ѧ҆̀, \"them\", and ѧ҆зы́къ, \"tongue\".",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §6 (azbyka.ru, load-chapter/25457/0): ꙗ at the start of a word, ѧ in the middle and at the end; the exceptions ѧ҆зы́къ as the part of the body or the gift of speech, and ѧ҆̀, \"them\"",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in early Old Russian books, with the loss of the nasals, ѧ took the value 'a or ja; the doublet letters are now ruled by position and meaning",
+          "The data: MATT 6.10 Zographensis волꙗ (reading spelling), today's во́лѧ; today's text starts 2,134 words with ꙗ and 165 with ѧ, all of them ѧ҆̀ (123) or forms of ѧ҆зы́къ; ꙗ never stands inside a word"
+        ],
+        "date": "2026-12-22",
+        "hash": "5b1367e606a31e7e"
+      }
+    },
+    "prii": {
+      "t": "sound",
+      "text": "The same word, from при- and ити, \"to go\". The old text runs the two и sounds into one, as in придетъ; today's text writes both, as in прїи́детъ.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922, 5th ed.), Glossar, s.v. ити: прити beside при-ити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: the old texts write this verb's present and imperative with one и (придетъ, приди), and today's text with both (прїи́детъ, прїидѝ)",
+          "The app's story, section sounds: sounds that changed"
+        ],
+        "date": "2026-12-20",
+        "hash": "40edd1219714fa3b"
+      }
+    },
+    "liquid": {
+      "t": "sound",
+      "text": "The same word. Between two consonants the old text writes р or л with ъ or ь after it; in words like this one today's text has о or е before it, the way Russian speech came to say such words: дльгꙑ is до́лги, \"debts\".",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §19 II pp. 34–36 (archive.org, handbuchderaltb00leskuoft, djvu text): Common Slavonic ъr, ьr, ъl, ьl before a consonant written ръ, рь, лъ, ль in the old manuscripts, as in длъгъ and пльнъ; кръвь and плъть, with the jer original after the liquid, behave otherwise",
+          "Срезневский, Материалы для словаря древнерусского языка, т. 1 (1893), стб. 755–756, s.v. дълго (archive text): Old Russian writes the word дълго, длъго and долго, долго in a document of 1389",
+          "content/story.json, section recensions: scribes fitted the books to their own speech, first in pronunciation",
+          "The data: Zographensis дльгꙑ at MATT 6.12 beside today's word 4, MATT.6.12:4"
+        ],
+        "date": "2026-12-22",
+        "hash": "c0ff53f38dcf3f10"
+      }
+    },
+    "ot": {
+      "t": "sound",
+      "text": "The same word, \"from\". Today's text writes it with one sign, ѿ, a т over ѡ, and leaves out the ъ, which speech had lost. Church readers say ѿ as ot.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §1 (azbyka.ru): the letter ѿ is called от",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru): the name and the sound of ѿ are от; Таблица 2 puts ѿ beside от among spellings said alike",
+          "Leskien, Handbuch (1922, 5th ed.), Glossar p. 312, s.v. отъ (archive.org, handbuchderaltb00leskuoft, page images), and §17 pp. 27–28 (archive.org, handbuchderaltb00leskuoft, djvu text): ъ no longer spoken at the end of a word",
+          "The data: отъ in the old texts, ѿ in today's"
+        ],
+        "date": "2026-12-22",
+        "hash": "251203a6042ebfa2"
+      }
+    },
+    "est": {
+      "t": "sound",
+      "text": "The same word, \"is\", with another letter at the end. The old manuscripts write -тъ here as in other verbs; today's text writes -ть in є҆́сть, \"is\", and a few more, and -тъ in most verbs, as in бꙋ́детъ, \"will be\".",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): є҆́сть, сꙋ́ть, but бꙋ́детъ, бꙋ́дꙋтъ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, II. Настоящее время глагола бы́ти (azbyka.ru): є҆́сть and сꙋ́ть",
+          "The data: the old texts write естъ about 750 times and есть about 9, and third persons of the present end in -тъ almost everywhere; in today's text most verbs have -тъ and only the archaic ones, such as є҆́сть, have -ть"
+        ],
+        "date": "2026-12-22",
+        "hash": "4d07a1a9607d7ae8"
+      }
+    },
+    "sei": {
+      "t": "forms",
+      "text": "Two forms of \"this\": the old short сь, and today's се́й, which has the pronoun и, \"he\", added at the end.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 101 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): сь is the only nominative-accusative form in Zographensis and Marianus; сии, from сь with the pronoun jь, is commoner in Suprasliensis",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 p. 98 and Glossar p. 289, s.v. и (archive.org, handbuchderaltb00leskuoft, djvu text and page images): и, the anaphoric pronoun 'er'",
+          "The data: Marianus сь (598820, 598866) beside today's words LUKE.18.11:22 and LUKE.18.14:5; the link to story recensions fits, since that section tells how scribes fitted forms to their own speech"
+        ],
+        "date": "2026-12-22",
+        "hash": "6cf9067ece7f8eb5"
+      }
+    },
+    "tsy": {
+      "t": "sound",
+      "text": "The same form, a plural in -ци. Today's text writes -цы, because ц had become hard in speech, and leaves out the short vowels that speech lost.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §8 в (azbyka.ru): ц was soft in the old language and is joined to ы and ъ in today's Church Slavonic, ѻ҆тцы̀ for the old отьци",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §2 p. 18 and p. 33: ц, ж, ш hardened, so отроци became отроцы; weak ъ and ь were dropped inside a word",
+          "The data: праведъници, хꙑщьници, неправедьници (598772, 598813, 598814) beside today's LUKE.18.9:10, LUKE.18.11:17, :18"
+        ],
+        "date": "2026-12-22",
+        "hash": "5e2be9b50bf9d3c5"
+      }
+    },
+    "human": {
+      "t": "sound",
+      "text": "The same word, \"man\". The old manuscripts have чловѣкъ; today's text has человѣ́къ, the form of Russian speech.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the old texts spell the word чловѣ- over 340 times, and today's text человѣ- 334 times",
+          "Срезневский, Материалы для словаря древнерусского языка (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text), s.v. человѣкъ (= чоловѣкъ), citing Old Russian sources, and s.v. чловѣкъ, citing Ostromir",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), p. 32: Church Slavonic человѣка beside Russian человека",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 347, s.v. чловѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text and page images)"
+        ],
+        "date": "2026-12-22",
+        "hash": "2a1a24f80cb171b1"
+      }
+    },
+    "jersnasals": {
+      "t": "sound",
+      "text": "The same word, with two changes. The old short vowels ъ and ь were lost, or became о and е; and the old nasal vowels became oo, yoo and ya, which today's text writes ꙋ, ю and ѧ.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §§2–4 pp. 17–18: weak ъ and ь were dropped and strong ones became о and е; ѫ, a nasal o, became [у] and is written ꙋ; ѧ, a nasal e, came to be said as я",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in Old Russian [ǫ] became [u] and [ę] became ['a], so ѫ came to mean [u] and ѧ ['a] or [ja]",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the loss of ъ and ь",
+          "The data: притъчѫ and въздаѭ (598777, 598804) beside today's LUKE.18.9:14 and LUKE.18.11:11"
+        ],
+        "date": "2026-12-22",
+        "hash": "81e3e7bf5f48567a"
+      }
+    },
+    "sut": {
+      "t": "sound",
+      "text": "The same word, \"are\". Today's text writes ꙋ for the old nasal ѫ, and -ть at the end, as in є҆́сть, \"is\".",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1: the present of бы́ти, 3rd person є҆́сть and сꙋ́ть",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §87 p. 118 (archive.org, handbuchderaltb00leskuoft, djvu text and page images): the old 3rd-person ending is -тъ, and -ть the form of the Old Russian Church Slavonic sources",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §3 p. 18: ꙋ for the old ѫ",
+          "The data: сѫтъ (598771) beside today's LUKE.18.9:9"
+        ],
+        "date": "2026-12-22",
+        "hash": "87889e8d8827ee80"
+      }
+    },
+    "every": {
+      "t": "sound",
+      "text": "The same word, \"every\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), §5 p. 19: Glagolitic had one letter for every word where Cyrillic wrote ѣ or ꙗ; §4 p. 18: ѧ said as я; §2 pp. 17–18: a weak ь was dropped",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1: ꙗ and ѧ both said я",
+          "The data: Marianus вьсѣкъ (598876) beside today's LUKE.18.14:13; Marianus is a Glagolitic manuscript, printed in Cyrillic in its edition"
+        ],
+        "date": "2026-12-22",
+        "hash": "5e894e192a78f309"
+      }
+    },
+    "kingdom": {
+      "t": "words",
+      "text": "Two words for \"kingdom\", both made from цѣсарь, \"king\": the old цѣсарьство, and today's црⷭ҇твїе, with a longer ending and written under a titlo. The old manuscripts have both.",
+      "more": "In Matthew 6:10, \"Thy kingdom come\", Codex Zographensis has the longer word too.",
+      "story": "revisions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 346 (archive.org, handbuchderaltb00leskuoft, djvu text): цѣсарь, king, with цѣсарьство and цѣсарьствиѥ, kingdom",
+          "The data: Codex Zographensis has цѣсарествие at MATT.6.10@zogr; the lexicon has цѣсарьствиѥ (L2ff61ca21c) 128 times beside цѣсарьство (L4e82eb65ab); today's MATT.5.3:7 and 5.10:8 are written under a titlo with build-rule expansions",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 6:10, Thy kingdom come",
+          "Story revisions is a fair link: the longer word is the one the later books kept"
+        ],
+        "date": "2026-12-22",
+        "hash": "a2ebf075531af232"
+      }
+    },
+    "heavenly": {
+      "t": "words",
+      "text": "Two words for \"heavenly\", made from небо, \"heaven\", with different endings. The second is old too: the Sinai Psalter has it. Today's word is written short, under a titlo, and read in full.",
+      "more": "The psalter's хлѣба небесънааго is \"the bread of heaven\" ([Psalm 104:40](read:PS.104.40@psal-sin)).",
+      "story": "revisions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 306 (archive.org, handbuchderaltb00leskuoft, djvu text): небесьнъ and небесьскъ, both \"heavenly\"; §46 p. 72: небо, with the stem небес-",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): today's word for \"heavenly\" is in the list of words written under a titlo",
+          "The data: in the three places that use the note (LUKE 2.13, MATT 5.3, MATT 5.10) the old word is небесьскъ and today's is written short under a titlo; PS.104.40@psal-sin has хлѣба небесънааго, and the headword небесьнъ stands 10 times in the old texts",
+          "Brenton (ebible.org, eng-Brenton): Psalm 104:40 has \"the bread of heaven\""
+        ],
+        "date": "2026-12-22",
+        "hash": "32637d1d39bb6d7e"
+      }
+    },
+    "tii": {
+      "t": "forms",
+      "text": "Two forms of \"they\", the subject: the old short ти, and today's ті́и, with и added at the end.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural masculine ти",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Грамматический справочник, Указательные местоимения (урок 12, 1): то́й, nominative plural ті́и",
+          "The data: today's MATT.5.4:4, 5.5:4, 5.6:7, 5.7:4, 5.8:5 and 5.9:4 against the old ти, all tagged as the subject, nominative plural; Greek αὐτοί"
+        ],
+        "date": "2026-12-22",
+        "hash": "fa303ed867d889db"
+      }
+    },
+    "instr": {
+      "t": "sound",
+      "text": "The same form, the instrumental or the locative. Today's text writes its ending -мъ. The old manuscripts write -мь, and often -мъ too.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): instrumental singular -омь, and the pronominal locative -мь (§77 p. 97, томь)",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 p. 18: Church Slavonic writes ъ at the end of a word after a hard consonant",
+          "The data: доухомь 23 times and доухомъ 12, богомь 9 and богомъ 12 in the old texts; today's text ends these forms in -мъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "af7586ea3153c651"
+      }
+    },
+    "tsia": {
+      "t": "sound",
+      "text": "The same words. Today's text writes сѧ together with its verb and leaves out the ъ before it: old -тъ сѧ is -тсѧ. It also writes the old nasal vowels as they came to be said.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 pp. 17–18: weak ъ was dropped; §§3–4 pp. 18–19: the nasal vowels written as they came to be said",
+          "The data: zogr:3522891–3522892, 3522909–3522910 and 3522933–3522934, a verb in -тъ and сѧ, against today's joined MATT.5.4:5, 5.6:8 and 5.9:7; ѧ after ш written а and ѫ written ꙋ",
+          "The checked sia note (common.json) for the joined сѧ, which this note agrees with"
+        ],
+        "date": "2026-12-22",
+        "hash": "0badccb56a623575"
+      }
+    },
+    "sha": {
+      "t": "sound",
+      "text": "The same form, \"they\" in the past. The old ending -шѧ has a nasal vowel, which came to be said a after ш. Today's text writes it -ша.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѧ a nasal e",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §4 pp. 18–19: the nasal e came to be said like я; §2 p. 18: ш became hard",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html), as cited in the checked nasals note: [ę] became ['a]",
+          "The data: zogr:3522981 бѣшѧ, 3piia, against today's MATT.5.12:15 with -ша"
+        ],
+        "date": "2026-12-22",
+        "hash": "149f5badc703bf48"
+      }
+    },
+    "ki": {
+      "t": "sound",
+      "text": "The same form, spelled two ways at the end: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, Введение (azbyka.ru): ы after г, к, х begins to give way to и in the 16th century; §8 г): the old language joined г, к, х only to hard vowels, and today they take и in place of ы",
+          "Leskien, Handbuch (1922), §58 p. 79 and §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): -ꙑ in the genitive singular of жена and the accusative plural of рабъ",
+          "The data: no word of today's Gospels and Psalms, about 88,000 words, has ы after г, к or х, against 441 with ки, 218 with ги and 72 with хи; the places that use the note (JOHN 1.35, LUKE 2.25) have old -ꙑ against today's -и, and LUKE 11.4 #2 and MATT 5.12 #7, with the same difference, are typed alike"
+        ],
+        "date": "2026-12-22",
+        "hash": "a176a7f9d3ad2179"
+      }
+    },
+    "pre": {
+      "t": "sound",
+      "text": "The same word. Today's text writes е for the old ѣ in прѣжде, прѣдъ and прѣстолъ, and in the prefix прѣ-: прѣбꙑстъ, \"it abode\", is today's пребы́сть. Many other words change the same way: врѣмѧ, \"time\", is today's вре́мѧ. Others keep their ѣ, as грѣхъ does. Church readers say the two letters alike.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115 and 117 (archive.org, handbuchderaltb00leskuoft, page images): прѣ is used only as a prefix, never with a case; прѣдъ is a preposition and a prefix, and прѣжде stands with the genitive",
+          "Leskien, Handbuch (1922), Glossar (archive.org, handbuchderaltb00leskuoft, page images): прѣ-, прѣбꙑти and прѣдъ p. 323, прѣжде p. 324, прѣстолъ p. 325, врѣмѧ \"time\" p. 274, грѣхъ p. 281, all with ѣ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2 (azbyka.ru, load-chapter/25457/0): ѣ is read [е], and is listed with е and є among the letters written differently and said alike",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §5 p. 19 (fonetika.philol.msu.ru, PDF): in Church Slavonic ѣ is read the same as е, after the change in Russian",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §8 д) and §110 (azbyka.ru): today's roots have ѣ where Russian spelling had it, with a few exceptions; the preposition пред̾ with е. This supports the link to the story section recensions",
+          "The data: the note's four places, zogr:3522982, marianus:584668 and marianus:605359 прѣжде against today's пре́жде (MATT.5.12:16, LUKE.2.26:10, JOHN.1.41:3), and marianus:583792 прѣстолъ against today's престѡ́лъ (LUKE.1.52:4), are each the same word",
+          "The data: marianus:605193 прѣбꙑстъ against today's JOHN.1.32:14 пребы́сть; no word of today's Gospels and Psalms has the prefix written прѣ- (the only words with прѣ are forms of ѡ҆прѣсно́къ and its adjective); врѣмѧ has е in all 53 linked places, as do дрѣво, трѣбовати, чрѣво and срѣда, and грѣхъ keeps ѣ in all 64",
+          "King James Version (ebible.org, eng-kjv2006): John 1:32, \"it abode upon him\""
+        ],
+        "date": "2026-12-22",
+        "hash": "20e51fa01286eb10"
+      }
+    },
+    "mary": {
+      "t": "forms",
+      "text": "Two forms of the name Mary. The old text has the one that follows Greek Μαρία. Today's text writes the name short, under a titlo; read in full it ends in -мь, after Μαριάμ, as in the Greek shown beside the verse.",
+      "story": "revisions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 1:46, 2:16 and 2:19: Codex Marianus has the name with the endings of a noun in -ꙗ; today's word is short under a titlo and ends in -мь in all three; the Greek shown beside all three has Μαριάμ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §32 (azbyka.ru): the full forms of the name in -мь (older editions) and -мъ, beside the form in -а",
+          "The app's story, section revisions: the revisers corrected the text against the Greek"
+        ],
+        "date": "2026-12-22",
+        "hash": "51c3817818816c8e"
+      }
+    },
+    "angel": {
+      "t": "sound",
+      "text": "The same word, \"angel\", from Greek ἄγγελος. The old Gospel manuscripts write ꙉ, a letter for a soft г in Greek words. Today's text writes г twice, as Greek writes γγ, and shortens the word under a titlo; read in full it is а҆́нгелъ.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus writes the word with ꙉ in 47 of 49 places and Zographensis in 13 of 13; the Sinai Psalter mostly has г; the note is used at Luke 2:9, 2:10, 2:13 and 2:15, where today's word has two г under a titlo and the Greek has ἄγγελος",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 p. 5 and §3 pp. 6-8 (archive.org, handbuchderaltb00leskuoft, djvu text): ꙉ stands for a palatal г in foreign words before front vowels, with this word as the example",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 266, ангелъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2 (azbyka.ru): г before г, к and х in foreign words is read as н, with this word as the example",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2, the list of words under a titlo: the word is there with two г under the titlo",
+          "The app's story, section sounds"
+        ],
+        "date": "2026-12-22",
+        "hash": "07adb0993aff81dc"
+      }
+    },
+    "shepherds": {
+      "t": "forms",
+      "text": "The same form, \"the shepherds\" as the subject, with two endings: the old -и, and today's -їе, an ending that людие, \"people\", has in the old texts.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the note stands under Luke 2:8, 2:15 and 2:20, all пастꙑри, nominative plural, against today's form in -їе; людие is the nominative plural in Codex Marianus, Codex Zographensis and the Sinai Psalter",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§37-38 (archive.org, handbuchderaltb00leskuoft, djvu text): людие, the nominative plural -ие of the i-stems"
+        ],
+        "date": "2026-12-22",
+        "hash": "05b90d35e8662364"
+      }
+    },
+    "osha": {
+      "t": "forms",
+      "text": "The same form, \"they\" in the past, made in two ways. The old -ѫ is the older of the two endings. Today's text has -оша, which some old manuscripts have too, as -ошѧ.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the 3 plural in -ѫ stands 146 times in Codex Marianus, 62 in the Sinai Psalter and 15 in Codex Zographensis; -ошѧ is found in Codex Zographensis, about 29 times, so \"some old manuscripts\" is right; the note stands under Luke 2:15 and 2:16",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§92-93 pp. 131-133 and §107 pp. 140-142 (archive.org, handbuchderaltb00leskuoft, djvu text): the older aorist in -ѫ and the later one in -охъ, which Codex Marianus lacks",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §86 (azbyka.ru): today's 3 plural -оша"
+        ],
+        "date": "2026-12-22",
+        "hash": "fc0c78a2b197c02f"
+      }
+    },
+    "object": {
+      "t": "forms",
+      "text": "The same case, the object, in two forms. The old one looks like the nominative. Today's is the genitive, which stands for the object when it is a person; the old manuscripts often keep to the nominative's form for a young child.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the note stands under Luke 2:12 and 2:16: младенецъ with its participles in the nominative's form, against today's genitive forms; the accusative of отрочѧ has the nominative's form all 7 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, djvu text): the genitive for the accusative of living beings, and where the old form stays",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §35 (1) (azbyka.ru): the accusative of living beings is usually like the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "f3c9e93077867e3b"
+      }
+    },
+    "jesus": {
+      "t": "sound",
+      "text": "The same name, Jesus. Today's text writes it with і and и at the start, for the Ἰη- of Greek Ἰησοῦς, and short, under a titlo.",
+      "story": "old-believers",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The five places in John 1:36, 1:37, 1:38 and 1:42 that use the note: Marianus, today's words and the Greek name beside them",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2: the name in the list of words written under a titlo",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2, point 4 (azbyka.ru): і stands for Greek iota in foreign words",
+          "Дьяченко, Полный церковно-славянский словарь (1900), supplement pp. 1001-1002, entry Іисусъ (scan text): the spelling with two vowels follows the Greek name",
+          "The story section 'old-believers', which says why today's books write the name so"
+        ],
+        "date": "2026-12-22",
+        "hash": "ec0f59b693c42598"
+      }
+    },
+    "sta": {
+      "t": "forms",
+      "text": "The same form, \"they two\" in the past, with two endings: the old -сте, and today's -ста.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §87 p.119: 3rd dual -те in Mar.; §92 pp.131-132: s-aorist dual -ста (2nd) and -сте (3rd)",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, tables 10-11: aorist 2nd and 3rd dual masculine -ста; Урок 2, table 4: быста",
+          "The data (build/data/treebank and build/data/ponomar/elis): слꙑшасте, рѣсте, видѣсте tagged 3daia, paired with today's -ста forms",
+          "Story section (content/story.json) 'recensions': local forms in spelling and grammar"
+        ],
+        "date": "2026-12-22",
+        "hash": "71d6a86167db7c85"
+      }
+    },
+    "osta": {
+      "t": "forms",
+      "text": "Two forms of \"they two\" in the past. The old aorist adds -ете to the stem; today's text has the newer aorist, with -оста.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132: simple aorist dual -ете; aorist II B on a stem in -о- with -х-, -с-",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §93 p.133: Mar. and Psalt. do not know II B, while Supr. uses it regularly",
+          "Alipiy (Gamanovich), Грамматика церковно-славянского языка (azbyka.ru), §86 note 1: the -ох- aorist рекохъ, рекоша called of new formation beside the old рѣхъ, рѣша; §86 table нес-о-с-та",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, table 11: плето́ста",
+          "The data (build/data/treebank and build/data/ponomar/elis): идете and придете tagged 3daia, paired with today's -оста forms"
+        ],
+        "date": "2026-12-22",
+        "hash": "88fdcbaa41df065d"
+      }
+    },
+    "brother": {
+      "t": "sound",
+      "text": "The same word, \"brother\". The old manuscripts have братръ, with р after т; today's text has бра́тъ, without it, as Russian speech has it.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar p.269 s.v. братръ: братъ = братръ",
+          "Sreznevsky, Материалы для словаря древнерусского языка I (archive.org I.I.Sreznevsky.DrevnerusskySlovar), cols. 171-172 s.v. братръ: south-western books often have братръ where Russian ones have братъ",
+          "The data (build/data/treebank and build/data/ponomar/elis): братръ, братра paired with today's forms without р",
+          "Story section (content/story.json) 'recensions'"
+        ],
+        "date": "2026-12-22",
+        "hash": "129e4725ae97b088"
+      }
+    },
+    "simon": {
+      "t": "marks",
+      "text": "The same name, Simon. Today's text writes і for и and ѡ for о, as Greek has ω in Σίμων, and marks the stress.",
+      "story": "alphabets",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data (build/data/treebank and build/data/ponomar/elis): old симонъ (о, и) paired with today's form with і, ѡ and an accent",
+          "The Greek text shown beside John 1:40-42 (build/data/public/text/JOHN/1.json): Σίμων, Σίμωνος, with ω",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.20 items 7 and 10: ѡ in words from Greek written with omega; і in some Greek words",
+          "Story section (content/story.json) 'alphabets': Cyrillic and its Greek letters"
+        ],
+        "date": "2026-12-22",
+        "hash": "fa521435a05a6ed7"
+      }
+    },
+    "dualpart": {
+      "t": "forms",
+      "text": "The same form, the genitive of a participle in the dual, with two endings: the old -ъшюю, and today's -шєю, without the short vowel ъ.",
+      "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data (build/data/treebank and build/data/ponomar/elis): Marianus слꙑшавъшюю and шьдъшюю (John 1:40) tagged participle, dual, genitive, long form (-dupamg-wi), agreeing with обоѭ (-d---qg); today's words 10 and 16 (JOHN.1.40:10, JOHN.1.40:16) end in -шєю and are tagged dual genitive",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), the pronoun tables: Р., П. дв. нашєю моєю, -єю as a genitive-locative dual ending",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17: weak ъ dropped",
+          "Story section (content/story.json) 'recensions'"
+        ],
+        "date": "2026-12-22",
+        "hash": "2931c5807bcf36f4"
+      }
+    },
+    "where": {
+      "t": "sound",
+      "text": "The same word, \"where\", in its later form: today's гдѣ̀ for the old къде. Speech lost the short vowel ъ, and к came to be said г before д. Today's text also writes ѣ at the end.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.81: къде — где, the old adverb and its later form",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17 and p.18: weak ъ stopped being said (къто, кто)",
+          "Sreznevsky, Материалы для словаря древнерусского языка I (archive.org I.I.Sreznevsky.DrevnerusskySlovar), cols. 1387-1390 s.v. къде = кде: spellings къде, кде, кдѣ and гдѣ in dated sources, with 'см. гдѣ'; cols. 511-512 s.v. гдѣ, cross-referring to къде",
+          "The data (build/data/treebank and build/data/ponomar/elis): Marianus къде (John 1:38, 1:39) paired with today's гдѣ form with ѣ",
+          "Story section (content/story.json) 'sounds': the short vowels ъ and ь"
+        ],
+        "date": "2026-12-22",
+        "hash": "2b75f61b4a4eabbf"
+      }
+    },
+    "kamora": {
+      "t": "marks",
+      "text": "The same form, a plural or a dual. Today's text marks it with ̑, the kamora, which it puts on some plural and dual forms to tell them from singular forms spelled alike, and marks the vowel at the start with a breathing.",
+      "story": "marks",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 2, I. Надстрочные знаки, 1-2: the kamora tells plural and dual from the singular, e.g. царѧ̀ against царѧ̑; breathing on a word-initial vowel",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 8, table 20: раба̀ against раба̑",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.21 item 15: the circumflex on dual and plural cases",
+          "Story section (content/story.json) 'marks': accents and breathings"
+        ],
+        "date": "2026-12-22",
+        "hash": "578a163a0a94ebc7"
+      }
+    }
+  }
+}

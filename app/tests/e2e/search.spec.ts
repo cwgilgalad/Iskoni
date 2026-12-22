@@ -110,6 +110,22 @@ test("search keeps its query in the address", async ({ page }) => {
   await expect(page).toHaveTitle("отче · Search · Iskoni");
 });
 
+test("what is typed before the page is ready is searched", async ({ page }) => {
+  // hold the search island's code back, so the box is typed in before the island runs
+  let release!: () => void;
+  const held = new Promise<void>((resolve) => (release = resolve));
+  await page.route("**/_astro/Search.*.js", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("search/", { waitUntil: "domcontentloaded" });
+  await box(page).fill("отче");
+  release();
+  await expect(box(page)).toHaveValue("отче");
+  await expect(results(page, "Dictionary words").getByRole("link").first()).toHaveAttribute("href", /L18ab257755$/);
+  await expect.poll(() => new URL(page.url()).searchParams.get("q")).toBe("отче");
+});
+
 test("a common word lists its first hundred verses, and all of them on request", async ({ page }) => {
   await page.goto("search/?q=не");
   const today = results(page, "Today's text");

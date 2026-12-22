@@ -8,7 +8,7 @@ import { loadChapter, loadCourseWords, loadOutline, nextChapter, STEPS, stepsDon
 import { loadCatalog } from "../lib/data";
 import { score } from "../lib/exercise";
 import { openProgress, PAGE_ONLY, type ChapterProgress, type Progress, type StoredCard } from "../lib/progress";
-import { chapterUrl } from "../lib/refs";
+import { chapterUrl, pageUrl } from "../lib/refs";
 import { readSettings, settingsStore } from "../lib/settings";
 import { isShown } from "../lib/status";
 import type { Catalog, CourseOutline, CourseWords } from "../lib/types";
@@ -42,6 +42,15 @@ async function partOne(outline: CourseOutline): Promise<PartOne | undefined> {
   return chapters.length && items.every((list) => list.length) ? { chapters, items: items.flat() } : undefined;
 }
 
+/** The way into the story of the language, which needs only its own file, so it shows whatever state the course is in. */
+function StoryLink() {
+  return (
+    <p class="story-link">
+      <a href={pageUrl("story/")}>The story of the language</a>
+    </p>
+  );
+}
+
 export default function Course() {
   const [state, setState] = useState<State>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
@@ -64,9 +73,21 @@ export default function Course() {
     };
   }, [attempt]);
 
-  if (state.status === "loading") return <p class="soft" aria-live="polite">Loading…</p>;
+  if (state.status === "loading") {
+    return (
+      <>
+        <StoryLink />
+        <p class="soft" aria-live="polite">Loading…</p>
+      </>
+    );
+  }
   if (state.status === "failed") {
-    return <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} offlineText={OFFLINE_COURSE} />;
+    return (
+      <>
+        <StoryLink />
+        <DataError error={state.error} onRetry={() => setAttempt((a) => a + 1)} offlineText={OFFLINE_COURSE} />
+      </>
+    );
   }
   const { outline, done, progress } = state;
   const by = new Map(done.map((c) => [c.n, c]));
@@ -99,6 +120,7 @@ export default function Course() {
           <a href={chapterUrl(next)}>Continue with chapter {next}</a>
         </p>
       )}
+      <StoryLink />
       {outline.parts.map((p) => (
         <section key={p.n} aria-labelledby={`part-${p.n}`}>
           <h2 id={`part-${p.n}`}>

@@ -36,7 +36,8 @@
 .note .gloss { font-weight: 600; }
 .note [lang="grc"] { font-family: var(--serif); }
 .note .src, .note .grammar, .note .dict { color: var(--soft); }
-.note .src { font-size: 0.8rem; }
+.note .src, .note .status { font-size: 0.8rem; }
+.note .status { color: var(--soft); }
 .note .dict a { color: inherit; }
 .note .more {
   margin-top: 8px; padding: 0; border: 0; background: none;
@@ -50,3 +51,14 @@
 .note .lab { margin-right: 4px; color: var(--soft); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
 .note code { font-size: 0.85rem; }
 .note .report { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+
+/* A full note on a word of today's text: the old word it matches keeps the old script, and opens its note */
+.note.today .oldw .cu { font-family: var(--font-old); }
+.note .pair { color: var(--soft); }
+.note button.oldw {
+  padding: 0; border: 0; background: none; font: inherit; color: var(--red);
+  text-decoration: underline; text-underline-offset: 2px; cursor: pointer;
+}
+
+/* A difference a word of today's text belongs to, as the verse's list numbers it */
+.note .diff { margin: 0.4rem 0; font-size: 0.9rem; }
