@@ -196,6 +196,18 @@ def test_a_checked_unit_that_changed_is_refused(wording):
     apply(work, wording_=wording)
 
 
+def test_a_check_record_names_todays_words_by_number_and_never_quotes_them(wording):
+    # A hand file shares the treebank's licence, and today's text has another: its accented
+    # spellings must not reach the file through a checker's references
+    work = checked(hand_unit())
+    unit = work["MATT 6"]["units"]["MATT 6.9"]
+    unit["checked"]["refs"] = ["The data: сѧ joined to its verb in моли\u0301тесѧ"]
+    assert problems(work, wording) == [
+        "MATT 6.9: its check record quotes today's text, whose licence is another: name today's words by number"]
+    unit["checked"]["refs"] = ["The data: сѧ joined to its verb in today's word 3 (MATT.6.9:3)"]
+    apply(work, wording_=wording)
+
+
 def test_problems_are_listed_together(wording):
     work = hand_unit()
     unit = work["MATT 6"]["units"]["MATT 6.9"]

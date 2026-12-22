@@ -209,11 +209,11 @@
       "checked": {
         "by": "ai",
         "refs": [
-          "The data: the 14 words of today's Matthew 6:9 (ponomar/elis/MATT/6.json) against the 16 of Zographensis (3523808–3523823): every word of both is paired once and in order, with сѧ (3523811, 3523821) joined to its verb in моли́тесѧ and ст҃и́тсѧ",
-          "The data: each tag agrees with the old word's own lemma, part of speech and form in the treebank; си́це has the lemma сице, an adverb, as Marianus has it in John 21:1",
-          "The data: types: си́це for тако is another word; ᲂу҆̀бо, моли́тесѧ, вы̀, и҆́же, є҆сѝ, и҆́мѧ and твоѐ differ only in marks, letter shapes or joining; ѻ҆́ч҃е, на́шъ, нб҃сѣ́хъ and ст҃и́тсѧ differ in a vowel letter; на and да are the same",
+          "The data: the 14 words of today's Matthew 6:9 (ponomar/elis/MATT/6.json) against the 16 of Zographensis (3523808–3523823): every word of both is paired once and in order, with сѧ (3523811, 3523821) joined to its verb in today's words 3 and 12 (MATT.6.9:3, MATT.6.9:12)",
+          "The data: each tag agrees with the old word's own lemma, part of speech and form in the treebank; today's word 1 (MATT.6.9:1) has the lemma сице, an adverb, as Marianus has it in John 21:1",
+          "The data: types: today's word 1, for тако, is another word; words 2, 3, 4, 7, 8, 13 and 14 differ only in marks, letter shapes or joining; words 5, 6, 10 and 12 differ in a vowel letter; words 9 and 11 are the same (MATT.6.9:1–14)",
           "Leskien, Handbuch (1922), Glossar (archive.org, handbuchderaltb00leskuoft, djvu text): сице p. 330, тако p. 338, молити p. 302, иже p. 290; §46 p. 72 (archive.org, handbuchderaltb00leskuoft, page images): небо and its locative plural; §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): the vocative отьче",
-          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §43 (azbyka.ru): небесѣ́хъ as locative plural"
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §43 (azbyka.ru): небесѣхъ, with -ѣхъ, as the locative plural"
         ],
         "date": "2026-12-20",
         "hash": "8ace50f5b44853ec"

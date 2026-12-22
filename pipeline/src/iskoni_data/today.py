@@ -36,6 +36,9 @@ GUESSED = frozenset({"forms", "words"})
 FIELDS = ("person", "number", "tense", "mood", "voice", "gender", "case", "degree", "strength",
           "inflection")
 _CHAPTER = re.compile(r"^(MATT|MARK|LUKE|JOHN|PS) [1-9][0-9]*$")
+# The stress marks and breathings of today's spelling: the treebank never has them, so a check
+# record that holds one quotes today's text, which a hand file may not
+TODAYS_MARKS = frozenset("\u0300\u0301\u0311\u0485\u0486")
 
 
 def chapter_path(chapter: str) -> str:
@@ -108,6 +111,8 @@ def _record_problems(hand: Mapping) -> list[str]:
         problems.append('says "ai-checked" but has no record of the AI check')
     if status != "draft" and record and record["hash"] != fingerprint(hand):
         problems.append("changed since it was checked: check it again, or mark it draft")
+    if record and any(c in TODAYS_MARKS for ref in record.get("refs", ()) for c in ref):
+        problems.append("its check record quotes today's text, whose licence is another: name today's words by number")
     return problems
 
 
