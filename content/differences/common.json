@@ -533,49 +533,140 @@
       "t": "sound",
       "text": "The same name, Jesus. Today's text writes it with і and и at the start, for the Ἰη- of Greek Ἰησοῦς, and short, under a titlo.",
       "story": "old-believers",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The five places in John 1:36, 1:37, 1:38 and 1:42 that use the note: Marianus, today's words and the Greek name beside them",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2: the name in the list of words written under a titlo",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2, point 4 (azbyka.ru): і stands for Greek iota in foreign words",
+          "Дьяченко, Полный церковно-славянский словарь (1900), supplement pp. 1001-1002, entry Іисусъ (scan text): the spelling with two vowels follows the Greek name",
+          "The story section 'old-believers', which says why today's books write the name so"
+        ],
+        "date": "2026-12-22",
+        "hash": "ec0f59b693c42598"
+      }
     },
     "sta": {
       "t": "forms",
       "text": "The same form, \"they two\" in the past, with two endings: the old -сте, and today's -ста.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §87 p.119: 3rd dual -те in Mar.; §92 pp.131-132: s-aorist dual -ста (2nd) and -сте (3rd)",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, tables 10-11: aorist 2nd and 3rd dual masculine -ста; Урок 2, table 4: быста",
+          "The data (build/data/treebank and build/data/ponomar/elis): слꙑшасте, рѣсте, видѣсте tagged 3daia, paired with today's -ста forms",
+          "Story section (content/story.json) 'recensions': local forms in spelling and grammar"
+        ],
+        "date": "2026-12-22",
+        "hash": "71d6a86167db7c85"
+      }
     },
     "osta": {
       "t": "forms",
       "text": "Two forms of \"they two\" in the past. The old aorist adds -ете to the stem; today's text has the newer aorist, with -оста.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132: simple aorist dual -ете; aorist II B on a stem in -о- with -х-, -с-",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §93 p.133: Mar. and Psalt. do not know II B, while Supr. uses it regularly",
+          "Alipiy (Gamanovich), Грамматика церковно-славянского языка (azbyka.ru), §86 note 1: the -ох- aorist рекохъ, рекоша called of new formation beside the old рѣхъ, рѣша; §86 table нес-о-с-та",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, table 11: плето́ста",
+          "The data (build/data/treebank and build/data/ponomar/elis): идете and придете tagged 3daia, paired with today's -оста forms"
+        ],
+        "date": "2026-12-22",
+        "hash": "88fdcbaa41df065d"
+      }
     },
     "brother": {
       "t": "sound",
       "text": "The same word, \"brother\". The old manuscripts have братръ, with р after т; today's text has бра́тъ, without it, as Russian speech has it.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar p.269 s.v. братръ: братъ = братръ",
+          "Sreznevsky, Материалы для словаря древнерусского языка I (archive.org I.I.Sreznevsky.DrevnerusskySlovar), cols. 171-172 s.v. братръ: south-western books often have братръ where Russian ones have братъ",
+          "The data (build/data/treebank and build/data/ponomar/elis): братръ, братра paired with today's forms without р",
+          "Story section (content/story.json) 'recensions'"
+        ],
+        "date": "2026-12-22",
+        "hash": "129e4725ae97b088"
+      }
     },
     "simon": {
       "t": "marks",
       "text": "The same name, Simon. Today's text writes і for и and ѡ for о, as Greek has ω in Σίμων, and marks the stress.",
       "story": "alphabets",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data (build/data/treebank and build/data/ponomar/elis): old симонъ (о, и) paired with today's form with і, ѡ and an accent",
+          "The Greek text shown beside John 1:40-42 (build/data/public/text/JOHN/1.json): Σίμων, Σίμωνος, with ω",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.20 items 7 and 10: ѡ in words from Greek written with omega; і in some Greek words",
+          "Story section (content/story.json) 'alphabets': Cyrillic and its Greek letters"
+        ],
+        "date": "2026-12-22",
+        "hash": "fa521435a05a6ed7"
+      }
     },
     "dualpart": {
       "t": "forms",
       "text": "The same form, the genitive of a participle in the dual, with two endings: the old -ъшюю, and today's -шєю, without the short vowel ъ.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data (build/data/treebank and build/data/ponomar/elis): Marianus слꙑшавъшюю and шьдъшюю (John 1:40) tagged participle, dual, genitive, long form (-dupamg-wi), agreeing with обоѭ (-d---qg); today's words 10 and 16 (JOHN.1.40:10, JOHN.1.40:16) end in -шєю and are tagged dual genitive",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), the pronoun tables: Р., П. дв. нашєю моєю, -єю as a genitive-locative dual ending",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17: weak ъ dropped",
+          "Story section (content/story.json) 'recensions'"
+        ],
+        "date": "2026-12-22",
+        "hash": "2931c5807bcf36f4"
+      }
     },
     "where": {
       "t": "sound",
       "text": "The same word, \"where\", in its later form: today's гдѣ̀ for the old къде. Speech lost the short vowel ъ, and к came to be said г before д. Today's text also writes ѣ at the end.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.81: къде — где, the old adverb and its later form",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17 and p.18: weak ъ stopped being said (къто, кто)",
+          "Sreznevsky, Материалы для словаря древнерусского языка I (archive.org I.I.Sreznevsky.DrevnerusskySlovar), cols. 1387-1390 s.v. къде = кде: spellings къде, кде, кдѣ and гдѣ in dated sources, with 'см. гдѣ'; cols. 511-512 s.v. гдѣ, cross-referring to къде",
+          "The data (build/data/treebank and build/data/ponomar/elis): Marianus къде (John 1:38, 1:39) paired with today's гдѣ form with ѣ",
+          "Story section (content/story.json) 'sounds': the short vowels ъ and ь"
+        ],
+        "date": "2026-12-22",
+        "hash": "2b75f61b4a4eabbf"
+      }
     },
     "kamora": {
       "t": "marks",
       "text": "The same form, a plural or a dual. Today's text marks it with ̑, the kamora, which it puts on some plural and dual forms to tell them from singular forms spelled alike, and marks the vowel at the start with a breathing.",
       "story": "marks",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 2, I. Надстрочные знаки, 1-2: the kamora tells plural and dual from the singular, e.g. царѧ̀ against царѧ̑; breathing on a word-initial vowel",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 8, table 20: раба̀ against раба̑",
+          "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.21 item 15: the circumflex on dual and plural cases",
+          "Story section (content/story.json) 'marks': accents and breathings"
+        ],
+        "date": "2026-12-22",
+        "hash": "578a163a0a94ebc7"
+      }
     }
   }
 }

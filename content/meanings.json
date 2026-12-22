@@ -98,7 +98,17 @@
     "L05c137666a": {
       "short": "psalm",
       "more": "It renders Greek ψαλμός: и пъсалъмѣхъ о мьнѣ, \"and in the psalms, concerning me\" ([Luke 24:44](read:LUKE.24.44@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.325 s.v. псалъмъ",
+          "King James Version (ebible.org, eng-kjv2006), Luke 24:44: 'and in the psalms, concerning me'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): псалъмъ linked to ψαλμός; Luke 24:44 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "75e9199222315cfa"
+      }
     },
     "L06fdd6d369": {
       "short": "to let go; to forgive",
@@ -164,7 +174,17 @@
     "L0b3e34a1f0": {
       "short": "other, another",
       "more": "It renders Greek ἄλλος and ἕτερος: и инꙑ овъцѧ имамъ, \"And other sheep I have\" ([John 10:16](read:JOHN.10.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.291 s.v. инъ",
+          "King James Version (ebible.org, eng-kjv2006), John 10:16: 'And other sheep I have'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): инъ linked to ἄλλος and ἕτερος"
+        ],
+        "date": "2026-12-22",
+        "hash": "abe30e1966b9e26d"
+      }
     },
     "L0c1661f896": {
       "short": "to come, to go",
@@ -324,12 +344,32 @@
     "L12b0a37235": {
       "short": "with иже, -ever",
       "more": "It renders Greek ἄν. After иже it makes \"whoever\" and \"whatever\": егоже аште лобъжѫ, \"Whomsoever I shall kiss\" ([Mark 14:44](read:MARK.14.44@marianus)). Another word of the same form, аще, \"if\", renders ἐάν.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.266 s.v. аште (with иже generalizing, ὃς ἄν)",
+          "King James Version (ebible.org, eng-kjv2006), Mark 14:44: 'Whomsoever I shall kiss'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): аште linked to ἄν; a separate dictionary word аще (G-) linked to ἐάν 163 times"
+        ],
+        "date": "2026-12-22",
+        "hash": "48642e58c391518a"
+      }
     },
     "L131a564799": {
       "short": "to turn; with сѧ, to turn round",
       "more": "With сѧ it renders Greek στρέφω and ἐπιστρέφω: обраштъ же сѧ исоусъ, \"Then Jesus turned\" ([John 1:38](read:JOHN.1.38@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.273 s.v. вратити (обратити)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'Then Jesus turned'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): обратити linked to στρέφω and ἐπιστρέφω; John 1:38 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "a49746f87ffee6c8"
+      }
     },
     "L13a6d3d14d": {
       "short": "to go away",
@@ -996,7 +1036,17 @@
     "L33488df6ca": {
       "short": "ninth",
       "more": "It renders Greek ἔνατος: до девѧтꙑѩ годинꙑ, \"until the ninth hour\" ([Mark 15:33](read:MARK.15.33@marianus)). In John 1:39 the old text has девѧтаꙗ, \"the ninth\", where the Greek has δεκάτη, \"tenth\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.283 s.v. девѧтъ (ordinal)",
+          "King James Version (ebible.org, eng-kjv2006), Mark 15:33: 'until the ninth hour'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): девѧтъ linked to ἔνατος; John 1:39 девѧтаꙗ beside Greek δεκάτη"
+        ],
+        "date": "2026-12-22",
+        "hash": "a924a83aeff5e434"
+      }
     },
     "L34687b804c": {
       "short": "to go out, to come out",
@@ -1105,7 +1155,17 @@
     "L39e167578e": {
       "short": "to look up, to look upon",
       "more": "It renders Greek ἐμβλέπω and ἀναβλέπω: вьзьрѣвъ на небо, \"looking up to heaven\" ([Luke 9:16](read:LUKE.9.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.289 s.v. зьрѣти (възьрѣти)",
+          "King James Version (ebible.org, eng-kjv2006), Luke 9:16: 'looking up to heaven'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): възьрѣти linked to ἐμβλέπω and ἀναβλέπω; Luke 9:16 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "8032335040e68fa6"
+      }
     },
     "L3a4addd561": {
       "short": "to give back, to render",
@@ -1513,7 +1573,17 @@
     "L498c27f048": {
       "short": "water",
       "more": "It renders Greek ὕδωρ: азъ к҃рщаѭ въ водѣ, \"I baptize with water\" ([John 1:26](read:JOHN.1.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.273 s.v. вода",
+          "King James Version (ebible.org, eng-kjv2006), John 1:26: 'I baptize with water'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): вода linked to ὕδωρ"
+        ],
+        "date": "2026-12-22",
+        "hash": "c9df23c20410ec86"
+      }
     },
     "L4a2cbc9ddb": {
       "short": "the same",
@@ -1684,7 +1754,18 @@
     "L4fe88be28c": {
       "short": "both, the two",
       "more": "It renders Greek ἀμφότεροι and οἱ δύο, and goes with the dual: оба оученика, \"the two disciples\" ([John 1:37](read:JOHN.1.37@marianus)). оба на десѧте is \"the twelve\" ([Luke 18:31](read:LUKE.18.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.309 s.v. оба (оба на десѧте 12)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:37 'the two disciples'; Luke 18:31 'the twelve'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): оба linked to ἀμφότεροι and δύο, tagged dual",
+          "Leskien §77 p.97: оба declined like дъва, a dual"
+        ],
+        "date": "2026-12-22",
+        "hash": "03f3f96325d02fd8"
+      }
     },
     "L4fee4bc17f": {
       "short": "that, so that, in order that",
@@ -1720,7 +1801,17 @@
     "L51075cf4c9": {
       "short": "brother",
       "more": "It renders Greek ἀδελφός: бѣ же аньдрѣа братръ симона петра, \"was Andrew, Simon Peter's brother\" ([John 1:40](read:JOHN.1.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.269 s.v. братръ (also братъ = братръ)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:40: 'Simon Peter's brother'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): братръ linked to ἀδελφός; John 1:40 Marianus quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "959ca3906e739448"
+      }
     },
     "L5455c11653": {
       "short": "and",
@@ -1881,7 +1972,17 @@
     "L5c5c96a179": {
       "short": "fruit",
       "more": "It renders Greek καρπός: отъ плодъ ихъ познаите ѩ, \"Ye shall know them by their fruits\" ([Matthew 7:16](read:MATT.7.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.315 s.v. плодъ",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 7:16: 'Ye shall know them by their fruits'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): плодъ linked to καρπός"
+        ],
+        "date": "2026-12-22",
+        "hash": "ab3d537da9f512d7"
+      }
     },
     "L5caacd9385": {
       "short": "name",
@@ -2082,7 +2183,17 @@
     "L6652252544": {
       "short": "chief priest",
       "more": "It renders Greek ἀρχιερεύς: събърашѧ же архиереи и фарисеи сънемъ, \"Then gathered the chief priests and the Pharisees a council\" ([John 11:47](read:JOHN.11.47@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.266 s.v. архиереи",
+          "King James Version (ebible.org, eng-kjv2006), John 11:47: 'Then gathered the chief priests and the Pharisees a council'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): архиереи linked to ἀρχιερεύς"
+        ],
+        "date": "2026-12-22",
+        "hash": "345a7a8464379434"
+      }
     },
     "L66b2e189bb": {
       "short": "blessed, happy",
@@ -2297,7 +2408,17 @@
     "L7216158164": {
       "short": "to walk, to go",
       "more": "It renders Greek περιπατέω and πορεύομαι: прѣдъ ними ходитъ, \"he goeth before them\" ([John 10:4](read:JOHN.10.4@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.345 s.v. ходити",
+          "King James Version (ebible.org, eng-kjv2006), John 10:4: 'he goeth before them'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): ходити linked to περιπατέω and πορεύομαι"
+        ],
+        "date": "2026-12-22",
+        "hash": "e36baa8af927c442"
+      }
     },
     "L72dc459e3e": {
       "short": "earth; land, ground",
@@ -2379,7 +2500,17 @@
     "L756f55ed49": {
       "short": "to hope, to trust",
       "more": "It renders Greek ἐλπίζω: моси на негоже вꙑ оупъвасте, \"Moses, in whom ye trust\" ([John 5:45](read:JOHN.5.45@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.325 s.v. пъвати (оупъвати)",
+          "King James Version (ebible.org, eng-kjv2006), John 5:45: 'Moses, in whom ye trust'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): оупъвати linked to ἐλπίζω"
+        ],
+        "date": "2026-12-22",
+        "hash": "3cc5bde6931ce5fa"
+      }
     },
     "L76c059ce91": {
       "short": "with сѧ, to be afraid",
@@ -2830,7 +2961,17 @@
     "L8eacaff690": {
       "short": "of Jona",
       "more": "An adjective made from the name, for the Greek genitive: симонъ сꙑнъ ионинъ, \"Simon the son of Jona\" ([John 1:42](read:JOHN.1.42@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.291 s.v. ионинъ (possessive adjective)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:42: 'Simon the son of Jona'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): ионинъ linked to the Greek genitive; John 1:42 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "88016431b855c022"
+      }
     },
     "L8ec9f1516d": {
       "short": "God; a god",
@@ -3212,7 +3353,17 @@
     "La6946b1473": {
       "short": "to bring",
       "more": "It renders Greek ἄγω and προσφέρω: и приведе и къ исоусови, \"And he brought him to Jesus\" ([John 1:42](read:JOHN.1.42@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.271 s.v. вести (привести)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:42: 'And he brought him to Jesus'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): привести linked to ἄγω and προσφέρω"
+        ],
+        "date": "2026-12-22",
+        "hash": "270dd15d37760922"
+      }
     },
     "La6db30a897": {
       "short": "to rise, to stand up",
@@ -3232,7 +3383,17 @@
     "La80bdaf161": {
       "short": "for, because of; behind",
       "more": "A preposition. With the accusative it is \"for\": доушѫ своѭ полагаатъ за овьцѧ, \"giveth his life for the sheep\" ([John 10:11](read:JOHN.10.11@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.287 s.v. за",
+          "King James Version (ebible.org, eng-kjv2006), John 10:11: 'giveth his life for the sheep'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): за linked to ὑπέρ with the accusative in John 10:11"
+        ],
+        "date": "2026-12-22",
+        "hash": "309bd8ecdb9e11fc"
+      }
     },
     "La827fb933d": {
       "short": "to lie",
@@ -3268,7 +3429,17 @@
     "La9682239ec": {
       "short": "place",
       "more": "It renders Greek τόπος: на мѣсто иждеже бѣ иоанъ прѣжде, \"into the place where John at first …\" ([John 10:40](read:JOHN.10.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.304 s.v. мѣсто",
+          "King James Version (ebible.org, eng-kjv2006), John 10:40: 'into the place where John at first baptized'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): мѣсто linked to τόπος"
+        ],
+        "date": "2026-12-22",
+        "hash": "fd44df32fb6218eb"
+      }
     },
     "La99f4fe323": {
       "short": "highest; upper, above",
@@ -3513,7 +3684,18 @@
     "Lb836724563": {
       "short": "with, at; of, from",
       "more": "A preposition with the genitive, for Greek παρά: прѣбꙑсте оу него, \"abode with him\" ([John 1:39](read:JOHN.1.39@marianus)). After a verb of asking it is \"of\": тꙑ би просила оу него, \"thou wouldest have asked of him\" ([John 4:10](read:JOHN.4.10@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.342 s.v. оу (preposition with the genitive)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:39 'abode with him'; John 4:10 'thou wouldest have asked of him'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): оу linked to παρά; both quotations match",
+          "Leskien §85a p.117: оу with the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "b92e093372c7a505"
+      }
     },
     "Lb88b3a62ce": {
       "short": "to despise",
@@ -3659,7 +3841,17 @@
     "Lbf57c64af3": {
       "short": "lamb",
       "more": "It renders Greek ἀμνός: се агнецъ божии, \"Behold the Lamb of God\" ([John 1:36](read:JOHN.1.36@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.265 s.v. агньць",
+          "King James Version (ebible.org, eng-kjv2006), John 1:36: 'Behold the Lamb of God'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): агньць linked to ἀμνός; Marianus spelling агнецъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "99051bef7503c74a"
+      }
     },
     "Lbf8b1f73ed": {
       "short": "self; himself, themselves",
@@ -3679,12 +3871,32 @@
     "Lc087fc3111": {
       "short": "hour",
       "more": "It renders Greek ὥρα: не оу приде година моꙗ, \"mine hour is not yet come\" ([John 2:4](read:JOHN.2.4@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.280 s.v. година",
+          "King James Version (ebible.org, eng-kjv2006), John 2:4: 'mine hour is not yet come'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): година linked to ὥρα; John 2:4 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "b65384e59742ab36"
+      }
     },
     "Lc119e22266": {
       "short": "law",
       "more": "It renders Greek νόμος: егоже писа мосии въ законѣ, \"of whom Moses in the law … did write\" ([John 1:45](read:JOHN.1.45@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.287 s.v. законъ",
+          "King James Version (ebible.org, eng-kjv2006), John 1:45: 'of whom Moses in the law, and the prophets, did write'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): законъ linked to νόμος"
+        ],
+        "date": "2026-12-22",
+        "hash": "5866e4df0541ff4f"
+      }
     },
     "Lc2f499e212": {
       "short": "ten",
@@ -3717,7 +3929,18 @@
     "Lc4694902d4": {
       "short": "Rabbi",
       "more": "It renders Greek ῥαββί, a word from Hebrew: равꙿви еже глаголетъ сѧ съказаемо оучителю, \"Rabbi, which is to say, being interpreted, Master\" ([John 1:38](read:JOHN.1.38@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.326 s.v. равви",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'Rabbi, (which is to say, being interpreted, Master,)'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): равви linked to ῥαββί",
+          "Дьяченко, Полный церковно-славянский словарь (archive.org B-001-027-578-ALL), s.v. Равви p.534: a word from Hebrew"
+        ],
+        "date": "2026-12-22",
+        "hash": "e2bcf76b33321935"
+      }
     },
     "Lc5974529ee": {
       "short": "righteousness, justice",
@@ -3771,7 +3994,17 @@
     "Lc842b07999": {
       "short": "next, of tomorrow",
       "more": "With день it renders Greek ἐπαύριον, \"the next day\": Въ оутрѣи день видѣ исоуса, \"The next day … seeth Jesus\" ([John 1:29](read:JOHN.1.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 344 (archive.org, handbuchderaltb00leskuoft, djvu text), entry оутрѣи: of the morning; with the word for \"day\", the next day",
+          "The course data: John 1:29 in Marianus, and the Greek counts of the lemma (ἐπαύριον five times, αὔριον twice)",
+          "King James Version (ebible.org, eng-kjv2006, verse text), John 1:29 and Matthew 6:34"
+        ],
+        "date": "2026-12-22",
+        "hash": "d045afb73871f9d7"
+      }
     },
     "Lc8e7735364": {
       "short": "to see, to catch sight of",
@@ -3961,7 +4194,18 @@
     "Lcf690f9799": {
       "short": "to live, to dwell",
       "more": "It renders Greek ζῶ, κατοικέω and μένω: оучителю къде живеши, \"Master, where dwellest thou?\" ([John 1:38](read:JOHN.1.38@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.286 s.v. жити",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'Master, where dwellest thou?'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): жити linked to ζάω, κατοικέω and μένω",
+          "Sreznevsky, Материалы I (archive.org I.I.Sreznevsky.DrevnerusskySlovar), cols. 875-876 s.v. жити: the sense 'dwell'"
+        ],
+        "date": "2026-12-22",
+        "hash": "183db75199dc6640"
+      }
     },
     "Ld004e59d27": {
       "short": "greatness",
@@ -4090,7 +4334,17 @@
     "Ld4de4b7fe6": {
       "short": "to come to, to draw near",
       "more": "It renders Greek προσέρχομαι: пристѫпишѧ къ немоу народи мънози, \"great multitudes came unto him\" ([Matthew 15:30](read:MATT.15.30@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.334 s.v. пристѫпити",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 15:30: 'great multitudes came unto him'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): пристѫпити linked to προσέρχομαι"
+        ],
+        "date": "2026-12-22",
+        "hash": "d00268baaae4fe21"
+      }
     },
     "Ld50b415d0b": {
       "short": "ye, you (more than one)",
@@ -4109,7 +4363,17 @@
     "Ld552011629": {
       "short": "to abide, to remain",
       "more": "It renders Greek μένω: прѣбꙑстъ на немь, \"it abode upon him\" ([John 1:32](read:JOHN.1.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.270 s.v. бꙑти (прѣбꙑти)",
+          "King James Version (ebible.org, eng-kjv2006), John 1:32: 'it abode upon him'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): прѣбꙑти linked to μένω; John 1:32 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "8ec9a6e924ed644c"
+      }
     },
     "Ld7b4ab6479": {
       "short": "to rejoice",
@@ -4144,7 +4408,18 @@
     "Ld8b887f4f8": {
       "short": "foot",
       "more": "It renders Greek πούς, most often in the dual, \"the two feet\": отьръши ноѕѣ власꙑ своими, \"wiped his feet with her hair\" ([John 11:2](read:JOHN.11.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.308 s.v. нога",
+          "King James Version (ebible.org, eng-kjv2006), John 11:2: 'wiped his feet with her hair'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): нога linked to πούς; about 66 dual forms against 11 plural and 10 singular",
+          "Leskien §31a p.57: dual ноѕѣ"
+        ],
+        "date": "2026-12-22",
+        "hash": "1f92eefa958035e0"
+      }
     },
     "Ld8e96f41a9": {
       "short": "to glorify",
@@ -4349,7 +4624,17 @@
     "Le7d5264044": {
       "short": "teacher, master",
       "more": "It renders Greek διδάσκαλος: нѣстъ оученикъ надъ оучителемь, \"The disciple is not above his master\" ([Matthew 10:24](read:MATT.10.24@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.344 s.v. оучитель",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 10:24: 'The disciple is not above his master'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): оучитель linked to διδάσκαλος; Zographensis Matthew 10:24 quotation matches"
+        ],
+        "date": "2026-12-22",
+        "hash": "fffa2601fcee23df"
+      }
     },
     "Le7ea555d9b": {
       "short": "to hallow, make holy",
@@ -4661,7 +4946,17 @@
     "Lf52cc25de6": {
       "short": "where",
       "more": "It renders Greek ποῦ: къде живеши, \"where dwellest thou?\" ([John 1:38](read:JOHN.1.38@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.298 s.v. къде",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'where dwellest thou?'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): къде linked to ποῦ"
+        ],
+        "date": "2026-12-22",
+        "hash": "c9820f60f4079154"
+      }
     },
     "Lf610737e58": {
       "short": "mighty, strong",
@@ -4773,7 +5068,17 @@
     "Lfe24ff71ee": {
       "short": "to believe",
       "more": "It renders Greek πιστεύω: мъноѕи вѣровашѧ въ имѧ его, \"many believed in his name\" ([John 2:23](read:JOHN.2.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar, p.279 s.v. вѣровати",
+          "King James Version (ebible.org, eng-kjv2006), John 2:23: 'many believed in his name'",
+          "The data: build/data/treebank (old texts with their Greek links; quotation checked against the shown form, rd or ms per app/src/lib/shown.ts): вѣровати linked to πιστεύω"
+        ],
+        "date": "2026-12-22",
+        "hash": "dee25f2e780cc196"
+      }
     },
     "Lfe4abb97e9": {
       "short": "about, concerning; of, by; on",

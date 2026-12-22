@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 12,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "Old Church Slavonic has three numbers: the singular for one, the plural for more than two, and the **dual** for two. Nouns, pronouns, adjectives and verbs all have dual forms. In this reading two of John's disciples follow Jesus, and the words about them are dual: слꙑшасте и оба оученика, \"the two disciples heard him\". This chapter teaches the dual, and then looks back over Part II."
@@ -199,7 +199,27 @@
       {
         "p": "The check at the end of this chapter covers all of Part II. This reading has examples of much of it: оучителю is a vocative, придѣта an imperative, оу него, \"with him\", a preposition with the genitive, and тъ in день тъ, \"that day\", the pointing word."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "The course data: every dual form of the two tables with its tag in Marianus, Zographensis or the Sinai Psalter (no genitive or locative dual of оученикъ is found, as the dash says); the quoted and marked words of John 1:37-39 and Mark 10:35 in Marianus",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §36 p. 65 (archive.org, handbuchderaltb00leskuoft, djvu text): three numbers, and only three case forms in the dual",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §38 p. 67 (archive.org, handbuchderaltb00leskuoft, djvu text): the dual of око",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 and §61 pp. 80-83 (archive.org, handbuchderaltb00leskuoft, djvu text): the dual of nouns in -а and of nouns like рабъ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §30a p. 55 and §31a pp. 56-57 (archive.org, handbuchderaltb00leskuoft, djvu text): г to ѕ and к to ц before this -ѣ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 pp. 97-98 and §78 p. 98 (archive.org, handbuchderaltb00leskuoft, djvu text): the duals дъва and оба, она, and the dual of the pronoun и",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §86 and §87 pp. 117-119 (archive.org, handbuchderaltb00leskuoft, djvu text): the dual endings -вѣ, -та and -те",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §92 pp. 131-132 (archive.org, handbuchderaltb00leskuoft, djvu text): the third person dual of the aorist, in -те and -сте",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §3 and §36 (azbyka.ru): the kamora marks dual and plural forms that sound like singular ones",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §80 and §86 (azbyka.ru): today's dual ending -та, and the aorist in -ста",
+        "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 5, tables 10 and 11, and урок 8, table 20: the aorist dual in -ста, and the dual of nouns with the kamora",
+        "King James Version (ebible.org, eng-kjv2006, verse text), John 1:37, 1:38 and 1:39, and Mark 10:35",
+        "The lessons of chapters 3 to 11 in the course, against the list that looks back over Part II"
+      ],
+      "date": "2026-12-22",
+      "hash": "1b40bdda27249337"
+    }
   },
   "guide": [
     {
@@ -234,7 +254,16 @@
         "number": "dual"
       },
       "why": "дъва, оба and обоѭ are \"two\", \"both\" and \"of the two\"; оученика is \"the two disciples\". ꙗ and има are \"them\", and она \"they\". The verbs are слꙑшасте, идете, ищета, рѣсте, придѣта, видита, придете, видѣсте and прѣбꙑсте, and the participles идѫшта, слꙑшавъшюю and шьдъшюю.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: build/data/treebank (Codex Marianus, John 1): the 20 answer tokens are exactly the tokens of John 1:35-42 whose morph tag has number d (dual): numbers, nouns, pronouns, participles and verbs",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §36 p.65 and §86 p.118: dual case and person forms"
+        ],
+        "date": "2026-12-22",
+        "hash": "16683ec2a485c7b8"
+      }
     }
   ],
   "forms": [
@@ -283,7 +312,7 @@
     {
       "id": "find-dual-verbs",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Come and see. They came and saw where he dwelt, and abode with him that day.\" Tap the five verbs in the dual.",
       "show": {
         "c": "JOHN 1",
@@ -308,12 +337,22 @@
           "why": "живѣаше, \"he dwelt\", is singular: it tells of Jesus."
         }
       ],
-      "other": "Look for -та and -те at the end."
+      "other": "Look for -та and -те at the end.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605315, 605317 (2dpma), 605319, 605322, 605327 (3daia) are the five dual verbs of John 1:39",
+          "King James Version (ebible.org, eng-kjv2006), John 1:39: the wording quoted",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §91 pp.130-131 (imperative) and §92 pp.131-132 (aorist dual -ете/-сте)"
+        ],
+        "date": "2026-12-22",
+        "hash": "3d229185277a5da4"
+      }
     },
     {
       "id": "what-seek-ye",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"What seek ye?\" What form is ищета?",
       "show": {
         "c": "JOHN 1",
@@ -349,12 +388,23 @@
           },
           "why": "That would be ищеши, said to one."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §86 p.118: dual 2nd person -та, plural -те",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), Glossar p.292 s.v. искати: present stem ишт-",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605295 tagged 2dpia",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'What seek ye?'"
+        ],
+        "date": "2026-12-22",
+        "hash": "dbbe526228594069"
+      }
     },
     {
       "id": "two-hands",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"the two hands\", the dual of рѫка, as the object.",
       "about": {
         "l": "L5872585cc9",
@@ -377,12 +427,21 @@
           "why": "That is the dative or the instrumental."
         }
       ],
-      "other": "Put -ѣ at the end, and change к to ц."
+      "other": "Put -ѣ at the end, and change к to ц.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §29.2 p.50: рѫка, dual рѫцѣ, к > ц before ѣ; §58 p.79: жена dual женѣ, женоу, женама",
+          "The data: build/data/treebank (Codex Marianus, John 1): рѫцѣ tagged -d---fa 52 times; рѫкꙑ plural, рѫкама dative/instrumental dual"
+        ],
+        "date": "2026-12-22",
+        "hash": "f00cb6239d6c511a"
+      }
     },
     {
       "id": "both-disciples",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "оба оученика, in verse 37: why оученика?",
       "show": {
         "c": "JOHN 1",
@@ -406,12 +465,21 @@
           "text": "It is the plural.",
           "why": "The plural is оученици."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §61 p.81: рабъ dual nominative/accusative раба; §77 p.97: оба goes with the dual",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605271 оба and 605272 оученика tagged nominative dual in John 1:37"
+        ],
+        "date": "2026-12-22",
+        "hash": "80d7bf23be3a1247"
+      }
     },
     {
       "id": "greek-hour",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does година render?",
       "show": {
         "c": "JOHN 1",
@@ -435,12 +503,21 @@
           "text": "δεκάτη",
           "why": "That is \"tenth\". The old text has девѧтаꙗ, \"ninth\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: build/data/treebank (Codex Marianus, John 1): the Greek linked to marianus:605333 година is ὥρα; ἡμέραν is linked to день and δεκάτη to девѧтаꙗ",
+          "The Greek text shown beside John 1:39 (Antoniades, build/data/public/text/JOHN/1.json): ὥρα ἦν ὡς δεκάτη"
+        ],
+        "date": "2026-12-22",
+        "hash": "4e73140c65c5ad22"
+      }
     },
     {
       "id": "unto-them",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and saith unto them.\" What form is има?",
       "show": {
         "c": "JOHN 1",
@@ -476,12 +553,22 @@
           },
           "why": "That is ꙗ, as in видѣвъ ꙗ, \"saw them\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §78 p.98: anaphoric pronoun dual dative има, plural dative имъ",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605293 tagged 3d---md",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'saith unto them'"
+        ],
+        "date": "2026-12-22",
+        "hash": "54de668642ce2da2"
+      }
     },
     {
       "id": "come-and-see",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Jesus says \"Come and see\" to the two. Type \"see\", the imperative of видѣти said to two.",
       "about": {
         "l": "Leb67a23259",
@@ -501,12 +588,22 @@
           "why": "That is said to more than two."
         }
       ],
-      "other": "The imperative of видѣти has -и-. Add the dual ending -та."
+      "other": "The imperative of видѣти has -и-. Add the dual ending -та.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §91 pp.130-131: imperative of class IV keeps -и- throughout, 2nd dual -та, plural -те",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), Glossar p.272 s.v. видѣти",
+          "The data: build/data/treebank (Codex Marianus, John 1): видита (marianus:605317) tagged 2dpma"
+        ],
+        "date": "2026-12-22",
+        "hash": "cc0be6e91a1bdf59"
+      }
     },
     {
       "id": "translate-come",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate the first words of verse 39: глагола има придѣта и видита.",
       "show": {
         "c": "JOHN 1",
@@ -514,14 +611,23 @@
         "ms": "marianus"
       },
       "model": "He saith unto them, Come and see.",
-      "why": "има is \"unto them\", the two. придѣта and видита are imperatives said to two. The model is the King James Version's wording."
+      "why": "има is \"unto them\", the two. придѣта and видита are imperatives said to two. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "King James Version (ebible.org, eng-kjv2006), John 1:39: 'He saith unto them, Come and see.'",
+          "The data: build/data/treebank (Codex Marianus, John 1): има 3d---md; придѣта and видита 2dpma"
+        ],
+        "date": "2026-12-22",
+        "hash": "7b530b6842a620e8"
+      }
     }
   ],
   "check": [
     {
       "id": "check-two-disciples",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"the two disciples\"?",
       "review": {
         "l": "L6c9e30a830"
@@ -547,12 +653,21 @@
           "text": "оученикома",
           "why": "That is the dative or the instrumental."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §61 p.81: рабъ dual раба, рабоу, рабома; plural раби",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605272 оученика tagged -d---mn in John 1:37"
+        ],
+        "date": "2026-12-22",
+        "hash": "6445c957e5ddc729"
+      }
     },
     {
       "id": "check-dual-ending",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Jesus asks the two чесо ищета. Which ending tells you he speaks to two?",
       "review": {
         "l": "Lb9269e4bf1"
@@ -571,12 +686,21 @@
           "text": "-ши",
           "why": "-ши is for one."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §86 and §87 pp. 117-119 (archive.org, handbuchderaltb00leskuoft, djvu text): second person endings -ши, -та and -те, and -те of the third person dual",
+          "The course data, John 1:38 in Marianus: word marianus:605295 is tagged second person dual present"
+        ],
+        "date": "2026-12-22",
+        "hash": "e36bfef44b6445d7"
+      }
     },
     {
       "id": "check-them-two",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and saw them following.\" What form is ꙗ?",
       "show": {
         "c": "JOHN 1",
@@ -616,12 +740,22 @@
           },
           "why": "That is ѩ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §78 p.98: anaphoric pronoun accusative dual masculine ꙗ",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605287 ꙗ tagged 3d---ma",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'saw them following'"
+        ],
+        "date": "2026-12-22",
+        "hash": "b6446dc61bf4d66a"
+      }
     },
     {
       "id": "check-feet",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"the two feet\", the dual of нога?",
       "review": {
         "l": "Ld8b887f4f8"
@@ -647,12 +781,21 @@
           "text": "ногама",
           "why": "That is the dative or the instrumental."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §31a p.57: the Psalter's нога, dual ноѕѣ; §58 p.79: dual -ѣ, -оу, -ама",
+          "The data: build/data/treebank (Codex Marianus, John 1): dual forms of нога outnumber plural and singular"
+        ],
+        "date": "2026-12-22",
+        "hash": "00753a174e7b870c"
+      }
     },
     {
       "id": "check-master",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Rabbi, which is to say, being interpreted, Master.\" What form is оучителю?",
       "show": {
         "c": "JOHN 1",
@@ -692,12 +835,22 @@
           },
           "why": "That is оучителꙗ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §61 p.81: vocative in -ю for soft stems (коню)",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605307 оучителю tagged vocative singular",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'Rabbi, (which is to say, being interpreted, Master,)'"
+        ],
+        "date": "2026-12-22",
+        "hash": "4aa87b4e1ccaef93"
+      }
     },
     {
       "id": "check-his-brother",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"He first findeth his own brother Simon.\" Why is it братра, the genitive's form?",
       "show": {
         "c": "JOHN 1",
@@ -724,12 +877,24 @@
           "text": "прѣжде takes the genitive.",
           "why": "Here прѣжде is \"first\", and goes with the verb."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §36 p.65: a masculine animate object takes the genitive form",
+          "Iskoni chapters 4 and 5 (content/course/04.json, 05.json): the genitive stands for a male person as object",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §85a pp.115-117: prepositions and their cases",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605360 братра tagged -s---mg",
+          "King James Version (ebible.org, eng-kjv2006), John 1:41: 'He first findeth his own brother Simon'"
+        ],
+        "date": "2026-12-22",
+        "hash": "f60fdd6dbdc0212a"
+      }
     },
     {
       "id": "check-come-and-see",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "придѣта и видита: what are they?",
       "show": {
         "c": "JOHN 1",
@@ -757,12 +922,21 @@
           "text": "Infinitives, \"to come and to see\"",
           "why": "The infinitives end in -ти."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §91 pp.130-131 (imperative) and §92 pp.131-132 (aorist dual)",
+          "The data: build/data/treebank (Codex Marianus, John 1): придѣта and видита 2dpma; придете and видѣсте 3daia"
+        ],
+        "date": "2026-12-22",
+        "hash": "a6e439c504f64072"
+      }
     },
     {
       "id": "check-unto-him",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "она же рѣсте емоу: who is емоу, \"unto him\"?",
       "show": {
         "c": "JOHN 1",
@@ -789,12 +963,21 @@
           "text": "John",
           "why": "John is not spoken to here."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605300 емоу tagged 3s---md; она (marianus:605297) nominative dual",
+          "King James Version (ebible.org, eng-kjv2006), John 1:38: 'They said unto him, Rabbi'"
+        ],
+        "date": "2026-12-22",
+        "hash": "08a39254a1f1feea"
+      }
     },
     {
       "id": "check-after-jesus",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and they followed Jesus.\" What form is исоусѣ, after по?",
       "show": {
         "c": "JOHN 1",
@@ -834,12 +1017,22 @@
           },
           "why": "Here по, \"after\", takes the locative, not the accusative."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The course data, John 1:37 and 1:42 in Marianus: word marianus:605277 is tagged locative singular, word marianus:605379 dative singular",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar pp. 315-316 (archive.org, handbuchderaltb00leskuoft, djvu text), entry по: with the locative, \"after\"",
+          "King James Version (ebible.org, eng-kjv2006, verse text), John 1:37"
+        ],
+        "date": "2026-12-22",
+        "hash": "4d1225fd6aeeacc0"
+      }
     },
     {
       "id": "check-lamb",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Behold the Lamb of God!\" Which kind of noun is агнецъ?",
       "show": {
         "c": "JOHN 1",
@@ -866,12 +1059,23 @@
           "text": "A consonant stem, like имѧ",
           "why": "A consonant stem adds a syllable, as имѧ adds -ен-."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §31b p.57: ц among the soft consonants; §58 and §62: soft-stem declension (отьць)",
+          "Iskoni chapter 9 (content/course/09.json): ц, ч, ш, ж, шт and жд are soft",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), Glossar p.265 s.v. агньць",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605265 is spelled агнецъ, with ъ at the end"
+        ],
+        "date": "2026-12-22",
+        "hash": "8c74461ece53131c"
+      }
     },
     {
       "id": "check-mother",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is the genitive of мати, \"of the mother\"?",
       "review": {
         "l": "L6d2131bbca"
@@ -897,12 +1101,21 @@
           "text": "матерь",
           "why": "That is the accusative."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §44 p.71: мати, genitive матере, accusative матерь",
+          "Iskoni chapter 10 (content/course/10.json): мати, матере, матерь"
+        ],
+        "date": "2026-12-22",
+        "hash": "5599d6d81dcccb00"
+      }
     },
     {
       "id": "check-that-day",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "день тъ, \"that day\": what is тъ?",
       "show": {
         "c": "JOHN 1",
@@ -929,7 +1142,17 @@
           "text": "\"this\", close at hand",
           "why": "That is сь."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Iskoni chapter 11 (content/course/11.json): сь, тъ, онъ point at things",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, Heidelberg 1922, page images), §77 p.97 and §78 p.98: тъ demonstrative, онъ 'that yonder'",
+          "The data: build/data/treebank (Codex Marianus, John 1): marianus:605331 тъ tagged -s---ma, agreeing with день"
+        ],
+        "date": "2026-12-22",
+        "hash": "54b9529054399b79"
+      }
     }
   ]
 }

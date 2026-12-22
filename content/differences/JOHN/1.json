@@ -13,7 +13,17 @@
         "t": "sound",
         "text": "The same word, \"in\", here \"on\". Codex Marianus writes вь for въ; today's text has во, with the short vowel as a full о.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605244 spelled вь, reading form въ; today's word 1 (JOHN.1.35:1) во",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17: strong ъ became о",
+            "Story section (content/story.json) 'sounds': ъ and ь dropped or became full vowels"
+          ],
+          "date": "2026-12-22",
+          "hash": "8d730349a671ad1a"
+        }
       },
       {
         "n": [
@@ -25,7 +35,16 @@
         "t": "sound",
         "text": "The same word, \"next\", as in \"the next day\". Today's text writes ї for the old ѣ, and й at the end.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605245 оутрѣи; today's word 2 (JOHN.1.35:2) has ї for ѣ and й at the end",
+            "Story section (content/story.json) 'sounds'"
+          ],
+          "date": "2026-12-22",
+          "hash": "7c8ac338f1a778de"
+        }
       },
       {
         "n": [],
@@ -35,7 +54,18 @@
         "t": "text",
         "text": "The old text has день, \"day\": \"on the next day\". Today's text leaves it out, as the Greek shown beside the verse does: Τῇ ἐπαύριον, \"on the morrow\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605247 день left unpaired",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): Τῇ ἐπαύριον, with no word for day",
+            "Story section (content/story.json) 'revisions': the books corrected against the Greek",
+            "King James Version (ebible.org), John 1:35: 'the next day'"
+          ],
+          "date": "2026-12-22",
+          "hash": "cd78bc43b7e0f912"
+        }
       },
       {
         "n": [
@@ -45,7 +75,16 @@
           "marianus:605248"
         ],
         "is": "ki",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'ki', which fits them",
+            "Data check: none of the 88249 words of build/data/ponomar/elis writes ы after г, к or х"
+          ],
+          "date": "2026-12-22",
+          "hash": "b7bb752fc423602a"
+        }
       },
       {
         "n": [
@@ -57,7 +96,17 @@
         "t": "forms",
         "text": "The same form, the imperfect, \"he stood\". Today's text has the shorter ending, -ѧше for the old -ꙗаше.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605249 стоꙗаше and today's word 5 both tagged 3siia",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §94: imperfect in -ꙗаше",
+            "Alipiy (Gamanovich), Грамматика церковно-славянского языка (azbyka.ru), §87: church imperfect with the contracted suffix -ѧх-"
+          ],
+          "date": "2026-12-22",
+          "hash": "fb59bdfb69db7a96"
+        }
       },
       {
         "n": [
@@ -69,7 +118,16 @@
         "t": "sound",
         "text": "The same name, John. Codex Marianus writes иоань, with о, one н and ь at the end; today's text has ѡ and two н, as Greek has ω and νν in Ἰωάννης, and ъ at the end.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605250 иоань; today's word 6 with ѡ, two н and final ъ",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): Ἰωάννης"
+          ],
+          "date": "2026-12-22",
+          "hash": "fd28b97a28c1ecd9"
+        }
       },
       {
         "n": [
@@ -81,7 +139,16 @@
           "marianus:605255"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "894571533067b0d3"
+        }
       },
       {
         "n": [
@@ -91,7 +158,15 @@
           "marianus:605253"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'ot', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "0c64e04a090abad8"
+        }
       },
       {
         "n": [
@@ -101,7 +176,16 @@
           "marianus:605254"
         ],
         "is": "kamora",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'kamora', which fits them",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 2, I.1: the kamora on dual and plural forms"
+          ],
+          "date": "2026-12-22",
+          "hash": "56f3a0a29049b4a0"
+        }
       },
       {
         "n": [
@@ -111,7 +195,15 @@
           "marianus:605256"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jers', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "0146bb78b1445c11"
+        }
       }
     ],
     "JOHN 1.36": [
@@ -129,7 +221,16 @@
           "marianus:605265"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "875f7bfdc8aa5385"
+        }
       },
       {
         "n": [
@@ -141,7 +242,17 @@
         "t": "forms",
         "text": "Two forms of \"to see\". The old оузьрѣ is the aorist, \"he saw\"; today's ᲂу҆зрѣ́въ is a participle, \"having seen\", like the Greek ἐμβλέψας shown beside the verse.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605259 оузьрѣ tagged aorist 3saia; today's word 2 tagged past active participle -supamn-si",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): ἐμβλέψας, a participle",
+            "Story section (content/story.json) 'revisions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "8c49004c7760f842"
+        }
       },
       {
         "n": [
@@ -151,7 +262,16 @@
           "marianus:605260"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jesus', which fits them",
+            "The common note's own fault (its story link) is failed under common:jesus"
+          ],
+          "date": "2026-12-22",
+          "hash": "653914c2bd34c3c8"
+        }
       },
       {
         "n": [
@@ -163,7 +283,17 @@
         "t": "sound",
         "text": "The same form, \"coming\". Today's text writes ꙋ for the old nasal ѫ, and щ where the edition has ш and т.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605261 грѧдѫшта, reading form with шт; today's word 4 with ꙋ and щ",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.18 (item 3: ѫ became у) and p.21 (item 14: щ for шт)",
+            "Story section (content/story.json) 'sounds': the nasal vowels"
+          ],
+          "date": "2026-12-22",
+          "hash": "c9d5b3f84575c57f"
+        }
       },
       {
         "n": [
@@ -173,7 +303,15 @@
           "marianus:605266"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'titlo', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "ba8a8785fceffb1c"
+        }
       }
     ],
     "JOHN 1.37": [
@@ -189,7 +327,16 @@
           "marianus:605275"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "9baa5fec3d1251ae"
+        }
       },
       {
         "n": [
@@ -199,7 +346,17 @@
           "marianus:605269"
         ],
         "is": "sta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'sta', which fits them",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §87 and §92: 3rd dual -сте",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, tables 10-11: 3rd dual -ста"
+          ],
+          "date": "2026-12-22",
+          "hash": "e17ae0e41d55cd03"
+        }
       },
       {
         "n": [
@@ -213,7 +370,17 @@
         "t": "forms",
         "text": "Two cases of \"him speaking\". The old и and глаголѫштъ are accusative; today's є҆го̀ and глаго́лющаго are genitive, as the Greek shown beside the verse has αὐτοῦ and λαλοῦντος. Today's participle also has the long ending.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605270 и and 605273 глаголѫштъ tagged accusative; today's words 3 and 6 tagged genitive, the participle long (-sppamg-wi)",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): αὐτοῦ ... λαλοῦντος",
+            "Story section (content/story.json) 'revisions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "fe94e5ff5e3286fe"
+        }
       },
       {
         "n": [
@@ -223,7 +390,16 @@
           "marianus:605272"
         ],
         "is": "kamora",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'kamora', which fits them",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 8, table 20: раба̀ singular against раба̑ dual"
+          ],
+          "date": "2026-12-22",
+          "hash": "df413f9a0bba7712"
+        }
       },
       {
         "n": [
@@ -233,7 +409,16 @@
           "marianus:605277"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jesus', which fits them",
+            "The common note's own fault is failed under common:jesus"
+          ],
+          "date": "2026-12-22",
+          "hash": "4f69817b462e675a"
+        }
       },
       {
         "n": [
@@ -243,7 +428,17 @@
           "marianus:605278"
         ],
         "is": "osta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'osta', which fits them",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132: simple aorist dual -ете; II B aorist on -о-",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, table 11: плето́ста"
+          ],
+          "date": "2026-12-22",
+          "hash": "3abd774529cd03e7"
+        }
       }
     ],
     "JOHN 1.38": [
@@ -258,7 +453,17 @@
         "t": "sound",
         "text": "The same form, \"having turned\". The old text puts же between the verb and сѧ; today's writes сѧ on the verb, and щ where the edition has ш and т.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605280 обраштъ, 605281 же, 605282 сѧ; today's word 1 writes сѧ on the participle and щ",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.21 item 14: щ in church reading where the old texts have шт",
+            "Story section (content/story.json) 'sounds'"
+          ],
+          "date": "2026-12-22",
+          "hash": "c1f40c4ae7ab2537"
+        }
       },
       {
         "n": [
@@ -268,7 +473,16 @@
           "marianus:605283"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jesus', which fits them",
+            "The common note's own fault is failed under common:jesus"
+          ],
+          "date": "2026-12-22",
+          "hash": "00cdf84d3bbcc082"
+        }
       },
       {
         "n": [
@@ -296,7 +510,16 @@
           "marianus:605310"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "c4fe6d7c81d953dd"
+        }
       },
       {
         "n": [
@@ -308,7 +531,17 @@
         "t": "sound",
         "text": "The same word, \"them\", in the dual, for the two disciples. Today's text writes ѧ for the old ꙗ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605287 ꙗ tagged 3d---ma; today's word 6 the same form with ѧ",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §78 p.98: accusative dual ꙗ",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.19 item 4 and following: ꙗ and ѧ in the two languages"
+          ],
+          "date": "2026-12-22",
+          "hash": "9f6e470c6e51e3d3"
+        }
       },
       {
         "n": [
@@ -320,7 +553,17 @@
         "t": "sound",
         "text": "The same form, \"following\", literally \"going\", in the dual. Today's text writes ꙋ for the old nasal ѫ, щ where the edition has ш and т, and the kamora ̑ over the dual.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605290 идѫшта tagged -dppama-si; today's word 9 with ꙋ, щ and the kamora",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 2, I.1: the kamora",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.18 item 3 and p.21 item 14"
+          ],
+          "date": "2026-12-22",
+          "hash": "05b0fb7398d6edc8"
+        }
       },
       {
         "n": [
@@ -332,7 +575,15 @@
           "marianus:605307"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'titlo', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "766e5a08c653da0e"
+        }
       },
       {
         "n": [
@@ -342,7 +593,17 @@
           "marianus:605299"
         ],
         "is": "sta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'sta', which fits them",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92: s-aorist 3rd dual -сте",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5: 3rd dual -ста"
+          ],
+          "date": "2026-12-22",
+          "hash": "cb20f9c1d3e9c69b"
+        }
       },
       {
         "n": [
@@ -354,7 +615,16 @@
         "t": "marks",
         "text": "The same word, Rabbi. The old text has the mark ꙿ between the two в; today's writes і at the end and marks the stress.",
         "story": "marks",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605301 spelled равꙿви, with ꙿ between the two в; today's word 18 ends in і and is accented",
+            "Story section (content/story.json) 'marks'"
+          ],
+          "date": "2026-12-22",
+          "hash": "66b58df0d1f9cfd3"
+        }
       },
       {
         "n": [
@@ -367,7 +637,17 @@
         "t": "sound",
         "text": "The same form, \"is said\". Today's text writes сѧ on the verb, and leaves out the ъ before it.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605304 глаголетъ and 605305 сѧ; today's word 20 writes сѧ on the verb without ъ",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17: weak ъ dropped",
+            "Story section (content/story.json) 'sounds'"
+          ],
+          "date": "2026-12-22",
+          "hash": "2ed47fef899d1509"
+        }
       },
       {
         "n": [
@@ -377,7 +657,15 @@
           "marianus:605306"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jers', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "eeef2f0c28ba440e"
+        }
       },
       {
         "n": [
@@ -387,7 +675,15 @@
           "marianus:605309"
         ],
         "is": "where",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'where', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "521d2d1b067c1e84"
+        }
       }
     ],
     "JOHN 1.39": [
@@ -399,7 +695,17 @@
         "t": "text",
         "text": "Today's text begins the verse with И҆, \"and\", which the old text and the Greek shown beside the verse don't have.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: today's word 1 (JOHN.1.39:1) unpaired; the Marianus verse begins with глагола",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): Λέγει αὐτοῖς, with no καί",
+            "Story section (content/story.json) 'revisions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "ecc3d0613e498b15"
+        }
       },
       {
         "n": [
@@ -409,7 +715,15 @@
           "marianus:605312"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'titlo', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "76f63c98e4089a89"
+        }
       },
       {
         "n": [
@@ -437,7 +751,16 @@
           "marianus:605335"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "06abe089e570929e"
+        }
       },
       {
         "n": [
@@ -449,7 +772,19 @@
         "t": "forms",
         "text": "Two forms of \"come\", said to two: the old imperative ends in -ѣта, and today's in -ита. Today's text also writes прїи-, with і before и, where the old text has при-.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The treebank's John 1:39 in Marianus, word marianus:605315 (imperative, second person dual), and today's word 4, JOHN.1.39:4",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §91 pp. 130-131 (archive.org, handbuchderaltb00leskuoft, djvu text): the vowel of the old imperative outside the singular",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §93 with its note (azbyka.ru): the old suffix -ѣ- in the dual and plural, and today's -и-",
+            "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 13, table 37: the dual of the imperative in -ита",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §2, point 4 (azbyka.ru): ї is written before vowels"
+          ],
+          "date": "2026-12-22",
+          "hash": "0514bc29cc8324ca"
+        }
       },
       {
         "n": [
@@ -459,7 +794,17 @@
           "marianus:605319"
         ],
         "is": "osta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'osta', which fits them",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, table 11"
+          ],
+          "date": "2026-12-22",
+          "hash": "edc8d8a3e9a45f7a"
+        }
       },
       {
         "n": [
@@ -471,7 +816,16 @@
         "t": "text",
         "text": "The word же, \"and, then\", stands in another place: after \"they came\" in the old text, and after \"it was\" in today's.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605320 же follows придете (605319); today's word 19 follows today's word 18",
+            "Story section (content/story.json) 'revisions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "1160ec992ebe1b67"
+        }
       },
       {
         "n": [
@@ -481,7 +835,17 @@
           "marianus:605322"
         ],
         "is": "sta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'sta', which fits them",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5"
+          ],
+          "date": "2026-12-22",
+          "hash": "945272a7a973a0b8"
+        }
       },
       {
         "n": [
@@ -491,7 +855,15 @@
           "marianus:605323"
         ],
         "is": "where",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'where', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "58fed540e4911fa9"
+        }
       },
       {
         "n": [
@@ -503,7 +875,17 @@
         "t": "forms",
         "text": "The same form, the imperfect, \"he dwelt\". Today's text has the shorter ending, -ѧше for the old -ѣаше.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605324 живѣаше and today's word 11 both tagged 3siia",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §94: imperfect in -ѣаше",
+            "Alipiy (Gamanovich), Грамматика церковно-славянского языка (azbyka.ru), §87: church imperfect with the suffix -ѧх-"
+          ],
+          "date": "2026-12-22",
+          "hash": "f7c7db7c388a1fe5"
+        }
       },
       {
         "n": [
@@ -515,7 +897,18 @@
         "t": "forms",
         "text": "The same form, \"they two abode\", with two endings: the old -сте, and today's -ста. Today's text also writes е for the old ѣ after р, and puts the word after оу него, \"with him\".",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605327 прѣбꙑсте precedes оу него (605328-605329); today's word 15 follows today's words 13-14, with е after р",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92: 3rd dual -сте",
+            "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5: 3rd dual -ста",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.19 item 5: ѣ read as е in church reading"
+          ],
+          "date": "2026-12-22",
+          "hash": "f78bb41a1cbb6b42"
+        }
       },
       {
         "n": [
@@ -527,7 +920,17 @@
         "t": "forms",
         "text": "Two forms of \"that\": the old short тъ, and today's то́й, with и added at the end.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605331 тъ; today's word 17 tagged the same dictionary word тъ",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §77 p.97: тъ",
+            "Iskoni chapter 11 (content/course/11.json): today's text adds и to тъ"
+          ],
+          "date": "2026-12-22",
+          "hash": "112224c7b5ab2446"
+        }
       },
       {
         "n": [
@@ -539,7 +942,17 @@
         "t": "words",
         "text": "Two words for \"hour\", Greek ὥρα: the old година, and today's ча́съ.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605333 година and today's word 20 (tagged часъ) both stand for ὥρα",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar p.280 s.v. година and p.347 s.v. часъ",
+            "Story section (content/story.json) 'revisions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "f6e7722e83c99b12"
+        }
       },
       {
         "n": [
@@ -551,7 +964,18 @@
         "t": "words",
         "text": "Two numbers. The old text has девѧтаꙗ, \"the ninth\"; today's has десѧ́тый, \"the tenth\", as the Greek shown beside the verse has δεκάτη. The old word is feminine, with година; today's is masculine, with ча́съ.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605336 девѧтаꙗ (feminine, with година); today's word 22 tagged десѧтъ, masculine, with today's word 20",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): ὥρα ἦν ὡς δεκάτη",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar p.283 s.v. девѧтъ: ordinal",
+            "Story section (content/story.json) 'revisions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "a6c6f79de8c19e2e"
+        }
       }
     ],
     "JOHN 1.40": [
@@ -569,7 +993,16 @@
           "marianus:605352"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "7f5a52314df0baf8"
+        }
       },
       {
         "n": [
@@ -581,7 +1014,17 @@
         "t": "forms",
         "text": "Two forms of the name Andrew. The old аньдрѣа ends in -а, as Greek Ἀνδρέας does; today's а҆ндре́й ends in -ей.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605340 аньдрѣа; today's word 3 ends in -ей; same dictionary word",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): Ἀνδρέας",
+            "Story section (content/story.json) 'recensions'"
+          ],
+          "date": "2026-12-22",
+          "hash": "f831d83f31352ed7"
+        }
       },
       {
         "n": [
@@ -591,7 +1034,15 @@
           "marianus:605341"
         ],
         "is": "brother",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'brother', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "6cd644a44581e311"
+        }
       },
       {
         "n": [
@@ -601,7 +1052,15 @@
           "marianus:605342"
         ],
         "is": "simon",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'simon', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "016ca648dd0e3f3e"
+        }
       },
       {
         "n": [
@@ -613,7 +1072,15 @@
           "marianus:605349"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'ot', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "f1c06efa9d2a9d7f"
+        }
       },
       {
         "n": [
@@ -625,7 +1092,17 @@
         "t": "sound",
         "text": "The same form, \"of the two\", the genitive of оба. Today's text writes ю for the old nasal ѭ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605347 обоѭ tagged -d---qg; today's word 9 with ю",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §77 p.97: оба, genitive dual обою",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.18 item 3 onward: the nasal letters"
+          ],
+          "date": "2026-12-22",
+          "hash": "e9acaecb23a835a1"
+        }
       },
       {
         "n": [
@@ -637,7 +1114,15 @@
           "marianus:605355"
         ],
         "is": "dualpart",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'dualpart', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "c010b7f014044daf"
+        }
       },
       {
         "n": [
@@ -649,7 +1134,16 @@
         "t": "sound",
         "text": "The same name, John, in the genitive. Today's text writes ѡ and two н, as Greek has ω and νν in Ἰωάννης; the old text has о and one н.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605350 иоана; today's word 12 with ѡ and two н",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): Ἰωάννου, from Ἰωάννης"
+          ],
+          "date": "2026-12-22",
+          "hash": "9e73a124b1b550e0"
+        }
       },
       {
         "n": [
@@ -659,7 +1153,15 @@
           "marianus:605354"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'instr', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "4f26cb2655a6800b"
+        }
       }
     ],
     "JOHN 1.41": [
@@ -681,7 +1183,16 @@
           "marianus:605370"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "5481bd6619d55bf2"
+        }
       },
       {
         "n": [
@@ -691,7 +1202,15 @@
           "marianus:605358"
         ],
         "is": "sei",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'sei', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "bf4f2e2718aa7887"
+        }
       },
       {
         "n": [
@@ -701,7 +1220,15 @@
           "marianus:605359"
         ],
         "is": "pre",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'pre', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "d82f31e4e25fd19e"
+        }
       },
       {
         "n": [
@@ -711,7 +1238,15 @@
           "marianus:605360"
         ],
         "is": "brother",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'brother', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "cd57880cf0fd1c1f"
+        }
       },
       {
         "n": [
@@ -721,7 +1256,15 @@
           "marianus:605362"
         ],
         "is": "simon",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'simon', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "0018297883a08c10"
+        }
       },
       {
         "n": [
@@ -733,7 +1276,17 @@
         "t": "forms",
         "text": "Two forms of \"we have found\". The old обрѣтомъ is the older aorist, without -х-; today's ѡ҆брѣто́хомъ has it.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605367 обрѣтомъ and today's word 10 both tagged 1paia",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132 (simple aorist -омъ, II B -охомъ) and §93 p.133 (Mar. and Psalt. lack II B)",
+            "Alipiy (Gamanovich), Грамматика церковно-славянского языка (azbyka.ru), §86 note 1: forms with -ох- called of newer formation"
+          ],
+          "date": "2026-12-22",
+          "hash": "7433adf43a9a376c"
+        }
       },
       {
         "n": [
@@ -745,7 +1298,17 @@
         "t": "sound",
         "text": "The same name, the Messias, as the object. Today's text writes two с, as the Greek shown beside the verse has σσ, і for и, and ю for the old nasal ѭ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605368 месиѭ; today's word 11 with two с, і and ю",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): τὸν μεσσιαν",
+            "Story section (content/story.json) 'sounds'"
+          ],
+          "date": "2026-12-22",
+          "hash": "742cf69b842997e7"
+        }
       },
       {
         "n": [
@@ -755,7 +1318,15 @@
           "marianus:605371"
         ],
         "is": "est",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'est', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "78a8e6391aa382ab"
+        }
       },
       {
         "n": [
@@ -765,7 +1336,15 @@
           "marianus:605372"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jers', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "58e6428f97327cd1"
+        }
       },
       {
         "n": [
@@ -775,7 +1354,15 @@
           "marianus:605373"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'titlo', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "2e83183c68594a96"
+        }
       }
     ],
     "JOHN 1.42": [
@@ -805,7 +1392,16 @@
           "marianus:605401"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'accents', which fits them",
+            "The spellings: today's words differ from the old only by accents and breathings"
+          ],
+          "date": "2026-12-22",
+          "hash": "3305c591966dfa0a"
+        }
       },
       {
         "n": [
@@ -817,7 +1413,17 @@
         "t": "forms",
         "text": "The same word, \"him\", as the object. The old и is its own accusative form; today's є҆го̀ is the genitive, which stands for the object when it is a person.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605377 и tagged accusative; today's word 3 tagged genitive",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §36 p.65: the genitive for a masculine animate object",
+            "Iskoni chapters 4 and 5: the genitive standing for a male object"
+          ],
+          "date": "2026-12-22",
+          "hash": "d1e56fe084319849"
+        }
       },
       {
         "n": [
@@ -827,7 +1433,15 @@
           "marianus:605378"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jers', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "a40dde9a2171a9e8"
+        }
       },
       {
         "n": [
@@ -839,7 +1453,16 @@
           "marianus:605385"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'jesus', which fits them",
+            "The common note's own fault is failed under common:jesus"
+          ],
+          "date": "2026-12-22",
+          "hash": "1940cd914cbebdfe"
+        }
       },
       {
         "n": [
@@ -851,7 +1474,17 @@
         "t": "sound",
         "text": "The same form, \"having looked\". Today's text writes о for the ъ of въз-, and doubles з where the old text has з and the short vowel ъ after it.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605381 възърѣвъ; today's word 6 with о for the ъ of the prefix and double з",
+            "Izotov, Старославянский и церковнославянский языки (fonetika.philol.msu.ru stsl_csl_web.pdf), p.17: strong ъ became о, weak ъ dropped",
+            "Story section (content/story.json) 'sounds'"
+          ],
+          "date": "2026-12-22",
+          "hash": "35e73c371306a7b0"
+        }
       },
       {
         "n": [
@@ -864,7 +1497,16 @@
         "t": "marks",
         "text": "The same words, на нь, \"upon him\", which today's text writes as one, with one accent.",
         "story": "marks",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605383 на and 605384 нь paired with the single today's word 8, which carries one accent",
+            "Story section (content/story.json) 'marks'"
+          ],
+          "date": "2026-12-22",
+          "hash": "4c3b09e66e394945"
+        }
       },
       {
         "n": [
@@ -874,7 +1516,15 @@
           "marianus:605390"
         ],
         "is": "simon",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'simon', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "a28e0e4b4ab1ff48"
+        }
       },
       {
         "n": [
@@ -886,7 +1536,18 @@
         "t": "marks",
         "text": "The same word, \"of Jona\", an adjective made from the name. Today's text writes і҆ѡ́- at the start, as Greek has Ἰω- in Ἰωνᾶ.",
         "story": "alphabets",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605392 ионинъ; today's word 15 begins with і and ѡ",
+            "The Greek text shown beside the verse (build/data/public/text/JOHN/1.json, Antoniades): Σίμων ὁ υἱὸς Ἰωνᾶ",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), Glossar p.291 s.v. ионинъ: possessive adjective of the name",
+            "Story section (content/story.json) 'alphabets'"
+          ],
+          "date": "2026-12-22",
+          "hash": "39b1e3d79ab9c809"
+        }
       },
       {
         "n": [
@@ -897,7 +1558,15 @@
           "marianus:605396"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: the paired words are an instance of the common note 'sia', which fits them"
+          ],
+          "date": "2026-12-22",
+          "hash": "a64f42ee1ee6c8aa"
+        }
       },
       {
         "n": [
@@ -910,7 +1579,17 @@
         "t": "sound",
         "text": "The same form, \"is interpreted\". Today's text leaves out the short vowel ъ, writes е for the second а, and writes сѧ on the verb.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus tokens (build/data/treebank/old/JOHN/1.json) and today's words (build/data/ponomar/elis JOHN 1) with their pairs in data-src/treebank/today/JOHN/1.json: Marianus 605399 съказаатъ and 605400 сѧ; today's word 20 without ъ, with е, and сѧ on the verb",
+            "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §133 p.161: Marianus writes -аатъ for -аѥтъ in the 3rd singular",
+            "Story section (content/story.json) 'sounds'"
+          ],
+          "date": "2026-12-22",
+          "hash": "22e35d216f65e6c0"
+        }
       }
     ]
   }

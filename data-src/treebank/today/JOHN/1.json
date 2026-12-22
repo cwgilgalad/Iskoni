@@ -168,7 +168,17 @@
           "m": "-d---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit against the treebank's John 1:35 in Marianus (words 605244 to 605256) and the 11 words of today's verse: each word is in one pair, and the old word 605247 has none in today's text",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), the introduction, on how the older spelling changed, (azbyka.ru): ы after к gave way to и in the 16th century, a regular sound change (today's word 4)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §87 (azbyka.ru): the imperfect (today's word 5)"
+        ],
+        "date": "2026-12-22",
+        "hash": "ff9093b73fae02c4"
+      }
     },
     "JOHN 1.36": {
       "pairs": [
@@ -287,7 +297,16 @@
           "m": "-s---mnpsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: data-src/treebank/today/JOHN/1.json pairs and tags, read against today's words in build/data/ponomar/elis JOHN 1 and the Marianus tokens in build/data/treebank/old/JOHN/1.json: 8 today's words paired with marianus:605258-605266; today's word 2 (JOHN.1.36:2) tagged as a past active participle, nominative (-supamn-si), against the old aorist, typed forms; the other tags match their pairs",
+          "The Greek text shown beside John 1:36: ἐμβλέψας, a participle"
+        ],
+        "date": "2026-12-22",
+        "hash": "91b023956df95ceb"
+      }
     },
     "JOHN 1.37": {
       "pairs": [
@@ -434,7 +453,18 @@
           "m": "3daia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: data-src/treebank/today/JOHN/1.json pairs and tags, read against today's words in build/data/ponomar/elis JOHN 1 and the Marianus tokens in build/data/treebank/old/JOHN/1.json: 10 today's words paired with marianus:605268-605278; today's words 3 and 6 (JOHN.1.37:3, JOHN.1.37:6) tagged genitive, the participle in the long form (-sppamg-wi), as forms against the old accusatives; today's words 2 and 10 tagged aorist 3rd dual",
+          "The Greek text shown beside John 1:37: αὐτοῦ ... λαλοῦντος, genitives",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132: simple aorist dual -ете, s-aorist dual -сте",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, tables 10-11: aorist 3rd dual masculine -ста and -оста"
+        ],
+        "date": "2026-12-22",
+        "hash": "3f6dadc4804a39cc"
+      }
     },
     "JOHN 1.38": {
       "pairs": [
@@ -779,7 +809,17 @@
           "m": "2spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: data-src/treebank/today/JOHN/1.json pairs and tags, read against today's words in build/data/ponomar/elis JOHN 1 and the Marianus tokens in build/data/treebank/old/JOHN/1.json: 24 today's words paired with marianus:605280-605310; today's words 1 and 20 (JOHN.1.38:1, JOHN.1.38:20) each take two old tokens (verb and сѧ) and are tagged by the verb; today's word 6 (JOHN.1.38:6) tagged accusative dual, word 11 dative dual, word 13 2nd person dual present, word 14 nominative dual, word 16 aorist 3rd dual, word 23 tagged with the dictionary word къде",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §78 p.98: anaphoric pronoun dual: accusative masculine ꙗ, dative има",
+          "Pletneva and Kravetsky, Церковнославянский язык (azbyka.ru load-chapter/25457/0), Урок 5, tables 10-11: aorist 3rd dual masculine -ста"
+        ],
+        "date": "2026-12-22",
+        "hash": "0c5504ab649bcc69"
+      }
     },
     "JOHN 1.39": {
       "pairs": [
@@ -1097,7 +1137,19 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit against the treebank's John 1:39 in Marianus (words 605312 to 605336) and the 22 words of today's verse: each word is in one pair or stands alone, as the texts do",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §93 with its note (azbyka.ru): the imperative of two, old and new (today's word 4)",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 5, tables 10 and 11, and урок 13, table 37: the aorist and the imperative of two (today's words 4, 6, 7, 9 and 15)",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2, table 4, and Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): бѣ as an aorist (today's word 18)",
+          "The Greek of John 1:39 beside the verse: δεκάτη, the tenth (today's word 22)"
+        ],
+        "date": "2026-12-22",
+        "hash": "36191742fa8b8170"
+      }
     },
     "JOHN 1.40": {
       "pairs": [
@@ -1328,7 +1380,18 @@
           "m": "-dupamg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit against the treebank's John 1:40 in Marianus (words 605338 to 605355) and the 16 words of today's verse: each word is in one pair, and every tag names the same word and form as its pair",
+          "Плетнева и Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), урок 2, table 4: бѣ as the aorist of the verb \"to be\" (today's word 1)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §81 (azbyka.ru): the same aorist",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §98 (azbyka.ru): the genitive dual of the active participle (today's words 10 and 16)"
+        ],
+        "date": "2026-12-22",
+        "hash": "7e98354b7f1bc908"
+      }
     },
     "JOHN 1.41": {
       "pairs": [
@@ -1545,7 +1608,16 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: data-src/treebank/today/JOHN/1.json pairs and tags, read against today's words in build/data/ponomar/elis JOHN 1 and the Marianus tokens in build/data/treebank/old/JOHN/1.json: 15 today's words paired with marianus:605357-605373; today's word 10 (JOHN.1.41:10) tagged aorist 1st plural, typed forms against the old aorist without -х-; the other tags match their pairs",
+          "Leskien, Handbuch der altbulgarischen Sprache (archive.org handbuchderaltb00leskuoft, 1922), §92 pp.131-132 and §93 p.133: simple aorist and the -охъ aorist"
+        ],
+        "date": "2026-12-22",
+        "hash": "85e934305de4f665"
+      }
     },
     "JOHN 1.42": {
       "pairs": [
@@ -1849,7 +1921,16 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: data-src/treebank/today/JOHN/1.json pairs and tags, read against today's words in build/data/ponomar/elis JOHN 1 and the Marianus tokens in build/data/treebank/old/JOHN/1.json: 21 today's words paired with marianus:605375-605401; today's word 3 (JOHN.1.42:3) tagged genitive for the old accusative; today's word 8 (JOHN.1.42:8) takes two old tokens and carries the preposition's tag; today's words 17 and 20 take verb plus сѧ and are tagged by the verb",
+          "The Greek text shown beside John 1:42 (build/data/public/text/JOHN/1.json)"
+        ],
+        "date": "2026-12-22",
+        "hash": "6a9b478c2779b5fe"
+      }
     }
   }
 }
