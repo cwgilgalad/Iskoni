@@ -186,7 +186,16 @@
           "marianus:593002"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/differences/common.json, note accents",
+            "The data: Marianus хлѣбъ, нашъ, намъ, день beside today's words 1, 2, 5 and 8 of LUKE 11.3, alike but for accents"
+          ],
+          "date": "2026-12-22",
+          "hash": "16e3f14fa2f732aa"
+        }
       },
       {
         "n": [
@@ -199,7 +208,18 @@
         "text": "The same word, \"daily\". Today's text writes ꙋ for the old nasal ѫ, and leaves out the short vowel that speech lost. It has this word in Matthew's prayer too.",
         "more": "Codex Zographensis has another word in Matthew, настоѩшт ([Matthew 6:11](read:MATT.6.11@zogr)).",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/story.json, section sounds: the nasal ѫ and the short vowels changed in later speech",
+            "content/course/01.json: church щ for the old шт",
+            "The data: Marianus насѫштънꙑ beside today's word 3; the same word is today's word 3 of MATT 6.11, where Zographensis has настоѩшт",
+            "Leskien, Handbuch (1922), Glossar p. 305 s.v. насѫщьнъ (archive.org, handbuchderaltb00leskuoft, djvu text): daily"
+          ],
+          "date": "2026-12-22",
+          "hash": "db56c21edf1d040d"
+        }
       },
       {
         "n": [
@@ -211,7 +231,19 @@
         "t": "words",
         "text": "Two verbs for giving again and again, as the Greek δίδου says: the old даи, from даꙗти, and today's подава́й, \"hand out, give\". Matthew's prayer asks for one gift, \"this day\", with another verb in both texts: даждь, да́ждь.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), Glossar p. 282 s.v. дати, даꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): дати to give, § 141; даꙗти its imperfective",
+            "Срезневский, Материалы для словаря древнерусского языка, т. 2, стб. 1031–1032 s.v. подаꙗти (archive.org text): to give, to hand",
+            "The data: даи for δίδου at LUKE 11.3 marianus; даждь for δὸς at MATT 6.11 zogr beside today's word 4 of that verse",
+            "King James Version (ebible.org eng-kjv2006), Matthew 6:11: \"Give us this day\"",
+            "content/story.json, section revisions"
+          ],
+          "date": "2026-12-22",
+          "hash": "368893cae98e29b5"
+        }
       },
       {
         "n": [
@@ -223,7 +255,18 @@
         "t": "sound",
         "text": "The same word, \"every\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition prints ѣ. Glagolitic has one letter for both yat and ya.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §20 p. 39 (archive.org, handbuchderaltb00leskuoft, djvu text): Glagolitic writes ѣ and ja with one sign, printed ѣ",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѧ read я",
+            "content/story.json, section sounds",
+            "The data: Marianus вьсѣкъ beside today's word 7"
+          ],
+          "date": "2026-12-22",
+          "hash": "7539cb67fb4050e8"
+        }
       }
     ],
     "LUKE 11.4": [
@@ -257,7 +300,16 @@
           "marianus:593026"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/differences/common.json, note accents, with its list of letter shapes",
+            "The data: the twelve Marianus words of the group beside today's words 1, 2, 3, 5, 6, 7, 8, 12, 13, 16, 18 and 20 of LUKE 11.4, alike but for accents, breathings, ѡ for о, ꙋ for оу and ї for и before a vowel"
+          ],
+          "date": "2026-12-22",
+          "hash": "0985aed43bc36500"
+        }
       },
       {
         "n": [
@@ -269,7 +321,18 @@
         "t": "sound",
         "text": "The same form, \"sins\" as the object, in another spelling: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Alipij (Gamanovich), Grammatika tserkovnoslavyanskogo yazyka, §8 г (in today's Church Slavonic г, к, х combine with и where the old language had ы, e.g. the accusative plural дꙋхи for дꙋхы) and the Введение (ы after г, к, х began to give way to и in the 16th century) (azbyka.ru, text read from check-12 download)",
+            "Data: marianus:593007 грѣхꙑ, accusative plural of грѣхъ, Greek ἁμαρτίας, paired with today's word 4, LUKE.11.4:4, tagged the same accusative plural; type sound",
+            "Data: today's text (Elizabeth Bible, build/data/ponomar/elis), all 88,249 words scanned: none writes ы after г, к or х",
+            "Story section recensions (content/story.json): scribes fitted spelling to their own speech, and today's books grew out of the Russian recension"
+          ],
+          "date": "2026-12-22",
+          "hash": "9f2260711d0cd087"
+        }
       },
       {
         "n": [
@@ -281,7 +344,18 @@
         "t": "sound",
         "text": "The same form, \"we forgive\". The edition prints ѣ for the Glagolitic letter that stands for both yat and ya; today's text writes ѧ, said ya.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §20 p. 39 (archive.org, handbuchderaltb00leskuoft, djvu text): Glagolitic writes ѣ and ja with one sign, printed ѣ; its example is оставлꙗти",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѧ read я",
+            "The data: оставлѣемъ, 1st plural present, beside today's word 9, tagged the same",
+            "King James Version (ebible.org eng-kjv2006), Luke 11:4: \"for we also forgive\""
+          ],
+          "date": "2026-12-22",
+          "hash": "085c7b7ec85fb403"
+        }
       },
       {
         "n": [
@@ -293,7 +367,18 @@
         "t": "sound",
         "text": "The same form, \"to every one\". Today's text leaves out the short vowel ь, writes ѧ for the Glagolitic letter that the edition prints as ѣ, and ꙋ for оу.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §20 p. 39 (archive.org, handbuchderaltb00leskuoft, djvu text): Glagolitic writes ѣ and ja with one sign, printed ѣ",
+            "content/differences/common.json, note accents: ꙋ for оу",
+            "content/story.json, section sounds",
+            "The data: вьсѣкомоу, dative singular, beside today's word 10"
+          ],
+          "date": "2026-12-22",
+          "hash": "2060168ecbb283e2"
+        }
       },
       {
         "n": [
@@ -303,7 +388,17 @@
           "marianus:593015"
         ],
         "is": "liquid",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/differences/common.json, note liquid (checked in this round)",
+            "Leskien, Handbuch (1922), §19 II pp. 34–36 (archive.org, handbuchderaltb00leskuoft, djvu text): лъ between consonants in the old manuscripts",
+            "The data: длъжьникоу beside today's word 11, both dative singular"
+          ],
+          "date": "2026-12-22",
+          "hash": "1bb18a65b2480b60"
+        }
       },
       {
         "n": [
@@ -317,7 +412,17 @@
           "marianus:593025"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/differences/common.json, note jers",
+            "Алипий, Грамматика церковно-славянского языка, §10, 2) (azbyka.ru): the old ъ and ь became о and е, or were lost",
+            "The data: вьведи, въ, нъ beside today's words 15, 17 and 19"
+          ],
+          "date": "2026-12-22",
+          "hash": "ad06e4a618f9b3aa"
+        }
       },
       {
         "n": [
@@ -329,7 +434,17 @@
         "t": "forms",
         "text": "Two forms for \"us\" as the object, as in Matthew's prayer: the old accusative нꙑ, and the genitive на́съ, which today's text often uses for persons.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, djvu text): мꙑ, genitive насъ, accusative нꙑ or насъ",
+            "Алипий, Грамматика церковно-славянского языка, §47, table of мы, and §35, 1) (azbyka.ru): accusative plural ны or насъ; a noun for a person usually has an accusative like its genitive",
+            "The data: нꙑ tagged accusative; today's word 21 tagged genitive, as the treebank tags насъ wherever it stands"
+          ],
+          "date": "2026-12-22",
+          "hash": "0998ed74af2fb2c9"
+        }
       },
       {
         "n": [
@@ -339,7 +454,17 @@
           "marianus:593028"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "content/differences/common.json, note ot",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблицы 1 and 2 (azbyka.ru, load-chapter/25457/0): ѿ is named and read от",
+            "The data: отъ beside today's word 22"
+          ],
+          "date": "2026-12-22",
+          "hash": "72e145cfd28edcd0"
+        }
       },
       {
         "n": [
@@ -351,7 +476,19 @@
         "t": "words",
         "text": "Two renderings of τοῦ πονηροῦ, \"evil\" or \"the evil one\", as in Matthew's prayer: the old noun неприꙗзнь, and today's adjective лꙋка́вый, \"crafty, wicked\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), Glossar p. 306 s.v. неприꙗзнь (archive.org, handbuchderaltb00leskuoft, djvu text): evil; the evil one, the devil",
+            "Leskien, Handbuch (1922), Glossar p. 300 s.v. лѫкавъ (archive.org, handbuchderaltb00leskuoft, djvu text): crafty, wicked; the evil one",
+            "Greek beside the verse (Antoniades): ἀπὸ τοῦ πονηροῦ",
+            "The data: неприꙗзни beside today's word 23 at LUKE 11.4 marianus, and beside today's word 11 at MATT 6.13 zogr, each tagged лѫкавъ",
+            "content/story.json, section revisions"
+          ],
+          "date": "2026-12-22",
+          "hash": "383aa0e771049c45"
+        }
       }
     ]
   }

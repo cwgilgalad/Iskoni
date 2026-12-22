@@ -541,7 +541,19 @@
           "m": "-s---ma--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: each of today's words 1 to 8, LUKE.11.3:1 to LUKE.11.3:8, paired with the Marianus word in its place (592994 to 593002), and each tag the lemma and grammar of that word: accusative singular for words 1, 2, 3 (long form), 7 (short form) and 8, dative for word 5, 2nd singular imperative for word 4",
+          "Срезневский, Материалы для словаря древнерусского языка, т. 2, стб. 1031–1032 s.v. подаꙗти (archive.org text): to give, to hand; the tag of today's word 4 is подаꙗти, which Marianus has once",
+          "Leskien, Handbuch (1922), Glossar p. 305 s.v. насѫщьнъ (archive.org, handbuchderaltb00leskuoft, djvu text): daily",
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. дати, даꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): дати to give, § 141; даꙗти its imperfective",
+          "Greek beside the verse (Antoniades): δίδου ἡμῖν τὸ καθ’ ἡμέραν"
+        ],
+        "date": "2026-12-22",
+        "hash": "28393f018cc2c0e3"
+      }
     },
     "LUKE 11.4": {
       "pairs": [
@@ -870,7 +882,19 @@
           "m": "-s---ogpwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Data: marianus LUKE 11.4 tokens marianus:593004-593029 with lemmas, grammar and Greek, against today's words 1-23 (LUKE.11.4:1-23) and their tags; every tag names the lemma and case, number and mood of its old pair, and today's words 16 and 21 take the genitive tag the treebank gives насъ",
+          "Alipij (Gamanovich), Grammatika tserkovnoslavyanskogo yazyka, §8 г (г, к, х now combine with и in place of the old ы, as in the accusative plural) (azbyka.ru, text read from check-12 download): today's word 4, LUKE.11.4:4, is the same accusative plural as грѣхꙑ, so its pair type sound is right",
+          "Leskien, Handbuch (6th ed., 1922), §83 pp. 109-110 (the enclitic accusative нꙑ is replaced in stressed position by the genitive насъ) and §85 p. 114 (и-бо = καὶ γάρ) (archive.org handbuchderaltb00leskuoft, djvu text)",
+          "Плетнева & Кравецкий, Церковнославянский язык, Урок 3, Таблица 6, personal pronouns (насъ, ны) (azbyka.ru, text read from check-12 download)",
+          "Patriarchal Text, Luke 11:4; KJV (ebible.org eng-kjv2006), Luke 11:4"
+        ],
+        "date": "2026-12-22",
+        "hash": "15ff4d9fe06bd259"
+      }
     }
   }
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 6,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "To wish that something may happen, the old language puts **да** before a verb in the present: да придетъ is \"let it come\", or \"may it come\". To ask or to command, it uses the **imperative**: даждь намъ, \"give us\". The Lord's Prayer is three wishes with да, and then requests in the imperative. This chapter teaches both, and sets Matthew's prayer beside Luke's."
@@ -248,7 +248,23 @@
       {
         "p": "The two verbs, дати and даꙗти, follow the Greek: Matthew has δός, \"give\" once, and Luke δίδου, \"keep giving\". The translators chose other words too. Matthew asks God to let go дльгꙑ, \"debts\", with отъпоусти; Luke asks him to forgive грѣхꙑ, \"sins\", with остави. Both verbs stand for the Greek ἄφες. \"Temptation\" is напасть in the one and искоушение in the other, for the one Greek word πειρασμός. Today's text has ѡ҆ста́ви in both prayers."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch (1922), Glossar p. 282 s.v. да (archive.org, handbuchderaltb00leskuoft, djvu text): that, so that; before a 3rd person it stands for the imperative, да придетъ for ἐλθέτω; before the 1st person a wish",
+        "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+        "Leskien, Handbuch (1922), §131a p. 158 (archive.org, handbuchderaltb00leskuoft, djvu text): -ѣте beside -ите in the imperative plural of class III",
+        "Leskien, Handbuch (1922), §109 p. 142 (archive.org, handbuchderaltb00leskuoft, djvu text): ити, present идѫ, imperative иди",
+        "Leskien, Handbuch (1922), §140 p. 165 (archive.org, handbuchderaltb00leskuoft, djvu text): есмь, еси; бѫдѫ serves for the future; imperative бѫди (2nd and 3rd singular), бѫдѣмъ, бѫдѣте",
+        "Leskien, Handbuch (1922), §141 p. 166 (archive.org, handbuchderaltb00leskuoft, djvu text): дамь, даси, дастъ, дадѧтъ; imperative даждь, дадимъ, дадите; perfective",
+        "Leskien, Handbuch (1922), §149 p. 170 (archive.org, handbuchderaltb00leskuoft, djvu text): perfective and imperfective verbs",
+        "The data: да придетъ and да бѫдетъ at MATT 6.10 zogr, beside the Greek ἐλθέτω and γενηθήτω (Antoniades); дастъ сѧ вамъ at MATT 7.7 marianus; да вьси вѣрѫ имѫтъ at JOHN 1.7 zogr; да не вьнидете въ напасть at MARK 14.38 marianus; не бои сѧ at LUKE 8.50 marianus; бѫди тебѣ at MATT 15.28 marianus; идѣмъ at MATT 26.46 marianus; даждь, отъпоусти дльгꙑ and напасть at MATT 6.11–13 zogr for δὸς, ἄφες and πειρασμόν; даи, остави грѣхꙑ and искоушение at LUKE 11.3–4 marianus for δίδου, ἄφες and πειρασμόν; today's words MATT.6.12:2 and LUKE.11.4:2 the same verb",
+        "King James Version (ebible.org eng-kjv2006), Matthew 6:10, Matthew 7:7, John 1:7, Mark 14:38, Luke 8:50, Matthew 15:28 and Matthew 26:46"
+      ],
+      "date": "2026-12-22",
+      "hash": "55015b6dea08fa10"
+    }
   },
   "guide": [
     {
@@ -263,7 +279,17 @@
         "zogr:3523829"
       ],
       "why": "с҃титъ сѧ, \"be hallowed\", wishes it for God's name; придетъ, \"come\", for his kingdom; and бѫдетъ, \"be done\", for his will. After them the prayer turns to requests, with imperatives: даждь, отъпоусти, не въведи, избави.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. да (archive.org, handbuchderaltb00leskuoft, djvu text): that, so that; before a 3rd person it stands for the imperative, да придетъ for ἐλθέτω; before the 1st person a wish",
+          "The data: да with с҃титъ (3523820), придетъ (3523825) and бѫдетъ (3523829) at MATT 6.9–10 zogr, the first shown as the scribe wrote it; даждь, отъпоусти, въведи, избави tagged imperative in verses 11–13",
+          "King James Version (ebible.org eng-kjv2006), Matthew 6:9–10: \"Hallowed be thy name. Thy kingdom come. Thy will be done\""
+        ],
+        "date": "2026-12-22",
+        "hash": "89c5a05f1b13df4b"
+      }
     },
     {
       "c": "LUKE 11",
@@ -282,7 +308,17 @@
         "mood": "imperative"
       },
       "why": "\"Say\", in verse 2, is said to the disciples, and is plural. The others are said to God: даи, \"give\", остави, \"forgive\", не вьведи, \"lead not\", and избави, \"deliver\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "The data: the five answers at LUKE 11.2–4 marianus, глаголите (592964, 2nd plural), даи, остави, вьведи, избави (2nd singular), are the only imperatives there; молите сѧ is indicative",
+          "King James Version (ebible.org eng-kjv2006), Luke 11:2–4: \"When ye pray, say\", \"Give us\", \"forgive us\", \"lead us not\", \"deliver us from evil\""
+        ],
+        "date": "2026-12-22",
+        "hash": "5cd4ac9e917ed9da"
+      }
     }
   ],
   "forms": [
@@ -331,7 +367,7 @@
     {
       "id": "find-commands",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.\" Tap the three commands.",
       "show": {
         "c": "MATT 7",
@@ -357,12 +393,23 @@
           "why": "дастъ сѧ is \"it shall be given\", 3rd person present."
         }
       ],
-      "other": "A command to more than one ends in -ите or -ѣте."
+      "other": "A command to more than one ends in -ите or -ѣте.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "Leskien, Handbuch (1922), §131a p. 158 (archive.org, handbuchderaltb00leskuoft, djvu text): -ѣте beside -ите in the imperative plural of class III",
+          "The data: Просите, ищѣте, тлъцѣте tagged 2nd plural imperative at MATT 7.7 marianus; обрѧщете 2nd plural present for the Greek future, дастъ сѧ 3rd singular present",
+          "King James Version (ebible.org eng-kjv2006), Matthew 7:7: \"Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you\""
+        ],
+        "date": "2026-12-22",
+        "hash": "aa4ab5ff111b85c8"
+      }
     },
     {
       "id": "go-ye",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "иди is \"go\", said to one person. Type \"go\", said to more than one.",
       "about": {
         "l": "L6d5938f5b5",
@@ -390,12 +437,23 @@
           "why": "That is \"let us go\"."
         }
       ],
-      "other": "Add -те, and change -и- to -ѣ-."
+      "other": "Add -те, and change -и- to -ѣ-.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "Leskien, Handbuch (1922), §109 p. 142 (archive.org, handbuchderaltb00leskuoft, djvu text): ити, present идѫ, imperative иди",
+          "The data: въстанѣте 2nd plural and идѣмъ 1st plural imperative at MATT 26.46 marianus",
+          "King James Version (ebible.org eng-kjv2006), Matthew 26:46: \"Rise, let us be going\""
+        ],
+        "date": "2026-12-22",
+        "hash": "ba482885d264b96f"
+      }
     },
     {
       "id": "what-form-pridet",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Thy kingdom come.\" What form is придетъ?",
       "show": {
         "c": "MATT 6",
@@ -434,12 +492,23 @@
           },
           "why": "\"They come\" is придѫтъ. The kingdom is one."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. да (archive.org, handbuchderaltb00leskuoft, djvu text): that, so that; before a 3rd person it stands for the imperative, да придетъ for ἐλθέτω; before the 1st person a wish",
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "The data: придетъ (3523825) 3rd singular present indicative at MATT 6.10 zogr; приди 2nd singular imperative at JOHN 4.16 marianus",
+          "King James Version (ebible.org eng-kjv2006), Matthew 6:10: \"Thy kingdom come\""
+        ],
+        "date": "2026-12-22",
+        "hash": "f1bb731065b596bc"
+      }
     },
     {
       "id": "be-it",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"O woman, great is thy faith: … even as thou wilt.\" What does бѫди тебѣ mean?",
       "show": {
         "c": "MATT 15",
@@ -464,12 +533,22 @@
           "text": "\"It will be thine\"",
           "why": "\"It will be\" is бѫдетъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §140 p. 165 (archive.org, handbuchderaltb00leskuoft, djvu text): есмь, еси; бѫдѫ serves for the future; imperative бѫди (2nd and 3rd singular), бѫдѣмъ, бѫдѣте",
+          "The data: бѫди (571549) tagged 3rd singular imperative for γενηθήτω, and тебѣ dative, at MATT 15.28 marianus",
+          "King James Version (ebible.org eng-kjv2006), Matthew 15:28: \"O woman, great [is] thy faith: be it unto thee even as thou wilt\""
+        ],
+        "date": "2026-12-22",
+        "hash": "b83414871795508f"
+      }
     },
     {
       "id": "greek-give",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does даи render in Luke's prayer?",
       "show": {
         "c": "LUKE 11",
@@ -493,12 +572,22 @@
           "text": "ἄφες",
           "why": "That is \"forgive\", остави."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. дати, даꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): дати to give, § 141; даꙗти its imperfective",
+          "Leskien, Handbuch (1922), §149 p. 170 (archive.org, handbuchderaltb00leskuoft, djvu text): perfective and imperfective verbs",
+          "The data: даи (592998) for δίδου at LUKE 11.3 marianus; даждь for δὸς at MATT 6.11 zogr; остави for ἄφες at LUKE 11.4 marianus"
+        ],
+        "date": "2026-12-22",
+        "hash": "7bc30d73f433a29c"
+      }
     },
     {
       "id": "enter-not",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Watch ye and pray, …\" What does да не вьнидете въ напасть add?",
       "show": {
         "c": "MARK 14",
@@ -526,12 +615,23 @@
           "text": "\"let them not enter into temptation\"",
           "why": "\"They enter\" would be вьнидѫтъ. -ете is \"ye\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. да (archive.org, handbuchderaltb00leskuoft, djvu text): that, so that; before a 3rd person it stands for the imperative, да придетъ for ἐλθέτω; before the 1st person a wish",
+          "Leskien, Handbuch (1922), Glossar p. 268 s.v. бо (archive.org, handbuchderaltb00leskuoft, djvu text): for (denn)",
+          "The data: да не вьнидете (549576–549578) at MARK 14.38 marianus, да for ἵνα, вьнидете 2nd plural",
+          "King James Version (ebible.org eng-kjv2006), Mark 14:38: \"Watch ye and pray, lest ye enter into temptation\""
+        ],
+        "date": "2026-12-22",
+        "hash": "0e681a1bdc29ca0a"
+      }
     },
     {
       "id": "forgive",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Both prayers say \"forgive us\". Which verb does Luke's have?",
       "show": {
         "c": "LUKE 11",
@@ -552,12 +652,22 @@
           "text": "избави",
           "why": "That is \"deliver\", later in the verse."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 332 s.v. ставити (оставити) (archive.org, handbuchderaltb00leskuoft, djvu text): to let, to leave",
+          "Leskien, Handbuch (1922), Glossar p. 325 s.v. поустити (отъпоустити) (archive.org, handbuchderaltb00leskuoft, djvu text): to let go, to release, to forgive (sin)",
+          "The data: остави (593005) 2nd singular imperative at LUKE 11.4 marianus and избави later in the verse; отъпоусти at MATT 6.12 zogr; today's words MATT.6.12:2 and LUKE.11.4:2 are the same verb"
+        ],
+        "date": "2026-12-22",
+        "hash": "125be74c78a80f56"
+      }
     },
     {
       "id": "translate-go-call",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Jesus speaks to the woman at the well. Translate: иди призови мѫжь твои и приди сѣмо.",
       "show": {
         "c": "JOHN 4",
@@ -565,14 +675,24 @@
         "ms": "marianus"
       },
       "model": "Go, call thy husband, and come hither.",
-      "why": "иди, призови and приди are imperatives, said to one person. мѫжь твои, \"thy husband\", is the object, and сѣмо is \"hither\". The model is the King James Version's wording."
+      "why": "иди, призови and приди are imperatives, said to one person. мѫжь твои, \"thy husband\", is the object, and сѣмо is \"hither\". The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 337 s.v. сѣмо (archive.org, handbuchderaltb00leskuoft, djvu text): hither",
+          "The data: иди, призови, приди tagged 2nd singular imperative at JOHN 4.16 marianus",
+          "King James Version (ebible.org eng-kjv2006), John 4:16: \"Go, call thy husband, and come hither\""
+        ],
+        "date": "2026-12-22",
+        "hash": "097bd9abc7bd1ce4"
+      }
     }
   ],
   "check": [
     {
       "id": "check-wish",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How does the old language say \"Thy kingdom come\"?",
       "review": {
         "c": "MATT 6",
@@ -592,12 +712,22 @@
           "text": "With the present alone: придетъ",
           "why": "Without да it states a fact: the kingdom comes, or will come."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. да (archive.org, handbuchderaltb00leskuoft, djvu text): that, so that; before a 3rd person it stands for the imperative, да придетъ for ἐλθέτω; before the 1st person a wish",
+          "The data: да придетъ at MATT 6.10 zogr, придетъ 3rd singular present",
+          "King James Version (ebible.org eng-kjv2006), Matthew 6:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "5dac13ae07caf8ab"
+      }
     },
     {
       "id": "check-give",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What form is даждь?",
       "show": {
         "c": "MATT 6",
@@ -635,12 +765,21 @@
           },
           "why": "The infinitive, \"to give\", is дати."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §141 p. 166 (archive.org, handbuchderaltb00leskuoft, djvu text): дамь, даси, дастъ, дадѧтъ; imperative даждь, дадимъ, дадите; perfective",
+          "The data: даждь (3523841) tagged imperative at MATT 6.11 zogr"
+        ],
+        "date": "2026-12-22",
+        "hash": "a7d6c7e452db1893"
+      }
     },
     {
       "id": "check-be",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"be\", said to one person.",
       "review": {
         "l": "L2c3ee644a1"
@@ -671,12 +810,22 @@
           "why": "бѫдетъ is \"will be\"."
         }
       ],
-      "other": "It has the stem of бѫдетъ, \"will be\", and ends in -и."
+      "other": "It has the stem of бѫдетъ, \"will be\", and ends in -и.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §140 p. 165 (archive.org, handbuchderaltb00leskuoft, djvu text): есмь, еси; бѫдѫ serves for the future; imperative бѫди (2nd and 3rd singular), бѫдѣмъ, бѫдѣте",
+          "The data: бѫди цѣла at MARK 5.34 marianus, бѫди 2nd singular imperative",
+          "King James Version (ebible.org eng-kjv2006), Mark 5:34: \"be whole of thy plague\""
+        ],
+        "date": "2026-12-22",
+        "hash": "c07dab108d9617b9"
+      }
     },
     {
       "id": "check-they-go",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"they go\"?",
       "review": {
         "l": "L6d5938f5b5"
@@ -704,12 +853,21 @@
           "text": "идете",
           "why": "That is \"ye go\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "Leskien, Handbuch (1922), §109 p. 142 (archive.org, handbuchderaltb00leskuoft, djvu text): ити, present идѫ, imperative иди"
+        ],
+        "date": "2026-12-22",
+        "hash": "c9fec1a7773d2425"
+      }
     },
     {
       "id": "check-we-do",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"we do\", with the verb сътворити.",
       "review": {
         "l": "L64faf290fb"
@@ -741,12 +899,21 @@
           "why": "That is \"they do\"."
         }
       ],
-      "other": "Take сътвори- and add the ending of \"we\"."
+      "other": "Take сътвори- and add the ending of \"we\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "Leskien, Handbuch (1922), §135 p. 162 (archive.org, handbuchderaltb00leskuoft, djvu text): class IV paradigm"
+        ],
+        "date": "2026-12-22",
+        "hash": "59ff3e1a85637f54"
+      }
     },
     {
       "id": "check-deliver",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Deliver us from evil.\" What form is избави?",
       "show": {
         "c": "LUKE 11",
@@ -789,12 +956,22 @@
           },
           "why": "\"I\" has a nasal vowel at the end: -ѫ or -ѭ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "The data: избави (593026) 2nd singular imperative at LUKE 11.4 marianus; избавитъ 3rd singular present at PS 48.8 psal-sin",
+          "Brenton (ebible.org eng-Brenton), Psalm 48:8: \"A brother does not redeem\""
+        ],
+        "date": "2026-12-22",
+        "hash": "6943318f3509ea8e"
+      }
     },
     {
       "id": "check-not",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which of these forbids something?",
       "review": {
         "c": "LUKE 11",
@@ -814,12 +991,22 @@
           "text": "да бѫдетъ волꙗ твоꙗ",
           "why": "This is a wish: \"thy will be done\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §91 pp. 130–131 (archive.org, handbuchderaltb00leskuoft, djvu text): present stems in -е- or -и-, with -ѫ in the 1st singular and 3rd plural; imperative singular in -и, plural -ѣте in classes I and II and -ите in class IV; да with the present for the missing persons",
+          "The data: не въведи насъ въ напасть, избави нꙑ отъ неприꙗзни and да бѫдетъ волꙗ твоꙗ at MATT 6.10 and 6.13 zogr",
+          "King James Version (ebible.org eng-kjv2006), Matthew 6:10 and 6:13"
+        ],
+        "date": "2026-12-22",
+        "hash": "85491952024b06f0"
+      }
     },
     {
       "id": "check-purpose",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What is да in да вьси вѣрѫ имѫтъ, \"that all men … might believe\"?",
       "show": {
         "c": "JOHN 1",
@@ -844,12 +1031,23 @@
           "text": "\"yes\"",
           "why": "The old texts say \"yea\" with еи, not with да."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. да (archive.org, handbuchderaltb00leskuoft, djvu text): that, so that; before a 3rd person it stands for the imperative, да придетъ for ἐλθέτω; before the 1st person a wish",
+          "Leskien, Handbuch (1922), Glossar p. 350 s.v. еи (archive.org, handbuchderaltb00leskuoft, djvu text): ναί, yes, truly",
+          "The data: да for ἵνα at JOHN 1.7 zogr; Greek ναί rendered by еи all 22 times",
+          "King James Version (ebible.org eng-kjv2006), John 1:7: \"that all [men] through him might believe\""
+        ],
+        "date": "2026-12-22",
+        "hash": "b88a9530ab21d734"
+      }
     },
     {
       "id": "check-two-gives",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Why does Matthew's prayer have даждь, and Luke's даи?",
       "review": {
         "c": "LUKE 11",
@@ -869,7 +1067,18 @@
           "text": "даи is a wish, and даждь a command.",
           "why": "Both are imperatives. A wish would have да and the present."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. дати, даꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): дати to give, § 141; даꙗти its imperfective",
+          "Leskien, Handbuch (1922), §141 p. 166 (archive.org, handbuchderaltb00leskuoft, djvu text): дамь, даси, дастъ, дадѧтъ; imperative даждь, дадимъ, дадите; perfective",
+          "Leskien, Handbuch (1922), §149 p. 170 (archive.org, handbuchderaltb00leskuoft, djvu text): perfective and imperfective verbs",
+          "The data: даждь for δὸς at MATT 6.11 zogr, даи for δίδου at LUKE 11.3 marianus, both 2nd singular imperative"
+        ],
+        "date": "2026-12-22",
+        "hash": "f5d4b5ad1dd575d5"
+      }
     }
   ]
 }

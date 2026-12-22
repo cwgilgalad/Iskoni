@@ -85,7 +85,17 @@
     "L0c1661f896": {
       "short": "to come, to go",
       "more": "It renders Greek ἔρχομαι: грѧдꙑ къ мьнѣ, \"he that cometh to me\" ([John 6:35](read:JOHN.6.35@marianus)). Its command грѧди is often \"follow\", for ἀκολουθέω.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 281 s.v. грѧсти (archive.org, handbuchderaltb00leskuoft, djvu text): to come",
+          "The data: ἔρχομαι 66, ἀκολουθέω 18; грѧдꙑ for ἐρχόμενος at JOHN 6.35 marianus; 9 of the 13 imperatives грѧди render ἀκολουθέω",
+          "King James Version (ebible.org eng-kjv2006), John 6:35: \"he that cometh to me\""
+        ],
+        "date": "2026-12-22",
+        "hash": "cb2ac1691c0f0f14"
+      }
     },
     "L0cb0307397": {
       "short": "to justify",
@@ -169,12 +179,33 @@
     "L144d3b2652": {
       "short": "to give",
       "more": "It is дати, \"to give\", for what goes on or is repeated: животъ вѣчънꙑи даѭ имъ, \"I give unto them eternal life\" ([John 10:28](read:JOHN.10.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282 s.v. дати, даꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): дати to give, § 141; даꙗти its imperfective",
+          "Leskien, Handbuch (1922), §149 p. 170 (archive.org, handbuchderaltb00leskuoft, djvu text): perfective and imperfective verbs",
+          "The data: δίδωμι 28; даѭ for δίδωμι at JOHN 10.28 marianus",
+          "King James Version (ebible.org eng-kjv2006), John 10:28: \"I give unto them eternal life\""
+        ],
+        "date": "2026-12-22",
+        "hash": "590366da6a7f7845"
+      }
     },
     "L17c6c184a3": {
       "short": "woman; wife",
       "more": "It renders Greek γυνή: рече же къ женѣ, \"and he said to the woman\" ([Luke 7:50](read:LUKE.7.50@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 286 s.v. жена (archive.org, handbuchderaltb00leskuoft, djvu text): woman, wife",
+          "The data: γυνή 122; къ женѣ at LUKE 7.50 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 7:50: \"And he said to the woman\""
+        ],
+        "date": "2026-12-22",
+        "hash": "791960df00b3867f"
+      }
     },
     "L1877b3d6e2": {
       "short": "evil, bad",
@@ -254,7 +285,18 @@
     "L2026f6b774": {
       "short": "for; for even",
       "more": "It gives a reason, for Greek γάρ and καὶ γάρ: ибо и сами оставлѣемъ, \"for we also forgive\" ([Luke 11:4](read:LUKE.11.4@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: §85 p. 114 (бо 'for', not at the start of a clause; и-бо = etenim, καὶ γάρ) and Glossar p. 289 s.v. и-бо (conj. 'for')",
+          "Data: lexicon entry ибо (41 tokens, Greek γάρ 14, καί 1); marianus LUKE 11.4 ибо и сами оставлѣемъ, every token shown in its reading form, ибо linked to γὰρ; marianus MARK 10.45 ибо linked to γὰρ",
+          "Patriarchal Text shown beside the verse, Luke 11:4 (καὶ γὰρ αὐτοὶ ἀφίεμεν)",
+          "KJV (ebible.org eng-kjv2006), Luke 11:4 (for we also forgive) and Mark 10:45 (For even the Son of man)"
+        ],
+        "date": "2026-12-22",
+        "hash": "750056590fa06d46"
+      }
     },
     "L21822d9e2e": {
       "short": "to get, to possess",
@@ -264,7 +306,17 @@
     "L21a38f29a5": {
       "short": "enemy",
       "more": "It renders Greek ἐχθρός: отъ врагъ нашихъ, \"from our enemies\" ([Luke 1:71](read:LUKE.1.71@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 273 s.v. врагъ (archive.org, handbuchderaltb00leskuoft, djvu text): enemy",
+          "The data: ἐχθρός 20; отъ врагъ нашихъ at LUKE 1.71 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 1:71: \"from our enemies\""
+        ],
+        "date": "2026-12-22",
+        "hash": "f24eff8d431e75d8"
+      }
     },
     "L228a6f0989": {
       "short": "to call, to name",
@@ -274,12 +326,32 @@
     "L231b6b4805": {
       "short": "mercy",
       "more": "It renders Greek ἔλεος: и милость его, \"and his mercy\" ([Luke 1:50](read:LUKE.1.50@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 301 s.v. милость (archive.org, handbuchderaltb00leskuoft, djvu text): mercy",
+          "The data: ἔλεος 11; милость его at LUKE 1.50 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 1:50: \"And his mercy\""
+        ],
+        "date": "2026-12-22",
+        "hash": "0719ca6d26bc78f5"
+      }
     },
     "L23b5f834be": {
       "short": "of man, human",
       "more": "It is an adjective made from чловѣкъ, \"man\": сꙑнъ чловѣчскꙑ, \"the Son of man\" ([Luke 9:58](read:LUKE.9.58@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 347 s.v. чловѣчьскъ (archive.org, handbuchderaltb00leskuoft, djvu text): human",
+          "The data: ἄνθρωπος 106; сꙑнъ чловѣчскꙑ (shown in full from its titlo form, status corpus) at LUKE 9.58 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 9:58: \"the Son of man\""
+        ],
+        "date": "2026-12-22",
+        "hash": "c906eb01e23e875d"
+      }
     },
     "L23c313f084": {
       "short": "joy",
@@ -332,7 +404,17 @@
     "L29a118e22a": {
       "short": "town, city",
       "more": "It renders Greek πόλις: изиде вънь из града, \"went out of the city\" ([Matthew 21:17](read:MATT.21.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 281 s.v. градъ (archive.org, handbuchderaltb00leskuoft, djvu text): stronghold, city",
+          "The data: πόλις 103; из града at MATT 21.17 marianus",
+          "King James Version (ebible.org eng-kjv2006), Matthew 21:17: \"went out of the city\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e02be943cea052d0"
+      }
     },
     "L2a4177be47": {
       "short": "nation; tongue, language",
@@ -414,7 +496,17 @@
     "L2dea3349da": {
       "short": "servant, slave",
       "more": "It renders Greek δοῦλος: нѣстъ рабъ болеи господа своего, \"The servant is not greater than his lord\" ([John 13:16](read:JOHN.13.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 326 s.v. рабъ (archive.org, handbuchderaltb00leskuoft, djvu text): slave, servant",
+          "The data: δοῦλος 76; рабъ at JOHN 13.16 marianus",
+          "King James Version (ebible.org eng-kjv2006), John 13:16: \"The servant is not greater than his lord\""
+        ],
+        "date": "2026-12-22",
+        "hash": "1e3b67249af458d9"
+      }
     },
     "L2f925380f4": {
       "short": "to prepare, to make ready",
@@ -841,7 +933,17 @@
     "L4d36576695": {
       "short": "end",
       "more": "It renders Greek τέλος, and ἄκρον and πέρας, \"farthest point\": коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 296 s.v. коньць (archive.org, handbuchderaltb00leskuoft, djvu text): end",
+          "The data: τέλος 7, ἄκρον 5, πέρας 2; коньци землѩ at PS 66.8 psal-sin",
+          "Brenton (ebible.org eng-Brenton), Psalm 66:8: \"all the ends of the earth\""
+        ],
+        "date": "2026-12-22",
+        "hash": "79f77861c44aaedc"
+      }
     },
     "L4e64321de4": {
       "short": "(makes a question)",
@@ -882,7 +984,17 @@
     "L50fa4abc3a": {
       "short": "two",
       "more": "It renders Greek δύο, and its noun stands in the dual, the form for two ([Chapter 12](chapter:12)): дъва длъжьника, \"two debtors\" ([Luke 7:41](read:LUKE.7.41@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 285 s.v. дъва (archive.org, handbuchderaltb00leskuoft, djvu text): two",
+          "The data: δύο 88; дъва длъжьника tagged dual at LUKE 7.41 marianus; content/course/12.json teaches the dual",
+          "King James Version (ebible.org eng-kjv2006), Luke 7:41: \"two debtors\""
+        ],
+        "date": "2026-12-22",
+        "hash": "2bd0c431db148591"
+      }
     },
     "L51075cf4c9": {
       "short": "brother",
@@ -1064,7 +1176,17 @@
     "L64a2505329": {
       "short": "to eat",
       "more": "It renders Greek ἐσθίω: пси ꙗдѧтъ, \"the dogs eat\" ([Matthew 15:27](read:MATT.15.27@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 349 s.v. ꙗсти (archive.org, handbuchderaltb00leskuoft, djvu text): to eat, § 142",
+          "The data: ἐσθίω 114; ꙗдѧтъ at MATT 15.27 zogr",
+          "King James Version (ebible.org eng-kjv2006), Matthew 15:27: \"yet the dogs eat\""
+        ],
+        "date": "2026-12-22",
+        "hash": "2d00b23a38e14fa3"
+      }
     },
     "L64faf290fb": {
       "short": "to do, to make",
@@ -1107,7 +1229,18 @@
     "L679f2309a4": {
       "short": "to leave; to forgive, to let",
       "more": "It renders Greek ἀφίημι: остави намъ грѣхꙑ нашѧ, \"forgive us our sins\" ([Luke 11:4](read:LUKE.11.4@marianus)), and καταλείπω, \"to leave behind\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 332 s.v. ставити (оставити) (archive.org, handbuchderaltb00leskuoft, djvu text): to put away, to let, to leave",
+          "Leskien, Handbuch (1922), Glossar p. 311 s.v. оставлꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): its imperfective, to remit, to forgive",
+          "The data: ἀφίημι 57, καταλείπω 13; остави for ἄφες at LUKE 11.4 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 11:4: \"forgive us our sins\""
+        ],
+        "date": "2026-12-22",
+        "hash": "761c3ece1d62c278"
+      }
     },
     "L68f1d6df28": {
       "short": "to gladden; with сѧ, to be merry",
@@ -1292,7 +1425,17 @@
     "L79bcef6e61": {
       "short": "again",
       "more": "It renders Greek πάλιν: отиде пакꙑ въ горѫ, \"he departed again into a mountain\" ([John 6:15](read:JOHN.6.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 313 s.v. пакꙑ (archive.org, handbuchderaltb00leskuoft, djvu text): again",
+          "The data: πάλιν 97; отиде пакꙑ въ горѫ at JOHN 6.15 marianus",
+          "King James Version (ebible.org eng-kjv2006), John 6:15: \"he departed again into a mountain\""
+        ],
+        "date": "2026-12-22",
+        "hash": "02eb858ec75a3380"
+      }
     },
     "L7a20fd2fd6": {
       "short": "to want, to be willing",
@@ -1480,7 +1623,18 @@
     "L8d45ebc6cf": {
       "short": "daily; needful",
       "more": "It renders the rare Greek word ἐπιούσιος, and stands in these texts only in Luke's prayer: хлѣбъ нашъ насѫштънꙑ, \"our daily bread\" ([Luke 11:3](read:LUKE.11.3@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 305 s.v. насѫщьнъ (archive.org, handbuchderaltb00leskuoft, djvu text): daily",
+          "Дьяченко, Полный церковно-славянский словарь (1899), p. 333, s.v. насꙋщный (archive.org, B-001-027-578-ALL, djvu text): needed for life, necessary, Matthew 6:11 and Luke 11:3",
+          "The data: one use, at LUKE 11.3 marianus, for ἐπιούσιον",
+          "King James Version (ebible.org eng-kjv2006), Luke 11:3: \"our daily bread\""
+        ],
+        "date": "2026-12-22",
+        "hash": "bdc82c6b58a6bcca"
+      }
     },
     "L8dd8019d4d": {
       "short": "to begin",
@@ -1495,7 +1649,17 @@
     "L8e59841eae": {
       "short": "to, up to, until",
       "more": "It takes the genitive, and renders Greek ἕως: до небесъ, \"unto heaven\" ([Matthew 11:23](read:MATT.11.23@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 283 s.v. до (archive.org, handbuchderaltb00leskuoft, djvu text): preposition with the genitive, until, up to",
+          "The data: ἕως 48; до небесъ for ἕως τοῦ οὐρανοῦ at MATT 11.23 zogr",
+          "King James Version (ebible.org eng-kjv2006), Matthew 11:23: \"exalted unto heaven\""
+        ],
+        "date": "2026-12-22",
+        "hash": "d24c6c2eb4aea597"
+      }
     },
     "L8eacaff690": {
       "short": "of Jona",
@@ -1519,17 +1683,47 @@
     "L8f31d21e24": {
       "short": "to understand, to know",
       "more": "It renders Greek γινώσκω and συνίημι: тъгда разоумѣшѧ оученици, \"Then the disciples understood\" ([Matthew 17:13](read:MATT.17.13@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 327 s.v. разоумѣти (archive.org, handbuchderaltb00leskuoft, djvu text): to understand, to perceive, to know",
+          "The data: γιγνώσκω 48, συνίημι 16; разоумѣшѧ for συνῆκαν at MATT 17.13 marianus",
+          "King James Version (ebible.org eng-kjv2006), Matthew 17:13: \"Then the disciples understood\""
+        ],
+        "date": "2026-12-22",
+        "hash": "6e0f2cbcf495cc8f"
+      }
     },
     "L909839aa96": {
       "short": "king; emperor",
       "more": "It renders Greek βασιλεύς: тꙑ еси цѣсарь, \"thou art the King\" ([John 1:49](read:JOHN.1.49@marianus)). Today's text has the short form, царь.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 346 s.v. цѣсарь (archive.org, handbuchderaltb00leskuoft, djvu text): king, βασιλεύς; emperor",
+          "The data: βασιλεύς 67; цѣсарь (shown in full from its titlo form, status corpus) at JOHN 1.49 marianus, where today's word 13 is the titlo form of the short word",
+          "King James Version (ebible.org eng-kjv2006), John 1:49: \"thou art the King of Israel\""
+        ],
+        "date": "2026-12-22",
+        "hash": "2da6ed1ff445d38e"
+      }
     },
     "L937f878b7c": {
       "short": "there",
       "more": "It renders Greek ἐκεῖ: и прѣбꙑстъ тоу, \"and there he abode\" ([John 10:40](read:JOHN.10.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 341 s.v. тоу (archive.org, handbuchderaltb00leskuoft, djvu text): there",
+          "The data: ἐκεῖ 81; прѣбꙑстъ тоу at JOHN 10.40 marianus",
+          "King James Version (ebible.org eng-kjv2006), John 10:40: \"and there he abode\""
+        ],
+        "date": "2026-12-22",
+        "hash": "892ea30bb5204365"
+      }
     },
     "L939cb55137": {
       "short": "just, righteous",
@@ -1584,7 +1778,17 @@
     "L9c5971fac6": {
       "short": "the Lord's, of the Lord",
       "more": "It is an adjective made from господь, \"Lord\", and nearly always written short: страхъ гн҃ь, \"the fear of the Lord\" ([Psalm 110:10](read:PS.110.10@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 280 s.v. господьнь (archive.org, handbuchderaltb00leskuoft, djvu text): possessive adjective, the Lord's",
+          "The data: 135 of its 138 uses written under a titlo; гн҃ь shown as written at PS 110.10 psal-sin",
+          "Brenton (ebible.org eng-Brenton), Psalm 110:10: \"The fear of the Lord\""
+        ],
+        "date": "2026-12-22",
+        "hash": "0c47ba94ee7495b8"
+      }
     },
     "L9dc243305b": {
       "short": "mountain, hill",
@@ -1599,7 +1803,17 @@
     "L9f9c4ed21d": {
       "short": "to find",
       "more": "It renders Greek εὑρίσκω: иштѣте и обрѧштете, \"seek, and ye shall find\" ([Matthew 7:7](read:MATT.7.7@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 309 s.v. обрѣсти (archive.org, handbuchderaltb00leskuoft, djvu text): to find",
+          "The data: εὑρίσκω 97; иштѣте и обрѧштете at MATT 7.7 zogr",
+          "King James Version (ebible.org eng-kjv2006), Matthew 7:7: \"seek, and ye shall find\""
+        ],
+        "date": "2026-12-22",
+        "hash": "3ae27a3a1e1317a5"
+      }
     },
     "La0234762ad": {
       "short": "adulterer",
@@ -1813,7 +2027,17 @@
     "Lafcf1e37e4": {
       "short": "sin",
       "more": "It renders Greek ἁμαρτία: отъпоуштати грѣхꙑ, \"to forgive sins\" ([Luke 5:24](read:LUKE.5.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 281 s.v. грѣхъ (archive.org, handbuchderaltb00leskuoft, djvu text): sin",
+          "The data: every linked Greek word ἁμαρτία (47); отъпоуштати грѣхꙑ at LUKE 5.24 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 5:24: \"to forgive sins\""
+        ],
+        "date": "2026-12-22",
+        "hash": "40b666ff3a5d3acf"
+      }
     },
     "Lb047552c9d": {
       "short": "bread; loaf",
@@ -1854,7 +2078,17 @@
     "Lb20a89c949": {
       "short": "face",
       "more": "It renders Greek πρόσωπον: отъвраштаеши лице твое, \"wilt thou turn away thy face\" ([Psalm 12:2](read:PS.12.2@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 299 s.v. лице (archive.org, handbuchderaltb00leskuoft, djvu text): face",
+          "The data: πρόσωπον 27; лице твое at PS 12.2 psal-sin",
+          "Brenton (ebible.org eng-Brenton), Psalm 12:2: \"how long wilt thou turn away thy face from me\""
+        ],
+        "date": "2026-12-22",
+        "hash": "a5ef5f6c0bf798ae"
+      }
     },
     "Lb2946710bc": {
       "short": "age; eternity",
@@ -1946,7 +2180,17 @@
     "Lbf8b1f73ed": {
       "short": "self; himself, themselves",
       "more": "It stresses a person, for Greek αὐτός: самъ оубо давꙑдъ, \"David therefore himself\" ([Mark 12:37](read:MARK.12.37@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 329 s.v. самъ (archive.org, handbuchderaltb00leskuoft, djvu text): self",
+          "The data: αὐτός 47; самъ for αὐτὸς at MARK 12.37 marianus",
+          "King James Version (ebible.org eng-kjv2006), Mark 12:37: \"David therefore himself\""
+        ],
+        "date": "2026-12-22",
+        "hash": "ae08034ec5383153"
+      }
     },
     "Lc087fc3111": {
       "short": "hour",
@@ -2030,7 +2274,17 @@
     "Lca389afd03": {
       "short": "to hear, to hear and answer",
       "more": "It renders Greek ἀκούω and εἰσακούω: оуслꙑши молитвѫ моѭ, \"hearken to my prayer\" ([Psalm 38:13](read:PS.38.13@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 331 s.v. слꙑшати (оуслꙑшати) (archive.org, handbuchderaltb00leskuoft, djvu text): to perceive, to hear and grant",
+          "The data: ἀκούω 28, εἰσακούω 4; Оуслꙑши молитвѫ моѭ at PS 38.13 psal-sin",
+          "Brenton (ebible.org eng-Brenton), Psalm 38:13: \"hearken to my prayer\""
+        ],
+        "date": "2026-12-22",
+        "hash": "7e4a26f7557617ac"
+      }
     },
     "Lca3fd86928": {
       "short": "good",
@@ -2061,7 +2315,17 @@
     "Lcaa567c6a6": {
       "short": "to leave; to forgive, to let",
       "more": "It is оставити, \"to leave, to forgive\", for what goes on or is repeated: оставлѣатъ овъцѧ, \"leaveth the sheep\" ([John 10:12](read:JOHN.10.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 311 s.v. оставлꙗти (archive.org, handbuchderaltb00leskuoft, djvu text): imperfective of оставити",
+          "The data: ἀφίημι 13; оставлѣатъ for ἀφίησιν at JOHN 10.12 marianus",
+          "King James Version (ebible.org eng-kjv2006), John 10:12: \"leaveth the sheep\""
+        ],
+        "date": "2026-12-22",
+        "hash": "48aa2ad794bacad3"
+      }
     },
     "Lcaf42061f1": {
       "short": "to make known, to tell",
@@ -2106,7 +2370,17 @@
     "Ld2826560e8": {
       "short": "at once, straightway",
       "more": "It renders Greek εὐθύς and εὐθέως: и въшедъши абие, \"and she came in straightway\" ([Mark 6:25](read:MARK.6.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 260 s.v. абиѥ (archive.org, handbuchderaltb00leskuoft, djvu text): at once",
+          "The data: εὐθύς 64, εὐθέως 20; абие for εὐθὺς at MARK 6.25 marianus",
+          "King James Version (ebible.org eng-kjv2006), Mark 6:25: \"And she came in straightway\""
+        ],
+        "date": "2026-12-22",
+        "hash": "13f12906e57e7bb1"
+      }
     },
     "Ld340dde048": {
       "short": "to keep, to guard",
@@ -2195,7 +2469,18 @@
     "Ld96db37908": {
       "short": "to take, to seize",
       "more": "It renders Greek κρατέω: ѩтъ иоана, \"laid hold upon John\" ([Mark 6:17](read:MARK.6.17@zogr)). вѣрѫ ѩти, \"to take faith\", is \"to believe\": да вьси вѣрѫ имѫтъ, \"that all men … might believe\" ([John 1:7](read:JOHN.1.7@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 351 s.v. ѩти (archive.org, handbuchderaltb00leskuoft, djvu text): to take",
+          "Leskien, Handbuch (1922), Glossar p. 278 s.v. вѣра (archive.org, handbuchderaltb00leskuoft, djvu text): вѣрѫ ѩти, to take faith, to believe",
+          "The data: κρατέω 31, πιστεύω 30; ѩтъ for ἐκράτησεν at MARK 6.17 zogr; вѣрѫ имѫтъ at JOHN 1.7 zogr",
+          "King James Version (ebible.org eng-kjv2006), Mark 6:17: \"laid hold upon John\"; John 1:7: \"that all [men] through him might believe\""
+        ],
+        "date": "2026-12-22",
+        "hash": "e35dd88005260780"
+      }
     },
     "Ld9ea5f9060": {
       "short": "our",
@@ -2298,7 +2583,18 @@
     "Le781f64a56": {
       "short": "temptation, trial",
       "more": "It renders Greek πειρασμός: съконьчавъ вьсѣко искоушение диꙗволъ, \"when the devil had ended all the temptation\" ([Luke 4:13](read:LUKE.4.13@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen (altkirchenslavischen) Sprache (6th ed., 1922), archive.org handbuchderaltb00leskuoft, djvu text: Glossar p. 291 s.v. искоушениѥ (n. 'temptation') and искоушати ('tempt, test')",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, p. 263 s.v. искоушениѥ (πεῖρα experientia; δοκιμή probatio; tentatio) (archive.org miklosic-lexicon-palaeoslovenico-graeco-latinum, page image n284)",
+          "Data: lexicon entry искоушениѥ (Greek πειρασμός 2); marianus LUKE 4.13 съконьчавъ вьсѣко искоушение диꙗволъ, every token shown in its reading form, искоушение linked to πειρασμὸν; marianus LUKE 11.4 искоушение linked to πειρασμόν",
+          "KJV (ebible.org eng-kjv2006), Luke 4:13 (And when the devil had ended all the temptation)"
+        ],
+        "date": "2026-12-22",
+        "hash": "525ab2da3311f111"
+      }
     },
     "Le7d5264044": {
       "short": "teacher, master",
@@ -2370,7 +2666,17 @@
     "Leaf914fe1c": {
       "short": "to save",
       "more": "It renders Greek σῴζω: вѣра твоꙗ спасе тѧ, \"Thy faith hath saved thee\" ([Luke 7:50](read:LUKE.7.50@marianus)). With сѧ it is \"to be saved\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 314 s.v. пасти (съпасти) (archive.org, handbuchderaltb00leskuoft, djvu text): to save, to deliver",
+          "The data: σῴζω 64; спасе for σέσωκεν at LUKE 7.50 marianus",
+          "King James Version (ebible.org eng-kjv2006), Luke 7:50: \"Thy faith hath saved thee\""
+        ],
+        "date": "2026-12-22",
+        "hash": "7414fcd791a47d9e"
+      }
     },
     "Leb47aab9ca": {
       "short": "servant; boy",
