@@ -118,7 +118,7 @@
         "p": "So when you meet a form such as словеси, take off the ending and the -ес- to find the word: слово. Greek has nouns of the same kind, which also hide part of the stem in the nominative: ὄνομα, \"name\", has the genitive ὀνόματος."
       },
       {
-        "p": "In the plural the longer stem stands in every form:"
+        "p": "In the plural the longer stem stands in nearly every form, though the Sinai Psalter also has неба, \"heavens\" ([Psalm 49:4](read:PS.49.4@psal-sin)):"
       },
       {
         "table": {
@@ -529,7 +529,7 @@
       "id": "his-words",
       "kind": "type",
       "status": "draft",
-      "prompt": "\"These sayings\" is \"these words\" in the old text. Type \"words\", the plural of слово.",
+      "prompt": "\"There was a division … again among the Jews for these sayings\" (John 10:19). The old text says \"for these words\". Type \"words\", the plural of слово.",
       "about": {
         "l": "La19e29b7aa",
         "grammar": {
@@ -770,7 +770,7 @@
       "id": "check-mother-object",
       "kind": "choose",
       "status": "draft",
-      "prompt": "Which form is the object, as in \"honour thy mother\"?",
+      "prompt": "\"Honour thy father and mother\" (Matthew 15:4). Which form is \"mother\" here, the object?",
       "review": {
         "l": "L6d2131bbca"
       },

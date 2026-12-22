@@ -161,7 +161,7 @@
           "marianus:584341"
         ],
         "t": "sound",
-        "text": "The same word, \"upon\". Codex Marianus writes вь here for въ, which is also today's spelling.",
+        "text": "The same word, въ, which Codex Marianus writes вь here. Today's text has въ too.",
         "story": "sounds",
         "status": "draft"
       },
@@ -396,7 +396,7 @@
           "marianus:787705"
         ],
         "t": "sound",
-        "text": "The same word, \"Lord\", written short in both texts. Today's text ends it in ь; Codex Marianus has ъ here, though it usually has ь too.",
+        "text": "The same word, \"Lord\", written short in both texts. Today's text ends it in ь. Codex Marianus has ъ here; it writes the word both ways.",
         "story": "sounds",
         "status": "draft"
       },
@@ -408,7 +408,7 @@
           "marianus:787708"
         ],
         "t": "sound",
-        "text": "The same form, \"of David\", an adjective made from the name. Both texts write it short; in full the old one is давꙑдовѣ. Today's text has и in this name where the old one has ꙑ.",
+        "text": "The same form, \"of David\", an adjective made from the name. Both texts write it short; in full the old one is давꙑдовѣ. Today's text has і in this name where the old one has ꙑ.",
         "story": "sounds",
         "status": "draft"
       }
@@ -490,12 +490,10 @@
       },
       {
         "n": [
-          "LUKE.2.13:4",
-          "LUKE.2.13:6"
+          "LUKE.2.13:4"
         ],
         "o": [
-          "marianus:584407",
-          "marianus:584409"
+          "marianus:584407"
         ],
         "is": "jers",
         "status": "draft"
@@ -553,6 +551,18 @@
         "text": "The same form, \"saying\". The old long ending -иихъ is drawn together to -ихъ in today's text, which also writes ю for the old nasal ѭ.",
         "story": "recensions",
         "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.2.13:6"
+        ],
+        "o": [
+          "marianus:584409"
+        ],
+        "t": "sound",
+        "text": "The same word, \"multitude\". Today's text leaves out the short vowel ъ after м, and has е where the scribe wrote ъ after ж. That ъ stands for ь: Codex Marianus writes the word both ways, мъножъство and мъножьство.",
+        "story": "sounds",
+        "status": "draft"
       }
     ],
     "LUKE 2.14": [
@@ -602,8 +612,8 @@
           "marianus:584425"
         ],
         "t": "sound",
-        "text": "The same form of землꙗ, \"earth\". Codex Marianus leaves out the л between м and the ending; today's text has it.",
-        "more": "The same codex has it in [John 6:21](read:JOHN.6.21@marianus): на земли.",
+        "text": "The same form of землꙗ, \"earth\". Codex Marianus usually leaves out the л between м and the ending in this form; today's text has it.",
+        "more": "The same codex has it in [Mark 14:35](read:MARK.14.35@marianus): на земли.",
         "story": "recensions",
         "status": "draft"
       },
@@ -792,7 +802,9 @@
         "o": [
           "marianus:584458"
         ],
-        "is": "sei",
+        "t": "forms",
+        "text": "Two forms of \"this\". The scribe wrote съ for сь, the old short form; today's се́й has the pronoun и, \"he\", added at the end.",
+        "story": "recensions",
         "status": "draft"
       },
       {
@@ -983,8 +995,8 @@
         "o": [
           "marianus:584490"
         ],
-        "t": "forms",
-        "text": "The same participle, \"which was told\", in the locative. Codex Marianus writes it short, and with a short ending; today's text has the long ending -ѣмъ.",
+        "t": "sound",
+        "text": "The same participle, \"which was told\", in the locative, with the long ending in both texts. Codex Marianus only writes the word short. Today's text doubles the н.",
         "story": "recensions",
         "status": "draft"
       },
@@ -1053,8 +1065,8 @@
         "o": [
           "marianus:584498"
         ],
-        "t": "sound",
-        "text": "The same form, \"they that heard\". The old ending is spelled -еи, today's -їи, and today's text leaves out the short vowel ъ.",
+        "t": "forms",
+        "text": "The same participle, \"they that heard\", with two endings: -еи in the old text, and -їи in today's. Today's text also leaves out the short vowel ъ.",
         "story": "recensions",
         "status": "draft"
       },
@@ -1494,7 +1506,7 @@
           "marianus:584654"
         ],
         "t": "sound",
-        "text": "The same word, \"holy\", in its short form. Today's text writes it short, under a titlo; read in full it has ѧ, where Codex Marianus writes ѩ.",
+        "text": "The same word, \"holy\", in its short form, written short, under a titlo, in both texts. Read in full, today's word has ѧ, where this app's reading of the old one has ѩ, as the Sinai Psalter spells it in full; Codex Marianus writes only с҃тъ here.",
         "story": "sounds",
         "status": "draft"
       },

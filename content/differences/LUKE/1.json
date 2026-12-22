@@ -96,7 +96,7 @@
           "marianus:583736"
         ],
         "t": "sound",
-        "text": "The same form of богъ. Before -ѣ the г changes: the old text writes ѕ, once said dz, and today's з.",
+        "text": "The same form of богъ, written short under a titlo in both texts. Before -ѣ the г changes: the old text writes ѕ, once said dz, and today's з.",
         "story": "sounds",
         "status": "draft"
       },
@@ -108,7 +108,7 @@
           "marianus:583737"
         ],
         "t": "sound",
-        "text": "The same form, \"Saviour\". Today's text leaves out the short vowel ъ, which speech lost, and writes the word short, under a titlo.",
+        "text": "The same form, \"Saviour\", written short under a titlo in both texts. In full the old one is съпасѣ; today's has lost the short vowel ъ, as speech did.",
         "story": "sounds",
         "status": "draft"
       },
@@ -184,7 +184,8 @@
           "marianus:758809"
         ],
         "t": "words",
-        "text": "Two ways to say \"from henceforth\". The old отъселѣ is one adverb. Today's text joins ѿ, \"from\", to нн҃ѣ, \"now\", as the Greek does: ἀπὸ τοῦ νῦν.",
+        "text": "Two ways to say \"from henceforth\". The old отъ селѣ is one adverb, which the edition prints here as two words. Today's text joins ѿ, \"from\", to нн҃ѣ, \"now\", as the Greek does: ἀπὸ τοῦ νῦν.",
+        "more": "Codex Zographensis has it as one word: отъселѣ ([Luke 1:48](read:LUKE.1.48@zogr)).",
         "story": "revisions",
         "status": "draft"
       },
@@ -375,8 +376,8 @@
           "marianus:583783"
         ],
         "t": "sound",
-        "text": "The same form, \"he hath scattered\". Codex Marianus has а in this word, растачи; today's text has о.",
-        "more": "Codex Zographensis has о as well: расточи ([Luke 1:51](read:LUKE.1.51@zogr)).",
+        "text": "The same form, \"he hath scattered\". Codex Marianus has а in this verb here, растачи; today's text has о.",
+        "more": "The same codex has о elsewhere, расточи ([Luke 15:13](read:LUKE.15.13@marianus)), and Codex Zographensis has it in this verse too.",
         "story": "recensions",
         "status": "draft"
       },
@@ -388,7 +389,7 @@
           "marianus:583784"
         ],
         "t": "sound",
-        "text": "The same form, \"the proud\". Between two consonants the old text writes р with ъ after it, and today's has о before it, as in Russian speech. Today's text also writes ѧ for the old nasal ѩ.",
+        "text": "The same form, \"the proud\". Between two consonants the old text writes р with ъ after it, and today's has the vowel before it, as in Russian speech; it is written ѡ here, which marks the plural. Today's text also writes ѧ for the old nasal ѩ.",
         "story": "recensions",
         "status": "draft"
       },
@@ -584,7 +585,7 @@
         ],
         "t": "sound",
         "text": "The same form, \"to remember\". Codex Marianus nearly always writes this verb with ѣ, помѣн-; today's text has ѧ. Today's text also writes ꙋ for the old nasal ѫ.",
-        "more": "The Sinai Psalter has both spellings, about equally often.",
+        "more": "The Sinai Psalter writes this verb now with ѣ, помѣн-, and now with ѩ, помѩн-.",
         "story": "recensions",
         "status": "draft"
       },

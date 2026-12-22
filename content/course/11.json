@@ -30,11 +30,6 @@
               "свѧтааго"
             ],
             [
-              "Instrumental, masculine",
-              "—",
-              "свѧтꙑимъ"
-            ],
-            [
               "Nominative, neuter",
               "свѧто",
               "свѧтое"
@@ -58,13 +53,6 @@
               {
                 "grammar": {
                   "case": "genitive",
-                  "number": "singular",
-                  "gender": "masculine"
-                }
-              },
-              {
-                "grammar": {
-                  "case": "instrumental",
                   "number": "singular",
                   "gender": "masculine"
                 }
@@ -101,7 +89,7 @@
         }
       },
       {
-        "p": "The long form is the short one with the pronoun added: the masculine adds и, and the neuter е, as in свѧтое. In the genitive the two run together, and the old texts have -ааго, from -а and его. The manuscripts spell long forms in more than one way, so expect свѧтꙑ beside свѧтꙑи, and -аго beside -ааго. The dash stands for a form that this app's old texts lack. Codex Marianus writes свѩтъ, with ѩ for ѧ."
+        "p": "The long form is the short one with the pronoun added: the masculine adds и, and the neuter е, as in свѧтое. In the genitive the two run together, and the old texts have -ааго, from -а and его. The manuscripts spell long forms in more than one way, so expect свѧтꙑ beside свѧтꙑи, and -аго beside -ааго. The dash stands for a form that this app's old texts lack. In Luke 2:25 Codex Marianus writes this word short, under a titlo, с҃тъ; this app reads it свѩтъ, with ѩ for ѧ, as the Sinai Psalter spells it in full ([Psalm 70:22](read:PS.70.22@psal-sin))."
       },
       {
         "p": "The long form often points to a person or thing that is known, as English \"the\" does. Verse 26 has it for \"by the Holy Ghost\", written short: доухомь с҃тꙑмь. So does verse 27: по обꙑчаѭ законьноумоу, \"after the custom of the law\". The short form often says what someone is: чловѣкъ съ правъденъ и чьстивъ, \"the same man was just and devout\" ([Luke 2:25](read:LUKE.2.25@marianus))."
@@ -323,7 +311,7 @@
           "why": "съ is сь, \"this\", the pointing word."
         }
       ],
-      "other": "They say what Simeon was, and what the Holy Ghost was."
+      "other": "Three say what Simeon and the Holy Ghost were. The fourth, written short, says whose the consolation is."
     },
     {
       "id": "good-treasure",
@@ -839,7 +827,7 @@
         },
         {
           "text": "миромъ",
-          "why": "That is \"in peace\"."
+          "why": "That is \"peace\"; съ миромъ is \"in peace\"."
         }
       ]
     }

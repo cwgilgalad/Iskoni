@@ -276,7 +276,7 @@
       "id": "with-water",
       "kind": "type",
       "status": "draft",
-      "prompt": "\"John indeed baptized with water.\" Type \"with water\" in one word, from вода.",
+      "prompt": "\"I indeed baptize you with water.\" Type \"with water\" in one word, from вода.",
       "about": {
         "l": "L498c27f048",
         "grammar": {
@@ -703,7 +703,7 @@
             "number": "plural"
           },
           "right": true,
-          "why": "It follows въ, and -ѣхъ is the ending of the locative plural."
+          "why": "It follows во, a spelling of въ, \"in\", and -ѣхъ is the ending of the locative plural."
         },
         {
           "text": "Locative singular",
@@ -811,7 +811,7 @@
         {
           "text": "земли",
           "right": true,
-          "why": "Nouns like землꙗ end in -и in the locative."
+          "why": "Nouns like землꙗ end in -и in the locative. The scribes also write this form without л: земи."
         },
         {
           "text": "землѭ",

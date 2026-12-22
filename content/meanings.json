@@ -38,7 +38,7 @@
     },
     "L054d92ec02": {
       "short": "custom",
-      "more": "It renders Greek ἔθος: естъ же обꙑчаи вамъ, \"But ye have a custom\" ([John 18:39](read:JOHN.18.39@marianus)).",
+      "more": "It renders Greek ἔθος: ꙗкоже обꙑчаи естъ июдѣомъ погрѣбати, \"as the manner of the Jews is to bury\" ([John 19:40](read:JOHN.19.40@marianus)).",
       "status": "draft"
     },
     "L05c137666a": {
@@ -433,7 +433,7 @@
     },
     "L23c313f084": {
       "short": "joy",
-      "more": "It renders Greek χαρά: радость моꙗ исплъни сѧ, \"this my joy … is fulfilled\" ([John 3:29](read:JOHN.3.29@marianus)).",
+      "more": "It renders Greek χαρά: си оубо радость моꙗ исплъни сѧ, \"this my joy therefore is fulfilled\" ([John 3:29](read:JOHN.3.29@marianus)).",
       "status": "draft"
     },
     "L23cf05e4f6": {
@@ -955,7 +955,7 @@
     },
     "L4519e28ece": {
       "short": "generation; nation, kind",
-      "more": "It renders Greek γενεά and γένος: вьси роди, \"all generations\" ([Luke 1:48](read:LUKE.1.48@marianus)); родъ твои, \"Thine own nation\" ([John 18:35](read:JOHN.18.35@marianus)).",
+      "more": "It renders Greek γενεά, γένος and ἔθνος: вьси роди, \"all generations\" ([Luke 1:48](read:LUKE.1.48@marianus)); отъ вьсѣкого рода, \"of every kind\" ([Matthew 13:47](read:MATT.13.47@marianus)); родъ твои, \"Thine own nation\" ([John 18:35](read:JOHN.18.35@marianus)).",
       "status": "draft"
     },
     "L45dfbcd884": {
@@ -1458,7 +1458,7 @@
     },
     "L661886ce73": {
       "short": "angel",
-      "more": "It renders Greek ἄγγελος, the word it comes from: рече имъ анꙉелъ, \"the angel said unto them\" ([Luke 2:10](read:LUKE.2.10@marianus)).",
+      "more": "It renders Greek ἄγγελος, the word it comes from: отидѫ отъ нихъ анꙉели на небо, \"the angels were gone away from them into heaven\" ([Luke 2:15](read:LUKE.2.15@marianus)).",
       "status": "draft"
     },
     "L6652252544": {
@@ -1690,7 +1690,7 @@
     },
     "L76c059ce91": {
       "short": "with сѧ, to be afraid",
-      "more": "It tells of fear that comes on at once, for Greek φοβέομαι: оубоꙗшѧ сѧ ѕѣло, \"were sore afraid\" ([Matthew 17:6](read:MATT.17.6@marianus)).",
+      "more": "It often tells of fear that comes on at once, for Greek φοβέομαι: оубоꙗшѧ сѧ ѕѣло, \"were sore afraid\" ([Matthew 17:6](read:MATT.17.6@marianus)).",
       "status": "draft"
     },
     "L7927e327a2": {
@@ -2362,8 +2362,8 @@
       "status": "draft"
     },
     "La99f4fe323": {
-      "short": "highest; from above",
-      "more": "It renders Greek ὕψιστος: слава въ вꙑшъниихъ богоу, \"Glory to God in the highest\" ([Luke 2:14](read:LUKE.2.14@marianus)).",
+      "short": "highest; upper, above",
+      "more": "It renders Greek ὕψιστος: слава въ вꙑшъниихъ богоу, \"Glory to God in the highest\" ([Luke 2:14](read:LUKE.2.14@marianus)). With отъ, \"from\", it renders ἐκ τῶν ἄνω: азъ отъ вꙑшънихъ есмъ, \"I am from above\" ([John 8:23](read:JOHN.8.23@marianus)).",
       "status": "draft"
     },
     "La9afb2c844": {
@@ -2632,7 +2632,7 @@
     },
     "Lbb9688177f": {
       "short": "faith",
-      "more": "It renders Greek πίστις: вѣра твоꙗ спасе тѧ, \"Thy faith hath saved thee\" ([Luke 7:50](read:LUKE.7.50@marianus)). With имѣти, \"to have\", it renders πιστεύω, \"to believe\": аште бо бисте вѣрѫ имали мосеови, \"For had ye believed Moses\" ([John 5:46](read:JOHN.5.46@marianus)).",
+      "more": "It renders Greek πίστις: вѣра твоꙗ спасе тѧ, \"Thy faith hath saved thee\" ([Luke 7:50](read:LUKE.7.50@marianus)). With a verb for \"to take\" it renders πιστεύω, \"to believe\": аште бо бисте вѣрѫ имали мосеови, \"For had ye believed Moses\" ([John 5:46](read:JOHN.5.46@marianus)).",
       "status": "draft"
     },
     "Lbbac5e9b94": {
@@ -2693,7 +2693,7 @@
     },
     "Lc2f499e212": {
       "short": "ten",
-      "more": "It renders Greek δέκα, and with на it makes the numbers from eleven to nineteen: оба на десѧте, \"the twelve\", literally \"two on ten\" ([Luke 18:31](read:LUKE.18.31@marianus)).",
+      "more": "It renders Greek δέκα, and with на it makes the numbers from eleven to nineteen: оба на десѧте, \"the twelve\", literally \"both on ten\" ([Luke 18:31](read:LUKE.18.31@marianus)).",
       "status": "draft"
     },
     "Lc33019d196": {
@@ -2817,8 +2817,8 @@
       }
     },
     "Lcaf42061f1": {
-      "short": "to make known, to tell",
-      "more": "It renders Greek γνωρίζω, and φράζω, \"to explain\": съкажи намъ притъчѫ, \"Declare unto us the parable\" ([Matthew 13:36](read:MATT.13.36@marianus)).",
+      "short": "to tell, to make known; to interpret",
+      "more": "It renders Greek γνωρίζω, and φράζω, \"to explain\": съкажи намъ притъчѫ, \"Declare unto us the parable\" ([Matthew 13:36](read:MATT.13.36@marianus)). It also renders μεθερμηνεύω: еже естъ съказаемо, \"which is, being interpreted\" ([John 1:41](read:JOHN.1.41@marianus)).",
       "status": "draft"
     },
     "Lcd989af591": {

@@ -318,7 +318,7 @@
     },
     "heavenly": {
       "t": "words",
-      "text": "Two words for \"heavenly\", made from небо, \"heaven\", with different endings. The second is old too: the Sinai Psalter has it.",
+      "text": "Two words for \"heavenly\", made from небо, \"heaven\", with different endings. The second is old too: the Sinai Psalter has it. Today's word is written short, under a titlo, and read in full.",
       "more": "The psalter's хлѣба небесънааго is \"the bread of heaven\" ([Psalm 104:40](read:PS.104.40@psal-sin)).",
       "story": "revisions",
       "status": "draft"
@@ -348,26 +348,26 @@
       "status": "draft"
     },
     "ki": {
-      "t": "forms",
-      "text": "The same form with two endings: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
+      "t": "sound",
+      "text": "The same form, spelled two ways at the end: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
       "story": "recensions",
       "status": "draft"
     },
     "pre": {
       "t": "sound",
-      "text": "The same word. Today's text writes е for the old ѣ after р, as in прѣжде, today's пре́жде. Church readers say the two alike.",
+      "text": "The same word. Today's text writes е for the old ѣ in прѣжде, прѣдъ and прѣстолъ, and in the prefix прѣ-: прѣбꙑстъ, \"it abode\", is today's пребы́сть. Many other words change the same way: врѣмѧ, \"time\", is today's вре́мѧ. Others keep their ѣ, as грѣхъ does. Church readers say the two letters alike.",
       "story": "recensions",
       "status": "draft"
     },
     "mary": {
       "t": "forms",
-      "text": "Two forms of the name Mary. The old text has the one that follows Greek Μαρία; today's has the one that follows Μαριάμ, as in the Greek shown beside the verse.",
+      "text": "Two forms of the name Mary. The old text has the one that follows Greek Μαρία. Today's text writes the name short, under a titlo; read in full it ends in -мь, after Μαριάμ, as in the Greek shown beside the verse.",
       "story": "revisions",
       "status": "draft"
     },
     "angel": {
       "t": "sound",
-      "text": "The same word, \"angel\", from Greek ἄγγελος. The old manuscripts write ꙉ, a letter for a soft г in Greek words. Today's text writes г twice, as Greek writes γγ, and shortens the word under a titlo; read in full it is а҆́нгелъ.",
+      "text": "The same word, \"angel\", from Greek ἄγγελος. The old Gospel manuscripts write ꙉ, a letter for a soft г in Greek words. Today's text writes г twice, as Greek writes γγ, and shortens the word under a titlo; read in full it is а҆́нгелъ.",
       "story": "sounds",
       "status": "draft"
     },

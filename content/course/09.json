@@ -679,7 +679,7 @@
       "id": "translate-song",
       "kind": "translate",
       "status": "draft",
-      "prompt": "Translate: величитъ доуша моꙗ господа и въздрадова сѧ доухъ мои о бѕ҃ѣ съпасѣ моемь.",
+      "prompt": "Translate: величитъ доуша моꙗ господа и въздрадова сѧ доухъ мои о б҃ѕѣ с҃псѣ моемь.",
       "show": {
         "c": "LUKE 1",
         "from": 46,
@@ -687,7 +687,7 @@
         "ms": "marianus"
       },
       "model": "My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour.",
-      "why": "доуша and доухъ are the subjects. господа is the object. о with the locative tells in whom she rejoices. The model is the King James Version's wording."
+      "why": "доуша and доухъ are the subjects. господа is the object. о with the locative tells in whom she rejoices: б҃ѕѣ and с҃псѣ are the locatives of богъ and съпасъ, written short. The model is the King James Version's wording."
     }
   ],
   "check": [
