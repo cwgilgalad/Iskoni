@@ -79,9 +79,9 @@ export default function Search() {
   const key = isReference ? "" : searchKey(query);
   const letter = key ? searchShard(key) : undefined;
   useEffect(() => {
+    setShardError(undefined);
     if (!letter || shards?.letter === letter) return;
     let live = true;
-    setShardError(undefined);
     Promise.all([getJson<SearchShard>(`treebank/search/${letter}.json`), getJson<SearchShard>(`ponomar/search/${letter}.json`)]).then(
       ([words, verses]) => live && setShards({ letter, words, verses }),
       (e) => live && setShardError(e),

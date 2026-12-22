@@ -143,6 +143,24 @@ test("a lesson shows its table, and its Slavonic and Greek are marked", async ({
   await expect(lesson(page).getByRole("button", { name: "Done" })).toHaveCount(0);
 });
 
+test("a lesson whose Done can't be saved says so, and can be marked again", async ({ page }) => {
+  await page.goto("chapter/?n=2&s=lesson");
+  await expect(page.getByRole("button", { name: "Done" })).toBeVisible();
+  await page.evaluate(() => {
+    const put = IDBObjectStore.prototype.put;
+    IDBObjectStore.prototype.put = () => {
+      throw new DOMException("The device is full.", "QuotaExceededError");
+    };
+    Object.assign(window, { repair: () => void (IDBObjectStore.prototype.put = put) });
+  });
+  await page.getByRole("button", { name: "Done" }).click();
+  await expect(lesson(page).locator(".said")).toHaveText("This step couldn't be saved on this device. Try again.");
+  await page.evaluate(() => (window as unknown as { repair: () => void }).repair());
+  await page.getByRole("button", { name: "Done" }).click();
+  await expect(steps(page).nth(0)).toHaveClass(/done/);
+  await expect(lesson(page).locator(".said")).toHaveText("");
+});
+
 test("drafts are hidden in the public build", async ({ page }) => {
   await serve03(page, { ...FIXTURE, lesson: { ...FIXTURE.lesson, status: "draft" } });
   await page.goto("chapter/?n=3&s=lesson");

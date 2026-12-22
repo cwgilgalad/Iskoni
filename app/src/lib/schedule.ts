@@ -56,18 +56,20 @@ export function preview(card: StoredCard, now: number): { missed: number; got: n
   return { missed: p[Rating.Again].card.due.getTime(), got: p[Rating.Good].card.due.getTime() };
 }
 
-const UNITS: readonly (readonly [name: string, size: number, below: number])[] = [
-  ["minute", MINUTE, HOUR],
-  ["hour", HOUR, DAY],
-  ["day", DAY, 30 * DAY],
-  ["month", 30 * DAY, 365 * DAY],
+/** The units of a wait; from `next` of one on, it is said in the next. */
+const UNITS: readonly (readonly [name: string, size: number, next: number])[] = [
+  ["minute", MINUTE, 60],
+  ["hour", HOUR, 24],
+  ["day", DAY, 30],
+  ["month", 30 * DAY, 12],
   ["year", 365 * DAY, Infinity],
 ];
 
-/** "10 minutes": how long until `due`, in the largest fitting unit, rounded, never below 1. */
+/** "10 minutes": how long until `due`, in the largest unit that fits once rounded ("1 hour", not "60 minutes"),
+ * never below 1. */
 export function durationLabel(now: number, due: number): string {
   const ms = Math.max(0, due - now);
-  const [unit, size] = UNITS.find(([, , below]) => ms < below)!;
+  const [unit, size] = UNITS.find(([, size, next]) => Math.round(ms / size) < next)!;
   const n = Math.max(1, Math.round(ms / size));
   return `${n} ${unit}${n === 1 ? "" : "s"}`;
 }
@@ -82,6 +84,12 @@ export function dayStart(now: number): number {
   const d = new Date(now);
   const today = new Date(d.getFullYear(), d.getMonth(), d.getDate(), DAY_STARTS).getTime();
   return today <= now ? today : new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1, DAY_STARTS).getTime();
+}
+
+/** When the next review day begins: 4:00 on the date after, whether the day between has 23, 24 or 25 hours. */
+function nextDayStart(now: number): number {
+  const d = new Date(dayStart(now));
+  return new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1, DAY_STARTS).getTime();
 }
 
 const byId = (a: StoredCard, b: StoredCard) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
@@ -110,7 +118,7 @@ export function todaysQueue(cards: StoredCard[], now: number, newPerDay: number,
 export function nextDue(cards: StoredCard[], now: number, known: (c: StoredCard) => boolean = () => true): number | undefined {
   const usable = cards.filter(known);
   const times = usable.filter((c) => c.state !== NEW && c.due > now).map((c) => c.due);
-  if (usable.some((c) => c.state === NEW)) times.push(dayStart(now + DAY));
+  if (usable.some((c) => c.state === NEW)) times.push(nextDayStart(now));
   return times.length ? Math.min(...times) : undefined;
 }
 

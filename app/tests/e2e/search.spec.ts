@@ -151,6 +151,20 @@ test("a psalm typed by the number most English Bibles give it is offered too", a
   await expect(verse.getByRole("link", { name: "Psalm 50 (51)" })).toHaveAttribute("href", /read\/\?c=PS\.50$/);
 });
 
+test("a search that couldn't be loaded says nothing about the one before it", async ({ page }) => {
+  await page.goto("search/");
+  const box = page.getByRole("searchbox");
+  await box.fill("отьць");
+  await expect(page.locator(".search").getByRole("status")).toContainText("dictionary word");
+  await page.route("**/data/*/search/*.json", (route) => route.abort("internetdisconnected"));
+  await box.fill("богъ");
+  await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
+  // the words of the first search are still here
+  await box.fill("отьць");
+  await expect(page.locator(".search").getByRole("status")).toContainText("dictionary word");
+  await expect(page.getByRole("button", { name: "Try again" })).toHaveCount(0);
+});
+
 test("words that find nothing say so, with what search takes", async ({ page }) => {
   await page.goto("search/?q=father");
   await expect(page.getByRole("status")).toHaveText(/^Nothing found for “father”\./);

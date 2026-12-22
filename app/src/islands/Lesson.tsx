@@ -1,6 +1,7 @@
 // A chapter's lesson: its blocks (headings, paragraphs, lists, tables and examples from the readings), what its record
 // says about how it was checked, "Report a mistake", and "Done". A lesson that isn't written, or is a draft outside the
 // review build, is "being written".
+import { useState } from "preact/hooks";
 import { chapterFile } from "../lib/course";
 import { isShown } from "../lib/status";
 import type { Settings } from "../lib/settings";
@@ -16,11 +17,16 @@ type Props = {
   catalog: Catalog;
   spelling: Settings["spelling"];
   done: boolean;
-  onDone: () => void;
+  onDone: () => Promise<void>;
 };
 
 export default function Lesson({ n, file, title, catalog, spelling, done, onDone }: Props) {
+  const [failed, setFailed] = useState(false);
   const lesson = file?.lesson;
+  const markDone = () => {
+    setFailed(false);
+    onDone().catch(() => setFailed(true));
+  };
   if (!lesson || !isShown(lesson)) return <p>This lesson is being written.</p>;
   return (
     <div class="lesson">
@@ -40,10 +46,13 @@ export default function Lesson({ n, file, title, catalog, spelling, done, onDone
       {done ? (
         <p class="soft">You've done this step.</p>
       ) : (
-        <button type="button" class="primary" onClick={onDone}>
+        <button type="button" class="primary" onClick={markDone}>
           Done
         </button>
       )}
+      <p class="said" role="status">
+        {failed && "This step couldn't be saved on this device. Try again."}
+      </p>
     </div>
   );
 }

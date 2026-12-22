@@ -137,6 +137,30 @@ test("the next card due is the earliest one reviewed before, or new cards on the
   expect(nextDue([], NOW)).toBeUndefined();
 });
 
+test("a wait that rounds up to the next unit is said in that unit", () => {
+  expect(durationLabel(NOW, NOW + 59.4 * MINUTE)).toBe("59 minutes");
+  expect(durationLabel(NOW, NOW + 59.6 * MINUTE)).toBe("1 hour");
+  expect(durationLabel(NOW, NOW + 23.6 * HOUR)).toBe("1 day");
+  expect(durationLabel(NOW, NOW + 29.6 * DAY)).toBe("1 month");
+  expect(durationLabel(NOW, NOW + 362 * DAY)).toBe("1 year");
+});
+
+test("the next review day starts at 4 a.m. on the next date, on days of 25 and 23 hours too", () => {
+  const was = process.env.TZ;
+  process.env.TZ = "America/New_York";
+  try {
+    // the clocks go back on 1 November 2026, and forward on 14 March 2027
+    const local = (y: number, m: number, d: number, h: number, min = 0) => new Date(y, m - 1, d, h, min).getTime();
+    expect(local(2026, 11, 1, 4) - local(2026, 10, 31, 4)).toBe(25 * HOUR);
+    expect(nextDue([card("w:L4")], local(2026, 10, 31, 4, 10))).toBe(local(2026, 11, 1, 4));
+    expect(nextDue([card("w:L4")], local(2027, 3, 14, 3, 30))).toBe(local(2027, 3, 14, 4));
+    expect(nextDue([card("w:L4")], local(2027, 3, 13, 23))).toBe(local(2027, 3, 14, 4));
+  } finally {
+    if (was === undefined) delete process.env.TZ;
+    else process.env.TZ = was;
+  }
+});
+
 test("about 6 minutes for 12 cards, and at least 1", () => {
   expect(minutesFor(12)).toBe(6);
   expect(minutesFor(13)).toBe(7);
