@@ -114,14 +114,35 @@
       "t": "sound",
       "text": "The same word, made from цѣсарь, \"king\", which speech shortened. Today's text has the short form, царь, in the word itself and in words made from it, and often writes them under a titlo.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, т. 3, стб. 1461–1462 s.v. цѣсарь = цьсарь, \"ср. царь\", and стб. 1434 s.v. царь, \"ср. цѣсарь\" (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text)",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Царь: Old Slavonic цѣсарь, Latin caesar (archive.org, B-001-027-578-ALL, djvu text)",
+          "The data: today's text has no form of цѣсарь; words of царь (царь, царство, царица and the rest) stand 101 times in full and about 180 times under a titlo (црⷭ҇твїе, цр҃ь), so \"often\" holds",
+          "content/story.json, section sounds: the short vowels dropped in later speech, which fits the shortening"
+        ],
+        "date": "2026-12-22",
+        "hash": "457f5326b07c1637"
+      }
     },
     "ya": {
       "t": "sound",
       "text": "The same word, with another letter for ya. Today's text usually writes ꙗ at the start of a word, and ѧ after that: old волꙗ is today's во́лѧ.",
       "more": "ѧ was once a nasal vowel, with a sound of its own. Once speech had turned it into ya, the two letters wrote one sound, and the place in the word came to decide between them. Two common words still start with ѧ: ѧ҆̀, \"them\", and ѧ҆зы́къ, \"tongue\".",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §6 (azbyka.ru, load-chapter/25457/0): ꙗ at the start of a word, ѧ in the middle and at the end; the exceptions ѧ҆зы́къ as the part of the body or the gift of speech, and ѧ҆̀, \"them\"",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): in early Old Russian books, with the loss of the nasals, ѧ took the value 'a or ja; the doublet letters are now ruled by position and meaning",
+          "The data: MATT 6.10 Zographensis волꙗ (reading spelling), today's во́лѧ; today's text starts 2,134 words with ꙗ and 165 with ѧ, all of them ѧ҆̀ (123) or forms of ѧ҆зы́къ; ꙗ never stands inside a word"
+        ],
+        "date": "2026-12-22",
+        "hash": "5b1367e606a31e7e"
+      }
     },
     "prii": {
       "t": "sound",

@@ -420,7 +420,17 @@
           "m": "-s---fl--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 14 pairs compared, word for word, with Zographensis, Matthew 6:10, and the Elizabeth text да прїи́детъ црⷭ҇твїе твоѐ да бꙋ́детъ во́лѧ твоѧ̀ ꙗ҆́кѡ на нб҃сѝ и҆ на землѝ: every word is linked to its own counterpart, in the same order, and the types and grammar fit",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): црⷭ҇твїе and нб҃сѝ are read in full",
+          "Leskien, Handbuch (1922), §46–48 pp. 72–73 (archive.org, handbuchderaltb00leskuoft, page images): небеси, locative singular"
+        ],
+        "date": "2026-12-20",
+        "hash": "1d31cc8e7edbbeff"
+      }
     },
     "MATT 6.11": {
       "pairs": [

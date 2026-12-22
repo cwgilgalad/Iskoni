@@ -348,7 +348,17 @@
     "L2d709f7e5a": {
       "short": "as, like",
       "more": "It renders Greek ὡς: ꙗко на небеси, \"as it is in heaven\" ([Matthew 6:10](read:MATT.6.10@zogr)); ꙗко голѫбь, \"like a dove\" ([John 1:32](read:JOHN.1.32@marianus)). Another ꙗко joins sentences and means \"that\" or \"because\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 349: ꙗко, for ὡς and other words (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: this entry is the one linked to ὡς: Zographensis, Matthew 6:10, ꙗко на небеси; Marianus, John 1:32, ꙗко голѫбь",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:10 and John 1:32"
+        ],
+        "date": "2026-12-22",
+        "hash": "328857ea2b88a266"
+      }
     },
     "L2dea3349da": {
       "short": "servant, slave",
@@ -378,7 +388,17 @@
     "L2ff61ca21c": {
       "short": "kingdom; kingship",
       "more": "It renders Greek βασιλεία, a king's rule as well as the land he rules: цѣсарествие твое, \"thy kingdom\" ([Matthew 6:10](read:MATT.6.10@zogr)); цѣсарествие небеское, \"the kingdom of heaven\" ([Matthew 10:7](read:MATT.10.7@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 346: цѣсарьствиѥ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is βασιλεία; Zographensis, Matthew 6:10, ц҃рствие, shown as цѣсарествие; Marianus, Matthew 10:7, цѣсарествие небеское",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:10 and 10:7"
+        ],
+        "date": "2026-12-22",
+        "hash": "88136d3ea453468f"
+      }
     },
     "L305364d98d": {
       "short": "throne, seat",
@@ -428,7 +448,17 @@
     "L38ca5f7e50": {
       "short": "that; because; so that",
       "more": "It joins a clause to the one before. For Greek ὅτι it is \"that\" or \"because\": вѣмъ ꙗко сь естъ въ истинѫ, \"know that this is indeed …\" ([John 4:42](read:JOHN.4.42@marianus)). For ὥστε it is \"so that\" ([Mark 15:5](read:MARK.15.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (6th ed., 1922), Glossar s.v. ꙗко, p. 349 (wie, weil, daß final and consecutive, object clauses; with infinitive = ὥστε) (archive.org handbuchderaltb00leskuoft, djvu text)",
+          "Data: marianus JOHN 4.42 (и вѣмъ ꙗко сь естъ въ истинѫ, ꙗко = ὅτι) and MARK 15.5 (ꙗко = ὥστε); lexicon greek counts ὅτι 691, ὥστε 34",
+          "KJV (ebible.org eng-kjv2006): John 4:42 (know that this is indeed), Mark 15:5 (so that)"
+        ],
+        "date": "2026-12-22",
+        "hash": "cf8ca1a9723f4007"
+      }
     },
     "L3954a0c908": {
       "short": "spirit",
@@ -472,7 +502,18 @@
     "L3d1f54e78a": {
       "short": "all, every; the whole",
       "more": "It renders Greek πᾶς, \"all, every\", and ὅλος, \"whole\": вьси коньци землѩ, \"all the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin)); об ношть вьсѫ, \"all the night\" ([Luke 5:5](read:LUKE.5.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Greek linked to it is πᾶς and ὅλος; Psalterium Sinaiticum, Psalm 66:8, вьси коньци землѩ; Marianus, Luke 5:5, об ношть вьсѫ for ὅλης νυκτός",
+          "Leskien, Handbuch (1922), Glossar p. 310: объ, with об ношть (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Brenton's Septuagint (ebible.org, eng-Brenton), Psalm 66:8",
+          "King James Version (ebible.org, eng-kjv2006), Luke 5:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "d346e85015be9aa6"
+      }
     },
     "L3e5964cab6": {
       "short": "of the law",
@@ -512,7 +553,17 @@
     "L4200ae05ae": {
       "short": "to, towards",
       "more": "It takes the dative, and usually renders Greek πρός: рече къ нимъ, \"he said unto them\" ([Luke 11:5](read:LUKE.11.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, page images): къ with the dative",
+          "The data: the Greek linked to it is mostly πρός; Marianus, Luke 11:5, рече къ нимъ",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "d994da53cdd701c1"
+      }
     },
     "L428350ccd0": {
       "short": "amen; verily, truly",
@@ -703,7 +754,18 @@
     "L4fee4bc17f": {
       "short": "that, so that, in order that",
       "more": "It brings in a purpose or a wish, for Greek ἵνα: да бѫдѫтъ съ нимь, \"that they should be with him\" ([Mark 3:14](read:MARK.3.14@marianus)). In the Lord's Prayer да is \"let\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 282: да, of purpose (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85 p. 114 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is ἵνα; Marianus, Mark 3:14, да бѫдѫтъ съ нимь",
+          "King James Version (ebible.org, eng-kjv2006), Mark 3:14 and Matthew 6:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "59c7ac5fe27d1d2d"
+      }
     },
     "L50fa4abc3a": {
       "short": "two",
@@ -718,7 +780,17 @@
     "L5455c11653": {
       "short": "and",
       "more": "It renders Greek καί and joins words and sentences. иди и идетъ, \"Go, and he goeth\" ([Matthew 8:9](read:MATT.8.9@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 289: и (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is καί; Marianus, Matthew 8:9, иди и идетъ",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 8:9"
+        ],
+        "date": "2026-12-22",
+        "hash": "0bb8fc9fa706bb5e"
+      }
     },
     "L5524812f61": {
       "short": "one another",
@@ -763,7 +835,18 @@
     "L5c59f30e8e": {
       "short": "him, her, it, them",
       "more": "It renders the cases of Greek αὐτός: емоу, \"to him\", его, \"him\" or \"his\". It has no nominative of its own; онъ and тъ stand for \"he\". After a preposition its forms begin with н: къ немоу, \"unto him\" ([Luke 11:5](read:LUKE.11.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 289: *и, его (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §78 pp. 98–99 (archive.org, handbuchderaltb00leskuoft, page images): его, емоу, and the nominative supplied by онъ",
+          "The data: the Greek linked to it is αὐτός; after a preposition its forms begin with н: Marianus, Luke 11:5, къ немоу",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "a02b652bb4645d15"
+      }
     },
     "L5c5c96a179": {
       "short": "fruit",
@@ -814,7 +897,17 @@
     "L6396392630": {
       "short": "to come, to arrive",
       "more": "It is ити, \"to go\", with при-, and renders Greek ἔρχομαι: да придетъ цѣсарествие твое, \"thy kingdom come\" ([Matthew 6:10](read:MATT.6.10@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 293: прити, under ити (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is mostly ἔρχομαι; Zographensis, Matthew 6:10, да придетъ",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "859afb834fd36cc4"
+      }
     },
     "L64172491a5": {
       "short": "from afar, afar off",
@@ -833,7 +926,18 @@
     "L64878ba138": {
       "short": "from, out of; of; by",
       "more": "It takes the genitive, and renders Greek ἐκ and ἀπό, \"from\", and ὑπό, \"by\": къто отъ васъ, \"which of you\" ([Luke 11:5](read:LUKE.11.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 312: отъ, with the genitive: from, out of, one of, and by whom a thing is done (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is ἐκ, ἀπό and ὑπό; Marianus, Luke 11:5, къто отъ васъ",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "63079a8acdc82b19"
+      }
     },
     "L64a2505329": {
       "short": "to eat",
@@ -891,7 +995,17 @@
     "L6c75a91f4e": {
       "short": "my, mine",
       "more": "It renders Greek μου, \"of me\", and ἐμός, \"mine\". It takes the form of its noun: дъшти моꙗ, \"my daughter\" ([Matthew 15:22](read:MATT.15.22@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Greek linked to it is μου and ἐμός; Marianus, Matthew 15:22, дъшти моꙗ; its forms agree with the noun",
+          "Leskien, Handbuch (1922), §78 pp. 98–99 (archive.org, handbuchderaltb00leskuoft, page images): how the possessives are declined",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 15:22"
+        ],
+        "date": "2026-12-22",
+        "hash": "20cb399b14a92cd1"
+      }
     },
     "L6c7edde402": {
       "short": "sea",
@@ -921,7 +1035,17 @@
     "L6d5938f5b5": {
       "short": "to go",
       "more": "It renders Greek πορεύομαι, ὑπάγω and others: иди въ миръ, \"go in peace\" ([Luke 8:48](read:LUKE.8.48@marianus)). With a prefix it makes many verbs, such as прити, \"to come\", and изити, \"to go out\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 293: ити, with the verbs made from it, изити and прити among them (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is πορεύομαι, ὑπάγω and others; Marianus, Luke 8:48, иди въ миръ",
+          "King James Version (ebible.org, eng-kjv2006), Luke 8:48"
+        ],
+        "date": "2026-12-22",
+        "hash": "7c414926862ae2b9"
+      }
     },
     "L6e565df7ec": {
       "short": "God's, of God",
@@ -955,7 +1079,17 @@
     "L72dc459e3e": {
       "short": "earth; land, ground",
       "more": "It renders Greek γῆ: the earth, beside небо, \"heaven\" ([Matthew 6:10](read:MATT.6.10@zogr)); a country, as in \"the land of Nephthalim\" ([Matthew 4:15](read:MATT.4.15@zogr)); or dry land and the ground.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 288: землꙗ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is γῆ: the earth beside небо in Matthew 6:10, a country in Matthew 4:15, the ground and dry land elsewhere",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:10 and 4:15"
+        ],
+        "date": "2026-12-22",
+        "hash": "409d2300296b831a"
+      }
     },
     "L73afdc8af8": {
       "short": "with сѧ, to wonder, to marvel",
@@ -965,12 +1099,32 @@
     "L73e2a80fc3": {
       "short": "to have, to hold",
       "more": "It renders Greek ἔχω: къто отъ васъ иматъ дроугъ, \"which of you shall have a friend\" ([Luke 11:5](read:LUKE.11.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 291: имѣти (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is ἔχω; Marianus, Luke 11:5, къто отъ васъ иматъ дроугъ",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "d1a789ee25e84917"
+      }
     },
     "L74a5a6d015": {
       "short": "thou, you (one person)",
       "more": "It renders Greek σύ, and always means one person: тꙑ вьсегда съ мьноѭ еси, \"thou art ever with me\" ([Luke 15:31](read:LUKE.15.31@marianus)). For more than one the word is вꙑ. Its other forms include тебе, тебѣ and тѧ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §83 p. 109 (archive.org, handbuchderaltb00leskuoft, page images): тꙑ, тебе, тебѣ, тѧ",
+          "The data: the Greek linked to it is σύ; Marianus, Luke 15:31",
+          "King James Version (ebible.org, eng-kjv2006), Luke 15:31"
+        ],
+        "date": "2026-12-22",
+        "hash": "bd0f3a5914f45ed6"
+      }
     },
     "L74cb023641": {
       "short": "he, that one; that, yonder",
@@ -995,7 +1149,18 @@
     "L79abd3327c": {
       "short": "to say",
       "more": "It renders Greek λέγω, chiefly for one act of saying: рече, \"he said\", речетъ, \"he shall say\" ([Luke 11:5](read:LUKE.11.5@marianus)). глаголати is \"to speak, to be saying\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 328: рещи, perfective (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), Glossar p. 279: глаголати, to speak (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is λέγω; рече and речетъ in Marianus, Luke 11:5",
+          "King James Version (ebible.org, eng-kjv2006), Luke 11:5"
+        ],
+        "date": "2026-12-22",
+        "hash": "a3caa44488abb34f"
+      }
     },
     "L79bcd815cd": {
       "short": "of Israel",
@@ -1024,7 +1189,17 @@
     "L7bb3cf1fd2": {
       "short": "will, what someone wants",
       "more": "It renders Greek θέλημα: да бѫдетъ волꙗ твоꙗ, \"thy will be done\" ([Matthew 6:10](read:MATT.6.10@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 273: волꙗ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is θέλημα; Zographensis, Matthew 6:10, вол҄ѣ, shown as волꙗ",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 6:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "4925f0df280ef9dc"
+      }
     },
     "L7d9293b715": {
       "short": "meek, gentle",
@@ -1074,7 +1249,18 @@
     "L84c84a0214": {
       "short": "in, on; into",
       "more": "With the locative it says where, for Greek ἐν: въ женахъ, \"among women\" ([Luke 1:28](read:LUKE.1.28@marianus)). With the accusative it says where to, for εἰς: иди въ миръ, \"go in peace\", word for word \"into peace\" ([Luke 8:48](read:LUKE.8.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 274: въ: with the locative where, with the accusative where to (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: Marianus, Luke 1:28, въ женахъ for ἐν γυναιξίν; Luke 8:48, иди въ миръ for εἰς εἰρήνην",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:28 and 8:48"
+        ],
+        "date": "2026-12-22",
+        "hash": "505d7d7ba5e62947"
+      }
     },
     "L8592cc970d": {
       "short": "debtor",
@@ -1125,7 +1311,17 @@
     "L8b6474fdcb": {
       "short": "that; he, that one",
       "more": "It points to someone or something already named, for Greek ἐκεῖνος, and is often simply \"he\", for αὐτός: тъ мьнѣ рече, \"the same said unto me\" ([John 1:33](read:JOHN.1.33@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 341: тъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is ἐκεῖνος and αὐτός; Marianus, John 1:33, тъ мьнѣ рече for ἐκεῖνός μοι εἶπεν",
+          "King James Version (ebible.org, eng-kjv2006), John 1:33"
+        ],
+        "date": "2026-12-22",
+        "hash": "4335c625cad0e73c"
+      }
     },
     "L8d45ebc6cf": {
       "short": "daily; needful",
@@ -1269,7 +1465,18 @@
     "La21a461f55": {
       "short": "with; from, down from",
       "more": "With the instrumental it means \"with\", for Greek μετά and σύν: съ мьноѭ, \"with me\" ([Luke 15:31](read:LUKE.15.31@marianus)). With the genitive it means \"from, down from\": съ небесе, \"from heaven\" ([John 1:32](read:JOHN.1.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 335: съ: with the instrumental and with the genitive (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, page images): съ небесе",
+          "The data: the Greek linked to it is μετά and σύν, with the genitive ἐκ and ἀπό; Marianus, Luke 15:31 and John 1:32",
+          "King James Version (ebible.org, eng-kjv2006), Luke 15:31 and John 1:32"
+        ],
+        "date": "2026-12-22",
+        "hash": "a3e795f92c8896fc"
+      }
     },
     "La2d8c6e697": {
       "short": "eye",
@@ -1361,7 +1568,17 @@
     "Lab8811847c": {
       "short": "lord, master; the Lord",
       "more": "It renders Greek κύριος, of God, of Christ and of any master. господи, the form for calling, is \"Lord\" or, to a stranger, \"Sir\" ([John 4:11](read:JOHN.4.11@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §38 p. 68 (archive.org, handbuchderaltb00leskuoft, page images): господь and its forms",
+          "The data: the Greek linked to it is κύριος, of God, of Christ and of masters; Marianus, John 4:11, господи, said to a stranger",
+          "King James Version (ebible.org, eng-kjv2006), John 4:11"
+        ],
+        "date": "2026-12-22",
+        "hash": "5904488a0010ff55"
+      }
     },
     "Lacac31f780": {
       "short": "crowd, multitude; people",
@@ -1386,7 +1603,18 @@
     "Laf976730be": {
       "short": "for, because",
       "more": "It renders Greek γάρ, and stands second in its sentence, not first: вьсѣхъ бо сихъ, \"for all these things\" ([Luke 12:30](read:LUKE.12.30@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 268: бо (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85 p. 114 (archive.org, handbuchderaltb00leskuoft, page images): not the first word of its sentence",
+          "The data: the Greek linked to it is γάρ; Marianus, Luke 12:30, вьсѣхъ бо сихъ",
+          "King James Version (ebible.org, eng-kjv2006), Luke 12:30"
+        ],
+        "date": "2026-12-22",
+        "hash": "2fa5eacfb7eff07c"
+      }
     },
     "Lafcf1e37e4": {
       "short": "sin",
@@ -1461,7 +1689,18 @@
     "Lbbac5e9b94": {
       "short": "and, but, then",
       "more": "It usually renders Greek δέ, and stands second in its sentence, not first: онъ же рече, \"and he said\" ([Luke 12:14](read:LUKE.12.14@marianus)). It also renders οὖν, \"therefore\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 286: же (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85 p. 115 (archive.org, handbuchderaltb00leskuoft, djvu text): not the first word of its sentence",
+          "The data: the Greek linked to it is mostly δέ, also οὖν; Marianus, Luke 12:14, онъ же рече",
+          "King James Version (ebible.org, eng-kjv2006), Luke 12:14"
+        ],
+        "date": "2026-12-22",
+        "hash": "08716fabc599c50f"
+      }
     },
     "Lbc7b18e7cb": {
       "short": "child",
@@ -1771,7 +2010,17 @@
     "Le41eaa363c": {
       "short": "this; he, this one",
       "more": "It points to what is near, for Greek οὗτος: сь естъ сꙑнъ божии, \"this is the Son of God\" ([John 1:34](read:JOHN.1.34@marianus)). Its forms include си and се.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 337: сь (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is οὗτος; Marianus, John 1:34, сь естъ сꙑнъ божии; the forms си and се occur",
+          "King James Version (ebible.org, eng-kjv2006), John 1:34"
+        ],
+        "date": "2026-12-22",
+        "hash": "ba3a09b38f308f63"
+      }
     },
     "Le4b508ea16": {
       "short": "one; only, alone",
@@ -1822,7 +2071,18 @@
     "Le96e8d5db9": {
       "short": "after; along, through; according to",
       "more": "With the locative it is usually \"after\", for Greek μετά: не по мъноѕѣхъ дьнехъ, \"not many days after\" ([Luke 15:13](read:LUKE.15.13@marianus)). With the dative it is \"along, through\" or \"according to\", for κατά. по чьто is \"why\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 315: по, with the dative (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), Glossar p. 316: по, with the locative and the accusative (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is μετά with the locative and κατά with the dative; Marianus, Luke 15:13, не по мъноѕѣхъ дьнехъ; по чьто stands for διὰ τί, as at Zographensis, Matthew 9:11",
+          "King James Version (ebible.org, eng-kjv2006), Luke 15:13"
+        ],
+        "date": "2026-12-22",
+        "hash": "d443455e97622b62"
+      }
     },
     "Leaf74cc281": {
       "short": "can, to be able",
@@ -1842,7 +2102,17 @@
     "Leb67a23259": {
       "short": "to see",
       "more": "It renders the Greek verbs for seeing, ὁράω, βλέπω and θεωρέω: азъ видѣхъ, \"I saw\" ([John 1:34](read:JOHN.1.34@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 272 s.v. видѣти, \"sehen\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: 421 uses; Greek ὁράω 246, βλέπω 55, θεωρέω 36, θεάομαι 16; JOHN 1.34 marianus азъ видѣхъ stands for ἑώρακα, from ὁράω",
+          "King James Version, John 1:34 (ebible.org eng-kjv2006): \"And I saw, and bare record\""
+        ],
+        "date": "2026-12-22",
+        "hash": "aa66852bc09b5d8e"
+      }
     },
     "Lebd108eb29": {
       "short": "reward, wages",
@@ -1876,7 +2146,17 @@
     "Lee2c3f617a": {
       "short": "son",
       "more": "It renders Greek υἱός: сꙑнъ божии, \"the Son of God\" ([John 1:34](read:JOHN.1.34@marianus)). The manuscripts often write it short, under a titlo.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 337: сꙑнъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is υἱός; Marianus, John 1:34, сꙑнъ божии; Zographensis writes it under a titlo every time",
+          "King James Version (ebible.org, eng-kjv2006), John 1:34"
+        ],
+        "date": "2026-12-22",
+        "hash": "4cc58e3bae2dc09a"
+      }
     },
     "Lef0e7d2efa": {
       "short": "to inherit",
@@ -1906,7 +2186,18 @@
     "Lf4b144ab1a": {
       "short": "if",
       "more": "It renders Greek ἐάν and εἰ: господи аште хощеши, \"Lord, if thou wilt\" ([Matthew 8:2](read:MATT.8.2@marianus)). The manuscripts spell it аще or аште.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 266: аште (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85 p. 114 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is ἐάν and εἰ; Marianus, Matthew 8:2, господи аште хощеши; the manuscripts spell it аще and аште",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 8:2"
+        ],
+        "date": "2026-12-22",
+        "hash": "fcd09679d7a124cb"
+      }
     },
     "Lf5086bb0fc": {
       "short": "to come down, to go down",
@@ -1916,7 +2207,17 @@
     "Lf527c559d9": {
       "short": "for, because",
       "more": "It opens a sentence that gives a reason, for Greek ὅτι: ꙗко азъ о себѣ не глаголахъ, \"for I have not spoken of myself\" ([John 12:49](read:JOHN.12.49@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 349: ꙗко, for ὅτι among others (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the token at Marianus, John 12:49, is this entry, for ὅτι at the head of the sentence: ꙗко азъ о себѣ не глаголахъ",
+          "King James Version (ebible.org, eng-kjv2006), John 12:49"
+        ],
+        "date": "2026-12-22",
+        "hash": "31cb4a094b1501bb"
+      }
     },
     "Lf52cc25de6": {
       "short": "where",
@@ -1974,7 +2275,19 @@
     "Lfe4abb97e9": {
       "short": "about, concerning; of, by; on",
       "more": "With the locative it is \"about\", for Greek περί, and can also say from whom a thing comes: о себѣ, \"of myself\" ([John 8:28](read:JOHN.8.28@marianus)). Before a vowel it can be об: об онъ полъ иоръдана, \"beyond Jordan\" ([John 1:28](read:JOHN.1.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 309: о: about, and о себѣ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), Glossar p. 310: объ, with об онъ полъ (archive.org, handbuchderaltb00leskuoft, page images)",
+          "Leskien, Handbuch (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, page images)",
+          "The data: the Greek linked to it is mostly περί; Marianus, John 8:28, о себѣ for ἀπ᾽ ἐμαυτοῦ; об stands before онъ 6 times and before ношть twice",
+          "King James Version (ebible.org, eng-kjv2006), John 8:28 and 1:28"
+        ],
+        "date": "2026-12-22",
+        "hash": "ccc539f3d207edc3"
+      }
     }
   }
 }

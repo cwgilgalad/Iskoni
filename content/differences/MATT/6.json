@@ -180,7 +180,15 @@
           "zogr:3523825"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: придетъ (3523825) and прїи́детъ, the same word; the note on при- and ити fits: the old texts write one и before д in every form of this verb"
+          ],
+          "date": "2026-12-20",
+          "hash": "82ef4c5ece22183c"
+        }
       },
       {
         "n": [
@@ -190,7 +198,16 @@
           "zogr:3523826"
         ],
         "is": "tsar",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: ц҃рствие (3523826, shown as цѣсарествие) and црⷭ҇твїе, the same noun with and without the longer stem; the link to the note on цѣсарь and царь is the right one",
+            "Leskien, Handbuch (1922), Glossar p. 346: цѣсарь, цѣсарьствиѥ (archive.org, handbuchderaltb00leskuoft, page images)"
+          ],
+          "date": "2026-12-20",
+          "hash": "966182917ff03b1d"
+        }
       },
       {
         "n": [
@@ -206,7 +223,16 @@
           "zogr:3523837"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: твое, ꙗко, и and земли against твоѐ, ꙗ҆́кѡ, и҆ and землѝ: only accents, breathings and letter shapes differ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §3 (azbyka.ru): accents and breathings"
+          ],
+          "date": "2026-12-20",
+          "hash": "27b151949589c70a"
+        }
       },
       {
         "n": [
@@ -216,7 +242,16 @@
           "zogr:3523829"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: бѫдетъ and бꙋ́детъ: ѫ against ꙋ is the only difference besides the accent",
+            "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): [ǫ] became [u]"
+          ],
+          "date": "2026-12-20",
+          "hash": "48e45b46eed22c97"
+        }
       },
       {
         "n": [
@@ -228,7 +263,16 @@
           "zogr:3523831"
         ],
         "is": "ya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: волꙗ and твоꙗ against во́лѧ and твоѧ̀: ꙗ against ѧ, neither of them at the start of a word",
+            "Плетнева and Кравецкий, Церковнославянский язык, Орфография §6 (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-20",
+          "hash": "e1193935f087405c"
+        }
       },
       {
         "n": [
@@ -238,7 +282,16 @@
           "zogr:3523834"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: небеси, in full in Zographensis, against нб҃сѝ under a titlo",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-20",
+          "hash": "810cff7e2623a94b"
+        }
       }
     ],
     "MATT 6.11": [
