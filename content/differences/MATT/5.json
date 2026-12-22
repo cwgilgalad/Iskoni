@@ -13,7 +13,18 @@
           "zogr:3522882"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 4 and 5 of Matthew 5:3 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "194a26bb955d7614"
+        }
       },
       {
         "n": [
@@ -25,7 +36,17 @@
         "t": "sound",
         "text": "The same form, \"the poor\". Today's text writes щ where the edition of the old text has ш and т. Church readers say щ as a long, soft sh.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522879, shown ништии, paired with today's MATT.5.3:2 as sound; same lemma нищь and tag, the long nominative plural",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §14 p. 21: щ is read in Church Slavonic as a long soft ш, and the old texts often have шт for it",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1, Таблицы 1–2: ѣ is said [е], ѕ and з both [з], щ [щ]"
+          ],
+          "date": "2026-12-22",
+          "hash": "ffed3d385cb5e1d0"
+        }
       },
       {
         "n": [
@@ -35,7 +56,16 @@
           "zogr:3522880"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522880, shown доухомь, paired with MATT.5.3:3; the instr note fits: the instrumental singular with -мь against today's -мъ",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): instrumental singular -омь"
+          ],
+          "date": "2026-12-22",
+          "hash": "ba469518e611c1cb"
+        }
       },
       {
         "n": [
@@ -45,7 +75,15 @@
           "zogr:3522883"
         ],
         "is": "est",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522883 естъ against today's MATT.5.3:6, the same word with -ть; the est note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "97de7314369c4cb9"
+        }
       },
       {
         "n": [
@@ -58,7 +96,18 @@
         "text": "Two words for \"kingdom\", both made from цѣсарь, \"king\": the old цѣсарьство, which the scribe writes short here, under a titlo, and today's црⷭ҇твїе, with a longer ending and also written under a titlo. The old manuscripts have both.",
         "more": "In Matthew 6:10, \"Thy kingdom come\", Codex Zographensis has the longer word too.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), Glossar p. 346 (archive.org, handbuchderaltb00leskuoft, djvu text): цѣсарь, \"king\", with цѣсарьство and цѣсарьствиѥ, both \"kingdom\"",
+            "The data: Zographensis writes token zogr:3522884 short, under a titlo, with the headword цѣсарьство, and today's word 7 of Matthew 5:3 is written short under a titlo, with the longer ending when written out; the old texts have the headword цѣсарьство 30 times and цѣсарьствиѥ 128 times, and MATT.6.10@zogr has цѣсарествие",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the word for \"kingdom\" in the list of words under a titlo",
+            "King James Version (ebible.org, eng-kjv2006): Matthew 5:3 has \"the kingdom of heaven\", and Matthew 6:10 \"Thy kingdom come\""
+          ],
+          "date": "2026-12-22",
+          "hash": "c71ee3ec6c585e96"
+        }
       },
       {
         "n": [
@@ -68,7 +117,16 @@
           "zogr:3522885"
         ],
         "is": "heavenly",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522885, shown небеское (небесьскъ), against today's MATT.5.3:8, tagged небесьнъ; the heavenly note names this pair",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 306 (archive.org, handbuchderaltb00leskuoft, djvu text): небесьскъ and небесьнъ, both heavenly"
+          ],
+          "date": "2026-12-22",
+          "hash": "801c4edb3445b213"
+        }
       },
       {
         "n": [
@@ -78,7 +136,17 @@
           "zogr:3522878"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's word 1 of Matthew 5:3 is written short under a titlo, and written out it has the same letters as the old word"
+          ],
+          "date": "2026-12-22",
+          "hash": "9bbe0bef91fb51b7"
+        }
       }
     ],
     "MATT 5.4": [
@@ -90,7 +158,18 @@
           "zogr:3522889"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 3 of Matthew 5:4 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "527eba9153cc69ba"
+        }
       },
       {
         "n": [
@@ -102,7 +181,19 @@
         "t": "forms",
         "text": "The same participle, \"they that mourn\", with two endings: -еи in the old text, and -їи in today's. Today's text also writes щ where the edition has ш and т, and ꙋ for the old nasal ѫ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §81 pp. 103–104 (archive.org, handbuchderaltb00leskuoft, page image): the active participles in the long form: masculine nominative plural несѫштеи, also несѫштии, and несъшеи, also несъшии",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §98 (azbyka.ru): today's long participles have -їи in the masculine nominative plural",
+            "Изотов, Старославянский и церковнославянский языки (2001), §14 p. 21 (fonetika.philol.msu.ru, PDF): щ in church spelling where old texts often have шт; §3 p. 18: у for the old ѫ",
+            "The data: old плачѫштеи (zogr) against today's word 2 of Matthew 5:4; LUKE 2.18 #3, old -шеи against today's -шїи, is the same difference and has the same type, forms; no other note on an -еи participle is typed otherwise",
+            "King James Version (ebible.org, eng-kjv2006): Matthew 5:4 has \"they that mourn\""
+          ],
+          "date": "2026-12-22",
+          "hash": "e4b336ea890a0fcf"
+        }
       },
       {
         "n": [
@@ -112,7 +203,15 @@
           "zogr:3522890"
         ],
         "is": "tii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522890 ти against today's MATT.5.4:4, nominative plural of тъ; the tii note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "8e1eebf487b07747"
+        }
       },
       {
         "n": [
@@ -123,7 +222,15 @@
           "zogr:3522892"
         ],
         "is": "tsia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522891 and 3522892, a verb in -тъ and сѧ, against today's MATT.5.4:5, one joined word; ѧ after ш written а; the tsia note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "7e7ae4d2ceee5147"
+        }
       },
       {
         "n": [
@@ -133,7 +240,17 @@
           "zogr:3522887"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's word 1 of Matthew 5:4 is written short under a titlo, and written out it has the same letters as the old word"
+          ],
+          "date": "2026-12-22",
+          "hash": "c3011e4b95e2680d"
+        }
       }
     ],
     "MATT 5.5": [
@@ -147,7 +264,18 @@
           "zogr:3522898"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 3 and 5 of Matthew 5:5 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "edf1378ad6ad9075"
+        }
       },
       {
         "n": [
@@ -159,7 +287,20 @@
         "t": "forms",
         "text": "The same word, \"the meek\". The old text has the short form, кротьци; today's has the long one, with и added. Today's text also leaves out the ь and writes ы after ц: кро́тцыи.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page image): the long adjective is the short one with a pronoun added; masculine nominative plural новии beside short нови",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §8 в) (azbyka.ru): ц was soft in the old language and today takes ы where the old language had и; §57: the long adjective, nominative plural",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 4, note to the table of consonants (azbyka.ru, load-chapter/25457/0): after ц the vowel и becomes ы",
+            "Изотов, Старославянский и церковнославянский языки (2001), §2 pp. 17–18 (fonetika.philol.msu.ru, PDF): weak ь and ъ left out inside a word; ц hard in church reading",
+            "The data: old кротьци (zogr) is a short nominative plural, and today's word 2 of Matthew 5:5 has no ь, and ы and и after ц",
+            "King James Version (ebible.org, eng-kjv2006): Matthew 5:5 has \"the meek\""
+          ],
+          "date": "2026-12-22",
+          "hash": "b0be55d681c29dc1"
+        }
       },
       {
         "n": [
@@ -169,7 +310,15 @@
           "zogr:3522897"
         ],
         "is": "tii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522897 ти against today's MATT.5.5:4; the tii note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "20d45f5db9abb0a6"
+        }
       },
       {
         "n": [
@@ -179,7 +328,15 @@
           "zogr:3522899"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522899, shown землѭ, against today's MATT.5.5:6 with ю; the checked nasals note covers ѭ written ю"
+          ],
+          "date": "2026-12-22",
+          "hash": "56d078b99f360e03"
+        }
       },
       {
         "n": [
@@ -189,7 +346,17 @@
           "zogr:3522894"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's word 1 of Matthew 5:5 is written short under a titlo, and written out it has the same letters as the old word"
+          ],
+          "date": "2026-12-22",
+          "hash": "46e18cf9cc2176c2"
+        }
       }
     ],
     "MATT 5.6": [
@@ -203,7 +370,18 @@
           "zogr:3522907"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 3 and 6 of Matthew 5:6 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "877cc825d94f3e2d"
+        }
       },
       {
         "n": [
@@ -217,7 +395,19 @@
         "t": "sound",
         "text": "The same forms, \"they which do hunger\" and \"thirst\". Today's text writes щ where the edition has ш and т, and the old nasal vowels as they came to be said: ꙋ for ѫ, and, after ж, а for ѧ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522902 and 3522904 against today's MATT.5.6:2 and 5.6:4, the same participles and tags; ѫ written ꙋ, and after ж ѧ written а",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §14 p. 21: щ is read in Church Slavonic as a long soft ш, and the old texts often have шт for it",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §§3–4 pp. 18–19: Church Slavonic writes у for the old ѫ, and ѧ inside a word, for the nasal vowels as they came to be said",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 pp. 17–18: weak ъ and ь were dropped, strong ones became о and е, and ж, ш, ц became hard",
+            "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:6, they which do hunger and thirst"
+          ],
+          "date": "2026-12-22",
+          "hash": "f2e9bfb1fa2d9ac6"
+        }
       },
       {
         "n": [
@@ -227,7 +417,15 @@
           "zogr:3522905"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522905 правъдꙑ against today's MATT.5.6:5 without ъ; the jers note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "ad53c6afe0f9d121"
+        }
       },
       {
         "n": [],
@@ -237,7 +435,16 @@
         "t": "text",
         "text": "The old text has ради, \"for the sake of\", after правъдꙑ. Today's text has the genitive alone, and the Greek has no word for ради.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522906 ради has no Greek link and no word in today's verse, where today's MATT.5.6:5 is a genitive alone",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a p. 117 (archive.org, handbuchderaltb00leskuoft, djvu text): ради with the genitive"
+          ],
+          "date": "2026-12-22",
+          "hash": "f1be223a9780744d"
+        }
       },
       {
         "n": [
@@ -247,7 +454,15 @@
           "zogr:3522908"
         ],
         "is": "tii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522908 ти against today's MATT.5.6:7; the tii note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "a40a7896b50cdaa2"
+        }
       },
       {
         "n": [
@@ -258,7 +473,15 @@
           "zogr:3522910"
         ],
         "is": "tsia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522909 and 3522910 against today's MATT.5.6:8, one joined word; the tsia note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "588b3ea7dd1894ef"
+        }
       },
       {
         "n": [
@@ -268,7 +491,17 @@
           "zogr:3522901"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's word 1 of Matthew 5:6 is written short under a titlo, and written out it has the same letters as the old word"
+          ],
+          "date": "2026-12-22",
+          "hash": "be285ae734c8ec67"
+        }
       }
     ],
     "MATT 5.7": [
@@ -282,7 +515,18 @@
           "zogr:3522916"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 3 and 5 of Matthew 5:7 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "13119bd84d7f6fe7"
+        }
       },
       {
         "n": [
@@ -294,7 +538,17 @@
           "zogr:3522913"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's words 1 and 2 of Matthew 5:7 are both written short under a titlo, and written out they have the same letters as the old блажени and милостивии, but for the shape of и"
+          ],
+          "date": "2026-12-22",
+          "hash": "0bdb6e55c33befd1"
+        }
       },
       {
         "n": [
@@ -304,7 +558,15 @@
           "zogr:3522915"
         ],
         "is": "tii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522915 ти against today's MATT.5.7:4; the tii note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "c4b8f06585c9b66f"
+        }
       },
       {
         "n": [
@@ -314,7 +576,15 @@
           "zogr:3522917"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522917 бѫдѫтъ against today's MATT.5.7:6 with ꙋ for both ѫ; the checked nasals note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "12d641728bb0ee46"
+        }
       }
     ],
     "MATT 5.8": [
@@ -326,7 +596,18 @@
           "zogr:3522922"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 4 of Matthew 5:8 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "c46021841c26c961"
+        }
       },
       {
         "n": [
@@ -340,7 +621,17 @@
           "zogr:3522924"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's words 1, 2 and 6 of Matthew 5:8 are all written short under a titlo, and written out they match the old блажени, чистии and бога; the scribe of Zographensis writes the last short too"
+          ],
+          "date": "2026-12-22",
+          "hash": "55e328a14e4ca308"
+        }
       },
       {
         "n": [
@@ -352,7 +643,19 @@
         "t": "sound",
         "text": "The same form, the instrumental, \"in heart\". Today's text writes the word short, under a titlo; written out, it has ер where the old сръдцемь has ръ. It ends the instrumental in -мъ, where the old text has -мь.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): instrumental singular in -мь: рабомь, лѣтомь, мѫжемь",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §34 (azbyka.ru): today's instrumental singular in -мъ, neuter -емъ in the soft type",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the word for \"heart\" in the list of words under a titlo",
+            "The data: old сръдцемь (zogr), instrumental singular, against today's word 3 of Matthew 5:8, which is written short under a titlo and has ер and -мъ when written out",
+            "King James Version (ebible.org, eng-kjv2006): Matthew 5:8 has \"pure in heart\""
+          ],
+          "date": "2026-12-22",
+          "hash": "c59bc923694d5de1"
+        }
       },
       {
         "n": [
@@ -362,7 +665,15 @@
           "zogr:3522923"
         ],
         "is": "tii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522923 ти against today's MATT.5.8:5; the tii note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "3a954d5737935cf2"
+        }
       },
       {
         "n": [
@@ -372,7 +683,15 @@
           "zogr:3522925"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522925 оузьрѧтъ against today's MATT.5.8:7 without ь; the jers note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "a44d250c7b2b8d67"
+        }
       }
     ],
     "MATT 5.9": [
@@ -384,7 +703,18 @@
           "zogr:3522929"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 3 of Matthew 5:9 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "cfe2adea11c918c6"
+        }
       },
       {
         "n": [
@@ -396,7 +726,18 @@
         "t": "words",
         "text": "Two renderings of the Greek εἰρηνοποιοί, \"peacemakers\". The old text has a participle, \"they that make peace\". Today's has a noun made like the Greek one, from \"peace\" and \"maker\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522928, a present active participle of съмирꙗти, nominative plural, linked to εἰρηνοποιοί; today's MATT.5.9:2 tagged миротворьць, a noun, which the lexicon has from Codex Suprasliensis only",
+            "Miklosich, Lexicon palaeoslovenico-graeco-latinum, p. 935, съмирити and съмирати (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): εἰρηνοποιεῖν, to make peace",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 302 (archive.org, handbuchderaltb00leskuoft, djvu text): миротворьць, peacemaker",
+            "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:9, the peacemakers"
+          ],
+          "date": "2026-12-22",
+          "hash": "373b03c69a7a1600"
+        }
       },
       {
         "n": [
@@ -406,7 +747,15 @@
           "zogr:3522930"
         ],
         "is": "tii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522930 ти against today's MATT.5.9:4; the tii note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "dc8900a661beaf05"
+        }
       },
       {
         "n": [
@@ -420,7 +769,17 @@
           "zogr:3522932"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's words 1, 5 and 6 of Matthew 5:9 are all written short under a titlo, and written out they match the old блажени, сꙑнове and божии, but for the shapes of ꙑ and и; Zographensis writes the last two short too"
+          ],
+          "date": "2026-12-22",
+          "hash": "eb3a449d31109f09"
+        }
       },
       {
         "n": [
@@ -431,7 +790,15 @@
           "zogr:3522934"
         ],
         "is": "tsia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522933 and 3522934 against today's MATT.5.9:7, one joined word, ѫ written ꙋ; the tsia note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "39460f8cee92d4b6"
+        }
       }
     ],
     "MATT 5.10": [
@@ -447,7 +814,18 @@
           "zogr:3522941"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 4, 5 and 6 of Matthew 5:10 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "79e609d9af0f3b5e"
+        }
       },
       {
         "n": [
@@ -459,7 +837,15 @@
           "zogr:3522938"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522937 and 3522938 against today's MATT.5.10:2 and 5.10:3, each without its inner ъ; the jers note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "7ef132b84d4ea35c"
+        }
       },
       {
         "n": [
@@ -469,7 +855,15 @@
           "zogr:3522942"
         ],
         "is": "est",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522942 естъ against today's MATT.5.10:7; the est note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "acaf1c782db8860e"
+        }
       },
       {
         "n": [
@@ -479,7 +873,16 @@
           "zogr:3522943"
         ],
         "is": "kingdom",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522943, shown цѣсарьство in full (corpus), against today's MATT.5.10:8 under a titlo; the kingdom note fits and says that today's word is under a titlo",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 346 (archive.org, handbuchderaltb00leskuoft, djvu text): цѣсарьство and цѣсарьствиѥ"
+          ],
+          "date": "2026-12-22",
+          "hash": "9aef8c5a24d635fe"
+        }
       },
       {
         "n": [
@@ -489,7 +892,16 @@
           "zogr:3522944"
         ],
         "is": "heavenly",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522944, shown небеское, against today's MATT.5.10:9; the heavenly note names this pair",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 306 (archive.org, handbuchderaltb00leskuoft, djvu text): небесьскъ and небесьнъ"
+          ],
+          "date": "2026-12-22",
+          "hash": "70b19d8e8540a3a3"
+        }
       },
       {
         "n": [
@@ -499,7 +911,17 @@
           "zogr:3522936"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's word 1 of Matthew 5:10 is written short under a titlo, and written out it has the same letters as the old word"
+          ],
+          "date": "2026-12-22",
+          "hash": "739c7c60598a7165"
+        }
       }
     ],
     "MATT 5.11": [
@@ -529,7 +951,18 @@
           "zogr:3522963"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 а)–б) (azbyka.ru): accents and breathings are signs over the line",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, Надстрочные знаки, 1–2 (azbyka.ru, load-chapter/25457/0): the kinds of accent sound alike, and a breathing stands over a vowel at the start of a word",
+            "Изотов, Старославянский и церковнославянский языки (2001), §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): the accents and the breathing; §3 p. 18 and §§7–10 p. 20: the shapes of у, о, е and и in church spelling",
+            "The data: today's words 2, 3, 4, 5, 6, 8, 12, 14, 16 and 17 of Matthew 5:11 and the old words beside them in Zographensis were compared letter by letter: they differ only in accents, breathings and the shapes of letters, and none of these today's words stands under a titlo"
+          ],
+          "date": "2026-12-22",
+          "hash": "bfe1bc046d7ef3d1"
+        }
       },
       {
         "n": [
@@ -541,7 +974,15 @@
           "zogr:3522955"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522952 and 3522955 against today's MATT.5.11:7 and 5.11:9, ѫ written ꙋ; the checked nasals note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "b21ae139872d6761"
+        }
       },
       {
         "n": [],
@@ -551,7 +992,16 @@
         "t": "text",
         "text": "The old text has вꙑ, \"you\", as the object of \"persecute\". Neither today's text nor the Greek beside the verse has a word for it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522953 вꙑ has no Greek link and no word in today's verse; the Greek verb διώξωσιν has no object of its own",
+            "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:11, persecute you"
+          ],
+          "date": "2026-12-22",
+          "hash": "b339ae37dcdf0d2b"
+        }
       },
       {
         "n": [
@@ -561,7 +1011,15 @@
           "zogr:3522956"
         ],
         "is": "every",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522956 вьсѣкъ against today's MATT.5.11:10; the every note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "bc2517f4bd9c13e6"
+        }
       },
       {
         "n": [
@@ -573,7 +1031,18 @@
         "t": "sound",
         "text": "The same word, \"evil\". The old short vowel ъ became о, and today's text begins the word with ѕ, which church readers say like з.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522957 зълъ against today's MATT.5.11:11, the same lemma and tag",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 pp. 17–18: weak ъ and ь were dropped, strong ones became о and е, and ж, ш, ц became hard",
+            "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Урок 1, Таблицы 1–2: ѣ is said [е], ѕ and з both [з], щ [щ]",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), table pp. 15–16: ѕ read з in Church Slavonic"
+          ],
+          "date": "2026-12-22",
+          "hash": "55b60240fc893ff9"
+        }
       },
       {
         "n": [
@@ -585,7 +1054,18 @@
         "t": "sound",
         "text": "The same form, \"lying, speaking falsely\". Today's text leaves out the short vowel ъ, and writes ꙋ for the old nasal ѫ, and щ where the edition has ш and т.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522961 лъжѫште against today's MATT.5.11:15, the same participle and tag",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 pp. 17–18: weak ъ and ь were dropped, strong ones became о and е, and ж, ш, ц became hard",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §§3–4 pp. 18–19: Church Slavonic writes у for the old ѫ, and ѧ inside a word, for the nasal vowels as they came to be said",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §14 p. 21: щ is read in Church Slavonic as a long soft ш, and the old texts often have шт for it"
+          ],
+          "date": "2026-12-22",
+          "hash": "2f25be3803689a82"
+        }
       },
       {
         "n": [
@@ -595,7 +1075,17 @@
           "zogr:3522946"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 в) (azbyka.ru): words written short, with a simple titlo or a letter titlo, and the list of them",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the kinds of titlo and the list of words under them, read in full",
+            "The data: today's word 1 of Matthew 5:11 is written short under a titlo, and written out it has the same letters as the old word"
+          ],
+          "date": "2026-12-22",
+          "hash": "abcbcdb4aee80f1f"
+        }
       }
     ],
     "MATT 5.12": [
@@ -619,7 +1109,15 @@
           "zogr:3522983"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's MATT.5.12:2, 4, 6, 7, 10, 14 and 17 differ from zogr:3522966, 3522969, 3522971, 3522972, 3522976, 3522980 and 3522983 only in accents, breathings and letter shapes; none is under a titlo; the checked accents note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "5b752ed12bb9a4ce"
+        }
       },
       {
         "n": [
@@ -633,7 +1131,15 @@
           "zogr:3522968"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522964–3522965 and 3522967–3522968, each a verb and сѧ, against today's MATT.5.12:1 and 5.12:3, joined; the checked sia note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "c8ef4d67778ebd0a"
+        }
       },
       {
         "n": [
@@ -643,7 +1149,15 @@
           "zogr:3522970"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522970 мъзда against today's MATT.5.12:5 without ъ; the jers note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "6a84a1f74ece7d71"
+        }
       },
       {
         "n": [],
@@ -653,7 +1167,16 @@
         "t": "text",
         "text": "The old text has естъ, \"is\": \"great is your reward\". Today's text leaves it out, as the Greek does.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522973 естъ has no Greek link and no word in today's verse",
+            "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:12, great is your reward"
+          ],
+          "date": "2026-12-22",
+          "hash": "77885e4055e52b46"
+        }
       },
       {
         "n": [
@@ -665,7 +1188,21 @@
         "t": "sound",
         "text": "The same form, \"in heaven\", which is plural in Slavonic, as in Greek. Today's text writes it short, under a titlo; written out, it is небесѣ́хъ, ending in -ѣхъ where the old has -ехъ. Church readers say ѣ like е.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), §§46–47 p. 72 (archive.org, handbuchderaltb00leskuoft, page image): небо, with the stem небес-; -ехъ for -ьхъ, and небесехъ as the locative plural of the manuscripts",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §43, note after the tables (azbyka.ru): neuter nouns write -ѣхъ in today's locative plural, with this very word as the example",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблицы 1–2 (azbyka.ru, load-chapter/25457/0): ѣ is said like е",
+            "Изотов, Старославянский и церковнославянский языки (2001), §5 p. 19 (fonetika.philol.msu.ru, PDF): ѣ is read like е in church reading",
+            "Textus Receptus (ebible.org, grctr): Matthew 5:12 has the plural, \"in the heavens\"",
+            "The data: old небесехъ (zogr), locative plural, 28 times in the old texts; today's word 9 of Matthew 5:12 is written short under a titlo and has -ѣхъ when written out",
+            "King James Version (ebible.org, eng-kjv2006): Matthew 5:12 has \"in heaven\""
+          ],
+          "date": "2026-12-22",
+          "hash": "8a62fe7d3aa269db"
+        }
       },
       {
         "n": [
@@ -677,7 +1214,18 @@
         "t": "sound",
         "text": "The same form, \"they persecuted\". Today's text leaves out the short vowel ъ, and writes -ша for the old nasal ending -шѧ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522978 изгънашѧ against today's MATT.5.12:12, the same aorist",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 pp. 17–18: weak ъ and ь were dropped, strong ones became о and е, and ж, ш, ц became hard",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §§3–4 pp. 18–19: Church Slavonic writes у for the old ѫ, and ѧ inside a word, for the nasal vowels as they came to be said",
+            "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 p. 18: ш became hard"
+          ],
+          "date": "2026-12-22",
+          "hash": "075487ff19bb4b2e"
+        }
       },
       {
         "n": [
@@ -689,7 +1237,19 @@
         "t": "sound",
         "text": "The same form, \"the prophets\", spelled two ways at the end: old -ꙑ, today's -и, as today's text never writes ы after г, к or х. Today's text also writes the word short, with its first о raised above the line under a titlo, and it is read in full.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, Введение (azbyka.ru): ы after г, к, х gives way to и; §8 г): today these letters take и in place of ы; §34: accusative plural in -и after a velar; §3 в): this word in the list of words under a titlo",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): the titlo with о raised above the line, with this word as the example",
+            "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): accusative plural рабꙑ",
+            "The data: old пророкꙑ (zogr), accusative plural; today's word 13 of Matthew 5:12 has its first о above the line and -и at the end; no word of today's Gospels and Psalms has ы after г, к or х",
+            "King James Version (ebible.org, eng-kjv2006): Matthew 5:12 has \"the prophets\""
+          ],
+          "date": "2026-12-22",
+          "hash": "94054c3f58ad65fc"
+        }
       },
       {
         "n": [
@@ -699,7 +1259,15 @@
           "zogr:3522981"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522981 against today's MATT.5.12:15, the same form with -шѧ and -ша; the sha note fits"
+          ],
+          "date": "2026-12-22",
+          "hash": "7ca3b4962b842652"
+        }
       },
       {
         "n": [
@@ -709,7 +1277,15 @@
           "zogr:3522982"
         ],
         "is": "pre",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3522982 прѣжде against today's MATT.5.12:16, with е for ѣ; the pre note names this pair; its general rule is judged under common:pre"
+          ],
+          "date": "2026-12-22",
+          "hash": "46a3d3dcc9c4a34b"
+        }
       }
     ]
   }

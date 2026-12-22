@@ -119,7 +119,19 @@
           "m": "-s---nnpwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.3 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522878–3522885 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–8 (MATT.5.3:1–8): word 1 a short adjective, words 2 and 8 long adjectives, word 3 instrumental singular, word 5 genitive plural of тъ, word 7 tagged цѣсарьствиѥ (L2ff61ca21c) and word 8 небесьнъ (L806c47985d), both in the lexicon",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): instrumental singular -омь"
+        ],
+        "date": "2026-12-22",
+        "hash": "9c1d94e15c836a29"
+      }
     },
     "MATT 5.4": {
       "pairs": [
@@ -197,7 +209,18 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.4 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522887–3522892 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–5 (MATT.5.4:1–5): word 2 a long present active participle, nominative plural, word 4 nominative plural of тъ, word 5 joined to сѧ and paired with two old tokens",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 103–104 (archive.org, handbuchderaltb00leskuoft, page images): the long present active participle, nominative plural masculine -штеи or -штии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "d2d31719ae37e87e"
+      }
     },
     "MATT 5.5": {
       "pairs": [
@@ -288,7 +311,19 @@
           "m": "-s---fa--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.5 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522894–3522899 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–6 (MATT.5.5:1–6): word 2 a long adjective where the old one is short, word 6 accusative singular feminine, as in the Greek",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): ja-stem accusative -ѭ"
+        ],
+        "date": "2026-12-22",
+        "hash": "79221ec637135b15"
+      }
     },
     "MATT 5.6": {
       "pairs": [
@@ -415,7 +450,18 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.6 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522901–3522910 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–8 (MATT.5.6:1–8): words 2 and 4 long present active participles, word 5 genitive singular as in the old text, the old ради (zogr:3522906) unpaired, as a text item, word 8 joined to сѧ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 103–104 (archive.org, handbuchderaltb00leskuoft, page images): the long present active participle, nominative plural masculine -штеи or -штии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "091aefae2e5c1f67"
+      }
     },
     "MATT 5.7": {
       "pairs": [
@@ -506,7 +552,18 @@
           "m": "3pfia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.7 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522912–3522917 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–6 (MATT.5.7:1–6): word 2 a long adjective, word 5 a short past passive participle, word 6 future of бꙑти as in the old text",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "67b7f50d6dca49c0"
+      }
     },
     "MATT 5.8": {
       "pairs": [
@@ -611,7 +668,19 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.8 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522919–3522925 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–7 (MATT.5.8:1–7): word 2 a long adjective, word 3 instrumental singular neuter (a Greek dative), word 6 genitive for the object as the old one is tagged",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §36 p. 64 (archive.org, handbuchderaltb00leskuoft, djvu text): the genitive for the accusative of a living male being"
+        ],
+        "date": "2026-12-22",
+        "hash": "8eb0d8c6cb9f4a76"
+      }
     },
     "MATT 5.9": {
       "pairs": [
@@ -717,7 +786,19 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1 to 7 of Matthew 5:9 against zogr:3522927 to zogr:3522934: every pair joins words of the same place and sense, each tag agrees with the form, and today's word 6, MATT.5.9:6, is now nominative plural, in agreement with today's word 5 and as its old partner zogr:3522932",
+          "Leskien, Handbuch (1922), Glossar p. 302 (archive.org, handbuchderaltb00leskuoft, djvu text): миротворьць, a noun, \"peacemaker\": the headword of today's word 2, MATT.5.9:2, against the old participle съмирѣѭштии",
+          "Leskien, Handbuch (1922), §81 pp. 102–104 (archive.org, handbuchderaltb00leskuoft, page image): long adjectives and participles in the masculine nominative plural",
+          "Textus Receptus (ebible.org, grctr): Matthew 5:9: the subject and its predicate are nominative plural",
+          "King James Version (ebible.org, eng-kjv2006): Matthew 5:9 has \"peacemakers\" and \"the children of God\""
+        ],
+        "date": "2026-12-22",
+        "hash": "76575929c711959a"
+      }
     },
     "MATT 5.10": {
       "pairs": [
@@ -850,7 +931,19 @@
           "m": "-s---nnpwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.10 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522936–3522944 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–9 (MATT.5.10:1–9): word 2 a short past passive participle, nominative plural, word 3 genitive singular before word 4, ради, word 6 genitive plural of тъ, words 8 and 9 tagged as in MATT 5.3",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, page images): short and long adjective forms, nominative plural masculine нови and новии",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural ти, genitive тѣхъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a p. 117 (archive.org, handbuchderaltb00leskuoft, djvu text): ради with the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "ef5735e52dd7ed44"
+      }
     },
     "MATT 5.11": {
       "pairs": [
@@ -1102,7 +1195,18 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit MATT 5.11 in data-src/treebank/today/MATT/5.json: each pair and tag checked against the old tokens zogr:3522946–3522963 (build/data/treebank/old/MATT/5.json, zogr), their Greek in the links, and today's words in build/data/ponomar/elis/MATT/5.json",
+          "Today's words 1–17 (MATT.5.11:1–17): word 5 dative after поносити, word 14 accusative after на, words 10 and 11 accusative singular masculine agreeing with word 12, word 15 a short present active participle, nominative plural, word 16 genitive before word 17; the old вꙑ (zogr:3522953) unpaired, as a text item",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 308 (archive.org, handbuchderaltb00leskuoft, djvu text): поносити with the dative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): на with the accusative, ради with the genitive"
+        ],
+        "date": "2026-12-22",
+        "hash": "554b4c3c835ce79e"
+      }
     },
     "MATT 5.12": {
       "pairs": [
@@ -1356,7 +1460,18 @@
           "m": "2p---pg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1 to 17 of Matthew 5:12 against zogr:3522964 to zogr:3522983: every pair joins words of the same place and sense, and each tag agrees with the form; today's words 1 and 3 each join a verb and its сѧ; old естъ, zogr:3522973, has no partner today; today's word 9, MATT.5.12:9, is locative plural, and today's word 13, MATT.5.12:13, accusative plural",
+          "Leskien, Handbuch (1922), §47 p. 72 and §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): the locative plural небесехъ and the accusative plural рабꙑ",
+          "Textus Receptus (ebible.org, grctr): Matthew 5:12: no verb with \"great is your reward\", \"in the heavens\" in the plural, and \"the prophets\" in the accusative plural",
+          "King James Version (ebible.org, eng-kjv2006): Matthew 5:12 has \"in heaven\" and \"the prophets which were before you\""
+        ],
+        "date": "2026-12-22",
+        "hash": "a48341db6f885f55"
+      }
     }
   }
 }

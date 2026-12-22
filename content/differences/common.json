@@ -314,50 +314,138 @@
       "text": "Two words for \"kingdom\", both made from цѣсарь, \"king\": the old цѣсарьство, and today's црⷭ҇твїе, with a longer ending and written under a titlo. The old manuscripts have both.",
       "more": "In Matthew 6:10, \"Thy kingdom come\", Codex Zographensis has the longer word too.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 346 (archive.org, handbuchderaltb00leskuoft, djvu text): цѣсарь, king, with цѣсарьство and цѣсарьствиѥ, kingdom",
+          "The data: Codex Zographensis has цѣсарествие at MATT.6.10@zogr; the lexicon has цѣсарьствиѥ (L2ff61ca21c) 128 times beside цѣсарьство (L4e82eb65ab); today's MATT.5.3:7 and 5.10:8 are written under a titlo with build-rule expansions",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 6:10, Thy kingdom come",
+          "Story revisions is a fair link: the longer word is the one the later books kept"
+        ],
+        "date": "2026-12-22",
+        "hash": "a2ebf075531af232"
+      }
     },
     "heavenly": {
       "t": "words",
       "text": "Two words for \"heavenly\", made from небо, \"heaven\", with different endings. The second is old too: the Sinai Psalter has it. Today's word is written short, under a titlo, and read in full.",
       "more": "The psalter's хлѣба небесънааго is \"the bread of heaven\" ([Psalm 104:40](read:PS.104.40@psal-sin)).",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar p. 306 (archive.org, handbuchderaltb00leskuoft, djvu text): небесьнъ and небесьскъ, both \"heavenly\"; §46 p. 72: небо, with the stem небес-",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла (azbyka.ru, load-chapter/25457/0): today's word for \"heavenly\" is in the list of words written under a titlo",
+          "The data: in the three places that use the note (LUKE 2.13, MATT 5.3, MATT 5.10) the old word is небесьскъ and today's is written short under a titlo; PS.104.40@psal-sin has хлѣба небесънааго, and the headword небесьнъ stands 10 times in the old texts",
+          "Brenton (ebible.org, eng-Brenton): Psalm 104:40 has \"the bread of heaven\""
+        ],
+        "date": "2026-12-22",
+        "hash": "32637d1d39bb6d7e"
+      }
     },
     "tii": {
       "t": "forms",
       "text": "Two forms of \"they\", the subject: the old short ти, and today's ті́и, with и added at the end.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): тъ, nominative plural masculine ти",
+          "Плетнева and Кравецкий, Церковнославянский язык (azbyka.ru, load-chapter/25457/0), Грамматический справочник, Указательные местоимения (урок 12, 1): то́й, nominative plural ті́и",
+          "The data: today's MATT.5.4:4, 5.5:4, 5.6:7, 5.7:4, 5.8:5 and 5.9:4 against the old ти, all tagged as the subject, nominative plural; Greek αὐτοί"
+        ],
+        "date": "2026-12-22",
+        "hash": "fa303ed867d889db"
+      }
     },
     "instr": {
       "t": "sound",
       "text": "The same form, the instrumental or the locative. Today's text writes its ending -мъ. The old manuscripts write -мь, and often -мъ too.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): instrumental singular -омь, and the pronominal locative -мь (§77 p. 97, томь)",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 p. 18: Church Slavonic writes ъ at the end of a word after a hard consonant",
+          "The data: доухомь 23 times and доухомъ 12, богомь 9 and богомъ 12 in the old texts; today's text ends these forms in -мъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "af7586ea3153c651"
+      }
     },
     "tsia": {
       "t": "sound",
       "text": "The same words. Today's text writes сѧ together with its verb and leaves out the ъ before it: old -тъ сѧ is -тсѧ. It also writes the old nasal vowels as they came to be said.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §2 pp. 17–18: weak ъ was dropped; §§3–4 pp. 18–19: the nasal vowels written as they came to be said",
+          "The data: zogr:3522891–3522892, 3522909–3522910 and 3522933–3522934, a verb in -тъ and сѧ, against today's joined MATT.5.4:5, 5.6:8 and 5.9:7; ѧ after ш written а and ѫ written ꙋ",
+          "The checked sia note (common.json) for the joined сѧ, which this note agrees with"
+        ],
+        "date": "2026-12-22",
+        "hash": "0badccb56a623575"
+      }
     },
     "sha": {
       "t": "sound",
       "text": "The same form, \"they\" in the past. The old ending -шѧ has a nasal vowel, which came to be said a after ш. Today's text writes it -ша.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): ѧ a nasal e",
+          "Изотов, Старославянский и церковнославянский языки (2001) (fonetika.philol.msu.ru, PDF), Правила чтения §4 pp. 18–19: the nasal e came to be said like я; §2 p. 18: ш became hard",
+          "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html), as cited in the checked nasals note: [ę] became ['a]",
+          "The data: zogr:3522981 бѣшѧ, 3piia, against today's MATT.5.12:15 with -ша"
+        ],
+        "date": "2026-12-22",
+        "hash": "149f5badc703bf48"
+      }
     },
     "ki": {
       "t": "sound",
       "text": "The same form, spelled two ways at the end: old -ꙑ, today's -и. Today's text never writes ы after г, к or х.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, Введение (azbyka.ru): ы after г, к, х begins to give way to и in the 16th century; §8 г): the old language joined г, к, х only to hard vowels, and today they take и in place of ы",
+          "Leskien, Handbuch (1922), §58 p. 79 and §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): -ꙑ in the genitive singular of жена and the accusative plural of рабъ",
+          "The data: no word of today's Gospels and Psalms, about 88,000 words, has ы after г, к or х, against 441 with ки, 218 with ги and 72 with хи; the places that use the note (JOHN 1.35, LUKE 2.25) have old -ꙑ against today's -и, and LUKE 11.4 #2 and MATT 5.12 #7, with the same difference, are typed alike"
+        ],
+        "date": "2026-12-22",
+        "hash": "a176a7f9d3ad2179"
+      }
     },
     "pre": {
       "t": "sound",
       "text": "The same word. Today's text writes е for the old ѣ in прѣжде, прѣдъ and прѣстолъ, and in the prefix прѣ-: прѣбꙑстъ, \"it abode\", is today's пребы́сть. Many other words change the same way: врѣмѧ, \"time\", is today's вре́мѧ. Others keep their ѣ, as грѣхъ does. Church readers say the two letters alike.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115 and 117 (archive.org, handbuchderaltb00leskuoft, page images): прѣ is used only as a prefix, never with a case; прѣдъ is a preposition and a prefix, and прѣжде stands with the genitive",
+          "Leskien, Handbuch (1922), Glossar (archive.org, handbuchderaltb00leskuoft, page images): прѣ-, прѣбꙑти and прѣдъ p. 323, прѣжде p. 324, прѣстолъ p. 325, врѣмѧ \"time\" p. 274, грѣхъ p. 281, all with ѣ",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 and Таблица 2 (azbyka.ru, load-chapter/25457/0): ѣ is read [е], and is listed with е and є among the letters written differently and said alike",
+          "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §5 p. 19 (fonetika.philol.msu.ru, PDF): in Church Slavonic ѣ is read the same as е, after the change in Russian",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §8 д) and §110 (azbyka.ru): today's roots have ѣ where Russian spelling had it, with a few exceptions; the preposition пред̾ with е. This supports the link to the story section recensions",
+          "The data: the note's four places, zogr:3522982, marianus:584668 and marianus:605359 прѣжде against today's пре́жде (MATT.5.12:16, LUKE.2.26:10, JOHN.1.41:3), and marianus:583792 прѣстолъ against today's престѡ́лъ (LUKE.1.52:4), are each the same word",
+          "The data: marianus:605193 прѣбꙑстъ against today's JOHN.1.32:14 пребы́сть; no word of today's Gospels and Psalms has the prefix written прѣ- (the only words with прѣ are forms of ѡ҆прѣсно́къ and its adjective); врѣмѧ has е in all 53 linked places, as do дрѣво, трѣбовати, чрѣво and срѣда, and грѣхъ keeps ѣ in all 64",
+          "King James Version (ebible.org, eng-kjv2006): John 1:32, \"it abode upon him\""
+        ],
+        "date": "2026-12-22",
+        "hash": "20e51fa01286eb10"
+      }
     },
     "mary": {
       "t": "forms",

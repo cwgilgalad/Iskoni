@@ -24,17 +24,50 @@
     "L02e5768ee8": {
       "short": "to take, to take up",
       "more": "It renders Greek αἴρω and λαμβάνω: да възьметъ кръстъ свои, \"let him … take up his cross\" ([Luke 9:23](read:LUKE.9.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 350, възѧти under ѩти (archive.org, handbuchderaltb00leskuoft, djvu text): to take, take up",
+          "The data: lexicon.json, its Greek counts (ἀείρω, the same verb as αἴρω, 74; λαμβάνω 13)",
+          "The data: the quotation matches what the app shows at LUKE.9.23@marianus (marianus:591226, ἀράτω)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 9:23, let him deny himself, and take up his cross"
+        ],
+        "date": "2026-12-22",
+        "hash": "8219d975bc0af4ff"
+      }
     },
     "L03686b051f": {
       "short": "prophet",
       "more": "It renders Greek προφήτης: исаиꙗ пророкъ, \"the prophet Esaias\" ([John 1:23](read:JOHN.1.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 322, пророкъ (archive.org, handbuchderaltb00leskuoft, djvu text): prophet, προφήτης",
+          "The data: lexicon.json, its Greek counts (προφήτης 88)",
+          "The data: the quotation matches what the app shows at JOHN.1.23@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:23, the prophet Esaias"
+        ],
+        "date": "2026-12-22",
+        "hash": "4fffe6a3e2233e05"
+      }
     },
     "L0405b2d3b5": {
       "short": "to have mercy on",
       "more": "It renders Greek ἐλεέω: помилоуи мѧ, \"have mercy on me\" ([Luke 16:24](read:LUKE.16.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 301, помиловати (archive.org, handbuchderaltb00leskuoft, djvu text): to have mercy",
+          "The data: lexicon.json, its Greek counts (ἐλεέω 18)",
+          "The data: the quotation matches what the app shows at LUKE.16.24@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 16:24, have mercy on me"
+        ],
+        "date": "2026-12-22",
+        "hash": "f6b7485b46fceee5"
+      }
     },
     "L054d92ec02": {
       "short": "custom",
@@ -173,7 +206,18 @@
     "L11fac34a2b": {
       "short": "of heaven, heavenly",
       "more": "It renders Greek οὐράνιος, and τῶν οὐρανῶν, \"of heaven\": цѣсарьство небеское, \"the kingdom of heaven\" ([Matthew 5:10](read:MATT.5.10@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 306, небесьскъ (archive.org, handbuchderaltb00leskuoft, djvu text): heavenly",
+          "The data: lexicon.json, its Greek counts (οὐρανός 55, οὐράνιος 12)",
+          "The data: the quotation matches what the app shows at MATT.5.10@zogr (zogr:3522943 and 3522944, with οὐρανῶν)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:10, the kingdom of heaven"
+        ],
+        "date": "2026-12-22",
+        "hash": "a51648f845b4b6a8"
+      }
     },
     "L1210a73aec": {
       "short": "how",
@@ -270,7 +314,18 @@
     "L1877b3d6e2": {
       "short": "evil, bad",
       "more": "It renders Greek πονηρός, κακός and σαπρός: зьли сѫште, \"being evil\" ([Matthew 12:34](read:MATT.12.34@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, зълъ (archive.org, handbuchderaltb00leskuoft, djvu text): bad, evil",
+          "The data: lexicon.json, its Greek counts (πονηρός 38, σαπρός 11, κακός 8)",
+          "The data: the quotation matches what the app shows at MATT.12.34@zogr (zogr:3527285, πονηροὶ)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 12:34, being evil"
+        ],
+        "date": "2026-12-22",
+        "hash": "f05f3391fc330f0e"
+      }
     },
     "L18ab257755": {
       "short": "father",
@@ -399,7 +454,18 @@
     "L228a6f0989": {
       "short": "to call, to name",
       "more": "It renders Greek καλέω, and more: нарече имѧ симоноу петръ, \"Simon he surnamed Peter\" ([Mark 3:16](read:MARK.3.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 328, нарещи under рещи, and p. 305, нарицати (archive.org, handbuchderaltb00leskuoft, djvu text): to name",
+          "The data: lexicon.json, its Greek counts (καλέω 24, ἐπιτίθημι 4)",
+          "The data: the quotation matches what the app shows at MARK.3.16@marianus (marianus:540184, ἐπέθηκεν)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 3:16, Simon he surnamed Peter"
+        ],
+        "date": "2026-12-22",
+        "hash": "f76ad26553099c22"
+      }
     },
     "L231b6b4805": {
       "short": "mercy",
@@ -482,7 +548,18 @@
     "L25ce1042f4": {
       "short": "to hunger, to be hungry",
       "more": "It renders Greek πεινάω: алчѫштѧѩ исплъни благъ, \"He hath filled the hungry with good things\" ([Luke 1:53](read:LUKE.1.53@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 266, алъкати (archive.org, handbuchderaltb00leskuoft, djvu text): to hunger",
+          "The data: lexicon.json, its Greek counts (πεινάω 6)",
+          "The data: the quotation matches what the app shows at LUKE.1.53@marianus (marianus:583798, πεινῶντας)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 1:53, He hath filled the hungry with good things"
+        ],
+        "date": "2026-12-22",
+        "hash": "b7d7884ec6ad03a9"
+      }
     },
     "L282ee900d4": {
       "short": "voice",
@@ -683,7 +760,18 @@
     "L36aa3ab795": {
       "short": "to drive out; to persecute",
       "more": "It renders Greek ἐκβάλλω: изгънашѧ и вонъ из града, \"thrust him out of the city\" ([Luke 4:29](read:LUKE.4.29@marianus)). In the Beatitudes it renders διώκω, \"to persecute\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 281, гънати and изгънати (archive.org, handbuchderaltb00leskuoft, djvu text): to drive out; погънати, to persecute",
+          "The data: lexicon.json, its Greek counts (ἐκβάλλω 28, διώκω 7)",
+          "The data: the quotation matches what the app shows at LUKE.4.29@marianus; διώκω at zogr:3522937, 3522952, 3522978",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 4:29, thrust him out of the city"
+        ],
+        "date": "2026-12-22",
+        "hash": "8424fd78ecb0728e"
+      }
     },
     "L36ee4c8fb2": {
       "short": "to lead in, to bring in",
@@ -919,12 +1007,34 @@
     "L433e5ec0ed": {
       "short": "to rejoice, to be glad",
       "more": "It goes with сѧ, and renders Greek χαίρω: радоуѭ сѧ васъ ради, \"I am glad for your sakes\" ([John 11:15](read:JOHN.11.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 326, радовати сѧ (archive.org, handbuchderaltb00leskuoft, djvu text): to rejoice",
+          "The data: lexicon.json, its Greek counts (χαίρω 19)",
+          "The data: the quotation matches what the app shows at JOHN.11.15@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 11:15, I am glad for your sakes"
+        ],
+        "date": "2026-12-22",
+        "hash": "12cf917932864385"
+      }
     },
     "L437007462f": {
       "short": "out of, from",
       "more": "A preposition with the genitive, for Greek ἐκ and ἀπό: из града, \"out of the city\" ([Luke 4:29](read:LUKE.4.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a p. 116 (archive.org, handbuchderaltb00leskuoft, djvu text): из with the genitive",
+          "The data: lexicon.json, its Greek counts (ἐκ 47, ἀπό 12)",
+          "The data: the quotation matches what the app shows at LUKE.4.29@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 4:29, out of the city"
+        ],
+        "date": "2026-12-22",
+        "hash": "c977e9827f86fee2"
+      }
     },
     "L438555b032": {
       "short": "empty",
@@ -1043,7 +1153,18 @@
     "L492857562e": {
       "short": "to fill, to satisfy",
       "more": "It renders Greek χορτάζω. With сѧ it is \"to be filled\": ꙗко насꙑтишѧ сѧ, \"When they were filled\" ([John 6:12](read:JOHN.6.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 337, насꙑтити under сꙑтити (archive.org, handbuchderaltb00leskuoft, djvu text): to fill, satisfy",
+          "The data: lexicon.json, its Greek counts (χορτάζω 15)",
+          "The data: the quotation matches what the app shows at JOHN.6.12@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 6:12, When they were filled"
+        ],
+        "date": "2026-12-22",
+        "hash": "3eecd3313625202a"
+      }
     },
     "L498c27f048": {
       "short": "water",
@@ -1058,7 +1179,18 @@
     "L4ad28d16be": {
       "short": "clean, pure",
       "more": "It renders Greek καθαρός: вꙑ чисти есте, \"ye are clean\" ([John 13:10](read:JOHN.13.10@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 347, чистъ (archive.org, handbuchderaltb00leskuoft, djvu text): clean, pure",
+          "The data: lexicon.json, its Greek counts (καθαρός 7)",
+          "The data: the quotation matches what the app shows at JOHN.13.10@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 13:10, ye are clean"
+        ],
+        "date": "2026-12-22",
+        "hash": "46317415ad455a04"
+      }
     },
     "L4b29edbe72": {
       "short": "to humble, to abase",
@@ -1155,7 +1287,18 @@
     "L4e82eb65ab": {
       "short": "kingdom",
       "more": "It renders Greek βασιλεία: цѣсарьство мое нѣстъ отъ сего мира, \"My kingdom is not of this world\" ([John 18:36](read:JOHN.18.36@marianus)). Another word from цѣсарь, \"king\", means the same: цѣсарествие.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 346, цѣсарьство and цѣсарь (archive.org, handbuchderaltb00leskuoft, djvu text): kingdom, king",
+          "The data: lexicon.json, its Greek counts (βασιλεία 24)",
+          "The data: the quotation matches what the app shows at JOHN.18.36@marianus (marianus:619256); and MATT.6.10@zogr has цѣсарествие",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 18:36, My kingdom is not of this world"
+        ],
+        "date": "2026-12-22",
+        "hash": "17730a209b709009"
+      }
     },
     "L4f0f073e1b": {
       "short": "with прѣжде, before",
@@ -1346,7 +1489,18 @@
     "L617e04cfa6": {
       "short": "to comfort",
       "more": "It renders Greek παρακαλέω and παραμυθέομαι: ти оутѣшѧтъ сѧ, \"they shall be comforted\" ([Matthew 5:4](read:MATT.5.4@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862–65), p. 1079, оутѣшити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): παραμυθεῖσθαι, παρακαλεῖν, to comfort",
+          "The data: lexicon.json, its Greek counts (παρακαλέω 1, παραμυθέομαι 1)",
+          "The data: the quotation matches what the app shows at MATT.5.4@zogr (zogr:3522890–3522892)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:4, they shall be comforted"
+        ],
+        "date": "2026-12-22",
+        "hash": "559418d1d5472add"
+      }
     },
     "L62c591c32b": {
       "short": "evil; the evil one, the devil",
@@ -1469,7 +1623,18 @@
     "L66b2e189bb": {
       "short": "blessed, happy",
       "more": "It renders Greek μακάριος: блажени есте, \"happy are ye\" ([John 13:17](read:JOHN.13.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 268, блаженъ, under блажити (archive.org, handbuchderaltb00leskuoft, djvu text): blessed, μακάριος",
+          "The data: lexicon.json, its Greek counts (μακάριος 31)",
+          "The data: the quotation matches what the app shows at JOHN.13.17@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 13:17, happy are ye"
+        ],
+        "date": "2026-12-22",
+        "hash": "181850946e96f50b"
+      }
     },
     "L674cbe41ab": {
       "short": "not",
@@ -1503,7 +1668,18 @@
     "L68f1d6df28": {
       "short": "to gladden; with сѧ, to be merry",
       "more": "With сѧ it renders Greek εὐφραίνομαι: ꙗждь пии весели сѧ, \"eat, drink, and be merry\" ([Luke 12:19](read:LUKE.12.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 271, веселити (archive.org, handbuchderaltb00leskuoft, djvu text): to make glad; възвеселити сѧ, to make merry",
+          "The data: lexicon.json, its Greek counts (εὐφραίνω 4, ἀγαλλιάω 1)",
+          "The data: the quotation matches what the app shows at LUKE.12.19@marianus (marianus:594405, εὐφραίνου)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 12:19, eat, drink, and be merry"
+        ],
+        "date": "2026-12-22",
+        "hash": "488658911c6ae81c"
+      }
     },
     "L6c75a91f4e": {
       "short": "my, mine",
@@ -1597,7 +1773,18 @@
     "L71260d53ec": {
       "short": "to revile, to reproach",
       "more": "It renders Greek ὀνειδίζω, and the person is dative: поносѧтъ вамъ, \"shall revile you\" ([Matthew 5:11](read:MATT.5.11@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 308, поносити (archive.org, handbuchderaltb00leskuoft, djvu text): with the dative (комоу)",
+          "The data: lexicon.json, its Greek counts (ὀνειδίζω 8); in the old texts its person is dative (MATT 11.20, MARK 15.32, PS 73.18)",
+          "The data: the quotation matches what the app shows at MATT.5.11@zogr (zogr:3522949 and 3522950, dative)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:11, shall revile you"
+        ],
+        "date": "2026-12-22",
+        "hash": "64f6820a63032aaa"
+      }
     },
     "L71321f6487": {
       "short": "to beat, to strike",
@@ -1777,7 +1964,18 @@
     "L7d9293b715": {
       "short": "meek, gentle",
       "more": "It renders Greek πραΰς: кротокъ есмъ, \"I am meek\" ([Matthew 11:29](read:MATT.11.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 297, кротъкъ (archive.org, handbuchderaltb00leskuoft, djvu text): meek",
+          "The data: lexicon.json, its Greek counts (πραΰς 4)",
+          "The data: the quotation matches what the app shows at MATT.11.29@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 11:29, I am meek"
+        ],
+        "date": "2026-12-22",
+        "hash": "1f91c1b08522e81f"
+      }
     },
     "L7dd7d9e286": {
       "short": "to hear",
@@ -1867,7 +2065,18 @@
     "L82776d2877": {
       "short": "to lay, to put",
       "more": "It renders Greek τίθημι: положи и вь ꙗслехъ, \"laid him in a manger\" ([Luke 2:7](read:LUKE.2.7@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 300, положити under ложити (archive.org, handbuchderaltb00leskuoft, djvu text): to lay down",
+          "The data: lexicon.json, its Greek counts (τίθημι 35)",
+          "The data: the quotation matches what the app shows at LUKE.2.7@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 2:7, laid him in a manger"
+        ],
+        "date": "2026-12-22",
+        "hash": "e84bc80a6df8a8c9"
+      }
     },
     "L84c84a0214": {
       "short": "in, on; into",
@@ -1909,7 +2118,18 @@
     "L8673eac17e": {
       "short": "to weep, to mourn",
       "more": "It renders Greek κλαίω, πενθέω and θρηνέω. It often has сѧ: не плачите сѧ о мьнѣ, \"weep not for me\" ([Luke 23:28](read:LUKE.23.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 315, плакати (archive.org, handbuchderaltb00leskuoft, djvu text): to weep, and with сѧ the same",
+          "The data: lexicon.json, its Greek counts (κλαίω 23, θρηνέω 3, πενθέω 3)",
+          "The data: the quotation matches what the app shows at LUKE.23.28@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 23:28, weep not for me"
+        ],
+        "date": "2026-12-22",
+        "hash": "0ee6b80586a2de57"
+      }
     },
     "L869702ae60": {
       "short": "soul; life",
@@ -2148,7 +2368,18 @@
     "L9924eb3d49": {
       "short": "poor",
       "more": "It renders Greek πτωχός: дано нищиимъ, \"given to the poor\" ([John 12:5](read:JOHN.12.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 308, нищь (archive.org, handbuchderaltb00leskuoft, djvu text): poor",
+          "The data: lexicon.json, its Greek counts (πτωχός 21)",
+          "The data: the quotation matches what the app shows at JOHN.12.5@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 12:5, given to the poor"
+        ],
+        "date": "2026-12-22",
+        "hash": "4565712080dfcc39"
+      }
     },
     "L9a7925bebd": {
       "short": "to look upon, to regard",
@@ -2158,7 +2389,18 @@
     "L9c50975d2e": {
       "short": "to make peace",
       "more": "These texts have it only in [Matthew 5:9](read:MATT.5.9@zogr): съмирѣѭштии, \"the peacemakers\", word for word \"they that make peace\", for Greek εἰρηνοποιοί.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862–65), p. 935, съмирити and съмирати (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): εἰρηνοποιεῖν, to make peace, to reconcile",
+          "The data: lexicon.json, its Greek counts (εἰρηνοποιός 1, its one occurrence)",
+          "The data: the quotation matches what the app shows at MATT.5.9@zogr (zogr:3522928)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:9, the peacemakers"
+        ],
+        "date": "2026-12-22",
+        "hash": "4596a224d0d4ec80"
+      }
     },
     "L9c5971fac6": {
       "short": "the Lord's, of the Lord",
@@ -2231,7 +2473,18 @@
     "La174d7da43": {
       "short": "to lie, to speak falsely",
       "more": "It renders Greek ψεύδομαι: лъжѫште, \"falsely\", word for word \"lying\" ([Matthew 5:11](read:MATT.5.11@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 300, лъгати (archive.org, handbuchderaltb00leskuoft, djvu text): to lie",
+          "The data: lexicon.json, its Greek counts (ψεύδομαι 1, ψευδομαρτυρέω 1)",
+          "The data: the quotation matches what the app shows at MATT.5.11@zogr (zogr:3522961, ψευδόμενοι)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:11, falsely"
+        ],
+        "date": "2026-12-22",
+        "hash": "e2eb654a029f7003"
+      }
     },
     "La19e29b7aa": {
       "short": "word",
@@ -2659,7 +2912,18 @@
     "Lbed4b0cbd9": {
       "short": "word, saying",
       "more": "It renders Greek ῥῆμα: вьсѣкъ зълъ глаголъ, \"all manner of evil\", word for word \"every evil word\" ([Matthew 5:11](read:MATT.5.11@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 279, глаголъ (archive.org, handbuchderaltb00leskuoft, djvu text): word",
+          "The data: lexicon.json, its Greek counts (ῥῆμα 39)",
+          "The data: the quotation matches what the app shows at MATT.5.11@zogr (zogr:3522956–3522958)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:11, all manner of evil"
+        ],
+        "date": "2026-12-22",
+        "hash": "74a9149d7ebfcae0"
+      }
     },
     "Lbf57c64af3": {
       "short": "lamb",
@@ -2717,7 +2981,18 @@
     "Lc5974529ee": {
       "short": "righteousness, justice",
       "more": "It renders Greek δικαιοσύνη: о правъдѣ, \"of righteousness\" ([John 16:8](read:JOHN.16.8@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 319, правьда (archive.org, handbuchderaltb00leskuoft, djvu text): righteousness, δικαιοσύνη",
+          "The data: lexicon.json, its Greek counts (δικαιοσύνη 9)",
+          "The data: the quotation matches what the app shows at JOHN.16.8@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 16:8, of righteousness"
+        ],
+        "date": "2026-12-22",
+        "hash": "17e35bee43295242"
+      }
     },
     "Lc5df6de544": {
       "short": "to remember",
@@ -2737,7 +3012,18 @@
     "Lc8e7735364": {
       "short": "to see, to catch sight of",
       "more": "It tells of a single act of seeing, mostly for Greek ὁράω: ти бога оузьрѧтъ, \"they shall see God\" ([Matthew 5:8](read:MATT.5.8@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, оузьрѣти (archive.org, handbuchderaltb00leskuoft, djvu text): perfective, to catch sight of",
+          "The data: lexicon.json, its Greek counts (ὁράω 48)",
+          "The data: the quotation matches what the app shows at MATT.5.8@zogr (zogr:3522925, ὄψονται)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:8, they shall see God"
+        ],
+        "date": "2026-12-22",
+        "hash": "10728c63a5c113ec"
+      }
     },
     "Lc9206b7724": {
       "short": "for the sake of, because of",
@@ -3248,7 +3534,18 @@
     "Lebd108eb29": {
       "short": "reward, wages",
       "more": "It renders Greek μισθός: мъздѫ приемлетъ, \"receiveth wages\" ([John 4:36](read:JOHN.4.36@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 302, мьзда (archive.org, handbuchderaltb00leskuoft, djvu text): wages, reward",
+          "The data: lexicon.json, its Greek counts (μισθός 23)",
+          "The data: the quotation matches what the app shows at JOHN.4.36@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 4:36, receiveth wages"
+        ],
+        "date": "2026-12-22",
+        "hash": "8e723f87c63d419b"
+      }
     },
     "Lec2009763b": {
       "short": "to lift up, to exalt",
@@ -3312,7 +3609,18 @@
     "Lef0e7d2efa": {
       "short": "to inherit",
       "more": "It renders Greek κληρονομέω: Кротъции же наслѣдѩтъ землѭ, \"But the meek shall inherit the earth\" ([Psalm 36:11](read:PS.36.11@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862–65), p. 413, наслѣдити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): to receive as an inheritance",
+          "The data: lexicon.json, its Greek counts (κληρονομέω 2)",
+          "The data: the quotation matches what the app shows at PS.36.11@psal-sin",
+          "Brenton, Psalm 36:11 (ebible.org, PSA036.htm): But the meek shall inherit the earth"
+        ],
+        "date": "2026-12-22",
+        "hash": "5cdeb820049f87ba"
+      }
     },
     "Lf1ddf33f95": {
       "short": "multitude, great number",
@@ -3337,7 +3645,18 @@
     "Lf3ed74208d": {
       "short": "before; first",
       "more": "With a genitive it is \"before\": прѣжде васъ, \"before you\" ([Matthew 5:12](read:MATT.5.12@zogr)). Alone it is \"first\" or \"formerly\", for Greek πρῶτον and πρότερον.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 324, прѣжде (archive.org, handbuchderaltb00leskuoft, djvu text): before, earlier; with the genitive, before",
+          "The data: lexicon.json, its Greek counts (πρῶτος 26, πρίν 9, πρό 7, πρότερος 2)",
+          "The data: the quotation matches what the app shows at MATT.5.12@zogr (zogr:3522982 and 3522983)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:12, before you"
+        ],
+        "date": "2026-12-22",
+        "hash": "6d24e8ccac614d45"
+      }
     },
     "Lf41c4d912c": {
       "short": "light",
@@ -3421,7 +3740,18 @@
     "Lfae8893f76": {
       "short": "to thirst",
       "more": "It renders Greek διψάω: жѧждѫ, \"I thirst\" ([John 19:28](read:JOHN.19.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 287, жѧдати (archive.org, handbuchderaltb00leskuoft, djvu text): to thirst",
+          "The data: lexicon.json, its Greek counts (διψάω 6)",
+          "The data: the quotation matches what the app shows at JOHN.19.28@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 19:28, I thirst"
+        ],
+        "date": "2026-12-22",
+        "hash": "d764934afee13db7"
+      }
     },
     "Lfbe229c677": {
       "short": "sinner",

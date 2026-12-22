@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 8,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "The **locative** tells where, or what something is about. It nearly always follows a preposition, as въ, \"in\", does in въ водѣ, \"in water\". The **instrumental** tells with what, or by whom, and often needs no preposition: водоѭ is \"with water\". This chapter teaches both cases, and shows which case goes with which preposition."
@@ -191,7 +191,22 @@
       {
         "p": "The case can change the meaning: съ небесе, with the genitive, is \"from heaven\" ([John 1:32](read:JOHN.1.32@marianus)). ради stands after its word: мене ради, \"for my sake\" ([Matthew 5:11](read:MATT.5.11@zogr))."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): въ and на with the accusative and the locative; о and при with the locative; отъ, из and без with the genitive; къ and по with the dative; съ with the instrumental for company, not means, and with the genitive for down from (съ небесе); надъ, подъ and прѣдъ with the instrumental; ради with the genitive",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): the a-stem and ja-stem endings (locative -ѣ and -и, instrumental -оѭ and -еѭ, locative plural -ахъ, instrumental plural -ами), and к, г, х changed before ѣ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): the o-stem endings, locative -ѣ, instrumental -омь, locative plural -ѣхъ, instrumental plural -ꙑ, for masculines and neuters alike",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 294 (archive.org, handbuchderaltb00leskuoft, djvu text): прикасати сѧ with the locative",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), §110: ради usually stands after its word, and до is among the prepositions; §111.5: по with the locative means after; §139: the instrumental of means, and of company with съ; §§72 and 101: the doer of a passive in the instrumental",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 4, Таблица 8, and Урок 8, notes to Таблица 19 (azbyka.ru, load-chapter/25457/0): к, г, х change before ѣ, and дꙋ́хъ has the locative дꙋ́сѣ",
+        "King James Version (Project Gutenberg 10, pg10.txt): John 4:20, John 1:7, Mark 4:1, Mark 5:27, Matthew 5:1, Mark 1:13, John 18:3, John 1:32, Matthew 5:11; Brenton, Psalm 2:9 (ebible.org, PSA002.htm)",
+        "The data: every quotation matches what the app shows (JOHN.4.20@marianus, JOHN.1.7@zogr, MARK.4.1@marianus, MARK.5.27@zogr, MATT.5.1@zogr, PS.2.9@psal-sin, MARK.1.13@marianus, JOHN.18.3@marianus, JOHN.1.32@marianus, MATT.5.11@zogr, MATT.5.3 and 5.8@zogr); 1,740 locative nouns follow a preposition and 66 do not; доухомь 23 times and доухомъ 12, богомь 9 and богомъ 12; дѣло has no instrumental plural in the old texts; the other table forms are attested; по with the locative and до with the genitive are attested; ради always follows its word"
+      ],
+      "date": "2026-12-22",
+      "hash": "13d60fa0a931d329"
+    }
   },
   "guide": [
     {
@@ -206,7 +221,18 @@
         "zogr:3522975"
       ],
       "why": "доухомь and сръдцемь are instrumental. They tell in what respect people are poor or pure: in spirit, in heart. на небесехъ is locative, and tells where the reward is: \"in heaven\", a plural in Slavonic.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: in MATT 5.3–5.12 (zogr) the nouns in the instrumental are only zogr:3522880 and zogr:3522921, and the only locative noun is zogr:3522975, after на, a plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): на with the locative",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), §139: the instrumental",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:3, 5:8 and 5:12"
+        ],
+        "date": "2026-12-22",
+        "hash": "759c0c5e7187925b"
+      }
     }
   ],
   "forms": [
@@ -247,7 +273,7 @@
     {
       "id": "written-in",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…which were written in the law of Moses, and in the prophets, and in the psalms.\" въ, \"in\", governs three nouns here. Tap them.",
       "show": {
         "c": "LUKE 24",
@@ -270,12 +296,23 @@
           "why": "мьнѣ is locative too, but it goes with о: \"concerning me\"."
         }
       ],
-      "other": "Look after въ for nouns that end in -ѣ or -ѣхъ."
+      "other": "Look after въ for nouns that end in -ѣ or -ѣхъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE.24.44@marianus, marianus:604751, 604754 and 604757 are locatives after въ (singular, plural, plural); marianus:604752 is an adjective in the locative agreeing with 604751; marianus:604759 is a locative after о",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): въ and о with the locative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): locative plural -ѣхъ",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 24:44"
+        ],
+        "date": "2026-12-22",
+        "hash": "041c6fd86cbb913c"
+      }
     },
     {
       "id": "with-water",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I indeed baptize you with water.\" Type \"with water\" in one word, from вода.",
       "about": {
         "l": "L498c27f048",
@@ -302,12 +339,22 @@
           "why": "That is the plural."
         }
       ],
-      "other": "The instrumental singular of nouns in -а ends in -оѭ."
+      "other": "The instrumental singular of nouns in -а ends in -оѭ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page image): жена: instrumental singular -оѭ, locative singular -ѣ, accusative singular -ѫ, instrumental plural -ами",
+          "The data: LUKE.3.16@marianus has водоѭ with no preposition, as do JOHN.3.5 and MARK.1.8@marianus; водѣ is the locative, after въ in JOHN.1.26; водѫ is the accusative; 83 instrumentals singular end in -оѭ",
+          "King James Version (ebible.org, eng-kjv2006): Luke 3:16 has \"I indeed baptize you with water\""
+        ],
+        "date": "2026-12-22",
+        "hash": "87550b58a014866a"
+      }
     },
     {
       "id": "this-mountain",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Our fathers worshipped in this mountain.\" What form is горѣ?",
       "show": {
         "c": "JOHN 4",
@@ -343,12 +390,23 @@
           },
           "why": "After въ the accusative, горѫ, would tell where to."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:607097 is a locative singular after въ (JOHN.4.20@marianus)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): the a-stem dative and locative are both -ѣ, the accusative -ѫ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): въ with the accusative and the locative; къ with the dative",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 4:20"
+        ],
+        "date": "2026-12-22",
+        "hash": "06b2da82bcf9487e"
+      }
     },
     {
       "id": "up-a-mountain",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"He went up into a mountain.\" Why does the old text say на горѫ, and not на горѣ?",
       "show": {
         "c": "MATT 5",
@@ -373,12 +431,23 @@
           "text": "горѫ is the plural.",
           "why": "It is singular. The plural object is горꙑ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: zogr:3522861 and 3522862, на with an accusative singular (MATT.5.1@zogr); на небесехъ, zogr:3522975, a locative (MATT.5.12@zogr)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): на with the accusative and the locative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): the a-stem accusative singular -ѫ and plural -ꙑ",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:1"
+        ],
+        "date": "2026-12-22",
+        "hash": "a90964410cbdd1e8"
+      }
     },
     {
       "id": "tempted-by",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And he was there in the wilderness forty days, tempted of Satan.\" What does сотоноѭ tell?",
       "show": {
         "c": "MARK 1",
@@ -402,12 +471,23 @@
           "text": "Where he was",
           "why": "The place is въ поустꙑни, \"in the wilderness\", in the locative."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:538749 is an instrumental after the passive participle искоушаемъ; въ поустꙑни is a locative; съ звѣрьми an instrumental (MARK.1.13@marianus)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), §§72 and 101: the doer of a passive in the instrumental; §139: company with съ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): съ with the instrumental for company",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 1:13"
+        ],
+        "date": "2026-12-22",
+        "hash": "31d48d21c2072b59"
+      }
     },
     {
       "id": "greek-heart",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does сръдцемь render?",
       "show": {
         "c": "MATT 5",
@@ -431,12 +511,21 @@
           "text": "πνεύματι",
           "why": "That is \"in spirit\", доухомь, in verse 3."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: zogr:3522921 is linked to καρδίᾳ, tagged dative, and zogr:3522880 to πνεύματι; the Greek morphology in the data has no instrumental case",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:8, the pure in heart; Matthew 5:3, poor in spirit"
+        ],
+        "date": "2026-12-22",
+        "hash": "4c390cdf806550c0"
+      }
     },
     {
       "id": "dove-from-heaven",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I saw the Spirit descending from heaven like a dove.\" What does съ mean here?",
       "show": {
         "c": "JOHN 1",
@@ -461,12 +550,22 @@
           "text": "\"in\"",
           "why": "\"In heaven\" is на небесехъ in the Beatitudes."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:605189 and 605190, съ with a genitive (JOHN.1.32@marianus)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): съ with the genitive, down from heaven (съ небесе), and with the instrumental, with",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:32"
+        ],
+        "date": "2026-12-22",
+        "hash": "70ec04273a31dbaf"
+      }
     },
     {
       "id": "translate-pure",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate: блажени чистии сръдцемь ꙗко ти бога оузьрѧтъ.",
       "show": {
         "c": "MATT 5",
@@ -474,14 +573,25 @@
         "ms": "zogr"
       },
       "model": "Blessed are the pure in heart: for they shall see God.",
-      "why": "сръдцемь, the instrumental, is \"in heart\", and ти is \"they\". бога is the genitive, which stands for the object when it is a person. The model is the King James Version's wording."
+      "why": "сръдцемь, the instrumental, is \"in heart\", and ти is \"they\". бога is the genitive, which stands for the object when it is a person. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:8, word for word as the model",
+          "The data: MATT.5.8@zogr, the shown spellings; zogr:3522921 instrumental, zogr:3522923 nominative plural of тъ, zogr:3522924 genitive for the object",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §36 p. 64 (archive.org, handbuchderaltb00leskuoft, djvu text): the genitive may stand for the accusative of a living male being",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 (archive.org, handbuchderaltb00leskuoft, page images): ти, the nominative plural masculine of тъ"
+        ],
+        "date": "2026-12-22",
+        "hash": "6b83bb2137b74236"
+      }
     }
   ],
   "check": [
     {
       "id": "check-heaven",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"For great is your reward in heaven.\" What form is небесехъ?",
       "show": {
         "c": "MATT 5",
@@ -521,12 +631,22 @@
           },
           "why": "After на the genitive doesn't tell where."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: zogr:3522975 is a locative plural after на (MATT.5.12@zogr); на takes a genitive-looking form only for the accusative of persons, as на исоуса",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): на with the accusative and the locative only",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:12"
+        ],
+        "date": "2026-12-22",
+        "hash": "3269916f67689fc6"
+      }
     },
     {
       "id": "check-spirit",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"in spirit\" in one word, as in \"poor in spirit\".",
       "review": {
         "c": "MATT 5",
@@ -554,12 +674,23 @@
           "why": "That is the genitive, \"of the spirit\"."
         }
       ],
-      "other": "The instrumental singular of доухъ ends in -омь."
+      "other": "The instrumental singular of доухъ ends in -омь.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: доухомь 23 times and доухомъ 12 in the old texts (L3954a0c908); zogr:3522880 instrumental",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): instrumental singular -омь, genitive -а",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 4, Таблица 8, and Урок 8, notes to Таблица 19 (azbyka.ru, load-chapter/25457/0): дꙋ́хъ, locative дꙋ́сѣ",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:3"
+        ],
+        "date": "2026-12-22",
+        "hash": "d0a10fde8f23dc43"
+      }
     },
     {
       "id": "check-prophet",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which form of пророкъ is the locative singular?",
       "review": {
         "l": "L03686b051f"
@@ -585,12 +716,22 @@
           "text": "пророка",
           "why": "That is the genitive."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): к, г, х change before ѣ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page images): locative -ѣ, instrumental -омь, genitive -а",
+          "The data: пророцѣ and пророкомь among the attested forms of пророкъ (L03686b051f)"
+        ],
+        "date": "2026-12-22",
+        "hash": "1f62aa093c429850"
+      }
     },
     {
       "id": "check-ship",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"He entered into a ship.\" Which case follows въ here?",
       "show": {
         "c": "MATT 9",
@@ -618,12 +759,22 @@
           "text": "The genitive",
           "why": "въ doesn't take the genitive."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:566393 and 566394, въ with an accusative (MATT.9.1@marianus)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): въ with the accusative and the locative, not the genitive",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 9:1"
+        ],
+        "date": "2026-12-22",
+        "hash": "9b5ede20843858ac"
+      }
     },
     {
       "id": "check-sake",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How does the old text say \"for my sake\"?",
       "review": {
         "c": "MATT 5",
@@ -643,12 +794,23 @@
           "text": "къ мьнѣ",
           "why": "That is \"to me\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: zogr:3522962 and 3522963, a genitive followed by ради (MATT.5.11@zogr); ради always follows its word in the old texts; мьноѭ and къ мьнѣ are attested",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): ради with the genitive",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), §110: ради usually stands after its word",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 5:11"
+        ],
+        "date": "2026-12-22",
+        "hash": "faf7a9cc5e0abd7c"
+      }
     },
     {
       "id": "check-beasts",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Why does \"with the wild beasts\" have съ, when \"with water\" has no preposition?",
       "show": {
         "c": "MARK 1",
@@ -677,12 +839,23 @@
           "text": "звѣрьми is not instrumental.",
           "why": "It is: съ, \"with\", takes the instrumental."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:538753 and 538754, съ with an instrumental plural (MARK.1.13@marianus)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): съ with the instrumental for company, not for the means",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991) (azbyka.ru), §139: the instrumental of means, and of company with съ",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 1:13"
+        ],
+        "date": "2026-12-22",
+        "hash": "dc3bd9056b00f2f8"
+      }
     },
     {
       "id": "check-works",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I meditated on all thy doings.\" What form is дѣлѣхъ?",
       "show": {
         "c": "PS 142",
@@ -721,12 +894,23 @@
           },
           "why": "That is дѣлъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §61 p. 81 (archive.org, handbuchderaltb00leskuoft, page image): лѣто: locative plural лѣтѣхъ, locative singular лѣтѣ, genitive plural лѣтъ",
+          "Leskien, Handbuch (1922), §85a p. 116 (archive.org, handbuchderaltb00leskuoft, djvu text): въ with the locative for \"in\"; §17.2 pp. 27–28: о written for ъ",
+          "The data: PS.142.5@psal-sin reads во вьсѣхъ дѣлѣхъ, with token psal-sin:3605136 tagged locative plural and во under the headword въ; дѣлѣ is a locative singular and дѣлъ a genitive plural elsewhere in the texts",
+          "Brenton (ebible.org, eng-Brenton): Psalm 142:5 has \"I meditated on all thy doings\""
+        ],
+        "date": "2026-12-22",
+        "hash": "212a5d0ea95e4dfd"
+      }
     },
     {
       "id": "check-in-water",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type the form of вода that follows въ in \"in water\".",
       "review": {
         "l": "L498c27f048"
@@ -756,12 +940,22 @@
           "why": "That is \"in waters\", the plural."
         }
       ],
-      "other": "It looks like the dative."
+      "other": "It looks like the dative.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page images): a-stem locative -ѣ, like the dative, accusative -ѫ, instrumental -оѭ, locative plural -ахъ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): въ with the locative, and with the accusative for into",
+          "The data: the attested forms of вода (L498c27f048)"
+        ],
+        "date": "2026-12-22",
+        "hash": "d7014dbc0bce9117"
+      }
     },
     {
       "id": "check-light",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"To bear witness of the Light.\" What does о mean in о свѣтѣ?",
       "show": {
         "c": "JOHN 1",
@@ -790,12 +984,22 @@
           "text": "\"with\"",
           "why": "\"With\" is съ, with the instrumental."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: zogr:3561530 and 3561531, о with a locative (JOHN.1.7@zogr)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): о with the locative, used like Latin de with verbs of saying; отъ with the genitive; съ with the instrumental",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:7"
+        ],
+        "date": "2026-12-22",
+        "hash": "b0f81ca55d618994"
+      }
     },
     {
       "id": "check-earth",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which form of землꙗ follows на in \"on the earth\"?",
       "review": {
         "l": "L72dc459e3e"
@@ -821,7 +1025,17 @@
           "text": "землѩ",
           "why": "That is the genitive, as in отъ землѩ, \"from the earth\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), §58 p. 79 (archive.org, handbuchderaltb00leskuoft, page image): землꙗ: genitive землѩ, accusative землѭ, locative земли",
+          "Leskien, Handbuch (1922), §85a p. 116 (archive.org, handbuchderaltb00leskuoft, djvu text): на with the accusative for where to, with the locative for where",
+          "The data: after на the locative is земли 27 times and земи 43 times, and the accusative землѭ 15 times; отъ землѩ is in the Sinai Psalter, for example PS.103.35@psal-sin"
+        ],
+        "date": "2026-12-22",
+        "hash": "61b2b01877637df2"
+      }
     }
   ]
 }
