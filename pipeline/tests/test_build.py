@@ -375,7 +375,10 @@ def test_forms_count_every_word_of_each_dictionary_word(built):
     forms = {k: v for shard in out.glob("data/treebank/forms/*.json")
              for k, v in json.loads(shard.read_text("utf-8"))["forms"].items()}
     lexicon = load(out, "treebank/lexicon.json")["entries"]
-    assert set(forms) == set(lexicon)
+    # a word of today's text that the manuscripts lack has no forms to count, and names its source
+    lacking = {k for k, e in lexicon.items() if not e["freq"]}
+    assert lacking == {k for k, e in lexicon.items() if "src" in e}
+    assert set(forms) == set(lexicon) - lacking
     assert all(sum(n for _, _, n in rows) == lexicon[k]["freq"] for k, rows in forms.items())
 
 
