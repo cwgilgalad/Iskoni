@@ -89,7 +89,7 @@ function items(files: ContentFiles, need: Need): Item[] {
     } else {
       add("lessons", c.n, file.lesson.status, state(c.n, "the lesson", file.lesson.status));
       for (const r of c.readings) {
-        const g = file.guide?.find((x) => x.c === r.chapter && x.from === r.from && x.to === r.to && x.ms === r.ms);
+        const g = file.guide?.find((x) => x.c === r.chapter && x.from === r.from && (x.to ?? x.from) === (r.to ?? r.from) && x.ms === r.ms);
         add("guide notes", c.n, g?.status ?? "missing", state(c.n, `the guide note for ${r.label}`, g?.status ?? "missing"));
       }
       // an empty list is one missing item, as for a missing file: the counts the writers aim for are theirs to keep

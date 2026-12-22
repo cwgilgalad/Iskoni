@@ -153,6 +153,12 @@ test("the gate lists each gap in the chapters it is given", () => {
   expect(gateProblems(files, need, { from: 2, to: 2 }).filter((p) => p.includes("LUKE") || p.startsWith("chapter 1"))).toEqual([]);
 });
 
+test("a guide note for one verse may leave out where it ends", () => {
+  const guide = [{ c: "LUKE 18", from: 13, ms: "marianus", text: "x", ...done("checked") }] as CourseChapter["guide"];
+  const files = { ...finished, chapters: { ...finished.chapters, 1: { ...finished.chapters[1]!, guide } } };
+  expect(gateProblems(files, need, { from: 1, to: 2 })).toEqual([]);
+});
+
 test("a lesson that is a draft, and a draft guide note, are named", () => {
   const files: ContentFiles = {
     ...finished,
