@@ -451,7 +451,17 @@
       "t": "forms",
       "text": "Two forms of the name Mary. The old text has the one that follows Greek Μαρία. Today's text writes the name short, under a titlo; read in full it ends in -мь, after Μαριάμ, as in the Greek shown beside the verse.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 1:46, 2:16 and 2:19: Codex Marianus has the name with the endings of a noun in -ꙗ; today's word is short under a titlo and ends in -мь in all three; the Greek shown beside all three has Μαριάμ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §32 (azbyka.ru): the full forms of the name in -мь (older editions) and -мъ, beside the form in -а",
+          "The app's story, section revisions: the revisers corrected the text against the Greek"
+        ],
+        "date": "2026-12-22",
+        "hash": "51c3817818816c8e"
+      }
     },
     "angel": {
       "t": "sound",

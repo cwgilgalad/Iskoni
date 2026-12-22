@@ -105,7 +105,17 @@
           "m": "-s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.46 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583721 to marianus:583728 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.46:1 to 7 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 3 (LUKE.1.46:3) is the form of the name that ends in a consonant, as in the Greek beside it, and the old token has the one in -ꙗ: the type forms fits; both are the subject, so the nominative tag is right",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ"
+        ],
+        "date": "2026-12-22",
+        "hash": "e6598f1fcce5a978"
+      }
     },
     "LUKE 1.47": {
       "pairs": [
@@ -225,7 +235,17 @@
           "m": "1s---ol--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.47 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583730 to marianus:583738 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.47:1 to 8 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 2 (LUKE.1.47:2) is one joined word paired with the verb and сѧ, and its tag is the verb's; words 6 and 7 are locative singular after today's word 5",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "71bca780e2eb2e2a"
+      }
     },
     "LUKE 1.48": {
       "pairs": [
@@ -414,7 +434,18 @@
           "m": "-p---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.48 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583740 to marianus:758813 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.48:1 to 13 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 9 (LUKE.1.48:9) is a preposition joined to the adverb нꙑнѣ and is tagged with that adverb, and word 10 has the prefix оу- and is tagged оублажити, a verb the Sinai Psalter has (Psalm 71:17): both are other words than the old ones, so words fits",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 30, блажити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): the unprefixed verb",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 312 and p. 330, отъселѣ (archive.org, handbuchderaltb00leskuoft, djvu text): one adverb"
+        ],
+        "date": "2026-12-22",
+        "hash": "be663ddf0ed4d9fd"
+      }
     },
     "LUKE 1.49": {
       "pairs": [
@@ -547,7 +578,17 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.49 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:758814 to marianus:583765 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.49:1 to 9 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 4 (LUKE.1.49:4) is neuter singular against the old plural, marked as forms; word 5 is the long nominative singular masculine; the adjective in word 7 is short in both",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, djvu text): the long adjective, nominative singular masculine"
+        ],
+        "date": "2026-12-22",
+        "hash": "90a4120d36f4bea5"
+      }
     },
     "LUKE 1.50": {
       "pairs": [
@@ -674,7 +715,17 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.50 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583767 to marianus:583776 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.50:1 to 8 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's words 5 and 6 (LUKE.1.50:5 and 6) are the accusative plural and the genitive plural of родъ, against two accusative singulars in the old text, marked as forms; word 7 is the participle joined with сѧ, dative plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §82 pp. 105–107 (archive.org, handbuchderaltb00leskuoft, djvu text): the long participle and its contracted endings"
+        ],
+        "date": "2026-12-22",
+        "hash": "63220099fe777a9d"
+      }
     },
     "LUKE 1.51": {
       "pairs": [
@@ -807,7 +858,18 @@
           "m": "3p---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.51 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583778 to marianus:583787 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.51:1 to 9 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 6 (LUKE.1.51:6) is the long accusative plural masculine, words 3, 4 and 7 the instrumental singular, word 8 the genitive singular, as the old tokens are",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "2da314c67f2b3262"
+      }
     },
     "LUKE 1.52": {
       "pairs": [
@@ -912,7 +974,17 @@
           "m": "-p---mapwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.52 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583789 to marianus:583796 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.52:1 to 7 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's words 2 and 7 (LUKE.1.52:2 and 7) are long accusative plurals, word 4 the genitive plural after the preposition, as the old tokens are",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §81 pp. 102–103 (archive.org, handbuchderaltb00leskuoft, djvu text): the long adjective, accusative plural masculine"
+        ],
+        "date": "2026-12-22",
+        "hash": "d2034f7d8c5bc8ea"
+      }
     },
     "LUKE 1.53": {
       "pairs": [
@@ -1018,7 +1090,18 @@
           "m": "-p---papsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.53 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583798 to marianus:583806 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.53:1 to 7 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's words 1, 5 and 7 (LUKE.1.53:1, 5 and 7) are accusative plurals with the hard ending against the old soft one, marked as forms; word 5 is joined with сѧ; word 3 is the genitive plural",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §57 notes 3 and 5 (azbyka.ru): adjectives on a sibilant mix the two declensions",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §68 pp. 86–87 (archive.org, handbuchderaltb00leskuoft, djvu text): тъшть among the soft adjectives"
+        ],
+        "date": "2026-12-22",
+        "hash": "83cf3645bb119433"
+      }
     },
     "LUKE 1.54": {
       "pairs": [
@@ -1109,7 +1192,17 @@
           "m": "-s---fg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.54 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583808 to marianus:583814 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.54:1 to 6 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 1 (LUKE.1.54:1) has one prefix more than the old verb and is tagged въсприѩти, which the lexicon has: words fits; word 6 is the genitive singular (the Greek beside it is genitive) against the old accusative, marked as forms",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "869b1cbceb5cefb5"
+      }
     },
     "LUKE 1.55": {
       "pairs": [
@@ -1270,7 +1363,17 @@
           "m": "-s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The unit LUKE 1.55 in data-src/treebank/today/LUKE/1.json: each pair, tag and type checked against the old tokens marianus:583816 to marianus:583827 in reading order (build/data/treebank/old/LUKE/1.json, marianus), their Greek in the links, and today's words LUKE.1.55:1 to 11 (build/data/ponomar/elis/LUKE/1.json); no word on either side is left out",
+          "Today's word 4 (LUKE.1.55:4) is the dative plural and word 5 agrees with it; words 6 and 8 are dative singular; word 11 is the genitive singular after word 10",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "147688c1e36e9548"
+      }
     }
   }
 }

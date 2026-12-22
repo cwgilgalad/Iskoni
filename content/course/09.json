@@ -20,7 +20,7 @@
     }
   ],
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "Nouns such as отьць, \"father\", and землꙗ, \"earth\", are **soft**: their last consonant is soft, and it changes the vowel of many endings. рабъ has рабомь, but отьць has отъцемь; вода has водꙑ, but землꙗ has землѩ. The cases and their uses stay the same. A third group, the **i-stems**, such as милость, \"mercy\", has -и in most forms. This chapter sets all three side by side."
@@ -399,7 +399,26 @@
         },
         "note": "Both marked nouns are instrumental: \"with his arm\" and \"in the imagination\", or thought. мꙑшъцеѭ is soft, with -еѭ for -оѭ. мꙑслиѭ, from мꙑсль, is an i-stem."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§36–37 pp. 66–67 (archive.org, handbuchderaltb00leskuoft, page images): soft consonants, and the soft vowel for each hard one: е for о, ь for ъ, и for ѣ and for ꙑ, a nasal vowel for ꙑ in the soft a-stems and the accusative plural",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §38 pp. 67–68 and §57 p. 78 (archive.org, handbuchderaltb00leskuoft, page images): the stem classes, and the i-stems among them",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §62 p. 82 (archive.org, handbuchderaltb00leskuoft, page images): господь, which mixes the endings of the o- and i-stems",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §3 pp. 6–8 (archive.org, handbuchderaltb00leskuoft, djvu text): Glagolitic has one letter where Cyrillic has ѣ and ꙗ",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): по with the dative, при and въ with the locative",
+        "The data: every form in the tables is attested with its case and number in lexicon.json's forms and the old texts, for отьць, рабъ, вода, землꙗ, милость, заповѣдь, море, доуша and пѫть (for example отъца 116 times, отъцемь 8, отьци as nominative plural 9, землѩ 35 and землѧ 15, милостьѭ 5, заповѣдеи 15); no text has the instrumental plural of заповѣдь; мꙑсль is the dictionary's form and none of the texts has it",
+        "The data: the quotations match what the app shows at MATT.14.25, MATT.13.1, JOHN.14.10, LUKE.24.19 and LUKE.1.51@marianus; both marked tokens (marianus:583780 and 583785) are tagged instrumental singular",
+        "King James Version (ebible.org, eng-kjv2006), Matthew 14:25, Matthew 13:1, John 14:10, Luke 1:51",
+        "Chapters 1–8 of the course (content/course/01.json to 08.json): the names of the cases and what is said of them agree"
+      ],
+      "date": "2026-12-22",
+      "hash": "0e21327c7a5b632f"
+    }
   },
   "guide": [
     {
@@ -417,7 +436,18 @@
         "marianus:583819"
       ],
       "why": "доуша and мꙑшъцеѭ are feminine, like землꙗ. съмѣрение, величьꙗ and сръдъца are neuter, like море. отъцемъ is masculine. милость and мꙑслиѭ are i-stems, with -и in most forms.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all nouns of LUKE 1.46–55 in Marianus listed with lemma, class and tag: the soft nouns apart from names and господь are marianus:583726, 583743, 758817, 583780, 583786 and 583819, one each in verses 46, 48, 49 and 55 and two in verse 51; the i-stems there are милость and мꙑслиѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "6bf3f1f962c14e41"
+      }
     }
   ],
   "forms": [
@@ -458,7 +488,7 @@
     {
       "id": "arm-and-thought",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"He hath shewed strength with his arm; he hath scattered the proud in the imagination of their hearts.\" Two nouns here are instrumental. Tap them.",
       "show": {
         "c": "LUKE 1",
@@ -480,12 +510,23 @@
           "why": "дръжавѫ is accusative: the strength is what he shewed."
         }
       ],
-      "other": "The instrumental of these nouns ends in -ѭ."
+      "other": "The instrumental of these nouns ends in -ѭ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 1.51 in Marianus, marianus:583780 and 583785 are the only nouns tagged instrumental; 583781 is the possessive in the instrumental, 583779 the accusative singular of дрьжава",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:51"
+        ],
+        "date": "2026-12-22",
+        "hash": "88647c3f482c9e65"
+      }
     },
     {
       "id": "from-the-earth",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "вода has водꙑ, \"of water\". Type \"of the earth\", from землꙗ.",
       "about": {
         "l": "L72dc459e3e",
@@ -505,12 +546,21 @@
           "why": "That is the accusative."
         }
       ],
-      "other": "The soft partner of -ꙑ is a nasal vowel."
+      "other": "The soft partner of -ꙑ is a nasal vowel.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "The data: землꙗ (L72dc459e3e), genitive singular землѩ 35 times and землѧ 15, accusative землѭ; вода has the genitive водꙑ"
+        ],
+        "date": "2026-12-22",
+        "hash": "3a614367922ef7b1"
+      }
     },
     {
       "id": "to-my-soul",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And I will say to my soul, Soul, thou hast much goods…\" What form is доуши?",
       "show": {
         "c": "LUKE 12",
@@ -546,12 +596,23 @@
           },
           "why": "That is доуша."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 12.19 in Marianus, marianus:594390 доуши, tagged dative singular, Greek ψυχῇ, dative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): the locative goes with prepositions",
+          "King James Version (ebible.org, eng-kjv2006), Luke 12:19"
+        ],
+        "date": "2026-12-22",
+        "hash": "6098a41df16b86fd"
+      }
     },
     {
       "id": "on-the-sea",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Jesus went unto them, walking on the sea.\" по takes the dative here. Why is it морю, when дѣло has дѣлоу?",
       "show": {
         "c": "MATT 14",
@@ -575,12 +636,23 @@
           "text": "морю is plural.",
           "why": "It is singular: one sea."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: MATT 14.25 in Marianus, marianus:570922 морю, tagged dative singular neuter, after по",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): по with the dative",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 14:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "cd678c5733598c86"
+      }
     },
     {
       "id": "greek-seats",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does прѣстолъ render in \"from their seats\"?",
       "show": {
         "c": "LUKE 1",
@@ -604,12 +676,22 @@
           "text": "ταπεινούς",
           "why": "That is \"them of low degree\", съмѣренꙑѩ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 1.52 in Marianus, marianus:583792 прѣстолъ, genitive plural, linked to θρόνων after ἀπό; δυνάστας is linked to силънꙑѩ and ταπεινούς to съмѣренꙑѩ; the same words stand in the Greek shown beside the verse",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 325, прѣстолъ (archive.org, handbuchderaltb00leskuoft, djvu text): throne",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:52"
+        ],
+        "date": "2026-12-22",
+        "hash": "2de338e0c6125c11"
+      }
     },
     {
       "id": "with-joy",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And they … returned to Jerusalem with great joy.\" What form is радостиѭ?",
       "show": {
         "c": "LUKE 24",
@@ -645,12 +727,23 @@
           },
           "why": "That is радости."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 24.52 in Marianus, marianus:817608 радостиѭ, tagged instrumental singular, after съ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): съ with the instrumental for company",
+          "King James Version (ebible.org, eng-kjv2006), Luke 24:52"
+        ],
+        "date": "2026-12-22",
+        "hash": "87eea29393b65137"
+      }
     },
     {
       "id": "keep-commandments",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"If ye love me, keep my commandments.\" Type \"commandments\", from заповѣдь.",
       "about": {
         "l": "L1eabeded18",
@@ -673,12 +766,22 @@
           "why": "That is the genitive plural, \"of the commandments\"."
         }
       ],
-      "other": "Nearly every plain form of an i-stem ends in -и."
+      "other": "Nearly every plain form of an i-stem ends in -и.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: JOHN 14.15 in the old texts has заповѣди, accusative plural; заповѣдеи is attested as the genitive plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и",
+          "King James Version (ebible.org, eng-kjv2006), John 14:15"
+        ],
+        "date": "2026-12-22",
+        "hash": "34fe83ff2aea4a55"
+      }
     },
     {
       "id": "translate-song",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate: величитъ доуша моꙗ господа и въздрадова сѧ доухъ мои о б҃ѕѣ с҃псѣ моемь.",
       "show": {
         "c": "LUKE 1",
@@ -687,14 +790,25 @@
         "ms": "marianus"
       },
       "model": "My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour.",
-      "why": "доуша and доухъ are the subjects. господа is the object. о with the locative tells in whom she rejoices: б҃ѕѣ and с҃псѣ are the locatives of богъ and съпасъ, written short. The model is the King James Version's wording."
+      "why": "доуша and доухъ are the subjects. господа is the object. о with the locative tells in whom she rejoices: б҃ѕѣ and с҃псѣ are the locatives of богъ and съпасъ, written short. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:583725 to marianus:583738 (Luke 1:46-47): the prompt has the words as the app shows them, б҃ѕѣ and с҃псѣ short; доуша and доухъ are nominative, господа is tagged genitive and stands for the object, б҃ѕѣ, с҃псѣ and моемь are locative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a p. 116 (archive.org, handbuchderaltb00leskuoft, djvu text): о with the locative, around, about, on",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §30a p. 55 (archive.org, handbuchderaltb00leskuoft, djvu text): г becomes ѕ before the endings in -ѣ, so б҃ѕѣ is a form of богъ",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 1:46-47: the model has its wording"
+        ],
+        "date": "2026-12-22",
+        "hash": "5c37af49ddb3c3c0"
+      }
     }
   ],
   "check": [
     {
       "id": "check-arm",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What form is мꙑшъцеѭ in \"with his arm\"?",
       "show": {
         "c": "LUKE 1",
@@ -734,12 +848,23 @@
           },
           "why": "The dative of мꙑшьца ends in -и."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 1.51 in Marianus, marianus:583780 мꙑшъцеѭ, tagged instrumental singular",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §31b p. 57 (archive.org, handbuchderaltb00leskuoft, djvu text): ц is among the softened consonants",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:51"
+        ],
+        "date": "2026-12-22",
+        "hash": "22feea9325d60b38"
+      }
     },
     {
       "id": "check-to-the-sea",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And … said unto the sea, Peace, be still.\" Type \"to the sea\" in one word, from море.",
       "review": {
         "l": "L6c7edde402"
@@ -765,12 +890,22 @@
           "why": "That is the nominative or the accusative."
         }
       ],
-      "other": "Think of the dative дѣлоу, and make it soft."
+      "other": "Think of the dative дѣлоу, and make it soft.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: море (L6c7edde402), dative морю 17 times, locative мори 20 times; MARK 4.39 has the dative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+          "King James Version (ebible.org, eng-kjv2006), Mark 4:39"
+        ],
+        "date": "2026-12-22",
+        "hash": "5ea3d3be839905db"
+      }
     },
     {
       "id": "check-of-mercy",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which form of милость can mean \"of mercy\"?",
       "review": {
         "l": "L231b6b4805"
@@ -796,12 +931,21 @@
           "text": "милостьѭ",
           "why": "That is \"with mercy\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: милость (L231b6b4805), genitive милости, instrumental милостьѭ 5 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "db6202d53e9415a2"
+      }
     },
     {
       "id": "check-earth-soft",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "водѣ is to вода as … is to землꙗ. Which form is it?",
       "review": {
         "l": "L72dc459e3e"
@@ -827,12 +971,21 @@
           "text": "землѭ",
           "why": "That goes with водѫ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: землꙗ (L72dc459e3e): земли dative and locative, землѩ genitive, землѭ accusative; вода: водѣ, водꙑ, водѫ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ"
+        ],
+        "date": "2026-12-22",
+        "hash": "d47d5a29ad168d91"
+      }
     },
     {
       "id": "check-mercy-find",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And his mercy is on them that fear him from generation to generation.\" Tap the i-stem.",
       "show": {
         "c": "LUKE 1",
@@ -856,12 +1009,23 @@
           "why": "родъ is a hard noun, like рабъ."
         }
       ],
-      "other": "Look for a noun in -ь."
+      "other": "Look for a noun in -ь.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 1.50 in Marianus, marianus:583768 милость is the only i-stem; 583771 and 583773 are родъ, accusative singular, an o-stem",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:50"
+        ],
+        "date": "2026-12-22",
+        "hash": "03e5a9a647cd3846"
+      }
     },
     {
       "id": "check-fathers",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"As he spake to our fathers…\" What form is отъцемъ?",
       "show": {
         "c": "LUKE 1",
@@ -901,12 +1065,23 @@
           },
           "why": "That is отьць or отецъ, and къ takes the dative."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 1.55 in Marianus, marianus:583819 отъцемъ, tagged dative plural, after къ; genitive plural отьць and отецъ are both attested",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): къ with the dative",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:55"
+        ],
+        "date": "2026-12-22",
+        "hash": "9045d583c6d39fd3"
+      }
     },
     {
       "id": "check-way",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "The genitive of пѫть, \"way\", is пѫти. What does that tell you?",
       "review": {
         "l": "Lab68be5993"
@@ -925,12 +1100,22 @@
           "text": "пѫть is plural.",
           "why": "It is singular. пѫти can be plural too, but here it is \"of the way\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: пѫть (Lab68be5993), genitive singular and nominative plural пѫти",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §59 pp. 79–80 (archive.org, handbuchderaltb00leskuoft, page images): the i-stems, masculine and feminine: genitive, dative and locative singular -и, instrumental -ьѭ or -иѭ, genitive plural -ьи or -еи, accusative plural -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и"
+        ],
+        "date": "2026-12-22",
+        "hash": "3b11b3aee3da6d41"
+      }
     },
     {
       "id": "check-in-father",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I am in the Father.\" What does въ отьци show?",
       "show": {
         "c": "JOHN 14",
@@ -958,12 +1143,23 @@
           "text": "The plural, \"in the fathers\"",
           "why": "отьци can be \"fathers\", but as the subject or the instrumental, and not after въ, \"in\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: JOHN 14.10 in Marianus, marianus:616585 and 616586, въ with отьци, tagged locative singular; a person's accusative is отъца",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §61 pp. 80–82 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft o-stems, рабъ beside a soft noun, masculine and neuter: genitive -а, dative -оу and -ю, instrumental -омь and -емь, locative -ѣ and -и, plural -и, -омъ and -емъ, -ꙑ and -и",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a pp. 115–117 (archive.org, handbuchderaltb00leskuoft, djvu text): въ with the locative for the place where, with the accusative for the place to which",
+          "King James Version (ebible.org, eng-kjv2006), John 14:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "33adec3b2eeef291"
+      }
     },
     {
       "id": "check-soul",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…with all thy soul.\" Type \"with … soul\" in one word, from доуша.",
       "review": {
         "l": "L869702ae60"
@@ -989,12 +1185,22 @@
           "why": "That is the dative or the locative."
         }
       ],
-      "other": "Think of водоѭ, and make it soft."
+      "other": "Think of водоѭ, and make it soft.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: доуша (L869702ae60), instrumental доушеѭ 7 times, among them MATT 22.37 and MARK 12.30; доушѫ accusative, доуши dative and locative",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §58 pp. 78–79 (archive.org, handbuchderaltb00leskuoft, page images): the hard and soft a-stems: genitive -ꙑ against -ѩ or -ѧ, dative and locative -ѣ against -и, instrumental -оѭ against -еѭ",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 22:37, Mark 12:30"
+        ],
+        "date": "2026-12-22",
+        "hash": "f6650bcb07cd8c48"
+      }
     },
     {
       "id": "check-proud",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "растачи гръдꙑѩ: whom did he scatter?",
       "show": {
         "c": "LUKE 1",
@@ -1022,7 +1228,17 @@
           "text": "the mighty",
           "why": "That is силънꙑѩ, in verse 52."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: LUKE 1.51 in Marianus, marianus:583783 and 583784, linked to the Greek for scattered and for proud (ὑπερήφανος); алчѫштѧѩ stands in verse 53 (πεινῶντας) and силънꙑѩ in verse 52 (δυνάστας)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 281, гръдъ (archive.org, handbuchderaltb00leskuoft, djvu text): proud",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:51, Luke 1:52, Luke 1:53"
+        ],
+        "date": "2026-12-22",
+        "hash": "a263c00b0cba2e68"
+      }
     }
   ]
 }

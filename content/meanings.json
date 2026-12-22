@@ -4,7 +4,18 @@
     "L01bfd9e336": {
       "short": "as, just as",
       "more": "It renders Greek καθώς and ὡς: ꙗкоже рече исаиꙗ пророкъ, \"as said the prophet Esaias\" ([John 1:23](read:JOHN.1.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 1145, ꙗкоже, under ꙗко (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): ὥσπερ, καθώς",
+          "The data: ꙗкоже in lexicon.json, its Greek counts (καθώς 63, ὡς 21, ὥσπερ 3, ὡσεί 2, δέ 1)",
+          "The data: the quotation matches what the app shows at JOHN.1.23@marianus",
+          "King James Version (ebible.org, eng-kjv2006), John 1:23"
+        ],
+        "date": "2026-12-22",
+        "hash": "bab79e00287ab93a"
+      }
     },
     "L02258436f5": {
       "short": "to give",
@@ -350,7 +361,18 @@
     "L1a49b38034": {
       "short": "low estate, humbleness",
       "more": "It renders Greek ταπείνωσις: съмѣрение рабꙑ своеѩ, \"the low estate of his handmaiden\" ([Luke 1:48](read:LUKE.1.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 938, съмѣрѥниѥ (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): ταπείνωσις",
+          "The data: съмѣрѥниѥ in lexicon.json, its Greek counts (ταπείνωσις 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.48@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:48"
+        ],
+        "date": "2026-12-22",
+        "hash": "dc08f60612c52017"
+      }
     },
     "L1d99f8ce82": {
       "short": "then",
@@ -385,7 +407,18 @@
     "L1e298bd137": {
       "short": "to fill",
       "more": "It renders Greek πίμπλημι and πληρόω. What fills is in the genitive: алчѫштѧѩ исплъни благъ, \"He hath filled the hungry with good things\" ([Luke 1:53](read:LUKE.1.53@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 315, испльнити, under пльнити (archive.org, handbuchderaltb00leskuoft, djvu text): to fill, with the genitive",
+          "The data: испльнити in lexicon.json, its Greek counts (πίμπλημι 20, πληρόω 11, γεμίζω 2, ἐμπίμπλημι 2, μεστός 1)",
+          "The data: the quotation matches what the app shows at LUKE.1.53@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:53"
+        ],
+        "date": "2026-12-22",
+        "hash": "aedb22d0aea6c436"
+      }
     },
     "L1e83de3a0d": {
       "short": "to lift up, to exalt",
@@ -510,7 +543,19 @@
     "L23f91c04b0": {
       "short": "lowly, humble",
       "more": "It renders Greek ταπεινός: възнесе съмѣренꙑѩ, \"exalted them of low degree\" ([Luke 1:52](read:LUKE.1.52@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 303 and p. 336, съмѣрѥнъ (archive.org, handbuchderaltb00leskuoft, djvu text): lowly, humble",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 938, съмѣрѥнъ (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): ταπεινός",
+          "The data: съмѣрѥнъ in lexicon.json, its Greek counts (ταπεινός 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.52@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:52"
+        ],
+        "date": "2026-12-22",
+        "hash": "05c64ba0964ec677"
+      }
     },
     "L24addd8122": {
       "short": "one; a certain",
@@ -543,7 +588,18 @@
     "L2569572f9d": {
       "short": "arm",
       "more": "It renders Greek βραχίων: мꙑшъцеѭ своеѭ, \"with his arm\" ([Luke 1:51](read:LUKE.1.51@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 387, мꙑшьца (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): βραχίων",
+          "The data: мꙑшьца in lexicon.json, its Greek counts (βραχίων 3)",
+          "The data: the quotation matches what the app shows at LUKE.1.51@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:51"
+        ],
+        "date": "2026-12-22",
+        "hash": "763c3ad17d256dde"
+      }
     },
     "L25ce1042f4": {
       "short": "to hunger, to be hungry",
@@ -564,7 +620,18 @@
     "L282ee900d4": {
       "short": "voice",
       "more": "It renders Greek φωνή: азъ гласъ въпиѭштаго, \"I am the voice of one crying\" ([John 1:23](read:JOHN.1.23@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 279, гласъ (archive.org, handbuchderaltb00leskuoft, djvu text): voice",
+          "The data: гласъ in lexicon.json, its Greek counts (φωνή 45, κραυγή 2)",
+          "The data: the quotation matches what the app shows at JOHN.1.23@zogr",
+          "King James Version (ebible.org, eng-kjv2006), John 1:23"
+        ],
+        "date": "2026-12-22",
+        "hash": "240e6078357fc111"
+      }
     },
     "L29a118e22a": {
       "short": "town, city",
@@ -720,12 +787,34 @@
     "L305364d98d": {
       "short": "throne, seat",
       "more": "It renders Greek θρόνος: съ прѣстолъ, \"from their seats\" ([Luke 1:52](read:LUKE.1.52@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 325, прѣстолъ (archive.org, handbuchderaltb00leskuoft, djvu text): throne",
+          "The data: прѣстолъ in lexicon.json, its Greek counts (θρόνος 10)",
+          "The data: the quotation matches what the app shows at LUKE.1.52@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:52"
+        ],
+        "date": "2026-12-22",
+        "hash": "2fa565b26614ef93"
+      }
     },
     "L322ae0f965": {
       "short": "from now on, henceforth",
       "more": "It renders Greek ἀπὸ τοῦ νῦν: отъ селѣ чловѣкꙑ бѫдеши ловѧ, \"from henceforth thou shalt catch men\" ([Luke 5:10](read:LUKE.5.10@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 312 and p. 330, отъселѣ (archive.org, handbuchderaltb00leskuoft, djvu text): from now on",
+          "The data: отъселѣ in lexicon.json, its Greek counts (ἀπό 6, ἀπάρτι 2, νῦν 1, οὐκέτι 1)",
+          "The data: the quotation matches what the app shows at LUKE.5.10@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 5:10"
+        ],
+        "date": "2026-12-22",
+        "hash": "d2888f132e4d089a"
+      }
     },
     "L323b5e4065": {
       "short": "to deliver up, to betray",
@@ -735,7 +824,18 @@
     "L324739935d": {
       "short": "to fear, to be afraid",
       "more": "It goes with сѧ, and renders Greek φοβέομαι: не бои сѧ, \"Fear not\" ([John 12:15](read:JOHN.12.15@marianus)). The one feared is in the genitive.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 269, боꙗти сѧ (archive.org, handbuchderaltb00leskuoft, djvu text): to fear, with the genitive",
+          "The data: боꙗти in lexicon.json, its Greek counts (φοβέω 37)",
+          "The data: the quotation matches what the app shows at JOHN.12.15@marianus",
+          "King James Version (ebible.org, eng-kjv2006), John 12:15"
+        ],
+        "date": "2026-12-22",
+        "hash": "a0639ef3061a29e8"
+      }
     },
     "L33488df6ca": {
       "short": "ninth",
@@ -1039,7 +1139,18 @@
     "L438555b032": {
       "short": "empty",
       "more": "It renders Greek κενός: отъпоусти тъштѧ, \"he hath sent empty away\" ([Luke 1:53](read:LUKE.1.53@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 341, тъщь (archive.org, handbuchderaltb00leskuoft, djvu text): empty",
+          "The data: тъщь in lexicon.json, its Greek counts (κενός 5)",
+          "The data: the quotation matches what the app shows at LUKE.1.53@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:53"
+        ],
+        "date": "2026-12-22",
+        "hash": "f3a93e4a4f345b7f"
+      }
     },
     "L43b5ca18ff": {
       "short": "oneself, himself, themselves",
@@ -1066,7 +1177,17 @@
     "L4519e28ece": {
       "short": "generation; nation, kind",
       "more": "It renders Greek γενεά, γένος and ἔθνος: вьси роди, \"all generations\" ([Luke 1:48](read:LUKE.1.48@marianus)); отъ вьсѣкого рода, \"of every kind\" ([Matthew 13:47](read:MATT.13.47@marianus)); родъ твои, \"Thine own nation\" ([John 18:35](read:JOHN.18.35@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the word renders γενεά 35 times, γένος 3 times, ἔθνος once; the three quotations stand so in Marianus at Luke 1:48, Matthew 13:47 and John 18:35",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 328, родъ (archive.org, handbuchderaltb00leskuoft, djvu text): birth; generation, kin, γένος",
+          "King James Version (ebible.org, eng-kjv2006, verse text), Luke 1:48, Matthew 13:47, John 18:35: the three English quotations are word for word"
+        ],
+        "date": "2026-12-22",
+        "hash": "ff031be2f0ded6c2"
+      }
     },
     "L45dfbcd884": {
       "short": "let; that, so that",
@@ -1087,7 +1208,18 @@
     "L468797ce9a": {
       "short": "saviour",
       "more": "It renders Greek σωτήρ: роди сѧ вамъ дьнесь съпасъ, \"unto you is born this day … a Saviour\" ([Luke 2:11](read:LUKE.2.11@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 337, съпасъ (archive.org, handbuchderaltb00leskuoft, djvu text): saviour, σωτήρ",
+          "The data: съпасъ in lexicon.json, its Greek counts (σωτήρ 4)",
+          "The data: the quotation matches what the app shows at LUKE.2.11@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 2:11"
+        ],
+        "date": "2026-12-22",
+        "hash": "3575881985d7edfa"
+      }
     },
     "L470106d612": {
       "short": "much, many",
@@ -1432,7 +1564,18 @@
     "L5b7cc633ad": {
       "short": "to magnify, to make great",
       "more": "It renders Greek μεγαλύνω: величитъ доуша моꙗ господа, \"My soul doth magnify the Lord\" ([Luke 1:46](read:LUKE.1.46@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 60, величити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): μεγαλύνειν",
+          "The data: величити in lexicon.json, its Greek counts (μεγαλύνω 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.46@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:46"
+        ],
+        "date": "2026-12-22",
+        "hash": "9569beb45b34c1dd"
+      }
     },
     "L5be760b3f6": {
       "short": "suddenly",
@@ -1484,7 +1627,18 @@
     "L603eb74b4e": {
       "short": "seed; offspring",
       "more": "It renders Greek σπέρμα and σπόρος: чловѣкъ въмѣтаатъ сѣмѧ, \"a man should cast seed\" ([Mark 4:26](read:MARK.4.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 337, сѣмѧ (archive.org, handbuchderaltb00leskuoft, djvu text): seed, σπέρμα",
+          "The data: сѣмѧ in lexicon.json, its Greek counts (σπέρμα 18, σπόρος 6)",
+          "The data: the quotation matches what the app shows at MARK.4.26@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Mark 4:26"
+        ],
+        "date": "2026-12-22",
+        "hash": "ba68278f8bff1d64"
+      }
     },
     "L617e04cfa6": {
       "short": "to comfort",
@@ -2026,7 +2180,18 @@
     "L7ffa4126b2": {
       "short": "to call blessed",
       "more": "It renders Greek μακαρίζω: блажѧтъ мѧ вьси роди, \"all generations shall call me blessed\" ([Luke 1:48](read:LUKE.1.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 30, блажити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): μακαρίζειν",
+          "The data: блажити in lexicon.json, its Greek counts (μακαρίζω 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.48@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:48"
+        ],
+        "date": "2026-12-22",
+        "hash": "fda29d32bf69334a"
+      }
     },
     "L8063145f4f": {
       "short": "to send",
@@ -2113,7 +2278,18 @@
     "L8620f19167": {
       "short": "strength, power",
       "more": "It renders Greek κράτος: сътвори дръжавѫ, \"He hath shewed strength\" ([Luke 1:51](read:LUKE.1.51@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 284, дрьжава (archive.org, handbuchderaltb00leskuoft, djvu text): power, rule",
+          "The data: дрьжава in lexicon.json, its Greek counts (κράτος 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.51@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:51"
+        ],
+        "date": "2026-12-22",
+        "hash": "a8b61c73f27231a5"
+      }
     },
     "L8673eac17e": {
       "short": "to weep, to mourn",
@@ -2384,7 +2560,18 @@
     "L9a7925bebd": {
       "short": "to look upon, to regard",
       "more": "It renders Greek ἐπιβλέπω and ἐφοράω: призърѣ на съмѣрение рабꙑ своеѩ, \"he hath regarded the low estate of his handmaiden\" ([Luke 1:48](read:LUKE.1.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, призьрѣти (archive.org, handbuchderaltb00leskuoft, djvu text): to look at, ἐπιβλέπω",
+          "The data: призьрѣти in lexicon.json, its Greek counts (ἐπιβλέπω 3, ἐφοράω 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.48@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:48"
+        ],
+        "date": "2026-12-22",
+        "hash": "0e4d99d1312ea519"
+      }
     },
     "L9c50975d2e": {
       "short": "to make peace",
@@ -2434,7 +2621,18 @@
     "L9e9e3b3dd9": {
       "short": "to put down, to cast down",
       "more": "It renders Greek καθαιρέω: низъложи силънꙑѩ съ прѣстолъ, \"He hath put down the mighty from their seats\" ([Luke 1:52](read:LUKE.1.52@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 450, низъложити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): καθαιρεῖν",
+          "The data: низъложити in lexicon.json, its Greek counts (καθαιρέω 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.52@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:52"
+        ],
+        "date": "2026-12-22",
+        "hash": "145e1d9fc09e88ed"
+      }
     },
     "L9f9c4ed21d": {
       "short": "to find",
@@ -2468,7 +2666,18 @@
     "La12096d4dd": {
       "short": "to scatter; to waste",
       "more": "It renders Greek διασκορπίζω: расточи имѣние свое, \"wasted his substance\" ([Luke 15:13](read:LUKE.15.13@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 339, расточити, under точити (archive.org, handbuchderaltb00leskuoft, djvu text): to scatter, to squander",
+          "The data: расточити in lexicon.json, its Greek counts (διασκορπίζω 6)",
+          "The data: the quotation matches what the app shows at LUKE.15.13@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 15:13"
+        ],
+        "date": "2026-12-22",
+        "hash": "08c265bc1906770b"
+      }
     },
     "La174d7da43": {
       "short": "to lie, to speak falsely",
@@ -2505,7 +2714,18 @@
     "La1fb07104c": {
       "short": "female servant, handmaid",
       "more": "It renders Greek δούλη and παιδίσκη: рабꙑ своеѩ, \"of his handmaiden\" ([Luke 1:48](read:LUKE.1.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 766, раба (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): δούλη, παιδίσκη",
+          "The data: раба in lexicon.json, its Greek counts (δούλη 4, παιδίσκη 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.48@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:48"
+        ],
+        "date": "2026-12-22",
+        "hash": "56977907924203e0"
+      }
     },
     "La21a461f55": {
       "short": "with; from, down from",
@@ -2672,7 +2892,18 @@
     "Lada928bf76": {
       "short": "proud",
       "more": "It renders Greek ὑπερήφανος: растачи гръдꙑѩ, \"he hath scattered the proud\" ([Luke 1:51](read:LUKE.1.51@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 281, гръдъ (archive.org, handbuchderaltb00leskuoft, djvu text): proud",
+          "The data: гръдъ in lexicon.json, its Greek counts (ὑπερήφανος 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.51@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:51"
+        ],
+        "date": "2026-12-22",
+        "hash": "bb30ed5c491a104d"
+      }
     },
     "Laf3b538c3b": {
       "short": "robber, extortioner",
@@ -2997,7 +3228,18 @@
     "Lc5df6de544": {
       "short": "to remember",
       "more": "It renders Greek μιμνῄσκομαι: Помѩни нъи господи, \"Remember us, O Lord\" ([Psalm 105:4](read:PS.105.4@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 318, помѧнѫти (archive.org, handbuchderaltb00leskuoft, djvu text): to remember, μιμνῄσκομαι",
+          "The data: помѧнѫти in lexicon.json, its Greek counts (μιμνῄσκω 13, ἀναμιμνῄσκω 2, ὑπομιμνῄσκω 1)",
+          "The data: the quotation matches what the app shows at PS.105.4@psal-sin",
+          "Brenton's Septuagint (ebible.org, eng-Brenton), Psalm 105:4"
+        ],
+        "date": "2026-12-22",
+        "hash": "e2a6e5ac94a9eeff"
+      }
     },
     "Lc75bb5b6d0": {
       "short": "peace",
@@ -3064,7 +3306,18 @@
     "Lca3fd86928": {
       "short": "good",
       "more": "It renders Greek ἀγαθός and χρηστός: никтоже благъ, \"there is none good\" ([Matthew 19:17](read:MATT.19.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 268, благъ (archive.org, handbuchderaltb00leskuoft, djvu text): good",
+          "The data: благъ in lexicon.json, its Greek counts (ἀγαθός 31, χρηστός 3)",
+          "The data: the quotation matches what the app shows at MATT.19.17@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 19:17"
+        ],
+        "date": "2026-12-22",
+        "hash": "299ef93c536df48a"
+      }
     },
     "Lca60f9bbee": {
       "short": "debt",
@@ -3130,7 +3383,18 @@
     "Lcdd29fc535": {
       "short": "thought, mind",
       "more": "It renders Greek διάνοια and ἐνθύμησις: мꙑсли ихъ, \"their thoughts\" ([Matthew 12:25](read:MATT.12.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 303, мꙑсль (archive.org, handbuchderaltb00leskuoft, djvu text): thought",
+          "The data: мꙑсль in lexicon.json, its Greek counts (διάνοια 3, ἐνθύμησις 2, ἰσχύς 1)",
+          "The data: the quotation matches what the app shows at MATT.12.25@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 12:25"
+        ],
+        "date": "2026-12-22",
+        "hash": "c230d54ef322b440"
+      }
     },
     "Lcf690f9799": {
       "short": "to live, to dwell",
@@ -3140,7 +3404,19 @@
     "Ld004e59d27": {
       "short": "greatness",
       "more": "It renders Greek μεγαλειότης. In the plural it is \"great things\", for μεγαλεῖα: сътвори мьнѣ величьꙗ, \"hath done to me great things\" ([Luke 1:49](read:LUKE.1.49@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 271, величиѥ (archive.org, handbuchderaltb00leskuoft, djvu text): greatness",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 60, величиѥ (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): μέγεθος, μεγαλεῖον",
+          "The data: величиѥ in lexicon.json, its Greek counts (μέγας 2, μεγαλειότης 1)",
+          "The data: the quotation matches what the app shows at LUKE.1.49@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:49"
+        ],
+        "date": "2026-12-22",
+        "hash": "2e1b5dd1444305a3"
+      }
     },
     "Ld04d409d3f": {
       "short": "to pray",
@@ -3244,7 +3520,18 @@
     "Ld7b4ab6479": {
       "short": "to rejoice",
       "more": "It goes with сѧ, and renders Greek χαίρω and ἀγαλλιάω: въздрадова сѧ доухъ мои, \"my spirit hath rejoiced\" ([Luke 1:47](read:LUKE.1.47@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 326, въздрадовати сѧ (archive.org, handbuchderaltb00leskuoft, djvu text): to rejoice",
+          "The data: въздрадовати in lexicon.json, its Greek counts (χαίρω 11, ἀγαλλιάω 4)",
+          "The data: the quotation matches what the app shows at LUKE.1.47@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:47"
+        ],
+        "date": "2026-12-22",
+        "hash": "ae227d04910e5309"
+      }
     },
     "Ld84e28431e": {
       "short": "thy, thine (of one person)",
@@ -3334,7 +3621,19 @@
     "Le1316b99c9": {
       "short": "with сѧ, to be rich",
       "more": "It renders Greek πλουτέω: богатѧштѧѩ сѧ, \"the rich\" ([Luke 1:53](read:LUKE.1.53@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-65), p. 34, богатити (archive.org, miklosic-lexicon-palaeoslovenico-graeco-latinum, page image): πλουτίζειν, to make rich, so with сѧ to be rich",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 268, богатъ and богатѣти (archive.org, handbuchderaltb00leskuoft, djvu text): rich, to be rich",
+          "The data: богатити in lexicon.json, its Greek counts (πλουτέω 2)",
+          "The data: the quotation matches what the app shows at LUKE.1.53@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:53"
+        ],
+        "date": "2026-12-22",
+        "hash": "375b4a4f265e40a1"
+      }
     },
     "Le151456374": {
       "short": "on, onto, to; against",
@@ -3514,7 +3813,18 @@
     "Leb47aab9ca": {
       "short": "servant; boy",
       "more": "It renders Greek παῖς, which means both: се отрокъ мои, \"Behold my servant\" ([Matthew 12:18](read:MATT.12.18@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 312, отрокъ (archive.org, handbuchderaltb00leskuoft, djvu text): child, and παῖς as servant",
+          "The data: отрокъ in lexicon.json, its Greek counts (παῖς 17)",
+          "The data: the quotation matches what the app shows at MATT.12.18@zogr",
+          "King James Version (ebible.org, eng-kjv2006), Matthew 12:18"
+        ],
+        "date": "2026-12-22",
+        "hash": "53628edf5d08999f"
+      }
     },
     "Leb67a23259": {
       "short": "to see",
@@ -3716,7 +4026,18 @@
     "Lf610737e58": {
       "short": "mighty, strong",
       "more": "It renders Greek δυνατός and δυνάστης: силенъ дѣломь и словомь, \"mighty in deed and word\" ([Luke 24:19](read:LUKE.24.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 330, сильнъ (archive.org, handbuchderaltb00leskuoft, djvu text): strong",
+          "The data: сильнъ in lexicon.json, its Greek counts (δυνατός 4, δυνάστης 2)",
+          "The data: the quotation matches what the app shows at LUKE.24.19@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 24:19"
+        ],
+        "date": "2026-12-22",
+        "hash": "24796c49bc245597"
+      }
     },
     "Lf8cafb3243": {
       "short": "to praise",
@@ -3784,7 +4105,18 @@
     "Lfdef77d170": {
       "short": "holy",
       "more": "It renders Greek ἅγιος: свѧто имѧ его, \"holy is his name\" ([Luke 1:49](read:LUKE.1.49@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 330, свѧтъ (archive.org, handbuchderaltb00leskuoft, djvu text): holy, ἅγιος",
+          "The data: свѧтъ in lexicon.json, its Greek counts (ἅγιος 45)",
+          "The data: the quotation matches what the app shows at LUKE.1.49@marianus",
+          "King James Version (ebible.org, eng-kjv2006), Luke 1:49"
+        ],
+        "date": "2026-12-22",
+        "hash": "ca22c4a07345935c"
+      }
     },
     "Lfe24ff71ee": {
       "short": "to believe",
