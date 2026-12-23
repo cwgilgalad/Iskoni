@@ -9,6 +9,7 @@ import { hasData, wording } from "./helpers";
 
 const FATHER = "L18ab257755"; // отьць
 const LORD = "Lab8811847c"; // господь
+const OUR = "Ld9ea5f9060"; // нашь
 const VOCATIVE = { case: "vocative", number: "singular" };
 const ai = { by: "ai", refs: ["a published grammar"], date: "2026-12-15", hash: "0000000000000000" };
 const verse9 = (mark?: string[]) => ({ c: "MATT 6", from: 9, ms: "zogr", ...(mark ? { mark } : {}) });
@@ -142,6 +143,16 @@ test.skipIf(!hasData)("a grammar exercise needs one word marked", () => {
     "chapter 3, form-of-father: needs one word marked, not 2",
     "chapter 3, check-form: needs one word marked, not 0",
   ]);
+});
+
+test.skipIf(!hasData)("an item puts into review a word its passage marks", () => {
+  const ch = clean();
+  item(ch, "check-form").review = { l: LORD };
+  expect(problems(ch)).toEqual([`chapter 3, check-form: господь (${LORD}) joins review, but the passage marks Отьче (zogr:3523813)`]);
+  item(ch, "check-form").review = { c: "MATT 6", t: "zogr:3523814" };
+  expect(problems(ch)).toEqual([`chapter 3, check-form: нашь (${OUR}) joins review, but the passage marks Отьче (zogr:3523813)`]);
+  item(ch, "check-form").review = { l: FATHER };
+  expect(problems(ch)).toEqual([]);
 });
 
 test.skipIf(!hasData)("a find exercise that misses a word that fits is reported", () => {

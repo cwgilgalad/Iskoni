@@ -420,10 +420,19 @@ export function checkChapter(ch: CourseChapter, d: CheckData): string[] {
     }
 
     const review = e.review;
-    if (review && "l" in review) lemma(review.l, say);
-    else if (review) {
+    let joins: string | undefined; // the dictionary word a miss puts into review
+    if (review && "l" in review) {
+      lemma(review.l, say);
+      joins = review.l;
+    } else if (review) {
       const w = token(review.c, review.t, say);
       if (w && !Object.hasOwn(d.lexicon.entries, w.l)) say(`the dictionary word of ${review.t} isn't in the lexicon`);
+      joins = w?.l;
+    }
+    // a question about a marked word reviews that word, not one that looks like it in the data
+    const marks = shown?.words.filter((w) => e.show?.mark?.includes(w.id)) ?? [];
+    if (joins && Object.hasOwn(d.lexicon.entries, joins) && marks.length && !marks.some((w) => w.l === joins)) {
+      say(`${d.lexicon.entries[joins].lemma} (${joins}) joins review, but the passage marks ${marks.map(named).join(", ")}`);
     }
   };
 
