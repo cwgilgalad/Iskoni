@@ -204,7 +204,7 @@ form	lemma	morph	expansion	source	count	status
 бꙑⷭ҇			бꙑстъ		9	draft
 виногⷬ҇да	виноградъ	-s---mg--i	винограда		1	corpus
 виногⷬ҇дъ	виноградъ	-s---ma--i	виноградъ		1	corpus
-влдⷦ҇мъ	владꙑка	-p---md--i	владыкамъ	supr	1	corpus
+влдⷦ҇мъ	владꙑка	-p---md--i	владꙑкамъ	supr	1	corpus
 вл҃ко	владꙑка	-s---mv--i	владꙑко	supr	1	corpus
 възгл҃етъ	възглаголати	3spia----i	въꙁглагол҄етъ	supr	2	corpus
 възгл҃ѫ	възглаголати	1spia----i	възглаголаѫ		1	rule
@@ -264,7 +264,7 @@ form	lemma	morph	expansion	source	count	status
 гл҃ѭщимъ			глаголѭщимъ		1	draft
 гл҃ѭщіихъ			глаголѭщіихъ		1	draft
 гл҃ѭщѩѩщѩѩ	глаголати	-pppapa-wi	глаголаѭщѩѩщѩѩ		1	rule
-гл҃ꙑ	глаголъ	-p---ma--i	глаголы	supr	3	corpus
+гл҃ꙑ	глаголъ	-p---ma--i	глаголꙑ	supr	3	corpus
 гм҃ъ	господь	-s---mi--i	господмъ		5	rule
 гм҃ь	господь	-s---mi--i	господмь		3	rule
 гн҃е	господьнь	-s---napsi	господьне		10	rule
@@ -437,7 +437,7 @@ form	lemma	morph	expansion	source	count	status
 г҃л҄ѭштоумоу			глагол҄ѭштоумоу		1	draft
 г҃л҄ѭштю			глагол҄ѭштю		2	draft
 г҃л҄ѭштѧ			глагол҄ѭштѧ		1	draft
-г҃лꙑ	глаголъ	-p---ma--i	глаголы	supr	11	corpus
+г҃лꙑ	глаголъ	-p---ma--i	глаголꙑ	supr	11	corpus
 г҃ма	господинъ	-d---md--i	господинма		1	rule
 г҃мь	господь	-s---mi--i	господмь		5	rule
 г҃на	господинъ	-s---mg--i	господина		1	rule
@@ -860,7 +860,7 @@ form	lemma	morph	expansion	source	count	status
 пъсл҃мъ	псалъмъ	-s---mn--i	пъсаломъ		1	corpus
 пъс҃лмъ	псалъмъ	-s---mn--i	пъсаломъ		3	corpus
 пъ҃лмъ	псалъмъ	-s---mn--i	пъсаломъ		1	corpus
-п҃огꙑбнетъ	погꙑбнѫти	3spia----i	погыбʼнетъ	supr	1	corpus
+п҃огꙑбнетъ	погꙑбнѫти	3spia----i	погꙑбʼнетъ	supr	1	corpus
 п҃рк	пророкъ	-s---ma--i	пророкъ	supr	1	corpus
 п҃рка	пророкъ	-s---mg--i	пророка		6	corpus
 п҃ркмъ	пророкъ	-p---md--i	пророкомъ	supr	2	corpus

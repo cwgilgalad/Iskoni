@@ -75,6 +75,17 @@ def test_other_manuscripts_fill_in_after_the_texts_own_spellings():
     assert (rows["ѡ҃че"].expansion, rows["ѡ҃че"].source) == ("отьче", "")   # its own comes first
 
 
+def test_a_spelling_from_a_text_that_writes_ы_is_given_ꙑ():
+    toks = [tok(1, "г҃лꙑ", "глаголъ", "Nb", "-p---ma--i"),
+            tok(2, "влдⷦ҇мъ", "владꙑка", "Nb", "-p---md--i"),
+            tok(3, "бж҃ы", "божии", "A-", "-s---mlpsi")]
+    more = [("глаголы", "глаголъ", "-p---ma--i"), ("владыкамъ", "владꙑка", "-p---md--i"),
+            ("божы", "божии", "-s---mlpsi")]
+    rows = {r.form: r.expansion for r in build_old_rows(toks, {"supr": more})}
+    assert rows["г҃лꙑ"] == "глаголꙑ" and rows["влдⷦ҇мъ"] == "владꙑкамъ"
+    assert rows["бж҃ы"] == "божы"                      # the manuscript itself has ы
+
+
 def test_todays_rows_are_proposals_with_the_fewest_letters_added():
     rows = {r.form: r for r in build_elis_rows(verses(
         "гдⷭ҇ь гдⷭ҇ь го́рдость го́рдость го́рдость госпо́дь",
@@ -280,6 +291,13 @@ def test_the_old_table_gives_each_word_its_own_grammar(repo_root):
     assert written("да҃въ", "давꙑдовъ", "-s---mnpsi")[0] != "дадовъ"         # MATT 12.23
     assert written("г҃лаше", "глаголати", "3siia----i")[0] != "глааше"
     assert written("б҃гви", "благословити", "3saia----i") is None           # MARK 6.41 is not богови
+
+
+def test_a_reading_form_has_ы_only_where_the_manuscript_does(repo_root):
+    # A word not in the table is read as the manuscript spells it, so the table covers every word.
+    table = AbbrevTable.load(repo_root / "data-src/treebank/abbreviations.tsv")
+    assert [(r.form, r.expansion) for r in table.rows()
+            if "ы" in r.expansion and "ы" not in r.form] == []
 
 
 @pytest.mark.sources

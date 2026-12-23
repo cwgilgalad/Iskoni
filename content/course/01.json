@@ -303,6 +303,9 @@
         "p": "The names are old words: азъ means \"I\", добро \"good\", слово \"word\". They come from lists of the letters copied from the 11th century on, which vary a little. Manuscript spelling, a switch away in the reader, shows a few letters in other shapes, such as ꙇ for и."
       },
       {
+        "p": "Today's text has one letter more: **й**, *i kratkoye* (\"short i\"), the y of *boy*. The manuscripts nearly always write plain и for it: свои, \"his\", is today's сво́й. Today's text also writes three of these letters in a second shape, said the same: є for е, as in є҆сѝ, \"you are\", ѻ for о and ᲂу for оу."
+      },
+      {
         "h": "Letters modern Russian lacks"
       },
       {
@@ -348,32 +351,19 @@
     "checked": {
       "by": "ai",
       "refs": [
-        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 with notes *, ** and *** (azbyka.ru, load-chapter/25457/0): ѣ is [е], ы [ы], ѳ [ф], ѯ [кс] and г [г]; ю is named ю; ѵ is [в] after а or е and [и] elsewhere; ъ and ь have no sound of their own and mark the consonant before them as hard or soft",
-        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 2 and exercises 1.2, 1.4 and 1.10 (azbyka.ru, load-chapter/25457/0): е, є and ѣ are read alike, as are ф and ѳ, and в and ѵ; ѵ is в in па́ѵелъ and є҆ѵа́ггелїе",
-        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1 (azbyka.ru, load-chapter/25457/0): ѧ is named юс малый, ꙗ я, і и, оу ук, ѡ омега, ъ ер, ь ерь and ы еры, so the lesson's names for the letters today's text has, little yus among them, are church names; ѿ counts as a letter of its own, от",
-        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, on ѣ (azbyka.ru, load-chapter/25457/0): in western Ukraine a stressed ѣ is read as и in ordinary church texts, so readers elsewhere say some letters their own way",
-        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Надстрочные знаки, 1. Знаки ударения (azbyka.ru, load-chapter/25457/0): Church Slavonic marks the stress with three signs taken from Greek, which don't change how a word is said; the first manuscript with stress marks is the Chudov New Testament of the mid-14th c.",
-        "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Правила чтения (azbyka.ru, load-chapter/25457/0): no vowel is reduced and every word is said as written; ши and шы are both read [шы], and щи and щы both [щи], so ш is hard and щ soft",
-        "Плетнева and Кравецкий, Церковнославянский язык, Грамматический справочник, Орфография §§3–6 (azbyka.ru, load-chapter/25457/0): ї before vowels and й, and also for Greek ι, ει and οι and in вїно̀ and мі́ръ, \"world\"; ѡ in ꙗ҆́кѡ, in words from Greek and in some endings, and ѿ as prefix and preposition; ᲂу at the start of a word and ꙋ inside or at the end; ꙗ at the start and ѧ inside or at the end, but for ѧ҆зы́къ and the pronoun ѧ҆̀",
-        "Изотов, Старославянский и церковнославянский языки (2001), letter table pp. 15–16 (fonetika.philol.msu.ru, PDF): ж, ш and ц soft in the old language and hard in church reading; щ old [шт’], church щ; ꙑ is ы in both; ѣ old [’а], church like е; ѳ old [ф] or [т], church [ф]; the church name of ю is ю",
-        "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения pp. 17–21 (fonetika.philol.msu.ru, PDF): the old sounds can't be known for certain (p. 17); vowels are said clearly, stressed or not (§1 p. 17); [ц], [ж] and [ш] were soft in Old Church Slavonic and are hard in Church Slavonic (§2 p. 18); church ѣ is read like е (§5 p. 19); ѵ is [в] after а and е, else [и] (§9 p. 20); ѳ is [ф], at times [т] (§12 p. 21); щ was [шт’] and is a long soft [ш’] in Church Slavonic, as in Russian (§14 p. 21)",
-        "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §15 pp. 21–22 (fonetika.philol.msu.ru, PDF): Church Slavonic marks the stress with three signs, while the old texts usually don't mark it at all",
-        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§1, 2.9, 6.3, 7 and 8 (azbyka.ru): ю is named ю; ѵ is said в after а and е, else и; о is never said as а; ѳ is said as ф; ж and ш are hard and щ and ч soft today, while ц was soft only in the old language",
-        "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §6.4 (azbyka.ru): still prescribes the voiced fricative г for church reading, which bears out \"some readers still do\"",
-        "Православная энциклопедия, s.v. Г (pravenc.ru/text/161185.html): the fricative [γ] was the Church Slavonic norm until the early 20th c., and some Old Believers keep it to this day; today's Church Slavonic г is [г]",
-        "Православная энциклопедия, s.v. Библия. IV. Переводы, the Slavonic translation (pravenc.ru/text/209473.html): the last revision was finished in 1750 and the edition came out at the end of 1751, with a second edition in 1756; it is called the Elizabeth Bible",
-        "Православная энциклопедия, s.v. Елизавета Петровна (pravenc.ru/text/189799.html): the Elizabeth Bible came out at the end of 1751, and its first copy was presented to the empress on her birthday",
-        "Leskien, Handbuch (1922), §1 p. 3 and letter table p. 5 (archive.org, handbuchderaltb00leskuoft, page images): letters taken straight from Greek had the Greek sound of the time, and ѳ is Greek ϑ, which leaves th as one possible old sound beside Изотов's f and t",
-        "Leskien, Handbuch (1922), §2 p. 5 (archive.org, handbuchderaltb00leskuoft, page images): the exact sound of ꙑ can't be determined, so its old sound is rightly hedged",
-        "Leskien, Handbuch (1922), §9 pp. 10–11 (archive.org, handbuchderaltb00leskuoft, djvu text): the manuscripts set no accent marks, so the stress of words isn't handed down and can't be inferred with certainty",
-        "The data: today's text is elis, which data-src/public/texts.toml calls the Elizabeth Bible, the Church Slavonic Bible in its 1751 revision; the reader loads it from ponomar/elis (app/src/lib/today.ts) and labels its line Elizabeth Bible (1751) (app/src/islands/Row.tsx); content/story.json has the section elizabeth, ai-checked, which says this is the text the app shows as today's text, so the link story:elizabeth resolves",
-        "The data: in the Elizabeth Bible's 88,249 words ѥ, ѫ, ѩ, ѭ and ꙉ never appear and ꙑ is always written ы, while every other letter of the table appears, so the five letters given scholars' names are the ones it lacks",
-        "The data: the Elizabeth Bible's ѻ҆́чїю, но, бꙋ́ди, мнѣ̀ and грѣ́шникꙋ (LUKE.18.13:8, :12, :19, :20, :21), whose accents and letters give BOO-dee, mnye and GRYESH-nee-koo; ꙗ҆́кѡ 1,350 times and Ꙗ҆́кѡ 117, ѿ 1,880 times, and ѱало́мъ in the Psalms; Marianus мѵро (4 times)",
-        "The data: in the Elizabeth Bible і or ї stands before a vowel or й 5,883 times, before another consonant 688 times (in words and names that came through Greek, and in мі́ръ and вїно̀ with their kin) and at the end of a word 22 times (in Semitic words that came through Greek, such as равві̀), so the lesson gives the main rule, as Плетнева and Кравецкий do",
-        "The data: 64,403 of the Elizabeth Bible's 88,249 words carry a stress mark, and the rest are 19,368 words of one syllable, 4,459 words under a titlo and the prepositions предо, и҆зо and подо (19 times); the old texts' 99,735 words carry one such mark in all"
+        "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §10 p. 20 (fonetika.philol.msu.ru, PDF): the old texts write the vowel [и] and the consonant [й] with the same letters, and Church Slavonic has a letter of its own, й, for the consonant",
+        "Изотов (2001), letter table pp. 15-16 and Правила чтения §§1-14 pp. 17-21 (fonetika.philol.msu.ru, PDF): letter names, old and church sounds; §3 p. 18 on ᲂу and ꙋ; §§7-8 p. 20 on ѻ and є as shapes of о and е",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, introduction and §§1, 2, 6, 7 and 8 (azbyka.ru): й is named и краткое or йот, and came into use in the 14th century; є, ѻ and ᲂу are chosen by place in the word",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблицы 1-3 (azbyka.ru, load-chapter/25457/0): е and є, о and ѻ have one sound each, ᲂу is said [у]; є҆сѝ is the 2nd person singular of бы́ти",
+        "Плетнева and Кравецкий, Грамматический справочник, Орфография §§1, 3-6, and Правила чтения (azbyka.ru, load-chapter/25457/0): when є, ѻ, ᲂу and ꙋ are written",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§1-3 pp. 5-7 (archive.org, handbuchderaltb00leskuoft, djvu text): neither old alphabet has a sign for j, and и after a vowel is read with j",
+        "Православная энциклопедия, s.v. Кириллица (pravenc.ru/text/1840455.html): й is и with the sign краткая above it",
+        "The app's data: й stands in 12 of the old texts' 99,735 words, all in Codex Marianus and only in the scribe's spelling, and 2,956 times in today's text; of 991 linked words that end in й today and differ only in marks or sound, 988 end in и in the reading spelling",
+        "The app's data: Marianus свои (marianus:598870, Luke 18:14) is linked to сво́й (LUKE.18.14:9), King James Version 'his'; today's text has є҆сѝ 534 times, є 5,762, ѻ 1,119 and ᲂу 2,111 times",
+        "The released v1.0 of content/course/01.json: every other block, the guide, the forms, the exercises and the check are word for word the same; they agree with the new paragraph, and so does the accents note in content/differences/common.json"
       ],
-      "date": "2026-12-19",
-      "hash": "5a43495e8bca3fe3"
+      "date": "2026-12-22",
+      "hash": "a2dece8343e551a6"
     }
   },
   "guide": [

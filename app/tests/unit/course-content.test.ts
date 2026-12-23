@@ -53,6 +53,25 @@ test.skipIf(!hasData)("the course's words cover chapters 1 to 30", () => {
   expect(Object.keys(words.chapters).map(Number).sort((a, b) => a - b)).toEqual(Array.from({ length: 30 }, (_, i) => i + 1));
 });
 
+test.skipIf(!hasData)("chapter 1 names every letter of today's alphabet that the readings use", () => {
+  // Letters without their marks: й is a letter of its own, and ѽ is ѡ with a mark drawn on it.
+  const letters = (s: string) => new Set(s.toLowerCase().normalize("NFD").replace(/и\u0306/g, "й").replace(/ѽ/g, "ѡ").replace(/\p{M}/gu, "").match(/\p{L}/gu));
+  const lesson = JSON.stringify(read(new URL("01.json", COURSE)).lesson.blocks);
+  const taught = letters(lesson);
+  const missing = new Map<string, string>();
+  for (const chapter of read(new URL("outline.json", COURSE)).chapters) {
+    for (const { chapter: ref, from, to } of chapter.readings) {
+      const [book, n] = ref.split(" ");
+      const today = readData<{ units: { refs: string[]; w: { f: string }[] }[] }>(`ponomar/elis/${book}/${n}.json`);
+      for (const unit of today?.units ?? []) {
+        if (!unit.refs.some((r) => { const v = Number(r.split(".")[1]); return v >= from && v <= to; })) continue;
+        for (const w of unit.w) for (const c of letters(w.f)) if (!taught.has(c) && !missing.has(c)) missing.set(c, `${c} in ${w.f}, ${unit.refs[0]}`);
+      }
+    }
+  }
+  expect([...missing.values()]).toEqual([]);
+});
+
 test("the end-to-end fixtures pass the same checks", () => {
   const names = jsonFiles(FIXTURES);
   expect(names.length).toBeGreaterThan(0);

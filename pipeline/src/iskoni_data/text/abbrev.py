@@ -364,6 +364,11 @@ def load_shortened(path: Path) -> frozenset[str]:
     return frozenset(found)
 
 
+def _with_the_old_yery(form: str, full: str) -> str:
+    """`full` with ꙑ for the ы that some editions print, unless the manuscript form has ы too."""
+    return full if "ы" in form else full.replace("ы", "ꙑ")
+
+
 def build_old_rows(tokens: Iterable[OldToken],
                    more: Mapping[str, Iterable[tuple[str, str, str]]] | None = None,
                    shortened: Collection[str] = frozenset()) -> list[AbbrevRow]:
@@ -401,7 +406,8 @@ def build_old_rows(tokens: Iterable[OldToken],
     for (form, lemma, morph), n in sorted(abbreviated.items()):
         for source, full in (("", own), *others.items()):
             if found := full.candidates(form, lemma, morph):
-                rows.append(AbbrevRow(form, found[0][0], n, "corpus", lemma, morph, source))
+                rows.append(AbbrevRow(form, _with_the_old_yery(form, found[0][0]), n, "corpus",
+                                      lemma, morph, source))
                 break
         else:
             pos = _best(poses[form, lemma, morph])
