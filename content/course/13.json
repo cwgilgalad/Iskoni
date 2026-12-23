@@ -795,7 +795,7 @@
     {
       "id": "check-shineth",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does свьтитъ сѧ tell you by its ending?",
       "show": {
         "c": "JOHN 1",
@@ -822,7 +822,17 @@
           "text": "They shine, in the present.",
           "why": "\"They\" would have a nasal vowel, -ѧтъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:5 in Zographensis: 3561508 свьтитъ is tagged 3rd person singular present, with φαίνει beside it; обьѩтъ is tagged as an aorist, and is the only past form in the verse",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§86–87 pp. 117–119, the endings of the present, with the nasal vowel of the 3rd plural; Glossar p. 329, s.v. свьтѣти сѧ, and p. 351, s.v. обѧти, under ꙗти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:5"
+        ],
+        "date": "2026-12-23",
+        "hash": "f1c6c5aa9f044f28"
+      }
     },
     {
       "id": "check-eat",

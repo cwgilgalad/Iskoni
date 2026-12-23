@@ -4,17 +4,50 @@
     "L0045e11e77": {
       "short": "grace",
       "more": "It renders Greek χάρις: Благодѣть въз благодѣть, \"grace for grace\" ([John 1:16](read:JOHN.1.16@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 267, s.v. благодѣть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: χάρις, 4 times",
+          "The data: the quotation matches what the app shows at JOHN.1.16@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:16"
+        ],
+        "date": "2026-12-23",
+        "hash": "e30da1e01584c054"
+      }
     },
     "L004e8cf72b": {
       "short": "fulness",
       "more": "It renders Greek πλήρωμα: отъ исплънениꙗ его, \"of his fulness\" ([John 1:16](read:JOHN.1.16@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 292, s.v. исплънениѥ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: πλήρωμα, 2 times",
+          "The data: the quotation matches what the app shows at JOHN.1.16@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:16"
+        ],
+        "date": "2026-12-23",
+        "hash": "62839ff06f074aa9"
+      }
     },
     "L01b07d885b": {
       "short": "blood",
       "more": "It renders Greek αἷμα: плъть и крвъ, \"flesh and blood\" ([Matthew 16:17](read:MATT.16.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 297, s.v. кръвь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: αἷμα, 31 times",
+          "The data: the quotation matches what the app shows at MATT.16.17@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 16:17"
+        ],
+        "date": "2026-12-23",
+        "hash": "3edc6c0980508072"
+      }
     },
     "L01bfd9e336": {
       "short": "as, just as",
@@ -204,7 +237,18 @@
     "L0c0a92fd9a": {
       "short": "witness, testimony",
       "more": "It renders Greek μαρτυρία: истинъно естъ съвѣдѣтельство его, \"his record is true\" ([John 19:35](read:JOHN.19.35@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 335, s.v. съвѣдѣтельство (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: μαρτυρία, 20 times",
+          "The data: the quotation matches what the app shows at JOHN.19.35@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 19:35"
+        ],
+        "date": "2026-12-23",
+        "hash": "cae3ff56b11e2007"
+      }
     },
     "L0c1661f896": {
       "short": "to come, to go",
@@ -238,7 +282,18 @@
     "L0cee763389": {
       "short": "flesh",
       "more": "It renders Greek σάρξ: слово плъть бꙑстъ, \"the Word was made flesh\" ([John 1:14](read:JOHN.1.14@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 315, s.v. плъть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: σάρξ, 25 times",
+          "The data: the quotation matches what the app shows at JOHN.1.14@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:14"
+        ],
+        "date": "2026-12-23",
+        "hash": "9e68207de21ed102"
+      }
     },
     "L0d759a5555": {
       "short": "merciful",
@@ -289,7 +344,19 @@
     "L0fe50e89b6": {
       "short": "earlier than, before",
       "more": "It renders Greek πρῶτος where that means \"before\", and takes the genitive: пръвѣи мене бѣ, \"he was before me\" ([John 1:15](read:JOHN.1.15@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 323, s.v. прьвъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: πρῶτος with a genitive, at John 1:15",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 7, §34, the genitive with a comparative (lrc.la.utexas.edu/eieol/ocsol/70)",
+          "The data: the quotation matches what the app shows at JOHN.1.15@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:15"
+        ],
+        "date": "2026-12-23",
+        "hash": "64a2e6f2e3285319"
+      }
     },
     "L100a6b8912": {
       "short": "to know",
@@ -547,7 +614,21 @@
     "L1aebac7a3f": {
       "short": "full",
       "more": "It renders Greek πλήρης, and keeps one form whatever it describes. What fills is in the genitive: мѫжь исплънь прокаженьꙗ, \"a man full of leprosy\" ([Luke 5:12](read:LUKE.5.12@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 292, s.v. исплънь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: πλήρης, 7 times",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §68, the adjectives that do not decline (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 7, §34, the genitive with \"full\" (lrc.la.utexas.edu/eieol/ocsol/70)",
+          "The data: the word has one form in all its 16 uses, whatever it describes",
+          "The data: the quotation matches what the app shows at LUKE.5.12@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 5:12"
+        ],
+        "date": "2026-12-23",
+        "hash": "e4b2350a71927956"
+      }
     },
     "L1d99f8ce82": {
       "short": "then",
@@ -627,7 +708,7 @@
     },
     "L1efd84cec3": {
       "short": "to sit",
-      "more": "It renders Greek κάθημαι: мариꙗ дома сѣдѣаше, \"Mary sat still in the house\" ([John 11:20](read:JOHN.11.20@marianus)).",
+      "more": "It renders Greek κάθημαι, and sometimes καθέζομαι, as in мариꙗ дома сѣдѣаше, \"Mary sat still in the house\" ([John 11:20](read:JOHN.11.20@marianus)).",
       "status": "draft"
     },
     "L1f57569ee3": {
@@ -900,7 +981,18 @@
     "L285f523da1": {
       "short": "as many as, as much as",
       "more": "It renders Greek ὅσος: елико врѣмѧ, \"as long as\" ([Mark 2:19](read:MARK.2.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 350, s.v. ѥликъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ὅσος, 3 times",
+          "The data: the quotation matches what the app shows at MARK.2.19@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 2:19"
+        ],
+        "date": "2026-12-23",
+        "hash": "64ed7c9fed617b5e"
+      }
     },
     "L29a118e22a": {
       "short": "town, city",
@@ -951,7 +1043,18 @@
     "L2b7967f9e7": {
       "short": "asks what should be \"no\"; also \"lest\"",
       "more": "It opens a question that expects \"no\", for Greek μή: еда бѣсъ можетъ слѣпомъ очи отврѣсти, \"Can a devil open the eyes of the blind?\" ([John 10:21](read:JOHN.10.21@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 349, s.v. ѥда (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: μή 30 and μήτι 13 times",
+          "The data: the quotation matches what the app shows at JOHN.10.21@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 10:21; Mark 14:2, \"lest\""
+        ],
+        "date": "2026-12-23",
+        "hash": "7e567a2742841600"
+      }
     },
     "L2bb8aef6bc": {
       "short": "your (of more than one)",
@@ -1103,12 +1206,35 @@
     "L314367d291": {
       "short": "to make dwell; with сѧ, to dwell",
       "more": "With сѧ it renders Greek σκηνόω and κατασκηνόω: вьсели сѧ въ нꙑ, \"dwelt among us\" ([John 1:14](read:JOHN.1.14@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar pp. 276–277, s.v. въселити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: σκηνόω at John 1:14 and κατασκηνόω at Luke 13:19, both with сѧ",
+          "The data: without сѧ the verb is \"to make dwell\" at Psalms 22:2, 77:55 and 106:36",
+          "The data: the quotation matches what the app shows at JOHN.1.14@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:14"
+        ],
+        "date": "2026-12-23",
+        "hash": "e0bea8adebb5c605"
+      }
     },
     "L315d482797": {
       "short": "like, as",
       "more": "It renders Greek ὡς: Сънидетъ ꙗко дождь, \"He shall come down as rain\" ([Psalm 71:6](read:PS.71.6@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 349, s.v. ꙗко (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ὡς",
+          "The data: the quotation matches what the app shows at PS.71.6@psal-sin",
+          "Brenton's Septuagint (eBible.org, eng-Brenton): Psalm 71:6"
+        ],
+        "date": "2026-12-23",
+        "hash": "7832a0de403ec5aa"
+      }
     },
     "L322ae0f965": {
       "short": "from now on, henceforth",
@@ -1190,7 +1316,18 @@
     "L36927da334": {
       "short": "to give light to",
       "more": "It renders Greek φωτίζω: просвѣштаетъ всѣкого чловѣка, \"lighteth every man\" ([John 1:9](read:JOHN.1.9@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 322, s.v. просвѣщати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: φωτίζω, 2 times",
+          "The data: the quotation matches what the app shows at JOHN.1.9@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:9"
+        ],
+        "date": "2026-12-23",
+        "hash": "959e2fb92557a0d3"
+      }
     },
     "L36aa3ab795": {
       "short": "to drive out; to persecute",
@@ -1361,7 +1498,18 @@
     "L3d41f8abdb": {
       "short": "to know, to come to know",
       "more": "It renders Greek γιγνώσκω and ἐπιγιγνώσκω: миръ его не позна, \"the world knew him not\" ([John 1:10](read:JOHN.1.10@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, s.v. познати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: γιγνώσκω 14 and ἐπιγιγνώσκω 12 times",
+          "The data: the quotation matches what the app shows at JOHN.1.10@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:10"
+        ],
+        "date": "2026-12-23",
+        "hash": "6bda275c55c73828"
+      }
     },
     "L3e5964cab6": {
       "short": "of the law",
@@ -1459,7 +1607,19 @@
     "L41d228f931": {
       "short": "desire, lust, will",
       "more": "It renders Greek ἐπιθυμία, \"desire\", and θέλημα, \"will\": отъ похоти мѫжьскꙑ, \"of the will of man\" ([John 1:13](read:JOHN.1.13@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 319, s.v. похоть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἐπιθυμία 3 and θέλημα 2 times",
+          "Срезневский, Материалы для словаря древнерусского языка, vol. 2, s.v. похоть: both senses, desire and will (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text)",
+          "The data: the quotation matches what the app shows at JOHN.1.13@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:13"
+        ],
+        "date": "2026-12-23",
+        "hash": "bfdd2315162fc8f1"
+      }
     },
     "L4200ae05ae": {
       "short": "to, towards",
@@ -1590,7 +1750,18 @@
     "L44ba6cb412": {
       "short": "a hundred",
       "more": "It renders Greek ἑκατόν: ово съто, \"some an hundredfold\" ([Matthew 13:8](read:MATT.13.8@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 337, s.v. съто (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἑκατόν, 12 times",
+          "The data: the quotation matches what the app shows at MATT.13.8@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 13:8"
+        ],
+        "date": "2026-12-23",
+        "hash": "c8cdfd34ce9bb724"
+      }
     },
     "L450cb14398": {
       "short": "revelation",
@@ -1873,7 +2044,20 @@
     "L4c6d9c2d0f": {
       "short": "in return for",
       "more": "A preposition with the accusative, for Greek ἀντί: въздаахѫ ми зълаа въз добраа, \"They rewarded me evil for good\" ([Psalm 34:12](read:PS.34.12@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar pp. 275–276, s.v. възъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀντί",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §85a p. 116, въз with the accusative, for ἀντί (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 4, §19, the prepositions with the accusative (lrc.la.utexas.edu/eieol/ocsol/40)",
+          "The data: the quotation matches what the app shows at PS.34.12@psal-sin",
+          "Brenton's Septuagint (eBible.org, eng-Brenton): Psalm 34:12"
+        ],
+        "date": "2026-12-23",
+        "hash": "020fc53a2bb137f6"
+      }
     },
     "L4d36576695": {
       "short": "end",
@@ -2032,7 +2216,20 @@
     "L55fbc7118b": {
       "short": "field, country",
       "more": "It renders Greek ἀγρός: иже на селѣ, \"him which is in the field\" ([Matthew 24:18](read:MATT.24.18@marianus)). In the Psalter it is also a dwelling.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 330, s.v. село (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀγρός, 35 times",
+          "Срезневский, Материалы для словаря древнерусского языка, vol. 3, cols. 326–327, s.v. село: a dwelling too, from a psalter of 1280 (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text)",
+          "Brenton's Septuagint (eBible.org, eng-Brenton): Psalms 83:2, 131:5 and 131:7, \"tabernacle\" and \"tabernacles\" where the Sinai Psalter has село",
+          "The data: the quotation matches what the app shows at MATT.24.18@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 24:18; Luke 23:26 and Mark 15:21, \"country\""
+        ],
+        "date": "2026-12-23",
+        "hash": "7fe5fc40b7f3bb75"
+      }
     },
     "L56203b43aa": {
       "short": "to go over, to pass",
@@ -2113,7 +2310,18 @@
     "L5831a4083d": {
       "short": "child",
       "more": "It renders Greek τέκνον: чѧдо отъпоуштаѭтъ ти сѧ грѣси, \"Son, thy sins be forgiven thee\" ([Mark 2:5](read:MARK.2.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 348, s.v. чѧдо (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: τέκνον, 45 times",
+          "The data: the quotation matches what the app shows at MARK.2.5@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 2:5"
+        ],
+        "date": "2026-12-23",
+        "hash": "02dd031e49f281b2"
+      }
     },
     "L5872585cc9": {
       "short": "hand",
@@ -2133,7 +2341,18 @@
     "L5876c28941": {
       "short": "of a man, male",
       "more": "It is made from мѫжь, \"man\": отъ похоти мѫжьскꙑ, \"of the will of man\" ([John 1:13](read:JOHN.1.13@zogr)). For Greek ἄρσην it is \"male\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 304, s.v. мѫжьскъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἄρσην at Luke 2:23 and Matthew 19:4, and ἀνήρ at John 1:13",
+          "The data: the quotation matches what the app shows at JOHN.1.13@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:13; Luke 2:23 and Matthew 19:4, \"male\""
+        ],
+        "date": "2026-12-23",
+        "hash": "e32c26f60522320b"
+      }
     },
     "L5b7cc633ad": {
       "short": "to magnify, to make great",
@@ -2249,7 +2468,19 @@
     "L5e6c6d9b09": {
       "short": "to give back, to render",
       "more": "It renders Greek ἀποδίδωμι and ἀνταποδίδωμι: Чьто въздамь, \"What shall I render\" ([Psalm 115:3](read:PS.115.3@psal-sin)). хвалѫ въздати is \"to give thanks\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 282, s.v. въздати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀποδίδωμι 26 and ἀνταποδίδωμι 2 times",
+          "The data: хвалѫ въздати stands 5 times for εὐχαριστέω, \"to give thanks\"",
+          "The data: the quotation matches what the app shows at PS.115.3@psal-sin",
+          "Brenton's Septuagint (eBible.org, eng-Brenton): Psalm 115:3"
+        ],
+        "date": "2026-12-23",
+        "hash": "a9e73c14a0cb72d6"
+      }
     },
     "L603eb74b4e": {
       "short": "seed; offspring",
@@ -2361,7 +2592,18 @@
     "L644bea023e": {
       "short": "to cry out, to call",
       "more": "It renders Greek κράζω and καλέω: възъва глаголѧ, \"cried, saying\" ([John 1:15](read:JOHN.1.15@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, s.v. възъвати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: κράζω 3 and καλέω 3 times",
+          "The data: the quotation matches what the app shows at JOHN.1.15@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:15"
+        ],
+        "date": "2026-12-23",
+        "hash": "6db7ded18aefb2aa"
+      }
     },
     "L64878ba138": {
       "short": "from, out of; of; by",
@@ -2534,7 +2776,19 @@
     "L694adbb228": {
       "short": "five",
       "more": "It renders Greek πέντε. What is counted is in the genitive: имамь бо пѧть братриѩ, \"For I have five brethren\" ([Luke 16:28](read:LUKE.16.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 326, s.v. пѧть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: πέντε, 31 times",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 9, §44, the numerals from five to ten, with the genitive plural (lrc.la.utexas.edu/eieol/ocsol/90)",
+          "The data: the quotation matches what the app shows at LUKE.16.28@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 16:28"
+        ],
+        "date": "2026-12-23",
+        "hash": "f8c78272f883c03a"
+      }
     },
     "L6c75a91f4e": {
       "short": "my, mine",
@@ -2918,7 +3172,18 @@
     "L7aa9d37cf0": {
       "short": "to show; with сѧ, to appear",
       "more": "It renders Greek ἀποκαλύπτω and φανερόω, \"to make known\". With сѧ: ꙗвитъ сѩ вь славѣ своеи, \"shall appear in his glory\" ([Psalm 101:17](read:PS.101.17@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 349, s.v. ꙗвити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: φανερόω 13, φαίνω 13 (with сѧ) and ἀποκαλύπτω 5 times",
+          "The data: the quotation matches what the app shows at PS.101.17@psal-sin",
+          "Brenton's Septuagint (eBible.org, eng-Brenton): Psalm 101:17"
+        ],
+        "date": "2026-12-23",
+        "hash": "163f645c3aca8382"
+      }
     },
     "L7bb3cf1fd2": {
       "short": "will, what someone wants",
@@ -3400,7 +3665,18 @@
     "L9475cc8e77": {
       "short": "of the flesh",
       "more": "It is made from плъть, \"flesh\": отъ похоти плътьскꙑ, \"of the will of the flesh\" ([John 1:13](read:JOHN.1.13@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 315, s.v. плътьскъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: σάρξ, at John 1:13",
+          "The data: the quotation matches what the app shows at JOHN.1.13@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:13"
+        ],
+        "date": "2026-12-23",
+        "hash": "faffbf0209ec4702"
+      }
     },
     "L95298ed4f4": {
       "short": "when",
@@ -3573,7 +3849,18 @@
     "L9ede820f1c": {
       "short": "only begotten, only (child)",
       "more": "It renders Greek μονογενής: сꙑна своего иночѧдааго, \"his only begotten Son\" ([John 3:16](read:JOHN.3.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 291, s.v. иночѧдъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: μονογενής, 7 times",
+          "The data: the quotation matches what the app shows at JOHN.3.16@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 3:16"
+        ],
+        "date": "2026-12-23",
+        "hash": "8e9d232790fdd068"
+      }
     },
     "L9f9c4ed21d": {
       "short": "to find",
@@ -3593,7 +3880,18 @@
     "La02058867e": {
       "short": "true",
       "more": "It renders Greek ἀληθής and ἀληθινός: хлѣбъ истинънꙑ, \"the true bread\" ([John 6:32](read:JOHN.6.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 292, s.v. истиньнъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀληθής 13 and ἀληθινός 9 times",
+          "The data: the quotation matches what the app shows at JOHN.6.32@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 6:32"
+        ],
+        "date": "2026-12-23",
+        "hash": "ce9d4a4abcf71157"
+      }
     },
     "La0234762ad": {
       "short": "adulterer",
@@ -3736,7 +4034,19 @@
     "La61a3150fc": {
       "short": "night",
       "more": "It renders Greek νύξ: ходитъ ноштиѭ, \"walk in the night\" ([John 11:10](read:JOHN.11.10@marianus)). The manuscripts write it with -шт- or with щ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 308, s.v. нощь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: νύξ, 28 times",
+          "The data: the manuscripts write the word with -шт- about 55 times and with щ 9 times",
+          "The data: the quotation matches what the app shows at JOHN.11.10@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 11:10"
+        ],
+        "date": "2026-12-23",
+        "hash": "fb7f66a218b259cf"
+      }
     },
     "La6272fd0ee": {
       "short": "to lift up; to lead up",
@@ -4396,7 +4706,18 @@
     "Lc51b866ed6": {
       "short": "to call to oneself",
       "more": "It renders Greek προσκαλέομαι: призъвавъ оученикꙑ своѩ, \"called his disciples\" ([Matthew 15:32](read:MATT.15.32@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, s.v. призъвати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: προσκαλέω, 23 times",
+          "The data: the quotation matches what the app shows at MATT.15.32@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 15:32"
+        ],
+        "date": "2026-12-23",
+        "hash": "9f6ac38235af13ee"
+      }
     },
     "Lc5974529ee": {
       "short": "righteousness, justice",
@@ -4604,7 +4925,18 @@
     "Lcb14c2835e": {
       "short": "to bear witness",
       "more": "It renders Greek μαρτυρέω: съвѣдѣтельствова иоанъ, \"John bare record\" ([John 1:32](read:JOHN.1.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 335, s.v. съвѣдѣтельствовати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: μαρτυρέω, 35 times",
+          "The data: the quotation matches what the app shows at JOHN.1.32@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:32"
+        ],
+        "date": "2026-12-23",
+        "hash": "3e81b91816e731cb"
+      }
     },
     "Lcd989af591": {
       "short": "parent",
@@ -4781,7 +5113,19 @@
     "Ld384a75714": {
       "short": "to confess, to declare",
       "more": "It renders Greek ὁμολογέω and ἐξηγέομαι: тъ исповѣдѣ, \"he hath declared him\" ([John 1:18](read:JOHN.1.18@zogr)). With сѧ it is \"to give thanks\", for ἐξομολογέομαι: Исповѣмъ сѩ тебѣ, \"I will give thanks to thee\" ([Psalm 34:18](read:PS.34.18@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 278, s.v. исповѣдѣти, and p. 315, s.v. исповѣдати, with and without сѧ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ὁμολογέω 10, ἐξηγέομαι 1 and ἐξομολογέω 1 times",
+          "The data: the quotation matches what the app shows at JOHN.1.18@zogr and PS.34.18@psal-sin",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:18",
+          "Brenton's Septuagint (eBible.org, eng-Brenton): Psalm 34:18"
+        ],
+        "date": "2026-12-23",
+        "hash": "c87e4316aa29b2e8"
+      }
     },
     "Ld4195283b9": {
       "short": "where",
@@ -5571,7 +5915,18 @@
     "Lf5d0fe5cff": {
       "short": "power, authority",
       "more": "It renders Greek ἐξουσία: коеѭ властиѭ си творѭ, \"by what authority I do these things\" ([Mark 11:33](read:MARK.11.33@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 272, s.v. власть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἐξουσία, 31 times",
+          "The data: the quotation matches what the app shows at MARK.11.33@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 11:33"
+        ],
+        "date": "2026-12-23",
+        "hash": "6e39e7e410d989d8"
+      }
     },
     "Lf610737e58": {
       "short": "mighty, strong",

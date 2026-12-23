@@ -212,7 +212,7 @@
         "p": "Two vowels stand together before the ending: -аа- or -ѣа-. A stem in -а or -ѣ adds а to its own vowel, as in глаголати and имѣти. A stem in a consonant adds -ѣа-, as in идѣаше. After ж that ѣ is а, so мог- gives можааше. In ходити, д becomes -жд-, as it does in виждѫ, \"I see\"."
       },
       {
-        "p": "The scribes often drew the two vowels into one, and wrote имѣше for имѣаше. Today's text always has one: и҆мѧ́ше, глаго́лаше."
+        "p": "The scribes sometimes drew the two vowels into one, and wrote имѣше for имѣаше. Today's text usually has one: и҆мѧ́ше, глаго́лаше."
       },
       {
         "h": "\"Was\""
@@ -382,7 +382,17 @@
         "zogr:3561559"
       ],
       "why": "бѣ is \"was\", like the Greek ἦν: he was in the world. бꙑс, for бꙑстъ, is \"was made\", like ἐγένετο.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:10 in Zographensis: 3561559 бѣ is tagged as an imperfect, with ἦν beside it, and 3561563 бꙑс as an aorist, with ἐγένετο beside it",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, бѣхъ as an imperfect with the endings of an aorist; §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:10"
+        ],
+        "date": "2026-12-23",
+        "hash": "a74fd3dab76d24c9"
+      }
     }
   ],
   "forms": [
@@ -443,7 +453,7 @@
     {
       "id": "find-when-young",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest…\" Tap the four verbs in the imperfect.",
       "show": {
         "c": "JOHN 21",
@@ -478,12 +488,23 @@
           "why": "юнъ is \"young\", an adjective."
         }
       ],
-      "other": "Look for -аше, and for the short \"was\"."
+      "other": "Look for -аше, and for the short \"was\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 21:18 in Zographensis: 3574459, 3574461, 3574465 and 3574467 are tagged 2nd person singular imperfect; the four wrong words are tagged as their explanations say",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, бѣ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version, 1769 text (eBible.org, eng-kjv2006_vpl.zip): John 21:18"
+        ],
+        "date": "2026-12-23",
+        "hash": "944f468985a6bfdb"
+      }
     },
     {
       "id": "heard-him",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And the common people heard him gladly.\" What form is послоушаахѫ here?",
       "show": {
         "c": "MARK 12",
@@ -522,12 +543,22 @@
           },
           "why": "That is послоушаѭтъ, \"they hear\", with -ѭтъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Mark 12:37 in Marianus: 548016 послоушаахѫ is tagged 3rd person plural imperfect, with the plural subject народи; послоушаѭтъ is in the old texts, tagged 3rd plural present",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 12:37"
+        ],
+        "date": "2026-12-23",
+        "hash": "55794ec8902b9778"
+      }
     },
     {
       "id": "i-knew",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And I knew him not.\" Type \"I knew\", from вѣдѣти.",
       "about": {
         "l": "L100a6b8912",
@@ -556,12 +587,23 @@
           "why": "That is \"they knew\"."
         }
       ],
-      "other": "Start with вѣдѣ- and add -ахъ."
+      "other": "Start with вѣдѣ- and add -ахъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:31: вѣдѣахъ is in the old texts, tagged 1st person singular imperfect; вѣмь, вѣдѣаше and вѣдѣахѫ as the wrong answers say",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §143 p. 167, вѣмь and вѣдѣти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:31"
+        ],
+        "date": "2026-12-23",
+        "hash": "4aab696711f57c34"
+      }
     },
     {
       "id": "they-could",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Type \"they could\", from мощи.",
       "about": {
         "l": "Leaf74cc281",
@@ -586,12 +628,22 @@
           "why": "That is \"they can\", in the present."
         }
       ],
-      "other": "Start with можа- and add -ахѫ."
+      "other": "Start with можа- and add -ахѫ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: можаахѫ is in the old texts, tagged 3rd person plural imperfect of мощи; можааше and могѫтъ as the wrong answers say",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§29–30 pp. 49–53, г to ж before a front vowel, and ѣ as а after it (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-23",
+        "hash": "e3bff03a943795c0"
+      }
     },
     {
       "id": "he-walked",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"he walked\", again and again?",
       "about": {
         "l": "L7216158164",
@@ -616,12 +668,22 @@
           "text": "хождаахъ",
           "why": "That is \"I walked\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: хождааше is in the old texts, tagged 3rd person singular imperfect of ходити; ходитъ and хождаахъ as the wrong answers say",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§29–30 pp. 49–53, д to жд (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-23",
+        "hash": "d92cbdd570e43d91"
+      }
     },
     {
       "id": "i-was-blind",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…whereas I was blind, now I see.\" What form is бѣхъ here?",
       "show": {
         "c": "JOHN 9",
@@ -660,12 +722,22 @@
           },
           "why": "\"I am\" is есмь. The present in this sentence is виждѫ, \"I see\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 9:25 in Marianus: 612640 бѣхъ is tagged 1st person singular imperfect, and виждѫ as a present",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, бѣхъ as an imperfect form, and есмь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 9:25"
+        ],
+        "date": "2026-12-23",
+        "hash": "5aa2be5f137d5b5b"
+      }
     },
     {
       "id": "greek-was",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does the marked бѣ render?",
       "show": {
         "c": "JOHN 1",
@@ -689,12 +761,21 @@
           "text": "ἔγνω",
           "why": "That is \"knew\", позна."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:10 in Zographensis: the Greek beside 3561559 бѣ is ἦν, beside 3561563 бꙑс ἐγένετο, and beside 3561568 позна ἔγνω",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:10"
+        ],
+        "date": "2026-12-23",
+        "hash": "36bdbd5683c06e4d"
+      }
     },
     {
       "id": "translate-loved",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Translate the verse.",
       "show": {
         "c": "JOHN 11",
@@ -702,14 +783,26 @@
         "ms": "marianus"
       },
       "model": "Now Jesus loved Martha, and her sister, and Lazarus.",
-      "why": "люблѣаше is the imperfect of любити, for a love that lasted. The three he loved are objects: мартѫ, сестрѫ and лазарѣ. The model is the King James Version's wording."
+      "why": "люблѣаше is the imperfect of любити, for a love that lasted. The three he loved are objects: мартѫ, сестрѫ and лазарѣ. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 11:5 in Marianus: люблѣаше is tagged as an imperfect, 3rd person singular; мартѫ, сестрѫ and лазарѣ are tagged as its objects",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §150 pp. 171–172, what the imperfect tells of, against the aorist (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 10, §49.2, the use of the imperfect (lrc.la.utexas.edu/eieol/ocsol/100)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 11:5, the model translation, word for word"
+        ],
+        "date": "2026-12-23",
+        "hash": "a052b64f5cc015c3"
+      }
     }
   ],
   "check": [
     {
       "id": "check-said",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And he said unto Jesus, Lord, remember me…\" What form is глаголааше?",
       "show": {
         "c": "LUKE 23",
@@ -751,12 +844,22 @@
           },
           "why": "\"He says\" is глаголетъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 23:42 in Marianus: 603680 глаголааше is tagged 3rd person singular imperfect; глаголаахѫ and глаголетъ as the wrong answers say",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 23:42"
+        ],
+        "date": "2026-12-23",
+        "hash": "9f7cbc0913ae231c"
+      }
     },
     {
       "id": "check-wouldest",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What can хотѣаше mean?",
       "review": {
         "l": "L7a20fd2fd6"
@@ -775,12 +878,22 @@
           "text": "\"They would\"",
           "why": "\"They\" ends in -ахѫ, хотѣахѫ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: хотѣаше is in the old texts as 2nd and as 3rd person singular imperfect, and хотѣахѫ as 3rd plural",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §96 p. 135, one ending for the 2nd and 3rd person singular of the imperfect (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version, 1769 text (eBible.org, eng-kjv2006_vpl.zip): John 21:18, \"whither thou wouldest\""
+        ],
+        "date": "2026-12-23",
+        "hash": "9f87fbe82ee822ef"
+      }
     },
     {
       "id": "check-they-had",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"they had\"?",
       "review": {
         "l": "L73e2a80fc3"
@@ -808,12 +921,22 @@
           "text": "имѣаше",
           "why": "That is \"he had\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: имѣахѫ is in the old texts, tagged 3rd person plural imperfect; имѫтъ is the 3rd plural present and имѣаше the 3rd singular imperfect",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, how the imperfect is built; §96 p. 135, its endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §144 p. 168, the present of имѣти (archive.org, handbuchderaltb00leskuoft, djvu text)"
+        ],
+        "date": "2026-12-23",
+        "hash": "36616a4d3e9f35bd"
+      }
     },
     {
       "id": "check-there-was-a-man",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Verse 6 has бꙑстъ and not бѣ. What does that tell you?",
       "show": {
         "c": "JOHN 1",
@@ -840,12 +963,22 @@
           "text": "It tells what will be.",
           "why": "The future is бѫдетъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:6 in Zographensis: 3561515 бꙑстъ is tagged as an aorist, with ἐγένετο beside it; 1:8 has не бѣ, with οὐκ ἦν",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ; §150 pp. 171–172, the aorist for an act as one whole and the imperfect for what was going on; §140 p. 165, бѫдѫ as the future (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:6"
+        ],
+        "date": "2026-12-23",
+        "hash": "31d5248894d967b7"
+      }
     },
     {
       "id": "check-that-light",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "не бѣ тъ свѣтъ: what does it say of John?",
       "show": {
         "c": "JOHN 1",
@@ -872,12 +1005,22 @@
           "text": "He is not that Light.",
           "why": "\"Is not\" is нѣстъ. бѣ is past."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:8 in Zographensis: 3561538 бѣ is tagged as an imperfect, with ἦν beside it; нѣстъ is \"is not\" in the old texts",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, бѣ, and the present with its negative forms (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:8"
+        ],
+        "date": "2026-12-23",
+        "hash": "64bf6fca6e8e1c03"
+      }
     },
     {
       "id": "check-knew-not",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "миръ его не позна: who did not know whom?",
       "show": {
         "c": "JOHN 1",
@@ -904,12 +1047,22 @@
           "text": "The world was not known by him.",
           "why": "позна is active: the world is the one that knows, or does not."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:10 in Zographensis: миръ is tagged nominative, and 3561568 позна as an active aorist, 3rd person singular; его is the object, for αὐτόν",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 289, s.v. познати (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:10"
+        ],
+        "date": "2026-12-23",
+        "hash": "159d0bc959ea2cd4"
+      }
     },
     {
       "id": "check-dwelt",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does вьсели сѧ въ нꙑ say?",
       "show": {
         "c": "JOHN 1",
@@ -936,12 +1089,22 @@
           "text": "We saw his glory.",
           "why": "That is видѣхомъ славѫ его, later in the verse."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:14 in Zographensis: вьсели сѧ въ нꙑ, with ἐσκήνωσεν beside the verb; видѣхомъ славѫ его comes later in the verse; without сѧ the verb is \"to make dwell\" at Psalms 22:2, 77:55 and 106:36",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar pp. 276–277, s.v. въселити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:14"
+        ],
+        "date": "2026-12-23",
+        "hash": "c29843eb98a6c738"
+      }
     },
     {
       "id": "check-of-grace",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…full of grace and truth.\" What form is благодѣти?",
       "show": {
         "c": "JOHN 1",
@@ -980,12 +1143,23 @@
           },
           "why": "That looks the same too, but grace is not the subject here."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:14 in Zographensis: 3561628 благодѣти is tagged genitive singular, and so is истинꙑ after it; the genitive, the dative and the nominative plural of this noun look alike",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 7, §34, the genitive with \"full\" (lrc.la.utexas.edu/eieol/ocsol/70)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 292, s.v. исплънь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:14"
+        ],
+        "date": "2026-12-23",
+        "hash": "8cd3b2e8acb10d73"
+      }
     },
     {
       "id": "check-power",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "The old text has власть, \"power\". What does today's text have here?",
       "show": {
         "c": "JOHN 1",
@@ -1012,7 +1186,17 @@
           "text": "свидѣ́тельство",
           "why": "That is \"witness\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's word 7 of John 1:12, JOHN.1.12:7, is the right answer, beside the old власть (3561584), with ἐξουσία; the old texts have область for ἐξουσία too, for example at John 10:18 and Matthew 21:23",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 272, s.v. власть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:12, \"power\""
+        ],
+        "date": "2026-12-23",
+        "hash": "170abf0296195035"
+      }
     },
     {
       "id": "check-before-me",
@@ -1046,7 +1230,7 @@
             "case": "dative",
             "number": "singular"
           },
-          "why": "That is мнѣ, as in по мнѣ, \"after me\", in the same verse."
+          "why": "That is мнѣ. In this verse по мнѣ, \"after me\", looks the same, but по takes the locative there."
         },
         {
           "text": "Instrumental singular",

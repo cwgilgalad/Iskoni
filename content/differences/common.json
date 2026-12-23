@@ -707,43 +707,118 @@
       "t": "sound",
       "text": "The same word. The old щ was said sht, and the manuscripts write it щ or -шт-. Today's text writes щ, which is now said as a long soft sh.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6, the old sound sht, written шт or щ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Изотов, Старославянский и церковнославянский языки (2001), p. 16, the table of letters: old щ as шт, church щ (fonetika.philol.msu.ru, PDF)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 1, щ as a long soft sh (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §8, щ is soft (azbyka.ru)",
+          "The data: John 1:9: zogr:3561551 has -шт- and JOHN.1.9:5 has щ"
+        ],
+        "date": "2026-12-23",
+        "hash": "d60df679272a92f4"
+      }
     },
     "witness": {
       "t": "sound",
       "text": "The same word, about bearing witness. The old съвѣдѣтель is built on вѣдѣти, \"to know\". Today's text writes свидѣ́тель-, with и, as in ви́дѣти, \"to see\".",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.v. съвѣдѣтель, with съвѣдѣти under вѣдѣти, \"to know\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. съвѣдѣтель, beside the spellings with и, and съвѣдѣти, \"to know\" (archive.org, djvu text)",
+          "The data: zogr:3561543 and 3561631 have съвѣд-, JOHN.1.8:7 and JOHN.1.15:2 have свид-"
+        ],
+        "date": "2026-12-23",
+        "hash": "ef10da60e1c344b9"
+      }
     },
     "grace": {
       "t": "words",
       "text": "Two words for \"grace\", Greek χάρις: the old благодѣть, and today's благода́ть, which is written short, under a titlo. Both are old: Codex Marianus has благодать.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.vv. благодать and благодѣть, both for χάρις (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. благодать, for χάρις, with John 1:16–17 (archive.org, djvu text)",
+          "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Благодать, for χάρις (archive.org B-001-027-578-ALL, djvu text)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the list of words under a titlo, \"grace\" (azbyka.ru, load-chapter/25457/0)",
+          "The data: Marianus has благодать in Luke 1:30, 2:40, 2:52 and 4:22"
+        ],
+        "date": "2026-12-23",
+        "hash": "ceba1f00c2229af1"
+      }
     },
     "him": {
       "t": "forms",
       "text": "The same word, \"him\", as the object. The old и is its own accusative form. Today's є҆го̀ is the genitive, which stands for the object when it is a person.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 pp. 98–99, accusative и, genitive его (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §22, the accusative like the genitive for persons; §47, the pronoun of the 3rd person (azbyka.ru)",
+          "The data: zogr:3561581 is tagged accusative and JOHN.1.12:4 genitive; the Greek is αὐτόν"
+        ],
+        "date": "2026-12-23",
+        "hash": "6e462cc59e5f20e5"
+      }
     },
     "gave": {
       "t": "forms",
       "text": "Two forms of \"gave\", the aorist of дати. The old дастъ looks just like the present, \"will give\". Today's text has дадѐ.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §141 p. 166 and §146 p. 168, дастъ as aorist and as present (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §103, the aorist of \"to give\", 3rd singular (azbyka.ru)",
+          "The data: zogr:3561582 is tagged as an aorist; the Greek is ἔδωκεν"
+        ],
+        "date": "2026-12-23",
+        "hash": "492b321a4382bd92"
+      }
     },
     "john": {
       "t": "sound",
       "text": "The same name, John. The old manuscripts write it with о, and most often with one н. Today's text has ѡ and two н, like the Greek Ἰωάννης.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the name with ѡ, as in Greek words (fonetika.philol.msu.ru, PDF)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, ѡ in words from Greek (azbyka.ru)",
+          "The data: Marianus writes the name with one н in all but one place, and Zographensis in most; the Greek is Ἰωάννης"
+        ],
+        "date": "2026-12-23",
+        "hash": "376e1269b136f137"
+      }
     },
     "bys": {
       "t": "sound",
       "text": "The same form of бꙑти, \"was\" or \"came to be\". The scribe wrote бꙑс, short for бꙑстъ. Today's text writes it whole, with -ть at the end.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's aorist, with a soft ending (azbyka.ru)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the same form (azbyka.ru, load-chapter/25457/0)",
+          "The data: Zographensis writes бꙑс 13 times, for ἐγένετο at zogr:3561563"
+        ],
+        "date": "2026-12-23",
+        "hash": "abef05dd51e04b4f"
+      }
     }
   }
 }
