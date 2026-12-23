@@ -580,6 +580,1099 @@
         }
       }
     ],
+    "JOHN 1.6": [
+      {
+        "n": [
+          "JOHN.1.6:6",
+          "JOHN.1.6:7"
+        ],
+        "o": [
+          "zogr:3561520",
+          "zogr:3561521"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.6:1"
+        ],
+        "o": [
+          "zogr:3561515"
+        ],
+        "is": "byst",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.6:2"
+        ],
+        "o": [
+          "zogr:3561516"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.6:3"
+        ],
+        "o": [
+          "zogr:3561517"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.6:4"
+        ],
+        "o": [
+          "zogr:3561518"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.6:5"
+        ],
+        "o": [
+          "zogr:3561519"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.6:8"
+        ],
+        "o": [
+          "zogr:3561522"
+        ],
+        "is": "john",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.7": [
+      {
+        "n": [
+          "JOHN.1.7:7",
+          "JOHN.1.7:8"
+        ],
+        "o": [
+          "zogr:3561530",
+          "zogr:3561531"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.7:1"
+        ],
+        "o": [
+          "zogr:3561524"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.7:2"
+        ],
+        "o": [
+          "zogr:3561525"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.7:3",
+          "JOHN.1.7:10"
+        ],
+        "o": [
+          "zogr:3561526",
+          "zogr:3561533"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.7:4",
+          "JOHN.1.7:6"
+        ],
+        "o": [
+          "zogr:3561527",
+          "zogr:3561529"
+        ],
+        "is": "witness",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.7:11",
+          "JOHN.1.7:12"
+        ],
+        "o": [
+          "zogr:3561534",
+          "zogr:3561535"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.7:13"
+        ],
+        "o": [
+          "zogr:3561536"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"he\". The old имь is the instrumental, \"through him\", for the Greek δι’ αὐτοῦ. Today's є҆мꙋ̀ is the dative, the case of the one believed: \"that all may believe him\".",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.8": [
+      {
+        "n": [
+          "JOHN.1.8:1",
+          "JOHN.1.8:2",
+          "JOHN.1.8:4",
+          "JOHN.1.8:8",
+          "JOHN.1.8:9"
+        ],
+        "o": [
+          "zogr:3561537",
+          "zogr:3561538",
+          "zogr:3561540",
+          "zogr:3561544",
+          "zogr:3561545"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.8:3"
+        ],
+        "o": [
+          "zogr:3561539"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"that\": the old short тъ, and today's то́й, with и added at the end.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.8:5"
+        ],
+        "o": [
+          "zogr:3561541"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.8:7"
+        ],
+        "o": [
+          "zogr:3561543"
+        ],
+        "is": "witness",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.9": [
+      {
+        "n": [
+          "JOHN.1.9:1",
+          "JOHN.1.9:2",
+          "JOHN.1.9:4",
+          "JOHN.1.9:10"
+        ],
+        "o": [
+          "zogr:3561547",
+          "zogr:3561548",
+          "zogr:3561550",
+          "zogr:3561556"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.9:3"
+        ],
+        "o": [
+          "zogr:3561549"
+        ],
+        "t": "sound",
+        "text": "The same form, \"true\". The old ending -ꙑ is short for -ꙑи, and today's text writes it -ый. Today's text also leaves out the ъ between the two н.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.9:5"
+        ],
+        "o": [
+          "zogr:3561551"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.9:6"
+        ],
+        "o": [
+          "zogr:3561552"
+        ],
+        "t": "forms",
+        "text": "The same word and case, \"every\", with two endings: old -ого, the ending of pronouns, and today's -аго, the ending of adjectives. Today's text also writes ѧ, said ya, where the edition of the old text prints ѣ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.9:7"
+        ],
+        "o": [
+          "zogr:3561553"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.9:8"
+        ],
+        "o": [
+          "zogr:3561554"
+        ],
+        "t": "sound",
+        "text": "The same form, \"that cometh\", with the old ending -аего drawn together to -аго. Today's text also writes ꙋ for the nasal ѫ, and щ for -шт-.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.10": [
+      {
+        "n": [
+          "JOHN.1.10:2",
+          "JOHN.1.10:3",
+          "JOHN.1.10:4",
+          "JOHN.1.10:5",
+          "JOHN.1.10:8",
+          "JOHN.1.10:9",
+          "JOHN.1.10:10",
+          "JOHN.1.10:12"
+        ],
+        "o": [
+          "zogr:3561558",
+          "zogr:3561559",
+          "zogr:3561560",
+          "zogr:3561561",
+          "zogr:3561564",
+          "zogr:3561565",
+          "zogr:3561566",
+          "zogr:3561568"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.10:6"
+        ],
+        "o": [
+          "zogr:3561562"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.10:7"
+        ],
+        "o": [
+          "zogr:3561563"
+        ],
+        "is": "bys",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.11": [
+      {
+        "n": [
+          "JOHN.1.11:4",
+          "JOHN.1.11:5",
+          "JOHN.1.11:6"
+        ],
+        "o": [
+          "zogr:3561572",
+          "zogr:3561573",
+          "zogr:3561574"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.11:1"
+        ],
+        "o": [
+          "zogr:3561569"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.11:2"
+        ],
+        "o": [
+          "zogr:3561570"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.11:3"
+        ],
+        "o": [
+          "zogr:3561571"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.11:8"
+        ],
+        "o": [
+          "zogr:3561576"
+        ],
+        "is": "sha",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.12": [
+      {
+        "n": [
+          "JOHN.1.12:6",
+          "JOHN.1.12:10",
+          "JOHN.1.12:13",
+          "JOHN.1.12:14"
+        ],
+        "o": [
+          "zogr:3561583",
+          "zogr:3561587",
+          "zogr:3561590",
+          "zogr:3561591"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:1"
+        ],
+        "o": [
+          "zogr:3561577"
+        ],
+        "t": "forms",
+        "text": "The same word, \"as many as\". The old елико is neuter singular, with ихъ, \"of them\", beside it. Today's є҆ли́цы is masculine plural, like the Greek ὅσοι.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3561579"
+        ],
+        "t": "text",
+        "text": "ихъ, \"of them\", goes with the old елико. Today's text leaves it out, and the Greek shown beside the verse has no such word.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:3"
+        ],
+        "o": [
+          "zogr:3561580"
+        ],
+        "t": "forms",
+        "text": "The same verb, \"received\". The old приѩтъ is singular, to agree with елико. Today's прїѧ́ша is plural, like the Greek ἔλαβον.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:4"
+        ],
+        "o": [
+          "zogr:3561581"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:5"
+        ],
+        "o": [
+          "zogr:3561582"
+        ],
+        "is": "gave",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:7"
+        ],
+        "o": [
+          "zogr:3561584"
+        ],
+        "t": "words",
+        "text": "Two words for \"power\", Greek ἐξουσία: the old власть, and today's ѡ҆́бласть. Both are old: Codex Marianus often has область for ἐξουσία.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:8"
+        ],
+        "o": [
+          "zogr:3561585"
+        ],
+        "t": "sound",
+        "text": "The same form, the dative plural of чѧдо, \"child\". Today's text writes а for the old nasal ѧ after ч, and the plural ending with ѡ, -ѡмъ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:9"
+        ],
+        "o": [
+          "zogr:3561586"
+        ],
+        "t": "forms",
+        "text": "The same word and case, \"of God\", with the dative plural \"children\". The old ending is -емъ, and today's is -имъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:11"
+        ],
+        "o": [
+          "zogr:3561588"
+        ],
+        "t": "sound",
+        "text": "The same form, \"to them that believe\". Today's text writes ю for the nasal ѭ, щ for -шт-, and -ымъ after щ in the dative plural.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.12:12"
+        ],
+        "o": [
+          "zogr:3561589"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.13": [
+      {
+        "n": [
+          "JOHN.1.13:1",
+          "JOHN.1.13:7",
+          "JOHN.1.13:11"
+        ],
+        "o": [
+          "zogr:3561592",
+          "zogr:3561598",
+          "zogr:3561602"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.13:3",
+          "JOHN.1.13:6",
+          "JOHN.1.13:10",
+          "JOHN.1.13:14"
+        ],
+        "o": [
+          "zogr:3561594",
+          "zogr:3561597",
+          "zogr:3561601",
+          "zogr:3561605"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.13:4"
+        ],
+        "o": [
+          "zogr:3561595"
+        ],
+        "t": "forms",
+        "text": "The same word, \"blood\", in the genitive after отъ. The old кръвии has the ending of a plural, and the Greek αἱμάτων is plural too. Today's кро́вѣ is singular.",
+        "more": "The labels in this app's old texts call кръвии a singular. Elsewhere the Gospels have кръве for the singular.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.13:8",
+          "JOHN.1.13:12"
+        ],
+        "o": [
+          "zogr:3561599",
+          "zogr:3561603"
+        ],
+        "t": "forms",
+        "text": "The same words and case, the genitive after отъ, with two kinds of ending. The old плътьскꙑ and мѫжьскꙑ have the short ending of adjectives. Today's words have the long one, -їѧ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.13:13"
+        ],
+        "o": [
+          "zogr:3561604"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.13:15"
+        ],
+        "o": [
+          "zogr:3561606"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.13:16"
+        ],
+        "o": [
+          "zogr:3561607",
+          "zogr:3561608"
+        ],
+        "is": [
+          "sha",
+          "sia"
+        ],
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.14": [
+      {
+        "n": [
+          "JOHN.1.14:1",
+          "JOHN.1.14:2",
+          "JOHN.1.14:5",
+          "JOHN.1.14:8",
+          "JOHN.1.14:9",
+          "JOHN.1.14:10",
+          "JOHN.1.14:12",
+          "JOHN.1.14:14",
+          "JOHN.1.14:21"
+        ],
+        "o": [
+          "zogr:3561609",
+          "zogr:3561610",
+          "zogr:3561613",
+          "zogr:3561617",
+          "zogr:3561618",
+          "zogr:3561619",
+          "zogr:3561621",
+          "zogr:3561623",
+          "zogr:3561629"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:3"
+        ],
+        "o": [
+          "zogr:3561611"
+        ],
+        "is": [
+          "titlo",
+          "jers"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:4"
+        ],
+        "o": [
+          "zogr:3561612"
+        ],
+        "is": "byst",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:6"
+        ],
+        "o": [
+          "zogr:3561614",
+          "zogr:3561615"
+        ],
+        "is": [
+          "jers",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:11",
+          "JOHN.1.14:13"
+        ],
+        "o": [
+          "zogr:3561620",
+          "zogr:3561622"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:15"
+        ],
+        "o": [
+          "zogr:3561624"
+        ],
+        "t": "words",
+        "text": "Two words for \"only begotten\", Greek μονογενής. The old one ends in -чѧдъ, from чѧдо, \"child\". Today's є҆диноро́дный ends in -родный, from родити, \"to bear\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:16"
+        ],
+        "o": [
+          "zogr:3561625"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:17"
+        ],
+        "o": [
+          "zogr:3561626"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:18"
+        ],
+        "o": [
+          "zogr:3561627"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:19"
+        ],
+        "o": [
+          "zogr:3561628"
+        ],
+        "is": "grace",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.14:20"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has и҆, \"and\", between \"grace\" and \"truth\", like the Greek καὶ shown beside the verse. The old text sets the two words side by side.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.15": [
+      {
+        "n": [
+          "JOHN.1.15:3",
+          "JOHN.1.15:5",
+          "JOHN.1.15:7",
+          "JOHN.1.15:9",
+          "JOHN.1.15:10",
+          "JOHN.1.15:11",
+          "JOHN.1.15:14",
+          "JOHN.1.15:19",
+          "JOHN.1.15:21",
+          "JOHN.1.15:22"
+        ],
+        "o": [
+          "zogr:3561632",
+          "zogr:3561634",
+          "zogr:3561636",
+          "zogr:3561638",
+          "zogr:3561639",
+          "zogr:3561640",
+          "zogr:3561643",
+          "zogr:3561647",
+          "zogr:3561649",
+          "zogr:3561650"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:1"
+        ],
+        "o": [
+          "zogr:3561630"
+        ],
+        "is": "john",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:2"
+        ],
+        "o": [
+          "zogr:3561631"
+        ],
+        "is": "witness",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:4"
+        ],
+        "o": [
+          "zogr:3561633"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:6"
+        ],
+        "o": [
+          "zogr:3561635"
+        ],
+        "t": "sound",
+        "text": "The same form, \"cried\". Today's text writes the prefix въз- as воз-, and leaves out the short vowel ъ before в.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:8"
+        ],
+        "o": [
+          "zogr:3561637"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:12"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has и҆́же, \"he that\", where the Greek has ὁ. The old text has the participle грѧдꙑ, \"coming\", without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:15"
+        ],
+        "o": [
+          "zogr:3561641"
+        ],
+        "t": "forms",
+        "text": "The same participle, \"coming\". The old грѧдꙑ has the short ending. Today's грѧды́й has the long one, with и added.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:16"
+        ],
+        "o": [
+          "zogr:3561644"
+        ],
+        "is": [
+          "pre",
+          "jers"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:17"
+        ],
+        "o": [
+          "zogr:3561645"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:18"
+        ],
+        "o": [
+          "zogr:3561646"
+        ],
+        "is": "byst",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.15:20"
+        ],
+        "o": [
+          "zogr:3561648"
+        ],
+        "t": "forms",
+        "text": "Two forms of one root. The old пръвѣи is an adjective that agrees with \"he\", like the Greek πρῶτος: \"earlier than me\". Today's пе́рвѣе is an adverb, \"earlier\".",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.16": [
+      {
+        "n": [
+          "JOHN.1.16:1",
+          "JOHN.1.16:4",
+          "JOHN.1.16:5"
+        ],
+        "o": [
+          "zogr:3561651",
+          "zogr:3561654",
+          "zogr:3561655"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:2"
+        ],
+        "o": [
+          "zogr:3561652"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:3"
+        ],
+        "o": [
+          "zogr:3561653"
+        ],
+        "is": [
+          "liquid",
+          "ya"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:6"
+        ],
+        "o": [
+          "zogr:3561656"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:7"
+        ],
+        "o": [
+          "zogr:3561657"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:8"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has и҆, \"and\", here, like the Greek καὶ shown beside the verse. The old text has no word for it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:9",
+          "JOHN.1.16:11"
+        ],
+        "o": [
+          "zogr:3561658",
+          "zogr:3561660"
+        ],
+        "is": "grace",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.16:10"
+        ],
+        "o": [
+          "zogr:3561659"
+        ],
+        "t": "sound",
+        "text": "The same word, \"in return for\". Today's text writes о for the old ъ, and the erok, ̾, at the end.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 1.17": [
+      {
+        "n": [
+          "JOHN.1.17:1",
+          "JOHN.1.17:2",
+          "JOHN.1.17:4",
+          "JOHN.1.17:8",
+          "JOHN.1.17:9"
+        ],
+        "o": [
+          "zogr:3561661",
+          "zogr:3561662",
+          "zogr:3561664",
+          "zogr:3561667",
+          "zogr:3561668"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:3"
+        ],
+        "o": [
+          "zogr:3561663"
+        ],
+        "t": "sound",
+        "text": "The same name, Moses, in the instrumental. Today's text writes it with ѡ and ѷ, after the Greek Μωϋσέως, and with the ending -мъ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:5"
+        ],
+        "o": [
+          "zogr:3561665"
+        ],
+        "is": "bys",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:6"
+        ],
+        "o": [
+          "zogr:3561666"
+        ],
+        "is": "grace",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:7"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has же, \"but\", here. Neither the old text nor the Greek shown beside the verse has a word for it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:10"
+        ],
+        "o": [
+          "zogr:3561669"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:11"
+        ],
+        "o": [
+          "zogr:3561670"
+        ],
+        "is": [
+          "titlo",
+          "instr"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.1.17:12"
+        ],
+        "o": [
+          "zogr:3561671"
+        ],
+        "is": "byst",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "zogr:3561672"
+        ],
+        "t": "text",
+        "text": "коньцъ, \"end\", is a note for the reader in church: it marks where a reading ends. It is not part of the verse.",
+        "story": "manuscripts",
+        "status": "draft"
+      }
+    ],
     "JOHN 1.35": [
       {
         "n": [

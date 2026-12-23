@@ -1,0 +1,1062 @@
+{
+  "schema": 1,
+  "n": 14,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "The imperfect tells what was going on in the past, what happened again and again, or what was so at the time. The King James Version often has the plain past for it, \"sought\" or \"said\", so the Old Church Slavonic ending tells you more than the English does. The Greek beside it is most often an imperfect too."
+      },
+      {
+        "example": {
+          "c": "LUKE 19",
+          "from": 47,
+          "ms": "marianus",
+          "mark": [
+            "marianus:600223"
+          ]
+        },
+        "note": "искаахѫ, \"sought\", is an imperfect, like the Greek ἐζήτουν: they went on seeking."
+      },
+      {
+        "h": "The endings"
+      },
+      {
+        "table": {
+          "caption": "The imperfect of two verbs",
+          "head": [
+            "",
+            "глаголати, \"to say\"",
+            "вѣдѣти, \"to know\""
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "глаголаахъ",
+              "вѣдѣахъ"
+            ],
+            [
+              "\"thou\"",
+              "—",
+              "вѣдѣаше"
+            ],
+            [
+              "\"he, she, it\"",
+              "глаголааше",
+              "вѣдѣаше"
+            ],
+            [
+              "\"we\"",
+              "—",
+              "—"
+            ],
+            [
+              "\"ye\"",
+              "—",
+              "—"
+            ],
+            [
+              "\"they\"",
+              "глаголаахѫ",
+              "вѣдѣахѫ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L2ce5d15f97"
+              },
+              {
+                "l": "L100a6b8912"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "\"Thou\" and \"he, she, it\" share one ending, -аше. So вѣдѣаше is \"thou knewest\" or \"he knew\", and the words around it decide. \"They\" has -ахѫ, with a nasal vowel."
+      },
+      {
+        "p": "\"We\" and \"ye\" are rare in the imperfect. \"We\" ends in -хомъ, which you will see below in бѣхомъ. \"Ye\" ends in -ашете: помꙑшлѣашете, \"ye disputed\" ([Mark 9:33](read:MARK.9.33@marianus)). The dual has -ховѣ for \"we two\". Mary says to Jesus that his father and she искааховѣ тебе, \"have sought thee\" ([Luke 2:48](read:LUKE.2.48@marianus))."
+      },
+      {
+        "h": "How the imperfect is built"
+      },
+      {
+        "table": {
+          "caption": "\"He\" and \"they\" in five verbs",
+          "head": [
+            "",
+            "\"he, she, it\"",
+            "\"they\""
+          ],
+          "rows": [
+            [
+              "глаголати",
+              "глаголааше",
+              "глаголаахѫ"
+            ],
+            [
+              "имѣти",
+              "имѣаше",
+              "имѣахѫ"
+            ],
+            [
+              "ити",
+              "идѣаше",
+              "идѣахѫ"
+            ],
+            [
+              "мощи",
+              "можааше",
+              "можаахѫ"
+            ],
+            [
+              "ходити",
+              "хождааше",
+              "хождаахѫ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "l": "L2ce5d15f97"
+              },
+              {
+                "l": "L73e2a80fc3"
+              },
+              {
+                "l": "L6d5938f5b5"
+              },
+              {
+                "l": "Leaf74cc281"
+              },
+              {
+                "l": "L7216158164"
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "Two vowels stand together before the ending: -аа- or -ѣа-. A stem in -а or -ѣ adds а to its own vowel, as in глаголати and имѣти. A stem in a consonant adds -ѣа-, as in идѣаше. After ж that ѣ is а, so мог- gives можааше. In ходити, д becomes -жд-, as it does in виждѫ, \"I see\"."
+      },
+      {
+        "p": "The scribes often drew the two vowels into one, and wrote имѣше for имѣаше. Today's text always has one: и҆мѧ́ше, глаго́лаше."
+      },
+      {
+        "h": "\"Was\""
+      },
+      {
+        "table": {
+          "caption": "\"Was\" and \"were\", from бꙑти",
+          "head": [
+            "",
+            "short",
+            "long"
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "бѣхъ",
+              "—"
+            ],
+            [
+              "\"thou\"",
+              "бѣ",
+              "—"
+            ],
+            [
+              "\"he, she, it\"",
+              "бѣ",
+              "бѣаше"
+            ],
+            [
+              "\"we\"",
+              "бѣхомъ",
+              "—"
+            ],
+            [
+              "\"ye\"",
+              "—",
+              "—"
+            ],
+            [
+              "\"they\"",
+              "бѣшѧ",
+              "бѣахѫ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "imperfect",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L2c3ee644a1"
+              },
+              {
+                "l": "L2c3ee644a1"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "Both sets mean \"was\" and \"were\". The long one has the usual endings of the imperfect. Grammars differ on the short one: some call it an imperfect, and others an aorist that does the work of an imperfect. The labels in this app follow the grammars of each language: the old бѣ is an imperfect there, and today's бѣ̀ an aorist."
+      },
+      {
+        "h": "\"Was\" and \"came to be\" in John 1"
+      },
+      {
+        "p": "бꙑти has another past, бꙑстъ, \"came to be\" or \"was made\". It is an aorist, which tells of an act as one whole. The next two chapters teach that tense. John 1 keeps the two apart, as the Greek does with ἦν and ἐγένετο."
+      },
+      {
+        "table": {
+          "caption": "Two pasts of бꙑти",
+          "head": [
+            "",
+            "Old text",
+            "Greek",
+            "King James Version"
+          ],
+          "rows": [
+            [
+              "1:1",
+              "бѣаше",
+              "ἦν",
+              "\"was the Word\""
+            ],
+            [
+              "1:6",
+              "бꙑстъ",
+              "ἐγένετο",
+              "\"There was a man\""
+            ],
+            [
+              "1:8",
+              "не бѣ",
+              "οὐκ ἦν",
+              "\"He was not that Light\""
+            ],
+            [
+              "1:14",
+              "бꙑстъ",
+              "ἐγένετο",
+              "\"was made flesh\""
+            ]
+          ]
+        }
+      },
+      {
+        "p": "English can say \"was\" for both. So look at the verb: миръ тѣмь бꙑс, \"the world was made by him\" ([John 1:10](read:JOHN.1.10@zogr)). There the scribe wrote бꙑстъ short, as бꙑс."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "JOHN 1",
+      "from": 1,
+      "to": 17,
+      "ms": "zogr",
+      "text": "Verse 10 has \"was\" twice: \"He was in the world, and the world was made by him.\" The old text has two forms of бꙑти there. Tap the imperfect, the one for what was so already.",
+      "answers": [
+        "zogr:3561559"
+      ],
+      "why": "бѣ is \"was\", like the Greek ἦν: he was in the world. бꙑс, for бꙑстъ, is \"was made\", like ἐγένετο.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561468"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561515"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561551"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561559"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561568"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561582"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561585"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561602"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561619"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561628"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561640"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561645"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561657"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-when-young",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest…\" Tap the four verbs in the imperfect.",
+      "show": {
+        "c": "JOHN 21",
+        "from": 18,
+        "ms": "zogr"
+      },
+      "answers": [
+        "zogr:3574459",
+        "zogr:3574461",
+        "zogr:3574465",
+        "zogr:3574467"
+      ],
+      "grammar": {
+        "tense": "imperfect"
+      },
+      "why": "бѣ, поꙗсаше, хождѣаше and хотѣаше tell how things used to be. All four are \"thou\".",
+      "wrong": [
+        {
+          "t": "zogr:3574456",
+          "why": "глаголѭ is \"I say\", in the present."
+        },
+        {
+          "t": "zogr:3574483",
+          "why": "хоштеши is \"thou wilt\", in the present. Its imperfect stands earlier in the verse."
+        },
+        {
+          "t": "zogr:3574480",
+          "why": "ведетъ is a present form. Here it means the future, \"shall carry\"."
+        },
+        {
+          "t": "zogr:3574460",
+          "why": "юнъ is \"young\", an adjective."
+        }
+      ],
+      "other": "Look for -аше, and for the short \"was\"."
+    },
+    {
+      "id": "heard-him",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And the common people heard him gladly.\" What form is послоушаахѫ here?",
+      "show": {
+        "c": "MARK 12",
+        "from": 37,
+        "ms": "marianus",
+        "mark": [
+          "marianus:548016"
+        ]
+      },
+      "options": [
+        {
+          "text": "Imperfect, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-аахѫ is \"they\" in the imperfect: they kept listening."
+        },
+        {
+          "text": "Imperfect, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "\"He\" would end in -аше. The subject народи is plural."
+        },
+        {
+          "text": "Present, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "That is послоушаѭтъ, \"they hear\", with -ѭтъ."
+        }
+      ]
+    },
+    {
+      "id": "i-knew",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"And I knew him not.\" Type \"I knew\", from вѣдѣти.",
+      "about": {
+        "l": "L100a6b8912",
+        "grammar": {
+          "number": "singular",
+          "person": "1st person",
+          "tense": "imperfect",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "вѣдѣахъ"
+      ],
+      "why": "\"I\" ends in -ахъ.",
+      "wrong": [
+        {
+          "text": "вѣмь",
+          "why": "That is \"I know\", in the present."
+        },
+        {
+          "text": "вѣдѣаше",
+          "why": "That is \"thou knewest\" or \"he knew\"."
+        },
+        {
+          "text": "вѣдѣахѫ",
+          "why": "That is \"they knew\"."
+        }
+      ],
+      "other": "Start with вѣдѣ- and add -ахъ."
+    },
+    {
+      "id": "they-could",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Type \"they could\", from мощи.",
+      "about": {
+        "l": "Leaf74cc281",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "imperfect",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "можаахѫ"
+      ],
+      "why": "г becomes ж before -аа-, and \"they\" ends in -ахѫ.",
+      "wrong": [
+        {
+          "text": "можааше",
+          "why": "That is \"he could\"."
+        },
+        {
+          "text": "могѫтъ",
+          "why": "That is \"they can\", in the present."
+        }
+      ],
+      "other": "Start with можа- and add -ахѫ."
+    },
+    {
+      "id": "he-walked",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"he walked\", again and again?",
+      "about": {
+        "l": "L7216158164",
+        "grammar": {
+          "number": "singular",
+          "person": "3rd person",
+          "tense": "imperfect",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "хождааше",
+          "right": true,
+          "why": "-аше is \"he\" in the imperfect, and the д of ходити becomes -жд-."
+        },
+        {
+          "text": "ходитъ",
+          "why": "That is \"he walks\", in the present."
+        },
+        {
+          "text": "хождаахъ",
+          "why": "That is \"I walked\"."
+        }
+      ]
+    },
+    {
+      "id": "i-was-blind",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…whereas I was blind, now I see.\" What form is бѣхъ here?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612640"
+        ]
+      },
+      "options": [
+        {
+          "text": "Imperfect, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-хъ is \"I\" in the past."
+        },
+        {
+          "text": "Imperfect, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "\"He was\" is бѣ or бѣаше."
+        },
+        {
+          "text": "Present, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "present"
+          },
+          "why": "\"I am\" is есмь. The present in this sentence is виждѫ, \"I see\"."
+        }
+      ]
+    },
+    {
+      "id": "greek-was",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does the marked бѣ render?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 10,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561559"
+        ]
+      },
+      "options": [
+        {
+          "text": "ἦν",
+          "right": true,
+          "why": "ἦν is \"was\", an imperfect too."
+        },
+        {
+          "text": "ἐγένετο",
+          "why": "That is \"came to be\", бꙑс in this verse."
+        },
+        {
+          "text": "ἔγνω",
+          "why": "That is \"knew\", позна."
+        }
+      ]
+    },
+    {
+      "id": "translate-loved",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Translate the verse.",
+      "show": {
+        "c": "JOHN 11",
+        "from": 5,
+        "ms": "marianus"
+      },
+      "model": "Now Jesus loved Martha, and her sister, and Lazarus.",
+      "why": "люблѣаше is the imperfect of любити, for a love that lasted. The three he loved are objects: мартѫ, сестрѫ and лазарѣ. The model is the King James Version's wording."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-said",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And he said unto Jesus, Lord, remember me…\" What form is глаголааше?",
+      "show": {
+        "c": "LUKE 23",
+        "from": 42,
+        "ms": "marianus",
+        "mark": [
+          "marianus:603680"
+        ]
+      },
+      "review": {
+        "l": "L2ce5d15f97"
+      },
+      "options": [
+        {
+          "text": "Imperfect, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-аше is \"he\" in the imperfect. English just has \"said\"."
+        },
+        {
+          "text": "Imperfect, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "\"They\" would be глаголаахѫ."
+        },
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "\"He says\" is глаголетъ."
+        }
+      ]
+    },
+    {
+      "id": "check-wouldest",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What can хотѣаше mean?",
+      "review": {
+        "l": "L7a20fd2fd6"
+      },
+      "options": [
+        {
+          "text": "\"Thou wouldest\" or \"he would\"",
+          "right": true,
+          "why": "\"Thou\" and \"he\" share the ending -аше."
+        },
+        {
+          "text": "Only \"he would\"",
+          "why": "\"Thou\" has the same ending in the imperfect."
+        },
+        {
+          "text": "\"They would\"",
+          "why": "\"They\" ends in -ахѫ, хотѣахѫ."
+        }
+      ]
+    },
+    {
+      "id": "check-they-had",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"they had\"?",
+      "review": {
+        "l": "L73e2a80fc3"
+      },
+      "about": {
+        "l": "L73e2a80fc3",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "imperfect",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "имѣахѫ",
+          "right": true,
+          "why": "-ахѫ is \"they\" in the imperfect."
+        },
+        {
+          "text": "имѫтъ",
+          "why": "That is \"they have\", in the present."
+        },
+        {
+          "text": "имѣаше",
+          "why": "That is \"he had\"."
+        }
+      ]
+    },
+    {
+      "id": "check-there-was-a-man",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Verse 6 has бꙑстъ and not бѣ. What does that tell you?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 6,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561515"
+        ]
+      },
+      "review": {
+        "l": "L2c3ee644a1"
+      },
+      "options": [
+        {
+          "text": "It tells of the man's coming, as one event.",
+          "right": true,
+          "why": "бꙑстъ is \"came to be\", like the Greek ἐγένετο."
+        },
+        {
+          "text": "It tells how things were at the time.",
+          "why": "That would be бѣ, as in verse 8."
+        },
+        {
+          "text": "It tells what will be.",
+          "why": "The future is бѫдетъ."
+        }
+      ]
+    },
+    {
+      "id": "check-that-light",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "не бѣ тъ свѣтъ: what does it say of John?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 8,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561538"
+        ]
+      },
+      "review": {
+        "l": "L2c3ee644a1"
+      },
+      "options": [
+        {
+          "text": "He was not that Light.",
+          "right": true,
+          "why": "не бѣ is \"was not\". He came to bear witness of it."
+        },
+        {
+          "text": "That light did not come to be.",
+          "why": "That would need бꙑстъ."
+        },
+        {
+          "text": "He is not that Light.",
+          "why": "\"Is not\" is нѣстъ. бѣ is past."
+        }
+      ]
+    },
+    {
+      "id": "check-knew-not",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "миръ его не позна: who did not know whom?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 10,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561568"
+        ]
+      },
+      "review": {
+        "l": "L3d41f8abdb"
+      },
+      "options": [
+        {
+          "text": "The world did not know him.",
+          "right": true,
+          "why": "миръ is the subject, and его, \"him\", is the object."
+        },
+        {
+          "text": "He did not know the world.",
+          "why": "его is \"him\", not \"he\". The word that could be the subject is миръ."
+        },
+        {
+          "text": "The world was not known by him.",
+          "why": "позна is active: the world is the one that knows, or does not."
+        }
+      ]
+    },
+    {
+      "id": "check-dwelt",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does вьсели сѧ въ нꙑ say?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 14,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561614"
+        ]
+      },
+      "review": {
+        "l": "L314367d291"
+      },
+      "options": [
+        {
+          "text": "He dwelt among us.",
+          "right": true,
+          "why": "въселити with сѧ is \"to dwell\"."
+        },
+        {
+          "text": "He made us dwell.",
+          "why": "Without сѧ the verb is \"to make dwell\". Here сѧ stands after it."
+        },
+        {
+          "text": "We saw his glory.",
+          "why": "That is видѣхомъ славѫ его, later in the verse."
+        }
+      ]
+    },
+    {
+      "id": "check-of-grace",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…full of grace and truth.\" What form is благодѣти?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 14,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561628"
+        ]
+      },
+      "review": {
+        "l": "L0045e11e77"
+      },
+      "options": [
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "исплънь, \"full\", takes the genitive for what fills. истинꙑ is a genitive too."
+        },
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "why": "The dative looks the same, but \"full\" takes the genitive. истинꙑ shows it."
+        },
+        {
+          "text": "Nominative plural",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural"
+          },
+          "why": "That looks the same too, but grace is not the subject here."
+        }
+      ]
+    },
+    {
+      "id": "check-power",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "The old text has власть, \"power\". What does today's text have here?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 12,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561584"
+        ]
+      },
+      "review": {
+        "l": "Lf5d0fe5cff"
+      },
+      "options": [
+        {
+          "text": "ѡ҆́бласть",
+          "right": true,
+          "why": "It renders ἐξουσία as власть does, and it is old too."
+        },
+        {
+          "text": "благода́ть",
+          "why": "That is \"grace\"."
+        },
+        {
+          "text": "свидѣ́тельство",
+          "why": "That is \"witness\"."
+        }
+      ]
+    },
+    {
+      "id": "check-before-me",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…for he was before me.\" What form is мене?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 15,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561649"
+        ]
+      },
+      "review": {
+        "l": "L0fe50e89b6"
+      },
+      "options": [
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "пръвѣи is \"earlier\", and the one compared is in the genitive: \"earlier than me\"."
+        },
+        {
+          "text": "Dative singular",
+          "grammar": {
+            "case": "dative",
+            "number": "singular"
+          },
+          "why": "That is мнѣ, as in по мнѣ, \"after me\", in the same verse."
+        },
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "why": "That is мъноѭ, as in прѣдъ мъноѭ, in the same verse."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,21 @@
 {
   "schema": 1,
   "words": {
+    "L0045e11e77": {
+      "short": "grace",
+      "more": "It renders Greek χάρις: Благодѣть въз благодѣть, \"grace for grace\" ([John 1:16](read:JOHN.1.16@zogr)).",
+      "status": "draft"
+    },
+    "L004e8cf72b": {
+      "short": "fulness",
+      "more": "It renders Greek πλήρωμα: отъ исплънениꙗ его, \"of his fulness\" ([John 1:16](read:JOHN.1.16@zogr)).",
+      "status": "draft"
+    },
+    "L01b07d885b": {
+      "short": "blood",
+      "more": "It renders Greek αἷμα: плъть и крвъ, \"flesh and blood\" ([Matthew 16:17](read:MATT.16.17@marianus)).",
+      "status": "draft"
+    },
     "L01bfd9e336": {
       "short": "as, just as",
       "more": "It renders Greek καθώς and ὡς: ꙗкоже рече исаиꙗ пророкъ, \"as said the prophet Esaias\" ([John 1:23](read:JOHN.1.23@marianus)).",
@@ -186,6 +201,11 @@
         "hash": "abe30e1966b9e26d"
       }
     },
+    "L0c0a92fd9a": {
+      "short": "witness, testimony",
+      "more": "It renders Greek μαρτυρία: истинъно естъ съвѣдѣтельство его, \"his record is true\" ([John 19:35](read:JOHN.19.35@marianus)).",
+      "status": "draft"
+    },
     "L0c1661f896": {
       "short": "to come, to go",
       "more": "It renders Greek ἔρχομαι: грѧдꙑ къ мьнѣ, \"he that cometh to me\" ([John 6:35](read:JOHN.6.35@marianus)). Its command грѧди is often \"follow\", for ἀκολουθέω.",
@@ -214,6 +234,11 @@
         "date": "2026-12-22",
         "hash": "5b34e6d86690214b"
       }
+    },
+    "L0cee763389": {
+      "short": "flesh",
+      "more": "It renders Greek σάρξ: слово плъть бꙑстъ, \"the Word was made flesh\" ([John 1:14](read:JOHN.1.14@zogr)).",
+      "status": "draft"
     },
     "L0d759a5555": {
       "short": "merciful",
@@ -260,6 +285,11 @@
         "date": "2026-12-22",
         "hash": "66ece5524c293714"
       }
+    },
+    "L0fe50e89b6": {
+      "short": "earlier than, before",
+      "more": "It renders Greek πρῶτος where that means \"before\", and takes the genitive: пръвѣи мене бѣ, \"he was before me\" ([John 1:15](read:JOHN.1.15@zogr)).",
+      "status": "draft"
     },
     "L100a6b8912": {
       "short": "to know",
@@ -514,6 +544,11 @@
         "hash": "dc08f60612c52017"
       }
     },
+    "L1aebac7a3f": {
+      "short": "full",
+      "more": "It renders Greek πλήρης, and keeps one form whatever it describes. What fills is in the genitive: мѫжь исплънь прокаженьꙗ, \"a man full of leprosy\" ([Luke 5:12](read:LUKE.5.12@zogr)).",
+      "status": "draft"
+    },
     "L1d99f8ce82": {
       "short": "then",
       "more": "It renders Greek τότε: тъгда глагола емоу исоусъ, \"then said Jesus unto him\" ([Matthew 26:52](read:MATT.26.52@marianus)).",
@@ -589,6 +624,11 @@
         "date": "2026-12-23",
         "hash": "3a03bc1639910d77"
       }
+    },
+    "L1efd84cec3": {
+      "short": "to sit",
+      "more": "It renders Greek κάθημαι: мариꙗ дома сѣдѣаше, \"Mary sat still in the house\" ([John 11:20](read:JOHN.11.20@marianus)).",
+      "status": "draft"
     },
     "L1f57569ee3": {
       "short": "truth",
@@ -857,6 +897,11 @@
         "hash": "240e6078357fc111"
       }
     },
+    "L285f523da1": {
+      "short": "as many as, as much as",
+      "more": "It renders Greek ὅσος: елико врѣмѧ, \"as long as\" ([Mark 2:19](read:MARK.2.19@marianus)).",
+      "status": "draft"
+    },
     "L29a118e22a": {
       "short": "town, city",
       "more": "It renders Greek πόλις: изиде вънь из града, \"went out of the city\" ([Matthew 21:17](read:MATT.21.17@marianus)).",
@@ -902,6 +947,11 @@
         "date": "2026-12-22",
         "hash": "697aca05bb99b88c"
       }
+    },
+    "L2b7967f9e7": {
+      "short": "asks what should be \"no\"; also \"lest\"",
+      "more": "It opens a question that expects \"no\", for Greek μή: еда бѣсъ можетъ слѣпомъ очи отврѣсти, \"Can a devil open the eyes of the blind?\" ([John 10:21](read:JOHN.10.21@marianus)).",
+      "status": "draft"
     },
     "L2bb8aef6bc": {
       "short": "your (of more than one)",
@@ -1050,6 +1100,16 @@
         "hash": "2fa565b26614ef93"
       }
     },
+    "L314367d291": {
+      "short": "to make dwell; with сѧ, to dwell",
+      "more": "With сѧ it renders Greek σκηνόω and κατασκηνόω: вьсели сѧ въ нꙑ, \"dwelt among us\" ([John 1:14](read:JOHN.1.14@zogr)).",
+      "status": "draft"
+    },
+    "L315d482797": {
+      "short": "like, as",
+      "more": "It renders Greek ὡς: Сънидетъ ꙗко дождь, \"He shall come down as rain\" ([Psalm 71:6](read:PS.71.6@psal-sin)).",
+      "status": "draft"
+    },
     "L322ae0f965": {
       "short": "from now on, henceforth",
       "more": "It renders Greek ἀπὸ τοῦ νῦν: отъ селѣ чловѣкꙑ бѫдеши ловѧ, \"from henceforth thou shalt catch men\" ([Luke 5:10](read:LUKE.5.10@marianus)).",
@@ -1126,6 +1186,11 @@
         "date": "2026-12-22",
         "hash": "5c58ddc0ba3235a0"
       }
+    },
+    "L36927da334": {
+      "short": "to give light to",
+      "more": "It renders Greek φωτίζω: просвѣштаетъ всѣкого чловѣка, \"lighteth every man\" ([John 1:9](read:JOHN.1.9@zogr)).",
+      "status": "draft"
     },
     "L36aa3ab795": {
       "short": "to drive out; to persecute",
@@ -1293,6 +1358,11 @@
         "hash": "d346e85015be9aa6"
       }
     },
+    "L3d41f8abdb": {
+      "short": "to know, to come to know",
+      "more": "It renders Greek γιγνώσκω and ἐπιγιγνώσκω: миръ его не позна, \"the world knew him not\" ([John 1:10](read:JOHN.1.10@zogr)).",
+      "status": "draft"
+    },
     "L3e5964cab6": {
       "short": "of the law",
       "more": "An adjective made from законъ, \"law\": по обꙑчаѭ законьноумоу, \"after the custom of the law\" ([Luke 2:27](read:LUKE.2.27@marianus)). The Greek has a noun there, τοῦ νόμου.",
@@ -1385,6 +1455,11 @@
         "date": "2026-12-22",
         "hash": "d362749e4c84e53a"
       }
+    },
+    "L41d228f931": {
+      "short": "desire, lust, will",
+      "more": "It renders Greek ἐπιθυμία, \"desire\", and θέλημα, \"will\": отъ похоти мѫжьскꙑ, \"of the will of man\" ([John 1:13](read:JOHN.1.13@zogr)).",
+      "status": "draft"
     },
     "L4200ae05ae": {
       "short": "to, towards",
@@ -1511,6 +1586,11 @@
         "date": "2026-12-20",
         "hash": "723c24e421b1c5d5"
       }
+    },
+    "L44ba6cb412": {
+      "short": "a hundred",
+      "more": "It renders Greek ἑκατόν: ово съто, \"some an hundredfold\" ([Matthew 13:8](read:MATT.13.8@marianus)).",
+      "status": "draft"
     },
     "L450cb14398": {
       "short": "revelation",
@@ -1790,6 +1870,11 @@
         "hash": "e3dc70df0eaf9b6d"
       }
     },
+    "L4c6d9c2d0f": {
+      "short": "in return for",
+      "more": "A preposition with the accusative, for Greek ἀντί: въздаахѫ ми зълаа въз добраа, \"They rewarded me evil for good\" ([Psalm 34:12](read:PS.34.12@psal-sin)).",
+      "status": "draft"
+    },
     "L4d36576695": {
       "short": "end",
       "more": "It renders Greek τέλος, and ἄκρον and πέρας, \"farthest point\": коньци землѩ, \"the ends of the earth\" ([Psalm 66:8](read:PS.66.8@psal-sin)).",
@@ -1944,6 +2029,11 @@
         "hash": "58d35506a402ecb8"
       }
     },
+    "L55fbc7118b": {
+      "short": "field, country",
+      "more": "It renders Greek ἀγρός: иже на селѣ, \"him which is in the field\" ([Matthew 24:18](read:MATT.24.18@marianus)). In the Psalter it is also a dwelling.",
+      "status": "draft"
+    },
     "L56203b43aa": {
       "short": "to go over, to pass",
       "more": "It renders Greek μεταβαίνω, παρέρχομαι and διέρχομαι: прѣидетъ отъ съмръти, \"is passed from death\" ([John 5:24](read:JOHN.5.24@marianus)).",
@@ -2020,6 +2110,11 @@
         "hash": "aecefce3ab6ae23d"
       }
     },
+    "L5831a4083d": {
+      "short": "child",
+      "more": "It renders Greek τέκνον: чѧдо отъпоуштаѭтъ ти сѧ грѣси, \"Son, thy sins be forgiven thee\" ([Mark 2:5](read:MARK.2.5@marianus)).",
+      "status": "draft"
+    },
     "L5872585cc9": {
       "short": "hand",
       "more": "It renders Greek χείρ: емъ и за рѫкѫ, \"took him by the hand\" ([Mark 9:27](read:MARK.9.27@marianus)).",
@@ -2034,6 +2129,11 @@
         "date": "2026-12-22",
         "hash": "f8bd904a46bad61f"
       }
+    },
+    "L5876c28941": {
+      "short": "of a man, male",
+      "more": "It is made from мѫжь, \"man\": отъ похоти мѫжьскꙑ, \"of the will of man\" ([John 1:13](read:JOHN.1.13@zogr)). For Greek ἄρσην it is \"male\".",
+      "status": "draft"
     },
     "L5b7cc633ad": {
       "short": "to magnify, to make great",
@@ -2258,6 +2358,11 @@
         "hash": "84d205a363752f37"
       }
     },
+    "L644bea023e": {
+      "short": "to cry out, to call",
+      "more": "It renders Greek κράζω and καλέω: възъва глаголѧ, \"cried, saying\" ([John 1:15](read:JOHN.1.15@zogr)).",
+      "status": "draft"
+    },
     "L64878ba138": {
       "short": "from, out of; of; by",
       "more": "It takes the genitive, and renders Greek ἐκ and ἀπό, \"from\", and ὑπό, \"by\": къто отъ васъ, \"which of you\" ([Luke 11:5](read:LUKE.11.5@marianus)).",
@@ -2425,6 +2530,11 @@
         "date": "2026-12-22",
         "hash": "488658911c6ae81c"
       }
+    },
+    "L694adbb228": {
+      "short": "five",
+      "more": "It renders Greek πέντε. What is counted is in the genitive: имамь бо пѧть братриѩ, \"For I have five brethren\" ([Luke 16:28](read:LUKE.16.28@marianus)).",
+      "status": "draft"
     },
     "L6c75a91f4e": {
       "short": "my, mine",
@@ -2804,6 +2914,11 @@
         "date": "2026-12-18",
         "hash": "d304ea2639bfc030"
       }
+    },
+    "L7aa9d37cf0": {
+      "short": "to show; with сѧ, to appear",
+      "more": "It renders Greek ἀποκαλύπτω and φανερόω, \"to make known\". With сѧ: ꙗвитъ сѩ вь славѣ своеи, \"shall appear in his glory\" ([Psalm 101:17](read:PS.101.17@psal-sin)).",
+      "status": "draft"
     },
     "L7bb3cf1fd2": {
       "short": "will, what someone wants",
@@ -3282,6 +3397,11 @@
         "hash": "daa08ea959e03b16"
       }
     },
+    "L9475cc8e77": {
+      "short": "of the flesh",
+      "more": "It is made from плъть, \"flesh\": отъ похоти плътьскꙑ, \"of the will of the flesh\" ([John 1:13](read:JOHN.1.13@zogr)).",
+      "status": "draft"
+    },
     "L95298ed4f4": {
       "short": "when",
       "more": "It renders Greek ὅταν and ὅτε: егда молите сѧ, \"when ye pray\" ([Luke 11:2](read:LUKE.11.2@marianus)).",
@@ -3450,6 +3570,11 @@
         "hash": "145e1d9fc09e88ed"
       }
     },
+    "L9ede820f1c": {
+      "short": "only begotten, only (child)",
+      "more": "It renders Greek μονογενής: сꙑна своего иночѧдааго, \"his only begotten Son\" ([John 3:16](read:JOHN.3.16@marianus)).",
+      "status": "draft"
+    },
     "L9f9c4ed21d": {
       "short": "to find",
       "more": "It renders Greek εὑρίσκω: иштѣте и обрѧштете, \"seek, and ye shall find\" ([Matthew 7:7](read:MATT.7.7@zogr)).",
@@ -3464,6 +3589,11 @@
         "date": "2026-12-22",
         "hash": "3ae27a3a1e1317a5"
       }
+    },
+    "La02058867e": {
+      "short": "true",
+      "more": "It renders Greek ἀληθής and ἀληθινός: хлѣбъ истинънꙑ, \"the true bread\" ([John 6:32](read:JOHN.6.32@marianus)).",
+      "status": "draft"
     },
     "La0234762ad": {
       "short": "adulterer",
@@ -3602,6 +3732,11 @@
         "date": "2026-12-23",
         "hash": "1f262933e0629712"
       }
+    },
+    "La61a3150fc": {
+      "short": "night",
+      "more": "It renders Greek νύξ: ходитъ ноштиѭ, \"walk in the night\" ([John 11:10](read:JOHN.11.10@marianus)). The manuscripts write it with -шт- or with щ.",
+      "status": "draft"
     },
     "La6272fd0ee": {
       "short": "to lift up; to lead up",
@@ -4258,6 +4393,11 @@
         "hash": "6c3ba3cb4524657d"
       }
     },
+    "Lc51b866ed6": {
+      "short": "to call to oneself",
+      "more": "It renders Greek προσκαλέομαι: призъвавъ оученикꙑ своѩ, \"called his disciples\" ([Matthew 15:32](read:MATT.15.32@zogr)).",
+      "status": "draft"
+    },
     "Lc5974529ee": {
       "short": "righteousness, justice",
       "more": "It renders Greek δικαιοσύνη: о правъдѣ, \"of righteousness\" ([John 16:8](read:JOHN.16.8@marianus)).",
@@ -4460,6 +4600,11 @@
         "date": "2026-12-22",
         "hash": "eda760ed33fbc394"
       }
+    },
+    "Lcb14c2835e": {
+      "short": "to bear witness",
+      "more": "It renders Greek μαρτυρέω: съвѣдѣтельствова иоанъ, \"John bare record\" ([John 1:32](read:JOHN.1.32@marianus)).",
+      "status": "draft"
     },
     "Lcd989af591": {
       "short": "parent",
@@ -5422,6 +5567,11 @@
         "date": "2026-12-23",
         "hash": "7b77aff45151485a"
       }
+    },
+    "Lf5d0fe5cff": {
+      "short": "power, authority",
+      "more": "It renders Greek ἐξουσία: коеѭ властиѭ си творѭ, \"by what authority I do these things\" ([Mark 11:33](read:MARK.11.33@marianus)).",
+      "status": "draft"
     },
     "Lf610737e58": {
       "short": "mighty, strong",

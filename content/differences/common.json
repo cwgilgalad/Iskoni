@@ -702,6 +702,48 @@
         "date": "2026-12-23",
         "hash": "50155b72e230e9fc"
       }
+    },
+    "shta": {
+      "t": "sound",
+      "text": "The same word. The old щ was said sht, and the manuscripts write it щ or -шт-. Today's text writes щ, which is now said as a long soft sh.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "witness": {
+      "t": "sound",
+      "text": "The same word, about bearing witness. The old съвѣдѣтель is built on вѣдѣти, \"to know\". Today's text writes свидѣ́тель-, with и, as in ви́дѣти, \"to see\".",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "grace": {
+      "t": "words",
+      "text": "Two words for \"grace\", Greek χάρις: the old благодѣть, and today's благода́ть, which is written short, under a titlo. Both are old: Codex Marianus has благодать.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "him": {
+      "t": "forms",
+      "text": "The same word, \"him\", as the object. The old и is its own accusative form. Today's є҆го̀ is the genitive, which stands for the object when it is a person.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "gave": {
+      "t": "forms",
+      "text": "Two forms of \"gave\", the aorist of дати. The old дастъ looks just like the present, \"will give\". Today's text has дадѐ.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "john": {
+      "t": "sound",
+      "text": "The same name, John. The old manuscripts write it with о, and most often with one н. Today's text has ѡ and two н, like the Greek Ἰωάννης.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "bys": {
+      "t": "sound",
+      "text": "The same form of бꙑти, \"was\" or \"came to be\". The scribe wrote бꙑс, short for бꙑстъ. Today's text writes it whole, with -ть at the end.",
+      "story": "sounds",
+      "status": "draft"
     }
   }
 }
