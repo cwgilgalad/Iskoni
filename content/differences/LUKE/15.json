@@ -1,0 +1,568 @@
+{
+  "schema": 1,
+  "chapter": "LUKE 15",
+  "verses": {
+    "LUKE 15.11": [
+      {
+        "n": [
+          "LUKE.15.11:1",
+          "LUKE.15.11:5"
+        ],
+        "o": [
+          "marianus:596840",
+          "marianus:596845"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.11:3"
+        ],
+        "o": [
+          "marianus:596843"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.11:6"
+        ],
+        "o": [
+          "marianus:596846"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.11:7"
+        ],
+        "o": [
+          "marianus:596847"
+        ],
+        "is": "hat",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:596842"
+        ],
+        "t": "text",
+        "text": "господъ, \"the Lord\", names the speaker. Today's text leaves it out, and the Greek shown beside the verse has no such word. The King James Version has just \"he\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.11:4"
+        ],
+        "o": [
+          "marianus:596844"
+        ],
+        "t": "words",
+        "text": "Two words for \"a certain\". The old единъ is literally \"one\". Today's нѣ́кїй is \"a certain\", like the Greek τις.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.12": [
+      {
+        "n": [
+          "LUKE.15.12:1",
+          "LUKE.15.12:2",
+          "LUKE.15.12:4",
+          "LUKE.15.12:7",
+          "LUKE.15.12:8",
+          "LUKE.15.12:12",
+          "LUKE.15.12:13",
+          "LUKE.15.12:14",
+          "LUKE.15.12:15"
+        ],
+        "o": [
+          "marianus:596849",
+          "marianus:596850",
+          "marianus:596852",
+          "marianus:596856",
+          "marianus:596857",
+          "marianus:596862",
+          "marianus:596863",
+          "marianus:596864",
+          "marianus:596865"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.12:5"
+        ],
+        "o": [
+          "marianus:596853"
+        ],
+        "is": [
+          "jers",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.12:6"
+        ],
+        "o": [
+          "marianus:596855"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.12:9"
+        ],
+        "o": [
+          "marianus:596858"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.12:10"
+        ],
+        "o": [
+          "marianus:596859"
+        ],
+        "is": "hush",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.12:11"
+        ],
+        "o": [
+          "marianus:596860"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.12:3"
+        ],
+        "o": [
+          "marianus:596851"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"younger\", both the nominative. The old юнѣи has no -ш-. Today's ю҆нѣ́йшїй has -ш-, which most other forms of a comparative have, and a long ending.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.13": [
+      {
+        "n": [
+          "LUKE.15.13:1",
+          "LUKE.15.13:9",
+          "LUKE.15.13:10",
+          "LUKE.15.13:13",
+          "LUKE.15.13:14",
+          "LUKE.15.13:15",
+          "LUKE.15.13:16",
+          "LUKE.15.13:17",
+          "LUKE.15.13:18"
+        ],
+        "o": [
+          "marianus:596867",
+          "marianus:596875",
+          "marianus:596876",
+          "marianus:596879",
+          "marianus:596881",
+          "marianus:596882",
+          "marianus:596883",
+          "marianus:596884",
+          "marianus:596885"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.13:5",
+          "LUKE.15.13:6",
+          "LUKE.15.13:7",
+          "LUKE.15.13:8"
+        ],
+        "o": [
+          "marianus:596871",
+          "marianus:596872",
+          "marianus:596873",
+          "marianus:596874"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.13:12"
+        ],
+        "o": [
+          "marianus:596878"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.13:19"
+        ],
+        "o": [
+          "marianus:596886"
+        ],
+        "is": "long",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.13:20"
+        ],
+        "o": [
+          "marianus:596887"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.13:4"
+        ],
+        "o": [
+          "marianus:596870"
+        ],
+        "is": [
+          "jers",
+          "dz"
+        ],
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.14": [
+      {
+        "n": [
+          "LUKE.15.14:3",
+          "LUKE.15.14:6",
+          "LUKE.15.14:7",
+          "LUKE.15.14:9",
+          "LUKE.15.14:10",
+          "LUKE.15.14:11"
+        ],
+        "o": [
+          "marianus:596891",
+          "marianus:596895",
+          "marianus:596896",
+          "marianus:596898",
+          "marianus:596899",
+          "marianus:596901"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.14:5"
+        ],
+        "o": [
+          "marianus:596894"
+        ],
+        "is": "byst",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.14:12"
+        ],
+        "o": [
+          "marianus:596902"
+        ],
+        "is": "toi",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.14:13"
+        ],
+        "o": [
+          "marianus:596903"
+        ],
+        "is": "hush",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.14:1"
+        ],
+        "o": [
+          "marianus:596889"
+        ],
+        "t": "sound",
+        "text": "The same form, \"having spent\", built from из-, \"out\", and жити, \"to live\". In the old spelling the з of из- and the ж after it have become -жд-. Today's text writes both letters, -зж-. It also leaves out the ъ, and writes ꙋ for ю after ш.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.14:4"
+        ],
+        "o": [
+          "marianus:596892"
+        ],
+        "t": "forms",
+        "text": "\"All\" in two numbers. The old вьсѣ is plural, \"all things\", like the Greek πάντα. Today's всѐ is singular, \"all\".",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.14:14"
+        ],
+        "o": [
+          "marianus:596904",
+          "marianus:596905"
+        ],
+        "t": "words",
+        "text": "Two verbs built on one stem, both with сѧ, \"to be in want\": the old лишити, with и, and today's лиша́тисѧ, with а. Today's text writes сѧ and the verb as one word.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.15": [
+      {
+        "n": [
+          "LUKE.15.15:1",
+          "LUKE.15.15:2",
+          "LUKE.15.15:8",
+          "LUKE.15.15:9",
+          "LUKE.15.15:13"
+        ],
+        "o": [
+          "marianus:596907",
+          "marianus:596908",
+          "marianus:596915",
+          "marianus:596917",
+          "marianus:596921"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:3"
+        ],
+        "o": [
+          "marianus:596909",
+          "marianus:596910"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:5"
+        ],
+        "o": [
+          "marianus:596912"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:6"
+        ],
+        "o": [
+          "marianus:596913"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:7"
+        ],
+        "o": [
+          "marianus:596914"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:10"
+        ],
+        "o": [
+          "marianus:596918"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:11"
+        ],
+        "o": [
+          "marianus:596919"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:14"
+        ],
+        "o": [
+          "marianus:596922"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:4"
+        ],
+        "o": [
+          "marianus:596911"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"one\" after \"joined himself\". The old единомъ is the locative, which this verb can take without a preposition. Today's є҆ди́номꙋ is the dative, like the Greek ἑνί.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:15"
+        ],
+        "o": [
+          "marianus:596923"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"to feed\". After \"sent\" the old text has the supine, пастъ, which tells the purpose. Today's text has the infinitive.",
+        "more": "The supine looks like the infinitive with -тъ for -ти. Today's text no longer uses it.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.15:16"
+        ],
+        "o": [
+          "marianus:596924"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"swine\", both plural. The object of the old supine is in the genitive, свинии. The object of today's infinitive is in the accusative, свинїѧ̑, and the kamora marks it as a plural.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.16": [
+      {
+        "n": [
+          "LUKE.15.16:1",
+          "LUKE.15.16:3",
+          "LUKE.15.16:5",
+          "LUKE.15.16:7",
+          "LUKE.15.16:11",
+          "LUKE.15.16:12",
+          "LUKE.15.16:14"
+        ],
+        "o": [
+          "marianus:596926",
+          "marianus:596928",
+          "marianus:596930",
+          "marianus:596932",
+          "marianus:596937",
+          "marianus:596938",
+          "marianus:596941"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.16:2"
+        ],
+        "o": [
+          "marianus:596927"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.16:4"
+        ],
+        "o": [
+          "marianus:596929"
+        ],
+        "is": "yat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.16:6"
+        ],
+        "o": [
+          "marianus:596931"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.16:8",
+          "LUKE.15.16:10"
+        ],
+        "o": [
+          "marianus:596933",
+          "marianus:596935"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.16:9"
+        ],
+        "o": [
+          "marianus:596934"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.16:13"
+        ],
+        "o": [
+          "marianus:596940"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:596939"
+        ],
+        "t": "text",
+        "text": "The old text says \"no\" twice: никтоже, \"no one\", and then не, \"not\". It means \"no one gave\" all the same. Today's text has никто́же alone, like the Greek οὐδείς.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ]
+  }
+}

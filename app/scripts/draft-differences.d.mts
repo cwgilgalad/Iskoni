@@ -3,8 +3,11 @@ import type { DifferenceItem, DifferencesChapter, LinksChapter } from "../src/li
 
 /** Today's word as the Bible has it, and written out when it is under a titlo. */
 export type TodayForm = { f: string; e?: string };
-/** The shared notes that together turn the old form into today's, or undefined when no set of three does or two smallest sets tie. */
-export function explain(old: string, today: TodayForm): string[] | undefined;
+/**
+ * The shared notes that together turn the old form into today's, or undefined when no set of three does or two smallest
+ * sets tie. For another form of the word ("forms"), one of them must be a note that tells of a form.
+ */
+export function explain(old: string, today: TodayForm, kind?: "sound" | "forms"): string[] | undefined;
 /** A verse's draft items, one per set of notes, and the pairs left for a writer. */
 export function draftVerse(pairs: Pair[], old: (id: string) => string, today: (id: string) => TodayForm): { items: DifferenceItem[]; left: Pair[] };
 /** The list of chapters with this one in its place, in the Bible's order. */

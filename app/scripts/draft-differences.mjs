@@ -19,6 +19,7 @@ const START = "(?<=^| )";
 const END = "(?= |$)";
 /** The end of a word that has a note of its own for its last ъ or ь. */
 const TOLD = `(?<!(?:^| )(?:ест|сѫт)|быст)`;
+const change = ([name, at, to]) => ({ name, at: new RegExp(at, "y"), to });
 const CHANGES = [
   // One word, or one stem.
   ["ot", `${START}отъ${END}`, ["от"]],
@@ -55,6 +56,7 @@ const CHANGES = [
   ["nasals", "ѩ", ["ѧ"]],
   ["nasals", `${START}ѩ`, ["ꙗ"]],
   ["hush", `(?<=[жчшщ])ѧ(?=[^ ])`, ["а"]],
+  ["tsu", "(?<=ц)ю", ["у"]],
   ["dz", "ѕ", ["з"]],
   ["ye", "ѥ", ["е"]],
   ["yerok", "ъ", ["̾"]],
@@ -65,19 +67,33 @@ const CHANGES = [
   ["sia", ` (?=сѧ$)`, [""]],
   ["joined", ` (?!сѧ$)`, [""]],
   ["jers", `ъ(?= )`, [""]],
-].map(([name, at, to]) => ({ name, at: new RegExp(at, "y"), to }));
+].map(change);
+
+/** The changes that make another form of the word, and so count only for a pair a writer has typed "forms". */
+const FORMS = [
+  ["him", `${START}и${END}`, ["его"]],
+  ["toi", `${START}тъ${END}`, ["тои"]],
+  ["sei", `${START}сь${END}`, ["сеи"]],
+  ["siya", `${START}си${END}`, ["сиѧ"]],
+  ["vsya", `${START}вьсѣ${END}`, ["всѧ"]],
+  ["imperfect", "[ѣꙗа]а(?=[шх])", ["ѧ", "а", "ѣ"]],
+  ["long", `ы${END}`, ["ыи"]],
+  ["ago", `(?<=[^ ])ого${END}`, ["аго"]],
+].map(change);
+const FORM_NAMES = new Set(FORMS.map((c) => c.name));
 
 /**
  * The shared notes, in the order a difference names them, with the changes each one tells and those it tells as well
  * when they are there. The first note named gives the difference its type, so the notes on marks alone come last.
  */
 const NOTES = [
+  ...[...FORM_NAMES].map((name) => [name]),
   ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["prii"], ["izy"],
   ["tsia", ["tsia"], ["nasals", "hush"]],
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],
   ["jersnasals", ["jers", "nasals"]],
-  ["jers"], ["nasals"], ["liquid"], ["pre"], ["yat"], ["ya"], ["shta"], ["dz"], ["ye"], ["swap"], ["instr"], ["ki"], ["sha"],
+  ["jers"], ["nasals"], ["liquid"], ["pre"], ["yat"], ["ya"], ["shta"], ["hush"], ["tsu"], ["dz"], ["ye"], ["swap"], ["instr"], ["ki"], ["sha"],
   ["joined"], ["yerok"], ["sia"],
 ].map(([id, tells = [id], also = []]) => ({ id, tells, all: [...tells, ...also] }));
 
@@ -87,8 +103,8 @@ const letters = (form) => form.split(" ").map((w) => w.split("̾").map(markKey).
 const KAMORA = /̑/;
 const BREATHING = /҆/;
 
-/** Every set of changes that turns the old letters into today's, each as its names. */
-function derivations(old, today) {
+/** Every set of these changes that turns the old letters into today's, each as its names. */
+function derivations(old, today, able) {
   const found = new Map();
   const step = (i, out, used) => {
     if (!today.startsWith(out)) return;
@@ -97,7 +113,7 @@ function derivations(old, today) {
       return;
     }
     step(i + 1, out + old[i], used);
-    for (const { name, at, to } of CHANGES) {
+    for (const { name, at, to } of able) {
       at.lastIndex = i;
       const m = at.exec(old);
       if (m) for (const t of to) step(i + m[0].length, out + t, new Set(used).add(name));
@@ -119,17 +135,19 @@ function covers(changes) {
   return sets;
 }
 
-export function explain(old, today) {
+export function explain(old, today, kind = "sound") {
   const a = letters(old);
   const b = letters(today.e ?? today.f);
   if (!a || !b) return undefined;
   if (a === b) {
+    if (kind === "forms") return undefined;
     if (/^симон/.test(a)) return ["simon"];
-    // The kamora tells which form it is, and its note is on words that begin with a vowel.
-    if (KAMORA.test((today.e ?? today.f).normalize("NFD"))) return BREATHING.test((today.e ?? today.f).normalize("NFD")) ? ["kamora"] : undefined;
+    // The kamora tells which form it is; its first note tells of the breathing too, which a word that begins with a vowel has.
+    if (KAMORA.test((today.e ?? today.f).normalize("NFD"))) return [BREATHING.test((today.e ?? today.f).normalize("NFD")) ? "kamora" : "hat"];
     return [today.e ? "titlo" : "accents"];
   }
-  const sets = derivations(a, b).flatMap(covers).sort((x, y) => x.ids.length - y.ids.length || x.twice - y.twice);
+  const found = kind === "forms" ? derivations(a, b, [...FORMS, ...CHANGES]).filter((used) => [...used].some((c) => FORM_NAMES.has(c))) : derivations(a, b, CHANGES);
+  const sets = found.flatMap(covers).sort((x, y) => x.ids.length - y.ids.length || x.twice - y.twice);
   const [best, next] = sets;
   if (!best || (next && next.ids.length === best.ids.length && next.twice === best.twice)) return undefined;
   return best.ids;
@@ -141,9 +159,9 @@ export function draftVerse(pairs, old, today) {
   for (const p of pairs) {
     if (p.t === "same") continue;
     const words = p.n.map(today);
-    const notes = p.t === "marks" || p.t === "sound"
-      ? explain(p.o.map(old).join(" "), { f: words.map((w) => w.f).join(" "), ...(words.some((w) => w.e) && { e: words.map((w) => w.e ?? w.f).join(" ") }) })
-      : undefined;
+    const notes = p.t === "words" || p.t === "text"
+      ? undefined
+      : explain(p.o.map(old).join(" "), { f: words.map((w) => w.f).join(" "), ...(words.some((w) => w.e) && { e: words.map((w) => w.e ?? w.f).join(" ") }) }, p.t === "forms" ? "forms" : "sound");
     if (!notes) {
       left.push(p);
       continue;

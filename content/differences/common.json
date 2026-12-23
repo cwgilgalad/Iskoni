@@ -819,6 +819,50 @@
         "date": "2026-12-23",
         "hash": "abef05dd51e04b4f"
       }
+    },
+    "dz": {
+      "t": "sound",
+      "text": "The same word. The old letter ѕ, once said dz, came to be said z. Today's text keeps ѕ only where a root begins, as in ѕѣлѡ̀, \"very\", and ѕло̀, \"evil\". Here it writes з.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "yat": {
+      "t": "sound",
+      "text": "The same word. Today's text writes е here for the old ѣ, as it does in вре́мѧ, \"time\". Other words keep their ѣ: грѣ́хъ, \"sin\", does. Church readers say the two letters alike.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "hush": {
+      "t": "sound",
+      "text": "The same word. The old nasal ѧ came to be said ya, and after ж, ч, ш and щ just a. Today's text writes that а here.",
+      "more": "It keeps ѧ after these letters in some endings, as in на́шѧ, \"our\", with a plural object.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "tsu": {
+      "t": "sound",
+      "text": "The same form. The old ц was a soft sound, and the letter ю after it shows this. Today's text always writes ꙋ after ц.",
+      "more": "The scribe of Codex Marianus was of two minds: he wrote both -цю and -цоу.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "toi": {
+      "t": "forms",
+      "text": "Two forms of \"that\", which can also mean \"he\": the old short тъ, and today's то́й, which has the pronoun и added at the end.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "hat": {
+      "t": "marks",
+      "text": "The same form, a plural or a dual. Today's text marks it with ̑, the kamora, which it puts on some plural and dual forms to tell them from singular forms spelled alike.",
+      "story": "marks",
+      "status": "draft"
+    },
+    "long": {
+      "t": "forms",
+      "text": "The same word and case, in two forms. The old one is short. Today's is long: it has the pronoun и, \"he\", added at the end.",
+      "story": "recensions",
+      "status": "draft"
     }
   }
 }

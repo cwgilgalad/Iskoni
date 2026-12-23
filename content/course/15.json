@@ -1,0 +1,955 @@
+{
+  "schema": 1,
+  "n": 15,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "The aorist tells of a past act as one whole: \"he said\", \"he went\", \"they found\". It is the tense that carries a story from one event to the next. The Greek beside it is most often an aorist too. The King James Version has the plain past for it, or \"have\" with the verb, as in \"I have found\"."
+      },
+      {
+        "example": {
+          "c": "LUKE 15",
+          "from": 13,
+          "ms": "marianus",
+          "mark": [
+            "marianus:596876",
+            "marianus:596883"
+          ]
+        },
+        "note": "отиде, \"took his journey\", and расточи, \"wasted\", are aorists. Each tells one event, and the second follows the first."
+      },
+      {
+        "p": "The imperfect of the last chapter paints what was going on around the events. This reading has ten aorists and three imperfects. The choice is the writer's: имѣ, \"had\", in verse 11 is an aorist, though the Greek εἶχεν there is an imperfect."
+      },
+      {
+        "p": "Old Church Slavonic makes the aorist in more than one way. This chapter has two of them, and the next has the third."
+      },
+      {
+        "h": "The sigmatic aorist"
+      },
+      {
+        "table": {
+          "caption": "The sigmatic aorist of two verbs",
+          "head": [
+            "",
+            "сътворити, \"to do\"",
+            "вѣровати, \"to believe\""
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "сътворихъ",
+              "вѣровахъ"
+            ],
+            [
+              "\"thou\"",
+              "сътвори",
+              "вѣрова"
+            ],
+            [
+              "\"he, she, it\"",
+              "сътвори",
+              "вѣрова"
+            ],
+            [
+              "\"we\"",
+              "сътворихомъ",
+              "вѣровахомъ"
+            ],
+            [
+              "\"ye\"",
+              "сътвористе",
+              "вѣровасте"
+            ],
+            [
+              "\"they\"",
+              "сътворишѧ",
+              "вѣровашѧ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L64faf290fb"
+              },
+              {
+                "l": "Lfe24ff71ee"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "This is by far the commoner of the two. In verbs like these two, take -ти off the infinitive, and you have \"thou\" and \"he\". The other persons add -хъ, -хомъ, -сте and -шѧ."
+      },
+      {
+        "p": "The name comes from sigma, the Greek letter s. The ending once began with -с-, which you still see in \"ye\". In most verbs it became х or ш in the other persons. A few keep it: приѩти, \"to receive\", has приѩсъ, \"I received\", and приѩсѧ, \"they received\"."
+      },
+      {
+        "h": "The simple aorist"
+      },
+      {
+        "table": {
+          "caption": "The simple aorist of two verbs",
+          "head": [
+            "",
+            "прити, \"to come\"",
+            "обрѣсти, \"to find\""
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "придъ",
+              "обрѣтъ"
+            ],
+            [
+              "\"thou\"",
+              "приде",
+              "обрѣте"
+            ],
+            [
+              "\"he, she, it\"",
+              "приде",
+              "обрѣте"
+            ],
+            [
+              "\"we\"",
+              "придомъ",
+              "обрѣтомъ"
+            ],
+            [
+              "\"ye\"",
+              "придете",
+              "—"
+            ],
+            [
+              "\"they\"",
+              "придѫ",
+              "обрѣтѫ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L6396392630"
+              },
+              {
+                "l": "L9f9c4ed21d"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "A small group of verbs has this one, all with a stem that ends in a consonant. The endings go straight onto the stem, with no -с- or -х-. You will meet it most often in ити, \"to go\", and the verbs built on it, such as прити and отити. Others are обрѣсти and пасти, \"to fall\", with паде, \"he fell\", and падѫ, \"they fell\"."
+      },
+      {
+        "p": "рещи, \"to say\", mixes the two. \"I said\" is рѣхъ and \"they said\" is рѣшѧ, but \"he said\" is рече."
+      },
+      {
+        "p": "Grammars don't all use the same names. Some call the simple aorist asigmatic, \"without s\", or the root aorist."
+      },
+      {
+        "h": "When -тъ is not the present"
+      },
+      {
+        "p": "Some short verbs add -тъ to \"thou\" and \"he\" in the aorist: начѧтъ, \"he began\", приѩтъ, \"he received\", and оумьрѣтъ, \"he died\". The stem tells them from the present, which has начьнетъ and оумьретъ. You know бꙑстъ, \"came to be\", from the last chapter. дастъ, \"he gave\", is another in -стъ, and it can also mean \"he will give\"."
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "\"Thou\" and \"he\" are the same in every aorist. The words around the verb decide.",
+          "придѫ, \"they came\", is also \"I shall come\", in the present.",
+          "сътвори, \"he did\", is also the command \"do!\".",
+          "Today's text has given up the simple endings -ъ and -ѫ. For придѫ it has прїидо́ша, and for обрѣтѫ, ѡ҆брѣто́ша. The next chapter teaches these."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 15",
+      "from": 11,
+      "to": 16,
+      "ms": "marianus",
+      "text": "Aorists carry this story from event to event: he divided, he went, he wasted, he began to be in want. Three verbs in verse 16 are imperfects, and tell how things then were. Tap all three.",
+      "answers": [
+        "marianus:596927",
+        "marianus:596934",
+        "marianus:596940"
+      ],
+      "grammar": {
+        "tense": "imperfect"
+      },
+      "why": "желааше is \"he was longing\", ꙗдѣахѫ \"they were eating\", and не даꙗше \"was not giving\". The Greek has imperfects here too: ἐπεθύμει, ἤσθιον, ἐδίδου.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596845"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596859"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596863"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596876"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596883"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596894"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596898"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596903"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596909"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596918"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596927"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596934"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596940"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-divided",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "Verse 12 tells two events of the story: the younger son spoke, and his father divided the goods. Tap the two aorists.",
+      "show": {
+        "c": "LUKE 15",
+        "from": 12,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:596850",
+        "marianus:596863"
+      ],
+      "grammar": {
+        "tense": "aorist"
+      },
+      "why": "рече is \"he said\", and раздѣли \"he divided\". Each is one event.",
+      "wrong": [
+        {
+          "t": "marianus:596856",
+          "why": "даждь is a command, \"give\"."
+        }
+      ],
+      "other": "That word doesn't tell a past event."
+    },
+    {
+      "id": "grammar-glorified",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"I have glorified thee on the earth…\" What form is прославихъ?",
+      "show": {
+        "c": "JOHN 17",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:618369"
+        ]
+      },
+      "options": [
+        {
+          "text": "Aorist, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "aorist"
+          },
+          "right": true,
+          "why": "The bare stem and -хъ make \"I\". The King James Version has \"have glorified\" for it."
+        },
+        {
+          "text": "Imperfect, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "imperfect"
+          },
+          "why": "The imperfect has two vowels before the ending, -аахъ or -ѣахъ."
+        },
+        {
+          "text": "Aorist, 1st person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "1st person",
+            "tense": "aorist"
+          },
+          "why": "\"We\" ends in -хомъ."
+        }
+      ]
+    },
+    {
+      "id": "type-they-came",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Write \"they came\", in the simple aorist of прити.",
+      "about": {
+        "l": "L6396392630",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "aorist",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "придѫ"
+      ],
+      "why": "The simple aorist ends in -ѫ for \"they\".",
+      "wrong": [
+        {
+          "text": "приде",
+          "why": "That is \"he came\" or \"thou camest\"."
+        },
+        {
+          "text": "придетъ",
+          "why": "That is \"he shall come\", in the present."
+        },
+        {
+          "text": "придомъ",
+          "why": "That is \"we came\"."
+        }
+      ],
+      "other": "Put the ending for \"they\" straight onto прид-."
+    },
+    {
+      "id": "type-they-did",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Write \"they did\", in the sigmatic aorist of сътворити.",
+      "about": {
+        "l": "L64faf290fb",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "aorist",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "сътворишѧ"
+      ],
+      "why": "The stem сътвори- and -шѧ make \"they did\".",
+      "wrong": [
+        {
+          "text": "сътвори",
+          "why": "That is \"he did\" or \"thou didst\"."
+        },
+        {
+          "text": "сътворихомъ",
+          "why": "That is \"we did\"."
+        },
+        {
+          "text": "сътворихъ",
+          "why": "That is \"I did\"."
+        }
+      ],
+      "other": "Take -ти off the infinitive and add the ending for \"they\"."
+    },
+    {
+      "id": "choose-found",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does обрѣтѫ say?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:603944"
+        ]
+      },
+      "options": [
+        {
+          "text": "They found",
+          "right": true,
+          "why": "-ѫ is \"they\" in the simple aorist."
+        },
+        {
+          "text": "I found",
+          "why": "\"I found\" is обрѣтъ. The nasal ѫ makes \"I\" in the present, but the present of this verb has another stem, обрѧщ-."
+        },
+        {
+          "text": "He found",
+          "why": "\"He found\" is обрѣте."
+        }
+      ]
+    },
+    {
+      "id": "find-simple",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "This verse has four aorists. Two of them are simple aorists. Tap those two.",
+      "show": {
+        "c": "LUKE 24",
+        "from": 24,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:604343",
+        "marianus:604351"
+      ],
+      "why": "идѫ, \"they went\", and обрѣтѫ, \"they found\", put -ѫ straight onto the stem.",
+      "wrong": [
+        {
+          "t": "marianus:604356",
+          "why": "рѣшѧ, \"they said\", has the ending -шѧ."
+        },
+        {
+          "t": "marianus:604361",
+          "why": "видѣшѧ, \"they saw\", is a sigmatic aorist, with -шѧ."
+        }
+      ],
+      "other": "That word is not an aorist."
+    },
+    {
+      "id": "greek-went",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does отиде answer?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596876"
+        ]
+      },
+      "options": [
+        {
+          "text": "ἀπεδήμησεν",
+          "right": true,
+          "why": "It is an aorist too: \"he went abroad\"."
+        },
+        {
+          "text": "διεσκόρπισεν",
+          "why": "That is расточи, \"he wasted\"."
+        },
+        {
+          "text": "συναγαγὼν",
+          "why": "That is събъравъ, \"having gathered\"."
+        }
+      ]
+    },
+    {
+      "id": "translate-sent",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. The same verb stands in it twice, with two persons.",
+      "show": {
+        "c": "JOHN 17",
+        "from": 18,
+        "ms": "marianus"
+      },
+      "model": "As thou hast sent me into the world, even so have I also sent them into the world.",
+      "why": "посъла could be \"he sent\", but тꙑ, \"thou\", stands beside it. посълахъ is \"I sent\"."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-wasted",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…and there wasted his substance with riotous living.\" What form is расточи?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596883"
+        ]
+      },
+      "review": {
+        "l": "La12096d4dd"
+      },
+      "options": [
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "right": true,
+          "why": "The bare stem is \"he\" in the sigmatic aorist."
+        },
+        {
+          "text": "Imperfect, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "The imperfect ends in -аше for \"he\"."
+        },
+        {
+          "text": "Aorist, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"They\" ends in -шѧ."
+        }
+      ]
+    },
+    {
+      "id": "check-they-believed",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"they believed\"?",
+      "review": {
+        "l": "Lfe24ff71ee"
+      },
+      "about": {
+        "l": "Lfe24ff71ee",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "aorist",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "вѣровашѧ",
+          "right": true,
+          "why": "-шѧ is \"they\" in the sigmatic aorist."
+        },
+        {
+          "text": "вѣровахомъ",
+          "why": "That is \"we believed\"."
+        },
+        {
+          "text": "вѣрова",
+          "why": "That is \"he believed\" or \"thou believedst\"."
+        }
+      ]
+    },
+    {
+      "id": "check-i-found",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Who found the piece of money, by the form обрѣтъ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 9,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596818"
+        ]
+      },
+      "review": {
+        "l": "L9f9c4ed21d"
+      },
+      "options": [
+        {
+          "text": "I",
+          "right": true,
+          "why": "The simple aorist has -ъ for \"I\". погоубихъ, \"I lost\", in the same verse is sigmatic."
+        },
+        {
+          "text": "She",
+          "why": "\"She found\" is обрѣте."
+        },
+        {
+          "text": "They",
+          "why": "\"They found\" is обрѣтѫ."
+        }
+      ]
+    },
+    {
+      "id": "check-began",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does начѧтъ say here?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 14,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596903"
+        ]
+      },
+      "review": {
+        "l": "L8dd8019d4d"
+      },
+      "options": [
+        {
+          "text": "He began",
+          "right": true,
+          "why": "начѧтъ is an aorist, and -тъ was added to it."
+        },
+        {
+          "text": "He will begin",
+          "why": "That is начьнетъ, in the present."
+        },
+        {
+          "text": "They began",
+          "why": "\"They began\" is начѧсѧ."
+        }
+      ]
+    },
+    {
+      "id": "check-hast-sent",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Who sent, by the words тꙑ мѧ посъла?",
+      "show": {
+        "c": "JOHN 17",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:618852"
+        ]
+      },
+      "review": {
+        "l": "L8063145f4f"
+      },
+      "options": [
+        {
+          "text": "Thou",
+          "right": true,
+          "why": "посъла is \"thou sentest\" or \"he sent\", and тꙑ decides."
+        },
+        {
+          "text": "He",
+          "why": "The form could be \"he sent\", but тꙑ is \"thou\"."
+        },
+        {
+          "text": "I",
+          "why": "\"I sent\" is посълахъ. мѧ is \"me\", the one who was sent."
+        }
+      ]
+    },
+    {
+      "id": "check-longed",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Why does the old text have желааше here, and not an aorist?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 16,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596927"
+        ]
+      },
+      "review": {
+        "l": "L2d29f2fa07"
+      },
+      "options": [
+        {
+          "text": "It tells what was going on: he was longing for food.",
+          "right": true,
+          "why": "The imperfect tells of a state that lasted."
+        },
+        {
+          "text": "It tells the next event of the story.",
+          "why": "An aorist would do that."
+        },
+        {
+          "text": "It tells what he will wish for.",
+          "why": "желааше is past."
+        }
+      ]
+    },
+    {
+      "id": "check-divided",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did the father do, by the words раздѣли има имѣние?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 12,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596863"
+        ]
+      },
+      "review": {
+        "l": "L8a535806d6"
+      },
+      "options": [
+        {
+          "text": "He divided the goods between the two of them.",
+          "right": true,
+          "why": "има is \"to the two of them\", a dual."
+        },
+        {
+          "text": "He kept the goods.",
+          "why": "\"To keep\" is съхранити."
+        },
+        {
+          "text": "He gathered the goods.",
+          "why": "събъравъ, \"having gathered\", is in verse 13."
+        }
+      ]
+    },
+    {
+      "id": "check-far",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Where did the younger son go?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596879"
+        ]
+      },
+      "review": {
+        "l": "L4326997619"
+      },
+      "options": [
+        {
+          "text": "Into a far country",
+          "right": true,
+          "why": "далече is \"far off\", and странѫ \"country\"."
+        },
+        {
+          "text": "Into the fields",
+          "why": "The fields are in verse 15, села."
+        },
+        {
+          "text": "To his father's house",
+          "why": "He went away from it: отиде is \"he went away\"."
+        }
+      ]
+    },
+    {
+      "id": "check-joined",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does прилѣпи сѧ say?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 15,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596909"
+        ]
+      },
+      "review": {
+        "l": "L0570b6dc05"
+      },
+      "options": [
+        {
+          "text": "He joined himself to someone.",
+          "right": true,
+          "why": "With сѧ this verb is \"to join oneself to\", \"to cling to\"."
+        },
+        {
+          "text": "He sent someone.",
+          "why": "That is посъла, later in the verse."
+        },
+        {
+          "text": "He is joining himself to someone.",
+          "why": "The present would be прилѣпитъ сѧ. This is an aorist."
+        }
+      ]
+    },
+    {
+      "id": "check-swine",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which animals did he feed?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 15,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596924"
+        ]
+      },
+      "review": {
+        "l": "L47ead3a8bb"
+      },
+      "options": [
+        {
+          "text": "Swine",
+          "right": true,
+          "why": "свинии is \"swine\", a genitive plural after пастъ."
+        },
+        {
+          "text": "Sheep",
+          "why": "\"Sheep\" is овьцѧ."
+        },
+        {
+          "text": "Lambs",
+          "why": "\"Lambs\" is агньцѧ."
+        }
+      ]
+    },
+    {
+      "id": "check-no-one",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Who gave him anything, by the words никтоже не даꙗше?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 16,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596938"
+        ]
+      },
+      "review": {
+        "l": "L0a5d94ec9f"
+      },
+      "options": [
+        {
+          "text": "No one",
+          "right": true,
+          "why": "никтоже is \"no one\". The не beside the verb doesn't undo it."
+        },
+        {
+          "text": "Everyone",
+          "why": "Two words for \"no\" don't make a \"yes\" here."
+        },
+        {
+          "text": "The citizen",
+          "why": "никтоже leaves no one out."
+        }
+      ]
+    }
+  ]
+}

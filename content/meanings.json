@@ -143,6 +143,11 @@
         "hash": "ad1fa0ee1850e43b"
       }
     },
+    "L0570b6dc05": {
+      "short": "to join; with сѧ, to cling to",
+      "more": "It renders Greek κολλάω: прилѣпитъ сѧ къ женѣ своеи, \"cleave to his wife\" ([Mark 10:7](read:MARK.10.7@marianus)).",
+      "status": "draft"
+    },
     "L05c137666a": {
       "short": "psalm",
       "more": "It renders Greek ψαλμός: и пъсалъмѣхъ о мьнѣ, \"and in the psalms, concerning me\" ([Luke 24:44](read:LUKE.24.44@marianus)).",
@@ -249,6 +254,11 @@
         "date": "2026-12-23",
         "hash": "cae3ff56b11e2007"
       }
+    },
+    "L0c13557ce6": {
+      "short": "to gather",
+      "more": "It renders Greek συνάγω: събъравъ вьсе, \"gathered all together\" ([Luke 15:13](read:LUKE.15.13@marianus)). With сѧ it is \"to come together\".",
+      "status": "draft"
     },
     "L0c1661f896": {
       "short": "to come, to go",
@@ -484,6 +494,11 @@
         "date": "2026-12-22",
         "hash": "c515522e4a69f5dc"
       }
+    },
+    "L13d003f685": {
+      "short": "to fall",
+      "more": "It renders Greek πίπτω: падѫ на земи добрѣ, \"fell into good ground\" ([Matthew 13:8](read:MATT.13.8@marianus)).",
+      "status": "draft"
     },
     "L142ba4919b": {
       "short": "house, household",
@@ -1051,6 +1066,11 @@
         "hash": "697aca05bb99b88c"
       }
     },
+    "L2a5531aa24": {
+      "short": "citizen",
+      "more": "It renders Greek πολίτης, and stands once in these texts: отъ жителъ тоѩ странꙑ, \"a citizen of that country\" ([Luke 15:15](read:LUKE.15.15@marianus)).",
+      "status": "draft"
+    },
     "L2b7967f9e7": {
       "short": "asks what should be \"no\"; also \"lest\"",
       "more": "It opens a question that expects \"no\", for Greek μή: еда бѣсъ можетъ слѣпомъ очи отврѣсти, \"Can a devil open the eyes of the blind?\" ([John 10:21](read:JOHN.10.21@marianus)).",
@@ -1123,6 +1143,11 @@
         "hash": "a09c035fd10e36f1"
       }
     },
+    "L2d29f2fa07": {
+      "short": "to desire, to wish for",
+      "more": "It renders Greek ἐπιθυμέω: желааше насꙑтити, \"he would fain have filled\" ([Luke 15:16](read:LUKE.15.16@marianus)).",
+      "status": "draft"
+    },
     "L2d709f7e5a": {
       "short": "as, like",
       "more": "It renders Greek ὡς: ꙗко на небеси, \"as it is in heaven\" ([Matthew 6:10](read:MATT.6.10@zogr)); ꙗко голѫбь, \"like a dove\" ([John 1:32](read:JOHN.1.32@marianus)). Another ꙗко joins sentences and means \"that\" or \"because\".",
@@ -1152,6 +1177,11 @@
         "date": "2026-12-22",
         "hash": "1e3b67249af458d9"
       }
+    },
+    "L2f0482c0e4": {
+      "short": "to destroy, to lose",
+      "more": "It renders Greek ἀπόλλυμι: оубиетъ и погоубитъ, \"to kill, and to destroy\" ([John 10:10](read:JOHN.10.10@marianus)).",
+      "status": "draft"
     },
     "L2f925380f4": {
       "short": "to prepare, to make ready",
@@ -1444,6 +1474,11 @@
         "hash": "8032335040e68fa6"
       }
     },
+    "L3a3f5234ec": {
+      "short": "to keep, to guard",
+      "more": "It renders Greek φυλάσσω: Съхрани доушѫ моѭ, \"Keep my soul\" ([Psalm 24:20](read:PS.24.20@psal-sin)).",
+      "status": "draft"
+    },
     "L3a4addd561": {
       "short": "to give back, to render",
       "more": "In the Gospels it goes with хвала, \"thanks\": хвалѫ тебѣ въздаѭ, \"I thank thee\" ([Luke 18:11](read:LUKE.18.11@marianus)). In the Psalter it means to repay or to render.",
@@ -1521,6 +1556,11 @@
         "date": "2026-12-23",
         "hash": "6bda275c55c73828"
       }
+    },
+    "L3e13686070": {
+      "short": "to seek",
+      "more": "It renders Greek ζητέω. What is sought is most often in the genitive: възиштете мене, \"Ye shall seek me\" ([John 13:33](read:JOHN.13.33@marianus)).",
+      "status": "draft"
     },
     "L3e5964cab6": {
       "short": "of the law",
@@ -1678,6 +1718,11 @@
         "date": "2026-12-22",
         "hash": "e20f6535df12b099"
       }
+    },
+    "L4326997619": {
+      "short": "far, far off",
+      "more": "It renders Greek μακράν and πόρρω: далече отъ неѭ, \"a good way off from them\" ([Matthew 8:30](read:MATT.8.30@marianus)).",
+      "status": "draft"
     },
     "L4339c9ca04": {
       "short": "to answer",
@@ -1883,6 +1928,16 @@
         "date": "2026-12-22",
         "hash": "ba29b6a99a7a11ac"
       }
+    },
+    "L47608c5542": {
+      "short": "young",
+      "more": "It renders Greek νέος: егда бѣ юнъ, \"When thou wast young\" ([John 21:18](read:JOHN.21.18@zogr)). \"Younger\" is юнѣи.",
+      "status": "draft"
+    },
+    "L47ead3a8bb": {
+      "short": "pig, swine",
+      "more": "It renders Greek χοῖρος: вънидѫ въ свиниѩ, \"entered into the swine\" ([Luke 8:33](read:LUKE.8.33@marianus)).",
+      "status": "draft"
     },
     "L480c608b28": {
       "short": "Pharisee",
@@ -2318,6 +2373,16 @@
         "hash": "aecefce3ab6ae23d"
       }
     },
+    "L57fe7b39e2": {
+      "short": "strong",
+      "more": "It renders Greek ἰσχυρός: гладъ крѣпокъ, \"a mighty famine\" ([Luke 15:14](read:LUKE.15.14@marianus)).",
+      "status": "draft"
+    },
+    "L582b4d1b16": {
+      "short": "to tell, to report",
+      "more": "It renders Greek ἀπαγγέλλω and ἀναγγέλλω: никомоуже не вьзвѣстишѧ, \"told no man\" ([Luke 9:36](read:LUKE.9.36@marianus)).",
+      "status": "draft"
+    },
     "L5831a4083d": {
       "short": "child",
       "more": "It renders Greek τέκνον: чѧдо отъпоуштаѭтъ ти сѧ грѣси, \"Son, thy sins be forgiven thee\" ([Mark 2:5](read:MARK.2.5@marianus)).",
@@ -2364,6 +2429,11 @@
         "date": "2026-12-23",
         "hash": "e32c26f60522320b"
       }
+    },
+    "L5a92064d79": {
+      "short": "body",
+      "more": "It renders Greek σῶμα: вьзѧсѧ тѣло его, \"took up the body\" ([Matthew 14:12](read:MATT.14.12@marianus)).",
+      "status": "draft"
     },
     "L5b7cc633ad": {
       "short": "to magnify, to make great",
@@ -2661,6 +2731,11 @@
         "hash": "2bc664e9bafda8a0"
       }
     },
+    "L655199bfb0": {
+      "short": "hunger, famine",
+      "more": "It renders Greek λιμός: гладомь гꙑблѭ, \"I perish with hunger\" ([Luke 15:17](read:LUKE.15.17@marianus)).",
+      "status": "draft"
+    },
     "L656ad18a5e": {
       "short": "also, too; even",
       "more": "It renders Greek καί where καί means \"also\" or \"even\", and stands before the word it belongs to: ибо и сами, \"for we also\" ([Luke 11:4](read:LUKE.11.4@marianus)). The same spelling is also the word for \"and\".",
@@ -2891,6 +2966,11 @@
         "hash": "1f25576a78fd3f38"
       }
     },
+    "L6d5534387b": {
+      "short": "ear",
+      "more": "It renders Greek οὖς and ὠτίον: оухо десное, \"right ear\" ([John 18:10](read:JOHN.18.10@marianus)). Two ears are оуши, the dual.",
+      "status": "draft"
+    },
     "L6d5938f5b5": {
       "short": "to go",
       "more": "It renders Greek πορεύομαι, ὑπάγω and others: иди въ миръ, \"go in peace\" ([Luke 8:48](read:LUKE.8.48@marianus)). With a prefix it makes many verbs, such as прити, \"to come\", and изити, \"to go out\".",
@@ -3012,6 +3092,11 @@
         "hash": "409d2300296b831a"
       }
     },
+    "L738b3e1c70": {
+      "short": "smaller, younger, least",
+      "more": "A comparative, \"less\". It renders Greek μικρός, ἐλάχιστος and νέος: мьнии сꙑнъ, \"the younger son\" ([Luke 15:13](read:LUKE.15.13@marianus)).",
+      "status": "draft"
+    },
     "L73afdc8af8": {
       "short": "with сѧ, to wonder, to marvel",
       "more": "It renders Greek θαυμάζω and ἐκπλήσσομαι: диви сѧ, \"he marvelled\" ([Mark 6:6](read:MARK.6.6@marianus)).",
@@ -3119,6 +3204,11 @@
         "date": "2026-12-22",
         "hash": "f48f8d88e06cf9ac"
       }
+    },
+    "L79a75e61da": {
+      "short": "to deprive; with сѧ, to lack",
+      "more": "It renders Greek ὑστερέω: лишити сѧ, \"to be in want\" ([Luke 15:14](read:LUKE.15.14@marianus)). What one lacks is in the genitive: не лишѩтъ сѩ вьсѣкого добра, \"shall not want any good thing\" ([Psalm 33:11](read:PS.33.11@psal-sin)).",
+      "status": "draft"
     },
     "L79abd3327c": {
       "short": "to say",
@@ -3444,6 +3534,11 @@
         "hash": "352622a4dc98de4d"
       }
     },
+    "L8a535806d6": {
+      "short": "to divide, to share out",
+      "more": "It renders Greek μερίζω, διαμερίζω and διαιρέω: раздѣлите себѣ, \"divide [it] among yourselves\" ([Luke 22:17](read:LUKE.22.17@marianus)).",
+      "status": "draft"
+    },
     "L8ad7981e7f": {
       "short": "who, which, that",
       "more": "It begins a clause that tells more about someone or something: иже еси на небесехъ, \"which art in heaven\" ([Matthew 6:9](read:MATT.6.9@zogr)). It renders Greek ὅς, \"who, which\", and others like it. Its forms change for gender, number and case, and end in -же: еже, ꙗже, егоже.",
@@ -3749,6 +3844,11 @@
         "hash": "14c08503270186c9"
       }
     },
+    "L98db03292f": {
+      "short": "to spend",
+      "more": "It renders Greek δαπανάω: иждивъши вьсе свое, \"had spent all that she had\" ([Mark 5:26](read:MARK.5.26@marianus)).",
+      "status": "draft"
+    },
     "L98f2ad2ffb": {
       "short": "death",
       "more": "It renders Greek θάνατος: си болѣзнь нѣстъ къ съмръти, \"This sickness is not unto death\" ([John 11:4](read:JOHN.11.4@marianus)).",
@@ -3826,6 +3926,11 @@
         "date": "2026-12-22",
         "hash": "0c47ba94ee7495b8"
       }
+    },
+    "L9ce68d4d2b": {
+      "short": "riotously, loosely",
+      "more": "It renders Greek ἀσώτως: живꙑ блѫдъно, \"with riotous living\" ([Luke 15:13](read:LUKE.15.13@marianus)).",
+      "status": "draft"
     },
     "L9dc243305b": {
       "short": "mountain, hill",
@@ -4042,6 +4147,11 @@
         "hash": "1f262933e0629712"
       }
     },
+    "La4f4ec8cce": {
+      "short": "pod of the carob tree, husk",
+      "more": "It renders Greek κεράτιον, and both words are literally \"little horn\": отъ рожецъ, \"with the husks\" ([Luke 15:16](read:LUKE.15.16@marianus)).",
+      "status": "draft"
+    },
     "La61a3150fc": {
       "short": "night",
       "more": "It renders Greek νύξ: ходитъ ноштиѭ, \"walk in the night\" ([John 11:10](read:JOHN.11.10@marianus)). The manuscripts write it with -шт- or with щ.",
@@ -4223,6 +4333,11 @@
         "date": "2026-12-22",
         "hash": "5904488a0010ff55"
       }
+    },
+    "Lac01f85de6": {
+      "short": "belly, womb",
+      "more": "It renders Greek κοιλία and γαστήρ: чрѣво свое, \"his belly\" ([Luke 15:16](read:LUKE.15.16@marianus)), and блаженое чрѣво ношъше тѧ, \"Blessed [is] the womb that bare thee\" ([Luke 11:27](read:LUKE.11.27@marianus)).",
+      "status": "draft"
     },
     "Lacac31f780": {
       "short": "crowd, multitude; people",
@@ -4826,6 +4941,11 @@
         "hash": "36d51fbf1031208c"
       }
     },
+    "Lc97d54211b": {
+      "short": "goods, property",
+      "more": "It renders Greek τὰ ὑπάρχοντα, \"what one has\", βίος and οὐσία: расточи имѣние свое, \"wasted his substance\" ([Luke 15:13](read:LUKE.15.13@marianus)).",
+      "status": "draft"
+    },
     "Lc9adc1880e": {
       "short": "master, lord; ruler",
       "more": "It renders Greek δεσπότης, and ἡγεμών, \"governor\": прѣдъ владꙑкꙑ же и цѣсарѧ ведени, \"ye shall be brought before governors and kings\" ([Matthew 10:18](read:MATT.10.18@marianus)). Simeon calls on God with its vocative, владꙑко ([Luke 2:29](read:LUKE.2.29@marianus)).",
@@ -5138,6 +5258,11 @@
         "hash": "c87e4316aa29b2e8"
       }
     },
+    "Ld3d2f5b857": {
+      "short": "to feed, to pasture",
+      "more": "It renders Greek βόσκω and ποιμαίνω, for a herdsman and the animals in their care: паси агньцѧ моѩ, \"Feed my lambs\" ([John 21:15](read:JOHN.21.15@marianus)).",
+      "status": "draft"
+    },
     "Ld4195283b9": {
       "short": "where",
       "more": "It renders Greek ὅπου and joins two clauses: идеже бѣ иоанъ кръстѧ, \"where John was baptizing\" ([John 1:28](read:JOHN.1.28@marianus)). To ask \"where?\", the texts have къде.",
@@ -5275,6 +5400,11 @@
         "date": "2026-12-22",
         "hash": "ae227d04910e5309"
       }
+    },
+    "Ld81bce8c13": {
+      "short": "tomb, grave",
+      "more": "It renders Greek μνημεῖον, μνῆμα and τάφος: отъ гроба, \"from the sepulchre\" ([Luke 24:2](read:LUKE.24.2@marianus)).",
+      "status": "draft"
     },
     "Ld84e28431e": {
       "short": "thy, thine (of one person)",
@@ -5429,6 +5559,11 @@
         "hash": "2146fc053b36f4a6"
       }
     },
+    "Le27095c759": {
+      "short": "stone, rock",
+      "more": "It renders Greek λίθος and πέτρα: камень велии, \"a great stone\" ([Matthew 27:60](read:MATT.27.60@marianus)).",
+      "status": "draft"
+    },
     "Le36716e197": {
       "short": "garment; plural, clothes",
       "more": "It renders Greek ἱμάτιον: положи ризꙑ, \"laid aside his garments\" ([John 13:4](read:JOHN.13.4@marianus)).",
@@ -5475,6 +5610,11 @@
         "date": "2026-12-22",
         "hash": "ba3a09b38f308f63"
       }
+    },
+    "Le449fff614": {
+      "short": "worthy",
+      "more": "It renders Greek ἄξιος and ἱκανός. What one is worthy of is in the genitive: нѣстъ мене достоинъ, \"is not worthy of me\" ([Matthew 10:38](read:MATT.10.38@marianus)). In [Luke 15:12](read:LUKE.15.12@marianus) достоинѫѭ чѧсть is the part that is due to him.",
+      "status": "draft"
     },
     "Le4b508ea16": {
       "short": "one; only, alone",
@@ -5721,6 +5861,11 @@
         "hash": "46949b6a219a18ee"
       }
     },
+    "Leda7d61780": {
+      "short": "part, share",
+      "more": "It renders Greek μέρος: не имаши чѧсти съ мъноѭ, \"thou hast no part with me\" ([John 13:8](read:JOHN.13.8@marianus)).",
+      "status": "draft"
+    },
     "Lee2c3f617a": {
       "short": "son",
       "more": "It renders Greek υἱός: сꙑнъ божии, \"the Son of God\" ([John 1:34](read:JOHN.1.34@marianus)). The manuscripts often write it short, under a titlo.",
@@ -5954,6 +6099,11 @@
         "date": "2026-12-22",
         "hash": "24796c49bc245597"
       }
+    },
+    "Lf62c0ae490": {
+      "short": "by, near, at; in the time of",
+      "more": "It renders Greek παρά, πρός and ἐπί, and takes the locative: бѣ при мори, \"he was nigh unto the sea\" ([Mark 5:21](read:MARK.5.21@marianus)).",
+      "status": "draft"
     },
     "Lf8cafb3243": {
       "short": "to praise",

@@ -906,24 +906,23 @@
       },
       {
         "n": [
-          "LUKE.1.53:3",
+          "LUKE.1.53:3"
+        ],
+        "o": [
+          "marianus:583800"
+        ],
+        "is": "hat",
+        "status": "draft"
+      },
+      {
+        "n": [
           "LUKE.1.53:4"
         ],
         "o": [
-          "marianus:583800",
           "marianus:583802"
         ],
         "is": "accents",
-        "status": "ai-checked",
-        "checked": {
-          "by": "ai",
-          "refs": [
-            "The data: today's LUKE.1.53:3, LUKE.1.53:4 against marianus:583800; marianus:583802: the same words; only accents, breathings and the shape of letters differ, as the common note says",
-            "Алипий (Гаманович), Грамматика церковно-славянского языка (1964; reprinted 1991), §§2–3 (azbyka.ru): accents and breathings, and the two shapes of the letter у"
-          ],
-          "date": "2026-12-22",
-          "hash": "f3c482a3d67eaf2a"
-        }
+        "status": "draft"
       },
       {
         "n": [

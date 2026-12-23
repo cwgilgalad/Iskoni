@@ -44,9 +44,11 @@ describe("explain names the fewest shared notes that turn the old form into toda
     ["изиде", "и҆зы́де", ["izy"]],
     ["иѥроусалимъ", "і҆ерусали́мъ", ["ye"]],
     ["ѩже", "ꙗ҆̀же", ["nasals"]],
-    // The kamora has a note where the word begins with a vowel; elsewhere a writer says what it marks.
+    ["чѧсть", "ча́сть", ["hush"]],
+    ["отьцю", "ѻ҆тцꙋ̀", ["jers", "tsu"]],
+    // The kamora has two notes: one for a word that begins with a vowel, and so has a breathing too.
     ["оученикъ", "ᲂу҆чени̑къ", ["kamora"]],
-    ["ризꙑ", "ри̑зы", undefined],
+    ["ризꙑ", "ри̑зы", ["hat"]],
     // Two or three changes in one word, a note for each, in the notes' own order.
     ["съмръть", "сме́рть", ["jers", "liquid"]],
     ["нарекѫтъ сѧ", "нарекꙋ́тсѧ", ["tsia"]],
@@ -60,7 +62,26 @@ describe("explain names the fewest shared notes that turn the old form into toda
     // A final jer is lost nowhere but in the words that note names, and a vowel at the end is another form.
     ["новъ", "но́во", undefined],
     ["", "но", undefined],
+    // Another form of the word is no sound change, even where a note tells it.
+    ["тъ", "то́й", undefined],
+    ["желааше", "жела́ше", undefined],
   ])("%s → %s", (o, f, notes) => expect(explain(o, { f })).toEqual(notes));
+
+  test.each<[string, string, string[] | undefined]>([
+    ["и", "є҆го̀", ["him"]],
+    ["тъ", "то́й", ["toi"]],
+    ["сь", "се́й", ["sei"]],
+    ["си", "сїѧ̑", ["siya"]],
+    ["вьсѣ", "всѧ̑", ["vsya"]],
+    ["желааше", "жела́ше", ["imperfect"]],
+    ["сѣдѣаше", "сѣдѧ́ше", ["imperfect"]],
+    ["даꙗше", "даѧ́ше", undefined], // its vowels are one already: only the letter differs, which is no other form
+    ["ꙗдѣахѫ", "ꙗ҆дѧ́хꙋ", ["imperfect", "nasals"]],
+    ["живꙑ", "живы́й", ["long"]],
+    ["единого", "є҆ди́наго", ["ago"]],
+    ["сѫтъ", "сꙋ́ть", undefined],
+    ["хлѣби", "хлѣ́бы", undefined],
+  ])("another form: %s → %s", (o, f, notes) => expect(explain(o, { f }, "forms")).toEqual(notes));
 
   test("a word under a titlo is compared as it is written out", () => {
     expect(explain("богъ", { f: "бг҃ъ", e: "бо́гъ" })).toEqual(["titlo"]);
@@ -98,7 +119,7 @@ describe("draftVerse", () => {
       { n: ["n1", "n4"], o: ["o1", "o4"], is: "nasals", status: "draft" },
       { n: ["n3"], o: ["o3"], is: "sut", status: "draft" },
     ]);
-    // Another form, another word or words on one side only are never a rule's, even when the letters agree (n5).
+    // Another word or words on one side only are never a rule's, nor another form that no note on forms tells (n5).
     expect(left).toEqual([PAIRS[4], PAIRS[6], PAIRS[7]]);
   });
 
