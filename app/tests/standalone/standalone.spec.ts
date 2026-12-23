@@ -7,12 +7,16 @@ import { expect, test as base, type Page } from "@playwright/test";
 // Greek is written with escapes, in NFC, as the data has it
 const PATER_LEMMA = "πατήρ"; // πατήρ
 
+// Firefox logs a font whose loading a test cuts short by leaving the page (NS_BINDING_ABORTED, 0x804b0002).
+// A font that is missing from the folder has another status, and still counts.
+const CUT_SHORT = /downloadable font: download failed .* status=2152398850 /;
+
 /** Every page of every test must load without an error and without asking anything of the internet. */
 const test = base.extend<{ problems: string[] }>({
   problems: [
     async ({ page }, use) => {
       const problems: string[] = [];
-      page.on("console", (m) => void (m.type() === "error" && problems.push(m.text())));
+      page.on("console", (m) => void (m.type() === "error" && !CUT_SHORT.test(m.text()) && problems.push(m.text())));
       page.on("pageerror", (e) => void problems.push(e.message));
       page.on("request", (r) => void (r.url().startsWith("file:") || problems.push(`asked for ${r.url()}`)));
       await use(problems);
