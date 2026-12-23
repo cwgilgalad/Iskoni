@@ -2453,7 +2453,19 @@
           "m": "-s---fg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–21 of John 1:14, each with its lemma, tag and pair, beside the old words of Zographensis (zogr:3561609–3561629) and the Greek linked to them; word 17, JOHN.1.14:17, is \"father\", genitive singular, for Greek πατρός, and word 20, JOHN.1.14:20, has no old partner",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47–48, the pronouns; §57 with its note 4, the long adjectives and the unchanging adjective of word 18, JOHN.1.14:18; §86, the endings of the aorist (azbyka.ru)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the past of the verb \"to be\", and section I.3, the words under a titlo (azbyka.ru, load-chapter/25457/0)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 291, s.v. иночѧдъ, the old word beside word 15, JOHN.1.14:15 (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version, 1769 text (eBible.org, eng-kjv2006): John 1:14"
+        ],
+        "date": "2026-12-23",
+        "hash": "ff112e9e1117a864"
+      }
     },
     "JOHN 1.15": {
       "pairs": [
@@ -3128,7 +3140,18 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–12 of John 1:17, each with its lemma, tag and pair, beside the old words of Zographensis (zogr:3561661–3561672, the last one a reader's rubric with no partner) and the Greek linked to them; word 1, JOHN.1.17:1, is \"for\", as Greek ὅτι and the lemma's entry in content/meanings.json have it, and word 7, JOHN.1.17:7, has no old partner",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the table of the verb \"to be\", for words 5 and 12, JOHN.1.17:5 and JOHN.1.17:12 (azbyka.ru)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the past of the verb \"to be\", and section I.3, the words under a titlo (azbyka.ru, load-chapter/25457/0)",
+          "King James Version, 1769 text (eBible.org, eng-kjv2006): John 1:17"
+        ],
+        "date": "2026-12-23",
+        "hash": "68a2873c68af6f63"
+      }
     },
     "JOHN 1.35": {
       "pairs": [

@@ -818,7 +818,18 @@
           "witness",
           "jers"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561527 and 3561529 have съвѣд-, beside JOHN.1.7:4 and JOHN.1.7:6 with свид-: ѣ is и, and the ъ after с is gone, as the two notes say; nothing else changes but the marks and look-alike letters",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 335, s.v. съвѣдѣтель, съвѣдѣтельство and съвѣдѣтельствовати; §17 pp. 27–28, the loss of ъ and ь inside a word (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. съвѣдѣтель and its family (archive.org, djvu text)",
+            "content/differences/common.json, the notes witness and jers, read whole"
+          ],
+          "date": "2026-12-23",
+          "hash": "0033eacc1f778cc1"
+        }
       },
       {
         "n": [
@@ -951,7 +962,18 @@
           "witness",
           "jers"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561543 has съвѣд-, beside JOHN.1.8:7 with свид-: ѣ is и, and the ъ after с is gone, as the two notes say",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 335, s.v. съвѣдѣтельствовати; §17 pp. 27–28, the loss of ъ and ь inside a word (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. съвѣдѣтель and its family (archive.org, djvu text)",
+            "content/differences/common.json, the notes witness and jers, read whole"
+          ],
+          "date": "2026-12-23",
+          "hash": "b1ba8d0b8326e6d4"
+        }
       }
     ],
     "JOHN 1.9": [
@@ -1846,7 +1868,20 @@
         "t": "words",
         "text": "Two words for \"only begotten\", Greek μονογενής. The old one ends in -чѧдъ, from чѧдо, \"child\". Today's є҆диноро́дный ends in -родный, from родъ, \"kin, birth\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561624, иночѧдъ, Greek μονογενής, beside JOHN.1.14:15",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 291, s.v. иночѧдъ, for Greek μονογενής; p. 348, s.v. чѧдо, \"child\"; p. 328, s.v. родъ, birth and kin (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Срезневский, Материалы для словаря древнерусского языка, the entries for the old word and for the compound in едино-, both for Greek μονογενής (archive.org, djvu text)",
+            "Дьяченко, Полный церковно-славянский словарь, s.v. единородный (archive.org, djvu text)",
+            "King James Version, 1769 text (eBible.org, eng-kjv2006): John 1:14, \"only begotten\"",
+            "content/story.json, the section revisions, which the item links to"
+          ],
+          "date": "2026-12-23",
+          "hash": "4364cefee33b4308"
+        }
       },
       {
         "n": [
@@ -1879,7 +1914,19 @@
           "titlo",
           "jers"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561626, written о҃ца and shown in full as отъца, Greek πατρός, beside JOHN.1.14:17, which stands under a titlo and is read without the vowel ъ or ь: both notes are true of the pair and nothing else changes",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, section I.3, the signs of the titlo and the list of words written under it (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3, the titlo and its list of words, \"father\" among them (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–28, the loss of ъ and ь inside a word (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "content/differences/common.json, the notes titlo and jers, read whole"
+          ],
+          "date": "2026-12-23",
+          "hash": "f7a99efce31d8adb"
+        }
       },
       {
         "n": [
@@ -2016,7 +2063,18 @@
           "witness",
           "jers"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561631 has съвѣд-, beside JOHN.1.15:2 with свид-: ѣ is и, and the ъ after с is gone, as the two notes say",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 335, s.v. съвѣдѣтельствовати; §17 pp. 27–28, the loss of ъ and ь inside a word (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. съвѣдѣтель and its family (archive.org, djvu text)",
+            "content/differences/common.json, the notes witness and jers, read whole"
+          ],
+          "date": "2026-12-23",
+          "hash": "46c9b1cbe290e879"
+        }
       },
       {
         "n": [

@@ -125,10 +125,10 @@
         }
       },
       {
-        "p": "\"Thou\" and \"he, she, it\" share one ending, -аше. So вѣдѣаше is \"thou knewest\" or \"he knew\", and the words around it decide. \"They\" has -ахѫ, with a nasal vowel."
+        "p": "\"I\" ends in -ахъ. \"Thou\" and \"he, she, it\" share one ending, -аше. So вѣдѣаше is \"thou knewest\" or \"he knew\", and the words around it decide. \"They\" has -ахѫ, with a nasal vowel."
       },
       {
-        "p": "\"We\" and \"ye\" are rare in the imperfect. \"We\" ends in -хомъ, which you will see below in бѣхомъ. \"Ye\" ends in -ашете: помꙑшлѣашете, \"ye disputed\" ([Mark 9:33](read:MARK.9.33@marianus)). The dual has -ховѣ for \"we two\". Mary says to Jesus that his father and she искааховѣ тебе, \"have sought thee\" ([Luke 2:48](read:LUKE.2.48@marianus))."
+        "p": "\"We\" and \"ye\" are rare in the imperfect. \"We\" ends in -ахомъ, but these texts have only the short бѣхомъ, which you will see below. \"Ye\" ends in -ашете: помꙑшлѣашете, \"ye disputed\" ([Mark 9:33](read:MARK.9.33@marianus)). The dual has -аховѣ for \"we two\". Mary says to Jesus that his father and she искааховѣ тебе, \"have sought thee\" ([Luke 2:48](read:LUKE.2.48@marianus))."
       },
       {
         "h": "How the imperfect is built"
@@ -209,7 +209,10 @@
         }
       },
       {
-        "p": "Two vowels stand together before the ending: -аа- or -ѣа-. A stem in -а or -ѣ adds а to its own vowel, as in глаголати and имѣти. A stem in a consonant adds -ѣа-, as in идѣаше. After ж that ѣ is а, so мог- gives можааше. In ходити, д becomes -жд-, as it does in виждѫ, \"I see\"."
+        "p": "All these endings begin with а, and the verb has another vowel before it. So two vowels stand together: -аа-, -ѣа- or -ꙗа-. A stem in -а, -ѣ or -ꙗ already has its vowel, as in глаголааше, имѣаше and стоꙗаше, \"stood\" ([John 1:35](read:JOHN.1.35@marianus)). A stem in a consonant puts in ѣ, as in идѣаше. After ж that ѣ is а, so мог- gives можааше."
+      },
+      {
+        "p": "Verbs like молити, \"to pray\", lose their и and put in ѣ too: молѣаше. You will also see молꙗаше, since [Glagolitic](chapter:2) has one letter for both ѣ and ꙗ. In ходити, д also becomes -жд-, as it does in виждѫ, \"I see\", and after -жд- the ѣ is usually а: хождааше. Once, though, Codex Zographensis has хождѣаше ([John 21:18](read:JOHN.21.18@zogr))."
       },
       {
         "p": "The scribes sometimes drew the two vowels into one, and wrote имѣше for имѣаше. Today's text usually has one: и҆мѧ́ше, глаго́лаше."
@@ -1212,7 +1215,7 @@
         ]
       },
       "review": {
-        "l": "L0fe50e89b6"
+        "l": "L252701ea6a"
       },
       "options": [
         {

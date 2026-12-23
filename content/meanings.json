@@ -709,7 +709,18 @@
     "L1efd84cec3": {
       "short": "to sit",
       "more": "It renders Greek κάθημαι, and sometimes καθέζομαι, as in мариꙗ дома сѣдѣаше, \"Mary sat still in the house\" ([John 11:20](read:JOHN.11.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 62 uses, 44 in Marianus, 10 in Zographensis and 8 in Psalterium Sinaiticum, mean \"sit\"; the Greek is κάθημαι in 45 and καθέζομαι in 6, among them John 11:20 (ἐκαθέζετο), the verse quoted, whose words the app shows as quoted",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 337, s.v. сѣдѣти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 1, §4.2, сѣдѣти, 'to sit' (lrc.la.utexas.edu/eieol/ocsol)",
+          "King James Version, 1769 text (eBible.org, eng-kjv2006): John 11:20"
+        ],
+        "date": "2026-12-23",
+        "hash": "46d7dd5e45ac8a3d"
+      }
     },
     "L1f57569ee3": {
       "short": "truth",
