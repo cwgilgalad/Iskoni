@@ -563,6 +563,817 @@
         "story": "revisions",
         "status": "draft"
       }
+    ],
+    "LUKE 15.17": [
+      {
+        "n": [
+          "LUKE.15.17:4",
+          "LUKE.15.17:5",
+          "LUKE.15.17:6",
+          "LUKE.15.17:9",
+          "LUKE.15.17:12"
+        ],
+        "o": [
+          "marianus:596946",
+          "marianus:596947",
+          "marianus:596949",
+          "marianus:596952",
+          "marianus:596957"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:1"
+        ],
+        "o": [
+          "marianus:596943"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:8"
+        ],
+        "o": [
+          "marianus:596951"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:10"
+        ],
+        "o": [
+          "marianus:596954"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:14"
+        ],
+        "o": [
+          "marianus:596959"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:2"
+        ],
+        "o": [
+          "marianus:596944"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"himself\" after въ. The old себѣ is the locative, which says where: \"in himself\". Today's себе́ is the accusative, which says where to: \"to himself\", like the Greek εἰς ἑαυτόν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:7"
+        ],
+        "o": [
+          "marianus:596950"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"hired servants\", both plural. After \"how many\" the old text has the genitive. Today's text has the dative: bread is left over \"to how many hired servants\". Today's word also has е for the old и, and leaves out the ъ in the middle.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:11"
+        ],
+        "o": [
+          "marianus:596955"
+        ],
+        "t": "forms",
+        "text": "The same case, the nominative plural \"loaves\", with two endings. The old -и belongs to the nominative. Today's -ы was at first the ending of the accusative plural, and came to serve for both.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.17:15"
+        ],
+        "o": [
+          "marianus:596960"
+        ],
+        "t": "sound",
+        "text": "The same form, \"I perish\". Today's text writes и for the old ꙑ after г, and ю for ѭ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.18": [
+      {
+        "n": [
+          "LUKE.15.18:5",
+          "LUKE.15.18:6",
+          "LUKE.15.18:8",
+          "LUKE.15.18:13"
+        ],
+        "o": [
+          "marianus:596966",
+          "marianus:596968",
+          "marianus:596970",
+          "marianus:596975"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.18:1",
+          "LUKE.15.18:3",
+          "LUKE.15.18:9",
+          "LUKE.15.18:10"
+        ],
+        "o": [
+          "marianus:596962",
+          "marianus:596964",
+          "marianus:596971",
+          "marianus:596972"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.18:2",
+          "LUKE.15.18:7",
+          "LUKE.15.18:15"
+        ],
+        "o": [
+          "marianus:596963",
+          "marianus:596969",
+          "marianus:596977"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.18:4"
+        ],
+        "o": [
+          "marianus:596965"
+        ],
+        "is": [
+          "jers",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.18:12"
+        ],
+        "o": [
+          "marianus:596974"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.18:14"
+        ],
+        "o": [
+          "marianus:596976"
+        ],
+        "is": [
+          "pre",
+          "yerok"
+        ],
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.19": [
+      {
+        "n": [
+          "LUKE.15.19:4",
+          "LUKE.15.19:6",
+          "LUKE.15.19:7",
+          "LUKE.15.19:10",
+          "LUKE.15.19:14"
+        ],
+        "o": [
+          "marianus:596981",
+          "marianus:596984",
+          "marianus:596985",
+          "marianus:596989",
+          "marianus:596993"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:2"
+        ],
+        "o": [
+          "marianus:596979"
+        ],
+        "is": "already",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:3"
+        ],
+        "o": [
+          "marianus:596980"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:5"
+        ],
+        "o": [
+          "marianus:596982",
+          "marianus:596983"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:8"
+        ],
+        "o": [
+          "marianus:596987"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:11"
+        ],
+        "o": [
+          "marianus:596990"
+        ],
+        "is": "ago",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:12"
+        ],
+        "o": [
+          "marianus:596991"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:1"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text begins the verse with \"and\". The old text has no such word here, and neither has the Greek shown beside the verse.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.19:13"
+        ],
+        "o": [
+          "marianus:596992"
+        ],
+        "t": "sound",
+        "text": "The same form, the genitive plural of \"hired servant\". Today's text has е for the old и, and leaves out the ъ in the middle.",
+        "more": "The old text has е in this word too: Codex Marianus writes both наимьникъ and наемьникъ in John 10:12 and 10:13.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.20": [
+      {
+        "n": [
+          "LUKE.15.20:1",
+          "LUKE.15.20:3",
+          "LUKE.15.20:6",
+          "LUKE.15.20:7",
+          "LUKE.15.20:9",
+          "LUKE.15.20:10",
+          "LUKE.15.20:14",
+          "LUKE.15.20:15",
+          "LUKE.15.20:16",
+          "LUKE.15.20:17",
+          "LUKE.15.20:18",
+          "LUKE.15.20:20",
+          "LUKE.15.20:21",
+          "LUKE.15.20:22",
+          "LUKE.15.20:25",
+          "LUKE.15.20:26",
+          "LUKE.15.20:27"
+        ],
+        "o": [
+          "marianus:596995",
+          "marianus:596997",
+          "marianus:597000",
+          "marianus:597002",
+          "marianus:597004",
+          "marianus:597005",
+          "marianus:597010",
+          "marianus:597011",
+          "marianus:597013",
+          "marianus:597014",
+          "marianus:597015",
+          "marianus:597018",
+          "marianus:597019",
+          "marianus:597020",
+          "marianus:597023",
+          "marianus:597024",
+          "marianus:597025"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.20:2",
+          "LUKE.15.20:4",
+          "LUKE.15.20:12"
+        ],
+        "o": [
+          "marianus:596996",
+          "marianus:596998",
+          "marianus:597008"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.20:5"
+        ],
+        "o": [
+          "marianus:596999"
+        ],
+        "is": [
+          "jers",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.20:13",
+          "LUKE.15.20:28"
+        ],
+        "o": [
+          "marianus:597009",
+          "marianus:597026"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.20:19"
+        ],
+        "o": [
+          "marianus:597016"
+        ],
+        "is": "byst",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.20:24"
+        ],
+        "o": [
+          "marianus:597022"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.20:11"
+        ],
+        "o": [
+          "marianus:597006"
+        ],
+        "t": "sound",
+        "text": "The same form, \"being\", said of \"him\", a dative. Today's text writes ꙋ for the old ѫ and for the ю at the end, and щ for -шт-.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.21": [
+      {
+        "n": [
+          "LUKE.15.21:1",
+          "LUKE.15.21:3",
+          "LUKE.15.21:4",
+          "LUKE.15.21:9",
+          "LUKE.15.21:15",
+          "LUKE.15.21:17",
+          "LUKE.15.21:18"
+        ],
+        "o": [
+          "marianus:597028",
+          "marianus:597030",
+          "marianus:597031",
+          "marianus:597037",
+          "marianus:597043",
+          "marianus:597046",
+          "marianus:597047"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:5",
+          "LUKE.15.21:6"
+        ],
+        "o": [
+          "marianus:597032",
+          "marianus:597034"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:8"
+        ],
+        "o": [
+          "marianus:597036"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:10"
+        ],
+        "o": [
+          "marianus:597038"
+        ],
+        "is": [
+          "pre",
+          "yerok"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:11"
+        ],
+        "o": [
+          "marianus:597039"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:13"
+        ],
+        "o": [
+          "marianus:597041"
+        ],
+        "is": "already",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:14"
+        ],
+        "o": [
+          "marianus:597042"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:16"
+        ],
+        "o": [
+          "marianus:597044",
+          "marianus:597045"
+        ],
+        "is": [
+          "shta",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.21:12"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"and\" here, like the Greek shown beside the verse. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.22": [
+      {
+        "n": [
+          "LUKE.15.22:1",
+          "LUKE.15.22:3",
+          "LUKE.15.22:5",
+          "LUKE.15.22:10",
+          "LUKE.15.22:13",
+          "LUKE.15.22:14",
+          "LUKE.15.22:18",
+          "LUKE.15.22:19"
+        ],
+        "o": [
+          "marianus:597049",
+          "marianus:597051",
+          "marianus:597053",
+          "marianus:597059",
+          "marianus:597063",
+          "marianus:597064",
+          "marianus:597068",
+          "marianus:597070"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:6"
+        ],
+        "o": [
+          "marianus:597054"
+        ],
+        "is": "hat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:8",
+          "LUKE.15.22:17"
+        ],
+        "o": [
+          "marianus:597057",
+          "marianus:597067"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:9"
+        ],
+        "o": [
+          "marianus:597058"
+        ],
+        "is": [
+          "nasals",
+          "liquid"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:12"
+        ],
+        "o": [
+          "marianus:597061"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:15"
+        ],
+        "o": [
+          "marianus:597065"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:20"
+        ],
+        "o": [
+          "marianus:597071"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:22"
+        ],
+        "o": [
+          "marianus:597073"
+        ],
+        "is": "dz",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:7"
+        ],
+        "o": [
+          "marianus:597056"
+        ],
+        "t": "forms",
+        "text": "The same form, the command \"bring forth\", with two endings. The old text has -ѣте in some verbs, as here, and -ите in others, as in заколите, \"kill\", in the next verse. Today's text has -и́те in both.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.22:11"
+        ],
+        "o": [
+          "marianus:597060"
+        ],
+        "t": "forms",
+        "text": "The same form, the command \"put on\", with two endings: the old -ѣте, and today's -и́те, which is written with ы here because it comes after ц. Today's text also has е for the old ѣ in the middle.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.23": [
+      {
+        "n": [
+          "LUKE.15.23:1",
+          "LUKE.15.23:3",
+          "LUKE.15.23:5",
+          "LUKE.15.23:6"
+        ],
+        "o": [
+          "marianus:597075",
+          "marianus:597077",
+          "marianus:597079",
+          "marianus:597081"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.23:2",
+          "LUKE.15.23:7"
+        ],
+        "o": [
+          "marianus:597076",
+          "marianus:597082"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.23:8"
+        ],
+        "o": [
+          "marianus:597084",
+          "marianus:597085"
+        ],
+        "is": [
+          "jers",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.23:4"
+        ],
+        "o": [
+          "marianus:597078"
+        ],
+        "t": "words",
+        "text": "Two words for \"fatted\" from one root, \"to feed\". The old one is built with ѣ, and today's with а. Today's also writes a double н.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:597083"
+        ],
+        "t": "text",
+        "text": "The old да before веселимъ сѧ makes the wish plain: \"let us be merry\". Today's text has the verb alone, like the Greek εὐφρανθῶμεν, and its form can say the same by itself.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.24": [
+      {
+        "n": [
+          "LUKE.15.24:1",
+          "LUKE.15.24:2",
+          "LUKE.15.24:3",
+          "LUKE.15.24:6",
+          "LUKE.15.24:7",
+          "LUKE.15.24:8",
+          "LUKE.15.24:11",
+          "LUKE.15.24:12",
+          "LUKE.15.24:14"
+        ],
+        "o": [
+          "marianus:597087",
+          "marianus:597088",
+          "marianus:597089",
+          "marianus:597092",
+          "marianus:597093",
+          "marianus:597094",
+          "marianus:597097",
+          "marianus:597098",
+          "marianus:597102"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.24:4"
+        ],
+        "o": [
+          "marianus:597090"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.24:5"
+        ],
+        "o": [
+          "marianus:597091"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.24:13",
+          "LUKE.15.24:16"
+        ],
+        "o": [
+          "marianus:597099",
+          "marianus:597100",
+          "marianus:597104",
+          "marianus:597105"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.24:9"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"and\" here, like the Greek shown beside the verse. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.24:10"
+        ],
+        "o": [
+          "marianus:597096"
+        ],
+        "t": "sound",
+        "text": "The same form, \"lost\". Today's text writes и for the old ꙑ after г.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.24:15"
+        ],
+        "o": [
+          "marianus:597103"
+        ],
+        "t": "forms",
+        "text": "The same form, \"they began\", made in two ways. The old начѧсѧ keeps the -с- of this past tense. Today's нача́ша has -ш-, as in the old начѧшѧ, which the manuscripts have too. It also writes а for both nasal vowels.",
+        "story": "recensions",
+        "status": "draft"
+      }
     ]
   }
 }

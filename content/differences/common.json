@@ -863,6 +863,25 @@
       "text": "The same word and case, in two forms. The old one is short. Today's is long: it has the pronoun и, \"he\", added at the end.",
       "story": "recensions",
       "status": "draft"
+    },
+    "yerok": {
+      "t": "sound",
+      "text": "The same word. Today's text leaves out the ъ at its end and puts the mark ̾, the erok, in its place.",
+      "story": "marks",
+      "status": "draft"
+    },
+    "ago": {
+      "t": "forms",
+      "text": "The same form, the genitive, with two endings. The old -ого is the ending of pronouns, as in того, \"of that\". Today's -аго is the long ending of adjectives.",
+      "more": "Today's text spells this ending two ways: -аго where the form stands for the object, and -агѡ where it is a true genitive.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "already": {
+      "t": "sound",
+      "text": "The same word, \"already\", in two spellings. The old manuscripts have both юже and оуже. Today's text has only ᲂу҆жѐ, which writes ꙋ as ᲂу at the start of a word.",
+      "story": "recensions",
+      "status": "draft"
     }
   }
 }

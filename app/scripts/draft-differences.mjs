@@ -34,6 +34,7 @@ const CHANGES = [
   ["angel", `${START}анꙉел`, ["ангел", "аггел"]],
   ["jesus", `${START}исус`, ["иисус"]],
   ["ide", `${START}иде(?=же)`, ["идѣ"]],
+  ["already", `${START}юже${END}`, ["уже"]],
   ["prii", `${START}при(?=[дт])`, ["прии"]],
   ["izy", `(?<=${START}(?:из|въз|раз|об))и`, ["ы"]],
   // One ending.
@@ -88,7 +89,7 @@ const FORM_NAMES = new Set(FORMS.map((c) => c.name));
  */
 const NOTES = [
   ...[...FORM_NAMES].map((name) => [name]),
-  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["prii"], ["izy"],
+  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"],
   ["tsia", ["tsia"], ["nasals", "hush"]],
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],

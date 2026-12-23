@@ -41,6 +41,7 @@ describe("explain names the fewest shared notes that turn the old form into toda
     ["жрьци", "жрцы̀", ["tsy"]],
     ["надъ", "над̾", ["yerok"]],
     ["идеже", "и҆дѣ́же", ["ide"]],
+    ["юже", "ᲂу҆жѐ", ["already"]],
     ["изиде", "и҆зы́де", ["izy"]],
     ["иѥроусалимъ", "і҆ерусали́мъ", ["ye"]],
     ["ѩже", "ꙗ҆̀же", ["nasals"]],

@@ -1,0 +1,1066 @@
+{
+  "schema": 1,
+  "n": 16,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "Verbs such as прити and обрѣсти, which the last chapter gave in the simple aorist, have a longer aorist too. It puts -о- between the stem and the sigmatic endings: придошѧ, \"they came\", stands beside придѫ. The old gospels mostly have the simple one. Today's text has the longer one."
+      },
+      {
+        "p": "This chapter also shows how two verbs share one act, and how \"go\" becomes \"come\", \"go out\" and \"go up\"."
+      },
+      {
+        "h": "The longer aorist"
+      },
+      {
+        "p": "The endings are -охъ, -охомъ, -осте and -ошѧ. \"Thou\" and \"he\" have no longer form, so приде stays as it was."
+      },
+      {
+        "example": {
+          "c": "MARK 6",
+          "from": 1,
+          "ms": "zogr",
+          "mark": [
+            "zogr:3536102"
+          ]
+        },
+        "note": "This is Codex Zographensis. идошѧ, \"they went\", has the longer ending."
+      },
+      {
+        "example": {
+          "c": "MARK 6",
+          "from": 1,
+          "ms": "marianus",
+          "mark": [
+            "marianus:542063"
+          ]
+        },
+        "note": "Codex Marianus has идѫ in the same verse. It is the simple aorist, and says the same thing."
+      },
+      {
+        "p": "In the passages this app holds, Codex Zographensis has both kinds for these verbs, and Codex Marianus has only the simple one. Grammars take the longer aorist to be the younger of the two. Some call it the new sigmatic aorist."
+      },
+      {
+        "table": {
+          "caption": "прити, \"to come\", in the old gospels and in today's text",
+          "head": [
+            "",
+            "The simple aorist",
+            "Today's text"
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "придъ",
+              "прїидо́хъ"
+            ],
+            [
+              "\"thou\"",
+              "приде",
+              "прїи́де"
+            ],
+            [
+              "\"he, she, it\"",
+              "приде",
+              "прїи́де"
+            ],
+            [
+              "\"we\"",
+              "придомъ",
+              "прїидо́хомъ"
+            ],
+            [
+              "\"ye\"",
+              "придете",
+              "прїидо́сте"
+            ],
+            [
+              "\"they\"",
+              "придѫ",
+              "прїидо́ша"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L6396392630"
+              },
+              null
+            ]
+          }
+        }
+      },
+      {
+        "h": "Two verbs for one act"
+      },
+      {
+        "p": "Many acts have two verbs in Old Church Slavonic. One of them, the perfective, sees the act as a whole, with its end. The other, the imperfective, sees it going on, or happening again and again. Grammars call this difference aspect."
+      },
+      {
+        "table": {
+          "caption": "Four pairs, in the present with \"he\"",
+          "head": [
+            "The verb",
+            "Its aspect",
+            "In English"
+          ],
+          "rows": [
+            [
+              "придетъ",
+              "perfective",
+              "he shall come"
+            ],
+            [
+              "приходитъ",
+              "imperfective",
+              "he comes"
+            ],
+            [
+              "изидетъ",
+              "perfective",
+              "he shall go out"
+            ],
+            [
+              "исходитъ",
+              "imperfective",
+              "he goes out"
+            ],
+            [
+              "вънидетъ",
+              "perfective",
+              "he shall go in"
+            ],
+            [
+              "въходитъ",
+              "imperfective",
+              "he goes in"
+            ],
+            [
+              "прииметъ",
+              "perfective",
+              "he shall receive"
+            ],
+            [
+              "приемлетъ",
+              "imperfective",
+              "he receives"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "l": "L6396392630"
+              },
+              {
+                "l": "Lfb9b06b33d"
+              },
+              {
+                "l": "L34687b804c"
+              },
+              {
+                "l": "L8b5d6cda02"
+              },
+              {
+                "l": "L4877d396c7"
+              },
+              {
+                "l": "Lbd9eb4ee51"
+              },
+              {
+                "l": "Lfd52c7ead6"
+              },
+              {
+                "l": "L10bd411e81"
+              }
+            ],
+            "cols": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              null,
+              null
+            ]
+          }
+        }
+      },
+      {
+        "p": "An act seen as a whole can't still be going on, so a perfective present mostly looks ahead: придетъ is \"he shall come\". The imperfective приходитъ is \"he comes\", now or as a rule."
+      },
+      {
+        "p": "In the past, the perfective verb mostly stands in the aorist, and the imperfective in the imperfect. изиде is \"he went out\", and исхождааше \"he was going out\"."
+      },
+      {
+        "p": "You have met another pair. даꙗше, \"was giving\", in the last reading, comes from the imperfective partner of дати."
+      },
+      {
+        "h": "Verbs of going"
+      },
+      {
+        "p": "ити, \"to go\", takes a short piece in front, and the new verb says where the going leads."
+      },
+      {
+        "table": {
+          "caption": "ити and seven verbs built on it",
+          "head": [
+            "In front",
+            "\"He\" in the aorist",
+            "In English"
+          ],
+          "rows": [
+            [
+              "nothing",
+              "иде",
+              "he went"
+            ],
+            [
+              "при-",
+              "приде",
+              "he came"
+            ],
+            [
+              "отъ-",
+              "отиде",
+              "he went away"
+            ],
+            [
+              "из-",
+              "изиде",
+              "he went out"
+            ],
+            [
+              "вън-",
+              "въниде",
+              "he went in"
+            ],
+            [
+              "въз-",
+              "възиде",
+              "he went up"
+            ],
+            [
+              "сън-",
+              "съниде",
+              "he went down"
+            ],
+            [
+              "прѣ-",
+              "прѣиде",
+              "he went over"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "l": "L6d5938f5b5"
+              },
+              {
+                "l": "L6396392630"
+              },
+              {
+                "l": "L13a6d3d14d"
+              },
+              {
+                "l": "L34687b804c"
+              },
+              {
+                "l": "L4877d396c7"
+              },
+              {
+                "l": "L0fa35394ea"
+              },
+              {
+                "l": "Lf5086bb0fc"
+              },
+              {
+                "l": "L56203b43aa"
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "aorist",
+                  "mood": "indicative"
+                }
+              },
+              null
+            ]
+          }
+        }
+      },
+      {
+        "p": "The seven are perfective. Their imperfective partners are built on another verb, ходити, so приходити stands beside прити. ити is to go one way, toward a place. ходити is to go about, or to walk."
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "идѫ and придѫ are \"they\" in the aorist and \"I\" in the present. The words around them decide.",
+          "In verse 20 милъ емоу бꙑстъ turns the English around. The one pitied is милъ, and the one who has compassion is in the dative.",
+          "With сѧ a verb can say what is done to someone. обрѣте сѧ in verse 24 is \"is found\".",
+          "Today's text has two aorists for \"they said\", рѣ́ша and реко́ша. The second is the longer one."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 15",
+      "from": 17,
+      "to": 24,
+      "ms": "marianus",
+      "text": "In verse 18 the son says what he is going to do. The Greek has two futures there: πορεύσομαι, \"I will go\", and ἐρῶ, \"I will say\". Tap the two verbs the old text has for them.",
+      "answers": [
+        "marianus:596963",
+        "marianus:596969"
+      ],
+      "why": "идѫ and рекѫ are presents, with -ѫ for \"I\". Most verbs have no form of their own for the future, so the present serves, and the story shows that both acts are still to come. Chapter 20 has more ways to speak of the future.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596954"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596960"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596963"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596972"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:596997"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597008"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597016"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597020"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597025"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597056"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597079"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597094"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597103"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-events",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "Verse 20 tells five events, each in the aorist. Tap all five.",
+      "show": {
+        "c": "LUKE 15",
+        "from": 20,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:596997",
+        "marianus:597008",
+        "marianus:597016",
+        "marianus:597020",
+        "marianus:597025"
+      ],
+      "grammar": {
+        "tense": "aorist"
+      },
+      "why": "He went, his father saw him, had compassion, fell on his neck, and kissed him.",
+      "wrong": [
+        {
+          "t": "marianus:596996",
+          "why": "въставъ is \"having risen\", a participle."
+        },
+        {
+          "t": "marianus:597019",
+          "why": "текъ is \"having run\", a participle."
+        }
+      ],
+      "other": "That word is not an aorist."
+    },
+    {
+      "id": "find-longer",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "This verse has three aorists for \"they\". Tap the one with the longer ending, -ошѧ.",
+      "show": {
+        "c": "MARK 6",
+        "from": 29,
+        "ms": "zogr"
+      },
+      "answers": [
+        "zogr:3536597"
+      ],
+      "why": "придошѧ is прид- and -ошѧ, \"they came\".",
+      "wrong": [
+        {
+          "t": "zogr:3536599",
+          "why": "The stem of вьзѧшѧ ends in a vowel, so -шѧ follows it straight away."
+        },
+        {
+          "t": "zogr:3536603",
+          "why": "The stem of положишѧ is положи-, as in the infinitive. -шѧ follows it straight away."
+        }
+      ],
+      "other": "That word is not an aorist."
+    },
+    {
+      "id": "type-they-came",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Write \"they came\", in the longer aorist of прити.",
+      "about": {
+        "l": "L6396392630",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "aorist",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "придошѧ"
+      ],
+      "why": "The stem прид- and the ending -ошѧ make \"they came\".",
+      "wrong": [
+        {
+          "text": "приде",
+          "why": "That is \"he came\" or \"thou camest\"."
+        },
+        {
+          "text": "придетъ",
+          "why": "That is \"he shall come\", in the present."
+        },
+        {
+          "text": "придомъ",
+          "why": "That is \"we came\", in the simple aorist."
+        }
+      ],
+      "other": "Put -ошѧ after прид-. The simple aorist has only -ѫ there."
+    },
+    {
+      "id": "type-went-out",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Write \"he went out\", in the aorist of изити.",
+      "about": {
+        "l": "L34687b804c",
+        "grammar": {
+          "number": "singular",
+          "person": "3rd person",
+          "tense": "aorist",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "изиде"
+      ],
+      "why": "из- is \"out\", and иде is \"he went\".",
+      "wrong": [
+        {
+          "text": "изидетъ",
+          "why": "That is \"he shall go out\", in the present."
+        },
+        {
+          "text": "исходитъ",
+          "why": "That is \"he goes out\", from the imperfective partner."
+        },
+        {
+          "text": "приде",
+          "why": "That is \"he came\"."
+        }
+      ],
+      "other": "Put из- before \"he went\"."
+    },
+    {
+      "id": "grammar-came-forth",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"I came forth from the Father…\" What form is изидъ?",
+      "show": {
+        "c": "JOHN 16",
+        "from": 28,
+        "ms": "marianus",
+        "mark": [
+          "marianus:618182"
+        ]
+      },
+      "options": [
+        {
+          "text": "Aorist, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "aorist"
+          },
+          "right": true,
+          "why": "The simple aorist has -ъ for \"I\". придъ, later in the verse, is another."
+        },
+        {
+          "text": "Present, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "present"
+          },
+          "why": "\"I\" in the present ends in -ѫ, like идѫ at the end of the verse."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He went out\" is изиде."
+        }
+      ]
+    },
+    {
+      "id": "choose-cometh",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Why does this verse have приходитъ, and not придетъ?",
+      "show": {
+        "c": "JOHN 10",
+        "from": 10,
+        "ms": "marianus",
+        "mark": [
+          "marianus:613102"
+        ]
+      },
+      "options": [
+        {
+          "text": "It tells what a thief does as a rule.",
+          "right": true,
+          "why": "The imperfective sees the act happening again and again."
+        },
+        {
+          "text": "It tells of one coming, still ahead.",
+          "why": "That is what придетъ does."
+        },
+        {
+          "text": "It tells of one coming, in the past.",
+          "why": "That is приде, an aorist. придъ in this verse is another aorist, \"I am come\"."
+        }
+      ]
+    },
+    {
+      "id": "greek-found",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does обрѣте answer, together with сѧ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 24,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597099"
+        ]
+      },
+      "options": [
+        {
+          "text": "εὑρέθη",
+          "right": true,
+          "why": "It is a passive aorist, \"was found\". The old text makes it with сѧ."
+        },
+        {
+          "text": "ἀνέζησεν",
+          "why": "That is оживе, \"is alive again\"."
+        },
+        {
+          "text": "ἤρξαντο",
+          "why": "That is начѧсѧ, \"they began\"."
+        }
+      ]
+    },
+    {
+      "id": "translate-forth",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. It has two aorists and two presents, all with \"I\".",
+      "show": {
+        "c": "JOHN 16",
+        "from": 28,
+        "ms": "marianus"
+      },
+      "model": "I came forth from the Father, and am come into the world: again, I leave the world, and go to the Father.",
+      "why": "изидъ and придъ are aorists. идѫ is a present, \"I go\"."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-sinned",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Father, I have sinned against heaven…\" What form is съгрѣшихъ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 21,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597034"
+        ]
+      },
+      "review": {
+        "l": "L6f76d8137e"
+      },
+      "options": [
+        {
+          "text": "Aorist, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "aorist"
+          },
+          "right": true,
+          "why": "The stem съгрѣши- and -хъ make \"I\". The King James Version has \"have sinned\" for it."
+        },
+        {
+          "text": "Imperfect, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "imperfect"
+          },
+          "why": "The imperfect ends in -ахъ, and this word has -ихъ."
+        },
+        {
+          "text": "Aorist, 1st person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "1st person",
+            "tense": "aorist"
+          },
+          "why": "\"We\" ends in -хомъ."
+        }
+      ]
+    },
+    {
+      "id": "check-they-went",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"they went\"?",
+      "review": {
+        "l": "L6d5938f5b5"
+      },
+      "about": {
+        "l": "L6d5938f5b5",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "aorist",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "идошѧ",
+          "right": true,
+          "why": "It is the longer aorist, with -ошѧ. The simple one is идѫ."
+        },
+        {
+          "text": "идѣахѫ",
+          "why": "That is \"they were going\", in the imperfect."
+        },
+        {
+          "text": "идѫтъ",
+          "why": "That is \"they go\", in the present."
+        }
+      ]
+    },
+    {
+      "id": "check-shall-come",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"he shall come\"?",
+      "review": {
+        "l": "L6396392630"
+      },
+      "about": {
+        "l": "L6396392630",
+        "grammar": {
+          "number": "singular",
+          "person": "3rd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "придетъ",
+          "right": true,
+          "why": "The present of a perfective verb mostly looks ahead."
+        },
+        {
+          "text": "приходитъ",
+          "why": "That is \"he comes\", from the imperfective partner."
+        },
+        {
+          "text": "приде",
+          "why": "That is \"he came\", an aorist."
+        }
+      ]
+    },
+    {
+      "id": "check-receiveth",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does приемлетъ tell in this verse?",
+      "show": {
+        "c": "LUKE 11",
+        "from": 10,
+        "ms": "marianus",
+        "mark": [
+          "marianus:593153"
+        ]
+      },
+      "review": {
+        "l": "L10bd411e81"
+      },
+      "options": [
+        {
+          "text": "What happens as a rule: he receives",
+          "right": true,
+          "why": "The verb is imperfective. The perfective present is прииметъ."
+        },
+        {
+          "text": "One event in the past: he received",
+          "why": "That is приѩтъ, an aorist."
+        },
+        {
+          "text": "One event still ahead: he will receive",
+          "why": "That would be прииметъ, from the perfective partner."
+        }
+      ]
+    },
+    {
+      "id": "check-compassion",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Who had compassion, by the words милъ емоу бꙑстъ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597014"
+        ]
+      },
+      "review": {
+        "l": "Ldb0f21c9b4"
+      },
+      "options": [
+        {
+          "text": "The father",
+          "right": true,
+          "why": "He is емоу, in the dative. The son is the one who is милъ."
+        },
+        {
+          "text": "The son",
+          "why": "He is милъ, the one pitied."
+        },
+        {
+          "text": "The servants",
+          "why": "They come into the story in verse 22."
+        }
+      ]
+    },
+    {
+      "id": "check-fell-on",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did the father do, by the words нападе на вꙑѭ его?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597020"
+        ]
+      },
+      "review": {
+        "l": "L82d01c4e67"
+      },
+      "options": [
+        {
+          "text": "He fell on his son's neck.",
+          "right": true,
+          "why": "нападе is \"fell on\", and вꙑѭ is \"neck\"."
+        },
+        {
+          "text": "He put a ring on his son's hand.",
+          "why": "The ring and the hand are in verse 22, пръстень and рѫкѫ."
+        },
+        {
+          "text": "He ran to his son.",
+          "why": "The running is текъ, just before."
+        }
+      ]
+    },
+    {
+      "id": "check-alive",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does оживе say of the son?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 24,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597094"
+        ]
+      },
+      "review": {
+        "l": "L1cda60735b"
+      },
+      "options": [
+        {
+          "text": "He came back to life.",
+          "right": true,
+          "why": "It is an aorist, set against мрътвъ бѣ, \"was dead\"."
+        },
+        {
+          "text": "He was found.",
+          "why": "That is обрѣте сѧ."
+        },
+        {
+          "text": "He was lost.",
+          "why": "That is изгꙑблъ бѣ."
+        }
+      ]
+    },
+    {
+      "id": "check-no-more",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does юже say, together with нѣсмъ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 21,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597041"
+        ]
+      },
+      "review": {
+        "l": "Lda365d283b"
+      },
+      "options": [
+        {
+          "text": "I am no more",
+          "right": true,
+          "why": "юже is \"already\", and with a verb that says \"not\" it is \"no more\"."
+        },
+        {
+          "text": "I am not yet",
+          "why": "The son was worthy once, and says that this is over."
+        },
+        {
+          "text": "I am already",
+          "why": "нѣсмъ is \"I am not\"."
+        }
+      ]
+    },
+    {
+      "id": "check-to-spare",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "How do the hired servants fare, by the word избꙑваѭтъ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 17,
+        "ms": "marianus",
+        "mark": [
+          "marianus:596954"
+        ]
+      },
+      "review": {
+        "l": "L234a4499a3"
+      },
+      "options": [
+        {
+          "text": "They have bread left over.",
+          "right": true,
+          "why": "избꙑваѭтъ хлѣби is \"loaves are left over\"."
+        },
+        {
+          "text": "They perish with hunger.",
+          "why": "The son says that of himself: гладомь гꙑблѭ."
+        },
+        {
+          "text": "They ask for bread.",
+          "why": "\"To ask for\" is просити."
+        }
+      ]
+    },
+    {
+      "id": "check-kill",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…the fatted calf, and kill it…\" What form is заколите?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 23,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597079"
+        ]
+      },
+      "review": {
+        "l": "Le2b040eba5"
+      },
+      "options": [
+        {
+          "text": "Imperative, 2nd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "2nd person",
+            "mood": "imperative"
+          },
+          "right": true,
+          "why": "The father gives the order to several servants. -ите is \"ye\" in the imperative."
+        },
+        {
+          "text": "Imperative, 2nd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "2nd person",
+            "mood": "imperative"
+          },
+          "why": "To one servant he would say it without -те."
+        },
+        {
+          "text": "Present indicative, 2nd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "2nd person",
+            "tense": "present",
+            "mood": "indicative"
+          },
+          "why": "The present of this verb has -ете, not -ите."
+        }
+      ]
+    },
+    {
+      "id": "check-bring-out",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What are the servants told to do with the best robe?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 22,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597056"
+        ]
+      },
+      "review": {
+        "l": "L6ad91daa70"
+      },
+      "options": [
+        {
+          "text": "Bring it out",
+          "right": true,
+          "why": "изнесѣте is \"bring forth\". из- is \"out\", as in изити."
+        },
+        {
+          "text": "Put it away",
+          "why": "The father wants it for his son."
+        },
+        {
+          "text": "Sell it",
+          "why": "Nothing is sold in this verse."
+        }
+      ]
+    }
+  ]
+}
