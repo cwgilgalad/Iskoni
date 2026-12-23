@@ -44,13 +44,21 @@
 
 .lesson h3 { margin: 1.25rem 0 0.5rem; font-size: 1.05rem; }
 .lesson h3:first-child { margin-top: 0; }
-.lesson table { width: 100%; margin: 0 0 1rem; border-collapse: collapse; }
+/* a line may break between a table's words, not inside one: a table still wider than the screen scrolls in its frame */
+.lesson .table-wrap { position: relative; max-width: 100%; overflow-x: auto; margin: 0 0 1rem; }
+.lesson table { width: 100%; border-collapse: collapse; overflow-wrap: normal; }
 .lesson caption { padding-bottom: 0.25rem; color: var(--soft); font-size: 0.9rem; text-align: left; }
 .lesson th {
   padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); color: var(--soft); font-size: 0.8rem; font-weight: 600;
   letter-spacing: 0.06em; text-align: left; text-transform: uppercase;
 }
 .lesson td { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+@media (max-width: 30rem) {
+  .lesson th, .lesson td { padding-inline: 0.3rem; }
+  .lesson th { letter-spacing: 0; }
+}
+.lesson th:first-child, .lesson td:first-child { padding-left: 0; }
+.lesson th:last-child, .lesson td:last-child { padding-right: 0; }
 .lesson .status { font-size: 0.9rem; }
 
 .example { margin: 0 0 1rem; padding: 0.75rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }

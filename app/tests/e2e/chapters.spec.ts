@@ -63,3 +63,49 @@ for (const name of readdirSync(COURSE).filter((f) => /^\d\d\.json$/.test(f))) {
     await passesAxe(page, "check");
   });
 }
+
+/** The words a lesson's tables break in two: a line may end between words, not inside one. */
+const brokenWords = (page: Page) =>
+  page.locator(".lesson table").evaluateAll((tables) => {
+    const broken: string[] = [];
+    for (const table of tables) {
+      const texts = document.createTreeWalker(table, NodeFilter.SHOW_TEXT);
+      for (let t = texts.nextNode() as Text | null; t; t = texts.nextNode() as Text | null) {
+        for (const word of t.data.matchAll(/\S+/g)) {
+          const r = document.createRange();
+          r.setStart(t, word.index);
+          r.setEnd(t, word.index + word[0].length);
+          if (new Set([...r.getClientRects()].map((line) => Math.round(line.top))).size > 1) broken.push(word[0]);
+        }
+      }
+    }
+    return broken;
+  });
+
+test("a lesson's tables keep their words whole on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  for (const n of [4, 5, 7, 8]) {
+    await page.goto(`chapter/?n=${n}&s=lesson`);
+    await expect(page.locator(".lesson table").first()).toBeVisible();
+    await page.evaluate(() => document.fonts.ready);
+    expect(await brokenWords(page), `chapter ${n}`).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `chapter ${n}`).toBe(true);
+  }
+});
+
+test("a lesson's table wider than the screen can be scrolled from the keyboard", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto("chapter/?n=5&s=lesson");
+  // chapter 5's tables have five columns: their frames take the focus, named by their captions
+  const wrap = page.locator(".lesson .table-wrap").first();
+  const caption = plain((await wrap.locator("caption").textContent())!);
+  await expect(wrap).toHaveAttribute("tabindex", "0");
+  await expect(wrap).toHaveAttribute("role", "group");
+  await expect(wrap).toHaveAccessibleName(caption);
+  await wrap.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect.poll(() => wrap.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+  // on a wide screen every table fits
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await expect(wrap).not.toHaveAttribute("tabindex");
+});
