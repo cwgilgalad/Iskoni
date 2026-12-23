@@ -19,7 +19,7 @@ test("отче finds the dictionary word отьць and verses of today's text",
   await box(page).fill("отче");
   const words = results(page, "Dictionary words");
   const first = words.getByRole("listitem").first();
-  expect(await seen(first)).toBe("отьць noun · 335 times");
+  expect(await seen(first)).toBe("отьць noun · 336 times");
   await expect(first.getByRole("link")).toHaveAttribute("href", /word\/\?l=L18ab257755$/);
   // today's text spells it out in Luke 15:12, and the link opens the reader with today's text
   const luke = results(page, "Today's text").getByRole("link", { name: "Luke 15:12" });

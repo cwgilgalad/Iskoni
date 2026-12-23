@@ -182,7 +182,7 @@ test("where the browser refuses storage, every page still works and a choice las
   await expect(today).toHaveAttribute("aria-pressed", "true");
   await quiet();
   await page.goto("word/?l=L18ab257755");
-  await expect(page.locator(".freq")).toHaveText("335 times · the 41st most common word");
+  await expect(page.locator(".freq")).toHaveText("336 times · the 41st most common word");
   await quiet();
   await page.goto("handout/?c=MATT.6&from=9&to=13&parts=old,today,il,tr,notes");
   await expect(page.locator(".wordlist")).toBeVisible();

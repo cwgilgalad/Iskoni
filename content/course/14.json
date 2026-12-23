@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 14,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "The imperfect tells what was going on in the past, what happened again and again, or what was so at the time. The King James Version often has the plain past for it, \"sought\" or \"said\", so the Old Church Slavonic ending tells you more than the English does. The Greek beside it is most often an imperfect too."
@@ -372,7 +372,23 @@
       {
         "p": "English can say \"was\" for both. So look at the verb: миръ тѣмь бꙑс, \"the world was made by him\" ([John 1:10](read:JOHN.1.10@zogr)). There the scribe wrote бꙑстъ short, as бꙑс."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "The data, all imperfect tags in the old texts: marianus:600223 искаахѫ with ἐζήτουν (Luke 19:47); every cell and dash of the tables of глаголати, вѣдѣти, имѣти, ити, мощи and ходити; the only first person plural is бѣхомъ; помꙑшлѣашете (Mark 9:33); искааховѣ (Luke 2:48); стоꙗаше (John 1:35, marianus:605249); after -жд- one -ѣа- (хождѣаше, John 21:18 in Zographensis) against 60 forms with а; имѣше beside имѣаше in Marianus; most of the linked Greek is imperfect",
+        "The data, бꙑти: every cell and dash of the table of бѣхъ, бѣ, бѣаше, бѣхомъ, бѣшѧ and бѣахѫ; John 1:1, 1:6, 1:8, 1:10 and 1:14 in Zographensis, with ἦν beside бѣ and бѣаше, and ἐγένετο beside бꙑстъ",
+        "The data, today's text of 1751: imperfects written with one vowel far outnumber those with two",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §94 p. 134, the stems, with ѣ put in after a consonant and а after a palatal; §95 p. 134, contraction; §96 p. 135, the endings; §140 p. 165, the short and the long past of бꙑти, both under the imperfect; §150 pp. 171–172, imperfect against aorist (archive.org, handbuchderaltb00leskuoft, djvu text)",
+        "Krause and Slocum, Old Church Slavonic Online, Lesson 1, §4.2, how the imperfect is formed, with можаахъ, the paradigms and contraction; Lesson 3, §14, aorist and imperfect; Lesson 5, §24.2, the short бѣхъ headed as imperfect or aorist (lrc.la.utexas.edu/eieol/ocsol)",
+        "Изотов, Старославянский и церковнославянский языки (2001), p. 66, the forms of the type бѣхъ as aorists with the meaning of an imperfect; pp. 66–68, the imperfect in the old and the later language (fonetika.philol.msu.ru, PDF, page images)",
+        "Плетнева and Кравецкий, Церковнославянский язык, lesson 2, table 4: today's short form as an aorist beside the imperfect in бѧ- (azbyka.ru text)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, table and notes, §87 and §160 (azbyka.ru text)",
+        "King James Version, 1769 text (eBible.org, eng-kjv2006): Luke 2:48 and 19:47, Mark 9:33, John 1:1, 1:6, 1:8, 1:10, 1:14 and 1:35"
+      ],
+      "date": "2026-12-23",
+      "hash": "4491292e47e18925"
+    }
   },
   "guide": [
     {
@@ -1204,7 +1220,7 @@
     {
       "id": "check-before-me",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…for he was before me.\" What form is мене?",
       "show": {
         "c": "JOHN 1",
@@ -1243,7 +1259,17 @@
           },
           "why": "That is мъноѭ, as in прѣдъ мъноѭ, in the same verse."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, John 1:15 in Zographensis: 3561643 мнѣ after по, locative; 3561645 мъноѭ after прѣдъ, instrumental; 3561648 пръвѣи, comparative; 3561649 мене, genitive singular, a form of азъ (L252701ea6a), the word that joins review",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 2, §8.1, the forms of азъ; Lesson 4, §19, по with the locative and прѣдъ with the instrumental; Lesson 7, §34, the genitive with a comparative (lrc.la.utexas.edu/eieol/ocsol)",
+          "King James Version, 1769 text (eBible.org, eng-kjv2006): John 1:15"
+        ],
+        "date": "2026-12-23",
+        "hash": "8bda255f94dfbffd"
+      }
     }
   ]
 }

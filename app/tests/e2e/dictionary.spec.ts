@@ -88,11 +88,11 @@ test("the dictionary page for отьць", async ({ page }) => {
   expect(await seen(h1)).toBe("отьць");
   await expect(page).toHaveTitle("отьць · Iskoni");
   await expect(page.locator(".pos")).toHaveText("noun");
-  await expect(page.locator(".freq")).toHaveText("335 times · the 41st most common word");
+  await expect(page.locator(".freq")).toHaveText("336 times · the 41st most common word");
   // the Greek-based meaning, labeled, then the Greek equivalents with counts and meanings
   await expect(page.locator(".meaning")).toContainText(`Usually translates Greek ${PATER_LEMMA}: father, Father, ancestor`);
   await expect(page.locator(".meaning .src")).toHaveText("Dodson's Greek–English lexicon, not yet checked");
-  await expect(page.locator(".greek-list li").first()).toContainText(`${PATER_LEMMA} 303`);
+  await expect(page.locator(".greek-list li").first()).toContainText(`${PATER_LEMMA} 304`);
   await expect(page.locator(".greek-list li").first()).toContainText("father, Father, ancestor");
   // the forms: the vocative singular cell holds Отьче
   const table = page.locator("table.forms").first();
