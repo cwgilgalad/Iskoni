@@ -161,6 +161,16 @@ def test_placeholder_lemmas_are_corrected_where_the_word_is_clear(pinned, repo_r
 
 
 @pytest.mark.sources
+def test_two_words_of_john_1_are_filed_by_their_greek(pinned, repo_root):
+    root = pinned("treebank")
+    corrections = load_corrections(repo_root / "data-src/treebank/corrections.json")
+    words = {t.id: t for t in read_treebank(root / "torot/zogr.xml", corrections)}
+    assert words["zogr:3561626"].lemma == "отьць"              # John 1:14 отъ о҃ца, παρὰ πατρός
+    w = words["zogr:3561661"]                                  # John 1:17 ѣко законъ, ὅτι ὁ νόμος
+    assert (w.lemma, w.pos) == ("ꙗко#2", "Df")
+
+
+@pytest.mark.sources
 def test_placeholder_lemmas_left_in_place_say_why(pinned, repo_root):
     from iskoni_data.sources import OLD_TEXTS
 

@@ -206,5 +206,29 @@
   "to": "-p---mnpsi",
   "note": "MATT 5.9 сꙑнове божии, Greek υἱοὶ θεοῦ: божии goes with сꙑнове, a plural, as at LUKE 20.36",
   "reported": ""
+ },
+ {
+  "token": "zogr:3561626",
+  "field": "lemma",
+  "from": "богъ",
+  "to": "отьць",
+  "note": "JOHN 1.14 отъ о҃ца, Greek παρὰ πατρός: \"father\", as every other о҃ца is tagged here, not \"God\"",
+  "reported": ""
+ },
+ {
+  "token": "zogr:3561661",
+  "field": "lemma",
+  "from": "ꙗко",
+  "to": "ꙗко#2",
+  "note": "JOHN 1.17 ѣко законъ мосѣомь данъ бꙑс, Greek ὅτι ὁ νόμος: \"for\", as where the Greek has ὅτι elsewhere, not \"as\"",
+  "reported": ""
+ },
+ {
+  "token": "zogr:3561661",
+  "field": "pos",
+  "from": "Dq",
+  "to": "Df",
+  "note": "JOHN 1.17 ѣко законъ мосѣомь данъ бꙑс, Greek ὅτι ὁ νόμος: \"for\", as where the Greek has ὅτι elsewhere, not \"as\"",
+  "reported": ""
  }
 ]

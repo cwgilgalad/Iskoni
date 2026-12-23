@@ -865,7 +865,17 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–8 of John 1:6 beside zogr:3561515–3561522, one to one",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the aorist of the verb \"to be\" (word 1); §34, the nominative of words 2 and 8 and the genitive of word 5; §47, the dative of the pronoun (word 7) (azbyka.ru)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the aorist of the verb \"to be\" (word 1) (azbyka.ru, load-chapter/25457/0)"
+        ],
+        "date": "2026-12-23",
+        "hash": "763f57aac7585999"
+      }
     },
     "JOHN 1.7": {
       "pairs": [
@@ -1054,7 +1064,16 @@
           "m": "3s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–13 of John 1:7 beside zogr:3561524–3561536, one to one; word 13 is a dative where the old 3561536 is an instrumental",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47–48, the pronouns (words 1, 10 and 13); §34, the locative of word 8 and the accusative of word 4; §82, the 3rd person singular and plural in -тъ (words 6 and 12) (azbyka.ru)"
+        ],
+        "date": "2026-12-23",
+        "hash": "d1c81fd792e5dc6a"
+      }
     },
     "JOHN 1.8": {
       "pairs": [
@@ -1187,7 +1206,18 @@
           "m": "-s---ml--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–9 of John 1:8 beside zogr:3561537–3561545 and the Greek linked to them",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the past of the verb \"to be\": the short form is an aorist (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the table of the verb \"to be\", where the short form of the past is an aorist (word 2, JOHN.1.8:2); §§47–48, the pronoun of word 3, JOHN.1.8:3, nominative singular masculine (azbyka.ru)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:8"
+        ],
+        "date": "2026-12-23",
+        "hash": "a9021ad2723c670b"
+      }
     },
     "JOHN 1.9": {
       "pairs": [
@@ -1334,7 +1364,18 @@
           "m": "-s---ma--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–10 of John 1:9 beside zogr:3561547–3561556 and the Greek linked to them",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the past of the verb \"to be\": the short form is an aorist (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the table of the verb \"to be\", where the short form of the past is an aorist (word 1, JOHN.1.9:1); §§52 and 57, the long adjectives of words 3 and 6; §98, the long present participle of word 8, JOHN.1.9:8; §22, the accusative like the genitive (azbyka.ru)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:9"
+        ],
+        "date": "2026-12-23",
+        "hash": "506f812fca49ad60"
+      }
     },
     "JOHN 1.10": {
       "pairs": [
@@ -1509,7 +1550,18 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–12 of John 1:10 beside zogr:3561557–3561568 and the Greek linked to them",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the past of the verb \"to be\": the short form is an aorist (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, both past forms of the verb \"to be\" (words 3 and 7, JOHN.1.10:3 and JOHN.1.10:7); §§47–48, the pronouns of words 6 and 10; §86, the aorist of word 12, JOHN.1.10:12 (azbyka.ru)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:10"
+        ],
+        "date": "2026-12-23",
+        "hash": "5e88c6658910d3cd"
+      }
     },
     "JOHN 1.11": {
       "pairs": [
@@ -1628,7 +1680,17 @@
           "m": "3paia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–8 of John 1:11 beside zogr:3561569–3561576 and the Greek linked to them",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §86, the aorist, 3rd singular (word 3, JOHN.1.11:3) and 3rd plural (word 8, JOHN.1.11:8); §§47–48, the pronouns of words 2, 5 and 6 (azbyka.ru)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:11"
+        ],
+        "date": "2026-12-23",
+        "hash": "02a5b0891b2ca93e"
+      }
     },
     "JOHN 1.12": {
       "pairs": [
@@ -1838,7 +1900,18 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–14 of John 1:12 beside zogr:3561577–3561591 and the Greek linked to them",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, the plural of word 1, JOHN.1.12:1; §86, the 3rd plural aorist of word 3, JOHN.1.12:3; §§22 and 47, word 4; §103, the aorist of \"to give\", word 5, JOHN.1.12:5; §§34 and 36, the dative plural of word 8, JOHN.1.12:8; §56, word 9, JOHN.1.12:9; §98, the participle of word 11, JOHN.1.12:11 (azbyka.ru)",
+          "The data: lexicon.json: word 7, JOHN.1.12:7, is tagged with the lemma of its own noun, not with that of the old noun beside it",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:12"
+        ],
+        "date": "2026-12-23",
+        "hash": "6e618fab55492bc1"
+      }
     },
     "JOHN 1.13": {
       "pairs": [
@@ -2070,7 +2143,17 @@
           "m": "3paia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–16 of John 1:13 beside zogr:3561592–3561608 and the Greek linked to them",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §44, the genitive singular of \"blood\" (word 4, JOHN.1.13:4); §§50–51 and 57, the long genitive singular feminine of adjectives (words 8 and 12, JOHN.1.13:8 and JOHN.1.13:12); §86, the 3rd plural aorist of word 16, JOHN.1.13:16 (azbyka.ru)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:13"
+        ],
+        "date": "2026-12-23",
+        "hash": "36d9097195c3c4ad"
+      }
     },
     "JOHN 1.14": {
       "pairs": [
@@ -2226,7 +2309,7 @@
           "n": [
             "JOHN.1.14:17"
           ],
-          "t": "marks"
+          "t": "sound"
         },
         {
           "o": [
@@ -2683,7 +2766,18 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–22 of John 1:15 beside zogr:3561630–3561650 and the Greek linked to them",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the past of the verb \"to be\": the short form is an aorist (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §160, which quotes John 1:15 and explains its past forms (words 9, 18 and 22, JOHN.1.15:9, JOHN.1.15:18 and JOHN.1.15:22); §95, the long participle of word 15, JOHN.1.15:15; §106, the adverb of word 20, JOHN.1.15:20; §§47–48, the pronouns of words 4, 8, 10 and 12 (azbyka.ru)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:15"
+        ],
+        "date": "2026-12-23",
+        "hash": "b86a91fd289f7322"
+      }
     },
     "JOHN 1.16": {
       "pairs": [
@@ -2842,7 +2936,19 @@
           "m": "-s---fa--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–11 of John 1:16 beside zogr:3561651–3561660 and the Greek linked to them",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §86, the 1st plural aorist of word 7, JOHN.1.16:7; §§47–48, the pronouns of words 4, 5 and 6 (azbyka.ru)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the list of words under a titlo: \"grace\" (words 9 and 11, JOHN.1.16:9 and JOHN.1.16:11) (azbyka.ru, load-chapter/25457/0)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. благодать, which quotes John 1:16–17 with this noun after the preposition of word 10, JOHN.1.16:10 (archive.org, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:16, \"grace for grace\""
+        ],
+        "date": "2026-12-23",
+        "hash": "365a069ac31b84f7"
+      }
     },
     "JOHN 1.17": {
       "pairs": [
@@ -2962,8 +3068,8 @@
       ],
       "tags": {
         "JOHN.1.17:1": {
-          "l": "L409cbd913b",
-          "p": "Dq",
+          "l": "Lf527c559d9",
+          "p": "Df",
           "m": "---------n"
         },
         "JOHN.1.17:2": {

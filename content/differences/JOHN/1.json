@@ -591,7 +591,17 @@
           "zogr:3561521"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: John 1:6: today's words 6 and 7 and the old words beside them have the same letters but for accents, breathings and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1 and Урок 2, the accents and breathings; Грамматический справочник, Орфография, the look-alike letters (azbyka.ru, load-chapter/25457/0)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 15–22, the letters and the marks over them (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "ff4a59a9e80a1b43"
+        }
       },
       {
         "n": [
@@ -601,7 +611,17 @@
           "zogr:3561515"
         ],
         "is": "byst",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561515 has -тъ and today's word 1, JOHN.1.6:1, the soft ending; both are the 3rd person singular aorist",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168 and §140 p. 165, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the aorist and the present of the verb \"to be\", both with the soft ending (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "661210d00996a1d8"
+        }
       },
       {
         "n": [
@@ -611,7 +631,17 @@
           "zogr:3561516"
         ],
         "is": "human",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561516, written short, is чловѣкъ in full, as the old texts spell it; today's word 2 is JOHN.1.6:2",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 347, s.v. чловѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 32, the Church Slavonic word beside the Russian one (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "9cb2808ce028e85d"
+        }
       },
       {
         "n": [
@@ -621,7 +651,17 @@
           "zogr:3561517"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561517 посъланъ has the short vowel ъ, and today's word 3, JOHN.1.6:3, nothing in its place; the rest is the same but for the accent",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–28, ъ and ь lost in speech (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18, weak ъ and ь dropped (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "4bccf3e0bb08e731"
+        }
       },
       {
         "n": [
@@ -631,7 +671,17 @@
           "zogr:3561518"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561518 отъ beside today's word 4, JOHN.1.6:4, one sign",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §1, the letter and its name (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, Таблица 1, its name and its sound (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "d1d8165b11c92db6"
+        }
       },
       {
         "n": [
@@ -641,7 +691,16 @@
           "zogr:3561519"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561519, written short, beside today's word 5, JOHN.1.6:5, also under a titlo; both are the genitive",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, 3. Знаки титла, with the list of words under a titlo (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "870488d9625d5e7b"
+        }
       },
       {
         "n": [
@@ -651,7 +710,15 @@
           "zogr:3561522"
         ],
         "is": "john",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561522 иоанъ has о and one н, and today's word 8, JOHN.1.6:8, the other о-letter and two н; Marianus and Zographensis write the name with one н in 102 of 104 places; the Greek beside it is Ἰωάννης"
+          ],
+          "date": "2026-12-23",
+          "hash": "876aed1b68d74423"
+        }
       }
     ],
     "JOHN 1.7": [
@@ -665,7 +732,17 @@
           "zogr:3561531"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: John 1:7: today's words 7 and 8 and the old words beside them have the same letters but for accents, breathings and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1 and Урок 2, the accents and breathings; Грамматический справочник, Орфография, the look-alike letters (azbyka.ru, load-chapter/25457/0)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 15–22, the letters and the marks over them (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "ebf88451aa57e60b"
+        }
       },
       {
         "n": [
@@ -675,7 +752,17 @@
           "zogr:3561524"
         ],
         "is": "sei",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561524 сь beside today's word 1, JOHN.1.7:1; both are the nominative singular masculine, for οὗτος",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §79 pp. 100–101, сь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47–48, today's form of the pronoun (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "5a066a424243874b"
+        }
       },
       {
         "n": [
@@ -685,7 +772,16 @@
           "zogr:3561525"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561525 приде has one и, and today's word 2, JOHN.1.7:2, two; both are the 3rd person singular aorist",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §23 p. 43, i with i run into one, regularly in прити and its forms; Glossar pp. 292–293, s.v. ити (archive.org, handbuchderaltb00leskuoft, djvu text)"
+          ],
+          "date": "2026-12-23",
+          "hash": "a9041aa670e07b9e"
+        }
       },
       {
         "n": [
@@ -697,7 +793,17 @@
           "zogr:3561533"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561526 въ beside today's word 3, JOHN.1.7:3, which has о for the ъ; zogr:3561533 вьси beside today's word 10, JOHN.1.7:10, which has nothing for the ь",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–28, ъ and ь lost, or made full vowels (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §2 pp. 17–18, weak ъ and ь dropped, strong ones о and е (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "c680abc52215bec5"
+        }
       },
       {
         "n": [
@@ -708,7 +814,10 @@
           "zogr:3561527",
           "zogr:3561529"
         ],
-        "is": "witness",
+        "is": [
+          "witness",
+          "jers"
+        ],
         "status": "draft"
       },
       {
@@ -721,7 +830,17 @@
           "zogr:3561535"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561534 вѣрѫ and 3561535 имѫтъ have ѫ, and today's words 11 and 12, JOHN.1.7:11 and JOHN.1.7:12, the letter for oo in its place",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§2–3 pp. 5–8, the nasal vowels (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), Правила чтения §§3–4 pp. 17–18, how the letters of the nasal vowels are read (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "c845bb2eb795920b"
+        }
       },
       {
         "n": [
@@ -733,7 +852,18 @@
         "t": "forms",
         "text": "Two cases of \"he\". The old имь is the instrumental, \"through him\", for the Greek δι’ αὐτοῦ. Today's є҆мꙋ̀ is the dative, the case of the one believed: \"that all may believe him\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561536 имь is tagged instrumental, for the αὐτοῦ of δι’ αὐτοῦ, and today's word 13, JOHN.1.7:13, is a dative",
+            "The data: вѣрѫ ѩти has the one believed in the dative, for example at Matthew 21:32 and 27:42 in Marianus",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47–48, the dative of the pronoun (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:7, \"through him\""
+          ],
+          "date": "2026-12-23",
+          "hash": "8144405d31c6f455"
+        }
       }
     ],
     "JOHN 1.8": [
@@ -753,7 +883,18 @@
           "zogr:3561545"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561537, 3561538, 3561540, 3561544, 3561545 beside JOHN.1.8:1, JOHN.1.8:2, JOHN.1.8:4, JOHN.1.8:8, JOHN.1.8:9: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "c6f1dc3c212e295b"
+        }
       },
       {
         "n": [
@@ -765,7 +906,18 @@
         "t": "forms",
         "text": "Two forms of \"that\": the old short тъ, and today's то́й, with и added at the end.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561539 beside JOHN.1.8:3: the Greek is ἐκεῖνος, \"that one\", nominative singular",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97, the old short тъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, today's longer form (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:8, \"He was not that Light\""
+          ],
+          "date": "2026-12-23",
+          "hash": "8d21548140369f66"
+        }
       },
       {
         "n": [
@@ -775,7 +927,18 @@
           "zogr:3561541"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561541 beside JOHN.1.8:5: ъ is о, and nothing else differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "19777046d0cb373b"
+        }
       },
       {
         "n": [
@@ -784,7 +947,10 @@
         "o": [
           "zogr:3561543"
         ],
-        "is": "witness",
+        "is": [
+          "witness",
+          "jers"
+        ],
         "status": "draft"
       }
     ],
@@ -803,7 +969,18 @@
           "zogr:3561556"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561547, 3561548, 3561550, 3561556 beside JOHN.1.9:1, JOHN.1.9:2, JOHN.1.9:4, JOHN.1.9:10: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "3354186be55cd0c8"
+        }
       },
       {
         "n": [
@@ -815,7 +992,19 @@
         "t": "sound",
         "text": "The same form, \"true\". The old ending -ꙑ is short for -ꙑи, and today's text writes it -ый. Today's text also leaves out the ъ between the two н.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561549 beside JOHN.1.9:3: both are nominative singular masculine; the Greek is ἀληθινόν",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §82.3 pp. 106–109, the endings -ꙑи and -ꙑ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§52 and 57, today's ending -ый (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, ъ lost between consonants (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:9"
+          ],
+          "date": "2026-12-23",
+          "hash": "ce5646b7648cfd3c"
+        }
       },
       {
         "n": [
@@ -825,7 +1014,18 @@
           "zogr:3561551"
         ],
         "is": "shta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561551 beside JOHN.1.9:5: -шт- is щ, and nothing else but the accent differs",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 16, the table of letters: old щ as шт, church щ (fonetika.philol.msu.ru, PDF)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 1, щ (azbyka.ru, load-chapter/25457/0)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6, шт and щ (archive.org, handbuchderaltb00leskuoft, djvu text)"
+          ],
+          "date": "2026-12-23",
+          "hash": "5ef98c46d3732a60"
+        }
       },
       {
         "n": [
@@ -837,7 +1037,19 @@
         "t": "forms",
         "text": "The same word and case, \"every\", with two endings: old -ого, the ending of pronouns, and today's -аго, the ending of adjectives. Today's text also writes ѧ, said ya, where the edition of the old text prints ѣ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561552 beside JOHN.1.9:6: genitive for the accusative, singular masculine, in both; the Greek is πάντα",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§75–76 p. 96, the pronoun endings, and §20 p. 39, one Glagolitic letter for ѣ and ꙗ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§48 and 57, the ending -аго (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 18–19, one Glagolitic letter for ѣ and ꙗ; ꙗ at the start of a word and ѧ elsewhere (fonetika.philol.msu.ru, PDF)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:9, \"every man\""
+          ],
+          "date": "2026-12-23",
+          "hash": "d577982ca4c1b6bb"
+        }
       },
       {
         "n": [
@@ -847,7 +1059,16 @@
           "zogr:3561553"
         ],
         "is": "human",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561553 beside JOHN.1.9:7: the old word begins with чл- and today's with чел-, as the shared note says; nothing else but the accent differs",
+            "The data: the old manuscripts, where they write the word in full, have чло- (Marianus 6 times, the Sinai Psalter 7)"
+          ],
+          "date": "2026-12-23",
+          "hash": "e12cee72314e0a25"
+        }
       },
       {
         "n": [
@@ -859,7 +1080,19 @@
         "t": "sound",
         "text": "The same form, \"that cometh\", with the old ending -аего drawn together to -аго. Today's text also writes ꙋ for the nasal ѫ, and щ for -шт-.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561554 beside JOHN.1.9:8: participle, genitive singular masculine, in both; the Greek is ἐρχόμενον",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §82.1 pp. 105–106, -аѥго drawn together to -аго (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §98, the long present participle (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 16–18, щ for шт, and ꙋ for ѫ (fonetika.philol.msu.ru, PDF)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:9, \"that cometh\""
+          ],
+          "date": "2026-12-23",
+          "hash": "f2db84120fb274e5"
+        }
       }
     ],
     "JOHN 1.10": [
@@ -885,7 +1118,18 @@
           "zogr:3561568"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561558, 3561559, 3561560, 3561561, 3561564, 3561565, 3561566, 3561568 beside JOHN.1.10:2, JOHN.1.10:3, JOHN.1.10:4, JOHN.1.10:5, JOHN.1.10:8, JOHN.1.10:9, JOHN.1.10:10, JOHN.1.10:12: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "0c7d6f0ac913a641"
+        }
       },
       {
         "n": [
@@ -895,7 +1139,17 @@
           "zogr:3561562"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561562 beside JOHN.1.10:6: the ending -мь is -мъ, and nothing else but the accent differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 and §78 pp. 98–99, the instrumental and locative of the pronouns, with -мь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47–48, today's forms with -мъ (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "337458bb43920d2e"
+        }
       },
       {
         "n": [
@@ -905,7 +1159,19 @@
           "zogr:3561563"
         ],
         "is": "bys",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561563 beside JOHN.1.10:7: the old word is бꙑс, and today's has the ending in full",
+            "The data: Zographensis writes бꙑс 13 times",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's aorist, with a soft ending (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the same form (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "a9e5b10379be4fff"
+        }
       }
     ],
     "JOHN 1.11": [
@@ -921,7 +1187,18 @@
           "zogr:3561574"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561572, 3561573, 3561574 beside JOHN.1.11:4, JOHN.1.11:5, JOHN.1.11:6: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "d1d4c63b3684aac9"
+        }
       },
       {
         "n": [
@@ -931,7 +1208,18 @@
           "zogr:3561569"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561569 beside JOHN.1.11:1: ъ is о, and nothing else differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "1f09e19465a54c38"
+        }
       },
       {
         "n": [
@@ -941,7 +1229,17 @@
           "zogr:3561570"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561570 beside JOHN.1.11:2: ѩ is ѧ; no other change",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6 and §21 pp. 39–40, the nasal vowels (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–19, ѫ as ꙋ, and ѩ as ѧ, in church texts (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "045f1d358a4d0a5a"
+        }
       },
       {
         "n": [
@@ -951,7 +1249,17 @@
           "zogr:3561571"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561571 beside JOHN.1.11:3: one и in the old form, two sounds in today's; the Greek is ἦλθεν",
+            "The data: the 3rd singular aorist of прити is written with one и throughout: приде over 100 times in Marianus and 21 times in Zographensis",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §86, the 3rd singular aorist (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "16e2a02b9baf1316"
+        }
       },
       {
         "n": [
@@ -961,7 +1269,18 @@
           "zogr:3561576"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561576 beside JOHN.1.11:8: -шѧ is -ша, and nothing else but the accent and the look-alike і differs; the Greek is παρέλαβον, plural",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 18–19, ѧ after a hushing sound said and written а (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §86, the 3rd plural aorist (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6, ѧ as a nasal vowel (archive.org, handbuchderaltb00leskuoft, djvu text)"
+          ],
+          "date": "2026-12-23",
+          "hash": "3e049f4e749d86bc"
+        }
       }
     ],
     "JOHN 1.12": [
@@ -979,7 +1298,18 @@
           "zogr:3561591"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561583, 3561587, 3561590, 3561591 beside JOHN.1.12:6, JOHN.1.12:10, JOHN.1.12:13, JOHN.1.12:14: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "0c934bbb0f6505f6"
+        }
       },
       {
         "n": [
@@ -991,7 +1321,19 @@
         "t": "forms",
         "text": "The same word, \"as many as\". The old елико is neuter singular, with ихъ, \"of them\", beside it. Today's є҆ли́цы is masculine plural, like the Greek ὅσοι.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561577 beside JOHN.1.12:1: the old word is tagged neuter singular, today's masculine plural",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:12, ὅσοι, nominative plural masculine",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §75 p. 96, the declension of such pronouns (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, the plural with ц before the ending (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:12, \"as many as\""
+          ],
+          "date": "2026-12-23",
+          "hash": "bc0f5ce2bc9db766"
+        }
       },
       {
         "n": [],
@@ -1001,7 +1343,17 @@
         "t": "text",
         "text": "ихъ, \"of them\", goes with the old елико. Today's text leaves it out, and the Greek shown beside the verse has no such word.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561579 beside no word of today's text: genitive plural of the pronoun; no Greek word is linked to it",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:12, ὅσοι δὲ ἔλαβον αὐτόν, with no word for \"of them\"",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:12"
+          ],
+          "date": "2026-12-23",
+          "hash": "922f01cf04264420"
+        }
       },
       {
         "n": [
@@ -1013,7 +1365,18 @@
         "t": "forms",
         "text": "The same verb, \"received\". The old приѩтъ is singular, to agree with елико. Today's прїѧ́ша is plural, like the Greek ἔλαβον.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561580 beside JOHN.1.12:3: 3rd singular aorist beside 3rd plural",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:12, ἔλαβον, 3rd plural",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §141 p. 166, the aorist with -тъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §86, the 3rd plural aorist (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "a49993a2904fd992"
+        }
       },
       {
         "n": [
@@ -1023,7 +1386,17 @@
           "zogr:3561581"
         ],
         "is": "him",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561581 beside JOHN.1.12:4: accusative и beside the genitive form; the Greek is αὐτόν",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §78 pp. 98–99, и and его (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§22 and 47, the genitive as the object (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "7d5e7fbe1d8460c5"
+        }
       },
       {
         "n": [
@@ -1033,7 +1406,17 @@
           "zogr:3561582"
         ],
         "is": "gave",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561582 beside JOHN.1.12:5: both are the 3rd singular aorist; the Greek is ἔδωκεν",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§141 and 146 pp. 166–168, дастъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §103, today's aorist of the verb (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "8a57fd5300e51223"
+        }
       },
       {
         "n": [
@@ -1045,7 +1428,18 @@
         "t": "words",
         "text": "Two words for \"power\", Greek ἐξουσία: the old власть, and today's ѡ҆́бласть. Both are old: Codex Marianus often has область for ἐξουσία.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561584 beside JOHN.1.12:7: the Greek is ἐξουσίαν",
+            "The data: Marianus has область for ἐξουσία 16 times and власть 25 times",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. область and власть, both for ἐξουσία (archive.org, djvu text)",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Область (archive.org B-001-027-578-ALL, djvu text)"
+          ],
+          "date": "2026-12-23",
+          "hash": "e6a0e60f4274a11f"
+        }
       },
       {
         "n": [
@@ -1057,7 +1451,17 @@
         "t": "sound",
         "text": "The same form, the dative plural of чѧдо, \"child\". Today's text writes а for the old nasal ѧ after ч, and the plural ending with ѡ, -ѡмъ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561585 beside JOHN.1.12:8: dative plural of чѧдо in both; the Greek is τέκνα",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 18, ѧ after a hushing sound, and p. 20, ѡ in the endings of the plural (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§34 and 36, the dative plural (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "707543eb521e5b2d"
+        }
       },
       {
         "n": [
@@ -1069,7 +1473,17 @@
         "t": "forms",
         "text": "The same word and case, \"of God\", with the dative plural \"children\". The old ending is -емъ, and today's is -имъ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561586 beside JOHN.1.12:9: dative plural in both, agreeing with \"children\"; the Greek is θεοῦ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §56, the declension of this adjective, with the dative plural (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:12, \"the sons of God\""
+          ],
+          "date": "2026-12-23",
+          "hash": "7e006eec128d944a"
+        }
       },
       {
         "n": [
@@ -1081,7 +1495,19 @@
         "t": "sound",
         "text": "The same form, \"to them that believe\". Today's text writes ю for the nasal ѭ, щ for -шт-, and -ымъ after щ in the dative plural.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561588 beside JOHN.1.12:11: participle, dative plural masculine, in both; the Greek is πιστεύουσιν",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §98, the dative plural of the participle (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 16–19, щ for шт, and ю for ѭ (fonetika.philol.msu.ru, PDF)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6, the nasal vowels (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:12, \"to them that believe\""
+          ],
+          "date": "2026-12-23",
+          "hash": "54a0d0efac04e8fd"
+        }
       },
       {
         "n": [
@@ -1091,7 +1517,18 @@
           "zogr:3561589"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561589 beside JOHN.1.12:12: ъ is о, and nothing else differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "00b9119de1770fe8"
+        }
       }
     ],
     "JOHN 1.13": [
@@ -1107,7 +1544,18 @@
           "zogr:3561602"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561592, 3561598, 3561602 beside JOHN.1.13:1, JOHN.1.13:7, JOHN.1.13:11: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "96d2a30e995d40d7"
+        }
       },
       {
         "n": [
@@ -1123,7 +1571,17 @@
           "zogr:3561605"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561594, 3561597, 3561601, 3561605 beside JOHN.1.13:3, JOHN.1.13:6, JOHN.1.13:10, JOHN.1.13:14: отъ is ѿ",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 1, the sign ѿ, read ot (azbyka.ru, load-chapter/25457/0)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the sign ѿ (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "d7d793e98a04d341"
+        }
       },
       {
         "n": [
@@ -1136,7 +1594,20 @@
         "text": "The same word, \"blood\", in the genitive after отъ. The old кръвии has the ending of a plural, and the Greek αἱμάτων is plural too. Today's кро́вѣ is singular.",
         "more": "The labels in this app's old texts call кръвии a singular. Elsewhere the Gospels have кръве for the singular.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561595 beside JOHN.1.13:4: the old word is tagged genitive singular, as \"more\" says",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:13, αἱμάτων, genitive plural",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §54 p. 76, genitive singular кръве, also кръви, and genitive plural with -ии (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §44, today's genitive singular (azbyka.ru)",
+            "The data: the genitive singular is кръве 12 times in Marianus, and in Mark 5:25 and 5:29 in Zographensis; кръвии is only in John 1:13",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:13"
+          ],
+          "date": "2026-12-23",
+          "hash": "d1b6308e73a019f1"
+        }
       },
       {
         "n": [
@@ -1150,7 +1621,18 @@
         "t": "forms",
         "text": "The same words and case, the genitive after отъ, with two kinds of ending. The old плътьскꙑ and мѫжьскꙑ have the short ending of adjectives. Today's words have the long one, -їѧ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561599, 3561603 beside JOHN.1.13:8, JOHN.1.13:12: short genitive singular feminine beside the long one, twice",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§51 and 57, the long genitive singular feminine (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§81–82 pp. 103–109, the short and the long adjective (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:13"
+          ],
+          "date": "2026-12-23",
+          "hash": "fd3dc5862bbc6166"
+        }
       },
       {
         "n": [
@@ -1160,7 +1642,18 @@
           "zogr:3561604"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561604 beside JOHN.1.13:13: ъ is о, and nothing else differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "eecfffa10cfb76e8"
+        }
       },
       {
         "n": [
@@ -1170,7 +1663,17 @@
           "zogr:3561606"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561606 beside JOHN.1.13:15: the same word, short under a titlo today",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3, the words written under a titlo (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "e564a8df76036413"
+        }
       },
       {
         "n": [
@@ -1184,7 +1687,19 @@
           "sha",
           "sia"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561607, 3561608 beside JOHN.1.13:16: -шѧ is -ша, and сѧ is written with the verb",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 18–19, ѧ after a hushing sound said and written а (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §86, the 3rd plural aorist (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6, ѧ as a nasal vowel (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, one accent on a word (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "aa52533b25faf511"
+        }
       }
     ],
     "JOHN 1.14": [
@@ -1212,7 +1727,20 @@
           "zogr:3561629"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561609, 3561610, 3561613, 3561617, 3561618, 3561619, 3561621, 3561623, 3561629 beside JOHN.1.14:1, JOHN.1.14:2, JOHN.1.14:5, JOHN.1.14:8, JOHN.1.14:9, JOHN.1.14:10, JOHN.1.14:12, JOHN.1.14:14, JOHN.1.14:21: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3, the words written under a titlo (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "b1017d6103fc5ab3"
+        }
       },
       {
         "n": [
@@ -1225,7 +1753,20 @@
           "titlo",
           "jers"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561611 beside JOHN.1.14:3: ъ is left out, under a titlo",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3, the words written under a titlo (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "ab9931cdc6380dc5"
+        }
       },
       {
         "n": [
@@ -1235,7 +1776,18 @@
           "zogr:3561612"
         ],
         "is": "byst",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561612 beside JOHN.1.14:4: -тъ is -ть, and nothing else but ꙑ and the accent differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's aorist, with a soft ending (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the same form (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "b6e7f50178618535"
+        }
       },
       {
         "n": [
@@ -1249,7 +1801,18 @@
           "jers",
           "sia"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561614, 3561615 beside JOHN.1.14:6: ь is left out, and сѧ is written with the verb",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "51f701eb06df99ba"
+        }
       },
       {
         "n": [
@@ -1261,7 +1824,17 @@
           "zogr:3561622"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561620, 3561622 beside JOHN.1.14:11, JOHN.1.14:13: ѫ is ꙋ, twice; no other change",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6 and §21 pp. 39–40, the nasal vowels (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–19, ѫ as ꙋ, and ѩ as ѧ, in church texts (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "cf7e344888bd5db4"
+        }
       },
       {
         "n": [
@@ -1271,7 +1844,7 @@
           "zogr:3561624"
         ],
         "t": "words",
-        "text": "Two words for \"only begotten\", Greek μονογενής. The old one ends in -чѧдъ, from чѧдо, \"child\". Today's є҆диноро́дный ends in -родный, from родити, \"to bear\".",
+        "text": "Two words for \"only begotten\", Greek μονογενής. The old one ends in -чѧдъ, from чѧдо, \"child\". Today's є҆диноро́дный ends in -родный, from родъ, \"kin, birth\".",
         "story": "revisions",
         "status": "draft"
       },
@@ -1283,7 +1856,17 @@
           "zogr:3561625"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561625 beside JOHN.1.14:16: отъ is ѿ",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 1, the sign ѿ, read ot (azbyka.ru, load-chapter/25457/0)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the sign ѿ (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "3d4c521399658fb5"
+        }
       },
       {
         "n": [
@@ -1292,7 +1875,10 @@
         "o": [
           "zogr:3561626"
         ],
-        "is": "titlo",
+        "is": [
+          "titlo",
+          "jers"
+        ],
         "status": "draft"
       },
       {
@@ -1303,7 +1889,18 @@
           "zogr:3561627"
         ],
         "is": "liquid",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561627 beside JOHN.1.14:18: -лъ- is -ол-, and nothing else but the accent differs; the Greek is πλήρης",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, ъ and ь beside р and л (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, о and е for ъ and ь (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §57 note 4, today's word (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "d22af28776ede5c9"
+        }
       },
       {
         "n": [
@@ -1313,7 +1910,19 @@
           "zogr:3561628"
         ],
         "is": "grace",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561628 beside JOHN.1.14:19: the old noun has ѣ in its root and today's а, under a titlo; Marianus has благодать in Luke 1:30, 2:40, 2:52 and 4:22",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. благодать (archive.org, djvu text)",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Благодать (archive.org B-001-027-578-ALL, djvu text)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.vv. благодать and благодѣть, both for χάρις (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "d98133f30557861d"
+        }
       },
       {
         "n": [
@@ -1323,7 +1932,17 @@
         "t": "text",
         "text": "Today's text has и҆, \"and\", between \"grace\" and \"truth\", like the Greek καὶ shown beside the verse. The old text sets the two words side by side.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: no old word beside JOHN.1.14:20: today's word stands between \"grace\" and \"truth\"",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:14, πλήρης χάριτος καὶ ἀληθείας",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:14, \"full of grace and truth\""
+          ],
+          "date": "2026-12-23",
+          "hash": "a637623396c06d66"
+        }
       }
     ],
     "JOHN 1.15": [
@@ -1353,7 +1972,18 @@
           "zogr:3561650"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561632, 3561634, 3561636, 3561638, 3561639, 3561640, 3561643, 3561647, 3561649, 3561650 beside JOHN.1.15:3, JOHN.1.15:5, JOHN.1.15:7, JOHN.1.15:9, JOHN.1.15:10, JOHN.1.15:11, JOHN.1.15:14, JOHN.1.15:19, JOHN.1.15:21, JOHN.1.15:22: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "bac433649549b054"
+        }
       },
       {
         "n": [
@@ -1363,7 +1993,17 @@
           "zogr:3561630"
         ],
         "is": "john",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561630 beside JOHN.1.15:1: о is ѡ, and one н is two; the Greek is Ἰωάννης",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, this name with ѡ, as in Greek words (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, ѡ in words from Greek (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "ec51313576958cba"
+        }
       },
       {
         "n": [
@@ -1372,7 +2012,10 @@
         "o": [
           "zogr:3561631"
         ],
-        "is": "witness",
+        "is": [
+          "witness",
+          "jers"
+        ],
         "status": "draft"
       },
       {
@@ -1383,7 +2026,17 @@
           "zogr:3561633"
         ],
         "is": "instr",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561633 beside JOHN.1.15:4: the ending -мь is -мъ, and nothing else but the accent differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §77 p. 97 and §78 pp. 98–99, the instrumental and locative of the pronouns, with -мь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47–48, today's forms with -мъ (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "da41308e83c8f962"
+        }
       },
       {
         "n": [
@@ -1395,7 +2048,19 @@
         "t": "sound",
         "text": "The same form, \"cried\". Today's text writes the prefix въз- as воз-, and leaves out the short vowel ъ before в.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561635 beside JOHN.1.15:6: възъ- is воз-, and the second ъ is left out; the Greek is κέκραγεν",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:15, \"cried\""
+          ],
+          "date": "2026-12-23",
+          "hash": "71692f6795e6afad"
+        }
       },
       {
         "n": [
@@ -1405,7 +2070,17 @@
           "zogr:3561637"
         ],
         "is": "sei",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561637 beside JOHN.1.15:8: the old short form beside today's longer one; the Greek is οὗτος",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §79 p. 100, the old сь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, today's form (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "3723da574371aed0"
+        }
       },
       {
         "n": [
@@ -1415,7 +2090,17 @@
         "t": "text",
         "text": "Today's text has и҆́же, \"he that\", where the Greek has ὁ. The old text has the participle грѧдꙑ, \"coming\", without it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: no old word beside JOHN.1.15:12: today's word stands before \"after me\"",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:15, ὁ ὀπίσω μου ἐρχόμενος",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:15, \"He that cometh after me\""
+          ],
+          "date": "2026-12-23",
+          "hash": "a51ae864294287c9"
+        }
       },
       {
         "n": [
@@ -1427,7 +2112,18 @@
         "t": "forms",
         "text": "The same participle, \"coming\". The old грѧдꙑ has the short ending. Today's грѧды́й has the long one, with и added.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561641 beside JOHN.1.15:15: nominative singular masculine in both; the Greek is ἐρχόμενος",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §70 pp. 90–92, the short participle (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §95, the short and the long participle (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:15"
+          ],
+          "date": "2026-12-23",
+          "hash": "4d320dac17b9e443"
+        }
       },
       {
         "n": [
@@ -1440,7 +2136,18 @@
           "pre",
           "jers"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561644 beside JOHN.1.15:16: ѣ is е, and ъ is о",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–19, о for ъ, and ѣ said like е (fonetika.philol.msu.ru, PDF)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "8b88c00a5e3ac2ac"
+        }
       },
       {
         "n": [
@@ -1450,7 +2157,19 @@
           "zogr:3561645"
         ],
         "is": "jersnasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561645 beside JOHN.1.15:17: ъ is left out, and ѭ is ю",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–19, ѫ as ꙋ, and ѩ as ѧ, in church texts (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "7c640c0397acd2ae"
+        }
       },
       {
         "n": [
@@ -1460,7 +2179,18 @@
           "zogr:3561646"
         ],
         "is": "byst",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561646 beside JOHN.1.15:18: -тъ is -ть, and nothing else but ꙑ and the accent differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's aorist, with a soft ending (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the same form (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "b2029220246c186d"
+        }
       },
       {
         "n": [
@@ -1472,7 +2202,19 @@
         "t": "forms",
         "text": "Two forms of one root. The old пръвѣи is an adjective that agrees with \"he\", like the Greek πρῶτος: \"earlier than me\". Today's пе́рвѣе is an adverb, \"earlier\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561648 beside JOHN.1.15:20: an adjective, nominative singular masculine, beside an adverb",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:15, πρῶτός μου ἦν",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §70.4 pp. 90–92 and §81 pp. 103–105, the comparative and its nominative (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §106, the adverbs (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:15, \"for he was before me\""
+          ],
+          "date": "2026-12-23",
+          "hash": "4b3bb84bd962b9a0"
+        }
       }
     ],
     "JOHN 1.16": [
@@ -1488,7 +2230,18 @@
           "zogr:3561655"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561651, 3561654, 3561655 beside JOHN.1.16:1, JOHN.1.16:4, JOHN.1.16:5: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "c9143d28b33f94f3"
+        }
       },
       {
         "n": [
@@ -1498,7 +2251,17 @@
           "zogr:3561652"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561652 beside JOHN.1.16:2: отъ is ѿ",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 1, the sign ѿ, read ot (azbyka.ru, load-chapter/25457/0)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the sign ѿ (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "ca4504a49c06fade"
+        }
       },
       {
         "n": [
@@ -1511,7 +2274,17 @@
           "liquid",
           "ya"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561653 beside JOHN.1.16:3: -лъ- is -ол-, and -иꙗ is -їѧ; the Greek is πληρώματος",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, ъ and ь beside р and л, and §20 p. 39, ꙗ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–19, о for ъ, and ꙗ at the start of a word and ѧ elsewhere (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "74a9bb77f4b93b30"
+        }
       },
       {
         "n": [
@@ -1521,7 +2294,18 @@
           "zogr:3561656"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561656 beside JOHN.1.16:6: ь is left out, and nothing else but the accent differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29, the short vowels ъ and ь: lost in weak places, о and е in strong ones (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–18, the same change in church texts (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7 (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "8a1f7e0d1abadd77"
+        }
       },
       {
         "n": [
@@ -1531,7 +2315,17 @@
           "zogr:3561657"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561657 beside JOHN.1.16:7: ѩ is ѧ, and і stands for и; no other change",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §2 pp. 5–6 and §21 pp. 39–40, the nasal vowels (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), pp. 17–19, ѫ as ꙋ, and ѩ as ѧ, in church texts (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "a7b2e28471465e99"
+        }
       },
       {
         "n": [
@@ -1541,7 +2335,17 @@
         "t": "text",
         "text": "Today's text has и҆, \"and\", here, like the Greek καὶ shown beside the verse. The old text has no word for it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: no old word beside JOHN.1.16:8: today's word stands before \"grace\"",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:16, καὶ χάριν ἀντὶ χάριτος",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:16, \"and grace for grace\""
+          ],
+          "date": "2026-12-23",
+          "hash": "c8a0b894dc242d2f"
+        }
       },
       {
         "n": [
@@ -1553,7 +2357,19 @@
           "zogr:3561660"
         ],
         "is": "grace",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561658, 3561660 beside JOHN.1.16:9, JOHN.1.16:11: the old noun has ѣ in its root and today's а, under a titlo; Marianus has благодать in Luke 1:30, 2:40, 2:52 and 4:22",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. благодать (archive.org, djvu text)",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Благодать (archive.org B-001-027-578-ALL, djvu text)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.vv. благодать and благодѣть, both for χάρις (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "d169a793cea8a6d6"
+        }
       },
       {
         "n": [
@@ -1565,7 +2381,19 @@
         "t": "sound",
         "text": "The same word, \"in return for\". Today's text writes о for the old ъ, and the erok, ̾, at the end.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561659 beside JOHN.1.16:10: the Greek is ἀντὶ",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. благодать, which quotes the verse with въз (archive.org, djvu text)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, note * and Exercise III.1 no. 11, the erok in place of ъ (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §7, the erok (azbyka.ru)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:16, \"grace for grace\""
+          ],
+          "date": "2026-12-23",
+          "hash": "d69b11053fbfa0a1"
+        }
       }
     ],
     "JOHN 1.17": [
@@ -1585,7 +2413,18 @@
           "zogr:3561668"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561661, 3561662, 3561664, 3561667, 3561668 beside JOHN.1.17:1, JOHN.1.17:2, JOHN.1.17:4, JOHN.1.17:8, JOHN.1.17:9: in every pair the letters agree but for accents, breathings, titlo and look-alike letters",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the accents and the breathing, which is not pronounced (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§2–3, the letters, accents and breathings (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the look-alike letters (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "b92f99c6da50faf3"
+        }
       },
       {
         "n": [
@@ -1597,7 +2436,20 @@
         "t": "sound",
         "text": "The same name, Moses, in the instrumental. Today's text writes it with ѡ and ѷ, after the Greek Μωϋσέως, and with the ending -мъ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561663 beside JOHN.1.17:3: instrumental singular in both",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:17, διὰ Μωϋσέως",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, ѡ and ѵ in words from Greek (fonetika.philol.msu.ru, PDF)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, the letters of Greek words (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 1, ѵ, with this name (azbyka.ru, load-chapter/25457/0)",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:17, \"given by Moses\""
+          ],
+          "date": "2026-12-23",
+          "hash": "965bdfc65307beb2"
+        }
       },
       {
         "n": [
@@ -1607,7 +2459,19 @@
           "zogr:3561665"
         ],
         "is": "bys",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561665 beside JOHN.1.17:5: the old word is бꙑс, and today's has the ending in full",
+            "The data: Zographensis writes бꙑс 13 times",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's aorist, with a soft ending (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the same form (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "484c4054d342c10d"
+        }
       },
       {
         "n": [
@@ -1617,7 +2481,19 @@
           "zogr:3561666"
         ],
         "is": "grace",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561666 beside JOHN.1.17:6: the old noun has ѣ in its root and today's а, under a titlo; Marianus has благодать in Luke 1:30, 2:40, 2:52 and 4:22",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. благодать (archive.org, djvu text)",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Благодать (archive.org B-001-027-578-ALL, djvu text)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar, s.vv. благодать and благодѣть, both for χάρις (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "19da5bd1747bfd4d"
+        }
       },
       {
         "n": [
@@ -1627,7 +2503,17 @@
         "t": "text",
         "text": "Today's text has же, \"but\", here. Neither the old text nor the Greek shown beside the verse has a word for it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: no old word beside JOHN.1.17:7: today's word follows \"grace\"",
+            "The data: Tischendorf's Greek (greek-nt.xml): John 1:17, ἡ χάρις καὶ ἡ ἀλήθεια, with no particle",
+            "King James Version (Project Gutenberg 10, pg10.txt): John 1:17"
+          ],
+          "date": "2026-12-23",
+          "hash": "84cdaf96a92995bc"
+        }
       },
       {
         "n": [
@@ -1637,7 +2523,17 @@
           "zogr:3561669"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561669 beside JOHN.1.17:10: і stands first today, and both are written short under a titlo; the Greek is Ἰησοῦ",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3, the words written under a titlo (azbyka.ru)"
+          ],
+          "date": "2026-12-23",
+          "hash": "366f57058d330307"
+        }
       },
       {
         "n": [
@@ -1650,7 +2546,19 @@
           "titlo",
           "instr"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561670 beside JOHN.1.17:11: the titlo and the ending -мъ are the only changes",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, part I, the titlo, with its list of words (azbyka.ru, load-chapter/25457/0)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3, the words written under a titlo (azbyka.ru)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§34 and 36, the instrumental of the first declension (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 20, the case endings and the titlo (fonetika.philol.msu.ru, PDF)"
+          ],
+          "date": "2026-12-23",
+          "hash": "369143b67cdc7636"
+        }
       },
       {
         "n": [
@@ -1660,7 +2568,18 @@
           "zogr:3561671"
         ],
         "is": "byst",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561671 beside JOHN.1.17:12: -тъ is -ть, and nothing else but ꙑ and the accent differs",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §146 p. 168, бꙑстъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's aorist, with a soft ending (azbyka.ru)",
+            "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, table 4, the same form (azbyka.ru, load-chapter/25457/0)"
+          ],
+          "date": "2026-12-23",
+          "hash": "432903812883b993"
+        }
       },
       {
         "n": [],
@@ -1670,7 +2589,18 @@
         "t": "text",
         "text": "коньцъ, \"end\", is a note for the reader in church: it marks where a reading ends. It is not part of the verse.",
         "story": "manuscripts",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: zogr:3561672 beside no word of today's text: no Greek word is linked to it; Zographensis has the same note, written short, at Mark 15, Matthew 12 and 15 and John 18:28",
+            "Православная энциклопедия, s.v. Зографское Евангелие, the notes for church readings in the codex (pravenc.ru/text/199957.html)",
+            "Православная энциклопедия, s.v. Мариинское Евангелие, the notes of the beginnings and ends of readings (pravenc.ru/text/2562024.html)",
+            "Дьяченко, Полный церковно-славянский словарь (1899), s.v. Зачало, a section marked for reading in church (archive.org B-001-027-578-ALL, djvu text)"
+          ],
+          "date": "2026-12-23",
+          "hash": "3c486786d8047454"
+        }
       }
     ],
     "JOHN 1.35": [
