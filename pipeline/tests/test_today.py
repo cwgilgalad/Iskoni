@@ -141,6 +141,24 @@ def test_a_pair_typed_by_rule_keeps_its_type(wording):
         work, wording)
 
 
+def test_a_pair_whose_grammar_differs_may_be_forms_against_the_rule(wording):
+    """всѐ for вьсѣ is spelled as a sound change would spell it, but one is "all", the other "all things"."""
+    work = hand_unit()
+    unit = work["MATT 6"]["units"]["MATT 6.9"]
+    unit["pairs"][1]["t"] = "forms"
+    # the same word with the same grammar: the spelling proves the type
+    unit["tags"]["MATT.6.9:2"]["m"] = make_unit().olds[1].token.morph
+    assert problems(work, wording) == [
+        'MATT 6.9: the pair нашь → на́шъ is "sound" by rule, not "forms"']
+    # today's word is another form of the old one: a writer may say so
+    unit["tags"]["MATT.6.9:2"]["m"] = GENITIVE
+    assert apply(work, wording_=wording).pairs[1].type == "forms"
+    # but it is no reason for another type
+    unit["pairs"][1]["t"] = "marks"
+    assert problems(work, wording) == [
+        'MATT 6.9: the pair нашь → на́шъ is "sound" by rule, not "marks"']
+
+
 def test_every_todays_word_of_a_hand_unit_has_grammar(wording):
     work = hand_unit()
     del work["MATT 6"]["units"]["MATT 6.9"]["tags"]["MATT.6.9:2"]

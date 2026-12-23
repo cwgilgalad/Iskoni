@@ -8,7 +8,7 @@ Everything in this folder is licensed under the Creative Commons Attribution-Non
 
 It has one **unit** for each set of verses the build links together, keyed by the unit's first verse (`MATT 6.9`):
 
-- `pairs`: each old word and each of today's words of the unit exactly once, in a pair with its type: `same`, `marks`, `sound`, `forms`, `words` or `text`. A pair the spelling proves (identical letters, only marks differing, a regular sound change) has that type.
+- `pairs`: each old word and each of today's words of the unit exactly once, in a pair with its type: `same`, `marks`, `sound`, `forms`, `words` or `text`. A pair the spelling proves (identical letters, only marks differing, a regular sound change) has that type, except that two forms of one word, with different grammar, may be `forms`: old вьсѣ, "all things", and today's всѐ, "all".
 - `tags`: for every one of today's words, its dictionary word (`l`), its part of speech (`p`) and its morphology (`m`), as the treebank writes them.
 - `status`: `draft`, `ai-checked` or `checked`. A draft never reaches the public app, which keeps the short note on its words. An AI-checked or checked unit shows its full notes, saying who checked it.
 - `checked`: for a unit that has passed its check, who checked it, against what, when, and the unit's fingerprint then. A unit edited after its check fails the build, saying it "changed since it was checked", until it is checked again or set back to draft.

@@ -120,9 +120,21 @@ def _says(olds: Sequence[OldWord], news: Sequence[NewWord]) -> str:
     return f"{' '.join(o.token.form for o in olds)} → {' '.join(n.word.form for n in news)}"
 
 
-def _pair_problems(pair: Mapping, olds: Sequence[OldWord], news: Sequence[NewWord]) -> list[str]:
+def _another_form(olds: Sequence[OldWord], tags: Sequence[Mapping]) -> bool:
+    """Whether today's word is another form of the one old word it is paired with: the same
+    dictionary word, with other grammar. Then the spelling proves nothing: всѐ, "all", is not
+    вьсѣ, "all things", with the sound of its ending changed."""
+    if len(olds) != 1 or len(tags) != 1:
+        return False
+    was, tag = olds[0].token, tags[0]
+    return tag["l"] == lemma_id(was.lemma, was.pos) and tag["m"] != was.morph
+
+
+def _pair_problems(pair: Mapping, olds: Sequence[OldWord], news: Sequence[NewWord],
+                   tags: Sequence[Mapping]) -> list[str]:
     """What is wrong with a pair's type: one that the spelling proves, or "text" with words on
-    both sides, or words on both sides with no word on one."""
+    both sides, or words on both sides with no word on one. A pair of two forms of a word may be
+    "forms" whatever its spelling is like."""
     kind = pair["t"]
     if not olds and not news:
         return ["a pair names no word"]
@@ -134,7 +146,7 @@ def _pair_problems(pair: Mapping, olds: Sequence[OldWord], news: Sequence[NewWor
     if kind == "text":
         return [f'the pair {_says(olds, news)} has words on both sides, so it isn\'t "text"']
     proved, by = classify(olds, news, {}, False)
-    if by == "rule" and proved != kind:
+    if by == "rule" and proved != kind and not (kind == "forms" and _another_form(olds, tags)):
         return [f'the pair {_says(olds, news)} is "{proved}" by rule, not "{kind}"']
     return []
 
@@ -159,7 +171,8 @@ def _check_unit(hand: Mapping, unit, olds: Mapping[str, OldWord], news: Mapping[
         pair = Pair(tuple(p["o"]), tuple(p["n"]), p["t"], "hand", 1.0)
         pairs.append(pair)
         if not unknown:
-            problems += _pair_problems(p, [olds[i] for i in p["o"]], [news[i] for i in p["n"]])
+            problems += _pair_problems(p, [olds[i] for i in p["o"]], [news[i] for i in p["n"]],
+                                       [hand["tags"][i] for i in p["n"] if i in hand["tags"]])
             pair_of.update((i, pair) for i in p["n"])
     for i in old_ids:
         if seen_old[i] != 1:
