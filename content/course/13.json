@@ -1,0 +1,1226 @@
+{
+  "schema": 1,
+  "n": 13,
+  "lesson": {
+    "status": "ai-checked",
+    "blocks": [
+      {
+        "p": "The present tense tells what is happening now, or what is always so. The ending of the verb shows who acts, so the texts often leave the pronoun out: вѣмь is \"I know\", and вѣсте is \"ye know\". Chapter 6 gave the present of two regular verbs. This chapter adds five that have endings of their own: бꙑти, \"to be\", дати, \"to give\", ꙗсти, \"to eat\", вѣдѣти, \"to know\", and имѣти, \"to have\"."
+      },
+      {
+        "h": "The regular present"
+      },
+      {
+        "table": {
+          "caption": "The present of two regular verbs",
+          "head": [
+            "",
+            "мощи, \"can\"",
+            "видѣти, \"to see\""
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "могѫ",
+              "виждѫ"
+            ],
+            [
+              "\"thou\"",
+              "можеши",
+              "видиши"
+            ],
+            [
+              "\"he, she, it\"",
+              "можетъ",
+              "видитъ"
+            ],
+            [
+              "\"we\"",
+              "можемъ",
+              "видимъ"
+            ],
+            [
+              "\"ye\"",
+              "можете",
+              "видите"
+            ],
+            [
+              "\"they\"",
+              "могѫтъ",
+              "видѧтъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "Leaf74cc281"
+              },
+              {
+                "l": "Leb67a23259"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "Look at \"I\" and \"they\". They have a nasal vowel, and the consonant before it can differ from the one in the other forms. The stem of мощи is мог-: its г stays before ѫ and becomes ж before е. In видѣти, д becomes -жд- in \"I see\" only."
+      },
+      {
+        "h": "To be"
+      },
+      {
+        "table": {
+          "caption": "The present of бꙑти",
+          "head": [
+            "",
+            "\"am, art, is, are\"",
+            "with \"not\""
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "есмь",
+              "нѣсмь"
+            ],
+            [
+              "\"thou\"",
+              "еси",
+              "нѣси"
+            ],
+            [
+              "\"he, she, it\"",
+              "естъ",
+              "нѣстъ"
+            ],
+            [
+              "\"we\"",
+              "есмъ",
+              "нѣсмъ"
+            ],
+            [
+              "\"ye\"",
+              "есте",
+              "нѣсте"
+            ],
+            [
+              "\"they\"",
+              "сѫтъ",
+              "—"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L2c3ee644a1"
+              },
+              {
+                "l": "L7e9ec6970a"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "не joins the verb and makes one word, нѣсмь, \"I am not\". Only \"they are not\" stays two words in our texts: ѩже не сѫтъ отъ двора сего, \"which are not of this fold\" ([John 10:16](read:JOHN.10.16@marianus)). Chapter 6 has the future of this verb, бѫдетъ, \"will be\"."
+      },
+      {
+        "h": "To give, to eat, to know, to have"
+      },
+      {
+        "table": {
+          "caption": "The present of four short verbs",
+          "head": [
+            "",
+            "дати",
+            "ꙗсти",
+            "вѣдѣти",
+            "имѣти"
+          ],
+          "rows": [
+            [
+              "\"I\"",
+              "дамь",
+              "ꙗмь",
+              "вѣмь",
+              "имамь"
+            ],
+            [
+              "\"thou\"",
+              "даси",
+              "ꙗси",
+              "вѣси",
+              "имаши"
+            ],
+            [
+              "\"he, she, it\"",
+              "дастъ",
+              "ꙗстъ",
+              "вѣстъ",
+              "иматъ"
+            ],
+            [
+              "\"we\"",
+              "дамъ",
+              "ꙗмъ",
+              "вѣмъ",
+              "имамъ"
+            ],
+            [
+              "\"ye\"",
+              "—",
+              "ꙗсте",
+              "вѣсте",
+              "имате"
+            ],
+            [
+              "\"they\"",
+              "дадѧтъ",
+              "ꙗдѧтъ",
+              "вѣдѧтъ",
+              "имѫтъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L02258436f5"
+              },
+              {
+                "l": "L64a2505329"
+              },
+              {
+                "l": "L100a6b8912"
+              },
+              {
+                "l": "L73e2a80fc3"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "Like бꙑти, these four have -мь for \"I\", where regular verbs have -ѫ or -ѭ. The first three also share -си for \"thou\". Their stems end in д, which you see in \"they\": дадѧтъ, ꙗдѧтъ, вѣдѧтъ. The д is lost before м and с, and becomes с before т: ꙗстъ, вѣсте. The dash stands for a form that this app's old texts lack."
+      },
+      {
+        "p": "дати tells of one whole act, so its present means the future: азъ дамь, \"I will give\" ([John 6:51](read:JOHN.6.51@marianus))."
+      },
+      {
+        "p": "The tables write -мь for \"I\" and -мъ for \"we\", as grammars do. The scribes often mixed the two: Codex Marianus has both вѣмь and вѣмъ for \"I know\". Then the words around the verb decide, like мꙑ, \"we\", in мꙑ же кланѣемъ сѧ еже вѣмъ, \"we know what we worship\" ([John 4:22](read:JOHN.4.22@marianus)). Today's text keeps them apart with the ending -мы for \"we\": є҆смы̀, \"we are\", вѣ́мы, \"we know\"."
+      },
+      {
+        "p": "The dual has -вѣ for \"we two\" and -та for \"you two\". So a blind man's father and mother say вѣвѣ, \"we know\" ([John 9:20](read:JOHN.9.20@marianus))."
+      },
+      {
+        "h": "The present in this reading"
+      },
+      {
+        "p": "John 1 begins in the past: бѣаше, \"was\", and бꙑстъ, \"came to be\", which the next chapter teaches. Then, in verse 5, comes one verb in the present."
+      },
+      {
+        "example": {
+          "c": "JOHN 1",
+          "from": 5,
+          "ms": "zogr",
+          "mark": [
+            "zogr:3561508"
+          ]
+        },
+        "note": "свьтитъ сѧ, \"shineth\", is \"he, she, it\", with -итъ like видитъ. Its subject is свѣтъ, \"the light\"."
+      }
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§86–87 pp. 117–119, the endings of the present; §§29–30 pp. 49–53, г to ж and д to жд; §32.3 and §32.6 p. 60, д lost before с and м; §34 pp. 61–62, д to с before т (archive.org, handbuchderaltb00leskuoft, djvu text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165 (есмь), §141 p. 166 (дамь), §142 pp. 166–167 (ꙗмь), §143 p. 167 (вѣмь), §144 p. 168 (имамь) (archive.org, handbuchderaltb00leskuoft, djvu text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §149 pp. 170–171, дати among the simple perfective verbs, and §150 p. 173, the present of a perfective verb with future meaning (archive.org, handbuchderaltb00leskuoft, djvu text)",
+        "The data: every form in the three tables is in the old texts with the person and number that the table gives it; дасте as a present is in none of them; не сѫтъ is always two words",
+        "The data: Codex Marianus has вѣмь and вѣмъ for \"I know\"; John 4:22, 6:51, 9:20 and 10:16 in Marianus and John 1:5 in Zographensis read as quoted",
+        "Плетнева and Кравецкий, Церковнославянский язык, Урок 1, table 3, the present of the verb \"to be\", with the plural \"we\" in -мы and the negative forms (azbyka.ru, load-chapter/25457/0)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, §82 and §103, the present in today's text with -мы for \"we\", and the future sense of the verb \"to give\" (azbyka.ru)",
+        "King James Version (Project Gutenberg 10, pg10.txt): John 1:1–5, 4:22, 6:51, 9:20, 10:16"
+      ],
+      "date": "2026-12-23",
+      "hash": "627b906c9114f4f2"
+    }
+  },
+  "guide": [
+    {
+      "c": "JOHN 1",
+      "from": 1,
+      "to": 5,
+      "ms": "zogr",
+      "text": "These verses tell of the past: \"was\", \"were made\", \"comprehended\". One verb is in the present. Which one?",
+      "answers": [
+        "zogr:3561508"
+      ],
+      "grammar": {
+        "tense": "present"
+      },
+      "why": "свьтитъ сѧ, \"shineth\", is present, as φαίνει is in the Greek and \"shineth\" in the King James Version. Around it, бѣ, бꙑстъ and обьѩтъ are all past.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:1–5 in Zographensis: 3561508 is tagged as a present, and every other finite verb as an imperfect or an aorist; the Greek beside it is φαίνει, a present",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, бѣ and бꙑстъ; Glossar p. 329, s.v. свьтѣти сѧ, and p. 351, s.v. обѧти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:1–5"
+        ],
+        "date": "2026-12-23",
+        "hash": "20f7c07188e24031"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561469"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561474"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561490"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561497"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561502"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561503"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561507"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561508"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561511"
+    },
+    {
+      "c": "JOHN 1",
+      "t": "zogr:3561512"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-thou-eat",
+      "kind": "find",
+      "status": "ai-checked",
+      "prompt": "\"…and afterward thou shalt eat and drink?\" Tap the two verbs with the ending for \"thou\".",
+      "show": {
+        "c": "LUKE 17",
+        "from": 8,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:598118",
+        "marianus:598120"
+      ],
+      "why": "ꙗси is from ꙗсти, with -си, and пьеши from пити, with the regular -ши.",
+      "wrong": [
+        {
+          "t": "marianus:598111",
+          "why": "ꙗмь is \"I eat\", with -мь."
+        },
+        {
+          "t": "marianus:598113",
+          "why": "пиѭ is \"I drink\", with a nasal vowel."
+        },
+        {
+          "t": "marianus:598096",
+          "why": "речетъ is \"he will say\", with -тъ."
+        },
+        {
+          "t": "marianus:598121",
+          "why": "тꙑ is \"thou\" itself, a pronoun."
+        }
+      ],
+      "other": "Look for -си and -ши at the end.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 17:8 in Marianus: 598118 and 598120 are tagged 2nd person singular, 598111 and 598113 1st singular, 598096 3rd singular, 598121 the pronoun",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §142 pp. 166–167, the present of ꙗсти; §86 pp. 117–118, the endings -ши and -тъ; Glossar p. 314, s.v. пити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 17:8, \"and afterward thou shalt eat and drink\""
+        ],
+        "date": "2026-12-23",
+        "hash": "68871b11474637d1"
+      }
+    },
+    {
+      "id": "we-know",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "\"…we know what we worship.\" What form is вѣмъ here?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 22,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607151"
+        ]
+      },
+      "options": [
+        {
+          "text": "1st person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "1st person"
+          },
+          "right": true,
+          "why": "мꙑ, \"we\", and кланѣемъ сѧ, \"we worship\", show it."
+        },
+        {
+          "text": "1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person"
+          },
+          "why": "The scribes write вѣмъ for \"I know\" too, but here мꙑ, \"we\", is the subject."
+        },
+        {
+          "text": "2nd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "2nd person"
+          },
+          "why": "That is вѣсте, earlier in the verse."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 4:22 in Marianus: 607151 вѣмъ is tagged 1st person plural, beside мꙑ (607146) and кланѣемъ сѧ (607148–607149); вѣсте (607144) comes earlier; Marianus also writes вѣмъ for \"I know\"",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §143 p. 167, вѣмь; §87 pp. 118–119, the 1st person plural (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 4:22, \"we know what we worship\""
+        ],
+        "date": "2026-12-23",
+        "hash": "4747a44b9f24fd04"
+      }
+    },
+    {
+      "id": "they-know",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Type \"they know\", from вѣдѣти.",
+      "about": {
+        "l": "L100a6b8912",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "вѣдѧтъ"
+      ],
+      "why": "The д of the stem shows in \"they\", with -ѧтъ, as in ꙗдѧтъ and дадѧтъ.",
+      "wrong": [
+        {
+          "text": "вѣстъ",
+          "why": "That is \"he knows\"."
+        },
+        {
+          "text": "ꙗдѧтъ",
+          "why": "That is \"they eat\"."
+        },
+        {
+          "text": "вѣсте",
+          "why": "That is \"ye know\"."
+        }
+      ],
+      "other": "Start with вѣд- and add -ѧтъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §143 p. 167, the present of вѣдѣти: вѣдѧтъ, вѣстъ, вѣсте; §142 pp. 166–167, ꙗдѧтъ; §141 p. 166, дадѧтъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: вѣдѧтъ is in the old texts, tagged 3rd person plural"
+        ],
+        "date": "2026-12-23",
+        "hash": "a4b16ac82699e0f1"
+      }
+    },
+    {
+      "id": "we-have",
+      "kind": "type",
+      "status": "ai-checked",
+      "prompt": "Type \"we have\", from имѣти.",
+      "about": {
+        "l": "L73e2a80fc3",
+        "grammar": {
+          "number": "plural",
+          "person": "1st person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "answers": [
+        "имамъ"
+      ],
+      "why": "\"We\" ends in -мъ.",
+      "wrong": [
+        {
+          "text": "имате",
+          "why": "That is \"ye have\"."
+        },
+        {
+          "text": "имѫтъ",
+          "why": "That is \"they have\"."
+        },
+        {
+          "text": "имамь",
+          "why": "With -мь, careful spelling has \"I have\"."
+        }
+      ],
+      "other": "Start with има- and add the ending for \"we\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §144 p. 168, the present of имѣти: имамь, имамъ, имате, имѫтъ; §87 pp. 118–119, -мъ for \"we\" (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: имамъ is in the old texts, tagged 1st person plural; имате and имѫтъ as the wrong answers say"
+        ],
+        "date": "2026-12-23",
+        "hash": "a81b2b0d291430b1"
+      }
+    },
+    {
+      "id": "thou-art",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Jesus says to Simon, \"Thou art Simon\": тꙑ … симонъ. Which form of бꙑти fits?",
+      "about": {
+        "l": "L2c3ee644a1",
+        "grammar": {
+          "number": "singular",
+          "person": "2nd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "еси",
+          "right": true,
+          "why": "\"Thou art\" is еси."
+        },
+        {
+          "text": "естъ",
+          "why": "That is \"he is\"."
+        },
+        {
+          "text": "есте",
+          "why": "That is \"ye are\", said to more than one."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, the present of бꙑти: еси, естъ, есте (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: John 1:42 in Marianus (605388–605390) has тꙑ еси симонъ",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:42, \"Thou art Simon\""
+        ],
+        "date": "2026-12-23",
+        "hash": "38677cb00b712579"
+      }
+    },
+    {
+      "id": "he-is-not",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which is \"he is not\"?",
+      "about": {
+        "l": "L7e9ec6970a",
+        "grammar": {
+          "number": "singular",
+          "person": "3rd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "нѣстъ",
+          "right": true,
+          "why": "не and естъ make one word, нѣстъ."
+        },
+        {
+          "text": "нѣси",
+          "why": "That is \"thou art not\"."
+        },
+        {
+          "text": "нѣсте",
+          "why": "That is \"ye are not\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, the present of бꙑти with its negative forms (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: нѣстъ, нѣси and нѣсте are in the old texts, tagged 3rd singular, 2nd singular and 2nd plural"
+        ],
+        "date": "2026-12-23",
+        "hash": "a7e7f4c1270c1e0f"
+      }
+    },
+    {
+      "id": "greek-we-know",
+      "kind": "greek",
+      "status": "ai-checked",
+      "prompt": "Which Greek word does the first вѣсте render?",
+      "show": {
+        "c": "JOHN 14",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:616478"
+        ]
+      },
+      "options": [
+        {
+          "text": "οἴδατε",
+          "right": true,
+          "why": "οἴδατε is \"ye know\"."
+        },
+        {
+          "text": "ὑπάγω",
+          "why": "That is \"I go\", идѫ."
+        },
+        {
+          "text": "ὁδόν",
+          "why": "That is \"way\", пѫть."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 14:4 in Marianus: the Greek beside 616478 вѣсте is οἴδατε, beside идѫ (616477) ὑπάγω, and beside пѫть (616481) ὁδόν",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §143 p. 167, вѣсте (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 14:4, \"ye know\""
+        ],
+        "date": "2026-12-23",
+        "hash": "78636a3ad53a813f"
+      }
+    },
+    {
+      "id": "translate-always",
+      "kind": "translate",
+      "status": "ai-checked",
+      "prompt": "Translate the verse.",
+      "show": {
+        "c": "JOHN 12",
+        "from": 8,
+        "ms": "marianus"
+      },
+      "model": "For the poor always ye have with you; but me ye have not always.",
+      "why": "имате is \"ye have\", twice, and въсегда is \"always\". ништѧѩ, \"the poor\", and мене, \"me\", are the objects. The model is the King James Version's wording.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 12:8 in Marianus: имате twice, въсегда, ништѧѩ and мене, tagged as the explanation says",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §144 p. 168, имате (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 12:8, the model translation, word for word"
+        ],
+        "date": "2026-12-23",
+        "hash": "8e508d93a290a87b"
+      }
+    }
+  ],
+  "check": [
+    {
+      "id": "check-shineth",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does свьтитъ сѧ tell you by its ending?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 5,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561508"
+        ]
+      },
+      "review": {
+        "l": "L46cf6597a5"
+      },
+      "options": [
+        {
+          "text": "The light shines: \"it\", in the present.",
+          "right": true,
+          "why": "-итъ is the present ending for \"he, she, it\"."
+        },
+        {
+          "text": "The light shone: \"it\", in the past.",
+          "why": "The past form in this verse is обьѩтъ."
+        },
+        {
+          "text": "They shine, in the present.",
+          "why": "\"They\" would have a nasal vowel, -ѧтъ."
+        }
+      ]
+    },
+    {
+      "id": "check-eat",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which is \"they eat\"?",
+      "review": {
+        "l": "L64a2505329"
+      },
+      "about": {
+        "l": "L64a2505329",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "ꙗдѧтъ",
+          "right": true,
+          "why": "The д of the stem shows in \"they\"."
+        },
+        {
+          "text": "ꙗстъ",
+          "why": "That is \"he eats\"."
+        },
+        {
+          "text": "ꙗсте",
+          "why": "That is \"ye eat\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §142 pp. 166–167, the present of ꙗсти: ꙗстъ, ꙗсте, ꙗдѧтъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: the three forms are in the old texts, tagged 3rd plural, 3rd singular and 2nd plural"
+        ],
+        "date": "2026-12-23",
+        "hash": "d31eb8b8f3665946"
+      }
+    },
+    {
+      "id": "check-they-are",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which is \"they are\"?",
+      "review": {
+        "l": "L2c3ee644a1"
+      },
+      "about": {
+        "l": "L2c3ee644a1",
+        "grammar": {
+          "number": "plural",
+          "person": "3rd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "сѫтъ",
+          "right": true,
+          "why": "\"They\" has a nasal vowel, here ѫ."
+        },
+        {
+          "text": "естъ",
+          "why": "That is \"he is\"."
+        },
+        {
+          "text": "есмъ",
+          "why": "That is \"we are\", or often \"I am\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, the present of бꙑти: сѫтъ, естъ, есмъ; §17 pp. 27–31, ъ written for ь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: есмъ stands for \"I am\" too in the old texts, most often in Marianus"
+        ],
+        "date": "2026-12-23",
+        "hash": "226aef27a4b94ccb"
+      }
+    },
+    {
+      "id": "check-will-give",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "\"…the bread that I will give is my flesh.\" Why can дамь, a present form, mean \"I will give\"?",
+      "show": {
+        "c": "JOHN 6",
+        "from": 51,
+        "ms": "marianus",
+        "mark": [
+          "marianus:609633"
+        ]
+      },
+      "review": {
+        "l": "L02258436f5"
+      },
+      "options": [
+        {
+          "text": "дати tells of one whole act, so its present means the future.",
+          "right": true,
+          "why": "The Greek has a future here too, δώσω."
+        },
+        {
+          "text": "The ending -мь marks the future.",
+          "why": "-мь is \"I\", as in вѣмь, \"I know\"."
+        },
+        {
+          "text": "азъ, \"I\", makes it future.",
+          "why": "азъ only stresses who acts."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §141 p. 166, дамь; §149 pp. 170–171 and §150 p. 173, the present of a perfective verb with future meaning (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: John 6:51 in Marianus: the Greek beside 609633 дамь is δώσω, a future",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 6:51, \"the bread that I will give is my flesh\""
+        ],
+        "date": "2026-12-23",
+        "hash": "ab311807ec757475"
+      }
+    },
+    {
+      "id": "check-we-two",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "The blind man's parents say вѣвѣ, \"We know\". What form is it?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612520"
+        ]
+      },
+      "review": {
+        "l": "L100a6b8912"
+      },
+      "options": [
+        {
+          "text": "1st person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "1st person"
+          },
+          "right": true,
+          "why": "Two people speak, so the ending is -вѣ."
+        },
+        {
+          "text": "1st person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "1st person"
+          },
+          "why": "That is вѣмъ, for more than two."
+        },
+        {
+          "text": "2nd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "2nd person"
+          },
+          "why": "That is вѣста, said to two."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §143 p. 167 and §32.6 p. 60, вѣвѣ; §86 pp. 117–118, the dual endings (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: John 9:20 in Marianus: 612520 вѣвѣ is tagged 1st person dual, beside the dual родителѣ and наю",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 9:20, \"We know that this is our son\""
+        ],
+        "date": "2026-12-23",
+        "hash": "d4cab5916360239a"
+      }
+    },
+    {
+      "id": "check-thou-hast",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "Which is \"thou hast\"?",
+      "review": {
+        "l": "L73e2a80fc3"
+      },
+      "about": {
+        "l": "L73e2a80fc3",
+        "grammar": {
+          "number": "singular",
+          "person": "2nd person",
+          "tense": "present",
+          "mood": "indicative"
+        }
+      },
+      "options": [
+        {
+          "text": "имаши",
+          "right": true,
+          "why": "имѣти has the regular -ши for \"thou\"."
+        },
+        {
+          "text": "иматъ",
+          "why": "That is \"he hath\"."
+        },
+        {
+          "text": "имате",
+          "why": "That is \"ye have\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §144 p. 168, the present of имѣти: имаши, иматъ, имате (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: the three forms are in the old texts, tagged as the options say"
+        ],
+        "date": "2026-12-23",
+        "hash": "d3814e8f98099b67"
+      }
+    },
+    {
+      "id": "check-darkness",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "What did the darkness not do?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 5,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561511"
+        ]
+      },
+      "review": {
+        "l": "L24270f7b06"
+      },
+      "options": [
+        {
+          "text": "Comprehend the light",
+          "right": true,
+          "why": "его не обьѩтъ, \"comprehended it not\": его is the light."
+        },
+        {
+          "text": "Shine",
+          "why": "It is the light that shines, свьтитъ сѧ."
+        },
+        {
+          "text": "Come to be",
+          "why": "бꙑстъ, \"was made\", is in verse 3."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:5 in Zographensis: тъма (3561511) is the subject of обьѩтъ, and его is the light; бꙑстъ is in verse 3",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 341, s.v. тьма (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:3 and 1:5"
+        ],
+        "date": "2026-12-23",
+        "hash": "2f6b9a6111d352d3"
+      }
+    },
+    {
+      "id": "check-nothing",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "беж него ничьтоже не бꙑстъ: what does it say?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 3,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561490"
+        ]
+      },
+      "review": {
+        "l": "L40c7e13835"
+      },
+      "options": [
+        {
+          "text": "Without him nothing was made.",
+          "right": true,
+          "why": "ничьтоже and не deny together, once."
+        },
+        {
+          "text": "Without him nothing was not made, so all was.",
+          "why": "The two negatives do not cancel each other."
+        },
+        {
+          "text": "With him nothing was made.",
+          "why": "без is \"without\"."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:3 in Zographensis: ничьтоже (3561490) with не (3561491) before бꙑстъ, for the one Greek negative οὐδὲ ἕν",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 307, s.v. ничьтоже (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 267, s.v. без (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:3, \"without him was not any thing made that was made\""
+        ],
+        "date": "2026-12-23",
+        "hash": "82135402f7c07d0b"
+      }
+    },
+    {
+      "id": "check-of-men",
+      "kind": "grammar",
+      "status": "ai-checked",
+      "prompt": "\"…and the life was the light of men.\" What form is чловѣкомъ?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 4,
+        "ms": "zogr",
+        "mark": [
+          "zogr:3561503"
+        ]
+      },
+      "review": {
+        "c": "JOHN 1",
+        "t": "zogr:3561503"
+      },
+      "options": [
+        {
+          "text": "Dative plural",
+          "grammar": {
+            "case": "dative",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "The light is \"to men\"; the Greek has a genitive, τῶν ἀνθρώπων."
+        },
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "why": "That is чловѣкомь, with -мь in careful spelling. The light is for all men, not for one."
+        },
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "why": "That is чловѣкъ. The Greek has a genitive here, but the old text a dative."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:4 in Zographensis: 3561503 чловѣкомъ is tagged dative plural; the Greek beside it is the genitive plural ἀνθρώπων",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 347, s.v. чловѣкъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–31, ъ and ь at the end of a word, for -омъ beside -омь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:4, \"and the life was the light of men\""
+        ],
+        "date": "2026-12-23",
+        "hash": "848fd1fdfeb75462"
+      }
+    },
+    {
+      "id": "check-was",
+      "kind": "choose",
+      "status": "ai-checked",
+      "prompt": "The old text of verse 1 has бѣаше, \"was\". What does today's text have?",
+      "review": {
+        "l": "L2c3ee644a1"
+      },
+      "options": [
+        {
+          "text": "бѣ̀",
+          "right": true,
+          "why": "A shorter form of the same verb. The old text has it too, in verse 2."
+        },
+        {
+          "text": "бы́сть",
+          "why": "That is \"came to be\", in verse 3."
+        },
+        {
+          "text": "є҆́сть",
+          "why": "That is \"is\", in the present."
+        }
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 1:1 in Zographensis has бѣаше and John 1:2 has бѣ; today's John 1:1 has the short form three times (JOHN.1.1:3, :7, :12)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §140 p. 165, бѣаше and бѣ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the forms of the verb \"to be\" in the past (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the table of the verb \"to be\": the short past form, \"came to be\", and \"is\" (azbyka.ru)"
+        ],
+        "date": "2026-12-23",
+        "hash": "833dd21748629b9b"
+      }
+    }
+  ]
+}

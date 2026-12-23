@@ -2,6 +2,752 @@
   "schema": 1,
   "chapter": "JOHN 1",
   "units": {
+    "JOHN 1.1": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3561467"
+          ],
+          "n": [
+            "JOHN.1.1:1",
+            "JOHN.1.1:2"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3561468"
+          ],
+          "n": [
+            "JOHN.1.1:3"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3561469"
+          ],
+          "n": [
+            "JOHN.1.1:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561470"
+          ],
+          "n": [
+            "JOHN.1.1:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561471"
+          ],
+          "n": [
+            "JOHN.1.1:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561472"
+          ],
+          "n": [
+            "JOHN.1.1:7"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3561473"
+          ],
+          "n": [
+            "JOHN.1.1:8"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3561474"
+          ],
+          "n": [
+            "JOHN.1.1:9"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3561475"
+          ],
+          "n": [
+            "JOHN.1.1:10"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561476"
+          ],
+          "n": [
+            "JOHN.1.1:11"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561477"
+          ],
+          "n": [
+            "JOHN.1.1:12"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3561478"
+          ],
+          "n": [
+            "JOHN.1.1:13"
+          ],
+          "t": "marks"
+        }
+      ],
+      "tags": {
+        "JOHN.1.1:1": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "JOHN.1.1:2": {
+          "l": "Ld777052665",
+          "p": "Nb",
+          "m": "-s---nl--i"
+        },
+        "JOHN.1.1:3": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.1:4": {
+          "l": "La19e29b7aa",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "JOHN.1.1:5": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "JOHN.1.1:6": {
+          "l": "La19e29b7aa",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        },
+        "JOHN.1.1:7": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.1:8": {
+          "l": "L4200ae05ae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "JOHN.1.1:9": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---md--i"
+        },
+        "JOHN.1.1:10": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "JOHN.1.1:11": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "JOHN.1.1:12": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.1:13": {
+          "l": "La19e29b7aa",
+          "p": "Nb",
+          "m": "-s---nn--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–13 of John 1:1 beside zogr:3561467–3561478; words 1 and 2 together answer the one old word 3561467",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the past of the verb \"to be\": the short form is the 3rd person singular aorist (words 3, 7 and 12) (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the same form as an aorist; §34, the first declension, for the dative of word 9 and the nominative of word 11; the locative of word 2 (azbyka.ru)",
+          "The data: lexicon.json: Ld777052665 is the noun начѧло and L4200ae05ae the preposition къ (word 8)"
+        ],
+        "date": "2026-12-23",
+        "hash": "bbfc99a8cba58329"
+      }
+    },
+    "JOHN 1.2": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3561479"
+          ],
+          "n": [
+            "JOHN.1.2:1"
+          ],
+          "t": "forms"
+        },
+        {
+          "o": [
+            "zogr:3561480"
+          ],
+          "n": [
+            "JOHN.1.2:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561481"
+          ],
+          "n": [
+            "JOHN.1.2:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561482"
+          ],
+          "n": [
+            "JOHN.1.2:4"
+          ],
+          "t": "words"
+        },
+        {
+          "o": [
+            "zogr:3561483"
+          ],
+          "n": [
+            "JOHN.1.2:5"
+          ],
+          "t": "forms"
+        }
+      ],
+      "tags": {
+        "JOHN.1.2:1": {
+          "l": "Le41eaa363c",
+          "p": "Pd",
+          "m": "-s---mn--i"
+        },
+        "JOHN.1.2:2": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.2:3": {
+          "l": "Lc4e78f619a",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "JOHN.1.2:4": {
+          "l": "L4200ae05ae",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "JOHN.1.2:5": {
+          "l": "L8ec9f1516d",
+          "p": "Nb",
+          "m": "-s---md--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–5 of John 1:2 beside zogr:3561479–3561483",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the past of the verb \"to be\" (word 2) (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81 (word 2); §§47–48, the pronoun \"this\", nominative singular masculine (word 1); §34, the dative (word 5) (azbyka.ru)"
+        ],
+        "date": "2026-12-23",
+        "hash": "6cc00aa6dfb4c74e"
+      }
+    },
+    "JOHN 1.3": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3561484"
+          ],
+          "n": [
+            "JOHN.1.3:1"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561485"
+          ],
+          "n": [
+            "JOHN.1.3:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561486"
+          ],
+          "n": [
+            "JOHN.1.3:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561487"
+          ],
+          "n": [
+            "JOHN.1.3:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561488"
+          ],
+          "n": [
+            "JOHN.1.3:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561489"
+          ],
+          "n": [
+            "JOHN.1.3:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561490"
+          ],
+          "n": [
+            "JOHN.1.3:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561491"
+          ],
+          "n": [],
+          "t": "text"
+        },
+        {
+          "o": [
+            "zogr:3561492"
+          ],
+          "n": [
+            "JOHN.1.3:8"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561493"
+          ],
+          "n": [
+            "JOHN.1.3:9"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561494"
+          ],
+          "n": [
+            "JOHN.1.3:10"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "JOHN.1.3:1": {
+          "l": "L3d1f54e78a",
+          "p": "Px",
+          "m": "-p---nn--i"
+        },
+        "JOHN.1.3:2": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-s---ni--i"
+        },
+        "JOHN.1.3:3": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3paia----i"
+        },
+        "JOHN.1.3:4": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "JOHN.1.3:5": {
+          "l": "L66931ef2e7",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "JOHN.1.3:6": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---ng--i"
+        },
+        "JOHN.1.3:7": {
+          "l": "L40c7e13835",
+          "p": "Px",
+          "m": "-s---nn--i"
+        },
+        "JOHN.1.3:8": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.3:9": {
+          "l": "L8ad7981e7f",
+          "p": "Pr",
+          "m": "-s---nn--i"
+        },
+        "JOHN.1.3:10": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–10 of John 1:3 beside zogr:3561484–3561494; the old 3561491, \"not\", has no word of today's text beside it",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the kamora on a plural (word 1) and the aorist of the verb \"to be\" (words 3, 8 and 10) (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, the aorist, 3rd plural and 3rd singular (words 3, 8 and 10); §§47–48, the pronouns (words 1, 2, 6, 7 and 9), with §48.7 for the plural of word 1 (azbyka.ru)"
+        ],
+        "date": "2026-12-23",
+        "hash": "f4ee72b5bd21b456"
+      }
+    },
+    "JOHN 1.4": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3561495"
+          ],
+          "n": [
+            "JOHN.1.4:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561496"
+          ],
+          "n": [
+            "JOHN.1.4:2"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561497"
+          ],
+          "n": [
+            "JOHN.1.4:3"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561498"
+          ],
+          "n": [
+            "JOHN.1.4:4"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561499"
+          ],
+          "n": [
+            "JOHN.1.4:5"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561500"
+          ],
+          "n": [
+            "JOHN.1.4:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561501"
+          ],
+          "n": [
+            "JOHN.1.4:7"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561502"
+          ],
+          "n": [
+            "JOHN.1.4:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561503"
+          ],
+          "n": [
+            "JOHN.1.4:9"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "JOHN.1.4:1": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "JOHN.1.4:2": {
+          "l": "L8b6474fdcb",
+          "p": "Pd",
+          "m": "-s---nl--i"
+        },
+        "JOHN.1.4:3": {
+          "l": "L90f4f82c8c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "JOHN.1.4:4": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.4:5": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "JOHN.1.4:6": {
+          "l": "L90f4f82c8c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "JOHN.1.4:7": {
+          "l": "L2c3ee644a1",
+          "p": "V-",
+          "m": "3saia----i"
+        },
+        "JOHN.1.4:8": {
+          "l": "Lf41c4d912c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "JOHN.1.4:9": {
+          "l": "Ld475e26c15",
+          "p": "Nb",
+          "m": "-p---md--i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–9 of John 1:4 beside zogr:3561495–3561503",
+          "Плетнева and Кравецкий, Церковнославянский язык, Урок 2, the past of the verb \"to be\" (words 4 and 7) (azbyka.ru, load-chapter/25457/0)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §34 and §36, the dative plural with its own spelling (word 9); §§47–48, the locative of the pronoun (word 2); §81 (words 4 and 7) (azbyka.ru)"
+        ],
+        "date": "2026-12-23",
+        "hash": "110593bdf0543427"
+      }
+    },
+    "JOHN 1.5": {
+      "pairs": [
+        {
+          "o": [
+            "zogr:3561504"
+          ],
+          "n": [
+            "JOHN.1.5:1"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561505"
+          ],
+          "n": [
+            "JOHN.1.5:2"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561506"
+          ],
+          "n": [
+            "JOHN.1.5:3"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561507"
+          ],
+          "n": [
+            "JOHN.1.5:4"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561508",
+            "zogr:3561509"
+          ],
+          "n": [
+            "JOHN.1.5:5"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561510"
+          ],
+          "n": [
+            "JOHN.1.5:6"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561511"
+          ],
+          "n": [
+            "JOHN.1.5:7"
+          ],
+          "t": "sound"
+        },
+        {
+          "o": [
+            "zogr:3561512"
+          ],
+          "n": [
+            "JOHN.1.5:8"
+          ],
+          "t": "marks"
+        },
+        {
+          "o": [
+            "zogr:3561513"
+          ],
+          "n": [
+            "JOHN.1.5:9"
+          ],
+          "t": "same"
+        },
+        {
+          "o": [
+            "zogr:3561514"
+          ],
+          "n": [
+            "JOHN.1.5:10"
+          ],
+          "t": "sound"
+        }
+      ],
+      "tags": {
+        "JOHN.1.5:1": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "JOHN.1.5:2": {
+          "l": "Lf41c4d912c",
+          "p": "Nb",
+          "m": "-s---mn--i"
+        },
+        "JOHN.1.5:3": {
+          "l": "L84c84a0214",
+          "p": "R-",
+          "m": "---------n"
+        },
+        "JOHN.1.5:4": {
+          "l": "L24270f7b06",
+          "p": "Nb",
+          "m": "-s---fl--i"
+        },
+        "JOHN.1.5:5": {
+          "l": "L46cf6597a5",
+          "p": "V-",
+          "m": "3spia----i"
+        },
+        "JOHN.1.5:6": {
+          "l": "L5455c11653",
+          "p": "C-",
+          "m": "---------n"
+        },
+        "JOHN.1.5:7": {
+          "l": "L24270f7b06",
+          "p": "Nb",
+          "m": "-s---fn--i"
+        },
+        "JOHN.1.5:8": {
+          "l": "L5c59f30e8e",
+          "p": "Pp",
+          "m": "3s---mg--i"
+        },
+        "JOHN.1.5:9": {
+          "l": "L674cbe41ab",
+          "p": "Df",
+          "m": "---------n"
+        },
+        "JOHN.1.5:10": {
+          "l": "Le3d53ee599",
+          "p": "V-",
+          "m": "3saia----i"
+        }
+      },
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's words 1–10 of John 1:5 beside the old text of Zographensis; word 5 answers the old verb 3561508 and the word after it, since today's text joins the two",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 329, s.v. свьтѣти сѧ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, p. 829, s.v. свьтѣти (archive.org, page image)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 351, s.v. обѧти, under ꙗти, and p. 341, s.v. тьма (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §82, the 3rd person singular of the present (word 5); §§47–48, the genitive of the pronoun (word 8); §86, the aorist in -тъ of the verbs in -ѧти (word 10) (azbyka.ru)"
+        ],
+        "date": "2026-12-23",
+        "hash": "90c08ffdcebcd61e"
+      }
+    },
     "JOHN 1.35": {
       "pairs": [
         {

@@ -574,6 +574,38 @@
         "hash": "080f2d27cfabd4dc"
       }
     },
+    "L1eabeded18": {
+      "short": "commandment",
+      "more": "It renders Greek ἐντολή: пръва и большиꙗ заповѣдь, \"the first and great commandment\" ([Matthew 22:38](read:MATT.22.38@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 288, s.v. заповѣдь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἐντολή, 28 times",
+          "The data: the quotation matches what the app shows at MATT.22.38@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 22:38"
+        ],
+        "date": "2026-12-23",
+        "hash": "3a03bc1639910d77"
+      }
+    },
+    "L1f57569ee3": {
+      "short": "truth",
+      "more": "It renders Greek ἀλήθεια: творѧи истинѫ, \"he that doeth truth\" ([John 3:21](read:JOHN.3.21@marianus)). въ истинѫ is \"truly\".",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 292, s.v. истина, with въ истинѫ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀλήθεια 30 times, and ἀληθῶς 15 times for въ истинѫ",
+          "The data: the quotation matches what the app shows at JOHN.3.21@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 3:21"
+        ],
+        "date": "2026-12-23",
+        "hash": "6d26da31417bc61e"
+      }
+    },
     "L1f5c27e689": {
       "short": "great, loud",
       "more": "It renders Greek μέγας: радость велиѭ, \"great joy\" ([Luke 2:10](read:LUKE.2.10@marianus)); гласомь велиемь, \"with a loud voice\" ([Luke 19:37](read:LUKE.19.37@marianus)).",
@@ -733,6 +765,22 @@
         "hash": "05c64ba0964ec677"
       }
     },
+    "L24270f7b06": {
+      "short": "darkness",
+      "more": "It renders Greek σκοτία and σκότος: свѣтъ въ тъмѣ свьтитъ сѧ, \"the light shineth in darkness\" ([John 1:5](read:JOHN.1.5@zogr)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 341, s.v. тьма (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: σκότος 16 and σκοτία 11 times",
+          "The data: the quotation matches what the app shows at JOHN.1.5@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:5"
+        ],
+        "date": "2026-12-23",
+        "hash": "a2a30433f8049b8c"
+      }
+    },
     "L24addd8122": {
       "short": "one; a certain",
       "more": "It points to someone without a name, for Greek τις and εἷς: мѫжъ единъ, \"a certain man\" ([Luke 8:27](read:LUKE.8.27@marianus)). The same word is the number \"one\".",
@@ -822,6 +870,22 @@
         ],
         "date": "2026-12-22",
         "hash": "e02be943cea052d0"
+      }
+    },
+    "L29a61b796d": {
+      "short": "to love",
+      "more": "It renders Greek ἀγαπάω and φιλέω: отецъ любитъ сꙑна, \"The Father loveth the Son\" ([John 3:35](read:JOHN.3.35@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 300, s.v. любити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀγαπάω 38 and φιλέω 20 times",
+          "The data: the quotation matches what the app shows at JOHN.3.35@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 3:35"
+        ],
+        "date": "2026-12-23",
+        "hash": "594acdff68c3c942"
       }
     },
     "L2a4177be47": {
@@ -1274,6 +1338,23 @@
         "hash": "4220b06a87b02b20"
       }
     },
+    "L40c7e13835": {
+      "short": "nothing",
+      "more": "It renders Greek οὐδέν and μηδέν. The verb beside it often has не too: ничьтоже не бꙑстъ, \"was not any thing made\" ([John 1:3](read:JOHN.1.3@zogr)). The genitive is ничесоже.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 307, s.v. ничьтоже (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: οὐδείς 49 and μηδείς 6 times",
+          "The data: the genitive ничесоже is in the old texts, for example at Mark 11:13",
+          "The data: the quotation matches what the app shows at JOHN.1.3@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:3"
+        ],
+        "date": "2026-12-23",
+        "hash": "baaf7c946db569be"
+      }
+    },
     "L418c1ffba6": {
       "short": "babe, young child",
       "more": "It renders Greek βρέφος and νήπιος: обрѧщете младенецъ повитъ, \"Ye shall find the babe wrapped in swaddling clothes\" ([Luke 2:12](read:LUKE.2.12@marianus)).",
@@ -1491,6 +1572,24 @@
         ],
         "date": "2026-12-22",
         "hash": "3575881985d7edfa"
+      }
+    },
+    "L46cf6597a5": {
+      "short": "to shine",
+      "more": "It renders Greek φαίνω and λάμπω, often with сѧ: свѣтъ въ тъмѣ свьтитъ сѧ, \"the light shineth in darkness\" ([John 1:5](read:JOHN.1.5@zogr)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 329, s.v. свьтѣти сѧ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, p. 829, s.v. свьтѣти (archive.org, page image)",
+          "Срезневский, Материалы для словаря древнерусского языка, vol. 3, cols. 289–290, s.v. свьтѣтися, citing John 1:5 in Ostromir (archive.org, I.I.Sreznevsky.DrevnerusskySlovar, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: φαίνω 2 and λάμπω 1 times",
+          "The data: the quotation matches what the app shows at JOHN.1.5@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:5"
+        ],
+        "date": "2026-12-23",
+        "hash": "9e8795ae4120866b"
       }
     },
     "L470106d612": {
@@ -1862,6 +1961,22 @@
         "hash": "cb50f8e59349abe6"
       }
     },
+    "L5624376b62": {
+      "short": "judgment",
+      "more": "It renders Greek κρίσις and κρίμα: нꙑнѣ сѫдъ естъ мироу семоу, \"Now is the judgment of this world\" ([John 12:31](read:JOHN.12.31@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 338, s.v. сѫдъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: κρίσις 26 and κρίμα 3 times",
+          "The data: the quotation matches what the app shows at JOHN.12.31@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 12:31"
+        ],
+        "date": "2026-12-23",
+        "hash": "cc582b74239d12f3"
+      }
+    },
     "L56889666b6": {
       "short": "what",
       "more": "It asks about a thing, for Greek τί: чъто сътворимъ, \"what shall we do\" ([Luke 3:14](read:LUKE.3.14@marianus)). по чьто is \"why\".",
@@ -2000,6 +2115,22 @@
         "hash": "cbe9d803a2afffbc"
       }
     },
+    "L5d3d820189": {
+      "short": "prayer",
+      "more": "It renders Greek προσευχή and δέησις: ткмо молитвоѭ и постомъ, \"but by prayer and fasting\" ([Mark 9:29](read:MARK.9.29@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 302, s.v. молитва (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: προσευχή 7 and δέησις 4 times",
+          "The data: the quotation matches what the app shows at MARK.9.29@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 9:29"
+        ],
+        "date": "2026-12-23",
+        "hash": "32f6ea3d14939fe7"
+      }
+    },
     "L5d476de960": {
       "short": "good",
       "more": "It renders Greek καλός and ἀγαθός: добро бо дѣло съдѣла, \"she hath wrought a good work\" ([Mark 14:6](read:MARK.14.6@marianus)).",
@@ -2014,6 +2145,11 @@
         "date": "2026-12-22",
         "hash": "3e35910932d0bd48"
       }
+    },
+    "L5e6c6d9b09": {
+      "short": "to give back, to render",
+      "more": "It renders Greek ἀποδίδωμι and ἀνταποδίδωμι: Чьто въздамь, \"What shall I render\" ([Psalm 115:3](read:PS.115.3@psal-sin)). хвалѫ въздати is \"to give thanks\".",
+      "status": "draft"
     },
     "L603eb74b4e": {
       "short": "seed; offspring",
@@ -2045,6 +2181,22 @@
         ],
         "date": "2026-12-22",
         "hash": "559418d1d5472add"
+      }
+    },
+    "L61c737d95e": {
+      "short": "to teach",
+      "more": "It renders Greek διδάσκω: азъ вьсегда оучихъ на сънъмишти, \"I ever taught in the synagogue\" ([John 18:20](read:JOHN.18.20@zogr)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 344, s.v. оучити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: διδάσκω, 57 times",
+          "The data: the quotation matches what the app shows at JOHN.18.20@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 18:20"
+        ],
+        "date": "2026-12-23",
+        "hash": "f42b5c141cf80922"
       }
     },
     "L62c591c32b": {
@@ -2193,6 +2345,24 @@
         ],
         "date": "2026-12-22",
         "hash": "345a7a8464379434"
+      }
+    },
+    "L66931ef2e7": {
+      "short": "without",
+      "more": "A preposition with the genitive, for Greek χωρίς and ἄνευ: беж него, \"without him\" ([John 1:3](read:JOHN.1.3@zogr)). The з changes before some sounds, so the texts write без, бес and беж.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 267, s.v. без (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §16 p. 26 and §35 pp. 62–64, the prepositions in з: с before a voiceless consonant, ж before a soft н (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: χωρίς 6 and ἄνευ 2 times",
+          "The data: без, бес and беж are all in the old texts",
+          "The data: the quotation matches what the app shows at JOHN.1.3@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:3"
+        ],
+        "date": "2026-12-23",
+        "hash": "f101c85e6d0062b5"
       }
     },
     "L66b2e189bb": {
@@ -2375,6 +2545,22 @@
         "hash": "7136b2670ec1770f"
       }
     },
+    "L7008d5b8a6": {
+      "short": "to kill",
+      "more": "It renders Greek ἀποκτείνω: иштете мене оубити, \"ye seek to kill me\" ([John 8:40](read:JOHN.8.40@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 267, s.v. оубити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀποκτείνω, 39 times",
+          "The data: the quotation matches what the app shows at JOHN.8.40@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 8:40"
+        ],
+        "date": "2026-12-23",
+        "hash": "684ad5f9e55aa8c5"
+      }
+    },
     "L71260d53ec": {
       "short": "to revile, to reproach",
       "more": "It renders Greek ὀνειδίζω, and the person is dative: поносѧтъ вамъ, \"shall revile you\" ([Matthew 5:11](read:MATT.5.11@zogr)).",
@@ -2403,6 +2589,22 @@
         ],
         "date": "2026-12-18",
         "hash": "a1c9d39da0173d6a"
+      }
+    },
+    "L7209e6a6f3": {
+      "short": "time",
+      "more": "It renders Greek καιρός and χρόνος: въ врѣмѧ се, \"in this time\" ([Mark 10:30](read:MARK.10.30@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 274, s.v. врѣмѧ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: καιρός 34 and χρόνος 9 times",
+          "The data: the quotation matches what the app shows at MARK.10.30@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Mark 10:30"
+        ],
+        "date": "2026-12-23",
+        "hash": "5104374d95957f26"
       }
     },
     "L7216158164": {
@@ -2897,6 +3099,23 @@
         "hash": "4335c625cad0e73c"
       }
     },
+    "L8b988fae2f": {
+      "short": "to love",
+      "more": "It renders Greek ἀγαπάω, for love that begins or is shown in one act: Тако бо богъ вьзлюби мира, \"For God so loved the world\" ([John 3:16](read:JOHN.3.16@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 300, s.v. възлюбити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §150 p. 173, възлюбити against любити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀγαπάω, 30 times",
+          "The data: the quotation matches what the app shows at JOHN.3.16@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 3:16"
+        ],
+        "date": "2026-12-23",
+        "hash": "592a7bcebb9c596d"
+      }
+    },
     "L8d45ebc6cf": {
       "short": "daily; needful",
       "more": "It renders the rare Greek word ἐπιούσιος, and stands in these texts only in Luke's prayer: хлѣбъ нашъ насѫштънꙑ, \"our daily bread\" ([Luke 11:3](read:LUKE.11.3@marianus)).",
@@ -3017,6 +3236,22 @@
         "hash": "2da6ed1ff445d38e"
       }
     },
+    "L90f4f82c8c": {
+      "short": "life",
+      "more": "It renders Greek ζωή: въ томь животъ бѣ, \"In him was life\" ([John 1:4](read:JOHN.1.4@zogr)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 286, s.v. животъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ζωή, 50 times",
+          "The data: the quotation matches what the app shows at JOHN.1.4@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:4"
+        ],
+        "date": "2026-12-23",
+        "hash": "55a90c79ce2f9fd9"
+      }
+    },
     "L937f878b7c": {
       "short": "there",
       "more": "It renders Greek ἐκεῖ: и прѣбꙑстъ тоу, \"and there he abode\" ([John 10:40](read:JOHN.10.40@marianus)).",
@@ -3074,6 +3309,22 @@
         ],
         "date": "2026-12-22",
         "hash": "c36760a0db2231dd"
+      }
+    },
+    "L9899426a32": {
+      "short": "to drink",
+      "more": "It renders Greek πίνω: ꙗсте и пьете, \"do ye eat and drink\" ([Luke 5:30](read:LUKE.5.30@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 314, s.v. пити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: πίνω, 56 times",
+          "The data: the quotation matches what the app shows at LUKE.5.30@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Luke 5:30"
+        ],
+        "date": "2026-12-23",
+        "hash": "2d4fcaf4faf4b159"
       }
     },
     "L98aed27cf4": {
@@ -3334,6 +3585,22 @@
         ],
         "date": "2026-12-20",
         "hash": "7ddc69373184de6f"
+      }
+    },
+    "La3d7b8702a": {
+      "short": "fire",
+      "more": "It renders Greek πῦρ: въ огнь вълагаѭтъ, \"cast them into the fire\" ([John 15:6](read:JOHN.15.6@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 310, s.v. огнь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: πῦρ, 20 times",
+          "The data: the quotation matches what the app shows at JOHN.15.6@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 15:6"
+        ],
+        "date": "2026-12-23",
+        "hash": "1f262933e0629712"
       }
     },
     "La6272fd0ee": {
@@ -3607,6 +3874,23 @@
         "hash": "71d76b89fbf01a96"
       }
     },
+    "Lb0c9616aa0": {
+      "short": "to judge",
+      "more": "It renders Greek κρίνω: азъ не сѫждѫ никомоуже, \"I judge no man\" ([John 8:15](read:JOHN.8.15@marianus)). Here the one judged stands in the dative.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 338, s.v. сѫдити (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: κρίνω, 27 times",
+          "The data: the one judged is in the dative at John 8:15, and also at John 7:51, 12:47 and 18:31",
+          "The data: the quotation matches what the app shows at JOHN.8.15@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 8:15"
+        ],
+        "date": "2026-12-23",
+        "hash": "4aaaec8f3c28161b"
+      }
+    },
     "Lb0d5f2b0a0": {
       "short": "to be present, to be at hand",
       "more": "It is made from стоꙗти, \"to stand\". настоитъ жѧтва is \"the harvest is come\" ([Mark 4:29](read:MARK.4.29@marianus)).",
@@ -3822,6 +4106,22 @@
         "hash": "5ebb37019d0a015f"
       }
     },
+    "Lbd794b44aa": {
+      "short": "head",
+      "more": "It renders Greek κεφαλή: помажи главѫ своѭ, \"anoint thine head\" ([Matthew 6:17](read:MATT.6.17@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 279, s.v. глава (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: κεφαλή, 42 times",
+          "The data: the quotation matches what the app shows at MATT.6.17@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 6:17"
+        ],
+        "date": "2026-12-23",
+        "hash": "7aa2d5269e6c2354"
+      }
+    },
     "Lbed4b0cbd9": {
       "short": "word, saying",
       "more": "It renders Greek ῥῆμα: вьсѣкъ зълъ глаголъ, \"all manner of evil\", word for word \"every evil word\" ([Matthew 5:11](read:MATT.5.11@zogr)).",
@@ -3940,6 +4240,22 @@
         ],
         "date": "2026-12-22",
         "hash": "e2bcf76b33321935"
+      }
+    },
+    "Lc4e78f619a": {
+      "short": "in the beginning, from the beginning",
+      "more": "It renders Greek ἐν ἀρχῇ and ἀπ’ ἀρχῆς: ꙗко искони съ мъноѭ есте, \"because ye have been with me from the beginning\" ([John 15:27](read:JOHN.15.27@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 296, s.v. искони (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀπό 6, ἐν 2 and ἐκ 1 times, with ἀρχή",
+          "The data: the quotation matches what the app shows at JOHN.15.27@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:1 and 15:27"
+        ],
+        "date": "2026-12-23",
+        "hash": "6c3ba3cb4524657d"
       }
     },
     "Lc5974529ee": {
@@ -4268,6 +4584,22 @@
         "hash": "13f12906e57e7bb1"
       }
     },
+    "Ld29a4778cb": {
+      "short": "man; husband",
+      "more": "It renders Greek ἀνήρ: по мьнѣ грѧдетъ мѫжъ, \"After me cometh a man\" ([John 1:30](read:JOHN.1.30@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 304, s.v. мѫжь (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀνήρ, 52 times",
+          "The data: the quotation matches what the app shows at JOHN.1.30@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:30"
+        ],
+        "date": "2026-12-23",
+        "hash": "90f98ee8b571f0bf"
+      }
+    },
     "Ld340dde048": {
       "short": "to keep, to guard",
       "more": "It renders Greek φυλάσσω and τηρέω: стрѣгѫще стражѫ нощънѫѭ, \"keeping watch … by night\" ([Luke 2:8](read:LUKE.2.8@marianus)).",
@@ -4301,6 +4633,27 @@
         "hash": "7c084edb41e90095"
       }
     },
+    "Ld384a75714": {
+      "short": "to confess, to declare",
+      "more": "It renders Greek ὁμολογέω and ἐξηγέομαι: тъ исповѣдѣ, \"he hath declared him\" ([John 1:18](read:JOHN.1.18@zogr)). With сѧ it is \"to give thanks\", for ἐξομολογέομαι: Исповѣмъ сѩ тебѣ, \"I will give thanks to thee\" ([Psalm 34:18](read:PS.34.18@psal-sin)).",
+      "status": "draft"
+    },
+    "Ld4195283b9": {
+      "short": "where",
+      "more": "It renders Greek ὅπου and joins two clauses: идеже бѣ иоанъ кръстѧ, \"where John was baptizing\" ([John 1:28](read:JOHN.1.28@marianus)). To ask \"where?\", the texts have къде.",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar pp. 289–290, s.v. идеже (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ὅπου, 57 times; къде has ποῦ in 23 of its 28 places",
+          "The data: the quotation matches what the app shows at JOHN.1.28@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:28"
+        ],
+        "date": "2026-12-23",
+        "hash": "a426bfe20e2cd521"
+      }
+    },
     "Ld475e26c15": {
       "short": "man, human being",
       "more": "It renders Greek ἄνθρωπος, and means any human being: отъ чловѣка, \"out of the man\" ([Luke 8:33](read:LUKE.8.33@marianus)). The plural is чловѣци, \"men\".",
@@ -4329,6 +4682,22 @@
         ],
         "date": "2026-12-22",
         "hash": "d95f6f7c9561776d"
+      }
+    },
+    "Ld4a8934b83": {
+      "short": "scribe",
+      "more": "It renders Greek γραμματεύς: Горе вамъ кънижъници и фарисѣи, \"Woe unto you, scribes and Pharisees\" ([Matthew 23:29](read:MATT.23.29@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 298, s.v. кънижьникъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: γραμματεύς, 62 times",
+          "The data: the quotation matches what the app shows at MATT.23.29@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 23:29"
+        ],
+        "date": "2026-12-23",
+        "hash": "7a2a1b054e0efea2"
       }
     },
     "Ld4de4b7fe6": {
@@ -4373,6 +4742,22 @@
         ],
         "date": "2026-12-22",
         "hash": "8ec9a6e924ed644c"
+      }
+    },
+    "Ld7729c23eb": {
+      "short": "three",
+      "more": "It renders Greek τρεῖς: три дни три же ношти, \"three days and three nights\" ([Matthew 12:40](read:MATT.12.40@zogr)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 340, s.v. триѥ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: τρεῖς, 36 times",
+          "The data: the quotation matches what the app shows at MATT.12.40@zogr",
+          "King James Version (Project Gutenberg 10, pg10.txt): Matthew 12:40"
+        ],
+        "date": "2026-12-23",
+        "hash": "6ee984724fe94166"
       }
     },
     "Ld7b4ab6479": {
@@ -4542,6 +4927,38 @@
         ],
         "date": "2026-12-18",
         "hash": "2146fc053b36f4a6"
+      }
+    },
+    "Le36716e197": {
+      "short": "garment; plural, clothes",
+      "more": "It renders Greek ἱμάτιον: положи ризꙑ, \"laid aside his garments\" ([John 13:4](read:JOHN.13.4@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 328, s.v. риза (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἱμάτιον, 47 times",
+          "The data: the quotation matches what the app shows at JOHN.13.4@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 13:4"
+        ],
+        "date": "2026-12-23",
+        "hash": "08421951e4df0c3f"
+      }
+    },
+    "Le3d53ee599": {
+      "short": "to take hold of, to embrace",
+      "more": "It renders Greek καταλαμβάνω and ἐναγκαλίζομαι: тъма его не обьѩтъ, \"the darkness comprehended it not\" ([John 1:5](read:JOHN.1.5@zogr)); обемъ ѩ, \"he took them up in his arms\" ([Mark 10:16](read:MARK.10.16@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 351, s.v. обѧти, under ꙗти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἐναγκαλίζομαι 2 and καταλαμβάνω 1 times",
+          "The data: the quotation matches what the app shows at JOHN.1.5@zogr and MARK.10.16@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 1:5 and Mark 10:16"
+        ],
+        "date": "2026-12-23",
+        "hash": "6a68b11f35972464"
       }
     },
     "Le41eaa363c": {
@@ -4835,6 +5252,22 @@
         "hash": "5cdeb820049f87ba"
       }
     },
+    "Lef313c4889": {
+      "short": "devil, evil spirit",
+      "more": "It renders Greek δαιμόνιον: бѣсъ иматъ, \"He hath a devil\" ([John 10:20](read:JOHN.10.20@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 271, s.v. бѣсъ (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: δαιμόνιον, 67 times",
+          "The data: the quotation matches what the app shows at JOHN.10.20@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 10:20"
+        ],
+        "date": "2026-12-23",
+        "hash": "bbcbbc6643f15c00"
+      }
+    },
     "Lf1ddf33f95": {
       "short": "multitude, great number",
       "more": "It renders Greek πλῆθος: вьсе мьножъство оученикъ, \"the whole multitude of the disciples\" ([Luke 19:37](read:LUKE.19.37@marianus)).",
@@ -4881,6 +5314,22 @@
         ],
         "date": "2026-12-22",
         "hash": "6d24e8ccac614d45"
+      }
+    },
+    "Lf3fd8c4e1f": {
+      "short": "who; anyone",
+      "more": "It asks \"who?\", for Greek τίς. After аште, \"if\", it is \"anyone\", for τις: аште кто вьнидетъ, \"if any man enter in\" ([John 10:9](read:JOHN.10.9@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 298, s.v. къто (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: τίς and τις",
+          "The data: the quotation matches what the app shows at JOHN.10.9@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 10:9"
+        ],
+        "date": "2026-12-23",
+        "hash": "72432e3b01875f99"
       }
     },
     "Lf41c4d912c": {
@@ -4956,6 +5405,22 @@
         ],
         "date": "2026-12-22",
         "hash": "c9820f60f4079154"
+      }
+    },
+    "Lf5913f4d0c": {
+      "short": "to die",
+      "more": "It renders Greek ἀποθνῄσκω: лазаръ оумьрѣтъ, \"Lazarus is dead\" ([John 11:14](read:JOHN.11.14@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), Glossar p. 303, s.v. оумрѣти (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: lexicon.json, the Greek beside this word: ἀποθνῄσκω, 51 times",
+          "The data: the quotation matches what the app shows at JOHN.11.14@marianus",
+          "King James Version (Project Gutenberg 10, pg10.txt): John 11:14"
+        ],
+        "date": "2026-12-23",
+        "hash": "7b77aff45151485a"
       }
     },
     "Lf610737e58": {

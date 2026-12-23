@@ -671,6 +671,37 @@
         "date": "2026-12-22",
         "hash": "578a163a0a94ebc7"
       }
+    },
+    "byst": {
+      "t": "sound",
+      "text": "The same form of бꙑти, \"was\" or \"came to be\". Our old manuscripts write it with -тъ at the end. Today's text writes -ть, as in є҆́сть, \"is\".",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §87 pp. 118–119, §140 p. 165 and §146 p. 168: бꙑстъ, with -тъ and not -ть (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81, today's forms of the aorist and of \"is\", both with a soft ending (azbyka.ru)",
+          "The data: Marianus writes бꙑстъ 152 times, Zographensis 35 and the Sinai Psalter 21, and none has -ть"
+        ],
+        "date": "2026-12-23",
+        "hash": "08fa26b4a7442ab7"
+      }
+    },
+    "swap": {
+      "t": "sound",
+      "text": "The same word, with the other of the two short vowels. ъ and ь were growing weak in speech when the old manuscripts were written, and the scribes often put one for the other.",
+      "story": "sounds",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §17 pp. 27–29: ъ and ь had begun to be lost by the time of the manuscripts, and each manuscript puts one for the other; p. 28 names тъма for тьма (archive.org, handbuchderaltb00leskuoft, djvu text)",
+          "The data: John 1:5 in Zographensis has тъма, and today's words there have ь"
+        ],
+        "date": "2026-12-23",
+        "hash": "50155b72e230e9fc"
+      }
     }
   }
 }
