@@ -55,6 +55,7 @@ async function reported(n: Locator): Promise<string> {
 test("a checked today's word shows its meaning, dictionary form, grammar and the old word it matches", async ({ page }) => {
   await serveLinks(page);
   await serveMeanings(page);
+  await page.route(HEADWORDS, (route) => route.fulfill({ json: { ...HEADWORDS_DATA, checked: [] } }));
   const [links] = await Promise.all([openAndTap(page, "MATT.6.9:5", linksAnswered), answered(page)]);
   await expect(word(page, "MATT.6.9:5")).toHaveText("ѻ҆́ч҃е");
   expect(links.ok()).toBe(true);

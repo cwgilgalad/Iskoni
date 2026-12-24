@@ -60,13 +60,15 @@ test("the dictionary page with our meaning passes axe in light and dark", async 
 test("a dictionary page shows today's headword once its word is checked", async ({ page }) => {
   const HEADWORDS = "**/data/treebank/headwords.json";
   const data = JSON.parse(readFileSync(new URL("../../public/data/treebank/headwords.json", import.meta.url), "utf8"));
-  // no hand work is checked yet: only the old headword shows. Wait for the headwords to be answered and the page to draw.
+  // with no hand work checked, only the old headword shows. Wait for the headwords to be answered and the page to draw.
+  await page.route(HEADWORDS, (route) => route.fulfill({ json: { ...data, checked: [] } }));
   const [first] = await Promise.all([page.waitForResponse(HEADWORDS), page.goto(`word/?l=${FATHER}`)]);
   expect(first.ok()).toBe(true);
   expect(await seen(page.locator("h1.headword"))).toBe("отьць");
   await settle(page);
   await expect(page.locator(".todays")).toHaveCount(0);
   // the same page with the word checked shows today's headword under the old one, which is a word of Matthew 10:21
+  await page.unroute(HEADWORDS);
   await page.route(HEADWORDS, (route) => route.fulfill({ json: { ...data, checked: [FATHER] } }));
   await Promise.all([page.waitForResponse(HEADWORDS), page.goto(`word/?l=${FATHER}`)]);
   expect(await seen(page.locator(".todays"))).toBe("Today's text: ѻ҆те́цъ");

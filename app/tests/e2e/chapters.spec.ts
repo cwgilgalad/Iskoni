@@ -1,4 +1,4 @@
-// Every chapter file the course has (content/course/NN.json): each of its five steps opens, shows its content and passes
+// Every chapter open to learners that has a file (content/course/NN.json): each of its five steps opens, shows its content and passes
 // axe for WCAG 2.1 AA in light and dark. One test per file, so with no chapter files there are no tests: run it with
 // `--pass-with-no-tests` until the first is written. Items still drafts show only in the review build
 // (PUBLIC_ISKONI_DRAFTS=1), so a step with none shown is checked for axe alone.
@@ -9,6 +9,8 @@ import { expect, test, type Page } from "@playwright/test";
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
 const COURSE = new URL("../../../content/course/", import.meta.url);
 const drafts = process.env.PUBLIC_ISKONI_DRAFTS === "1";
+/** The last chapter open to learners; the review build opens them all. */
+const LAST = drafts ? Infinity : JSON.parse(readFileSync(new URL("outline.json", COURSE), "utf8")).open;
 const shown = <T extends { status: string }>(items: readonly T[] = []) => items.filter((i) => drafts || i.status !== "draft");
 /** A heading's text as the page shows it: without the *emphasis* and [link](to) marks. */
 const plain = (text: string) => text.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*+/g, "");
@@ -25,7 +27,7 @@ async function passesAxe(page: Page, step: string) {
   }
 }
 
-for (const name of readdirSync(COURSE).filter((f) => /^\d\d\.json$/.test(f))) {
+for (const name of readdirSync(COURSE).filter((f) => /^\d\d\.json$/.test(f) && Number(f.slice(0, 2)) <= LAST)) {
   const n = Number(name.slice(0, 2));
   const file = JSON.parse(readFileSync(new URL(name, COURSE), "utf8"));
 
