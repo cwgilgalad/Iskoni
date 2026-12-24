@@ -131,7 +131,17 @@
     "L04ff82f997": {
       "short": "to crucify",
       "more": "It renders Greek σταυρόω: тоу пропѧсѧ и, \"there they crucified him\" ([Luke 23:33](read:LUKE.23.33@marianus)), and пропьни и, \"crucify [him]\" ([John 19:6](read:JOHN.19.6@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. пѧти, пропѧти, p. 326 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 23:33 and John 19:6",
+          "King James Version (ebible.org text), Luke 23:33, John 19:6"
+        ],
+        "date": "2026-12-24",
+        "hash": "60da2800a6451b71"
+      }
     },
     "L054d92ec02": {
       "short": "custom",
@@ -151,7 +161,16 @@
     "L0570b6dc05": {
       "short": "to join; with сѧ, to cling to",
       "more": "It renders Greek κολλάω: прилѣпитъ сѧ женѣ своеи, \"cleave to his wife\" ([Matthew 19:5](read:MATT.19.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. прилѣпити, p. 321 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: MATT 19:5)"
+        ],
+        "date": "2026-12-24",
+        "hash": "a429e3764a5ffae4"
+      }
     },
     "L05c137666a": {
       "short": "psalm",
@@ -201,7 +220,17 @@
     "L07e31f4511": {
       "short": "six",
       "more": "It renders Greek ἕξ: прѣжде шести денъ пасхꙑ, \"six days before the passover\" ([John 12:1](read:JOHN.12.1@marianus)). With \"ten\" it makes шесть десѧтъ, \"sixty\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. шесть, p. 348 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 12:1, and шесть with десѧтъ at Matthew 13:8, Mark 4:20 and Luke 24:13",
+          "King James Version (ebible.org text), John 12:1"
+        ],
+        "date": "2026-12-24",
+        "hash": "6bc019bb1ecb3aae"
+      }
     },
     "L09383ab290": {
       "short": "before, in front of",
@@ -390,7 +419,17 @@
     "L0f5c4b92f3": {
       "short": "so much, so many",
       "more": "It renders Greek τοσοῦτος, and the thing counted follows in the genitive: толико лѣтъ, \"these many years\" ([Luke 15:29](read:LUKE.15.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. на толико, p. 304 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. толико (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:29)"
+        ],
+        "date": "2026-12-24",
+        "hash": "de2294551c9d4865"
+      }
     },
     "L0fe50e89b6": {
       "short": "earlier than, before",
@@ -732,7 +771,19 @@
     "L1cb7d142f7": {
       "short": "stranger, newcomer; a convert",
       "more": "Word for word \"one who has come\": Пришьлець есмь азъ на земли, \"I am a stranger in the earth\" ([Psalm 118:19](read:PS.118.19@psal-sin)). It also renders Greek προσήλυτος, \"convert\": единого пришелъца, \"one proselyte\" ([Matthew 23:15](read:MATT.23.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. пришьльць (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Psalm 118:19 and Matthew 23:15",
+          "The Septuagint, Brenton's Greek text (ebible.org, grcbrent), Psalms 38:13, 93:6, 104:12, 118:19 and 145:9",
+          "Brenton, The Septuagint in English (ebible.org text), Psalm 118:19 (Greek numbering)",
+          "King James Version (ebible.org text), Matthew 23:15"
+        ],
+        "date": "2026-12-24",
+        "hash": "89826fdab3489c7b"
+      }
     },
     "L1cda60735b": {
       "short": "to live, to come back to life",
@@ -910,7 +961,16 @@
     "L217512cfd6": {
       "short": "to make angry; with сѧ, to be angry",
       "more": "With сѧ it renders Greek ὀργίζομαι: разгнѣва же сѧ и не хотѣаше вънити, \"And he was angry, and would not go in\" ([Luke 15:28](read:LUKE.15.28@marianus)). It is built on гнѣвъ, \"anger\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. гнѣвати, p. 280 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:28)"
+        ],
+        "date": "2026-12-24",
+        "hash": "8994f25822d1eafa"
+      }
     },
     "L21822d9e2e": {
       "short": "to get, to possess",
@@ -960,7 +1020,16 @@
     "L22cc544549": {
       "short": "to eat up, to devour",
       "more": "It renders Greek κατεσθίω, once: изѣдꙑ твое имѣние, \"which hath devoured thy living\" ([Luke 15:30](read:LUKE.15.30@marianus)). It is built from из-, \"out\", and ꙗсти, \"to eat\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. изисти (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:30)"
+        ],
+        "date": "2026-12-24",
+        "hash": "ce7e323bfe1c3af4"
+      }
     },
     "L231b6b4805": {
       "short": "mercy",
@@ -1090,7 +1159,17 @@
     "L250318465f": {
       "short": "alive, living",
       "more": "It renders forms of Greek ζῶ, \"to live\": азъ есмъ хлѣбъ живꙑ, \"I am the living bread\" ([John 6:51](read:JOHN.6.51@marianus)), and чъто иштете живааго съ мрътвꙑими, \"Why seek ye the living among the dead?\" ([Luke 24:5](read:LUKE.24.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. живъ, p. 286 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 6:51 and Luke 24:5",
+          "King James Version (ebible.org text), John 6:51, Luke 24:5"
+        ],
+        "date": "2026-12-24",
+        "hash": "692fee06edfb7eb3"
+      }
     },
     "L252701ea6a": {
       "short": "I",
@@ -1568,12 +1647,32 @@
     "L32d62f3efd": {
       "short": "to burn",
       "more": "It renders the passive of Greek καίω, \"to kindle\": онъ бѣ свѣтильникъ горѧ и свьтѧ, \"He was a burning and a shining light\" ([John 5:35](read:JOHN.5.35@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. горѣти, p. 280 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. горѣти (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 5:35, Luke 12:35 and 24:32",
+          "King James Version (ebible.org text), John 5:35"
+        ],
+        "date": "2026-12-24",
+        "hash": "9f9f745fb746e1c9"
+      }
     },
     "L330bd9a72f": {
       "short": "to ask, to ask for",
       "more": "It renders Greek αἰτέω. What is asked for is often in the genitive, and the one asked stands after оу or отъ: егоже колижъдо просиши оу бога, \"whatsoever thou wilt ask of God\" ([John 11:22](read:JOHN.11.22@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. просити, p. 322 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 11:22)"
+        ],
+        "date": "2026-12-24",
+        "hash": "3f8a8da1e2a89afa"
+      }
     },
     "L33488df6ca": {
       "short": "ninth",
@@ -1608,7 +1707,16 @@
     "L358020c548": {
       "short": "dance; company of dancers or singers",
       "more": "It renders Greek χορός: слꙑша пѣниꙗ и ликꙑ, \"he heard musick and dancing\" ([Luke 15:25](read:LUKE.15.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. ликъ, p. 299 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:25)"
+        ],
+        "date": "2026-12-24",
+        "hash": "1cc2b34e21f28f41"
+      }
     },
     "L36927da334": {
       "short": "to give light to",
@@ -1660,7 +1768,17 @@
     "L36f40d52b5": {
       "short": "to break",
       "more": "It renders Greek κλάω, said of bread: прѣломи и дастъ имъ, \"brake [it], and gave unto them\" ([Luke 22:19](read:LUKE.22.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. ломити, прѣломити, p. 300 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 22:19",
+          "King James Version (ebible.org text), Luke 22:19"
+        ],
+        "date": "2026-12-24",
+        "hash": "7f8da7c62cdefaa2"
+      }
     },
     "L382524e327": {
       "short": "behold, lo",
@@ -1786,7 +1904,16 @@
     "L3ce6f71c1f": {
       "short": "to ask, to be asking",
       "more": "It renders Greek ἐπερωτάω and ἐρωτάω: никтоже отъ васъ не въпрашаатъ мене, \"none of you asketh me\" ([John 16:5](read:JOHN.16.5@marianus)). It is the imperfective partner of въпросити.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. въпрашати, p. 276 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 16:5)"
+        ],
+        "date": "2026-12-24",
+        "hash": "ddbb52328c4bfd5f"
+      }
     },
     "L3ce72af343": {
       "short": "heaven; the sky",
@@ -2121,7 +2248,20 @@
     "L43d453265f": {
       "short": "to vanish, to fail",
       "more": "In the Psalms it renders Greek ἐκλείπω, \"to fail\": ичезѫ ꙗко дъимъ дьни мои, \"my days have vanished like smoke\" ([Psalm 101:4](read:PS.101.4@psal-sin)). In Luke 24:31 it is said of Jesus, whom the two can no longer see.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. иштезнѫти, p. 347 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. иштезнѫти (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Psalm 101:4 and Luke 24:31",
+          "The Septuagint, Brenton's Greek text (ebible.org, grcbrent), Psalms 36:20, 63:7, 67:3, 68:4, 70:13, 72:26, 101:4 and 103:29 (one and the same Greek verb in each)",
+          "Brenton, The Septuagint in English (ebible.org text), Psalm 101:4 (Greek numbering)",
+          "King James Version (ebible.org text), Luke 24:31"
+        ],
+        "date": "2026-12-24",
+        "hash": "70db06696c1d627a"
+      }
     },
     "L44ba6cb412": {
       "short": "a hundred",
@@ -2172,7 +2312,16 @@
     "L45590f3297": {
       "short": "old; старѣи, elder",
       "more": "старъ сꙑ is \"when he is old\" ([John 3:4](read:JOHN.3.4@marianus)). Its comparative старѣи is \"elder\" in [Luke 15:25](read:LUKE.15.25@marianus), and can also name the head of a group, as in старѣи мꙑтаремъ, \"the chief among the publicans\" ([Luke 19:2](read:LUKE.19.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. старьць, старѣишина, p. 333 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 3:4, LUKE 15:25, LUKE 19:2)"
+        ],
+        "date": "2026-12-24",
+        "hash": "a725bc2062783fec"
+      }
     },
     "L45dfbcd884": {
       "short": "let; that, so that",
@@ -2894,7 +3043,18 @@
     "L5bf10ce815": {
       "short": "to hold, to keep",
       "more": "It renders Greek κρατέω and κατέχω: послѣдьнее мѣсто дръжати, \"to take the lowest room\" ([Luke 14:9](read:LUKE.14.9@marianus)), and слово дръжѧтъ, \"keep [it]\", said of the word ([Luke 8:15](read:LUKE.8.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. дръжати, p. 284 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. дьржати (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 14:9 and 8:15",
+          "King James Version (ebible.org text), Luke 14:9, 8:15"
+        ],
+        "date": "2026-12-24",
+        "hash": "dfe10d76b297923a"
+      }
     },
     "L5c59f30e8e": {
       "short": "him, her, it, them",
@@ -3042,7 +3202,18 @@
     "L61d5a25455": {
       "short": "judgement, condemnation",
       "more": "It mostly renders Greek κρίμα: въ томьжде осѫждении еси, \"thou art in the same condemnation\" ([Luke 23:40](read:LUKE.23.40@marianus)), and приимѫтъ лише осѫждение, \"these shall receive greater damnation\" ([Mark 12:40](read:MARK.12.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. осѫждениѥ, p. 312 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. осѫждениѥ (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 23:40 and Mark 12:40",
+          "King James Version (ebible.org text), Luke 23:40, Mark 12:40"
+        ],
+        "date": "2026-12-24",
+        "hash": "38c6df7b915a0304"
+      }
     },
     "L62c591c32b": {
       "short": "evil; the evil one, the devil",
@@ -3092,7 +3263,17 @@
     "L63da77c987": {
       "short": "we two",
       "more": "The dual of \"we\". Greek has only a plural here: сь естъ сꙑнъ наю, \"this is our son\", say two parents ([John 9:20](read:JOHN.9.20@marianus)), and чѧдо что сътвори нама тако, \"Son, why hast thou thus dealt with us?\" ([Luke 2:48](read:LUKE.2.48@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 77, pp. 97-99 (the personal pronouns, with the dual) (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 9:20 and Luke 2:48, and the number of the Greek pronoun",
+          "King James Version (ebible.org text), John 9:20, Luke 2:48"
+        ],
+        "date": "2026-12-24",
+        "hash": "e6462fb68e09282d"
+      }
     },
     "L64172491a5": {
       "short": "from afar, afar off",
@@ -3158,7 +3339,16 @@
     "L64d17a8c00": {
       "short": "never, at any time",
       "more": "It renders Greek οὐδέποτε, and не usually stands with it: никомоуже не работахомъ николиже, \"were never in bondage to any man\" ([John 8:33](read:JOHN.8.33@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. николиже, p. 307 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 8:33)"
+        ],
+        "date": "2026-12-24",
+        "hash": "90f3ebe49f372edf"
+      }
     },
     "L64faf290fb": {
       "short": "to do, to make",
@@ -3284,7 +3474,17 @@
     "L674e38e980": {
       "short": "to suffer",
       "more": "It renders Greek πάσχω: мъного пострадати, \"suffer many things\" ([Mark 8:31](read:MARK.8.31@marianus)), and тако пострадашѧ, \"they suffered such things\" ([Luke 13:2](read:LUKE.13.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. страдати, пострадати, p. 333 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Mark 8:31 and Luke 13:2",
+          "King James Version (ebible.org text), Mark 8:31, Luke 13:2"
+        ],
+        "date": "2026-12-24",
+        "hash": "a9eeab825c3fe73d"
+      }
     },
     "L679f2309a4": {
       "short": "to leave; to forgive, to let",
@@ -3305,7 +3505,18 @@
     "L685415b68d": {
       "short": "to perceive, to notice, to know",
       "more": "It renders Greek γιγνώσκω, \"to know\", and κατανοέω, \"to notice\": азъ бо чюхъ силѫ ишедъшю из мене, \"for I perceive that virtue is gone out of me\" ([Luke 8:46](read:LUKE.8.46@marianus)), and не чюеши, \"perceivest not\" ([Luke 6:41](read:LUKE.6.41@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. чоути, p. 348 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. чоути (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 8:46 and 6:41",
+          "King James Version (ebible.org text), Luke 8:46, 6:41"
+        ],
+        "date": "2026-12-24",
+        "hash": "8d1b70e3eecae294"
+      }
     },
     "L68f1d6df28": {
       "short": "to gladden; with сѧ, to be merry",
@@ -3343,7 +3554,17 @@
     "L6966182fca": {
       "short": "iniquity, lawlessness",
       "more": "It renders Greek ἀνομία: творѧщѧѩ безаконение, \"them which do iniquity\" ([Matthew 13:41](read:MATT.13.41@marianus)). It is built from без-, \"without\", and законъ, \"law\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. законъ, p. 288 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. БЕЗАКОНЬСТВО (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: MATT 13:41)"
+        ],
+        "date": "2026-12-24",
+        "hash": "bc745a010bf1a70d"
+      }
     },
     "L6ad91daa70": {
       "short": "to bring out",
@@ -3499,7 +3720,16 @@
     "L6eece2fa03": {
       "short": "always, ever",
       "more": "It renders Greek πάντοτε: тꙑ вьсегда съ мьноѭ еси, \"thou art ever with me\" ([Luke 15:31](read:LUKE.15.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вьсегда, p. 278 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:31)"
+        ],
+        "date": "2026-12-24",
+        "hash": "bda3d87d5742402e"
+      }
     },
     "L6f76d8137e": {
       "short": "to sin",
@@ -3597,7 +3827,16 @@
     "L729431e05a": {
       "short": "whole, in good health",
       "more": "It renders Greek ὑγιής and ὑγιαίνω: ꙗко съдрава и приѩтъ, \"because he hath received him safe and sound\" ([Luke 15:27](read:LUKE.15.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. съдравъ, p. 335 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:27)"
+        ],
+        "date": "2026-12-24",
+        "hash": "7baa856054d7f236"
+      }
     },
     "L72dc459e3e": {
       "short": "earth; land, ground",
@@ -3710,22 +3949,60 @@
     "L7582f4e2de": {
       "short": "to be far off, to be distant",
       "more": "Word for word \"to stand away\", for Greek ἀπέχω: сръдьце ихъ далече отъстоитъ от мене, \"their heart is far from me\" ([Matthew 15:8](read:MATT.15.8@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. отъстоꙗти (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. отъстоꙗти (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Matthew 15:8, Mark 7:6 and Luke 24:13",
+          "King James Version (ebible.org text), Matthew 15:8"
+        ],
+        "date": "2026-12-24",
+        "hash": "6e8bb0bbd2318ff8"
+      }
     },
     "L7601b9c11e": {
       "short": "friend",
       "more": "It renders Greek φίλος: лазаръ дроугъ нашъ оусъпе, \"Our friend Lazarus sleepeth\" ([John 11:11](read:JOHN.11.11@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. дроугъ, p. 284 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 11:11)"
+        ],
+        "date": "2026-12-24",
+        "hash": "bbeb0cd20ef2d80e"
+      }
     },
     "L763001b0dc": {
       "short": "must, ought, to be fitting",
       "more": "It renders Greek δεῖ. The person who must do something stands in the dative: и тꙑ ми подобаатъ привести, \"them also I must bring\" ([John 10:16](read:JOHN.10.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. подобати, p. 316 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 10:16)"
+        ],
+        "date": "2026-12-24",
+        "hash": "86a08b54eb5ca89e"
+      }
     },
     "L76885429f2": {
       "short": "greater, greatest; more",
       "more": "It is the comparative of \"great\" and renders Greek μείζων: кто оубо болеи естъ, \"Who is the greatest\" ([Matthew 18:1](read:MATT.18.1@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. болии, p. 279 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: MATT 18:1)"
+        ],
+        "date": "2026-12-24",
+        "hash": "9686cc34d0fd7e37"
+      }
     },
     "L76c059ce91": {
       "short": "with сѧ, to be afraid",
@@ -3745,7 +4022,18 @@
     "L77f45262ff": {
       "short": "with сѧ, to happen, to turn out",
       "more": "It renders Greek συμβαίνω and other verbs: приключитъ же сѧ вамъ въ съвѣдѣтельство, \"And it shall turn to you for a testimony\" ([Luke 21:13](read:LUKE.21.13@marianus)). не приключитъ сѧ is \"agreeth not\", said of a patch on a coat ([Luke 5:36](read:LUKE.5.36@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. приключити сѧ, p. 295 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. приключити (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 21:13, 5:36 and 24:14",
+          "King James Version (ebible.org text), Luke 21:13, 5:36"
+        ],
+        "date": "2026-12-24",
+        "hash": "60064e5830def1b6"
+      }
     },
     "L7927e327a2": {
       "short": "sabbath; week",
@@ -3858,12 +4146,31 @@
     "L7abab36714": {
       "short": "to call, to name",
       "more": "It renders Greek καλέω and λέγω: тома нарицаемꙑ близнецъ, \"Thomas, which is called Didymus\" ([John 11:16](read:JOHN.11.16@marianus)). It is the imperfective partner of нарещи.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. нарицати, p. 305 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 11:16)"
+        ],
+        "date": "2026-12-24",
+        "hash": "1b08de50912faa71"
+      }
     },
     "L7b44de47f2": {
       "short": "O (calling out to someone)",
       "more": "It renders Greek ὦ, and the name that follows is mostly in the vocative: Ѡ жено вельꙗ естъ вѣра твоꙗ, \"O woman, great [is] thy faith\" ([Matthew 15:28](read:MATT.15.28@marianus)), and ѡ роде невѣрънь, \"O faithless generation\" ([Mark 9:19](read:MARK.9.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §117 (interjections, ѡ among them) (azbyka.ru)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Matthew 15:28 and Mark 9:19, and the case of the word that follows in every place",
+          "King James Version (ebible.org text), Matthew 15:28, Mark 9:19"
+        ],
+        "date": "2026-12-24",
+        "hash": "7b8ac02d03aadaae"
+      }
     },
     "L7bb3cf1fd2": {
       "short": "will, what someone wants",
@@ -3883,7 +4190,16 @@
     "L7ce169122a": {
       "short": "to cast away; with сѧ, to deny",
       "more": "With сѧ it renders Greek ἀρνέομαι and ἀπαρνέομαι, and the one denied stands in the genitive: да отъвръжетъ сѧ себе, \"let him deny himself\" ([Luke 9:23](read:LUKE.9.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. врѣщи (отъврѣщи), p. 274 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 9:23)"
+        ],
+        "date": "2026-12-24",
+        "hash": "35fdd10d0884677a"
+      }
     },
     "L7d9293b715": {
       "short": "meek, gentle",
@@ -3950,7 +4266,16 @@
     "L7f3f46df54": {
       "short": "until, while; with же, доньдеже",
       "more": "It renders Greek ἕως. It is \"till\" in доньдеже оузърѧтъ, \"till they see\" ([Luke 9:27](read:LUKE.9.27@marianus)), and \"while\" in ходите доньдеже свѣтъ имате, \"Walk while ye have the light\" ([John 12:35](read:JOHN.12.35@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. до (доньдеже), p. 283 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 12:35, LUKE 9:27)"
+        ],
+        "date": "2026-12-24",
+        "hash": "a1c4376dc666c58c"
+      }
     },
     "L7ffa4126b2": {
       "short": "to call blessed",
@@ -4017,7 +4342,16 @@
     "L8190715173": {
       "short": "to ask, to put a question",
       "more": "It renders Greek ἐπερωτάω and ἐρωτάω: самого въпросите, \"ask him\" ([John 9:21](read:JOHN.9.21@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. просити (въпросити), p. 322 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 9:21)"
+        ],
+        "date": "2026-12-24",
+        "hash": "d218bb8d9f3a28a1"
+      }
     },
     "L82776d2877": {
       "short": "to lay, to put",
@@ -4147,13 +4481,24 @@
     },
     "L8926d12ad0": {
       "short": "over, above, upon",
-      "more": "It renders Greek ἐπί, ὑπέρ and ἐπάνω. It takes the instrumental for a place, and the accusative for a movement, as in надъ мъногꙑ тѧ поставлѭ, \"I will make thee ruler over many things\" ([Matthew 25:23](read:MATT.25.23@marianus)). надъ вьсѣми сими is \"beside all this\" ([Luke 16:26](read:LUKE.16.26@marianus)).",
+      "more": "It renders Greek ἐπί, ὑπέρ and ἐπάνω. It mostly takes the instrumental, as in надъ мъногꙑ тѧ поставлѭ, \"I will make thee ruler over many things\" ([Matthew 25:23](read:MATT.25.23@marianus)). With a movement it can take the accusative, as in надъ ньже, \"upon whom\" ([John 1:33](read:JOHN.1.33@marianus)). надъ вьсѣми сими is \"beside all this\" ([Luke 16:26](read:LUKE.16.26@marianus)).",
       "status": "draft"
     },
     "L89aaef729f": {
       "short": "village, town",
       "more": "A feminine noun that renders Greek κώμη: идѣта вь весь, \"Go your way into the village\" ([Mark 11:2](read:MARK.11.2@marianus)), and сквозѣ вьси, \"through the towns\" ([Luke 9:6](read:LUKE.9.6@marianus)). Some of its forms look like those of вьсь, \"all\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вьсь (village), p. 278 (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 80, pp. 101-102 (forms of the pronoun вьсь, \"all\") (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Mark 11:2 and Luke 9:6",
+          "King James Version (ebible.org text), Mark 11:2, Luke 9:6"
+        ],
+        "date": "2026-12-24",
+        "hash": "76692d0b0845fda8"
+      }
     },
     "L89fa2b882c": {
       "short": "more, rather",
@@ -4371,7 +4716,18 @@
     "L8eed5c4c3a": {
       "short": "which, what; of what kind",
       "more": "It renders Greek ποῖος, \"what kind of\", and τίς, \"which\": коеѭ властиѭ си творѭ, \"by what authority I do these things\" ([Matthew 21:24](read:MATT.21.24@marianus)), and кꙑ чловѣкъ отъ васъ, \"What man of you\" ([Luke 15:4](read:LUKE.15.4@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 77-78, pp. 97-102 (the pronouns, кꙑи among them) (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. къꙑи (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Matthew 21:24 and Luke 15:4",
+          "King James Version (ebible.org text), Matthew 21:24, Luke 15:4"
+        ],
+        "date": "2026-12-24",
+        "hash": "21a8d69a618554a9"
+      }
     },
     "L8f31d21e24": {
       "short": "to understand, to know",
@@ -4482,7 +4838,17 @@
     "L97e1313923": {
       "short": "to make glad; with сѧ, to be merry",
       "more": "It renders Greek εὐφραίνω, and nearly always has сѧ with it: да съ дроугꙑ моими възвеселилъ сѧ бимь, \"that I might make merry with my friends\" ([Luke 15:29](read:LUKE.15.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. веселити, p. 271 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ВЪЗВЕСЕЛИТИСЯ (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:29)"
+        ],
+        "date": "2026-12-24",
+        "hash": "6a9b0493eb313b6b"
+      }
     },
     "L984b9e2faf": {
       "short": "to do, to make",
@@ -4672,7 +5038,16 @@
     "L9ea9315318": {
       "short": "sheep",
       "more": "It renders Greek πρόβατον: нѣсте бо отъ овецъ моихъ, \"because ye are not of my sheep\" ([John 10:26](read:JOHN.10.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. овьца, p. 310 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 10:26)"
+        ],
+        "date": "2026-12-24",
+        "hash": "e629d4a97f69c75d"
+      }
     },
     "L9ede820f1c": {
       "short": "only begotten, only (child)",
@@ -5289,7 +5664,16 @@
     "Lb82cafc790": {
       "short": "year; in the plural also time",
       "more": "It renders Greek ἔτος, \"year\": толико лѣтъ, \"these many years\" ([Luke 15:29](read:LUKE.15.29@marianus)). Its plural can render χρόνος too, as in на лѣта мънога, \"for a long time\" ([Luke 20:9](read:LUKE.20.9@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. лѣто, p. 300 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:29, LUKE 20:9)"
+        ],
+        "date": "2026-12-24",
+        "hash": "c69e39d65f736283"
+      }
     },
     "Lb836724563": {
       "short": "with, at; of, from",
@@ -5325,7 +5709,18 @@
     "Lb92115f7dc": {
       "short": "to tell, to make known",
       "more": "It renders several Greek verbs for telling, such as διηγέομαι: повѣдаи елико ти сътвори богъ, \"shew how great things God hath done unto thee\" ([Luke 8:39](read:LUKE.8.39@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. повѣдати, p. 315 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. повѣдати (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 8:39",
+          "King James Version (ebible.org text), Luke 8:39"
+        ],
+        "date": "2026-12-24",
+        "hash": "3893f2805141501a"
+      }
     },
     "Lb9269e4bf1": {
       "short": "to seek",
@@ -5472,7 +5867,18 @@
     "Lbf2f71c95f": {
       "short": "with сѧ, to reason together, to dispute",
       "more": "It mostly renders Greek συζητέω: сътѧѕаете сѧ междю собоѭ, \"Do ye enquire among yourselves\" ([John 16:19](read:JOHN.16.19@marianus)), and сътѧзати сѧ съ нимь, \"to question with him\" ([Mark 8:11](read:MARK.8.11@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. сътѧзатисѧ (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. сътѧзати (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 16:19 and Mark 8:11",
+          "King James Version (ebible.org text), John 16:19, Mark 8:11"
+        ],
+        "date": "2026-12-24",
+        "hash": "b8b2ac7889c8d65e"
+      }
     },
     "Lbf57c64af3": {
       "short": "lamb",
@@ -5739,7 +6145,16 @@
     "Lc9c161ee6a": {
       "short": "to bring near; with сѧ, to come near",
       "more": "It renders Greek ἐγγίζω, and has сѧ with it: приближи бо сѧ цѣсарествие небеское, \"for the kingdom of heaven is at hand\" ([Matthew 4:17](read:MATT.4.17@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. приближити, приближитися (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: MATT 4:17)"
+        ],
+        "date": "2026-12-24",
+        "hash": "9cbdb2b13a957a6f"
+      }
     },
     "Lca389afd03": {
       "short": "to hear, to hear and answer",
@@ -5852,7 +6267,18 @@
     "Lcd75ca9cac": {
       "short": "to open",
       "more": "It mostly renders Greek ἀνοίγω: кто емоу отвръзе очи, \"who hath opened his eyes\" ([John 9:21](read:JOHN.9.21@marianus)), and тлъкѫштоумоу отвръзетъ сѧ, \"to him that knocketh it shall be opened\" ([Matthew 7:8](read:MATT.7.8@zogr)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. -врѣсти, отврѣсти, p. 274 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. отъврѣсти (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 9:21 and Matthew 7:8 (Zographensis)",
+          "King James Version (ebible.org text), John 9:21, Matthew 7:8"
+        ],
+        "date": "2026-12-24",
+        "hash": "730dfad362b5ce4b"
+      }
     },
     "Lcd989af591": {
       "short": "parent",
@@ -5903,7 +6329,16 @@
     "Lceeb00ad09": {
       "short": "singing, music",
       "more": "In the Gospels it comes once, for Greek συμφωνία: слꙑша пѣниꙗ и ликꙑ, \"he heard musick and dancing\" ([Luke 15:25](read:LUKE.15.25@marianus)). It is made from пѣти, \"to sing\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. пѣниѥ, p. 325-326 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:25)"
+        ],
+        "date": "2026-12-24",
+        "hash": "16b4d647e6f3362e"
+      }
     },
     "Lcf690f9799": {
       "short": "to live, to dwell",
@@ -5955,7 +6390,17 @@
     "Ld0af88d9f0": {
       "short": "man of Nazareth",
       "more": "It renders Greek Ναζαρηνός and Ναζωραῖος: исоусъ назарѣнинъ мимоходитъ, \"Jesus of Nazareth passeth by\" ([Luke 18:37](read:LUKE.18.37@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. назарѣнинъ, p. 304 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 18:37",
+          "King James Version (ebible.org text), Luke 18:37"
+        ],
+        "date": "2026-12-24",
+        "hash": "6f9e6c2418fa89b3"
+      }
     },
     "Ld13a492901": {
       "short": "world",
@@ -6006,17 +6451,48 @@
     "Ld29ff405b8": {
       "short": "evening",
       "more": "It mostly renders Greek ὀψία: вечероу бꙑвъшоу, \"when the even was come\" ([Mark 4:35](read:MARK.4.35@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вечеръ, p. 272 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. вечеръ (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Mark 4:35",
+          "King James Version (ebible.org text), Mark 4:35"
+        ],
+        "date": "2026-12-24",
+        "hash": "d3d9d9af721a0998"
+      }
     },
     "Ld2deedf587": {
       "short": "to lie down; to sit down to eat",
       "more": "It renders Greek ἀναπίπτω and ἀνακλίνω. People lay on their side at a meal, so English has \"sit\": възлеже пакꙑ, \"was set down again\" ([John 13:12](read:JOHN.13.12@marianus)), and вьзлещи на трѣвѣ, \"to sit down on the grass\" ([Matthew 14:19](read:MATT.14.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. лещи, възлещи, p. 299 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. възлещи (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 13:12 and Matthew 14:19",
+          "King James Version (ebible.org text), John 13:12, Matthew 14:19"
+        ],
+        "date": "2026-12-24",
+        "hash": "b88d430294159cc1"
+      }
     },
     "Ld3049f5c75": {
       "short": "fed up, fatted",
       "more": "It renders Greek σιτευτός, once: телецъ питомꙑ, \"the fatted calf\" ([Luke 15:30](read:LUKE.15.30@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. питомъ, p. 314 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:30)"
+        ],
+        "date": "2026-12-24",
+        "hash": "d6ba75d778a45d29"
+      }
     },
     "Ld340dde048": {
       "short": "to keep, to guard",
@@ -6347,7 +6823,16 @@
     "Ldbbd854ae2": {
       "short": "kid, young goat",
       "more": "It renders Greek ἔριφος, once: николиже не далъ еси козьлѧте, \"thou never gavest me a kid\" ([Luke 15:29](read:LUKE.15.29@marianus)). Its stem ends in -ѧт-, like that of отрочѧ.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. козьлѧ, p. 296 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:29)"
+        ],
+        "date": "2026-12-24",
+        "hash": "a3d2c228e1359518"
+      }
     },
     "Ldc1d973a84": {
       "short": "righteous man",
@@ -6367,17 +6852,46 @@
     "Ldca0746955": {
       "short": "prince, ruler; a lord",
       "more": "It mostly renders Greek ἄρχων, \"ruler\": кънѧѕъ мира сего, \"the prince of this world\" ([John 12:31](read:JOHN.12.31@marianus)). In Luke 12:58 it is a \"magistrate\", and in Mark 6:21 кънѧѕемъ своимъ is \"to his lords\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. кънѧѕь, p. 298 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 12:31, Luke 12:58 and Mark 6:21",
+          "King James Version (ebible.org text), John 12:31, Luke 12:58, Mark 6:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "c2f4b43833150301"
+      }
     },
     "Ldd1cafe2d8": {
       "short": "harlot",
       "more": "It renders Greek πόρνη: мꙑтаре и любодѣицѧ, \"the publicans and the harlots\" ([Matthew 21:31](read:MATT.21.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. ЛЮБОДѢИЦА (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: MATT 21:31)"
+        ],
+        "date": "2026-12-24",
+        "hash": "fdb7f93571f0f639"
+      }
     },
     "Lddd84f8a3e": {
       "short": "appearing, showing; a vision",
       "more": "Built on ꙗв-, the stem of the verb \"to show\": до дьне авлениꙗ своего, \"till the day of his shewing\" ([Luke 1:80](read:LUKE.1.80@marianus)). In Luke 24:23 it renders Greek ὀπτασία, a \"vision\" of angels.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. авити, авлѥниѥ, p. 349 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Luke 1:80 and 24:23",
+          "King James Version (ebible.org text), Luke 1:80, 24:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "2168b573c66da63c"
+      }
     },
     "Lde6a336d65": {
       "short": "glory",
@@ -6397,7 +6911,17 @@
     "Ldf96983746": {
       "short": "writing, book, scripture (plural only)",
       "more": "It renders Greek γραφή, \"scripture\", and βιβλίον, \"book\": не могѫтъ сѧ кьнигꙑ разорити, \"the scripture cannot be broken\" ([John 10:35](read:JOHN.10.35@marianus)), and въ кънигахъ словесъ, \"in the book of the words\" ([Luke 3:4](read:LUKE.3.4@marianus)). The word is plural even where English has one book.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. кънига, p. 298 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 10:35 and Luke 3:4, and the number of every form (plural throughout, but for one tag in the Zographensis)",
+          "King James Version (ebible.org text), John 10:35, Luke 3:4"
+        ],
+        "date": "2026-12-24",
+        "hash": "b767f9bb38303bd5"
+      }
     },
     "Le1316b99c9": {
       "short": "with сѧ, to be rich",
@@ -6584,7 +7108,16 @@
     "Le64ddb2cac": {
       "short": "to step over, to transgress",
       "more": "It renders Greek παρέρχομαι, \"to pass by\", once: заповѣди твоеѩ не прѣстѫпихъ, \"neither transgressed I… thy commandment\" ([Luke 15:29](read:LUKE.15.29@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. прѣстѫпьникъ, прѣстѫпьнъ, p. 325 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 15:29)"
+        ],
+        "date": "2026-12-24",
+        "hash": "017a5ac372544a37"
+      }
     },
     "Le74ae4dfc8": {
       "short": "country, region",
@@ -6684,7 +7217,16 @@
     "Le9fc13786a": {
       "short": "to put on, to clothe",
       "more": "It renders Greek ἐνδύω and περιβάλλω. The garment mostly stands after въ in the accusative: облѣшѧ и въ ризꙑ своѩ, \"put his own clothes on him\" ([Mark 15:20](read:MARK.15.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. влѣщи (облѣщи), p. 273 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: MARK 15:20)"
+        ],
+        "date": "2026-12-24",
+        "hash": "d5615ba8a8f85dc6"
+      }
     },
     "Leaf74cc281": {
       "short": "can, to be able",
@@ -6872,7 +7414,16 @@
     "Lf1458e3118": {
       "short": "to write",
       "more": "It renders Greek γράφω: естъ писано въ пророцѣхъ, \"It is written in the prophets\" ([John 6:45](read:JOHN.6.45@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. пьсати, p. 325 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 6:45)"
+        ],
+        "date": "2026-12-24",
+        "hash": "d946c96b00dcb041"
+      }
     },
     "Lf1ddf33f95": {
       "short": "multitude, great number",
@@ -6894,7 +7445,17 @@
     "Lf295e351e0": {
       "short": "third",
       "more": "It renders Greek τρίτος: въ третии день, \"the third day\" ([John 2:1](read:JOHN.2.1@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. третии, p. 340 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; John 2:1",
+          "King James Version (ebible.org text), John 2:1"
+        ],
+        "date": "2026-12-24",
+        "hash": "358ca7b4908d25ac"
+      }
     },
     "Lf31d049e3b": {
       "short": "yet, still",
@@ -7036,7 +7597,17 @@
     "Lf582fbcc6e": {
       "short": "hour, time",
       "more": "It renders Greek ὥρα: приде часъ, \"the hour is come\" ([Mark 14:41](read:MARK.14.41@marianus)), and отъ того часа, \"from that hour\" ([John 19:27](read:JOHN.19.27@marianus)). въ тъ часъ is \"in that instant\" ([Luke 2:38](read:LUKE.2.38@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. часъ, p. 347 (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Mark 14:41, John 19:27 and Luke 2:38",
+          "King James Version (ebible.org text), Mark 14:41, John 19:27, Luke 2:38"
+        ],
+        "date": "2026-12-24",
+        "hash": "1526f56fcd41b876"
+      }
     },
     "Lf5913f4d0c": {
       "short": "to die",
@@ -7137,7 +7708,20 @@
     "Lf966407d22": {
       "short": "to bend, to incline",
       "more": "It renders Greek κλίνω: Приклони ко мънѣ оухо твое, \"Incline thine ear to me\" ([Psalm 30:3](read:PS.30.3@psal-sin)). Today's text of Luke 24:29 has it with сѧ, of a day that is nearly over.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. приклонити, p. 295 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. приклонити (archive.org, full text)",
+          "The data: every place of the word in the Marianus, the Zographensis and the Psalterium Sinaiticum, with its tag and Greek; Psalm 30:3, and today's Luke 24:29, word 13",
+          "The Septuagint, Brenton's Greek text (ebible.org, grcbrent), Psalms 16:6, 30:3, 44:11, 85:1 and the other places of the word",
+          "Brenton, The Septuagint in English (ebible.org text), Psalm 30:3 (Greek numbering)",
+          "King James Version (ebible.org text), Luke 24:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "bc2089a170f83af5"
+      }
     },
     "Lf98e2bb43c": {
       "short": "to stand, to come and stand",
@@ -7156,12 +7740,31 @@
     "Lf9afb3f23b": {
       "short": "daughter",
       "more": "It renders Greek θυγάτηρ: не бои сѧ дъщи сионова, \"Fear not, daughter of Sion\" ([John 12:15](read:JOHN.12.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. дъщи, p. 285 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 12:15)"
+        ],
+        "date": "2026-12-24",
+        "hash": "003e2b9e07fd2875"
+      }
     },
     "Lfa51b3a16e": {
       "short": "to serve, to be a servant",
       "more": "It renders Greek δουλεύω, and the one served stands in the dative: Не можете богоу работати и мамонѣ, \"Ye cannot serve God and mammon\" ([Luke 16:13](read:LUKE.16.13@marianus)). It is built on рабъ, \"servant\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. работати, p. 326 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. РАБОТАТИ (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: LUKE 16:13)"
+        ],
+        "date": "2026-12-24",
+        "hash": "cbdf7d77f28d3491"
+      }
     },
     "Lfae8893f76": {
       "short": "to thirst",
@@ -7210,7 +7813,16 @@
     "Lfca470f897": {
       "short": "anger, wrath",
       "more": "It renders Greek ὀργή: гнѣвъ божии прѣбꙑваатъ на немь, \"the wrath of God abideth on him\" ([John 3:36](read:JOHN.3.36@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. гнѣвъ, p. 280 (archive.org, full text)",
+          "The data: every place where the Gospels and Psalms of this data have the word, with the Greek it answers (quoted: JOHN 3:36)"
+        ],
+        "date": "2026-12-24",
+        "hash": "6ee4b4401ffd9f23"
+      }
     },
     "Lfd52c7ead6": {
       "short": "to receive, to take",

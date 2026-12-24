@@ -992,24 +992,56 @@
       "text": "Two forms of one word, \"this\" or \"these\": the old short си, and today's сїѧ, which has a longer ending.",
       "more": "Both serve a feminine word in the singular, \"this\", and neuter words in the plural, \"these things\". Today's text marks the plural with the kamora: сїѧ̑.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 79, pp. 100-101 (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47-48, §36 (azbyka.ru)",
+          "The data: си beside today's form with the longer ending, at Luke 15:26, 24:17 and 24:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "ce72a008da2d30f8"
+      }
     },
     "vsya": {
       "t": "sound",
       "text": "The same form of \"all\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 80, pp. 101-102 (archive.org, full text)",
+          "Изотов, Старославянский и церковнославянский языки (2001), pp. 17-19, §§ 2, 4 and 5 (PDF, fonetika.philol.msu.ru)",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 1 (ꙗ and ѧ are said alike) (azbyka.ru)",
+          "The data: вьсѣ beside today's form at Luke 15:31"
+        ],
+        "date": "2026-12-24",
+        "hash": "3c9d4866bcbeac2d"
+      }
     },
     "joined": {
       "t": "marks",
       "text": "The same words. The edition of the old text prints two words where today's text writes one, as in шесть десѧтъ, \"sixty\", today's шестьдесѧ́тъ.",
       "more": "The old manuscripts seldom leave spaces between words, so where one word ends and the next begins is mostly the choice of the editors.",
       "story": "manuscripts",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Елкина, Старославянский язык (1960), p. 25 (the old writing runs on, without spaces between words) (full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 74, pp. 94-95 (the tens from 50 to 90 are two words, a number and ten) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §64 (the numbers from 11 to 19 written as one word) (azbyka.ru)",
+          "The data: the old words 604135 and 604136 (Marianus), Luke 24:13, beside today's word 15, LUKE.24.13:15"
+        ],
+        "date": "2026-12-24",
+        "hash": "ed42e50a70cf1e3a"
+      }
     },
     "ye": {
       "t": "sound",
-      "text": "The same name, Jerusalem, written short in both texts. In full the old word has ѥ, a letter for ye, which today's text does not use: it writes е.",
+      "text": "The same name, Jerusalem, written short in both texts. The dictionary form of the old word has ѥ, a letter for ye, which today's text does not use: it writes е.",
       "story": "sounds",
       "status": "draft"
     },
@@ -1017,13 +1049,33 @@
       "t": "sound",
       "text": "The same form, a plural in -ци. Today's text writes -цы, because ц had become hard in speech.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Изотов, Старославянский и церковнославянский языки (2001), p. 18, rule 2 (ц, once soft, became hard) (PDF, fonetika.philol.msu.ru)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §36 (the nominative plural in -ы after ц) (azbyka.ru)",
+          "The data: the old word for prophets at Luke 24:25 beside today's word 17, LUKE.24.25:17"
+        ],
+        "date": "2026-12-24",
+        "hash": "59741c15cffe43de"
+      }
     },
     "ashete": {
       "t": "forms",
       "text": "The same form, the imperfect of \"they two\". The old form has two vowels together and the ending -шете, as in -аашете and -ѣашете; today's has one vowel and the ending -ста, as in -аста and -ѧста.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §87 (the imperfect, dual -аста, -ѧста) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-96, pp. 134-135 (contraction, and the dual endings -шете and -сте) (archive.org, full text)",
+          "The data: the old verbs in -ашете at Luke 24:14, 24:28, 24:29 and 24:35 beside today's in -аста and -ѧста"
+        ],
+        "date": "2026-12-24",
+        "hash": "b2d19c47fd2b8483"
+      }
     }
   }
 }

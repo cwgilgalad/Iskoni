@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 17,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "A participle is a verb used as an adjective. It names an act, and it takes its case, number and gender from the one who acts. There are two active ones. The present says what someone is doing: грѧдꙑ, \"coming\". The past says what someone has done: въставъ, \"having risen\"."
@@ -122,7 +122,7 @@
         "h": "The past: having done"
       },
       {
-        "p": "The past participle is built on the stem of the infinitive. After a vowel it has -въ for one man, and -въш- before the other endings. After a consonant it has -ъ and -ъш-. Most verbs in -ити drop that -и- and have -ь and -ьш-."
+        "p": "The past participle is built on the stem of the infinitive. After a vowel it has -въ for one man, and -въш- before the other endings. After a consonant it has -ъ and -ъш-. The verbs in -ѩти and -ѧти go with these, because a consonant comes back at the end of their stem: приѩти, \"to receive\", has приемъ, \"having received\". Most verbs in -ити drop that -и- and have -ь and -ьш-."
       },
       {
         "table": {
@@ -340,7 +340,21 @@
           "Chapter 18 is about participles in the dative, such as сѫштю in verse 20."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (formation of the present active participle and declension of the active participles) (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle: after a vowel, after a consonant, and of the verbs with stem in -и-) (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms) (archive.org, full text)",
+        "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+        "The data: the Gospels in the Marianus and Zographensis, every past active participle of the verbs in -ѩти and -ѧти (none with -въ), of those in -ити, and every form in the three tables with its tag",
+        "The data: Luke 15:25, 15:28-30, Luke 1:60 (Zographensis) and John 1:36, the words named, their tags and the Greek of the verses",
+        "King James Version (ebible.org text), Luke 1:60, 15:18, 15:25-30, John 1:36"
+      ],
+      "date": "2026-12-24",
+      "hash": "d460c7e9eb5116f8"
+    }
   },
   "guide": [
     {
@@ -355,7 +369,17 @@
         "marianus:597177"
       ],
       "why": "призъвавъ is \"having called\", ишедъ \"having come out\", and отъвѣщавъ \"having answered\". In verses 26 and 28 the King James Version has two verbs and \"and\". In verse 29 it keeps the participle: \"answering said\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+          "The data: Luke 15:25-32, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:26, 15:28, 15:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "79e04f4bdac9de15"
+      }
     }
   ],
   "forms": [
@@ -420,7 +444,7 @@
     {
       "id": "find-participles",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "This verse has two participles. Tap them both.",
       "show": {
         "c": "MATT 22",
@@ -445,12 +469,22 @@
           "why": "отидѫ is \"they went away\", an aorist."
         }
       ],
-      "other": "That word is not a participle."
+      "other": "That word is not a participle.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "The data: Matthew 22:22 (its only two participles), the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Matthew 22:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "5d6401feb94eaacd"
+      }
     },
     {
       "id": "type-having-heard",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Write \"having heard\", said of one man. The infinitive is слꙑшати.",
       "about": {
         "l": "L7dd7d9e286",
@@ -480,12 +514,22 @@
           "why": "That is \"he heard\", an aorist."
         }
       ],
-      "other": "Take -ти off the infinitive, and put -въ in its place."
+      "other": "Take -ти off the infinitive, and put -въ in its place.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+          "The data: слꙑшавъ in the Gospels, the word forms, their tags and the Greek"
+        ],
+        "date": "2026-12-24",
+        "hash": "5caf7d03d28827b9"
+      }
     },
     {
       "id": "type-seeing",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Write \"seeing\", said of many men. \"They see\" is видѧтъ.",
       "about": {
         "l": "Leb67a23259",
@@ -515,12 +559,22 @@
           "why": "That is \"having seen\", the past participle."
         }
       ],
-      "other": "Put -ште where \"they see\" has -тъ."
+      "other": "Put -ште where \"they see\" has -тъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 69, pp. 87-89 (declension of the participles) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+          "The data: видѧште in the Gospels, the word forms, their tags and the Greek"
+        ],
+        "date": "2026-12-24",
+        "hash": "433230355f375c1e"
+      }
     },
     {
       "id": "grammar-teaching",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"These things said he in the synagogue, as he taught in Capernaum.\" What form is оучѧ?",
       "show": {
         "c": "JOHN 6",
@@ -563,12 +617,22 @@
           },
           "why": "\"They taught\" would have -шѧ. The verb of this verse is рече, \"he said\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 69, pp. 87-89 (declension of the participles) (archive.org, full text)",
+          "The data: John 6:59, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), John 6:59"
+        ],
+        "date": "2026-12-24",
+        "hash": "ddcf4a5eb223b1ec"
+      }
     },
     {
       "id": "grammar-came-near",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"This man went unto Pilate, and begged the body of Jesus.\" What form is пристѫпь?",
       "show": {
         "c": "LUKE 23",
@@ -611,12 +675,22 @@
           },
           "why": "A present participle ends in -ꙑ, -ѧ or -ѩ here."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "The data: Luke 23:52, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 23:52"
+        ],
+        "date": "2026-12-24",
+        "hash": "eea1ba226f7aecd0"
+      }
     },
     {
       "id": "choose-who-sang",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Whom does въспѣвъше speak of?",
       "show": {
         "c": "MARK 14",
@@ -640,12 +714,22 @@
           "text": "The mount",
           "why": "горѫ is feminine, singular and accusative. The participle is none of these."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "The data: Mark 14:26, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Mark 14:26"
+        ],
+        "date": "2026-12-24",
+        "hash": "0a262635afca83e9"
+      }
     },
     {
       "id": "greek-devoured",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does изѣдꙑ answer?",
       "show": {
         "c": "LUKE 15",
@@ -669,12 +753,21 @@
           "text": "ἔθυσας",
           "why": "That is закла, \"thou hast killed\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81 and 97 (the long form; the past participle) (archive.org, full text)",
+          "The data: Luke 15:30, the word forms, their tags and the Greek"
+        ],
+        "date": "2026-12-24",
+        "hash": "747a9019b090ef87"
+      }
     },
     {
       "id": "translate-opened",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. It has a past participle, an imperfect and a present participle.",
       "show": {
         "c": "MATT 5",
@@ -682,14 +775,25 @@
         "ms": "zogr"
       },
       "model": "And he opened his mouth, and taught them, saying,",
-      "why": "отвръзъ is \"having opened\", and comes first. оучааше is \"he taught\", and глаголѧ goes along with it."
+      "why": "отвръзъ is \"having opened\", and comes first. оучааше is \"he taught\", and глаголѧ goes along with it.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+          "The data: Matthew 5:2 in Zographensis, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Matthew 5:2"
+        ],
+        "date": "2026-12-24",
+        "hash": "e8dffcf1e6cc614f"
+      }
     }
   ],
   "check": [
     {
       "id": "check-coming",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and as he came and drew nigh to the house…\" What form is грѧдꙑ?",
       "show": {
         "c": "LUKE 15",
@@ -737,12 +841,22 @@
           },
           "why": "Of many it is грѧдѫште."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 69, pp. 87-89 (declension of the participles) (archive.org, full text)",
+          "The data: Luke 15:25, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:25"
+        ],
+        "date": "2026-12-24",
+        "hash": "ea07b97d19d3e97e"
+      }
     },
     {
       "id": "check-having-come",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"having come\", said of many men?",
       "review": {
         "l": "L6396392630"
@@ -771,12 +885,22 @@
           "text": "придѫ",
           "why": "That is \"they came\", an aorist."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 69, pp. 87-89 (declension of the participles) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "The data: пришедъше, пришедъши and придѫ in the Gospels, the word forms, their tags and the Greek"
+        ],
+        "date": "2026-12-24",
+        "hash": "0059aee3f1e7158b"
+      }
     },
     {
       "id": "check-asked",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and asked what these things meant.\" What form is въпрашааше?",
       "show": {
         "c": "LUKE 15",
@@ -820,12 +944,22 @@
           },
           "why": "The aorist has the bare stem for \"he\", with no -ше."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-96, pp. 134-135 (the imperfect) (archive.org, full text)",
+          "The data: Luke 15:26, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:26"
+        ],
+        "date": "2026-12-24",
+        "hash": "dd34ae0be10c5207"
+      }
     },
     {
       "id": "check-near",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did the elder son do, by the words приближи сѧ къ домоу?",
       "show": {
         "c": "LUKE 15",
@@ -852,12 +986,22 @@
           "text": "He heard music in the house.",
           "why": "That is слꙑша пѣниꙗ, later in the verse."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. приближити, приближитися (archive.org, full text)",
+          "The data: Luke 15:25, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:25"
+        ],
+        "date": "2026-12-24",
+        "hash": "4230a893c6d3b873"
+      }
     },
     {
       "id": "check-angry",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does разгнѣва сѧ say of the elder son?",
       "show": {
         "c": "LUKE 15",
@@ -884,12 +1028,22 @@
           "text": "He came out.",
           "why": "That is ишедъ, and it is said of his father."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. гнѣвъ, гнѣвати, p. 280 (archive.org, full text)",
+          "The data: Luke 15:28, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:28"
+        ],
+        "date": "2026-12-24",
+        "hash": "7c48e4f04d532e8f"
+      }
     },
     {
       "id": "check-serve",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What has the elder son done these many years, by the words работаѭ тебѣ?",
       "show": {
         "c": "LUKE 15",
@@ -916,12 +1070,22 @@
           "text": "He has asked for a kid.",
           "why": "The son says that he was never given one."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. работати, p. 326 (archive.org, full text)",
+          "The data: Luke 15:29, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "7c47c25a5c9d09fe"
+      }
     },
     {
       "id": "check-years",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Lo, these many years do I serve thee…\" What form is лѣтъ?",
       "show": {
         "c": "LUKE 15",
@@ -960,12 +1124,22 @@
           },
           "why": "The dative plural of this noun ends in -омъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. лѣто, p. 300 (archive.org, full text)",
+          "The data: Luke 15:29, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "8b85c9cf1ba35304"
+      }
     },
     {
       "id": "check-never",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How many times has the son broken a commandment, by his own words?",
       "show": {
         "c": "LUKE 15",
@@ -992,12 +1166,22 @@
           "text": "Many times",
           "why": "толико, \"so many\", belongs to the years."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. николиже, p. 307 (archive.org, full text)",
+          "The data: Luke 15:29, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "1e215d72a0d9bbed"
+      }
     },
     {
       "id": "check-friends",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…that I might make merry with my friends…\" What form is дроугꙑ?",
       "show": {
         "c": "LUKE 15",
@@ -1036,12 +1220,22 @@
           },
           "why": "\"With a friend\" would have -омь."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. дроугъ, p. 284 (archive.org, full text)",
+          "The data: Luke 15:29, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "e23cb16c4f81b23a"
+      }
     },
     {
       "id": "check-safe",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "In what state did the father get his son back, by the word съдрава?",
       "show": {
         "c": "LUKE 15",
@@ -1068,12 +1262,22 @@
           "text": "Fatted",
           "why": "That is оупитѣнꙑ, and it is said of the calf."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. съдравъ, p. 335 (archive.org, full text)",
+          "The data: Luke 15:27, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:27"
+        ],
+        "date": "2026-12-24",
+        "hash": "9b94bcef38a23161"
+      }
     },
     {
       "id": "check-meet",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does the father mean by подобааше?",
       "show": {
         "c": "LUKE 15",
@@ -1100,7 +1304,17 @@
           "text": "He began to do so",
           "why": "\"They began\" is начѧсѧ, in verse 24."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. подобати, p. 316 (archive.org, full text)",
+          "The data: Luke 15:32, the word forms, their tags and the Greek",
+          "King James Version (ebible.org text), Luke 15:32"
+        ],
+        "date": "2026-12-24",
+        "hash": "c8ec028f9d759532"
+      }
     }
   ]
 }

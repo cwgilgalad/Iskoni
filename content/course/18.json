@@ -139,7 +139,7 @@
         "h": "When the evening came"
       },
       {
-        "p": "A time of day can have a participle too. The usual one is бꙑвъшоу, \"having come to be\". It is also written бꙑвъшю."
+        "p": "A time of day can have a participle too. It is бꙑвъшоу or бꙑвъшю, \"having come to be\"."
       },
       {
         "example": {
@@ -183,7 +183,7 @@
           "A long form can stand for a phrase with \"which\". In verse 14 приключьшиихъ сѧ is \"which had happened\", and in verse 18 бꙑвъшиихъ is \"which are come to pass\".",
           "Luke 15:20 has a dative absolute too: емоу далече сѫштю, \"when he was yet a great way off\". It is the son who is far away, and the father who sees him.",
           "Not every participle in the dative is a dative absolute. In Matthew 5:42 просѧштоумоу is \"to him that asketh\", the one who is to be given something.",
-          "Two disciples are on the road, so look for the dual. In the aorist \"they two\" have -сте, as in рѣсте, \"they said\". In the imperfect they have -ашете, as in бесѣдоваашете, \"they talked\".",
+          "Two disciples are on the road, so look for the dual. In the aorist \"they two\" mostly have -сте, as in рѣсте, \"they said\". But обрѣтета in verse 33, \"they found\", is a simple aorist, and has -ета. In the imperfect they have -ашете, as in бесѣдоваашете, \"they talked\". The verb \"to be\" has бѣсте, \"they were\", in verse 13.",
           "Verse 15 has и before самъ исоусъ, as the Greek has καὶ. English leaves it out."
         ]
       }
@@ -202,7 +202,18 @@
         "marianus:604162"
       ],
       "why": "има is \"them two\", the two disciples. It is in the dative, and so are бесѣдоуѭштема, \"talking\", and сътѧѕаѭштема сѧ, \"reasoning together\". All three are dual. The Greek has another pattern here, ἐν τῷ ὁμιλεῖν αὐτοὺς, \"in their talking\". Jesus is in the nominative, with приближь сѧ, \"having drawn near\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Luke 24:15, old words 604159, 604160 and 604162 (Marianus), their tags and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 24:15"
+        ],
+        "date": "2026-12-24",
+        "hash": "4667787710bdc03e"
+      }
     }
   ],
   "forms": [
@@ -267,7 +278,7 @@
     {
       "id": "find-loosing",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And as they were loosing the colt…\" Tap the pronoun and the participle that say \"as they were loosing\".",
       "show": {
         "c": "LUKE 19",
@@ -289,12 +300,23 @@
           "why": "отрѣшаата is \"you two loose\", a present. It is in the question the owners ask."
         }
       ],
-      "other": "Look for a participle and a pronoun, both in the dative."
+      "other": "Look for a participle and a pronoun, both in the dative.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Luke 19:33, old words 599970, 599972, 599979 and 599982 (Marianus) and their tags",
+          "King James Version (ebible.org text), Luke 19:33"
+        ],
+        "date": "2026-12-24",
+        "hash": "10a4fa99dc35ae73"
+      }
     },
     {
       "id": "type-going",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"As he went\" is a dative absolute with емоу. Write the participle. \"They go\" is идѫтъ.",
       "about": {
         "l": "L6d5938f5b5",
@@ -324,12 +346,22 @@
           "why": "That goes with има, \"as they two went\"."
         }
       ],
-      "other": "Put -штю where \"they go\" has -тъ."
+      "other": "Put -штю where \"they go\" has -тъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119 (the endings of the present) (archive.org, full text)",
+          "The data: the Gospels, the forms of this participle in the Marianus, in the nominative and in the dative of the three numbers"
+        ],
+        "date": "2026-12-24",
+        "hash": "e604205ddaef7309"
+      }
     },
     {
       "id": "type-gone-in",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"When they had gone in\" is a dative absolute with имъ. Write the participle. \"Having gone in\", said of one man, is въшедъ.",
       "about": {
         "l": "L4877d396c7",
@@ -359,12 +391,22 @@
           "why": "That is the nominative for many."
         }
       ],
-      "other": "Add -шемъ to въшедъ."
+      "other": "Add -шемъ to въшедъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "The data: the Gospels, the forms of this participle in the Marianus, in the nominative and in the dative of the three numbers (Luke 1:9, 2:42, 9:34, 22:10)"
+        ],
+        "date": "2026-12-24",
+        "hash": "45990cf724571d99"
+      }
     },
     {
       "id": "grammar-evening",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And when even was come, the ship was in the midst of the sea…\" What form is бꙑвъшю?",
       "show": {
         "c": "MARK 6",
@@ -409,12 +451,23 @@
           },
           "why": "The present participle of \"to be\" is сѫштю. The evening had already come."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Mark 6:47, old word 542966 (Marianus), its tag and the word it goes with",
+          "King James Version (ebible.org text), Mark 6:47"
+        ],
+        "date": "2026-12-24",
+        "hash": "10fb1bb92a4e2087"
+      }
     },
     {
       "id": "grammar-sleeping",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…he found them sleeping for sorrow.\" What form is съпѧштѧ?",
       "show": {
         "c": "LUKE 22",
@@ -456,12 +509,23 @@
           },
           "why": "That would have -штемъ, and \"them\" would be имъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+          "The data: Luke 22:45, old word 602482 (Marianus), its tag, the pronoun beside it and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 22:45"
+        ],
+        "date": "2026-12-24",
+        "hash": "62c0054dca43dbac"
+      }
     },
     {
       "id": "choose-who-entered",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Who was going into the village?",
       "show": {
         "c": "LUKE 17",
@@ -485,12 +549,23 @@
           "text": "One leper",
           "why": "There are ten of them: десѧть. The one going in is only емоу, \"him\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Luke 17:12, old word 796072 (Marianus), the pronoun beside it, the main verb and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 17:12"
+        ],
+        "date": "2026-12-24",
+        "hash": "ee92226b7ca72386"
+      }
     },
     {
       "id": "greek-came-out",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does излѣзъшоу answer?",
       "show": {
         "c": "MARK 5",
@@ -514,12 +589,22 @@
           "text": "πλοίου",
           "why": "That is кораблѣ, the ship he came out of."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "The data: Mark 5:2, old word 541276 (Marianus) and the Greek of the verse, all three words offered",
+          "King James Version (ebible.org text), Mark 5:2"
+        ],
+        "date": "2026-12-24",
+        "hash": "cbd4d18fc0ed39e2"
+      }
     },
     {
       "id": "translate-peter",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. The dative absolute has a name in it.",
       "show": {
         "c": "MARK 14",
@@ -527,14 +612,24 @@
         "ms": "marianus"
       },
       "model": "And as Peter was beneath in the palace, there cometh one of the maids of the high priest.",
-      "why": "сѫштоу петрови is \"Peter being\", so \"as Peter was\". приде is an aorist, \"came\", where the King James Version has \"cometh\"."
+      "why": "сѫштоу петрови is \"Peter being\", so \"as Peter was\". приде is an aorist, \"came\", where the King James Version has \"cometh\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "The data: Mark 14:66, the old words (Marianus), their tags and the Greek of the verse",
+          "King James Version (ebible.org text), Mark 14:66"
+        ],
+        "date": "2026-12-24",
+        "hash": "4e156ccfc6861c19"
+      }
     }
   ],
   "check": [
     {
       "id": "check-talking",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…while they communed together and reasoned…\" What form is бесѣдоуѭштема?",
       "show": {
         "c": "LUKE 24",
@@ -583,12 +678,23 @@
           },
           "why": "That would have -штемъ. Only two are talking."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Luke 24:15, old word 604159 (Marianus) and its tag; the nominative dual participle of verse 13",
+          "King James Version (ebible.org text), Luke 24:15"
+        ],
+        "date": "2026-12-24",
+        "hash": "d07b36b41cfca6c4"
+      }
     },
     {
       "id": "check-village",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Where were the two going, by the words вь весь?",
       "show": {
         "c": "LUKE 24",
@@ -615,12 +721,22 @@
           "text": "To Jerusalem",
           "why": "They are going away from Jerusalem: отъ, \"from\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вьсь, p. 278 (archive.org, full text)",
+          "The data: Luke 24:13-14, old word 604132 (Marianus), its tag and Greek; the plural of the other word in verse 14",
+          "King James Version (ebible.org text), Luke 24:13"
+        ],
+        "date": "2026-12-24",
+        "hash": "bb06b4538c41f62b"
+      }
     },
     {
       "id": "check-held",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"But their eyes were holden that they should not know him.\" What form is дръжаашете?",
       "show": {
         "c": "LUKE 24",
@@ -662,12 +778,23 @@
           },
           "why": "The aorist has -сте with no -аше-. It is in verse 31, отврѣсте."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-96, pp. 134-135 (the imperfect) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119, and § 92, pp. 131-133 (the endings of the verb; the aorist) (archive.org, full text)",
+          "The data: Luke 24:16 and 24:31, old words 604179 and 604472 (Marianus) and their tags",
+          "King James Version (ebible.org text), Luke 24:16"
+        ],
+        "date": "2026-12-24",
+        "hash": "c79a6230282f71cd"
+      }
     },
     {
       "id": "check-crucified",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and have crucified him.\" What form is пропѧсѧ?",
       "show": {
         "c": "LUKE 24",
@@ -709,12 +836,23 @@
           },
           "why": "\"They\" in the present ends in -тъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119, and § 92, pp. 131-133 (the endings of the verb; the aorist) (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. пѧти, пропѧти, p. 326 (archive.org, full text)",
+          "The data: Luke 24:20, old word 604279 (Marianus), its tag and Greek; the same ending in the past of \"to begin\" elsewhere in the Gospels",
+          "King James Version (ebible.org text), Luke 24:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "2747796680dd2ff9"
+      }
     },
     {
       "id": "check-third",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which day is it, by the word третии?",
       "show": {
         "c": "LUKE 24",
@@ -741,12 +879,22 @@
           "text": "The sixth",
           "why": "\"Six\" is шесть, in verse 13. It is part of the number of furlongs."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. третии, p. 340 (archive.org, full text)",
+          "The data: Luke 24:21 and 24:13, old word 790280 (Marianus) and the word it goes with; the words of the number in verse 13",
+          "King James Version (ebible.org text), Luke 24:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "bbb8bb95a118ea7e"
+      }
     },
     {
       "id": "check-living",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did the angels say of Jesus, by the words и жива?",
       "show": {
         "c": "LUKE 24",
@@ -773,12 +921,22 @@
           "text": "That they had seen him",
           "why": "The women had seen a vision of angels, авление. Verse 24 says that him they saw not."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. живъ, p. 286 (archive.org, full text)",
+          "The data: Luke 24:23-24, old word 604340 (Marianus), its tag, the pronoun beside it and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 24:23-24"
+        ],
+        "date": "2026-12-24",
+        "hash": "b787f2e45ecf79b1"
+      }
     },
     {
       "id": "check-suffer",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Ought not Christ to have suffered these things…?\" What form is пострадати?",
       "show": {
         "c": "LUKE 24",
@@ -816,12 +974,23 @@
           },
           "why": "\"He suffered\" would have no -ти."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 102, p. 138 (the infinitive and the supine) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, note 45 (the supine after verbs of movement) (azbyka.ru)",
+          "The data: Luke 24:26, old word 604386 (Marianus), its tag and the verb it goes with",
+          "King James Version (ebible.org text), Luke 24:26"
+        ],
+        "date": "2026-12-24",
+        "hash": "6233e12f1c024f97"
+      }
     },
     {
       "id": "check-evening",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What time is it, by the words при вечерѣ?",
       "show": {
         "c": "LUKE 24",
@@ -848,12 +1017,23 @@
           "text": "The third day",
           "why": "That is in verse 21. These words name a time of day."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вечеръ, p. 272 (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 85a, pp. 115-117 (the prepositions) (archive.org, full text)",
+          "The data: Luke 24:29, 24:21 and 24:22, old word 604438 (Marianus), and the words named for the other two answers",
+          "King James Version (ebible.org text), Luke 24:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "1c1a34880a186b7f"
+      }
     },
     {
       "id": "check-broke",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…he took bread, and blessed it, and brake, and gave to them.\" What form is прѣломь?",
       "show": {
         "c": "LUKE 24",
@@ -899,12 +1079,23 @@
           },
           "why": "That would have -ьшю. Jesus breaks the bread and gives it too, so there is no dative absolute."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Luke 24:30, old word 604466 (Marianus), its tag and the main verb of the verse",
+          "King James Version (ebible.org text), Luke 24:30"
+        ],
+        "date": "2026-12-24",
+        "hash": "e2698821cd557231"
+      }
     },
     {
       "id": "check-opened",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And their eyes were opened…\" What form is отврѣсте?",
       "show": {
         "c": "LUKE 24",
@@ -946,12 +1137,23 @@
           },
           "why": "The imperfect has -ашете, as in verse 16."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119, and § 92, pp. 131-133 (the endings of the verb; the aorist) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-96, pp. 134-135 (the imperfect) (archive.org, full text)",
+          "The data: Luke 24:31, old word 604472 (Marianus), its tag and the noun it goes with",
+          "King James Version (ebible.org text), Luke 24:31"
+        ],
+        "date": "2026-12-24",
+        "hash": "ffeea3649eb2ead9"
+      }
     },
     {
       "id": "check-vanished",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did Jesus do, by the word иштезе?",
       "show": {
         "c": "LUKE 24",
@@ -978,12 +1180,22 @@
           "text": "He lay down to eat",
           "why": "That is възлеже, in verse 30."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. иштезнѫти, p. 347 (archive.org, full text)",
+          "The data: Luke 24:29-31, old word 604481 (Marianus), its tag and Greek; the verbs named for the other two answers, in verses 29 and 30",
+          "King James Version (ebible.org text), Luke 24:29-31"
+        ],
+        "date": "2026-12-24",
+        "hash": "d5c05b8a94dca1a1"
+      }
     },
     {
       "id": "check-burning",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does горѧ бѣ say of their heart?",
       "show": {
         "c": "LUKE 24",
@@ -1010,7 +1222,18 @@
           "text": "It will burn",
           "why": "бѣ is \"was\", not \"will be\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. горѣти, p. 280 (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "The data: Luke 24:32, old word 604494 (Marianus), its tag, the verb beside it and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 24:32"
+        ],
+        "date": "2026-12-24",
+        "hash": "553ce03b0db57b73"
+      }
     }
   ]
 }

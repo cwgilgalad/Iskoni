@@ -339,7 +339,17 @@
           "m": "-s---na--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §58 (degrees of comparison) (azbyka.ru)",
+          "The data: Luke 15:12, today's word 3, LUKE.15.12:3, now comparative and masculine",
+          "King James Version (ebible.org text), Luke 15:12"
+        ],
+        "date": "2026-12-24",
+        "hash": "7649a93a24ff0e92"
+      }
     },
     "LUKE 15.13": {
       "pairs": [
@@ -626,7 +636,17 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§58 and 96 (comparison; past participle) (azbyka.ru)",
+          "The data: Luke 15:13, today's words 8 and 19, LUKE.15.13:8 and :19, now comparative and short participle",
+          "King James Version (ebible.org text), Luke 15:13"
+        ],
+        "date": "2026-12-24",
+        "hash": "ac9365c3954f7a70"
+      }
     },
     "LUKE 15.14": {
       "pairs": [
@@ -3095,7 +3115,17 @@
           "m": "1ppma----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §93 (imperative, first person plural) (azbyka.ru)",
+          "The data: Luke 15:23, today's word 8, LUKE.15.23:8, now imperative",
+          "King James Version (ebible.org text), Luke 15:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "8af2630103515a18"
+      }
     },
     "LUKE 15.24": {
       "pairs": [
@@ -3581,7 +3611,17 @@
           "m": "-p---ma--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§82, 86, 95 (present, aorist and present participle) (azbyka.ru)",
+          "The data: Luke 15:25, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:25"
+        ],
+        "date": "2026-12-24",
+        "hash": "d615a61cd8c9c9a6"
+      }
     },
     "LUKE 15.26": {
       "pairs": [
@@ -3728,7 +3768,17 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§86, 87, 96 (aorist, imperfect, past participle) (azbyka.ru)",
+          "The data: Luke 15:26, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:26"
+        ],
+        "date": "2026-12-24",
+        "hash": "61c78bfb571444fa"
+      }
     },
     "LUKE 15.27": {
       "pairs": [
@@ -3987,7 +4037,17 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§22, 57, 86 (object of living beings, long adjectives, aorist) (azbyka.ru)",
+          "The data: Luke 15:27, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:27"
+        ],
+        "date": "2026-12-24",
+        "hash": "6bae710dcf641e63"
+      }
     },
     "LUKE 15.28": {
       "pairs": [
@@ -4163,7 +4223,17 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§86, 87, 96 (aorist, imperfect, past participle) (azbyka.ru)",
+          "The data: Luke 15:28, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:28"
+        ],
+        "date": "2026-12-24",
+        "hash": "552b8372bc56dd78"
+      }
     },
     "LUKE 15.29": {
       "pairs": [
@@ -4570,7 +4640,17 @@
           "m": "1saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§36, 47, 81, 86 (plural forms, pronouns, \"to be\", aorist) (azbyka.ru)",
+          "The data: Luke 15:29, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "e9694a8b731b30a0"
+      }
     },
     "LUKE 15.30": {
       "pairs": [
@@ -4626,7 +4706,7 @@
           "n": [
             "LUKE.15.30:6"
           ],
-          "t": "forms"
+          "t": "sound"
         },
         {
           "o": [
@@ -4793,7 +4873,18 @@
           "m": "-s---mgpwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§87-88 (the second person: the perfect in place of the aorist), §§96 and 98 (past participle, long form), §§22 and 57 (accusative like the genitive) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms, for the pair of old word 597217 with today's word 6) (archive.org, full text)",
+          "The data: Luke 15:30, today's words 1 to 16 beside the old words (Marianus) 597211 to 597227 and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:30"
+        ],
+        "date": "2026-12-24",
+        "hash": "4280ebd233bed487"
+      }
     },
     "LUKE 15.31": {
       "pairs": [
@@ -5010,7 +5101,17 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§47, 48, 81 (pronouns, \"to be\" in the present) (azbyka.ru)",
+          "The data: Luke 15:31, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:31"
+        ],
+        "date": "2026-12-24",
+        "hash": "2e009ecf4f89bce8"
+      }
     },
     "LUKE 15.32": {
       "pairs": [
@@ -5256,7 +5357,17 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§86, 87, 88 (aorist, imperfect, l-participle) (azbyka.ru)",
+          "The data: Luke 15:32, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), Luke 15:32"
+        ],
+        "date": "2026-12-24",
+        "hash": "e52e8bd750719456"
+      }
     }
   }
 }
