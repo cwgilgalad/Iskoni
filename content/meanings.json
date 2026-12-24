@@ -128,6 +128,11 @@
         "hash": "f6b7485b46fceee5"
       }
     },
+    "L04ff82f997": {
+      "short": "to crucify",
+      "more": "It renders Greek σταυρόω: тоу пропѧсѧ и, \"there they crucified him\" ([Luke 23:33](read:LUKE.23.33@marianus)), and пропьни и, \"crucify [him]\" ([John 19:6](read:JOHN.19.6@marianus)).",
+      "status": "draft"
+    },
     "L054d92ec02": {
       "short": "custom",
       "more": "It renders Greek ἔθος: ꙗкоже обꙑчаи естъ июдѣомъ погрѣбати, \"as the manner of the Jews is to bury\" ([John 19:40](read:JOHN.19.40@marianus)).",
@@ -181,6 +186,21 @@
     "L07bc4e6080": {
       "short": "to kiss",
       "more": "It renders Greek καταφιλέω: облобꙑза и, \"kissed him\" ([Luke 15:20](read:LUKE.15.20@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. лобъзати, the verb without the prefix, p. 299 (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: облобꙑза и beside κατεφίλησεν",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "294af82e80ff4b21"
+      }
+    },
+    "L07e31f4511": {
+      "short": "six",
+      "more": "It renders Greek ἕξ: прѣжде шести денъ пасхꙑ, \"six days before the passover\" ([John 12:1](read:JOHN.12.1@marianus)). With \"ten\" it makes шесть десѧтъ, \"sixty\".",
       "status": "draft"
     },
     "L09383ab290": {
@@ -407,7 +427,17 @@
     "L10bd411e81": {
       "short": "to receive, to take",
       "more": "It renders Greek λαμβάνω and δέχομαι: вьсѣкъ бо просѧи приемлетъ, \"For every one that asketh receiveth\" ([Luke 11:10](read:LUKE.11.10@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. приимати, under имати, p. 291 (archive.org, full text)",
+          "The data: Luke 11:10 in Marianus: вьсѣкъ бо просѧи приемлетъ beside λαμβάνει; δέχομαι in Matthew 10:40 and Luke 9:48",
+          "King James Version (ebible.org text), Luke 11:10"
+        ],
+        "date": "2026-12-24",
+        "hash": "babd51ad6f151b70"
+      }
     },
     "L11fac34a2b": {
       "short": "of heaven, heavenly",
@@ -587,7 +617,19 @@
     "L173bb79aef": {
       "short": "first",
       "more": "It renders Greek πρῶτος: бѫдѫтъ послѣдьнии пръвии, \"the last shall be first\" ([Matthew 20:16](read:MATT.20.16@marianus)). In [Luke 15:22](read:LUKE.15.22@marianus) одеждѫ пръвѫѭ is \"the best robe\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. прьвъ, p. 323 (archive.org, full text)",
+          "The data: Matthew 20:16 in Marianus: послѣдьнии пръвии beside πρῶτοι; all uses read",
+          "King James Version (ebible.org text), Matthew 20:16",
+          "The data: Luke 15:22 in Marianus: одеждѫ пръвѫѭ beside στολὴν τὴν πρώτην",
+          "King James Version (ebible.org text), Luke 15:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "557719de4798277a"
+      }
     },
     "L17c6c184a3": {
       "short": "woman; wife",
@@ -687,10 +729,25 @@
         "hash": "e4b2350a71927956"
       }
     },
+    "L1cb7d142f7": {
+      "short": "stranger, newcomer; a convert",
+      "more": "Word for word \"one who has come\": Пришьлець есмь азъ на земли, \"I am a stranger in the earth\" ([Psalm 118:19](read:PS.118.19@psal-sin)). It also renders Greek προσήλυτος, \"convert\": единого пришелъца, \"one proselyte\" ([Matthew 23:15](read:MATT.23.15@marianus)).",
+      "status": "draft"
+    },
     "L1cda60735b": {
       "short": "to live, to come back to life",
       "more": "It renders Greek ζάω and ἀναζάω: мрътвъ бѣ и оживе, \"was dead, and is alive again\" ([Luke 15:24](read:LUKE.15.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. жити, p. 286 (archive.org, full text)",
+          "The data: Luke 15:24 in Marianus: мрътвъ бѣ и оживе beside ἀνέζησεν; ζάω beside other uses",
+          "King James Version (ebible.org text), Luke 15:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "aab98a6691695434"
+      }
     },
     "L1d99f8ce82": {
       "short": "then",
@@ -741,7 +798,17 @@
     "L1e3424f704": {
       "short": "neck",
       "more": "It renders Greek τράχηλος: на вꙑѭ его, \"on his neck\" ([Luke 15:20](read:LUKE.15.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вꙑꙗ, p. 278 (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: на вꙑѭ его beside τράχηλον",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "2ce8f27be893c30a"
+      }
     },
     "L1e83de3a0d": {
       "short": "to lift up, to exalt",
@@ -913,7 +980,17 @@
     "L234a4499a3": {
       "short": "to be left over",
       "more": "It stands once in these texts, for Greek περισσεύω: избꙑваѭтъ хлѣби, loaves are left over ([Luke 15:17](read:LUKE.15.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. избꙑти, the verb it is formed to, p. 270 (archive.org, full text)",
+          "The data: Luke 15:17 in Marianus: избꙑваѭтъ хлѣби beside περισσεύουσιν ἄρτων; its only use in the data",
+          "King James Version (ebible.org text), Luke 15:17"
+        ],
+        "date": "2026-12-24",
+        "hash": "849bc5f3e07a81bd"
+      }
     },
     "L23b5f834be": {
       "short": "of man, human",
@@ -1010,6 +1087,11 @@
         "hash": "d7f9aa0c292b0f08"
       }
     },
+    "L250318465f": {
+      "short": "alive, living",
+      "more": "It renders forms of Greek ζῶ, \"to live\": азъ есмъ хлѣбъ живꙑ, \"I am the living bread\" ([John 6:51](read:JOHN.6.51@marianus)), and чъто иштете живааго съ мрътвꙑими, \"Why seek ye the living among the dead?\" ([Luke 24:5](read:LUKE.24.5@marianus)).",
+      "status": "draft"
+    },
     "L252701ea6a": {
       "short": "I",
       "status": "ai-checked",
@@ -1074,7 +1156,17 @@
     "L285d7e168e": {
       "short": "dead",
       "more": "It renders Greek νεκρός: мрътвъ бѣ и оживе, \"was dead, and is alive again\" ([Luke 15:24](read:LUKE.15.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. мрьтвъ, p. 302 (archive.org, full text)",
+          "The data: Luke 15:24 in Marianus: мрътвъ бѣ и оживе beside νεκρὸς ἦν",
+          "King James Version (ebible.org text), Luke 15:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "a5fecf2e0a1daa88"
+      }
     },
     "L285f523da1": {
       "short": "as many as, as much as",
@@ -1095,7 +1187,17 @@
     "L295412ed70": {
       "short": "ship, boat",
       "more": "It renders Greek πλοῖον: вьсѣдѫ въ корабь, \"entered into a ship\" ([John 21:3](read:JOHN.21.3@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. корабль, p. 296 (archive.org, full text)",
+          "The data: John 21:3 in Marianus: вьсѣдѫ въ корабь beside πλοῖον",
+          "King James Version (ebible.org text), John 21:3"
+        ],
+        "date": "2026-12-24",
+        "hash": "c212d73eaf3d883f"
+      }
     },
     "L29a118e22a": {
       "short": "town, city",
@@ -1280,7 +1382,17 @@
     "L2e4dfbc859": {
       "short": "to run",
       "more": "It renders Greek τρέχω: тече къ гробоу, \"ran unto the sepulchre\" ([Luke 24:12](read:LUKE.24.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. тещи, p. 339 (archive.org, full text)",
+          "The data: Luke 24:12 in Marianus: тече къ гробоу; the other uses beside τρέχω and its compounds",
+          "King James Version (ebible.org text), Luke 24:12"
+        ],
+        "date": "2026-12-24",
+        "hash": "9f9ffd439bf84a91"
+      }
     },
     "L2f0482c0e4": {
       "short": "to destroy, to lose",
@@ -1378,7 +1490,17 @@
     "L31561e1ae9": {
       "short": "to perish",
       "more": "It renders Greek ἀπόλλυμαι: гладомь гꙑблѭ, \"I perish with hunger\" ([Luke 15:17](read:LUKE.15.17@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. гꙑбати, гꙑбнѫти, p. 281 (archive.org, full text)",
+          "The data: Luke 15:17 in Marianus: гладомь гꙑблѭ beside λιμῷ ἀπόλλυμαι",
+          "King James Version (ebible.org text), Luke 15:17"
+        ],
+        "date": "2026-12-24",
+        "hash": "bc3bf9a8be2cef18"
+      }
     },
     "L315d482797": {
       "short": "like, as",
@@ -1443,9 +1565,14 @@
         "hash": "a0639ef3061a29e8"
       }
     },
+    "L32d62f3efd": {
+      "short": "to burn",
+      "more": "It renders the passive of Greek καίω, \"to kindle\": онъ бѣ свѣтильникъ горѧ и свьтѧ, \"He was a burning and a shining light\" ([John 5:35](read:JOHN.5.35@marianus)).",
+      "status": "draft"
+    },
     "L330bd9a72f": {
       "short": "to ask, to ask for",
-      "more": "It renders Greek αἰτέω. What is asked for is often in the genitive, and the one asked stands after оу: егоже колижъдо просиши оу бога, \"whatsoever thou wilt ask of God\" ([John 11:22](read:JOHN.11.22@marianus)).",
+      "more": "It renders Greek αἰτέω. What is asked for is often in the genitive, and the one asked stands after оу or отъ: егоже колижъдо просиши оу бога, \"whatsoever thou wilt ask of God\" ([John 11:22](read:JOHN.11.22@marianus)).",
       "status": "draft"
     },
     "L33488df6ca": {
@@ -1529,6 +1656,11 @@
         "date": "2026-12-22",
         "hash": "7efd82e59584d977"
       }
+    },
+    "L36f40d52b5": {
+      "short": "to break",
+      "more": "It renders Greek κλάω, said of bread: прѣломи и дастъ имъ, \"brake [it], and gave unto them\" ([Luke 22:19](read:LUKE.22.19@marianus)).",
+      "status": "draft"
     },
     "L382524e327": {
       "short": "behold, lo",
@@ -1751,7 +1883,18 @@
     "L3fecf31b00": {
       "short": "ring",
       "more": "It stands once in these texts, for Greek δακτύλιος: дадите пръстень на рѫкѫ его, \"put a ring on his hand\" ([Luke 15:22](read:LUKE.15.22@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. прьстень, p. 323 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. прьстень (archive.org, full text)",
+          "The data: Luke 15:22 in Marianus: дадите пръстень на рѫкѫ его beside δακτύλιον; its only use in the data",
+          "King James Version (ebible.org text), Luke 15:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "9fd2cde506eaec6e"
+      }
     },
     "L409cbd913b": {
       "short": "as, like",
@@ -1975,6 +2118,11 @@
         "hash": "723c24e421b1c5d5"
       }
     },
+    "L43d453265f": {
+      "short": "to vanish, to fail",
+      "more": "In the Psalms it renders Greek ἐκλείπω, \"to fail\": ичезѫ ꙗко дъимъ дьни мои, \"my days have vanished like smoke\" ([Psalm 101:4](read:PS.101.4@psal-sin)). In Luke 24:31 it is said of Jesus, whom the two can no longer see.",
+      "status": "draft"
+    },
     "L44ba6cb412": {
       "short": "a hundred",
       "more": "It renders Greek ἑκατόν: ово съто, \"some an hundredfold\" ([Matthew 13:8](read:MATT.13.8@marianus)).",
@@ -2171,7 +2319,17 @@
     "L4916fe0560": {
       "short": "Jew",
       "more": "It renders Greek Ἰουδαῖος: ръпътаахѫ же июдеи о немь, \"The Jews then murmured at him\" ([John 6:41](read:JOHN.6.41@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. июдеи, p. 294 (archive.org, full text)",
+          "The data: John 6:41 in Marianus: ръпътаахѫ же июдеи о немь beside Ἰουδαῖοι",
+          "King James Version (ebible.org text), John 6:41"
+        ],
+        "date": "2026-12-24",
+        "hash": "da022e5b11133f7c"
+      }
     },
     "L492857562e": {
       "short": "to fill, to satisfy",
@@ -2346,12 +2504,32 @@
     "L4d50414076": {
       "short": "very, greatly",
       "more": "It renders Greek λίαν and σφόδρα: бѣ бо богатъ ѕѣло, \"for he was very rich\" ([Luke 18:23](read:LUKE.18.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. ѕѣло, p. 289 (archive.org, full text)",
+          "The data: Luke 18:23 in Marianus: бѣ бо богатъ ѕѣло beside σφόδρα; λίαν beside other uses",
+          "King James Version (ebible.org text), Luke 18:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "4204ca7aceccca6c"
+      }
     },
     "L4decd8ed2b": {
       "short": "fatted",
       "more": "It renders Greek σιτευτός and σιτιστός: телецъ оупитѣнꙑ, \"the fatted calf\" ([Luke 15:27](read:LUKE.15.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. питѣти, оупитѣти, p. 314 (archive.org, full text)",
+          "The data: Luke 15:27 in Marianus: телецъ оупитѣнꙑ beside σιτευτόν; σιτιστός beside the other use",
+          "King James Version (ebible.org text), Luke 15:27"
+        ],
+        "date": "2026-12-24",
+        "hash": "49682ba625f913e1"
+      }
     },
     "L4e64321de4": {
       "short": "(makes a question)",
@@ -2713,6 +2891,11 @@
         "hash": "fa5f3a504a4f7e84"
       }
     },
+    "L5bf10ce815": {
+      "short": "to hold, to keep",
+      "more": "It renders Greek κρατέω and κατέχω: послѣдьнее мѣсто дръжати, \"to take the lowest room\" ([Luke 14:9](read:LUKE.14.9@marianus)), and слово дръжѧтъ, \"keep [it]\", said of the word ([Luke 8:15](read:LUKE.8.15@marianus)).",
+      "status": "draft"
+    },
     "L5c59f30e8e": {
       "short": "him, her, it, them",
       "more": "It renders the cases of Greek αὐτός: емоу, \"to him\", его, \"him\" or \"his\". It has no nominative of its own; онъ and тъ stand for \"he\". After a preposition its forms begin with н: къ немоу, \"unto him\" ([Luke 11:5](read:LUKE.11.5@marianus)).",
@@ -2856,6 +3039,11 @@
         "hash": "f42b5c141cf80922"
       }
     },
+    "L61d5a25455": {
+      "short": "judgement, condemnation",
+      "more": "It mostly renders Greek κρίμα: въ томьжде осѫждении еси, \"thou art in the same condemnation\" ([Luke 23:40](read:LUKE.23.40@marianus)), and приимѫтъ лише осѫждение, \"these shall receive greater damnation\" ([Mark 12:40](read:MARK.12.40@marianus)).",
+      "status": "draft"
+    },
     "L62c591c32b": {
       "short": "evil; the evil one, the devil",
       "more": "It renders Greek ὁ πονηρός and ὁ διάβολος: да съблюдеши ѩ отъ неприꙗзни, \"that thou shouldest keep them from the evil\" ([John 17:15](read:JOHN.17.15@marianus)).",
@@ -2900,6 +3088,11 @@
         "date": "2026-12-22",
         "hash": "859afb834fd36cc4"
       }
+    },
+    "L63da77c987": {
+      "short": "we two",
+      "more": "The dual of \"we\". Greek has only a plural here: сь естъ сꙑнъ наю, \"this is our son\", say two parents ([John 9:20](read:JOHN.9.20@marianus)), and чѧдо что сътвори нама тако, \"Son, why hast thou thus dealt with us?\" ([Luke 2:48](read:LUKE.2.48@marianus)).",
+      "status": "draft"
     },
     "L64172491a5": {
       "short": "from afar, afar off",
@@ -3088,6 +3281,11 @@
         "hash": "8308cd687fe1936a"
       }
     },
+    "L674e38e980": {
+      "short": "to suffer",
+      "more": "It renders Greek πάσχω: мъного пострадати, \"suffer many things\" ([Mark 8:31](read:MARK.8.31@marianus)), and тако пострадашѧ, \"they suffered such things\" ([Luke 13:2](read:LUKE.13.2@marianus)).",
+      "status": "draft"
+    },
     "L679f2309a4": {
       "short": "to leave; to forgive, to let",
       "more": "It renders Greek ἀφίημι: остави намъ грѣхꙑ нашѧ, \"forgive us our sins\" ([Luke 11:4](read:LUKE.11.4@marianus)), and καταλείπω, \"to leave behind\".",
@@ -3103,6 +3301,11 @@
         "date": "2026-12-22",
         "hash": "761c3ece1d62c278"
       }
+    },
+    "L685415b68d": {
+      "short": "to perceive, to notice, to know",
+      "more": "It renders Greek γιγνώσκω, \"to know\", and κατανοέω, \"to notice\": азъ бо чюхъ силѫ ишедъшю из мене, \"for I perceive that virtue is gone out of me\" ([Luke 8:46](read:LUKE.8.46@marianus)), and не чюеши, \"perceivest not\" ([Luke 6:41](read:LUKE.6.41@marianus)).",
+      "status": "draft"
     },
     "L68f1d6df28": {
       "short": "to gladden; with сѧ, to be merry",
@@ -3145,7 +3348,17 @@
     "L6ad91daa70": {
       "short": "to bring out",
       "more": "It stands once in these texts, for Greek ἐκφέρω: изнесѣте одеждѫ пръвѫѭ, \"Bring forth the best robe\" ([Luke 15:22](read:LUKE.15.22@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. изнести, under нести, p. 307 (archive.org, full text)",
+          "The data: Luke 15:22 in Marianus: изнесѣте одеждѫ пръвѫѭ beside ἐξενέγκατε; its only use in the data",
+          "King James Version (ebible.org text), Luke 15:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "87b576a72069546c"
+      }
     },
     "L6c75a91f4e": {
       "short": "my, mine",
@@ -3291,7 +3504,18 @@
     "L6f76d8137e": {
       "short": "to sin",
       "more": "It renders Greek ἁμαρτάνω: къто съгрѣши, \"who did sin\" ([John 9:2](read:JOHN.9.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. съгрѣшити, p. 335 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. съгрѣшити (archive.org, full text)",
+          "The data: John 9:2 in Marianus: къто съгрѣши beside ἥμαρτεν",
+          "King James Version (ebible.org text), John 9:2"
+        ],
+        "date": "2026-12-24",
+        "hash": "4b15e8927d37e4ac"
+      }
     },
     "L7008d5b8a6": {
       "short": "to kill",
@@ -3483,6 +3707,11 @@
         "hash": "3cc5bde6931ce5fa"
       }
     },
+    "L7582f4e2de": {
+      "short": "to be far off, to be distant",
+      "more": "Word for word \"to stand away\", for Greek ἀπέχω: сръдьце ихъ далече отъстоитъ от мене, \"their heart is far from me\" ([Matthew 15:8](read:MATT.15.8@marianus)).",
+      "status": "draft"
+    },
     "L7601b9c11e": {
       "short": "friend",
       "more": "It renders Greek φίλος: лазаръ дроугъ нашъ оусъпе, \"Our friend Lazarus sleepeth\" ([John 11:11](read:JOHN.11.11@marianus)).",
@@ -3512,6 +3741,11 @@
         "date": "2026-12-22",
         "hash": "44b1d85c47f95961"
       }
+    },
+    "L77f45262ff": {
+      "short": "with сѧ, to happen, to turn out",
+      "more": "It renders Greek συμβαίνω and other verbs: приключитъ же сѧ вамъ въ съвѣдѣтельство, \"And it shall turn to you for a testimony\" ([Luke 21:13](read:LUKE.21.13@marianus)). не приключитъ сѧ is \"agreeth not\", said of a patch on a coat ([Luke 5:36](read:LUKE.5.36@marianus)).",
+      "status": "draft"
     },
     "L7927e327a2": {
       "short": "sabbath; week",
@@ -3624,6 +3858,11 @@
     "L7abab36714": {
       "short": "to call, to name",
       "more": "It renders Greek καλέω and λέγω: тома нарицаемꙑ близнецъ, \"Thomas, which is called Didymus\" ([John 11:16](read:JOHN.11.16@marianus)). It is the imperfective partner of нарещи.",
+      "status": "draft"
+    },
+    "L7b44de47f2": {
+      "short": "O (calling out to someone)",
+      "more": "It renders Greek ὦ, and the name that follows is mostly in the vocative: Ѡ жено вельꙗ естъ вѣра твоꙗ, \"O woman, great [is] thy faith\" ([Matthew 15:28](read:MATT.15.28@marianus)), and ѡ роде невѣрънь, \"O faithless generation\" ([Mark 9:19](read:MARK.9.19@marianus)).",
       "status": "draft"
     },
     "L7bb3cf1fd2": {
@@ -3799,7 +4038,18 @@
     "L82d01c4e67": {
       "short": "to fall on",
       "more": "It renders Greek ἐπιπίπτω: нападе на вꙑѭ его, \"fell on his neck\" ([Luke 15:20](read:LUKE.15.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. напасти, p. 314 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. напасти, падѫ (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: нападе на вꙑѭ его beside ἐπέπεσεν",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "b6592e0afc00d640"
+      }
     },
     "L84c84a0214": {
       "short": "in, on; into",
@@ -3820,7 +4070,17 @@
     "L85052885df": {
       "short": "how many, how much",
       "more": "It renders Greek πόσος. What is counted is in the genitive: колико имате хлѣбъ, \"How many loaves have ye?\" ([Mark 8:5](read:MARK.8.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. колико, p. 296 (archive.org, full text)",
+          "The data: Mark 8:5 in Marianus: колико имате хлѣбъ beside πόσους, with хлѣбъ a genitive plural",
+          "King James Version (ebible.org text), Mark 8:5"
+        ],
+        "date": "2026-12-24",
+        "hash": "efec43d50400dee9"
+      }
     },
     "L8592cc970d": {
       "short": "debtor",
@@ -3885,6 +4145,16 @@
         "hash": "e91456d9b9891f13"
       }
     },
+    "L8926d12ad0": {
+      "short": "over, above, upon",
+      "more": "It renders Greek ἐπί, ὑπέρ and ἐπάνω. It takes the instrumental for a place, and the accusative for a movement, as in надъ мъногꙑ тѧ поставлѭ, \"I will make thee ruler over many things\" ([Matthew 25:23](read:MATT.25.23@marianus)). надъ вьсѣми сими is \"beside all this\" ([Luke 16:26](read:LUKE.16.26@marianus)).",
+      "status": "draft"
+    },
+    "L89aaef729f": {
+      "short": "village, town",
+      "more": "A feminine noun that renders Greek κώμη: идѣта вь весь, \"Go your way into the village\" ([Mark 11:2](read:MARK.11.2@marianus)), and сквозѣ вьси, \"through the towns\" ([Luke 9:6](read:LUKE.9.6@marianus)). Some of its forms look like those of вьсь, \"all\".",
+      "status": "draft"
+    },
     "L89fa2b882c": {
       "short": "more, rather",
       "more": "It renders Greek μᾶλλον: паче славѫ чловѣчьскѫ, \"the praise of men more\" ([John 12:43](read:JOHN.12.43@marianus)). With a genitive it is \"more than\".",
@@ -3902,7 +4172,18 @@
     "L8a1b4f52b1": {
       "short": "hired servant",
       "more": "It renders Greek μίσθιος and μισθωτός: ꙗко единого отъ наимъникъ твоихъ, \"as one of thy hired servants\" ([Luke 15:19](read:LUKE.15.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. наимьникъ, p. 305 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. наимьникъ (archive.org, full text)",
+          "The data: Luke 15:19 in Marianus: ꙗко единого отъ наимъникъ твоихъ beside μισθίων; μισθωτός beside other uses",
+          "King James Version (ebible.org text), Luke 15:19"
+        ],
+        "date": "2026-12-24",
+        "hash": "753a506554b8c6da"
+      }
     },
     "L8a535806d6": {
       "short": "to divide, to share out",
@@ -3953,7 +4234,17 @@
     "L8b5d6cda02": {
       "short": "to go out, to come out",
       "more": "It renders Greek ἐκπορεύομαι and ἐξέρχομαι: иже отъ отъца исходитъ, \"which proceedeth from the Father\" ([John 15:26](read:JOHN.15.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. исходити, under ходити, p. 345 (archive.org, full text)",
+          "The data: John 15:26 in Marianus: иже отъ отъца исходитъ beside ἐκπορεύεται; ἐξέρχομαι in Luke 4:36 and 6:19",
+          "King James Version (ebible.org text), John 15:26"
+        ],
+        "date": "2026-12-24",
+        "hash": "ba0ac7650bb7dd5c"
+      }
     },
     "L8b6474fdcb": {
       "short": "that; he, that one",
@@ -4076,6 +4367,11 @@
         "date": "2026-12-18",
         "hash": "638fdb1cfeed1ffb"
       }
+    },
+    "L8eed5c4c3a": {
+      "short": "which, what; of what kind",
+      "more": "It renders Greek ποῖος, \"what kind of\", and τίς, \"which\": коеѭ властиѭ си творѭ, \"by what authority I do these things\" ([Matthew 21:24](read:MATT.21.24@marianus)), and кꙑ чловѣкъ отъ васъ, \"What man of you\" ([Luke 15:4](read:LUKE.15.4@marianus)).",
+      "status": "draft"
     },
     "L8f31d21e24": {
       "short": "to understand, to know",
@@ -4964,7 +5260,17 @@
     "Lb37950f061": {
       "short": "clothing, a garment",
       "more": "It renders Greek ἔνδυμα and στολή: одеждѫ пръвѫѭ, \"the best robe\" ([Luke 15:22](read:LUKE.15.22@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. одежда, p. 310 (archive.org, full text)",
+          "The data: Luke 15:22 in Marianus: одеждѫ пръвѫѭ beside στολήν; ἔνδυμα beside other uses",
+          "King James Version (ebible.org text), Luke 15:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "673fa11a2246a1be"
+      }
     },
     "Lb7ca2bd9d8": {
       "short": "other, remaining, the rest",
@@ -5015,6 +5321,11 @@
         "date": "2026-12-22",
         "hash": "a438a2c6f9ccb691"
       }
+    },
+    "Lb92115f7dc": {
+      "short": "to tell, to make known",
+      "more": "It renders several Greek verbs for telling, such as διηγέομαι: повѣдаи елико ти сътвори богъ, \"shew how great things God hath done unto thee\" ([Luke 8:39](read:LUKE.8.39@marianus)).",
+      "status": "draft"
     },
     "Lb9269e4bf1": {
       "short": "to seek",
@@ -5157,6 +5468,11 @@
         "date": "2026-12-22",
         "hash": "74a9149d7ebfcae0"
       }
+    },
+    "Lbf2f71c95f": {
+      "short": "with сѧ, to reason together, to dispute",
+      "more": "It mostly renders Greek συζητέω: сътѧѕаете сѧ междю собоѭ, \"Do ye enquire among yourselves\" ([John 16:19](read:JOHN.16.19@marianus)), and сътѧзати сѧ съ нимь, \"to question with him\" ([Mark 8:11](read:MARK.8.11@marianus)).",
+      "status": "draft"
     },
     "Lbf57c64af3": {
       "short": "lamb",
@@ -5533,6 +5849,11 @@
         "hash": "3e81b91816e731cb"
       }
     },
+    "Lcd75ca9cac": {
+      "short": "to open",
+      "more": "It mostly renders Greek ἀνοίγω: кто емоу отвръзе очи, \"who hath opened his eyes\" ([John 9:21](read:JOHN.9.21@marianus)), and тлъкѫштоумоу отвръзетъ сѧ, \"to him that knocketh it shall be opened\" ([Matthew 7:8](read:MATT.7.8@zogr)).",
+      "status": "draft"
+    },
     "Lcd989af591": {
       "short": "parent",
       "more": "It renders Greek γονεύς. In this app's old texts it is always dual or plural, \"parents\": отъвѣштасте же имъ родителѣ его, \"His parents answered them\" ([John 9:20](read:JOHN.9.20@marianus)).",
@@ -5631,6 +5952,11 @@
         "hash": "c60859661d7990d8"
       }
     },
+    "Ld0af88d9f0": {
+      "short": "man of Nazareth",
+      "more": "It renders Greek Ναζαρηνός and Ναζωραῖος: исоусъ назарѣнинъ мимоходитъ, \"Jesus of Nazareth passeth by\" ([Luke 18:37](read:LUKE.18.37@marianus)).",
+      "status": "draft"
+    },
     "Ld13a492901": {
       "short": "world",
       "more": "It renders Greek κόσμος: азъ есмъ свѣтъ мироу, \"I am the light of the world\" ([John 8:12](read:JOHN.8.12@marianus)). Another word of the same form means \"peace\".",
@@ -5676,6 +6002,16 @@
         "date": "2026-12-23",
         "hash": "90f98ee8b571f0bf"
       }
+    },
+    "Ld29ff405b8": {
+      "short": "evening",
+      "more": "It mostly renders Greek ὀψία: вечероу бꙑвъшоу, \"when the even was come\" ([Mark 4:35](read:MARK.4.35@marianus)).",
+      "status": "draft"
+    },
+    "Ld2deedf587": {
+      "short": "to lie down; to sit down to eat",
+      "more": "It renders Greek ἀναπίπτω and ἀνακλίνω. People lay on their side at a meal, so English has \"sit\": възлеже пакꙑ, \"was set down again\" ([John 13:12](read:JOHN.13.12@marianus)), and вьзлещи на трѣвѣ, \"to sit down on the grass\" ([Matthew 14:19](read:MATT.14.19@marianus)).",
+      "status": "draft"
     },
     "Ld3049f5c75": {
       "short": "fed up, fatted",
@@ -5981,12 +6317,32 @@
     "Lda365d283b": {
       "short": "already, now; with не, no more",
       "more": "It renders Greek ἤδη, and with не it renders οὐκέτι: юже нѣсмъ достоинъ, \"am no more worthy\" ([Luke 15:19](read:LUKE.15.19@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. оуже, p. 341 (archive.org, full text)",
+          "The data: Luke 15:19 in Marianus: юже нѣсмъ достоинъ beside οὐκέτι; ἤδη beside it in the uses without не",
+          "King James Version (ebible.org text), Luke 15:19"
+        ],
+        "date": "2026-12-24",
+        "hash": "05b736d06eda2073"
+      }
     },
     "Ldb0f21c9b4": {
       "short": "an object of pity",
       "more": "With бꙑти it renders Greek σπλαγχνίζομαι, \"to have compassion\". The one pitied is милъ, and the one who pities is in the dative: милъ емоу бꙑстъ, he \"had compassion\" on him ([Luke 15:20](read:LUKE.15.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. милъ, p. 301 (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: милъ емоу бꙑстъ beside ἐσπλαγχνίσθη; the same construction in Mark 6:34 and 8:2",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "324b6f5a13e41a80"
+      }
     },
     "Ldbbd854ae2": {
       "short": "kid, young goat",
@@ -6008,9 +6364,19 @@
         "hash": "fd9f59fa3cf3e111"
       }
     },
+    "Ldca0746955": {
+      "short": "prince, ruler; a lord",
+      "more": "It mostly renders Greek ἄρχων, \"ruler\": кънѧѕъ мира сего, \"the prince of this world\" ([John 12:31](read:JOHN.12.31@marianus)). In Luke 12:58 it is a \"magistrate\", and in Mark 6:21 кънѧѕемъ своимъ is \"to his lords\".",
+      "status": "draft"
+    },
     "Ldd1cafe2d8": {
       "short": "harlot",
       "more": "It renders Greek πόρνη: мꙑтаре и любодѣицѧ, \"the publicans and the harlots\" ([Matthew 21:31](read:MATT.21.31@marianus)).",
+      "status": "draft"
+    },
+    "Lddd84f8a3e": {
+      "short": "appearing, showing; a vision",
+      "more": "Built on ꙗв-, the stem of the verb \"to show\": до дьне авлениꙗ своего, \"till the day of his shewing\" ([Luke 1:80](read:LUKE.1.80@marianus)). In Luke 24:23 it renders Greek ὀπτασία, a \"vision\" of angels.",
       "status": "draft"
     },
     "Lde6a336d65": {
@@ -6027,6 +6393,11 @@
         "date": "2026-12-22",
         "hash": "1c6fc08fcd4b86ab"
       }
+    },
+    "Ldf96983746": {
+      "short": "writing, book, scripture (plural only)",
+      "more": "It renders Greek γραφή, \"scripture\", and βιβλίον, \"book\": не могѫтъ сѧ кьнигꙑ разорити, \"the scripture cannot be broken\" ([John 10:35](read:JOHN.10.35@marianus)), and въ кънигахъ словесъ, \"in the book of the words\" ([Luke 3:4](read:LUKE.3.4@marianus)). The word is plural even where English has one book.",
+      "status": "draft"
     },
     "Le1316b99c9": {
       "short": "with сѧ, to be rich",
@@ -6091,7 +6462,18 @@
     "Le2b040eba5": {
       "short": "to kill, to slaughter",
       "more": "It renders Greek θύω, and is said of the calf: заколите, \"kill it\" ([Luke 15:23](read:LUKE.15.23@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. заклати, under клати, p. 295 (archive.org, full text)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. заклати, колѭ (archive.org, full text)",
+          "The data: Luke 15:23 in Marianus: заколите beside θύσατε; the calf is the object also in Luke 15:27 and 15:30",
+          "King James Version (ebible.org text), Luke 15:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "afd568d3d37df347"
+      }
     },
     "Le36716e197": {
       "short": "garment; plural, clothes",
@@ -6158,7 +6540,17 @@
     "Le4a91ce984": {
       "short": "to be lost, to perish",
       "more": "It renders Greek ἀπόλλυμαι: изгꙑблъ бѣ и обрѣте сѧ, \"was lost, and is found\" ([Luke 15:24](read:LUKE.15.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. изгꙑбнѫти, under гꙑбнѫти, p. 281 (archive.org, full text)",
+          "The data: Luke 15:24 in Marianus: изгꙑблъ бѣ и обрѣте сѧ beside ἀπολωλὼς ἦν",
+          "King James Version (ebible.org text), Luke 15:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "f8cb5c84e361ccd2"
+      }
     },
     "Le4b508ea16": {
       "short": "one; only, alone",
@@ -6291,7 +6683,7 @@
     },
     "Le9fc13786a": {
       "short": "to put on, to clothe",
-      "more": "It renders Greek ἐνδύω and περιβάλλω. The garment stands after въ in the accusative: облѣшѧ и въ ризꙑ своѩ, \"put his own clothes on him\" ([Mark 15:20](read:MARK.15.20@marianus)).",
+      "more": "It renders Greek ἐνδύω and περιβάλλω. The garment mostly stands after въ in the accusative: облѣшѧ и въ ризꙑ своѩ, \"put his own clothes on him\" ([Mark 15:20](read:MARK.15.20@marianus)).",
       "status": "draft"
     },
     "Leaf74cc281": {
@@ -6499,10 +6891,25 @@
         "hash": "f7c12cca5bf42178"
       }
     },
+    "Lf295e351e0": {
+      "short": "third",
+      "more": "It renders Greek τρίτος: въ третии день, \"the third day\" ([John 2:1](read:JOHN.2.1@marianus)).",
+      "status": "draft"
+    },
     "Lf31d049e3b": {
       "short": "yet, still",
       "more": "It renders Greek ἔτι: еще же емоу далече сѫштю, \"when he was yet a great way off\" ([Luke 15:20](read:LUKE.15.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. ѥще, p. 350 (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: еще же емоу далече сѫштю beside ἔτι",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "543e7577800ca12b"
+      }
     },
     "Lf372e638af": {
       "short": "to deliver, to rescue",
@@ -6626,6 +7033,11 @@
         "hash": "c9820f60f4079154"
       }
     },
+    "Lf582fbcc6e": {
+      "short": "hour, time",
+      "more": "It renders Greek ὥρα: приде часъ, \"the hour is come\" ([Mark 14:41](read:MARK.14.41@marianus)), and отъ того часа, \"from that hour\" ([John 19:27](read:JOHN.19.27@marianus)). въ тъ часъ is \"in that instant\" ([Luke 2:38](read:LUKE.2.38@marianus)).",
+      "status": "draft"
+    },
     "Lf5913f4d0c": {
       "short": "to die",
       "more": "It renders Greek ἀποθνῄσκω: лазаръ оумьрѣтъ, \"Lazarus is dead\" ([John 11:14](read:JOHN.11.14@marianus)).",
@@ -6693,7 +7105,17 @@
     "Lf81897bc01": {
       "short": "calf",
       "more": "It renders Greek μόσχος: телецъ оупитѣнꙑ, \"the fatted calf\" ([Luke 15:27](read:LUKE.15.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. тельць, p. 339 (archive.org, full text)",
+          "The data: Luke 15:27 in Marianus: телецъ оупитѣнꙑ beside μόσχον",
+          "King James Version (ebible.org text), Luke 15:27"
+        ],
+        "date": "2026-12-24",
+        "hash": "4b54f98481a2d417"
+      }
     },
     "Lf8cafb3243": {
       "short": "to praise",
@@ -6711,6 +7133,11 @@
         "date": "2026-12-22",
         "hash": "f8ad485fa17498cc"
       }
+    },
+    "Lf966407d22": {
+      "short": "to bend, to incline",
+      "more": "It renders Greek κλίνω: Приклони ко мънѣ оухо твое, \"Incline thine ear to me\" ([Psalm 30:3](read:PS.30.3@psal-sin)). Today's text of Luke 24:29 has it with сѧ, of a day that is nearly over.",
+      "status": "draft"
     },
     "Lf98e2bb43c": {
       "short": "to stand, to come and stand",
@@ -6755,7 +7182,17 @@
     "Lfb0c007999": {
       "short": "shoe, sandal",
       "more": "It renders Greek ὑπόδημα: ремень сапогоу его, his \"shoe's latchet\" ([John 1:27](read:JOHN.1.27@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. сапогъ, p. 329 (archive.org, full text)",
+          "The data: John 1:27 in Marianus: ремень сапогоу его beside ὑποδήματος",
+          "King James Version (ebible.org text), John 1:27"
+        ],
+        "date": "2026-12-24",
+        "hash": "0e5be606fd8fe8e3"
+      }
     },
     "Lfbe229c677": {
       "short": "sinner",

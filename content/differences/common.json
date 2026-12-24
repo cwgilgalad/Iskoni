@@ -939,20 +939,53 @@
       "t": "sound",
       "text": "The same word. Today's text leaves out the ъ at its end and puts the mark ̾, the erok, in its place.",
       "story": "marks",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (the erok stands in place of ъ) (azbyka.ru)",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблица 2, 11, and the table on ъ (the mark in its place) (azbyka.ru)",
+          "The data: Luke 15:18 and 15:21 прѣдъ beside the same preposition with the mark; it is written so 156 times in today's text"
+        ],
+        "date": "2026-12-24",
+        "hash": "d30893f6080f7bbd"
+      }
     },
     "ago": {
       "t": "forms",
       "text": "The same form, the genitive, with two endings. The old -ого is the ending of pronouns, as in того, \"of that\". Today's -аго is the long ending of adjectives.",
       "more": "Today's text spells this ending two ways: -аго where the form stands for the object, and -агѡ where it is a true genitive.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 77 p. 97 (genitive -ого of тъ and ѥдинъ) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §57 (the genitive -агѡ and accusative -аго of the long adjectives, told apart in spelling) (azbyka.ru)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §62 (the declension of єдинъ) (azbyka.ru)",
+          "The data: Luke 15:19 единого beside -аго; today's text has -аго 156 times and -агѡ 190 times"
+        ],
+        "date": "2026-12-24",
+        "hash": "bc08ca52cf2249bd"
+      }
     },
     "already": {
       "t": "sound",
       "text": "The same word, \"already\", in two spellings. The old manuscripts have both юже and оуже. Today's text has only ᲂу҆жѐ, which writes ꙋ as ᲂу at the start of a word.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the old word for already is written with ю or with оу in Marianus (John 4:42 юже, Luke 14:17 оуже) and with оу in Zographensis (Mark 4:37); today's text has it 40 times, always with оу, and each of its 31 юже is the pronoun",
+          "Leskien, Handbuch (1922), Glossar s.v. оу, оуже, p. 341 (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. юже (the same word as уже) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), the section on the sounds at the start of a word (оуже beside юже) (full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §2 (оу at the start of a word) (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "e6317024fc3c08a6"
+      }
     },
     "siya": {
       "t": "forms",
@@ -965,6 +998,31 @@
       "t": "sound",
       "text": "The same form of \"all\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
       "story": "sounds",
+      "status": "draft"
+    },
+    "joined": {
+      "t": "marks",
+      "text": "The same words. The edition of the old text prints two words where today's text writes one, as in шесть десѧтъ, \"sixty\", today's шестьдесѧ́тъ.",
+      "more": "The old manuscripts seldom leave spaces between words, so where one word ends and the next begins is mostly the choice of the editors.",
+      "story": "manuscripts",
+      "status": "draft"
+    },
+    "ye": {
+      "t": "sound",
+      "text": "The same name, Jerusalem, written short in both texts. In full the old word has ѥ, a letter for ye, which today's text does not use: it writes е.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "tsyend": {
+      "t": "sound",
+      "text": "The same form, a plural in -ци. Today's text writes -цы, because ц had become hard in speech.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "ashete": {
+      "t": "forms",
+      "text": "The same form, the imperfect of \"they two\". The old form has two vowels together and the ending -шете, as in -аашете and -ѣашете; today's has one vowel and the ending -ста, as in -аста and -ѧста.",
+      "story": "recensions",
       "status": "draft"
     }
   }

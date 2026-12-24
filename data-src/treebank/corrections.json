@@ -246,5 +246,45 @@
   "to": "3siia----i",
   "note": "LUKE 15.28 не хотѣаше вънити, Greek οὐκ ἤθελεν εἰσελθεῖν: one person, the elder son; the plural would be хотѣахѫ",
   "reported": ""
+ },
+ {
+  "token": "marianus:604423",
+  "field": "morph",
+  "from": "2siia----i",
+  "to": "3siia----i",
+  "note": "LUKE 24.28 тъ творѣаше сѧ дале ити, Greek αὐτὸς προσεποιεῖτο: \"he\", the third person, is the subject",
+  "reported": ""
+ },
+ {
+  "token": "marianus:604433",
+  "field": "lemma",
+  "from": "облѣщи",
+  "to": "облещи",
+  "note": "LUKE 24.29 облѧѕи съ нама, Greek μεῖνον μεθ' ἡμῶν, \"Abide with us\": the imperative of облещи, облѧгѫ, \"to stay\", built like възлещи, възлѧгѫ; not облѣщи, облѣкѫ, \"to clothe\"",
+  "reported": ""
+ },
+ {
+  "token": "marianus:604452",
+  "field": "lemma",
+  "from": "облѣщи",
+  "to": "облещи",
+  "note": "LUKE 24.29 вьниде съ нима облешть, Greek τοῦ μεῖναι σὺν αὐτοῖς, \"to tarry with them\": the supine of облещи, \"to stay\", as облѧѕи earlier in the verse",
+  "reported": ""
+ },
+ {
+  "token": "psal-sin:3598780",
+  "field": "lemma",
+  "from": "облещи",
+  "to": "облꙑгати",
+  "note": "PS 108.4 облъигаахѫ мѩ, Greek ἐνδιέβαλλόν με, \"they falsely accused me\": the same verb as in verses 20 and 29 of this psalm, облъигаѭщиихъ, облъигаѭште, which the treebank tags облꙑгати",
+  "reported": ""
+ },
+ {
+  "token": "marianus:604559",
+  "field": "morph",
+  "from": "3d---mi--i",
+  "to": "3d---md--i",
+  "note": "LUKE 24.35 ꙗко сѧ позна има, Greek ὡς ἐγνώσθη αὐτοῖς: \"known to them\", the dative of the dual; the instrumental has the same letters",
+  "reported": ""
  }
 ]

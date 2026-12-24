@@ -1522,7 +1522,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:17 unit's pairs beside the Marianus words, tags and Greek; word 2 accusative against an old locative, word 7 dative plural against an old genitive plural, word 11 nominative plural",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 (the reflexive pronoun) (azbyka.ru)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§34-36 (plural endings; nominative plural хлѣбы, §35, 3) (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "e7d622188a51dff4"
+      }
     },
     "LUKE 15.18": {
       "pairs": [
@@ -1739,7 +1749,16 @@
           "m": "2s---qi--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:18 unit's pairs beside the Marianus words, tags and Greek; every word has the old word's entry and grammar; words 2 and 7 are presents in 1st person singular, word 10 an aorist",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §86 (aorist in -хъ) (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "8b502ab478d65e32"
+      }
     },
     "LUKE 15.19": {
       "pairs": [
@@ -1941,7 +1960,16 @@
           "m": "2p---qg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:19 unit's pairs beside the Marianus words, tags and Greek; word 1 is an added and; word 11 is the genitive used as the object; word 13 genitive plural",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §62 (the declension of єдинъ) (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "7c46150f928baa90"
+      }
     },
     "LUKE 15.20": {
       "pairs": [
@@ -2340,7 +2368,16 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:20 unit's pairs beside the Marianus words, tags and Greek; words 13 and 28 have the genitive used as the object, tagged as in the checked unit John 1:12; word 11 dative of the participle; word 24 accusative",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 (accusative єго) and §98 (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "157e0ee201e46bf0"
+      }
     },
     "LUKE 15.21": {
       "pairs": [
@@ -2598,7 +2635,16 @@
           "m": "2s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:21 unit's pairs beside the Marianus words, tags and Greek; word 12 is an added and; the rest has the old word's entry and grammar",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §86 (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "b5b92bb76404f1cb"
+      }
     },
     "LUKE 15.22": {
       "pairs": [
@@ -2913,7 +2959,16 @@
           "m": "-d---fa--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:22 unit's pairs beside the Marianus words, tags and Greek; words 7, 11 and 14 imperatives in 2nd person plural; 6 dative plural; 20 accusative plural; 22 accusative dual",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §93 and §36 (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "b7a0beb684c27e16"
+      }
     },
     "LUKE 15.23": {
       "pairs": [
@@ -3037,7 +3092,7 @@
         "LUKE.15.23:8": {
           "l": "L68f1d6df28",
           "p": "V-",
-          "m": "1ppia----i"
+          "m": "1ppma----i"
         }
       },
       "status": "draft"
@@ -3271,7 +3326,16 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the Luke 15:24 unit's pairs beside the Marianus words, tags and Greek; words 6 and 11 tagged aorist, as in all 16 today's units that have the word; word 9 an added and; word 15 aorist, 3rd person plural",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81 (this form of быти given as the imperfective aorist) and §86 (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "a159a24cf8c5d150"
+      }
     },
     "LUKE 15.25": {
       "pairs": [

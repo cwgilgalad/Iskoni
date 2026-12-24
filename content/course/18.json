@@ -1,0 +1,1016 @@
+{
+  "schema": 1,
+  "n": 18,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "\"…while they communed together and reasoned, Jesus himself drew near…\" Two people do one thing, and someone else does the other. The old text puts the first part in the dative: the ones who act, and the participle that goes with them. This is called the **dative absolute**."
+      },
+      {
+        "p": "English says it with \"while\", \"as\" or \"when\". The old text needs no such word."
+      },
+      {
+        "h": "As they talked"
+      },
+      {
+        "example": {
+          "c": "LUKE 24",
+          "from": 15,
+          "ms": "marianus",
+          "mark": [
+            "marianus:604159",
+            "marianus:604160"
+          ]
+        },
+        "note": "има is \"them two\", the two disciples, and бесѣдоуѭштема is \"talking\". Both are in the dative and the dual: \"as they talked\". The main verb is идѣаше, \"he went\", and it is said of Jesus."
+      },
+      {
+        "p": "The participle is the one from Chapter 17 with another ending. It agrees with the ones who act in case, number and gender."
+      },
+      {
+        "table": {
+          "caption": "Participles in the dative",
+          "head": [
+            "",
+            "the pronoun",
+            "going",
+            "having gone in"
+          ],
+          "rows": [
+            [
+              "one man",
+              "емоу",
+              "идѫштю",
+              "въшедъшю"
+            ],
+            [
+              "one woman",
+              "еи",
+              "—",
+              "въшедъши"
+            ],
+            [
+              "two men",
+              "има",
+              "идѫщема",
+              "въшедъшема"
+            ],
+            [
+              "many men",
+              "имъ",
+              "идѫштемъ",
+              "въшедъшемъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular",
+                  "gender": "feminine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "dual",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "plural",
+                  "gender": "masculine"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L5c59f30e8e",
+                "grammar": {
+                  "person": "3rd person"
+                }
+              },
+              {
+                "l": "L6d5938f5b5",
+                "grammar": {
+                  "tense": "present",
+                  "mood": "participle"
+                }
+              },
+              {
+                "l": "L4877d396c7",
+                "grammar": {
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "So идѫштю емоу is \"as he went\", and въшедъшю емоу is \"when he had gone in\". The present participle goes along with the main verb. The past participle mostly comes before it. (The щ of идѫщема is another way to write -шт-.)"
+      },
+      {
+        "example": {
+          "c": "MARK 6",
+          "from": 54,
+          "ms": "marianus",
+          "mark": [
+            "marianus:543093",
+            "marianus:543095"
+          ]
+        },
+        "note": "Two groups are \"they\" here. имъ is those who came out of the ship. The people who knew him are in the verb, познашѧ."
+      },
+      {
+        "h": "When the evening came"
+      },
+      {
+        "p": "A time of day can have a participle too. The usual one is бꙑвъшоу, \"having come to be\". It is also written бꙑвъшю."
+      },
+      {
+        "example": {
+          "c": "MARK 14",
+          "from": 17,
+          "ms": "marianus",
+          "mark": [
+            "marianus:549161",
+            "marianus:549162"
+          ]
+        },
+        "note": "Word for word, \"evening having come to be\". No person acts here. вечероу is in the dative, and the participle with it."
+      },
+      {
+        "h": "They found them gathered"
+      },
+      {
+        "p": "A participle can also go with the object, in the accusative. It says how someone was found, seen or heard."
+      },
+      {
+        "example": {
+          "c": "LUKE 24",
+          "from": 33,
+          "to": 34,
+          "ms": "marianus",
+          "mark": [
+            "marianus:604524"
+          ]
+        },
+        "note": "The two find the eleven, so the eleven are the object. съвъкоуплъшѧ сѧ, \"gathered together\", is accusative and plural. So is the first word of verse 34, \"saying\". The English could mean that the two are speaking. The accusative shows that it is the eleven."
+      },
+      {
+        "p": "The nominative for many women has the same ending. In verse 23 обрѣтъшѧ, \"having found\", and видѣвъшѧ, \"having seen\", speak of the women, who are the ones acting."
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "горѧ бѣ in verse 32 is two words for one idea, \"was burning\". A present participle with \"was\" says that something was going on.",
+          "A long form can stand for a phrase with \"which\". In verse 14 приключьшиихъ сѧ is \"which had happened\", and in verse 18 бꙑвъшиихъ is \"which are come to pass\".",
+          "Luke 15:20 has a dative absolute too: емоу далече сѫштю, \"when he was yet a great way off\". It is the son who is far away, and the father who sees him.",
+          "Not every participle in the dative is a dative absolute. In Matthew 5:42 просѧштоумоу is \"to him that asketh\", the one who is to be given something.",
+          "Two disciples are on the road, so look for the dual. In the aorist \"they two\" have -сте, as in рѣсте, \"they said\". In the imperfect they have -ашете, as in бесѣдоваашете, \"they talked\".",
+          "Verse 15 has и before самъ исоусъ, as the Greek has καὶ. English leaves it out."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 24",
+      "from": 13,
+      "to": 35,
+      "ms": "marianus",
+      "text": "Verse 15 has two acts at once: some are talking and reasoning, and someone draws near. Who is talking, and in what case? Tap the pronoun and its two participles.",
+      "answers": [
+        "marianus:604159",
+        "marianus:604160",
+        "marianus:604162"
+      ],
+      "why": "има is \"them two\", the two disciples. It is in the dative, and so are бесѣдоуѭштема, \"talking\", and сътѧѕаѭштема сѧ, \"reasoning together\". All three are dual. The Greek has another pattern here, ἐν τῷ ὁμιλεῖν αὐτοὺς, \"in their talking\". Jesus is in the nominative, with приближь сѧ, \"having drawn near\".",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604126"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604133"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604146"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604159"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604169"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604179"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604325"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604335"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604461"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604466"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604472"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604494"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604513"
+    },
+    {
+      "c": "LUKE 24",
+      "t": "marianus:604524"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-loosing",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"And as they were loosing the colt…\" Tap the pronoun and the participle that say \"as they were loosing\".",
+      "show": {
+        "c": "LUKE 19",
+        "from": 33,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:599970",
+        "marianus:599972"
+      ],
+      "why": "отрѣшаѭштема is \"loosing\", and има is \"them two\". Both are in the dative and the dual. The owners, who speak, are in the nominative.",
+      "wrong": [
+        {
+          "t": "marianus:599979",
+          "why": "нима is dual and dative too, but it stands there because of къ: \"to them\"."
+        },
+        {
+          "t": "marianus:599982",
+          "why": "отрѣшаата is \"you two loose\", a present. It is in the question the owners ask."
+        }
+      ],
+      "other": "Look for a participle and a pronoun, both in the dative."
+    },
+    {
+      "id": "type-going",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"As he went\" is a dative absolute with емоу. Write the participle. \"They go\" is идѫтъ.",
+      "about": {
+        "l": "L6d5938f5b5",
+        "grammar": {
+          "case": "dative",
+          "number": "singular",
+          "gender": "masculine",
+          "tense": "present",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "идѫштю"
+      ],
+      "why": "-шт- takes the place of -тъ, and -ю is the dative for one man.",
+      "wrong": [
+        {
+          "text": "идꙑ",
+          "why": "That is the nominative, for the one who does the main act."
+        },
+        {
+          "text": "идѫштемъ",
+          "why": "That goes with имъ, \"as they went\"."
+        },
+        {
+          "text": "идѫщема",
+          "why": "That goes with има, \"as they two went\"."
+        }
+      ],
+      "other": "Put -штю where \"they go\" has -тъ."
+    },
+    {
+      "id": "type-gone-in",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"When they had gone in\" is a dative absolute with имъ. Write the participle. \"Having gone in\", said of one man, is въшедъ.",
+      "about": {
+        "l": "L4877d396c7",
+        "grammar": {
+          "case": "dative",
+          "number": "plural",
+          "gender": "masculine",
+          "tense": "past",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "въшедъшемъ"
+      ],
+      "why": "-ъш- marks the past participle, and -емъ is the dative for many.",
+      "wrong": [
+        {
+          "text": "въшедъшю",
+          "why": "That goes with емоу, \"when he had gone in\"."
+        },
+        {
+          "text": "въшедъшема",
+          "why": "That goes with има, \"when they two had gone in\"."
+        },
+        {
+          "text": "въшедъше",
+          "why": "That is the nominative for many."
+        }
+      ],
+      "other": "Add -шемъ to въшедъ."
+    },
+    {
+      "id": "grammar-evening",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And when even was come, the ship was in the midst of the sea…\" What form is бꙑвъшю?",
+      "show": {
+        "c": "MARK 6",
+        "from": 47,
+        "ms": "marianus",
+        "mark": [
+          "marianus:542966"
+        ]
+      },
+      "options": [
+        {
+          "text": "Past participle, dative singular masculine",
+          "grammar": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "It goes with вечероу, and the two are a dative absolute: \"evening having come to be\"."
+        },
+        {
+          "text": "Past participle, genitive singular masculine",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "The genitive would have -ша. вечероу is in the dative too."
+        },
+        {
+          "text": "Present participle, dative singular masculine",
+          "grammar": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "The present participle of \"to be\" is сѫштю. The evening had already come."
+        }
+      ]
+    },
+    {
+      "id": "grammar-sleeping",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…he found them sleeping for sorrow.\" What form is съпѧштѧ?",
+      "show": {
+        "c": "LUKE 22",
+        "from": 45,
+        "ms": "marianus",
+        "mark": [
+          "marianus:602482"
+        ]
+      },
+      "options": [
+        {
+          "text": "Present participle, accusative plural",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "It goes with ѩ, \"them\", the object of обрѣте."
+        },
+        {
+          "text": "Present participle, nominative plural",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "For men that would have -ште, and the sleepers would do the finding."
+        },
+        {
+          "text": "Present participle, dative plural",
+          "grammar": {
+            "case": "dative",
+            "number": "plural",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "That would have -штемъ, and \"them\" would be имъ."
+        }
+      ]
+    },
+    {
+      "id": "choose-who-entered",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Who was going into the village?",
+      "show": {
+        "c": "LUKE 17",
+        "from": 12,
+        "ms": "marianus",
+        "mark": [
+          "marianus:796072"
+        ]
+      },
+      "options": [
+        {
+          "text": "One man, whom ten lepers met",
+          "right": true,
+          "why": "въходѧштю емоу is \"as he went in\", said of one man. The lepers are the ones who met him, and сърѣте is their verb."
+        },
+        {
+          "text": "Ten lepers",
+          "why": "They are the ones who met him. For many the participle would have -штемъ."
+        },
+        {
+          "text": "One leper",
+          "why": "There are ten of them: десѧть. The one going in is only емоу, \"him\"."
+        }
+      ]
+    },
+    {
+      "id": "greek-came-out",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does излѣзъшоу answer?",
+      "show": {
+        "c": "MARK 5",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:541276"
+        ]
+      },
+      "options": [
+        {
+          "text": "ἐξελθόντος",
+          "right": true,
+          "why": "Greek has the same pattern in the genitive: ἐξελθόντος αὐτοῦ. The old text has both words in the dative."
+        },
+        {
+          "text": "ἀπήντησεν",
+          "why": "That is сърѣте, \"he met\", the main verb."
+        },
+        {
+          "text": "πλοίου",
+          "why": "That is кораблѣ, the ship he came out of."
+        }
+      ]
+    },
+    {
+      "id": "translate-peter",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. The dative absolute has a name in it.",
+      "show": {
+        "c": "MARK 14",
+        "from": 66,
+        "ms": "marianus"
+      },
+      "model": "And as Peter was beneath in the palace, there cometh one of the maids of the high priest.",
+      "why": "сѫштоу петрови is \"Peter being\", so \"as Peter was\". приде is an aorist, \"came\", where the King James Version has \"cometh\"."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-talking",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…while they communed together and reasoned…\" What form is бесѣдоуѭштема?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 15,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604159"
+        ]
+      },
+      "review": {
+        "c": "LUKE 24",
+        "t": "marianus:604159"
+      },
+      "options": [
+        {
+          "text": "Present participle, dative dual masculine",
+          "grammar": {
+            "case": "dative",
+            "number": "dual",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "It goes with има, \"them two\". The two words are a dative absolute."
+        },
+        {
+          "text": "Present participle, nominative dual masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "dual",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "That would have -шта, as идѫшта in verse 13. The nominative here is Jesus."
+        },
+        {
+          "text": "Present participle, dative plural masculine",
+          "grammar": {
+            "case": "dative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "That would have -штемъ. Only two are talking."
+        }
+      ]
+    },
+    {
+      "id": "check-village",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Where were the two going, by the words вь весь?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 13,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604132"
+        ]
+      },
+      "review": {
+        "l": "L89aaef729f"
+      },
+      "options": [
+        {
+          "text": "To a village",
+          "right": true,
+          "why": "весь is \"village\". It is a feminine noun."
+        },
+        {
+          "text": "To all the others",
+          "why": "\"All\" is вьсь, another word. Its plural is in verse 14, вьсѣхъ."
+        },
+        {
+          "text": "To Jerusalem",
+          "why": "They are going away from Jerusalem: отъ, \"from\"."
+        }
+      ]
+    },
+    {
+      "id": "check-held",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"But their eyes were holden that they should not know him.\" What form is дръжаашете?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 16,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604179"
+        ]
+      },
+      "review": {
+        "l": "L5bf10ce815"
+      },
+      "options": [
+        {
+          "text": "Imperfect, 3rd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-ашете is \"they two\" in the imperfect. Eyes are counted by twos: очи."
+        },
+        {
+          "text": "Imperfect, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "\"They\" for many has -хѫ in the imperfect."
+        },
+        {
+          "text": "Aorist, 3rd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist has -сте with no -аше-. It is in verse 31, отврѣсте."
+        }
+      ]
+    },
+    {
+      "id": "check-crucified",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…and have crucified him.\" What form is пропѧсѧ?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604279"
+        ]
+      },
+      "review": {
+        "l": "L04ff82f997"
+      },
+      "options": [
+        {
+          "text": "Aorist, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "right": true,
+          "why": "-сѧ is \"they\" in this aorist, as in начѧсѧ, \"they began\"."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He\" doesn't have -сѧ. The priests and rulers are many."
+        },
+        {
+          "text": "Present, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "\"They\" in the present ends in -тъ."
+        }
+      ]
+    },
+    {
+      "id": "check-third",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which day is it, by the word третии?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 21,
+        "ms": "marianus",
+        "mark": [
+          "marianus:790280"
+        ]
+      },
+      "review": {
+        "l": "Lf295e351e0"
+      },
+      "options": [
+        {
+          "text": "The third",
+          "right": true,
+          "why": "третии is \"third\", and goes with день."
+        },
+        {
+          "text": "The first",
+          "why": "\"First\" is пръвꙑ."
+        },
+        {
+          "text": "The sixth",
+          "why": "\"Six\" is шесть, in verse 13. It is part of the number of furlongs."
+        }
+      ]
+    },
+    {
+      "id": "check-living",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did the angels say of Jesus, by the words и жива?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 23,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604340"
+        ]
+      },
+      "review": {
+        "l": "L250318465f"
+      },
+      "options": [
+        {
+          "text": "That he was alive",
+          "right": true,
+          "why": "и is \"him\", and жива is \"alive\". Both are what the angels say, so they are in the accusative, and жива has the form used of a person."
+        },
+        {
+          "text": "That he was dead",
+          "why": "\"Dead\" is мрътвъ."
+        },
+        {
+          "text": "That they had seen him",
+          "why": "The women had seen a vision of angels, авление. Verse 24 says that him they saw not."
+        }
+      ]
+    },
+    {
+      "id": "check-suffer",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Ought not Christ to have suffered these things…?\" What form is пострадати?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 26,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604386"
+        ]
+      },
+      "review": {
+        "l": "L674e38e980"
+      },
+      "options": [
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "right": true,
+          "why": "-ти is the infinitive. It goes with подобаше, \"it was meet\"."
+        },
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "The supine ends in -тъ, and goes with a verb of going."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He suffered\" would have no -ти."
+        }
+      ]
+    },
+    {
+      "id": "check-evening",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What time is it, by the words при вечерѣ?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 29,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604438"
+        ]
+      },
+      "review": {
+        "l": "Ld29ff405b8"
+      },
+      "options": [
+        {
+          "text": "Toward evening",
+          "right": true,
+          "why": "вечеръ is \"evening\", and при is \"at\" or \"near\"."
+        },
+        {
+          "text": "Early in the morning",
+          "why": "\"Early\" is рано, in verse 22."
+        },
+        {
+          "text": "The third day",
+          "why": "That is in verse 21. These words name a time of day."
+        }
+      ]
+    },
+    {
+      "id": "check-broke",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…he took bread, and blessed it, and brake, and gave to them.\" What form is прѣломь?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 30,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604466"
+        ]
+      },
+      "review": {
+        "l": "L36f40d52b5"
+      },
+      "options": [
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "The verb \"to break\" drops its -и- here and has -ь: \"having broken, he gave\"."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He broke\" is прѣломи."
+        },
+        {
+          "text": "Past participle, dative singular masculine",
+          "grammar": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "That would have -ьшю. Jesus breaks the bread and gives it too, so there is no dative absolute."
+        }
+      ]
+    },
+    {
+      "id": "check-opened",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And their eyes were opened…\" What form is отврѣсте?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 31,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604472"
+        ]
+      },
+      "review": {
+        "l": "Lcd75ca9cac"
+      },
+      "options": [
+        {
+          "text": "Aorist, 3rd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "right": true,
+          "why": "It is said of очи, the eyes. -сте is \"they two\" in the aorist."
+        },
+        {
+          "text": "Aorist, 2nd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "2nd person",
+            "tense": "aorist"
+          },
+          "why": "\"Ye opened\" also has -сте, but no one is spoken to here."
+        },
+        {
+          "text": "Imperfect, 3rd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "The imperfect has -ашете, as in verse 16."
+        }
+      ]
+    },
+    {
+      "id": "check-vanished",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did Jesus do, by the word иштезе?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 31,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604481"
+        ]
+      },
+      "review": {
+        "l": "L43d453265f"
+      },
+      "options": [
+        {
+          "text": "He vanished",
+          "right": true,
+          "why": "иштезе is an aorist, and отъ нею is \"from them two\"."
+        },
+        {
+          "text": "He went in",
+          "why": "\"He went in\" is вьниде, in verse 29."
+        },
+        {
+          "text": "He lay down to eat",
+          "why": "That is възлеже, in verse 30."
+        }
+      ]
+    },
+    {
+      "id": "check-burning",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does горѧ бѣ say of their heart?",
+      "show": {
+        "c": "LUKE 24",
+        "from": 32,
+        "ms": "marianus",
+        "mark": [
+          "marianus:604494"
+        ]
+      },
+      "review": {
+        "l": "L32d62f3efd"
+      },
+      "options": [
+        {
+          "text": "It was burning",
+          "right": true,
+          "why": "горѧ is \"burning\", and бѣ is \"was\". It went on while he talked with them."
+        },
+        {
+          "text": "It had burned out",
+          "why": "горѧ is a present participle, so the burning was still going on."
+        },
+        {
+          "text": "It will burn",
+          "why": "бѣ is \"was\", not \"will be\"."
+        }
+      ]
+    }
+  ]
+}

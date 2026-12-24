@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 16,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "Verbs such as прити and обрѣсти, which the last chapter gave in the simple aorist, have a longer aorist too. It puts -о- between the stem and the sigmatic endings: придошѧ, \"they came\", stands beside придѫ. The old gospels mostly have the simple one. Today's text has the longer one."
@@ -361,7 +361,28 @@
           "Today's text has two aorists for \"they said\", рѣ́ша and реко́ша. The second is the longer one."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 93, p. 133: which manuscript has which aorist; Marianus and the Psalter lack the one in -охъ, Zographensis has some (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 149, pp. 170-172: perfective and imperfective verbs, their pairs, and ити beside ходити (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-175: the present of a perfective verb in a future sense, the aorist as the regular past, the imperfect avoided by perfective verbs (archive.org, full text)",
+        "Елкина, Старославянский язык (1960), § 144, pp. 174-175: the archaic sigmatic aorist, and the sigmatic aorist of the new type with -о- (full text)",
+        "Елкина, Старославянский язык (1960), §§ 141-142, pp. 170-172: the simple aorist goes out of use and gives its 2nd and 3rd singular to the sigmatic one (full text)",
+        "English Wikipedia, Old Church Slavonic grammar, section on the aorist: the \"new\" or ox-aorist, with no 2nd and 3rd singular of its own",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §§ 74, 75 and 77: aspect, and the verbs of motion (azbyka.ru)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §§ 86-87: today's aorist with -охъ, -осте, -оша, and the imperfect only from imperfective verbs (azbyka.ru)",
+        "The data: the longer aorist of consonant stems 39 times in Zographensis and never in Marianus, the simple one 25 and 236 times; прити in Zographensis 11 times simple and 9 times longer",
+        "The data: Mark 6:1 has идошѧ in Zographensis and идѫ in Marianus",
+        "The data: every form in the four tables occurs in the old texts; изити and прити have hundreds of aorists and no imperfect, приходити and исходити imperfects and no aorist",
+        "The data: today's text has all five forms of прити in the first table, and both forms of \"they said\" (Matthew 2:2, 25:36 and 25:39, John 1:31, 3:26 and 1:25)",
+        "The data: Luke 15:20, милъ емоу бꙑстъ beside ἐσπλαγχνίσθη; Luke 15:24, обрѣте сѧ beside εὑρέθη"
+      ],
+      "date": "2026-12-24",
+      "hash": "6e015b8a8e0a51b6"
+    }
   },
   "guide": [
     {
@@ -375,7 +396,17 @@
         "marianus:596969"
       ],
       "why": "идѫ and рекѫ are presents, with -ѫ for \"I\". Most verbs have no form of their own for the future, so the present serves, and the story shows that both acts are still to come. Chapter 20 has more ways to speak of the future.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-175: the present of a perfective verb in a future sense, the aorist as the regular past, the imperfect avoided by perfective verbs (archive.org, full text)",
+          "The data: Luke 15:18 in Marianus: идѫ and рекѫ, both first person singular presents, beside πορεύσομαι and ἐρῶ",
+          "King James Version (ebible.org text), Luke 15:18"
+        ],
+        "date": "2026-12-24",
+        "hash": "bdfa9dc692b192c9"
+      }
     }
   ],
   "forms": [
@@ -436,7 +467,7 @@
     {
       "id": "find-events",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Verse 20 tells five events, each in the aorist. Tap all five.",
       "show": {
         "c": "LUKE 15",
@@ -464,12 +495,22 @@
           "why": "текъ is \"having run\", a participle."
         }
       ],
-      "other": "That word is not an aorist."
+      "other": "That word is not an aorist.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus has five aorists, иде, оузьрѣ, бꙑстъ, нападе and облобꙑза; въставъ and текъ are participles",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "d163b29f3774631b"
+      }
     },
     {
       "id": "find-longer",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "This verse has three aorists for \"they\". Tap the one with the longer ending, -ошѧ.",
       "show": {
         "c": "MARK 6",
@@ -490,12 +531,21 @@
           "why": "The stem of положишѧ is положи-, as in the infinitive. -шѧ follows it straight away."
         }
       ],
-      "other": "That word is not an aorist."
+      "other": "That word is not an aorist.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "The data: Mark 6:29 in Zographensis: придошѧ, вьзѧшѧ and положишѧ are its three third person plural aorists"
+        ],
+        "date": "2026-12-24",
+        "hash": "e643788493650993"
+      }
     },
     {
       "id": "type-they-came",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Write \"they came\", in the longer aorist of прити.",
       "about": {
         "l": "L6396392630",
@@ -524,12 +574,22 @@
           "why": "That is \"we came\", in the simple aorist."
         }
       ],
-      "other": "Put -ошѧ after прид-. The simple aorist has only -ѫ there."
+      "other": "Put -ошѧ after прид-. The simple aorist has only -ѫ there.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 93, p. 133: which manuscript has which aorist; Marianus and the Psalter lack the one in -охъ, Zographensis has some (archive.org, full text)",
+          "The data: придошѧ 8 times in Zographensis, приде, придетъ and придомъ (Matthew 25:39) with the persons and tenses the notes give"
+        ],
+        "date": "2026-12-24",
+        "hash": "b0787eb91f387de6"
+      }
     },
     {
       "id": "type-went-out",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Write \"he went out\", in the aorist of изити.",
       "about": {
         "l": "L34687b804c",
@@ -558,12 +618,22 @@
           "why": "That is \"he came\"."
         }
       ],
-      "other": "Put из- before \"he went\"."
+      "other": "Put из- before \"he went\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 109, p. 142: ити and its forms (archive.org, full text)",
+          "The data: изиде, изидетъ, исходитъ and приде in the old texts, tagged as the notes say"
+        ],
+        "date": "2026-12-24",
+        "hash": "b3e0bd0c3a49f6f0"
+      }
     },
     {
       "id": "grammar-came-forth",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I came forth from the Father…\" What form is изидъ?",
       "show": {
         "c": "JOHN 16",
@@ -602,12 +672,22 @@
           },
           "why": "\"He went out\" is изиде."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "The data: John 16:28 in Marianus: изидъ and придъ, first person singular aorists; идѫ, a first person singular present",
+          "King James Version (ebible.org text), John 16:28"
+        ],
+        "date": "2026-12-24",
+        "hash": "e452181d41346009"
+      }
     },
     {
       "id": "choose-cometh",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Why does this verse have приходитъ, and not придетъ?",
       "show": {
         "c": "JOHN 10",
@@ -631,12 +711,23 @@
           "text": "It tells of one coming, in the past.",
           "why": "That is приде, an aorist. придъ in this verse is another aorist, \"I am come\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 149, pp. 170-172: perfective and imperfective verbs, their pairs, and ити beside ходити (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-175: the present of a perfective verb in a future sense, the aorist as the regular past, the imperfect avoided by perfective verbs (archive.org, full text)",
+          "The data: John 10:10 in Marianus: приходитъ, present, beside ἔρχεται; придъ, aorist, beside ἦλθον",
+          "King James Version (ebible.org text), John 10:10"
+        ],
+        "date": "2026-12-24",
+        "hash": "38587bd84d68d41a"
+      }
     },
     {
       "id": "greek-found",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does обрѣте answer, together with сѧ?",
       "show": {
         "c": "LUKE 15",
@@ -660,12 +751,20 @@
           "text": "ἤρξαντο",
           "why": "That is начѧсѧ, \"they began\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:24: обрѣте сѧ is paired with εὑρέθη, оживе with ἀνέζησεν, начѧсѧ with ἤρξαντο, in the Greek the app shows"
+        ],
+        "date": "2026-12-24",
+        "hash": "80d2434d64dea160"
+      }
     },
     {
       "id": "translate-forth",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. It has two aorists and two presents, all with \"I\".",
       "show": {
         "c": "JOHN 16",
@@ -673,14 +772,24 @@
         "ms": "marianus"
       },
       "model": "I came forth from the Father, and am come into the world: again, I leave the world, and go to the Father.",
-      "why": "изидъ and придъ are aorists. идѫ is a present, \"I go\"."
+      "why": "изидъ and придъ are aorists. идѫ is a present, \"I go\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "The data: John 16:28 in Marianus: изидъ and придъ are its aorists, оставлѣѭ and идѫ its presents",
+          "King James Version (ebible.org text), John 16:28"
+        ],
+        "date": "2026-12-24",
+        "hash": "d12f8482cfb1347c"
+      }
     }
   ],
   "check": [
     {
       "id": "check-sinned",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Father, I have sinned against heaven…\" What form is съгрѣшихъ?",
       "show": {
         "c": "LUKE 15",
@@ -722,12 +831,23 @@
           },
           "why": "\"We\" ends in -хомъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 94, p. 134: the endings of the imperfect (archive.org, full text)",
+          "The data: Luke 15:21 in Marianus: съгрѣшихъ, first person singular aorist, beside ἥμαρτον",
+          "King James Version (ebible.org text), Luke 15:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "d7ba75b9cd8047b1"
+      }
     },
     {
       "id": "check-they-went",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"they went\"?",
       "review": {
         "l": "L6d5938f5b5"
@@ -755,12 +875,21 @@
           "text": "идѫтъ",
           "why": "That is \"they go\", in the present."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "The data: идошѧ, идѣахѫ and идѫтъ in the old texts, tagged aorist, imperfect and present, third person plural"
+        ],
+        "date": "2026-12-24",
+        "hash": "1b4415369ff760ca"
+      }
     },
     {
       "id": "check-shall-come",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"he shall come\"?",
       "review": {
         "l": "L6396392630"
@@ -788,12 +917,22 @@
           "text": "приде",
           "why": "That is \"he came\", an aorist."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 149, pp. 170-172: perfective and imperfective verbs, their pairs, and ити beside ходити (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-175: the present of a perfective verb in a future sense, the aorist as the regular past, the imperfect avoided by perfective verbs (archive.org, full text)",
+          "The data: придетъ 74 times and приходитъ 7 times as a present, приде as an aorist"
+        ],
+        "date": "2026-12-24",
+        "hash": "6a04266c91519a93"
+      }
     },
     {
       "id": "check-receiveth",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does приемлетъ tell in this verse?",
       "show": {
         "c": "LUKE 11",
@@ -820,12 +959,23 @@
           "text": "One event still ahead: he will receive",
           "why": "That would be прииметъ, from the perfective partner."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 149, pp. 170-172: perfective and imperfective verbs, their pairs, and ити beside ходити (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-175: the present of a perfective verb in a future sense, the aorist as the regular past, the imperfect avoided by perfective verbs (archive.org, full text)",
+          "The data: Luke 11:10 in Marianus: приемлетъ beside λαμβάνει; прииметъ 14 times as a present; приѩтъ as an aorist",
+          "King James Version (ebible.org text), Luke 11:10"
+        ],
+        "date": "2026-12-24",
+        "hash": "5cb67339bdf0216f"
+      }
     },
     {
       "id": "check-compassion",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Who had compassion, by the words милъ емоу бꙑстъ?",
       "show": {
         "c": "LUKE 15",
@@ -852,12 +1002,22 @@
           "text": "The servants",
           "why": "They come into the story in verse 22."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. милъ, p. 301 (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: милъ nominative and емоу dative, beside ἐσπλαγχνίσθη; the same construction in Mark 6:34 and 8:2",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "ad4b5c0c8ba3d7ae"
+      }
     },
     {
       "id": "check-fell-on",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did the father do, by the words нападе на вꙑѭ его?",
       "show": {
         "c": "LUKE 15",
@@ -884,12 +1044,23 @@
           "text": "He ran to his son.",
           "why": "The running is текъ, just before."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. вꙑꙗ, p. 278 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. напасти, p. 314 (archive.org, full text)",
+          "The data: Luke 15:20 in Marianus: нападе на вꙑѭ его beside ἐπέπεσεν ἐπὶ τὸν τράχηλον; the ring and the hand in verse 22",
+          "King James Version (ebible.org text), Luke 15:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "e4765dda8df4419a"
+      }
     },
     {
       "id": "check-alive",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does оживе say of the son?",
       "show": {
         "c": "LUKE 15",
@@ -916,12 +1087,22 @@
           "text": "He was lost.",
           "why": "That is изгꙑблъ бѣ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: the simple aorist, the s-aorist on the bare stem, the aorist stem in -о- with -хъ, and the 2nd and 3rd singular taken from the simple aorist (archive.org, full text)",
+          "The data: Luke 15:24 in Marianus: оживе, third person singular aorist, beside ἀνέζησεν; обрѣте сѧ and изгꙑблъ бѣ in the same verse",
+          "King James Version (ebible.org text), Luke 15:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "4bfbc2e9183bf8f8"
+      }
     },
     {
       "id": "check-no-more",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does юже say, together with нѣсмъ?",
       "show": {
         "c": "LUKE 15",
@@ -948,12 +1129,22 @@
           "text": "I am already",
           "why": "нѣсмъ is \"I am not\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. оуже, p. 341 (archive.org, full text)",
+          "The data: Luke 15:21 in Marianus: юже нѣсмъ достоинъ beside οὐκέτι",
+          "King James Version (ebible.org text), Luke 15:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "6d4ce2711c0e7d01"
+      }
     },
     {
       "id": "check-to-spare",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How do the hired servants fare, by the word избꙑваѭтъ?",
       "show": {
         "c": "LUKE 15",
@@ -980,12 +1171,22 @@
           "text": "They ask for bread.",
           "why": "\"To ask for\" is просити."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:17 in Marianus: избꙑваѭтъ хлѣби beside περισσεύουσιν ἄρτων; гладомь гꙑблѭ beside λιμῷ ἀπόλλυμαι",
+          "Leskien, Handbuch (1922), Glossar s.v. избꙑти, the verb it is formed to, p. 270 (archive.org, full text)",
+          "King James Version (ebible.org text), Luke 15:17"
+        ],
+        "date": "2026-12-24",
+        "hash": "d56f3ff5688a3f84"
+      }
     },
     {
       "id": "check-kill",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…the fatted calf, and kill it…\" What form is заколите?",
       "show": {
         "c": "LUKE 15",
@@ -1028,12 +1229,23 @@
           },
           "why": "The present of this verb has -ете, not -ите."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. клати, колѭ, колѥши, and заклати, p. 295 (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 91, p. 131: the imperative of this class has -ите in the 2nd person plural (archive.org, full text)",
+          "The data: Luke 15:23 in Marianus: заколите, second person plural imperative, beside θύσατε",
+          "King James Version (ebible.org text), Luke 15:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "bc5d67f3cdd69e24"
+      }
     },
     {
       "id": "check-bring-out",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What are the servants told to do with the best robe?",
       "show": {
         "c": "LUKE 15",
@@ -1060,7 +1272,17 @@
           "text": "Sell it",
           "why": "Nothing is sold in this verse."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. изнести, p. 307 (archive.org, full text)",
+          "The data: Luke 15:22 in Marianus: изнесѣте, second person plural imperative, beside ἐξενέγκατε",
+          "King James Version (ebible.org text), Luke 15:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "22eebfddc71db69c"
+      }
     }
   ]
 }
