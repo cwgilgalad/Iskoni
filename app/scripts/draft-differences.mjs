@@ -38,6 +38,10 @@ const CHANGES = [
   ["already", `${START}юже${END}`, ["уже"]],
   ["prii", `${START}при(?=[дт])`, ["прии"]],
   ["izy", `(?<=${START}(?:из|въз|раз|об))и`, ["ы"]],
+  ["parents", `${START}родителѣ${END}`, ["родителѧ"]],
+  ["clay", `${START}брьнье${END}`, ["брение"]],
+  ["isee", `${START}виждѫ${END}`, ["вижу"]],
+  ["aat", "аа(?=т)", ["ае"]],
   // One ending.
   ["instr", `мь${END}`, ["мъ"]],
   ["cy", `ци${END}`, ["цы"]],
@@ -68,7 +72,7 @@ const CHANGES = [
   ["tsia", `(?<=т)ъ (?=сѧ$)`, [""]],
   ["sia", ` (?=сѧ$)`, [""]],
   ["joined", ` (?!сѧ$)`, [""]],
-  ["jers", `ъ(?= )`, [""]],
+  ["jers", `ъ(?= )(?<!тъ(?= сѧ$))`, [""]], // -тъ сѧ is told by "tsia"
 ].map(change);
 
 /** The changes that make another form of the word, and so count only for a pair a writer has typed "forms". */
@@ -89,7 +93,7 @@ const FORM_NAMES = new Set(FORMS.map((c) => c.name));
  */
 const NOTES = [
   ...[...FORM_NAMES].map((name) => [name]),
-  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"],
+  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"], ["parents"], ["clay"], ["isee"], ["aat"],
   ["tsia", ["tsia"], ["nasals", "hush"]],
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],
