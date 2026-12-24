@@ -1,0 +1,3750 @@
+{
+  "schema": 1,
+  "chapter": "JOHN 9",
+  "verses": {
+    "JOHN 9.1": [
+      {
+        "n": [
+          "JOHN.9.1:1",
+          "JOHN.9.1:3",
+          "JOHN.9.1:5"
+        ],
+        "o": [
+          "marianus:612151",
+          "marianus:612155",
+          "marianus:612157"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.1:2"
+        ],
+        "o": [
+          "marianus:612152"
+        ],
+        "is": [
+          "long",
+          "joined"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.1:4"
+        ],
+        "o": [
+          "marianus:612156"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.1:6"
+        ],
+        "o": [
+          "marianus:612159"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:612154"
+        ],
+        "t": "text",
+        "text": "The old text names Jesus here. Today's text goes on without the name, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.1:7"
+        ],
+        "o": [
+          "marianus:612160"
+        ],
+        "t": "sound",
+        "text": "The same word, \"birth\", in the genitive. The old text has a short vowel after -жд-, and today's has е.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.2": [
+      {
+        "n": [
+          "JOHN.9.2:1",
+          "JOHN.9.2:5",
+          "JOHN.9.2:12",
+          "JOHN.9.2:14",
+          "JOHN.9.2:16"
+        ],
+        "o": [
+          "marianus:612162",
+          "marianus:612166",
+          "marianus:612175",
+          "marianus:612177",
+          "marianus:612180"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:2"
+        ],
+        "o": [
+          "marianus:612163"
+        ],
+        "is": [
+          "jers",
+          "sha"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:3"
+        ],
+        "o": [
+          "marianus:612164"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:4"
+        ],
+        "o": [
+          "marianus:612165"
+        ],
+        "is": "tsyend",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:6"
+        ],
+        "o": [
+          "marianus:612167"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:8",
+          "JOHN.9.2:9"
+        ],
+        "o": [
+          "marianus:612170",
+          "marianus:612171"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:10"
+        ],
+        "o": [
+          "marianus:612173"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:13"
+        ],
+        "o": [
+          "marianus:612176"
+        ],
+        "is": "parents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:17"
+        ],
+        "o": [
+          "marianus:612181",
+          "marianus:612182"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:7"
+        ],
+        "o": [
+          "marianus:612169"
+        ],
+        "t": "words",
+        "text": "Two words for \"Master\". The old one is Slavonic, \"teacher\", in the form for calling out. Today's text keeps the Hebrew word that the Greek has, Ῥαββί.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.2:15"
+        ],
+        "o": [
+          "marianus:612179"
+        ],
+        "t": "words",
+        "text": "Two words that join on the next part. The old да is \"so that\", like the Greek ἵνα. Today's ꙗ҆́кѡ is \"that\": \"that he was born blind\".",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.3": [
+      {
+        "n": [
+          "JOHN.9.3:8",
+          "JOHN.9.3:12",
+          "JOHN.9.3:15"
+        ],
+        "o": [
+          "marianus:612192",
+          "marianus:612197",
+          "marianus:612200"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:1"
+        ],
+        "o": [
+          "marianus:612184"
+        ],
+        "is": [
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:2"
+        ],
+        "o": [
+          "marianus:612185"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:4"
+        ],
+        "o": [
+          "marianus:612188"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:5",
+          "JOHN.9.3:9"
+        ],
+        "o": [
+          "marianus:612189",
+          "marianus:612193"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:7"
+        ],
+        "o": [
+          "marianus:612191"
+        ],
+        "is": "parents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:13"
+        ],
+        "o": [
+          "marianus:612198"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.3:11"
+        ],
+        "o": [
+          "marianus:612195",
+          "marianus:612196"
+        ],
+        "t": "sound",
+        "text": "The same form, \"should be made manifest\". The old manuscripts write this verb with а at the start, and with ꙗ. Today's text always says ya there. It also leaves out the last ъ of the verb, and writes сѧ together with it.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.4": [
+      {
+        "n": [
+          "JOHN.9.4:3",
+          "JOHN.9.4:4",
+          "JOHN.9.4:6",
+          "JOHN.9.4:8",
+          "JOHN.9.4:12",
+          "JOHN.9.4:13",
+          "JOHN.9.4:14",
+          "JOHN.9.4:15"
+        ],
+        "o": [
+          "marianus:612204",
+          "marianus:612205",
+          "marianus:612207",
+          "marianus:612210",
+          "marianus:612215",
+          "marianus:612216",
+          "marianus:612218",
+          "marianus:612219"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.4:1",
+          "JOHN.9.4:7"
+        ],
+        "o": [
+          "marianus:612202",
+          "marianus:612209"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.4:2"
+        ],
+        "o": [
+          "marianus:612203"
+        ],
+        "is": "aat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.4:9"
+        ],
+        "o": [
+          "marianus:612211"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.4:10"
+        ],
+        "o": [
+          "marianus:612212"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.4:11"
+        ],
+        "o": [
+          "marianus:612213"
+        ],
+        "is": [
+          "shta",
+          "swap"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.4:5"
+        ],
+        "o": [
+          "marianus:612206"
+        ],
+        "t": "sound",
+        "text": "The same participle, \"of him that sent\", in the genitive. The old long ending is -ааго, and today's is -агѡ. Today's text also leaves out the short vowels.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:612217"
+        ],
+        "t": "text",
+        "text": "The old text says \"no\" twice: никтоже, \"no one\", and then не, \"not\". It means \"no man can work\" all the same. Today's text has \"no one\" alone, like the Greek οὐδείς.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.5": [
+      {
+        "n": [
+          "JOHN.9.5:1",
+          "JOHN.9.5:3",
+          "JOHN.9.5:5",
+          "JOHN.9.5:6",
+          "JOHN.9.5:7"
+        ],
+        "o": [
+          "marianus:612221",
+          "marianus:612223",
+          "marianus:612225",
+          "marianus:612226",
+          "marianus:612227"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.5:4"
+        ],
+        "o": [
+          "marianus:612224"
+        ],
+        "is": "swap",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.6": [
+      {
+        "n": [
+          "JOHN.9.6:2",
+          "JOHN.9.6:6",
+          "JOHN.9.6:8",
+          "JOHN.9.6:11",
+          "JOHN.9.6:12",
+          "JOHN.9.6:13"
+        ],
+        "o": [
+          "marianus:612230",
+          "marianus:612235",
+          "marianus:612238",
+          "marianus:612242",
+          "marianus:612243",
+          "marianus:612245"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:1"
+        ],
+        "o": [
+          "marianus:612229"
+        ],
+        "is": "siya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:5"
+        ],
+        "o": [
+          "marianus:612233"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:7"
+        ],
+        "o": [
+          "marianus:612236"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:9"
+        ],
+        "o": [
+          "marianus:612239"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:3"
+        ],
+        "o": [
+          "marianus:612231"
+        ],
+        "t": "sound",
+        "text": "The same form, \"he spat\". The old stem is пли-, and today's is плю-. Today's ꙋ is what became of the nasal ѫ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:10"
+        ],
+        "o": [
+          "marianus:612240"
+        ],
+        "t": "sound",
+        "text": "The same word, \"spittle\", in the genitive, with the same two stems, пли- and плю-. After a vowel today's text writes ѧ for the old ꙗ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:15"
+        ],
+        "o": [
+          "marianus:612244"
+        ],
+        "t": "text",
+        "text": "The old text has \"to him\": he anointed \"to him the eyes\", that is, his eyes. Today's text has \"to the blind man\", like the Greek τοῦ τυφλοῦ, \"of the blind man\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.6:14"
+        ],
+        "o": [
+          "marianus:612246"
+        ],
+        "t": "sound",
+        "text": "The same word, \"with the clay\", in the instrumental. Today's text has е for the first short vowel of the old one, and ї for the second. The ending is -емъ for the old -емь.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.7": [
+      {
+        "n": [
+          "JOHN.9.7:1",
+          "JOHN.9.7:2",
+          "JOHN.9.7:3",
+          "JOHN.9.7:4",
+          "JOHN.9.7:7",
+          "JOHN.9.7:9",
+          "JOHN.9.7:12",
+          "JOHN.9.7:14",
+          "JOHN.9.7:16",
+          "JOHN.9.7:18"
+        ],
+        "o": [
+          "marianus:612248",
+          "marianus:612249",
+          "marianus:612250",
+          "marianus:612251",
+          "marianus:760223",
+          "marianus:760225",
+          "marianus:612263",
+          "marianus:612265",
+          "marianus:612268",
+          "marianus:612270"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.7:5",
+          "JOHN.9.7:15"
+        ],
+        "o": [
+          "marianus:760220",
+          "marianus:760221",
+          "marianus:612266",
+          "marianus:612267"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.7:10"
+        ],
+        "o": [
+          "marianus:760226",
+          "marianus:760227"
+        ],
+        "is": [
+          "aat",
+          "tsia",
+          "jers"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.7:11"
+        ],
+        "o": [
+          "marianus:760228"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.7:17"
+        ],
+        "o": [
+          "marianus:612269"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.7:8"
+        ],
+        "o": [
+          "marianus:760224"
+        ],
+        "t": "sound",
+        "text": "The same form, \"of Siloam\", in the locative, after \"in\". Before ѣ the old text turns -ск- into -сц-, and today's into -ст-. Today's text also has ѡ for оу, like the Greek Σιλωάμ, and leaves out the ь.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.7:13"
+        ],
+        "o": [
+          "marianus:612264"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.8": [
+      {
+        "n": [
+          "JOHN.9.8:3",
+          "JOHN.9.8:4",
+          "JOHN.9.8:6",
+          "JOHN.9.8:9",
+          "JOHN.9.8:10",
+          "JOHN.9.8:11",
+          "JOHN.9.8:17",
+          "JOHN.9.8:18"
+        ],
+        "o": [
+          "marianus:612274",
+          "marianus:612275",
+          "marianus:612278",
+          "marianus:612280",
+          "marianus:612281",
+          "marianus:612282",
+          "marianus:612290",
+          "marianus:612291"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:5",
+          "JOHN.9.8:12"
+        ],
+        "o": [
+          "marianus:612277",
+          "marianus:612284"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:7"
+        ],
+        "o": [
+          "marianus:612276"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:8"
+        ],
+        "o": [
+          "marianus:612279"
+        ],
+        "is": "pre",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:14"
+        ],
+        "o": [
+          "marianus:612287"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:16"
+        ],
+        "o": [
+          "marianus:612289"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:1"
+        ],
+        "o": [
+          "marianus:612272"
+        ],
+        "t": "sound",
+        "text": "The same word, \"neighbours\". The old one begins with сѫ-, and today's with со-. Both mean \"together, with\": neighbours sit side by side.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.8:19"
+        ],
+        "o": [
+          "marianus:612292"
+        ],
+        "is": "long",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.9": [
+      {
+        "n": [
+          "JOHN.9.9:3",
+          "JOHN.9.9:13",
+          "JOHN.9.9:16",
+          "JOHN.9.9:17"
+        ],
+        "o": [
+          "marianus:612296",
+          "marianus:612300",
+          "marianus:612303",
+          "marianus:612304"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:2"
+        ],
+        "o": [
+          "marianus:612295"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:4"
+        ],
+        "o": [
+          "marianus:612297"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:5"
+        ],
+        "o": [
+          "marianus:612298"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:15"
+        ],
+        "o": [
+          "marianus:612302"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:18"
+        ],
+        "o": [
+          "marianus:612305"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:1"
+        ],
+        "o": [
+          "marianus:612294"
+        ],
+        "is": "long",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.9:6",
+          "JOHN.9.9:7",
+          "JOHN.9.9:8",
+          "JOHN.9.9:9",
+          "JOHN.9.9:10",
+          "JOHN.9.9:11",
+          "JOHN.9.9:12"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"and others said, He is like him\", like the Greek. The old text goes on without these words.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.10": [
+      {
+        "n": [
+          "JOHN.9.10:3",
+          "JOHN.9.10:4",
+          "JOHN.9.10:5",
+          "JOHN.9.10:7"
+        ],
+        "o": [
+          "marianus:612309",
+          "marianus:612311",
+          "marianus:612312",
+          "marianus:612315"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.10:1"
+        ],
+        "o": [
+          "marianus:612307"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.10:6"
+        ],
+        "o": [
+          "marianus:612313",
+          "marianus:612314"
+        ],
+        "t": "forms",
+        "text": "The same form, the aorist of \"they two\", said of the eyes: \"were opened\". The old one loses the з of the stem before -сте. Today's keeps it and adds -остѣ, the ending that goes with feminine and neuter words, such as ѻ҆́чи, \"eyes\". Today's text also writes -ер- for the old -рѣ-, begins with ѿ-, and puts сѧ after the verb, as one word with it.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.11": [
+      {
+        "n": [
+          "JOHN.9.11:2",
+          "JOHN.9.11:3",
+          "JOHN.9.11:4",
+          "JOHN.9.11:10",
+          "JOHN.9.11:11",
+          "JOHN.9.11:12",
+          "JOHN.9.11:13",
+          "JOHN.9.11:14",
+          "JOHN.9.11:15",
+          "JOHN.9.11:17",
+          "JOHN.9.11:21",
+          "JOHN.9.11:23",
+          "JOHN.9.11:25"
+        ],
+        "o": [
+          "marianus:612318",
+          "marianus:612319",
+          "marianus:612320",
+          "marianus:612329",
+          "marianus:612330",
+          "marianus:612331",
+          "marianus:612332",
+          "marianus:612333",
+          "marianus:612334",
+          "marianus:612337",
+          "marianus:612341",
+          "marianus:612345",
+          "marianus:612347"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:1"
+        ],
+        "o": [
+          "marianus:612317"
+        ],
+        "is": [
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:5"
+        ],
+        "o": [
+          "marianus:612322"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:7"
+        ],
+        "o": [
+          "marianus:612324"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:8"
+        ],
+        "o": [
+          "marianus:612326"
+        ],
+        "is": "clay",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:9",
+          "JOHN.9.11:27"
+        ],
+        "o": [
+          "marianus:612327",
+          "marianus:612350"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:19"
+        ],
+        "o": [
+          "marianus:612339"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:22"
+        ],
+        "o": [
+          "marianus:612342",
+          "marianus:612343"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:26"
+        ],
+        "o": [
+          "marianus:612348",
+          "marianus:612349"
+        ],
+        "is": [
+          "jers",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:6"
+        ],
+        "o": [
+          "marianus:612323"
+        ],
+        "t": "sound",
+        "text": "The same form, \"that is called\". The old ending -ꙑ is short for -ꙑи, and today's text writes it -ый.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.11:20"
+        ],
+        "o": [
+          "marianus:612340"
+        ],
+        "t": "sound",
+        "text": "The same name, \"of Siloam\". Today's text has ѡ for оу, like the Greek Σιλωάμ, and ю for the nasal ѭ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.12": [
+      {
+        "n": [
+          "JOHN.9.12:3",
+          "JOHN.9.12:7",
+          "JOHN.9.12:9"
+        ],
+        "o": [
+          "marianus:612354",
+          "marianus:612359",
+          "marianus:612361"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.12:1"
+        ],
+        "o": [
+          "marianus:612352"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.12:5"
+        ],
+        "o": [
+          "marianus:612356"
+        ],
+        "is": "toi",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.12:6"
+        ],
+        "o": [
+          "marianus:612357"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.12:2"
+        ],
+        "o": [
+          "marianus:612353"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.12:4"
+        ],
+        "o": [
+          "marianus:612355"
+        ],
+        "t": "words",
+        "text": "Two questions. The old text asks \"where is he?\", like the Greek Ποῦ. Today's asks \"who is he?\".",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.13": [
+      {
+        "n": [
+          "JOHN.9.13:6",
+          "JOHN.9.13:7",
+          "JOHN.9.13:8",
+          "JOHN.9.13:9"
+        ],
+        "o": [
+          "marianus:612368",
+          "marianus:612369",
+          "marianus:612370",
+          "marianus:612371"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.13:3"
+        ],
+        "o": [
+          "marianus:612364"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.13:1"
+        ],
+        "o": [
+          "marianus:612363"
+        ],
+        "t": "forms",
+        "text": "Two forms of the aorist, \"they brought\". The old one has the long vowel ѣ, and loses the д of the stem before -сѧ. Today's keeps вед- and adds -оша.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.13:2"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has же, \"and\", here. The old text goes on without it, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.13:5"
+        ],
+        "o": [
+          "marianus:612366"
+        ],
+        "t": "forms",
+        "text": "The same form, \"to the Pharisees\". The old ending is -емъ, and today's is -ѡмъ. Today's text also has е in the stem for ѣ.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.14": [
+      {
+        "n": [
+          "JOHN.9.14:1",
+          "JOHN.9.14:4",
+          "JOHN.9.14:8",
+          "JOHN.9.14:10",
+          "JOHN.9.14:11"
+        ],
+        "o": [
+          "marianus:612373",
+          "marianus:612376",
+          "marianus:612381",
+          "marianus:612383",
+          "marianus:612384"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.14:5"
+        ],
+        "o": [
+          "marianus:612377"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.14:6"
+        ],
+        "o": [
+          "marianus:612378"
+        ],
+        "is": "clay",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.14:7"
+        ],
+        "o": [
+          "marianus:612379"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.14:9"
+        ],
+        "o": [
+          "marianus:612382"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.14:3"
+        ],
+        "o": [
+          "marianus:612375"
+        ],
+        "t": "sound",
+        "text": "The same word, \"sabbath\", from the Greek σάββατον. The old manuscripts write it with сѫ- or with со-. Today's text has ꙋ for the nasal ѫ, and two б, like the Greek.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.15": [
+      {
+        "n": [
+          "JOHN.9.15:7",
+          "JOHN.9.15:9",
+          "JOHN.9.15:11",
+          "JOHN.9.15:12",
+          "JOHN.9.15:14",
+          "JOHN.9.15:18",
+          "JOHN.9.15:20"
+        ],
+        "o": [
+          "marianus:612391",
+          "marianus:612394",
+          "marianus:612396",
+          "marianus:612397",
+          "marianus:612400",
+          "marianus:612405",
+          "marianus:612408"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:1"
+        ],
+        "o": [
+          "marianus:612386"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:4"
+        ],
+        "o": [
+          "marianus:612389"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:8",
+          "JOHN.9.15:15"
+        ],
+        "o": [
+          "marianus:612392",
+          "marianus:612401"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:13"
+        ],
+        "o": [
+          "marianus:612399"
+        ],
+        "is": "clay",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:19"
+        ],
+        "o": [
+          "marianus:612406",
+          "marianus:612407"
+        ],
+        "is": [
+          "jers",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:21"
+        ],
+        "o": [
+          "marianus:612409"
+        ],
+        "is": "isee",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:3"
+        ],
+        "o": [
+          "marianus:612388"
+        ],
+        "t": "forms",
+        "text": "The same form, the imperfect, \"they asked\". The old stem has -праш-, and today's has -прош-. The old ending is -аахѫ, and today's is -ахꙋ. Today's text also has о for the ъ of въ-.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:5"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"also\" here, like the Greek καί. The и of the old text is another word, \"him\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:6"
+        ],
+        "o": [
+          "marianus:612390"
+        ],
+        "t": "forms",
+        "text": "Two endings for one form, \"the Pharisees\". The old word ends in -и, and today's in -є. Today's text also has е in the stem for ѣ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.15:17"
+        ],
+        "o": [
+          "marianus:612403"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"eyes\" after \"on\", both in the dual. The old one is the locative: where the clay lay. Today's is the accusative: where it was put, like the Greek ὀφθαλμούς.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.16": [
+      {
+        "n": [
+          "JOHN.9.16:11",
+          "JOHN.9.16:14",
+          "JOHN.9.16:17",
+          "JOHN.9.16:18",
+          "JOHN.9.16:20",
+          "JOHN.9.16:23",
+          "JOHN.9.16:24",
+          "JOHN.9.16:26",
+          "JOHN.9.16:28"
+        ],
+        "o": [
+          "marianus:612423",
+          "marianus:612426",
+          "marianus:788747",
+          "marianus:788748",
+          "marianus:788750",
+          "marianus:788753",
+          "marianus:612439",
+          "marianus:612441",
+          "marianus:612443"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:1",
+          "JOHN.9.16:16"
+        ],
+        "o": [
+          "marianus:612411",
+          "marianus:612429"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:3",
+          "JOHN.9.16:8"
+        ],
+        "o": [
+          "marianus:612413",
+          "marianus:612419"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:4"
+        ],
+        "o": [
+          "marianus:612414"
+        ],
+        "is": "yat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:6",
+          "JOHN.9.16:27"
+        ],
+        "o": [
+          "marianus:612417",
+          "marianus:612442"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:7"
+        ],
+        "o": [
+          "marianus:612418"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:9"
+        ],
+        "o": [
+          "marianus:612420"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:10",
+          "JOHN.9.16:19"
+        ],
+        "o": [
+          "marianus:612421",
+          "marianus:788749"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:22"
+        ],
+        "o": [
+          "marianus:788752"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:2"
+        ],
+        "o": [
+          "marianus:612412"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:5"
+        ],
+        "o": [
+          "marianus:612415"
+        ],
+        "t": "words",
+        "text": "Two words for \"some\". The old едини is \"one\" in the plural. Today's нѣ́цыи is \"certain ones\", like the Greek τινές.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:12"
+        ],
+        "o": [
+          "marianus:612424"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"sabbath\" after \"keepeth not\". The old one is the genitive, as usual after \"not\". Today's is the accusative, like the Greek. Today's text also has ꙋ and two б.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:15"
+        ],
+        "o": [
+          "marianus:612428"
+        ],
+        "is": "long",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:21"
+        ],
+        "o": [
+          "marianus:788751"
+        ],
+        "t": "words",
+        "text": "Two words for \"such\", in the plural, with \"miracles\". Today's is built on the old one, with -ев- added.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.16:25"
+        ],
+        "o": [
+          "marianus:612440"
+        ],
+        "t": "sound",
+        "text": "The same word, \"a division\". Today's text writes the last letter ѧ, said ya, where the edition of the old text prints ѣ. It also leaves out the ь.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.17": [
+      {
+        "n": [
+          "JOHN.9.17:5",
+          "JOHN.9.17:7",
+          "JOHN.9.17:8",
+          "JOHN.9.17:10",
+          "JOHN.9.17:12",
+          "JOHN.9.17:13",
+          "JOHN.9.17:14",
+          "JOHN.9.17:16",
+          "JOHN.9.17:17"
+        ],
+        "o": [
+          "marianus:612449",
+          "marianus:612451",
+          "marianus:612452",
+          "marianus:612455",
+          "marianus:612457",
+          "marianus:612458",
+          "marianus:612460",
+          "marianus:612462",
+          "marianus:612464"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:3"
+        ],
+        "o": [
+          "marianus:612446"
+        ],
+        "is": [
+          "jers",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:4"
+        ],
+        "o": [
+          "marianus:612447"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:6"
+        ],
+        "o": [
+          "marianus:612450"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:9"
+        ],
+        "o": [
+          "marianus:612453"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:11"
+        ],
+        "o": [
+          "marianus:612456"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:18"
+        ],
+        "o": [
+          "marianus:612465"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:19"
+        ],
+        "o": [
+          "marianus:612466"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:1"
+        ],
+        "o": [
+          "marianus:612445"
+        ],
+        "t": "forms",
+        "text": "Two past tenses. The old one is the aorist, \"they said\", and today's is the imperfect, \"they were saying\". The Greek has the present, λέγουσιν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.17:2"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"then, therefore\" here. The old text goes on without it, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.18": [
+      {
+        "n": [
+          "JOHN.9.18:1",
+          "JOHN.9.18:4",
+          "JOHN.9.18:6",
+          "JOHN.9.18:8",
+          "JOHN.9.18:9",
+          "JOHN.9.18:10",
+          "JOHN.9.18:11",
+          "JOHN.9.18:16"
+        ],
+        "o": [
+          "marianus:612468",
+          "marianus:612471",
+          "marianus:612473",
+          "marianus:612476",
+          "marianus:612478",
+          "marianus:612477",
+          "marianus:612479",
+          "marianus:612485"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:7"
+        ],
+        "o": [
+          "marianus:612474"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:12",
+          "JOHN.9.18:13"
+        ],
+        "o": [
+          "marianus:612480",
+          "marianus:612482"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:15"
+        ],
+        "o": [
+          "marianus:612484"
+        ],
+        "is": "parents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:2"
+        ],
+        "o": [
+          "marianus:612469"
+        ],
+        "t": "forms",
+        "text": "The same form, the aorist, \"they took\". With \"faith\" it means \"they believed\". The old ending here is -сѧ, and today's is -ша. The old manuscripts have this verb with -шѧ too.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:3"
+        ],
+        "o": [
+          "marianus:612470"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:5"
+        ],
+        "o": [
+          "marianus:612472"
+        ],
+        "t": "forms",
+        "text": "Two endings for one form, \"the Jews\". The old word ends in -и, and today's in -є.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:14"
+        ],
+        "o": [
+          "marianus:612483"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"they called\". The old one is built on \"to call\", with при-, \"to\". Today's is built on гла́съ, \"voice\", like the Greek ἐφώνησαν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.18:17"
+        ],
+        "o": [
+          "marianus:612486"
+        ],
+        "t": "sound",
+        "text": "The same participle, \"of him that had received his sight\", in the genitive. The old long ending is -ааго, and today's is -агѡ, as in verse 4. Today's text also leaves out the short vowels.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.19": [
+      {
+        "n": [
+          "JOHN.9.19:1",
+          "JOHN.9.19:8",
+          "JOHN.9.19:9",
+          "JOHN.9.19:10",
+          "JOHN.9.19:11",
+          "JOHN.9.19:12",
+          "JOHN.9.19:13",
+          "JOHN.9.19:14",
+          "JOHN.9.19:16",
+          "JOHN.9.19:17",
+          "JOHN.9.19:19"
+        ],
+        "o": [
+          "marianus:612488",
+          "marianus:612496",
+          "marianus:612497",
+          "marianus:612499",
+          "marianus:612500",
+          "marianus:612501",
+          "marianus:612502",
+          "marianus:612503",
+          "marianus:612507",
+          "marianus:612508",
+          "marianus:612510"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:2"
+        ],
+        "o": [
+          "marianus:612489"
+        ],
+        "is": [
+          "jers",
+          "sha"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:4"
+        ],
+        "o": [
+          "marianus:612491"
+        ],
+        "is": [
+          "nasals",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:5"
+        ],
+        "o": [
+          "marianus:612493"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:7"
+        ],
+        "o": [
+          "marianus:612495"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:18"
+        ],
+        "o": [
+          "marianus:612509"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:3"
+        ],
+        "o": [
+          "marianus:612490"
+        ],
+        "t": "sound",
+        "text": "The same word, \"them two\", said of the parents. It is the one letter ya: ꙗ in the old text, and ѧ in today's.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.19:15"
+        ],
+        "o": [
+          "marianus:612504",
+          "marianus:612505"
+        ],
+        "t": "marks",
+        "text": "The same words, \"was born\". The old text puts сѧ before its verb, and today's after it, as one word with it.",
+        "story": "marks",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.20": [
+      {
+        "n": [
+          "JOHN.9.20:3",
+          "JOHN.9.20:5",
+          "JOHN.9.20:6",
+          "JOHN.9.20:9",
+          "JOHN.9.20:12",
+          "JOHN.9.20:13",
+          "JOHN.9.20:14",
+          "JOHN.9.20:15",
+          "JOHN.9.20:16"
+        ],
+        "o": [
+          "marianus:612514",
+          "marianus:612516",
+          "marianus:612517",
+          "marianus:612521",
+          "marianus:612524",
+          "marianus:612525",
+          "marianus:612527",
+          "marianus:612528",
+          "marianus:612529"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:4"
+        ],
+        "o": [
+          "marianus:612515"
+        ],
+        "is": "parents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:10"
+        ],
+        "o": [
+          "marianus:612522"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:11"
+        ],
+        "o": [
+          "marianus:612523"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:1"
+        ],
+        "o": [
+          "marianus:612512"
+        ],
+        "is": [
+          "sta",
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:7"
+        ],
+        "o": [
+          "marianus:612518"
+        ],
+        "is": "sta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:8"
+        ],
+        "o": [
+          "marianus:612520"
+        ],
+        "t": "forms",
+        "text": "Two numbers of \"we know\". Two parents speak, so the old text has the dual, \"we two know\". Today's has the plural, like the Greek Οἴδαμεν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.20:17"
+        ],
+        "o": [
+          "marianus:612530",
+          "marianus:612531"
+        ],
+        "t": "marks",
+        "text": "The same words, \"was born\". As in verse 19, the old text puts сѧ before its verb, and today's after it, as one word with it.",
+        "story": "marks",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.21": [
+      {
+        "n": [
+          "JOHN.9.21:1",
+          "JOHN.9.21:4",
+          "JOHN.9.21:8",
+          "JOHN.9.21:10",
+          "JOHN.9.21:11",
+          "JOHN.9.21:18",
+          "JOHN.9.21:20",
+          "JOHN.9.21:21",
+          "JOHN.9.21:22",
+          "JOHN.9.21:24"
+        ],
+        "o": [
+          "marianus:612533",
+          "marianus:612536",
+          "marianus:612541",
+          "marianus:612542",
+          "marianus:612544",
+          "marianus:612549",
+          "marianus:612555",
+          "marianus:612556",
+          "marianus:612557",
+          "marianus:612559"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:3"
+        ],
+        "o": [
+          "marianus:612535"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:9"
+        ],
+        "o": [
+          "marianus:612543"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:17"
+        ],
+        "o": [
+          "marianus:612553"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:19"
+        ],
+        "o": [
+          "marianus:612550"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:6",
+          "JOHN.9.21:12",
+          "JOHN.9.21:14"
+        ],
+        "o": [
+          "marianus:612538",
+          "marianus:612545",
+          "marianus:612547"
+        ],
+        "t": "forms",
+        "text": "As in verse 20, the old text has the dual for the two parents: \"we two know\", and \"we two\". Today's has the plural each time, like the Greek οἴδαμεν and ἡμεῖς.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:7"
+        ],
+        "o": [
+          "marianus:612540"
+        ],
+        "t": "words",
+        "text": "Two words for \"or\". The old one is ли. Today's is и҆лѝ, which is и and ли together. The old manuscripts have или as well.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:15"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"himself\" here, like the Greek αὐτός. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.21:16"
+        ],
+        "o": [
+          "marianus:612552"
+        ],
+        "t": "sound",
+        "text": "The same word, \"age\". The old one has -здр-, with a д that makes the sounds easier to say together. Today's has -зр-. It also has о for the ъ of въ-.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.22": [
+      {
+        "n": [
+          "JOHN.9.22:4",
+          "JOHN.9.22:5",
+          "JOHN.9.22:15"
+        ],
+        "o": [
+          "marianus:612564",
+          "marianus:612566",
+          "marianus:612580"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:3"
+        ],
+        "o": [
+          "marianus:612563"
+        ],
+        "is": "parents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:8"
+        ],
+        "o": [
+          "marianus:612571"
+        ],
+        "is": "already",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:10"
+        ],
+        "o": [
+          "marianus:612574"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:17"
+        ],
+        "o": [
+          "marianus:612581"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:19"
+        ],
+        "o": [
+          "marianus:612584"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:21"
+        ],
+        "o": [
+          "marianus:612586"
+        ],
+        "is": [
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:22"
+        ],
+        "o": [
+          "marianus:612587"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:1"
+        ],
+        "o": [
+          "marianus:612561"
+        ],
+        "t": "words",
+        "text": "The old сице is \"thus\", \"in this way\". Today's word is \"these things\", like the Greek Ταῦτα.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:2"
+        ],
+        "o": [
+          "marianus:612562"
+        ],
+        "is": "rekosta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:6"
+        ],
+        "o": [
+          "marianus:612567",
+          "marianus:612568"
+        ],
+        "is": [
+          "ashete",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:7",
+          "JOHN.9.22:12"
+        ],
+        "o": [
+          "marianus:612569",
+          "marianus:612576"
+        ],
+        "t": "words",
+        "text": "Two words for \"the Jews\", first in the genitive after \"feared\", and then in the nominative. Today's text has і҆ꙋде́є in verse 18, and another word for the same people here.",
+        "more": "In Church Slavonic this other word is a plain name. In modern Russian the same word is an insult.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:11"
+        ],
+        "o": [
+          "marianus:612573",
+          "marianus:612575"
+        ],
+        "t": "sound",
+        "text": "The same words, \"had agreed\". The old text puts сѧ before \"had\", away from its verb. Today's puts it after the verb, as one word with it, and leaves out the ъ of съ-.",
+        "story": "marks",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:14"
+        ],
+        "o": [
+          "marianus:612579"
+        ],
+        "t": "sound",
+        "text": "The same word, \"if\". Here the old one begins with ꙗ. Mostly the old manuscripts begin it with а, as today's text does.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:16"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"him\" here, like the Greek αὐτόν. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:18"
+        ],
+        "o": [
+          "marianus:612582"
+        ],
+        "t": "sound",
+        "text": "The same name, \"Christ\", written short in both texts. In full the old word is хръста. Today's has и for the old ъ, as the Greek has ι in Χριστός.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.22:20"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"from\" before \"the synagogue\". In the old text the genitive says it alone. The Greek has one word for it all, ἀποσυνάγωγος.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.23": [
+      {
+        "n": [
+          "JOHN.9.23:1",
+          "JOHN.9.23:2",
+          "JOHN.9.23:4",
+          "JOHN.9.23:6",
+          "JOHN.9.23:9"
+        ],
+        "o": [
+          "marianus:612589",
+          "marianus:612590",
+          "marianus:612592",
+          "marianus:612595",
+          "marianus:612598"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.23:3"
+        ],
+        "o": [
+          "marianus:612591"
+        ],
+        "is": "parents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.23:8"
+        ],
+        "o": [
+          "marianus:612597"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.23:10"
+        ],
+        "o": [
+          "marianus:612599"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.23:5"
+        ],
+        "o": [
+          "marianus:612593"
+        ],
+        "is": "rekosta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.23:7"
+        ],
+        "o": [
+          "marianus:612596"
+        ],
+        "t": "sound",
+        "text": "The same word, \"age\". As in verse 21, the old one has -здр-, and today's has -зр-. Today's text also has о for the ъ of въ-.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.24": [
+      {
+        "n": [
+          "JOHN.9.24:5",
+          "JOHN.9.24:6",
+          "JOHN.9.24:7",
+          "JOHN.9.24:8",
+          "JOHN.9.24:10",
+          "JOHN.9.24:11",
+          "JOHN.9.24:14",
+          "JOHN.9.24:16",
+          "JOHN.9.24:19"
+        ],
+        "o": [
+          "marianus:612605",
+          "marianus:612606",
+          "marianus:612607",
+          "marianus:612609",
+          "marianus:612611",
+          "marianus:612612",
+          "marianus:612616",
+          "marianus:612618",
+          "marianus:612621"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:3"
+        ],
+        "o": [
+          "marianus:612603"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:4",
+          "JOHN.9.24:17"
+        ],
+        "o": [
+          "marianus:612604",
+          "marianus:612619"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:9"
+        ],
+        "o": [
+          "marianus:612610"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:12"
+        ],
+        "o": [
+          "marianus:612613"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:13"
+        ],
+        "o": [
+          "marianus:612614"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:18"
+        ],
+        "o": [
+          "marianus:612620"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:20"
+        ],
+        "o": [
+          "marianus:612622"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:1"
+        ],
+        "o": [
+          "marianus:612601"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"they called\", as in verse 18. The old one is built on \"to call\". Today's is built on гла́съ, \"voice\", like the Greek ἐφώνησαν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.24:15"
+        ],
+        "o": [
+          "marianus:612617"
+        ],
+        "is": "wemy",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.25": [
+      {
+        "n": [
+          "JOHN.9.25:3",
+          "JOHN.9.25:4",
+          "JOHN.9.25:5",
+          "JOHN.9.25:10",
+          "JOHN.9.25:11",
+          "JOHN.9.25:13",
+          "JOHN.9.25:14",
+          "JOHN.9.25:15"
+        ],
+        "o": [
+          "marianus:612626",
+          "marianus:612627",
+          "marianus:612628",
+          "marianus:612634",
+          "marianus:612636",
+          "marianus:612638",
+          "marianus:612639",
+          "marianus:612640"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:1"
+        ],
+        "o": [
+          "marianus:612624"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:6"
+        ],
+        "o": [
+          "marianus:612630"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:8"
+        ],
+        "o": [
+          "marianus:612632"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:12"
+        ],
+        "o": [
+          "marianus:612637"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:16"
+        ],
+        "o": [
+          "marianus:612641"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:18"
+        ],
+        "o": [
+          "marianus:612643"
+        ],
+        "is": "isee",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:2"
+        ],
+        "o": [
+          "marianus:612625"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.25:7"
+        ],
+        "o": [
+          "marianus:612631"
+        ],
+        "t": "words",
+        "text": "Two words with one stem. The old one is a noun, \"a sinner\". Today's is an adjective, \"sinful\". The Greek ἁμαρτωλός can be either.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.26": [
+      {
+        "n": [
+          "JOHN.9.26:3",
+          "JOHN.9.26:5",
+          "JOHN.9.26:7",
+          "JOHN.9.26:8",
+          "JOHN.9.26:10",
+          "JOHN.9.26:11"
+        ],
+        "o": [
+          "marianus:612647",
+          "marianus:612650",
+          "marianus:612652",
+          "marianus:612654",
+          "marianus:612656",
+          "marianus:612657"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.26:1"
+        ],
+        "o": [
+          "marianus:612645"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.26:4"
+        ],
+        "o": [
+          "marianus:612648"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.26:6"
+        ],
+        "o": [
+          "marianus:612651"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.26:9"
+        ],
+        "o": [
+          "marianus:612655"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.27": [
+      {
+        "n": [
+          "JOHN.9.27:4",
+          "JOHN.9.27:6",
+          "JOHN.9.27:8",
+          "JOHN.9.27:9",
+          "JOHN.9.27:12",
+          "JOHN.9.27:13",
+          "JOHN.9.27:14",
+          "JOHN.9.27:15",
+          "JOHN.9.27:17",
+          "JOHN.9.27:19"
+        ],
+        "o": [
+          "marianus:612660",
+          "marianus:612662",
+          "marianus:612664",
+          "marianus:612666",
+          "marianus:612669",
+          "marianus:612671",
+          "marianus:612672",
+          "marianus:612673",
+          "marianus:612676",
+          "marianus:612677"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.27:5"
+        ],
+        "o": [
+          "marianus:612661"
+        ],
+        "is": "already",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.27:10"
+        ],
+        "o": [
+          "marianus:612668"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.27:11",
+          "JOHN.9.27:18"
+        ],
+        "o": [
+          "marianus:612667",
+          "marianus:612674"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.27:16"
+        ],
+        "o": [
+          "marianus:612675"
+        ],
+        "is": "tsyend",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.27:1",
+          "JOHN.9.27:2"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"He answered them\", like the Greek. The old text goes straight to his words.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.27:3"
+        ],
+        "o": [
+          "marianus:612659"
+        ],
+        "t": "forms",
+        "text": "Two forms of the aorist, \"I said\". The old one has the long vowel ѣ, and loses the к of the stem before -хъ. Today's keeps рек- and adds -охъ.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.28": [
+      {
+        "n": [
+          "JOHN.9.28:1",
+          "JOHN.9.28:5",
+          "JOHN.9.28:8",
+          "JOHN.9.28:10",
+          "JOHN.9.28:11",
+          "JOHN.9.28:12"
+        ],
+        "o": [
+          "marianus:612679",
+          "marianus:612683",
+          "marianus:612686",
+          "marianus:612688",
+          "marianus:612689",
+          "marianus:612691"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:3",
+          "JOHN.9.28:6"
+        ],
+        "o": [
+          "marianus:612681",
+          "marianus:612684"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:4"
+        ],
+        "o": [
+          "marianus:612682"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:9"
+        ],
+        "o": [
+          "marianus:612687"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:16"
+        ],
+        "o": [
+          "marianus:612695"
+        ],
+        "is": "tsyend",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:7"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"to him\" here. The old text goes on without it, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:14"
+        ],
+        "o": [
+          "marianus:612693"
+        ],
+        "t": "forms",
+        "text": "The same adjective, \"of Moses\", with \"disciples\". The old plural ends in -и, and today's in -ы. Today's text also writes the name with ѡ and ѷ, after the Greek Μωϋσῆς.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.28:15"
+        ],
+        "o": [
+          "marianus:612694"
+        ],
+        "is": "wemy",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.29": [
+      {
+        "n": [
+          "JOHN.9.29:1",
+          "JOHN.9.29:3",
+          "JOHN.9.29:7"
+        ],
+        "o": [
+          "marianus:612697",
+          "marianus:612699",
+          "marianus:612704"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.29:5",
+          "JOHN.9.29:6"
+        ],
+        "o": [
+          "marianus:612701",
+          "marianus:612702"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.29:11"
+        ],
+        "o": [
+          "marianus:612708"
+        ],
+        "is": [
+          "jersnasals",
+          "joined"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.29:12"
+        ],
+        "o": [
+          "marianus:612710"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.29:2",
+          "JOHN.9.29:10"
+        ],
+        "o": [
+          "marianus:612698",
+          "marianus:612707"
+        ],
+        "is": "wemy",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.29:4"
+        ],
+        "o": [
+          "marianus:612700"
+        ],
+        "t": "forms",
+        "text": "The same name, \"Moses\", in the dative. Today's text writes it with ѡ and ѷ, after the Greek Μωϋσῆς, and has е for ѣ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.30": [
+      {
+        "n": [
+          "JOHN.9.30:3",
+          "JOHN.9.30:4",
+          "JOHN.9.30:5",
+          "JOHN.9.30:6",
+          "JOHN.9.30:11",
+          "JOHN.9.30:12",
+          "JOHN.9.30:14",
+          "JOHN.9.30:17",
+          "JOHN.9.30:19",
+          "JOHN.9.30:20"
+        ],
+        "o": [
+          "marianus:612714",
+          "marianus:612715",
+          "marianus:612716",
+          "marianus:612718",
+          "marianus:612724",
+          "marianus:612725",
+          "marianus:612727",
+          "marianus:612732",
+          "marianus:612734",
+          "marianus:612735"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:1"
+        ],
+        "o": [
+          "marianus:612712"
+        ],
+        "is": [
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:2"
+        ],
+        "o": [
+          "marianus:612713"
+        ],
+        "is": "human",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:7"
+        ],
+        "o": [
+          "marianus:612719"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:9"
+        ],
+        "o": [
+          "marianus:612721"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:10",
+          "JOHN.9.30:16"
+        ],
+        "o": [
+          "marianus:612722",
+          "marianus:612730"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:15"
+        ],
+        "o": [
+          "marianus:612728"
+        ],
+        "is": [
+          "jersnasals",
+          "joined"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.30:18"
+        ],
+        "o": [
+          "marianus:612733"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.31": [
+      {
+        "n": [
+          "JOHN.9.31:3",
+          "JOHN.9.31:10",
+          "JOHN.9.31:11",
+          "JOHN.9.31:13",
+          "JOHN.9.31:15",
+          "JOHN.9.31:17"
+        ],
+        "o": [
+          "marianus:612739",
+          "marianus:612747",
+          "marianus:612748",
+          "marianus:612751",
+          "marianus:612753",
+          "marianus:612755"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:5"
+        ],
+        "o": [
+          "marianus:612741"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:7",
+          "JOHN.9.31:18"
+        ],
+        "o": [
+          "marianus:612743",
+          "marianus:612756"
+        ],
+        "is": "aat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:8"
+        ],
+        "o": [
+          "marianus:612745"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:9"
+        ],
+        "o": [
+          "marianus:612746"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:12"
+        ],
+        "o": [
+          "marianus:612749"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:14"
+        ],
+        "o": [
+          "marianus:612752"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:1"
+        ],
+        "o": [
+          "marianus:612737"
+        ],
+        "is": "wemy",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:4"
+        ],
+        "o": [
+          "marianus:612740"
+        ],
+        "t": "forms",
+        "text": "Two cases of \"sinners\" after \"heareth\". The old one is the genitive, which this verb takes, like the Greek ἁμαρτωλῶν. Today's is the accusative.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.31:16"
+        ],
+        "o": [
+          "marianus:612754"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"doeth\". The old one has the prefix съ-, and looks at the action as a whole. Today's has no prefix, and looks at it as going on.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.32": [
+      {
+        "n": [
+          "JOHN.9.32:2",
+          "JOHN.9.32:4",
+          "JOHN.9.32:5",
+          "JOHN.9.32:6",
+          "JOHN.9.32:8",
+          "JOHN.9.32:9",
+          "JOHN.9.32:10"
+        ],
+        "o": [
+          "marianus:612759",
+          "marianus:612761",
+          "marianus:612763",
+          "marianus:612764",
+          "marianus:612766",
+          "marianus:612767",
+          "marianus:612768"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.32:1"
+        ],
+        "o": [
+          "marianus:612758"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.32:3"
+        ],
+        "o": [
+          "marianus:612760"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.32:7"
+        ],
+        "o": [
+          "marianus:612765"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.33": [
+      {
+        "n": [
+          "JOHN.9.33:4",
+          "JOHN.9.33:9",
+          "JOHN.9.33:11",
+          "JOHN.9.33:12"
+        ],
+        "o": [
+          "marianus:612775",
+          "marianus:612779",
+          "marianus:612781",
+          "marianus:612782"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.33:1"
+        ],
+        "o": [
+          "marianus:612770"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.33:6"
+        ],
+        "o": [
+          "marianus:612773"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.33:7"
+        ],
+        "o": [
+          "marianus:612774"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.33:3",
+          "JOHN.9.33:10"
+        ],
+        "o": [
+          "marianus:612772",
+          "marianus:612780"
+        ],
+        "t": "forms",
+        "text": "The small word that makes a verb conditional, \"would\". The old би belongs to a set of forms used only for this. Today's бы̀ looks like the aorist, \"he was\".",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.33:5"
+        ],
+        "o": [
+          "marianus:612776"
+        ],
+        "t": "forms",
+        "text": "The same word, \"this\". The old one is short: its ъ stands here for ь. Today's is се́й, with the pronoun и added at the end.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.34": [
+      {
+        "n": [
+          "JOHN.9.34:2",
+          "JOHN.9.34:4",
+          "JOHN.9.34:6",
+          "JOHN.9.34:7",
+          "JOHN.9.34:9",
+          "JOHN.9.34:10",
+          "JOHN.9.34:11",
+          "JOHN.9.34:12",
+          "JOHN.9.34:14",
+          "JOHN.9.34:15",
+          "JOHN.9.34:16"
+        ],
+        "o": [
+          "marianus:612785",
+          "marianus:612787",
+          "marianus:612790",
+          "marianus:612791",
+          "marianus:612794",
+          "marianus:612795",
+          "marianus:612797",
+          "marianus:612798",
+          "marianus:612800",
+          "marianus:612801",
+          "marianus:612803"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.34:1"
+        ],
+        "o": [
+          "marianus:612784"
+        ],
+        "is": [
+          "jers",
+          "shta",
+          "sha"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.34:3"
+        ],
+        "o": [
+          "marianus:612786"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.34:5",
+          "JOHN.9.34:19"
+        ],
+        "o": [
+          "marianus:612789",
+          "marianus:612806"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.34:8"
+        ],
+        "o": [
+          "marianus:612792",
+          "marianus:612793"
+        ],
+        "is": [
+          "jers",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.34:17"
+        ],
+        "o": [
+          "marianus:612804"
+        ],
+        "is": [
+          "jers",
+          "sha"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.34:18"
+        ],
+        "o": [
+          "marianus:612805"
+        ],
+        "is": "him",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.35": [
+      {
+        "n": [
+          "JOHN.9.35:3",
+          "JOHN.9.35:6",
+          "JOHN.9.35:7",
+          "JOHN.9.35:8",
+          "JOHN.9.35:10",
+          "JOHN.9.35:11",
+          "JOHN.9.35:12",
+          "JOHN.9.35:13"
+        ],
+        "o": [
+          "marianus:612811",
+          "marianus:612814",
+          "marianus:612816",
+          "marianus:612817",
+          "marianus:612819",
+          "marianus:612820",
+          "marianus:612822",
+          "marianus:612823"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.35:2"
+        ],
+        "o": [
+          "marianus:612810"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.35:4"
+        ],
+        "o": [
+          "marianus:612812"
+        ],
+        "is": [
+          "jers",
+          "sha"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.35:5",
+          "JOHN.9.35:9"
+        ],
+        "o": [
+          "marianus:612813",
+          "marianus:612818"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.35:16"
+        ],
+        "o": [
+          "marianus:612826"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.35:17"
+        ],
+        "o": [
+          "marianus:612827"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.35:1"
+        ],
+        "o": [
+          "marianus:612809"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"heard\". Today's has the prefix оу-. The old manuscripts have both verbs.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.36": [
+      {
+        "n": [
+          "JOHN.9.36:2",
+          "JOHN.9.36:3",
+          "JOHN.9.36:4",
+          "JOHN.9.36:6",
+          "JOHN.9.36:12"
+        ],
+        "o": [
+          "marianus:612830",
+          "marianus:612831",
+          "marianus:612832",
+          "marianus:612834",
+          "marianus:612842"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.36:1"
+        ],
+        "o": [
+          "marianus:612829"
+        ],
+        "is": [
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.36:7"
+        ],
+        "o": [
+          "marianus:612835"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.36:8"
+        ],
+        "o": [
+          "marianus:612836"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.36:5"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"and\" before the question, like the Greek Καί. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.36:10"
+        ],
+        "o": [
+          "marianus:612839",
+          "marianus:612840"
+        ],
+        "t": "words",
+        "text": "Two ways to say \"I might believe\". The old text has two words, \"take faith\", as in verse 18. Today's has one verb, like the Greek πιστεύσω.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.37": [
+      {
+        "n": [
+          "JOHN.9.37:1",
+          "JOHN.9.37:3",
+          "JOHN.9.37:7",
+          "JOHN.9.37:9"
+        ],
+        "o": [
+          "marianus:612844",
+          "marianus:612846",
+          "marianus:612851",
+          "marianus:612853"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:4"
+        ],
+        "o": [
+          "marianus:612847"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:8"
+        ],
+        "o": [
+          "marianus:612850"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:10"
+        ],
+        "o": [
+          "marianus:612854"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:12"
+        ],
+        "o": [
+          "marianus:612856"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:13"
+        ],
+        "o": [
+          "marianus:612857"
+        ],
+        "is": "toi",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:14"
+        ],
+        "o": [
+          "marianus:612858"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:5"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"both\" here, like the Greek Καί. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.37:6"
+        ],
+        "o": [
+          "marianus:612849"
+        ],
+        "t": "forms",
+        "text": "The same form, \"hast seen\". The old text writes its last letter ꙑ, because the next word is и, \"him\": the ъ and the и are said together.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 9.38": [
+      {
+        "n": [
+          "JOHN.9.38:1",
+          "JOHN.9.38:3",
+          "JOHN.9.38:6",
+          "JOHN.9.38:8"
+        ],
+        "o": [
+          "marianus:612860",
+          "marianus:612862",
+          "marianus:612865",
+          "marianus:612868"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.38:4"
+        ],
+        "o": [
+          "marianus:612863"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.38:5"
+        ],
+        "o": [
+          "marianus:612864"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.9.38:7"
+        ],
+        "o": [
+          "marianus:612866",
+          "marianus:612867"
+        ],
+        "is": "sia",
+        "status": "draft"
+      }
+    ]
+  }
+}

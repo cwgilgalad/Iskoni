@@ -33,6 +33,11 @@
         "hash": "62839ff06f074aa9"
       }
     },
+    "L00d103e2e2": {
+      "short": "one … another; some",
+      "more": "It picks out one person or group from among others: ови глаголаахѫ ꙗко благъ естъ, \"some said, He is a good man\" ([John 7:12](read:JOHN.7.12@marianus)), and ового бишѧ ового же оубишѧ, \"beat one, and killed another\" ([Matthew 21:35](read:MATT.21.35@marianus)).",
+      "status": "draft"
+    },
     "L01b07d885b": {
       "short": "blood",
       "more": "It renders Greek αἷμα: плъть и крвъ, \"flesh and blood\" ([Matthew 16:17](read:MATT.16.17@marianus)).",
@@ -247,6 +252,11 @@
         "hash": "72e4aafe96f27df3"
       }
     },
+    "L093fe1dd87": {
+      "short": "to spit",
+      "more": "It renders Greek πτύω and ἐμπτύω: и плинѫвъше на нь, \"And they spit upon him\" ([Matthew 27:30](read:MATT.27.30@marianus)).",
+      "status": "draft"
+    },
     "L0983778c7c": {
       "short": "people",
       "more": "It has only plural forms, and renders Greek λαός: за люди, \"for the people\" ([John 11:50](read:JOHN.11.50@marianus)).",
@@ -262,6 +272,11 @@
         "date": "2026-12-22",
         "hash": "331c520376621361"
       }
+    },
+    "L09a0bc0396": {
+      "short": "out, outside",
+      "more": "It renders Greek ἔξω: лазаре грѧди вонъ, \"Lazarus, come forth\" ([John 11:43](read:JOHN.11.43@marianus)), and не ижденѫ вонъ, \"I will in no wise cast out\" ([John 6:37](read:JOHN.6.37@marianus)). The manuscripts write both вънъ and вонъ.",
+      "status": "draft"
     },
     "L0a5d94ec9f": {
       "short": "no one, no man",
@@ -292,6 +307,11 @@
         "date": "2026-12-22",
         "hash": "abe30e1966b9e26d"
       }
+    },
+    "L0be8b9005c": {
+      "short": "clay, mud",
+      "more": "It renders Greek πηλός: съпаси мѩ отъ брениꙗ, \"Save me from the mire\" ([Psalm 68:15](read:PS.68.15@psal-sin)).",
+      "status": "draft"
     },
     "L0c0a92fd9a": {
       "short": "witness, testimony",
@@ -733,6 +753,11 @@
         "hash": "0f6c2e2ca3e0748a"
       }
     },
+    "L1a18d6eac5": {
+      "short": "to wash",
+      "more": "It renders Greek νίπτω, \"to wash a part of the body\": тꙑ ли мои оумꙑеши ноѕѣ, \"dost thou wash my feet?\" ([John 13:6](read:JOHN.13.6@marianus)). With сѧ it is \"to wash oneself\", as in John 9:7.",
+      "status": "draft"
+    },
     "L1a49b38034": {
       "short": "low estate, humbleness",
       "more": "It renders Greek ταπείνωσις: съмѣрение рабꙑ своеѩ, \"the low estate of his handmaiden\" ([Luke 1:48](read:LUKE.1.48@marianus)).",
@@ -957,6 +982,11 @@
         "date": "2026-12-22",
         "hash": "750056590fa06d46"
       }
+    },
+    "L20f60f56d5": {
+      "short": "from where, whence",
+      "more": "It renders Greek πόθεν. Codex Zographensis writes it as one word, отъкѫдоу ([Matthew 15:33](read:MATT.15.33@zogr), \"Whence should we have so much bread\"). Codex Marianus is printed with a space after the отъ, \"from\", as in \"Whence art thou?\" ([John 19:9](read:JOHN.19.9@marianus)) and \"ye know whence I am\" ([John 7:28](read:JOHN.7.28@marianus)).",
+      "status": "draft"
     },
     "L217512cfd6": {
       "short": "to make angry; with сѧ, to be angry",
@@ -2837,6 +2867,11 @@
         "hash": "7fe5fc40b7f3bb75"
       }
     },
+    "L5613196659": {
+      "short": "age, full age",
+      "more": "It renders Greek ἡλικία, \"time of life\": въздрастъ иматъ, \"He is of age\" ([John 9:23](read:JOHN.9.23@marianus)).",
+      "status": "draft"
+    },
     "L56203b43aa": {
       "short": "to go over, to pass",
       "more": "It renders Greek μεταβαίνω, παρέρχομαι and διέρχομαι: прѣидетъ отъ съмръти, \"is passed from death\" ([John 5:24](read:JOHN.5.24@marianus)).",
@@ -2992,6 +3027,11 @@
         "hash": "e32c26f60522320b"
       }
     },
+    "L599202aa62": {
+      "short": "to pass by; to pass away",
+      "more": "It is ити, \"to go\", with мимо, \"past\", and the edition writes it as two words. It renders Greek παρέρχομαι and its like: видѣвъ и мимо иде, \"looked [on him], and passed by\" ([Luke 10:32](read:LUKE.10.32@marianus)), and словеса моꙗ не мимо идѫтъ, \"my words shall not pass away\" ([Matthew 24:35](read:MATT.24.35@marianus)).",
+      "status": "draft"
+    },
     "L5a92064d79": {
       "short": "body",
       "more": "It renders Greek σῶμα: вьзѧсѧ тѣло его, \"took up the body\" ([Matthew 14:12](read:MATT.14.12@marianus)).",
@@ -3086,6 +3126,11 @@
         "date": "2026-12-22",
         "hash": "ab3d537da9f512d7"
       }
+    },
+    "L5c80e30e57": {
+      "short": "to lead, to bring",
+      "more": "It renders Greek ἄγω and ἀπάγω, of people who are led somewhere: вѣсѧ и къ аннѣ, \"led him away to Annas\" ([John 18:13](read:JOHN.18.13@marianus)).",
+      "status": "draft"
     },
     "L5caacd9385": {
       "short": "name",
@@ -3581,6 +3626,11 @@
         "hash": "87b576a72069546c"
       }
     },
+    "L6befae2b98": {
+      "short": "to work, to do",
+      "more": "It renders Greek ἐργάζομαι, \"to work\", and also πράσσω, \"to do\": вьсѣкъ бо дѣлаѩи зъла, \"For every one that doeth evil\" ([John 3:20](read:JOHN.3.20@marianus)). It is built on дѣло, \"work\".",
+      "status": "draft"
+    },
     "L6c75a91f4e": {
       "short": "my, mine",
       "more": "It renders Greek μου, \"of me\", and ἐμός, \"mine\". It takes the form of its noun: дъшти моꙗ, \"my daughter\" ([Matthew 15:22](read:MATT.15.22@marianus)).",
@@ -3793,6 +3843,11 @@
         "hash": "a1c9d39da0173d6a"
       }
     },
+    "L71a9c2468c": {
+      "short": "you two",
+      "more": "The dual of \"you\". Greek has only a plural here, so the translators had to see for themselves that two people are meant: аще вама къто речетъ, \"if any man say unto you\" ([Mark 11:3](read:MARK.11.3@marianus)), is said to two disciples.",
+      "status": "draft"
+    },
     "L7209e6a6f3": {
       "short": "time",
       "more": "It renders Greek καιρός and χρόνος: въ врѣмѧ се, \"in this time\" ([Mark 10:30](read:MARK.10.30@marianus)).",
@@ -3962,6 +4017,11 @@
         "hash": "6e8bb0bbd2318ff8"
       }
     },
+    "L75e35d8eec": {
+      "short": "neighbour",
+      "more": "It renders Greek γείτων, one who lives close by: съзꙑваатъ дроугꙑ и сѫсѣдꙑ, \"he calleth together [his] friends and neighbours\" ([Luke 15:6](read:LUKE.15.6@marianus)).",
+      "status": "draft"
+    },
     "L7601b9c11e": {
       "short": "friend",
       "more": "It renders Greek φίλος: лазаръ дроугъ нашъ оусъпе, \"Our friend Lazarus sleepeth\" ([John 11:11](read:JOHN.11.11@marianus)).",
@@ -4050,6 +4110,11 @@
         "date": "2026-12-22",
         "hash": "f48f8d88e06cf9ac"
       }
+    },
+    "L796d274196": {
+      "short": "blind",
+      "more": "It renders Greek τυφλός: вожди сѫтъ слѣпи слѣпьцемъ, \"they be blind leaders of the blind\" ([Matthew 15:14](read:MATT.15.14@marianus)). The long form can stand alone, for the people: слѣпии прозираѭтъ, \"The blind receive their sight\" ([Matthew 11:5](read:MATT.11.5@marianus)).",
+      "status": "draft"
     },
     "L79a75e61da": {
       "short": "to deprive; with сѧ, to lack",
@@ -4775,6 +4840,11 @@
         "hash": "55a90c79ce2f9fd9"
       }
     },
+    "L91daaf594c": {
+      "short": "pool",
+      "more": "It renders Greek κολυμβήθρα, a pool to bathe in: въвръжетъ мѧ въ кѫпѣль, \"to put me into the pool\" ([John 5:7](read:JOHN.5.7@marianus)).",
+      "status": "draft"
+    },
     "L937f878b7c": {
       "short": "there",
       "more": "It renders Greek ἐκεῖ: и прѣбꙑстъ тоу, \"and there he abode\" ([John 10:40](read:JOHN.10.40@marianus)).",
@@ -4835,6 +4905,11 @@
         "hash": "01268a68441b6f30"
       }
     },
+    "L97d0a46c84": {
+      "short": "the second time, again",
+      "more": "It renders Greek ἐκ δευτέρου and δίς: въторицеѭ кокотъ въспѣтъ, \"the second time the cock crew\" ([Mark 14:72](read:MARK.14.72@marianus)). It is built on the word for \"second\".",
+      "status": "draft"
+    },
     "L97e1313923": {
       "short": "to make glad; with сѧ, to be merry",
       "more": "It renders Greek εὐφραίνω, and nearly always has сѧ with it: да съ дроугꙑ моими възвеселилъ сѧ бимь, \"that I might make merry with my friends\" ([Luke 15:29](read:LUKE.15.29@marianus)).",
@@ -4849,6 +4924,11 @@
         "date": "2026-12-24",
         "hash": "6a9b0493eb313b6b"
       }
+    },
+    "L98306cf413": {
+      "short": "or",
+      "more": "It renders Greek ἤ: или что глаголеши съ неѭ, \"or, Why talkest thou with her?\" ([John 4:27](read:JOHN.4.27@marianus)), and или ни, \"or not\" ([Matthew 22:17](read:MATT.22.17@marianus)). It is made of и, \"and\", and ли, the word that asks a question.",
+      "status": "draft"
     },
     "L984b9e2faf": {
       "short": "to do, to make",
@@ -4942,6 +5022,11 @@
         "date": "2026-12-22",
         "hash": "4565712080dfcc39"
       }
+    },
+    "L9a6427439b": {
+      "short": "marvellous, strange",
+      "more": "It renders Greek θαυμαστός, \"to be wondered at\", and παράδοξος, \"past belief\": естъ дивъна въ очию нашею, \"it is marvellous in our eyes\" ([Matthew 21:42](read:MATT.21.42@marianus)), and видѣхомъ дивъна дьнесь, \"We have seen strange things to day\" ([Luke 5:26](read:LUKE.5.26@marianus)).",
+      "status": "draft"
     },
     "L9a7925bebd": {
       "short": "to look upon, to regard",
@@ -5311,6 +5396,11 @@
         "hash": "e1539ec654812f9a"
       }
     },
+    "La7d9e295c5": {
+      "short": "sinful; a sinner",
+      "more": "It renders Greek ἁμαρτωλός: къ грѣшънѫ мѫжю, \"with a man that is a sinner\" ([Luke 19:7](read:LUKE.19.7@marianus)). The noun грѣшьникъ, \"a sinner\", is built on it.",
+      "status": "draft"
+    },
     "La80bdaf161": {
       "short": "for, because of; behind",
       "more": "A preposition. With the accusative it is \"for\": доушѫ своѭ полагаатъ за овьцѧ, \"giveth his life for the sheep\" ([John 10:11](read:JOHN.10.11@marianus)).",
@@ -5479,6 +5569,11 @@
         "date": "2026-12-22",
         "hash": "bb30ed5c491a104d"
       }
+    },
+    "Lae13c7db44": {
+      "short": "to anoint, to smear",
+      "more": "It renders Greek ἀλείφω and ἐπιχρίω: помаза ноѕѣ, \"anointed the feet\" ([John 12:3](read:JOHN.12.3@marianus)). In John 9:6 it is said of clay.",
+      "status": "draft"
     },
     "Laf3b538c3b": {
       "short": "robber, extortioner",
@@ -5832,6 +5927,11 @@
         "hash": "5ebb37019d0a015f"
       }
     },
+    "Lbd2e20d9f1": {
+      "short": "a blind man",
+      "more": "It is a noun built on слѣпъ, \"blind\", and renders Greek τυφλός: еда можетъ слѣпецъ слѣпъца водити, \"Can the blind lead the blind?\" ([Luke 6:39](read:LUKE.6.39@marianus)).",
+      "status": "draft"
+    },
     "Lbd794b44aa": {
       "short": "head",
       "more": "It renders Greek κεφαλή: помажи главѫ своѭ, \"anoint thine head\" ([Matthew 6:17](read:MATT.6.17@marianus)).",
@@ -5847,6 +5947,11 @@
         "date": "2026-12-23",
         "hash": "7aa2d5269e6c2354"
       }
+    },
+    "Lbe2c81a05b": {
+      "short": "division, disagreement",
+      "more": "It renders Greek σχίσμα, \"a split\": распьрѣ же бꙑстъ въ народѣ, \"So there was a division among the people\" ([John 7:43](read:JOHN.7.43@marianus)).",
+      "status": "draft"
     },
     "Lbed4b0cbd9": {
       "short": "word, saying",
@@ -6112,6 +6217,11 @@
         "hash": "36d51fbf1031208c"
       }
     },
+    "Lc965ae3380": {
+      "short": "of Moses",
+      "more": "An adjective made from the name. It renders the Greek genitive, \"of Moses\": законъ мосѣовъ, \"the law of Moses\" ([John 7:23](read:JOHN.7.23@marianus)), and на мосѣовѣ сѣдалищи, \"in Moses’ seat\" ([Matthew 23:2](read:MATT.23.2@marianus)).",
+      "status": "draft"
+    },
     "Lc97d54211b": {
       "short": "goods, property",
       "more": "It renders Greek τὰ ὑπάρχοντα, \"what one has\", βίος and οὐσία: расточи имѣние свое, \"wasted his substance\" ([Luke 15:13](read:LUKE.15.13@marianus)).",
@@ -6326,6 +6436,11 @@
         "hash": "c230d54ef322b440"
       }
     },
+    "Lce824ffd07": {
+      "short": "to receive one's sight",
+      "more": "It renders Greek ἀναβλέπω: господи да прозьрѭ, \"Lord, that I may receive my sight\" ([Luke 18:41](read:LUKE.18.41@marianus)), and the answer прозьри, \"Receive thy sight\" ([Luke 18:42](read:LUKE.18.42@marianus)).",
+      "status": "draft"
+    },
     "Lceeb00ad09": {
       "short": "singing, music",
       "more": "In the Gospels it comes once, for Greek συμφωνία: слꙑша пѣниꙗ и ликꙑ, \"he heard musick and dancing\" ([Luke 15:25](read:LUKE.15.25@marianus)). It is made from пѣти, \"to sing\".",
@@ -6463,6 +6578,11 @@
         "date": "2026-12-24",
         "hash": "d3d9d9af721a0998"
       }
+    },
+    "Ld2be49fce9": {
+      "short": "synagogue; an assembly",
+      "more": "It renders Greek συναγωγή, \"a gathering\": съньмиште тъ съзъда намъ, \"he hath built us a synagogue\" ([Luke 7:5](read:LUKE.7.5@marianus)), and въ съньмищи, \"in the synagogue\" ([Luke 4:20](read:LUKE.4.20@marianus)).",
+      "status": "draft"
     },
     "Ld2deedf587": {
       "short": "to lie down; to sit down to eat",
@@ -6820,6 +6940,11 @@
         "hash": "324b6f5a13e41a80"
       }
     },
+    "Ldba2af5541": {
+      "short": "to keep, to guard; with сѧ, to beware",
+      "more": "It is said of keeping a commandment or a holy day: соботꙑ не хранитъ, \"he keepeth not the sabbath day\" ([John 9:16](read:JOHN.9.16@marianus)). With сѧ it is \"to keep oneself\": храните сѧ отъ is \"beware of\" ([Luke 12:15](read:LUKE.12.15@marianus)).",
+      "status": "draft"
+    },
     "Ldbbd854ae2": {
       "short": "kid, young goat",
       "more": "It renders Greek ἔριφος, once: николиже не далъ еси козьлѧте, \"thou never gavest me a kid\" ([Luke 15:29](read:LUKE.15.29@marianus)). Its stem ends in -ѧт-, like that of отрочѧ.",
@@ -6953,6 +7078,11 @@
         "date": "2026-12-18",
         "hash": "b379bb181113363a"
       }
+    },
+    "Le220961d8f": {
+      "short": "thus, in this way",
+      "more": "It renders Greek οὕτως, \"thus\": ави же сѧ сице, \"on this wise shewed he [himself]\" ([John 21:1](read:JOHN.21.1@marianus)). In John 9:22 it stands where the Greek has \"these things\".",
+      "status": "draft"
     },
     "Le252a6b18e": {
       "short": "not even; nor",
@@ -7118,6 +7248,11 @@
         "date": "2026-12-24",
         "hash": "017a5ac372544a37"
       }
+    },
+    "Le6e7335422": {
+      "short": "to hear, to listen to, to obey",
+      "more": "It renders Greek ἀκούω, \"to hear\", and ὑπακούω, \"to obey\", and takes the genitive: не послоушашѧ ихъ овъцѧ, \"the sheep did not hear them\" ([John 10:8](read:JOHN.10.8@marianus)), and вѣтри и море послоушаѭтъ его, \"even the winds and the sea obey him\" ([Matthew 8:27](read:MATT.8.27@marianus)).",
+      "status": "draft"
     },
     "Le74ae4dfc8": {
       "short": "country, region",
@@ -7534,6 +7669,11 @@
         "hash": "7a498e1045e30bc5"
       }
     },
+    "Lf49c6fbd51": {
+      "short": "to separate, to put out",
+      "more": "It renders Greek ἀφορίζω, \"to set apart\": отълѫчѧтъ зълꙑѩ отъ срѣдꙑ праведънꙑхъ, \"sever the wicked from among the just\" ([Matthew 13:49](read:MATT.13.49@marianus)). In John 9:22 it is said of someone put out of the synagogue.",
+      "status": "draft"
+    },
     "Lf4b144ab1a": {
       "short": "if",
       "more": "It renders Greek ἐάν and εἰ: господи аште хощеши, \"Lord, if thou wilt\" ([Matthew 8:2](read:MATT.8.2@marianus)). The manuscripts spell it аще or аште.",
@@ -7688,6 +7828,11 @@
         "hash": "4b54f98481a2d417"
       }
     },
+    "Lf874d32972": {
+      "short": "with сѧ, to bow down, to worship",
+      "more": "It renders Greek προσκυνέω, \"to worship\", with the dative: поклонисте сѧ емоу, \"worshipped him\" ([Matthew 28:9](read:MATT.28.9@marianus)). It can also be a plain stooping, κύπτω: пакꙑ поклонь сѧ, \"again he stooped down\" ([John 8:8](read:JOHN.8.8@marianus)).",
+      "status": "draft"
+    },
     "Lf8cafb3243": {
       "short": "to praise",
       "more": "It renders Greek αἰνέω: хвалити бога, \"to … praise God\" ([Luke 19:37](read:LUKE.19.37@marianus)).",
@@ -7750,6 +7895,11 @@
         "date": "2026-12-24",
         "hash": "003e2b9e07fd2875"
       }
+    },
+    "Lf9dec32d69": {
+      "short": "birth; birthday",
+      "more": "It renders Greek γένεσις and γενετή, \"birth\", and γενέσια, \"birthday\": мъноѕи о рождьствѣ его въздрадоуѭтъ сѧ, \"many shall rejoice at his birth\" ([Luke 1:14](read:LUKE.1.14@marianus)), and рождъствоу своемоу, \"on his birthday\", of Herod ([Mark 6:21](read:MARK.6.21@marianus)).",
+      "status": "draft"
     },
     "Lfa51b3a16e": {
       "short": "to serve, to be a servant",

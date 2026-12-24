@@ -286,5 +286,21 @@
   "to": "3d---md--i",
   "note": "LUKE 24.35 ꙗко сѧ позна има, Greek ὡς ἐγνώσθη αὐτοῖς: \"known to them\", the dative of the dual; the instrumental has the same letters",
   "reported": ""
+ },
+ {
+  "token": "marianus:612483",
+  "field": "morph",
+  "from": "3saia----i",
+  "to": "3paia----i",
+  "note": "JOHN 9.18 доньдеже призъвашѧ родителѣ, Greek ἕως ὅτου ἐφώνησαν τοὺς γονεῖς: \"until they called\", the plural; the ending -шѧ belongs to no singular",
+  "reported": ""
+ },
+ {
+  "token": "marianus:612601",
+  "field": "morph",
+  "from": "3saia----i",
+  "to": "3paia----i",
+  "note": "JOHN 9.24 призъвашѧ же въторицеѭ чловѣка, Greek ἐφώνησαν οὖν: \"then again called they\", the plural, as in verse 18",
+  "reported": ""
  }
 ]

@@ -1,0 +1,1039 @@
+{
+  "schema": 1,
+  "n": 19,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "\"…which is by interpretation, Sent.\" Verse 7 explains the name Siloam with one word, посъланъ. The participles of Chapter 17 say what someone does. This one says what is done to someone: he is sent, and someone else does the sending. It is called the **passive participle**."
+      },
+      {
+        "h": "Done to someone"
+      },
+      {
+        "example": {
+          "c": "JOHN 9",
+          "from": 7,
+          "ms": "marianus",
+          "mark": [
+            "marianus:760228"
+          ]
+        },
+        "note": "посъланъ is \"sent\", said of one man. It comes from посълати, \"to send\"."
+      },
+      {
+        "table": {
+          "caption": "How the past one is made",
+          "head": [
+            "",
+            "to do it",
+            "having it done to one"
+          ],
+          "rows": [
+            [
+              "send",
+              "посълати",
+              "посъланъ"
+            ],
+            [
+              "hand over",
+              "прѣдати",
+              "прѣданъ"
+            ],
+            [
+              "condemn",
+              "осѫдити",
+              "осѫжденъ"
+            ],
+            [
+              "crucify",
+              "пропѧти",
+              "пропѧтъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "l": "L8063145f4f"
+              },
+              {
+                "l": "L323b5e4065"
+              },
+              {
+                "l": "Le1ea10117f"
+              },
+              {
+                "l": "L04ff82f997"
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "mood": "infinitive"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "The mark is mostly -н-. After а and ѣ it is -нъ. Verbs in -ити have -енъ, and the consonant before it may change, as д does in осѫжденъ. So have verbs like рещи, \"to say\": речено is \"said\". A few verbs have -тъ."
+      },
+      {
+        "p": "It agrees with the one it speaks of, like an adjective. \"Saved\" is съпасенъ of a man, съпасена of a woman and съпасени of many."
+      },
+      {
+        "h": "He shall be put out"
+      },
+      {
+        "p": "With a form of \"to be\", this participle makes a whole statement."
+      },
+      {
+        "example": {
+          "c": "JOHN 9",
+          "from": 22,
+          "ms": "marianus",
+          "mark": [
+            "marianus:612584",
+            "marianus:612587"
+          ]
+        },
+        "note": "отълѫченъ is \"put out\", and бѫдетъ is \"shall be\". Other words can stand between the two."
+      },
+      {
+        "example": {
+          "c": "JOHN 9",
+          "from": 32,
+          "ms": "marianus",
+          "mark": [
+            "marianus:612760",
+            "marianus:612761"
+          ]
+        },
+        "note": "нѣстъ слꙑшано is \"it is not heard\", where the King James Version has \"was it not heard\". слꙑшано is neuter, because what was not heard is a whole statement and not a man or a woman."
+      },
+      {
+        "h": "Being called"
+      },
+      {
+        "p": "A present participle can be passive too. Its mark is -м-. In verse 11 нарицаемꙑ is \"that is called\": \"A man that is called Jesus\". The ending -ꙑ is short for -ꙑи, the long form. These are far fewer than the past ones, and the one you will meet most is this word."
+      },
+      {
+        "p": "So a verb can have four participles. Here are the forms the old texts have from видѣти, \"to see\"."
+      },
+      {
+        "table": {
+          "caption": "Seeing and seen",
+          "head": [
+            "",
+            "one man",
+            "many men"
+          ],
+          "rows": [
+            [
+              "seeing",
+              "видѧ",
+              "видѧште"
+            ],
+            [
+              "having seen",
+              "видѣвъ",
+              "видѣвъше"
+            ],
+            [
+              "being seen",
+              "—",
+              "видими"
+            ],
+            [
+              "seen",
+              "видѣнъ",
+              "—"
+            ]
+          ],
+          "forms": {
+            "l": "Leb67a23259",
+            "rows": [
+              {
+                "grammar": {
+                  "tense": "present",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "tense": "present",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "masculine"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "h": "The one who"
+      },
+      {
+        "p": "A long participle can stand with no noun. Then it is a noun itself, \"the one who…\", and English has \"he that\" or \"him that\"."
+      },
+      {
+        "example": {
+          "c": "JOHN 9",
+          "from": 4,
+          "ms": "marianus",
+          "mark": [
+            "marianus:612206"
+          ]
+        },
+        "note": "посълавъшааго мѧ is \"of him that sent me\". It is genitive because the works are his. This participle is active: he did the sending."
+      },
+      {
+        "p": "In verse 8 сѣдѧи и просѧ is \"he that sat and begged\", word for word \"the one sitting and begging\". Only сѣдѧи has the long ending, and it serves for both. In verse 18 the parents are those of прозьрѣвъшааго, \"him that had received his sight\"."
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "The text can say who does it. отъ, \"from\", takes the genitive: посъланъ отъ бога is \"sent from God\" (John 1:6). The instrumental can do it alone: ненавидими вьсѣми is \"hated of all\" (Matthew 10:22).",
+          "\"Was born\" in verses 2, 19 and 20 is роди сѧ, an aorist with сѧ. In verse 32 \"born\" is a participle, рожденоу. It goes with слѣпоу, \"to a blind one\", so both are in the dative.",
+          "\"Were opened\" in verse 10 is also a verb with сѧ, отврѣсте. The eyes are two, so it is dual.",
+          "видѣли in verse 8 and съложили in verse 22 are participles of another kind, with -л-. With бѣахѫ, \"were\", they say \"had seen\" and \"had agreed\". They come in Chapter 21."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "JOHN 9",
+      "from": 1,
+      "to": 38,
+      "ms": "marianus",
+      "text": "Verse 7 gives the meaning of the name Siloam in one word. Tap it. Does it speak of one who sends, or of one who was sent?",
+      "answers": [
+        "marianus:760228"
+      ],
+      "why": "посъланъ is \"sent\", the past passive participle of посълати. It is nominative, singular and masculine, like the Greek ἀπεσταλμένος: \"one who was sent\". Verse 4 has the same verb in the active, посълавъшааго, where Jesus speaks of \"him that sent me\".",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612152"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612206"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612230"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:760228"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612270"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612290"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612323"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612345"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612348"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612486"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612584"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612761"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612768"
+    },
+    {
+      "c": "JOHN 9",
+      "t": "marianus:612817"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-passive",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"And ye shall be hated of all men for my name's sake: but he that endureth to the end shall be saved.\" Tap the two passive participles.",
+      "show": {
+        "c": "MATT 10",
+        "from": 22,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:567499",
+        "marianus:567510"
+      ],
+      "why": "ненавидими is \"hated\", with the -м- of the present, and it is said of many. съпасенъ is \"saved\", with the -н- of the past, and it is said of one man. Each has a form of \"to be\".",
+      "wrong": [
+        {
+          "t": "marianus:567505",
+          "why": "This one is active: \"he that endureth\" does the enduring. It is a long participle that stands as a noun."
+        }
+      ],
+      "other": "Look for a participle in -м- and one in -н-."
+    },
+    {
+      "id": "type-saved",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"Saved\" is съпасенъ when it is said of a man. Write it as it is said of a woman.",
+      "about": {
+        "l": "Leaf914fe1c",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular",
+          "gender": "feminine",
+          "tense": "past",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "съпасена"
+      ],
+      "why": "The participle agrees like an adjective, and -а is the feminine ending in the singular.",
+      "wrong": [
+        {
+          "text": "съпасени",
+          "why": "That is said of many men."
+        },
+        {
+          "text": "съпасенъ",
+          "why": "That is said of one man."
+        }
+      ],
+      "other": "Change the last letter of съпасенъ."
+    },
+    {
+      "id": "type-condemned",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "\"To condemn\" is осѫдити. Write \"condemned\", said of one man.",
+      "about": {
+        "l": "Le1ea10117f",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular",
+          "gender": "masculine",
+          "tense": "past",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "осѫжденъ"
+      ],
+      "why": "A verb in -ити has -енъ, and the д before it turns into -жд-.",
+      "wrong": [
+        {
+          "text": "осѫдити",
+          "why": "That is \"to condemn\", the infinitive."
+        },
+        {
+          "text": "прѣданъ",
+          "why": "That is \"handed over\", from прѣдати."
+        }
+      ],
+      "other": "Put -енъ in place of -ити, and change the д."
+    },
+    {
+      "id": "grammar-called",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Then one of the twelve, called Judas Iscariot…\" What form is нарицаемꙑ?",
+      "show": {
+        "c": "MATT 26",
+        "from": 14,
+        "ms": "marianus",
+        "mark": [
+          "marianus:851806"
+        ]
+      },
+      "options": [
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-м- is the mark of the present passive participle: \"the one being called\". It goes with \"one\", the one who went."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "The past one would have -н- or -т-, not -м-."
+        },
+        {
+          "text": "Present participle, genitive singular masculine",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "The long genitive ends in -аго. The one called Judas is the one who went, so the word is nominative."
+        }
+      ]
+    },
+    {
+      "id": "grammar-doeth",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"For every one that doeth evil hateth the light…\" What form is дѣлаѩи?",
+      "show": {
+        "c": "JOHN 3",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606430"
+        ]
+      },
+      "options": [
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "It is the long form, so it can stand for \"the one that doeth\". He is the one who hates the light."
+        },
+        {
+          "text": "Present participle, genitive singular masculine",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "That would have -штааго or -штаго."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "The past participle of this verb would have -в-, as посълавъ, \"having sent\", has."
+        }
+      ]
+    },
+    {
+      "id": "choose-sent-me",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"…I am not come of myself, but he that sent me is true…\" What do the words посълавꙑи мѧ mean?",
+      "show": {
+        "c": "JOHN 7",
+        "from": 28,
+        "ms": "marianus",
+        "mark": [
+          "marianus:610513",
+          "marianus:610514"
+        ]
+      },
+      "options": [
+        {
+          "text": "The one who sent me",
+          "right": true,
+          "why": "посълавꙑи is an active participle in the long form, and мѧ, \"me\", is the one he sent."
+        },
+        {
+          "text": "The one who was sent",
+          "why": "That would be посъланъ, the passive one, and it would not have \"me\" as its object."
+        },
+        {
+          "text": "The one I sent",
+          "why": "мѧ is \"me\", the object. \"I\" would be азъ, and the one who sends is another."
+        }
+      ]
+    },
+    {
+      "id": "greek-sent",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "\"And they which were sent were of the Pharisees.\" Which Greek word does посълании answer?",
+      "show": {
+        "c": "JOHN 1",
+        "from": 24,
+        "ms": "marianus",
+        "mark": [
+          "marianus:605030"
+        ]
+      },
+      "options": [
+        {
+          "text": "ἀπεσταλμένοι",
+          "right": true,
+          "why": "It is a passive participle in Greek too, \"those who were sent\". Both are nominative and plural."
+        },
+        {
+          "text": "ἦσαν",
+          "why": "That is \"were\", бѣахѫ."
+        },
+        {
+          "text": "Φαρισαίων",
+          "why": "That is \"Pharisees\". They are the ones the men came from."
+        }
+      ]
+    },
+    {
+      "id": "translate-called",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. The verse has two passive participles, and the second stands as a noun.",
+      "show": {
+        "c": "MATT 22",
+        "from": 14,
+        "ms": "marianus"
+      },
+      "model": "For many are called, but few are chosen.",
+      "why": "зъвани is \"called\", with сѫтъ, \"are\". изъбранꙑхъ is genitive, because мало, \"few\", takes the genitive: word for word, \"few of the chosen\"."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-blind",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What was the matter with the man, by the word слѣпа?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 1,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612157"
+        ]
+      },
+      "review": {
+        "l": "L796d274196"
+      },
+      "options": [
+        {
+          "text": "He was blind",
+          "right": true,
+          "why": "слѣпа goes with чловѣка, \"a man\", the one Jesus saw."
+        },
+        {
+          "text": "He was lame",
+          "why": "\"Lame\" is хромъ."
+        },
+        {
+          "text": "He was deaf",
+          "why": "\"Deaf\" is глоухъ."
+        }
+      ]
+    },
+    {
+      "id": "check-clay",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did Jesus make, by the word брение?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 6,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612238"
+        ]
+      },
+      "review": {
+        "l": "L0be8b9005c"
+      },
+      "options": [
+        {
+          "text": "Clay",
+          "right": true,
+          "why": "He made it from the ground and what he spat."
+        },
+        {
+          "text": "Eyes",
+          "why": "\"Eyes\" is очи. The clay was put on them."
+        },
+        {
+          "text": "A pool",
+          "why": "The pool is кѫпѣль, in verse 7."
+        }
+      ]
+    },
+    {
+      "id": "check-sent",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…which is by interpretation, Sent.\" What form is посъланъ?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 7,
+        "ms": "marianus",
+        "mark": [
+          "marianus:760228"
+        ]
+      },
+      "review": {
+        "c": "JOHN 9",
+        "t": "marianus:760228"
+      },
+      "options": [
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-нъ after а marks the passive participle: \"sent\"."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He sent\" is посъла."
+        },
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "why": "\"To send\" is посълати."
+        }
+      ]
+    },
+    {
+      "id": "check-neighbours",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Who spoke, by the word сѫсѣди?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612272"
+        ]
+      },
+      "review": {
+        "l": "L75e35d8eec"
+      },
+      "options": [
+        {
+          "text": "The neighbours",
+          "right": true,
+          "why": "They are the ones who live nearby."
+        },
+        {
+          "text": "The parents",
+          "why": "\"Parents\" is родителѣ. They speak later, in verse 20."
+        },
+        {
+          "text": "The disciples",
+          "why": "\"Disciples\" is оученици, in verse 2."
+        }
+      ]
+    },
+    {
+      "id": "check-begging",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Is not this he that sat and begged?\" What form is просѧ?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612292"
+        ]
+      },
+      "review": {
+        "c": "JOHN 9",
+        "t": "marianus:612292"
+      },
+      "options": [
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "\"The one sitting and begging\": сѣдѧи has the long ending, and it serves for both."
+        },
+        {
+          "text": "Present, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "\"They ask\" would have -тъ at the end."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "A past participle would end in -ъ, -въ or -ь here, as видѣвъ, \"having seen\", does."
+        }
+      ]
+    },
+    {
+      "id": "check-keepeth",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What do some say this man does not do, by the word хранитъ?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 16,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612426"
+        ]
+      },
+      "review": {
+        "l": "Ldba2af5541"
+      },
+      "options": [
+        {
+          "text": "Keep the sabbath",
+          "right": true,
+          "why": "хранитъ is \"he keeps\", and не stands before it."
+        },
+        {
+          "text": "Do signs",
+          "why": "Others say that he does. \"To do\" is творити."
+        },
+        {
+          "text": "Come from God",
+          "why": "They do say that, but with нѣстъ, \"is not\"."
+        }
+      ]
+    },
+    {
+      "id": "check-sight",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…the parents of him that had received his sight.\" What form is прозьрѣвъшааго?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 18,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612486"
+        ]
+      },
+      "review": {
+        "l": "Lce824ffd07"
+      },
+      "options": [
+        {
+          "text": "Past participle, genitive singular masculine",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-въш- is the past active participle, and -ааго is the long genitive: \"of the one who had received sight\"."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "The man himself is not acting here. They are his parents, so he is in the genitive."
+        },
+        {
+          "text": "Present participle, genitive singular masculine",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "The present one has -шт-, not -въш-."
+        }
+      ]
+    },
+    {
+      "id": "check-age",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What do the parents say of their son, by the word въздрастъ?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 21,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612552"
+        ]
+      },
+      "review": {
+        "l": "L5613196659"
+      },
+      "options": [
+        {
+          "text": "He is of age",
+          "right": true,
+          "why": "Word for word, he has his full age. So he can speak for himself."
+        },
+        {
+          "text": "He is blind",
+          "why": "\"Blind\" is слѣпъ."
+        },
+        {
+          "text": "He is a sinner",
+          "why": "That is грѣшьникъ. The parents don't say it."
+        }
+      ]
+    },
+    {
+      "id": "check-putout",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What would happen to anyone who confessed Christ, by the words отълѫченъ … бѫдетъ?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 22,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612584"
+        ]
+      },
+      "review": {
+        "l": "Lf49c6fbd51"
+      },
+      "options": [
+        {
+          "text": "He would be put out",
+          "right": true,
+          "why": "The passive participle with бѫдетъ is \"shall be put out\"."
+        },
+        {
+          "text": "He would put others out",
+          "why": "That would need an active verb. The -енъ says it is done to him."
+        },
+        {
+          "text": "He had been put out",
+          "why": "бѫдетъ is \"shall be\", not \"was\"."
+        }
+      ]
+    },
+    {
+      "id": "check-again",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "How many times had they now called the man, by the word въторицеѭ?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 24,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612603"
+        ]
+      },
+      "review": {
+        "l": "L97d0a46c84"
+      },
+      "options": [
+        {
+          "text": "Two",
+          "right": true,
+          "why": "въторицеѭ is \"a second time\". The King James Version has \"again\"."
+        },
+        {
+          "text": "Three",
+          "why": "\"Third\" is третии."
+        },
+        {
+          "text": "One",
+          "why": "\"First\" is пръвꙑ."
+        }
+      ]
+    },
+    {
+      "id": "check-marvellous",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does the man call it, by the word дивъно?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 30,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612721"
+        ]
+      },
+      "review": {
+        "l": "L9a6427439b"
+      },
+      "options": [
+        {
+          "text": "A marvellous thing",
+          "right": true,
+          "why": "He wonders that they do not know where Jesus is from."
+        },
+        {
+          "text": "A sinful thing",
+          "why": "\"Sinful\" is грѣшенъ, in verse 24."
+        },
+        {
+          "text": "A hidden thing",
+          "why": "He is surprised. The word says nothing of hiding."
+        }
+      ]
+    },
+    {
+      "id": "check-heard",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Since the world began was it not heard…\" What form is слꙑшано?",
+      "show": {
+        "c": "JOHN 9",
+        "from": 32,
+        "ms": "marianus",
+        "mark": [
+          "marianus:612761"
+        ]
+      },
+      "review": {
+        "c": "JOHN 9",
+        "t": "marianus:612761"
+      },
+      "options": [
+        {
+          "text": "Past participle, nominative singular neuter",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "neuter",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-но is the neuter. With нѣстъ it is \"it is not heard\"."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "Said of a man it would end in -нъ."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He heard\" is слꙑша."
+        }
+      ]
+    }
+  ]
+}

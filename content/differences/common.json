@@ -1076,6 +1076,52 @@
         "date": "2026-12-24",
         "hash": "b2d19c47fd2b8483"
       }
+    },
+    "ubo": {
+      "t": "words",
+      "text": "Two small words that carry the story on. The old же is \"and\" or \"but\". Today's ᲂу҆̀бо is \"then, therefore\", like the Greek οὖν.",
+      "more": "The old translation knows оубо too, but where the Greek has οὖν it has же more often.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "wemy": {
+      "t": "forms",
+      "text": "The same form, \"we\" in the present. The old ending is -мъ or -мь, and today's is -мы.",
+      "more": "With these two verbs, \"to be\" and \"to know\", the old form for \"I\" can end in the same way, so есмъ is \"I am\" and \"we are\". Today's text keeps them apart: є҆́смь is \"I am\", and є҆смы̀ is \"we are\".",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "aat": {
+      "t": "sound",
+      "text": "The same form. In the old one the vowels of -ае- have become alike: -аа-. Today's has -ае-.",
+      "more": "Both spellings, -аатъ and -аетъ, are common in the old manuscripts.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "parents": {
+      "t": "sound",
+      "text": "The same form, \"the parents\", in the dual: there are two of them. Today's text writes the last letter ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "clay": {
+      "t": "sound",
+      "text": "The same word, \"clay\". The old text has the short vowel ь twice. Today's has е for the first, and ї for the second.",
+      "more": "The old manuscripts also write it with е in the stem, and with и before the ending.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "isee": {
+      "t": "sound",
+      "text": "The same form, \"I see\". The old text has -жд-, as in the south of the Slavic lands. Today's has -ж-, as in the east. Today's ꙋ is what became of the nasal ѫ.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "rekosta": {
+      "t": "forms",
+      "text": "The same form, the aorist, \"they two said\". The old one has the long vowel ѣ, and loses the к of the stem before -сте. Today's keeps рек- and adds -оста.",
+      "story": "recensions",
+      "status": "draft"
     }
   }
 }
