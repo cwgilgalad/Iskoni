@@ -70,7 +70,8 @@ export function appDefines(env, content = []) {
   };
 }
 
-const README = (name) => `Iskoni: the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word.
+/** The README.txt of the folder called `name`. */
+export const readme = (name) => `Iskoni: the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word.
 
 To read, open index.html in this folder with your web browser (double-click it). Everything is in
 this folder: it needs no internet, no server and no install. Keep the folder whole, as the pages
@@ -78,7 +79,7 @@ read the files beside them.
 
 The settings you choose are kept by your browser for this folder.
 
-${name}. The app is free software (GPL-3.0): https://github.com/cwgilgalad/Iskoni
+${name}, published by Varangian Forge. The app is free software (GPL-3.0): https://github.com/cwgilgalad/Iskoni
 Its texts, data, typefaces and code each keep their own licenses: open sources.html, or read
 licenses.txt and the license files in data/, content/ and fonts/.
 Report a mistake: https://github.com/cwgilgalad/Iskoni/issues
@@ -168,7 +169,7 @@ async function main() {
   // the only code this copy runs is app.js and boot.js (Iskoni's own), so the notices are app.js's
   const dirs = Object.keys(metafile.inputs).map((input) => packageDir(input, app)).filter(Boolean);
   writeFileSync(join(site, "licenses.txt"), noticeText([...new Set(dirs)], "in app.js"));
-  writeFileSync(join(site, "README.txt"), README(name));
+  writeFileSync(join(site, "README.txt"), readme(name));
 
   const data = resolve(app, process.env.ISKONI_DATA ?? "../build/data");
   const problems = [

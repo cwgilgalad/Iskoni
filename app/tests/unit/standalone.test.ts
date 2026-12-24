@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "vitest";
 import { scriptPath, standalonePath } from "../../src/lib/standalone";
-import { appDefines, dataScript, folderName, pageHtml, styleSheet } from "../../scripts/standalone.mjs";
+import { appDefines, dataScript, folderName, pageHtml, readme, styleSheet } from "../../scripts/standalone.mjs";
 
 test("in the copy that opens from its folder, each page is a file beside the others", () => {
   expect(standalonePath("")).toBe("index.html");
@@ -65,6 +65,10 @@ test("the folder is named for the release", () => {
   expect(folderName("v0.1.0")).toBe("iskoni-v0.1.0");
   expect(folderName(undefined)).toBe("iskoni-preview");
   expect(() => folderName("../x")).toThrow(/release name/);
+});
+
+test("the folder's README names the release, its publisher and its license", () => {
+  expect(readme("iskoni-v1.0")).toContain("\niskoni-v1.0, published by Varangian Forge. The app is free software (GPL-3.0): https://github.com/cwgilgalad/Iskoni\n");
 });
 
 test("the copy's notices say its other projects' code is in app.js", async () => {

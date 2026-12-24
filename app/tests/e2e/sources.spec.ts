@@ -54,6 +54,9 @@ test("the sources page credits every text in the catalog", async ({ page, reques
   for (const name of ["Robinson–Pierpont", "Dodson's Greek–English lexicon", "Monomakh", "Noto Serif", "Gentium Plus", "SIL Open Font License", "GPL-3.0", "CC BY-SA 4.0"]) {
     await expect(main).toContainText(name);
   }
+  // and who publishes it, on the page and in its head
+  await expect(main).toContainText("Iskoni is published by Varangian Forge.");
+  await expect(page.locator('meta[name="publisher"]')).toHaveAttribute("content", "Varangian Forge");
 });
 
 test("the sources page links to the license files and the downloads", async ({ page, request }) => {

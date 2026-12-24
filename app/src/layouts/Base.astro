@@ -28,6 +28,7 @@ const here = Astro.routePattern.replace(/^\/|\/$/g, "");
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title === "Iskoni" ? title : `${title} · Iskoni`}</title>
     <meta name="description" content="Read the oldest Slavonic manuscripts of the Gospels and the Psalter, with help on every word." />
+    <meta name="publisher" content="Varangian Forge" />
     <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)" />
     {!STANDALONE && <link rel="manifest" href={pageUrl("manifest.webmanifest")} />}
