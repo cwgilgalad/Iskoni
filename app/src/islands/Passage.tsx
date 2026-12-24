@@ -74,7 +74,7 @@ export default function Passage({ passage, catalog, spelling, pick, onReady }: P
                 );
                 return (
                   <Fragment key={w.id}>
-                    {w.b}
+                    <Between text={w.b ?? ""} />
                     {pick ? (
                       <button type="button" class={wordClass(w.id, pick)} disabled={!!pick.answered} onClick={() => pick.onPick(w.id)}>
                         {word}
@@ -82,7 +82,7 @@ export default function Passage({ passage, catalog, spelling, pick, onReady }: P
                     ) : (
                       word
                     )}
-                    {w.a ?? " "}
+                    <Between text={w.a ?? " "} />
                   </Fragment>
                 );
               })}
@@ -92,6 +92,11 @@ export default function Passage({ passage, catalog, spelling, pick, onReady }: P
       )}
     </div>
   );
+}
+
+/** What stands between two words: the scribe's points and marks, in the old text's font as the words are. */
+function Between({ text }: { text: string }) {
+  return text.trim() ? <span lang="cu">{text}</span> : <>{text}</>;
 }
 
 /** A word to tap, and once answered, whether it is an answer or the wrong pick. */

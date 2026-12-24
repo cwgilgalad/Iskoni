@@ -95,6 +95,23 @@ test("a lesson's tables keep their words whole on a phone", async ({ page }) => 
   }
 });
 
+test("a scribe's marks between the words are Slavonic, as the words are", async ({ page }) => {
+  // Codex Marianus ends Matthew 22:22 with the mark of a church reading's end, letters the English font lacks
+  await page.goto("chapter/?n=17&s=exercises");
+  const text = page.locator(".verses .text").first();
+  await expect(text).toContainText("кⷰ҇ ⁘");
+  const outside = await text.evaluate((p) => {
+    const found: string[] = [];
+    const texts = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+    while (texts.nextNode()) {
+      const t = texts.currentNode as Text;
+      if (/[\p{Script=Cyrillic}\u{2058}]/u.test(t.data) && !t.parentElement?.closest('[lang="cu"]')) found.push(t.data);
+    }
+    return found;
+  });
+  expect(outside).toEqual([]);
+});
+
 test("a lesson's table wider than the screen can be scrolled from the keyboard", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 800 });
   await page.goto("chapter/?n=5&s=lesson");
