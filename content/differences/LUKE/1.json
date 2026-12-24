@@ -912,7 +912,16 @@
           "marianus:583800"
         ],
         "is": "hat",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 1:53, the old genitive plural beside today's word 3 (LUKE.1.53:3), the same form with the kamora; its short masculine singular is spelled alike",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §36 (the kamora on plural and dual forms) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "ec39219f8421334e"
+        }
       },
       {
         "n": [
@@ -922,7 +931,16 @@
           "marianus:583802"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 1:53, the pairs of the item differ only in accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "5191791af82baa49"
+        }
       },
       {
         "n": [

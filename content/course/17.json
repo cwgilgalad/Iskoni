@@ -1,0 +1,1106 @@
+{
+  "schema": 1,
+  "n": 17,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "A participle is a verb used as an adjective. It names an act, and it takes its case, number and gender from the one who acts. There are two active ones. The present says what someone is doing: грѧдꙑ, \"coming\". The past says what someone has done: въставъ, \"having risen\"."
+      },
+      {
+        "p": "English often has two verbs and \"and\" where the old text has a participle and one verb. In the last reading the son says въставъ идѫ, \"I will arise and go\". Word for word it is \"having risen, I go\"."
+      },
+      {
+        "h": "The present: doing"
+      },
+      {
+        "p": "The present participle is built on \"they\" in the present. In most verbs you put -шт- where \"they\" has -тъ, and add the ending. So сѫтъ, \"they are\", gives сѫште, \"being\", said of many."
+      },
+      {
+        "p": "For one man there is a shorter form. It mostly has -ꙑ if \"they\" has -ѫтъ, and -ѧ or -ѩ if \"they\" has -ѭтъ, -ѧтъ or -ѩтъ."
+      },
+      {
+        "table": {
+          "caption": "Three present participles in the nominative",
+          "head": [
+            "",
+            "receiving",
+            "being",
+            "standing"
+          ],
+          "rows": [
+            [
+              "\"they\" in the present",
+              "приемлѭтъ",
+              "сѫтъ",
+              "стоѩтъ"
+            ],
+            [
+              "masculine, one",
+              "приемлѧ",
+              "сꙑ",
+              "стоѩ"
+            ],
+            [
+              "feminine, one",
+              "—",
+              "сѫшти",
+              "стоѩшти"
+            ],
+            [
+              "masculine, many",
+              "приемлѭште",
+              "сѫште",
+              "стоѩште"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person",
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "tense": "present",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "feminine",
+                  "tense": "present",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "masculine",
+                  "tense": "present",
+                  "mood": "participle"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L10bd411e81"
+              },
+              {
+                "l": "L2c3ee644a1"
+              },
+              {
+                "l": "Lc33019d196"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "example": {
+          "c": "LUKE 15",
+          "from": 25,
+          "ms": "marianus",
+          "mark": [
+            "marianus:597117"
+          ]
+        },
+        "note": "грѧдꙑ is \"coming\". It is masculine and singular, and stands in the nominative, because it speaks of сꙑнъ, the elder son."
+      },
+      {
+        "h": "The past: having done"
+      },
+      {
+        "p": "The past participle is built on the stem of the infinitive. After a vowel it has -въ for one man, and -въш- before the other endings. After a consonant it has -ъ and -ъш-. Most verbs in -ити drop that -и- and have -ь and -ьш-."
+      },
+      {
+        "table": {
+          "caption": "Three past participles in the nominative",
+          "head": [
+            "",
+            "having seen",
+            "having come near",
+            "having come"
+          ],
+          "rows": [
+            [
+              "the infinitive",
+              "видѣти",
+              "пристѫпити",
+              "прити"
+            ],
+            [
+              "masculine, one",
+              "видѣвъ",
+              "пристѫпь",
+              "пришедъ"
+            ],
+            [
+              "feminine, one",
+              "видѣвъши",
+              "пристѫпьши",
+              "пришедъши"
+            ],
+            [
+              "masculine, many",
+              "видѣвъше",
+              "пристѫпьше",
+              "пришедъше"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "mood": "infinitive"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "feminine",
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "masculine",
+                  "tense": "past",
+                  "mood": "participle"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "Leb67a23259"
+              },
+              {
+                "l": "Ld4de4b7fe6"
+              },
+              {
+                "l": "L6396392630"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "прити and the other verbs built on ити take this participle from another stem, шьд- or шед-. So ишедъ in verse 28 belongs to изити."
+      },
+      {
+        "p": "The present participle goes along with the main verb, and the past participle mostly comes before it. грѧдꙑ приближи сѧ is \"coming, he drew near\". ишедъ молѣаше is \"having come out, he entreated\"."
+      },
+      {
+        "h": "Who is acting"
+      },
+      {
+        "p": "A participle doesn't say \"I\", \"thou\" or \"he\". The main verb says that. The participle's ending shows which word of the sentence it belongs to."
+      },
+      {
+        "example": {
+          "c": "LUKE 1",
+          "from": 60,
+          "ms": "zogr",
+          "mark": [
+            "zogr:3544910"
+          ]
+        },
+        "note": "отъвѣштавъши is feminine, for мати, \"mother\". Of a man it would be отъвѣштавъ."
+      },
+      {
+        "example": {
+          "c": "JOHN 1",
+          "from": 36,
+          "ms": "marianus",
+          "mark": [
+            "marianus:605261"
+          ]
+        },
+        "note": "Here the one who is walking is the one seen. He is a person, so the object исоуса has the form of the genitive, and грѧдѫшта has it too."
+      },
+      {
+        "p": "Outside the nominative the short masculine forms have the endings of soft nouns such as отьць."
+      },
+      {
+        "table": {
+          "caption": "The masculine in three cases",
+          "head": [
+            "",
+            "coming",
+            "having become"
+          ],
+          "rows": [
+            [
+              "nominative, one",
+              "грѧдꙑ",
+              "бꙑвъ"
+            ],
+            [
+              "genitive, one",
+              "грѧдѫшта",
+              "бꙑвъша"
+            ],
+            [
+              "dative, one",
+              "грѧдѫштю",
+              "бꙑвъшю"
+            ],
+            [
+              "nominative, many",
+              "грѧдѫште",
+              "бꙑвъше"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "masculine",
+                  "mood": "participle"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L0c1661f896",
+                "grammar": {
+                  "tense": "present"
+                }
+              },
+              {
+                "l": "L2c3ee644a1",
+                "grammar": {
+                  "tense": "past"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "A participle can have the long form, like other adjectives. изѣдꙑ in verse 30 is one, \"he that hath devoured\". It ends in -ꙑ like грѧдꙑ, but грѧдꙑ is a present in the short form, and изѣдꙑ is a past in the long form.",
+          "слꙑша in verse 25 is an aorist, \"he heard\". \"Having heard\" is слꙑшавъ.",
+          "In verse 29 отъвѣщавъ рече, \"answering said\", follows the Greek word for word: ἀποκριθεὶς εἶπεν. The gospels have it again and again.",
+          "Chapter 18 is about participles in the dative, such as сѫштю in verse 20."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "LUKE 15",
+      "from": 25,
+      "to": 32,
+      "ms": "marianus",
+      "text": "Three times in these verses someone does one thing and then another: he calls and asks, he comes out and entreats, he answers and says. Each time the old text has a past participle for the first act. Tap the three participles.",
+      "answers": [
+        "marianus:597129",
+        "marianus:597171",
+        "marianus:597177"
+      ],
+      "why": "призъвавъ is \"having called\", ишедъ \"having come out\", and отъвѣщавъ \"having answered\". In verses 26 and 28 the King James Version has two verbs and \"and\". In verse 29 it keeps the participle: \"answering said\".",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597117"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597118"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597129"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597134"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597156"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597171"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597177"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597185"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597193"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597205"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597217"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597224"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597252"
+    },
+    {
+      "c": "LUKE 15",
+      "t": "marianus:597266"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-participles",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "This verse has two participles. Tap them both.",
+      "show": {
+        "c": "MATT 22",
+        "from": 22,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:576300",
+        "marianus:576305"
+      ],
+      "grammar": {
+        "mood": "participle"
+      },
+      "why": "слꙑшавъше is \"having heard\", and оставьше \"having left\". Both are plural, for those who marvelled and went away.",
+      "wrong": [
+        {
+          "t": "marianus:576301",
+          "why": "дивишѧ сѧ is \"they marvelled\", an aorist."
+        },
+        {
+          "t": "marianus:576307",
+          "why": "отидѫ is \"they went away\", an aorist."
+        }
+      ],
+      "other": "That word is not a participle."
+    },
+    {
+      "id": "type-having-heard",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Write \"having heard\", said of one man. The infinitive is слꙑшати.",
+      "about": {
+        "l": "L7dd7d9e286",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular",
+          "gender": "masculine",
+          "tense": "past",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "слꙑшавъ"
+      ],
+      "why": "The stem слꙑша- ends in a vowel, so -въ follows it.",
+      "wrong": [
+        {
+          "text": "слꙑшавъше",
+          "why": "That is said of many men."
+        },
+        {
+          "text": "слꙑшавъши",
+          "why": "That is said of a woman."
+        },
+        {
+          "text": "слꙑша",
+          "why": "That is \"he heard\", an aorist."
+        }
+      ],
+      "other": "Take -ти off the infinitive, and put -въ in its place."
+    },
+    {
+      "id": "type-seeing",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "Write \"seeing\", said of many men. \"They see\" is видѧтъ.",
+      "about": {
+        "l": "Leb67a23259",
+        "grammar": {
+          "case": "nominative",
+          "number": "plural",
+          "gender": "masculine",
+          "tense": "present",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "видѧште"
+      ],
+      "why": "-шт- takes the place of -тъ, and -е is the ending for many.",
+      "wrong": [
+        {
+          "text": "видѧ",
+          "why": "That is said of one man."
+        },
+        {
+          "text": "видѧтъ",
+          "why": "That is \"they see\"."
+        },
+        {
+          "text": "видѣвъше",
+          "why": "That is \"having seen\", the past participle."
+        }
+      ],
+      "other": "Put -ште where \"they see\" has -тъ."
+    },
+    {
+      "id": "grammar-teaching",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"These things said he in the synagogue, as he taught in Capernaum.\" What form is оучѧ?",
+      "show": {
+        "c": "JOHN 6",
+        "from": 59,
+        "ms": "marianus",
+        "mark": [
+          "marianus:609784"
+        ]
+      },
+      "options": [
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "He said these things while he was teaching. \"They\" in the present has -ѧтъ, so one man has -ѧ."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "The past participle has -въ, -ъ or -ь."
+        },
+        {
+          "text": "Aorist, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"They taught\" would have -шѧ. The verb of this verse is рече, \"he said\"."
+        }
+      ]
+    },
+    {
+      "id": "grammar-came-near",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"This man went unto Pilate, and begged the body of Jesus.\" What form is пристѫпь?",
+      "show": {
+        "c": "LUKE 23",
+        "from": 52,
+        "ms": "marianus",
+        "mark": [
+          "marianus:603846"
+        ]
+      },
+      "options": [
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "пристѫпити drops its -и- and has -ь. The English has \"went\" and \"begged\", with \"and\" between."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"He came near\" is пристѫпи. The aorist of this verse is испроси, \"he begged\"."
+        },
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "A present participle ends in -ꙑ, -ѧ or -ѩ here."
+        }
+      ]
+    },
+    {
+      "id": "choose-who-sang",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Whom does въспѣвъше speak of?",
+      "show": {
+        "c": "MARK 14",
+        "from": 26,
+        "ms": "marianus",
+        "mark": [
+          "marianus:549342"
+        ]
+      },
+      "options": [
+        {
+          "text": "Those who went out",
+          "right": true,
+          "why": "-въше is the nominative for many, and goes with \"they\" in изидѫ. They sang, and then they went out."
+        },
+        {
+          "text": "One man, who went out",
+          "why": "For one man it would have -въ alone."
+        },
+        {
+          "text": "The mount",
+          "why": "горѫ is feminine, singular and accusative. The participle is none of these."
+        }
+      ]
+    },
+    {
+      "id": "greek-devoured",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "Which Greek word does изѣдꙑ answer?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 30,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597217"
+        ]
+      },
+      "options": [
+        {
+          "text": "καταφαγών",
+          "right": true,
+          "why": "It is a participle too, with ὁ before it: \"the one who has devoured\". The long form of изѣдꙑ does the work of that ὁ."
+        },
+        {
+          "text": "ἦλθεν",
+          "why": "That is приде, \"he came\"."
+        },
+        {
+          "text": "ἔθυσας",
+          "why": "That is закла, \"thou hast killed\"."
+        }
+      ]
+    },
+    {
+      "id": "translate-opened",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. It has a past participle, an imperfect and a present participle.",
+      "show": {
+        "c": "MATT 5",
+        "from": 2,
+        "ms": "zogr"
+      },
+      "model": "And he opened his mouth, and taught them, saying,",
+      "why": "отвръзъ is \"having opened\", and comes first. оучааше is \"he taught\", and глаголѧ goes along with it."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-coming",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…and as he came and drew nigh to the house…\" What form is грѧдꙑ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597117"
+        ]
+      },
+      "review": {
+        "l": "L0c1661f896"
+      },
+      "options": [
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "He is still coming as he draws near. \"They come\" is грѧдѫтъ, so one man has -ꙑ."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "The past participle in the short form has -въ, -ъ or -ь."
+        },
+        {
+          "text": "Present participle, nominative plural masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "Of many it is грѧдѫште."
+        }
+      ]
+    },
+    {
+      "id": "check-having-come",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which is \"having come\", said of many men?",
+      "review": {
+        "l": "L6396392630"
+      },
+      "about": {
+        "l": "L6396392630",
+        "grammar": {
+          "case": "nominative",
+          "number": "plural",
+          "gender": "masculine",
+          "tense": "past",
+          "mood": "participle"
+        }
+      },
+      "options": [
+        {
+          "text": "пришедъше",
+          "right": true,
+          "why": "-ъш- is the past participle after a consonant, and -е the ending for many."
+        },
+        {
+          "text": "пришедъши",
+          "why": "That is said of a woman."
+        },
+        {
+          "text": "придѫ",
+          "why": "That is \"they came\", an aorist."
+        }
+      ]
+    },
+    {
+      "id": "check-asked",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…and asked what these things meant.\" What form is въпрашааше?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 26,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597134"
+        ]
+      },
+      "review": {
+        "l": "L3ce6f71c1f"
+      },
+      "options": [
+        {
+          "text": "Imperfect, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-ааше is \"he\" in the imperfect: he was asking."
+        },
+        {
+          "text": "Past participle, nominative plural masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "That would have -въше. The ending here is -ааше."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist has the bare stem for \"he\", with no -ше."
+        }
+      ]
+    },
+    {
+      "id": "check-near",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did the elder son do, by the words приближи сѧ къ домоу?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597118"
+        ]
+      },
+      "review": {
+        "l": "Lc9c161ee6a"
+      },
+      "options": [
+        {
+          "text": "He drew near to the house.",
+          "right": true,
+          "why": "приближи сѧ is an aorist. къ and the dative say to what."
+        },
+        {
+          "text": "He went into the house.",
+          "why": "\"To go in\" is вънити, which comes in verse 28."
+        },
+        {
+          "text": "He heard music in the house.",
+          "why": "That is слꙑша пѣниꙗ, later in the verse."
+        }
+      ]
+    },
+    {
+      "id": "check-angry",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does разгнѣва сѧ say of the elder son?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 28,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597160"
+        ]
+      },
+      "review": {
+        "l": "L217512cfd6"
+      },
+      "options": [
+        {
+          "text": "He was angry.",
+          "right": true,
+          "why": "The verb is built on гнѣвъ, \"wrath\". сѧ goes with it, as in English \"he angered himself\"."
+        },
+        {
+          "text": "He would not go in.",
+          "why": "That is не хотѣаше вънити, the next words."
+        },
+        {
+          "text": "He came out.",
+          "why": "That is ишедъ, and it is said of his father."
+        }
+      ]
+    },
+    {
+      "id": "check-serve",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What has the elder son done these many years, by the words работаѭ тебѣ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 29,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597185"
+        ]
+      },
+      "review": {
+        "l": "Lfa51b3a16e"
+      },
+      "options": [
+        {
+          "text": "He has served his father.",
+          "right": true,
+          "why": "работаѭ is a present, \"I serve\". The one served is in the dative, тебѣ."
+        },
+        {
+          "text": "He has fed the calf.",
+          "why": "The calf is in verses 27 and 30."
+        },
+        {
+          "text": "He has asked for a kid.",
+          "why": "The son says that he was never given one."
+        }
+      ]
+    },
+    {
+      "id": "check-years",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Lo, these many years do I serve thee…\" What form is лѣтъ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 29,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597184"
+        ]
+      },
+      "review": {
+        "l": "Lb82cafc790"
+      },
+      "options": [
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "After толико, \"so many\", the thing counted is in the genitive, and a neuter noun has a bare -ъ there."
+        },
+        {
+          "text": "Nominative plural",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural"
+          },
+          "why": "The nominative plural of a neuter noun ends in -а."
+        },
+        {
+          "text": "Dative plural",
+          "grammar": {
+            "case": "dative",
+            "number": "plural"
+          },
+          "why": "The dative plural of this noun ends in -омъ."
+        }
+      ]
+    },
+    {
+      "id": "check-never",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "How many times has the son broken a commandment, by his own words?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 29,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597189"
+        ]
+      },
+      "review": {
+        "l": "L64d17a8c00"
+      },
+      "options": [
+        {
+          "text": "Never",
+          "right": true,
+          "why": "николиже is \"never\". The verb has не as well, and the two don't cancel each other."
+        },
+        {
+          "text": "Once",
+          "why": "николиже is not \"once\"."
+        },
+        {
+          "text": "Many times",
+          "why": "толико, \"so many\", belongs to the years."
+        }
+      ]
+    },
+    {
+      "id": "check-friends",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…that I might make merry with my friends…\" What form is дроугꙑ?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 29,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597205"
+        ]
+      },
+      "review": {
+        "l": "L7601b9c11e"
+      },
+      "options": [
+        {
+          "text": "Instrumental plural",
+          "grammar": {
+            "case": "instrumental",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "съ, \"with\", takes the instrumental, and моими shows it as well."
+        },
+        {
+          "text": "Accusative plural",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural"
+          },
+          "why": "The accusative plural looks the same, but съ in the meaning \"with\" doesn't take it."
+        },
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "why": "\"With a friend\" would have -омь."
+        }
+      ]
+    },
+    {
+      "id": "check-safe",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "In what state did the father get his son back, by the word съдрава?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 27,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597156"
+        ]
+      },
+      "review": {
+        "l": "L729431e05a"
+      },
+      "options": [
+        {
+          "text": "Safe and sound",
+          "right": true,
+          "why": "съдравъ is \"whole\" or \"in health\"."
+        },
+        {
+          "text": "Dead",
+          "why": "That is мрътвь, in verse 32. The son was dead and is alive again."
+        },
+        {
+          "text": "Fatted",
+          "why": "That is оупитѣнꙑ, and it is said of the calf."
+        }
+      ]
+    },
+    {
+      "id": "check-meet",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does the father mean by подобааше?",
+      "show": {
+        "c": "LUKE 15",
+        "from": 32,
+        "ms": "marianus",
+        "mark": [
+          "marianus:597252"
+        ]
+      },
+      "review": {
+        "l": "L763001b0dc"
+      },
+      "options": [
+        {
+          "text": "It was right to do so",
+          "right": true,
+          "why": "The King James Version has \"it was meet\". What was right is in the infinitives: to make merry, and be glad."
+        },
+        {
+          "text": "He wanted to do so",
+          "why": "\"He wanted\" is хотѣаше, as in verse 28."
+        },
+        {
+          "text": "He began to do so",
+          "why": "\"They began\" is начѧсѧ, in verse 24."
+        }
+      ]
+    }
+  ]
+}

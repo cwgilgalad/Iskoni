@@ -31,6 +31,7 @@ describe("explain names the fewest shared notes that turn the old form into toda
     ["къде", "гдѣ̀", ["where"]],
     ["придетъ", "прїи́детъ", ["prii"]],
     ["вьсѣкого", "всѧ́кого", ["every"]],
+    ["вьсѣ", "всѧ̑", ["vsya"]],
     ["дльгꙑ", "до́лги", ["liquid", "ki"]],
     ["врѣмѧ", "вре́мѧ", ["yat"]],
     ["прѣжде", "пре́жде", ["pre"]],
@@ -73,7 +74,6 @@ describe("explain names the fewest shared notes that turn the old form into toda
     ["тъ", "то́й", ["toi"]],
     ["сь", "се́й", ["sei"]],
     ["си", "сїѧ̑", ["siya"]],
-    ["вьсѣ", "всѧ̑", ["vsya"]],
     ["желааше", "жела́ше", ["imperfect"]],
     ["сѣдѣаше", "сѣдѧ́ше", ["imperfect"]],
     ["даꙗше", "даѧ́ше", undefined], // its vowels are one already: only the letter differs, which is no other form

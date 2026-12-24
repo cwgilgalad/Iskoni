@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 15,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "The aorist tells of a past act as one whole: \"he said\", \"he went\", \"they found\". It is the tense that carries a story from one event to the next. The Greek beside it is most often an aorist too. The King James Version has the plain past for it, or \"have\" with the verb, as in \"I have found\"."
@@ -269,7 +269,26 @@
           "Today's text has given up the simple endings -ъ and -ѫ. For придѫ it has прїидо́ша, and for обрѣтѫ, ѡ҆брѣто́ша. The next chapter teaches these."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 107, pp. 140-142: forms verb by verb (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 112, pp. 144-145: -тъ added to the 2nd and 3rd singular, the -с- forms of ѩти (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 94, p. 134: the imperfect and its endings (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-173: the aorist as the ordinary past, the imperfect for what lasted (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 127: обрѣсти, aorist обрѣтъ, обрѣте, обрѣтомъ, обрѣтѫ, present stem in -рѧшт- (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 146, p. 168: бꙑстъ, дастъ (archive.org, full text)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, § 86: today's aorist, with -о-хъ and -о-ша after a consonant (azbyka.ru)",
+        "Елкина, Старославянский язык (1960), §§ 141-146: простой and the two sigmatic aorists (full text)",
+        "English Wikipedia, Old Church Slavonic grammar, section on the aorist: asigmatic, also root or simple",
+        "The data: Luke 15:11-16 in Marianus has ten aorists and three imperfects; имѣ beside εἶχεν; the forms of сътворити, вѣровати, прити and обрѣсти in the tables; приѩсъ in John 10:18 and Psalm 68:8; оумьрѣтъ, начѧтъ, приѩтъ, дастъ in both tenses",
+        "King James Version, Luke 15:13"
+      ],
+      "date": "2026-12-24",
+      "hash": "e137f4a606a6fe36"
+    }
   },
   "guide": [
     {
@@ -287,7 +306,17 @@
         "tense": "imperfect"
       },
       "why": "желааше is \"he was longing\", ꙗдѣахѫ \"they were eating\", and не даꙗше \"was not giving\". The Greek has imperfects here too: ἐπεθύμει, ἤσθιον, ἐδίδου.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 94, p. 134: the imperfect and its endings (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-173: the aorist as the ordinary past, the imperfect for what lasted (archive.org, full text)",
+          "The data: Luke 15:16 in Marianus: желааше, ꙗдѣахѫ, даꙗше tagged imperfect, beside ἐπεθύμει, ἤσθιον, ἐδίδου"
+        ],
+        "date": "2026-12-24",
+        "hash": "d9a4b5b4890aabab"
+      }
     }
   ],
   "forms": [
@@ -348,7 +377,7 @@
     {
       "id": "find-divided",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Verse 12 tells two events of the story: the younger son spoke, and his father divided the goods. Tap the two aorists.",
       "show": {
         "c": "LUKE 15",
@@ -369,12 +398,21 @@
           "why": "даждь is a command, \"give\"."
         }
       ],
-      "other": "That word doesn't tell a past event."
+      "other": "That word doesn't tell a past event.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: Luke 15:12 in Marianus: рече and раздѣли are its only aorists; даждь is an imperative"
+        ],
+        "date": "2026-12-24",
+        "hash": "7304a02fbf454d9e"
+      }
     },
     {
       "id": "grammar-glorified",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I have glorified thee on the earth…\" What form is прославихъ?",
       "show": {
         "c": "JOHN 17",
@@ -413,12 +451,23 @@
           },
           "why": "\"We\" ends in -хомъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 94, p. 134: the imperfect and its endings (archive.org, full text)",
+          "The data: John 17:4 in Marianus: прославихъ, first person singular aorist",
+          "King James Version, John 17:4"
+        ],
+        "date": "2026-12-24",
+        "hash": "8b9a6d8e440abbe3"
+      }
     },
     {
       "id": "type-they-came",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Write \"they came\", in the simple aorist of прити.",
       "about": {
         "l": "L6396392630",
@@ -447,12 +496,22 @@
           "why": "That is \"we came\"."
         }
       ],
-      "other": "Put the ending for \"they\" straight onto прид-."
+      "other": "Put the ending for \"they\" straight onto прид-.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 109, p. 142: ити and its forms (archive.org, full text)",
+          "The data: придѫ, приде, придомъ, and придетъ as a present, in the old texts"
+        ],
+        "date": "2026-12-24",
+        "hash": "97efc11081bb171e"
+      }
     },
     {
       "id": "type-they-did",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Write \"they did\", in the sigmatic aorist of сътворити.",
       "about": {
         "l": "L64faf290fb",
@@ -481,12 +540,21 @@
           "why": "That is \"I did\"."
         }
       ],
-      "other": "Take -ти off the infinitive and add the ending for \"they\"."
+      "other": "Take -ти off the infinitive and add the ending for \"they\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: сътворишѧ, сътвори, сътворихомъ, сътворихъ in the old texts"
+        ],
+        "date": "2026-12-24",
+        "hash": "dd78e9e766c72605"
+      }
     },
     {
       "id": "choose-found",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does обрѣтѫ say?",
       "show": {
         "c": "LUKE 24",
@@ -510,12 +578,22 @@
           "text": "He found",
           "why": "\"He found\" is обрѣте."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 127: обрѣсти, aorist обрѣтъ, обрѣте, обрѣтѫ, present stem in -рѧшт- (archive.org, full text)",
+          "The data: Luke 24:2 in Marianus: обрѣтѫ beside εὗρον",
+          "King James Version, Luke 24:2"
+        ],
+        "date": "2026-12-24",
+        "hash": "bec8b3acbb7f8b99"
+      }
     },
     {
       "id": "find-simple",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "This verse has four aorists. Two of them are simple aorists. Tap those two.",
       "show": {
         "c": "LUKE 24",
@@ -537,12 +615,22 @@
           "why": "видѣшѧ, \"they saw\", is a sigmatic aorist, with -шѧ."
         }
       ],
-      "other": "That word is not an aorist."
+      "other": "That word is not an aorist.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 107, pp. 140-142: forms verb by verb (archive.org, full text)",
+          "The data: Luke 24:24 in Marianus: идѫ, обрѣтѫ, рѣшѧ, видѣшѧ are its four aorists"
+        ],
+        "date": "2026-12-24",
+        "hash": "7ddeccdc31664638"
+      }
     },
     {
       "id": "greek-went",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which Greek word does отиде answer?",
       "show": {
         "c": "LUKE 15",
@@ -566,12 +654,20 @@
           "text": "συναγαγὼν",
           "why": "That is събъравъ, \"having gathered\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:13: отиде is paired with ἀπεδήμησεν, расточи with διεσκόρπισεν, събъравъ with συναγαγών"
+        ],
+        "date": "2026-12-24",
+        "hash": "97cddf6527a72821"
+      }
     },
     {
       "id": "translate-sent",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. The same verb stands in it twice, with two persons.",
       "show": {
         "c": "JOHN 17",
@@ -579,14 +675,24 @@
         "ms": "marianus"
       },
       "model": "As thou hast sent me into the world, even so have I also sent them into the world.",
-      "why": "посъла could be \"he sent\", but тꙑ, \"thou\", stands beside it. посълахъ is \"I sent\"."
+      "why": "посъла could be \"he sent\", but тꙑ, \"thou\", stands beside it. посълахъ is \"I sent\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: John 17:18 in Marianus: тꙑ, посъла (2nd singular), посълахъ (1st singular)",
+          "King James Version, John 17:18"
+        ],
+        "date": "2026-12-24",
+        "hash": "ec1fc6570526b702"
+      }
     }
   ],
   "check": [
     {
       "id": "check-wasted",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…and there wasted his substance with riotous living.\" What form is расточи?",
       "show": {
         "c": "LUKE 15",
@@ -628,12 +734,23 @@
           },
           "why": "\"They\" ends in -шѧ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 94, p. 134: the imperfect and its endings (archive.org, full text)",
+          "The data: Luke 15:13 in Marianus: расточи, third person singular aorist, beside διεσκόρπισεν",
+          "King James Version, Luke 15:13"
+        ],
+        "date": "2026-12-24",
+        "hash": "51028d6823c4aa44"
+      }
     },
     {
       "id": "check-they-believed",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which is \"they believed\"?",
       "review": {
         "l": "Lfe24ff71ee"
@@ -661,12 +778,21 @@
           "text": "вѣрова",
           "why": "That is \"he believed\" or \"thou believedst\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: вѣровашѧ, вѣровахомъ, вѣрова in the old texts"
+        ],
+        "date": "2026-12-24",
+        "hash": "b4462d681bad396b"
+      }
     },
     {
       "id": "check-i-found",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Who found the piece of money, by the form обрѣтъ?",
       "show": {
         "c": "LUKE 15",
@@ -693,12 +819,22 @@
           "text": "They",
           "why": "\"They found\" is обрѣтѫ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 127: обрѣтъ, обрѣте, обрѣтѫ (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: Luke 15:9 in Marianus: обрѣтъ and погоубихъ, both first person singular aorists"
+        ],
+        "date": "2026-12-24",
+        "hash": "b1f3c83152040f71"
+      }
     },
     {
       "id": "check-began",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does начѧтъ say here?",
       "show": {
         "c": "LUKE 15",
@@ -725,12 +861,21 @@
           "text": "They began",
           "why": "\"They began\" is начѧсѧ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 112, pp. 144-145: -тъ added to the 2nd and 3rd singular, the -с- forms of ѩти (archive.org, full text)",
+          "The data: Luke 15:14 in Marianus: начѧтъ, aorist, beside ἤρξατο; начьнетъ present in Luke 12:45; начѧсѧ, they began, 21 times"
+        ],
+        "date": "2026-12-24",
+        "hash": "7b60f279d1e7b308"
+      }
     },
     {
       "id": "check-hast-sent",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Who sent, by the words тꙑ мѧ посъла?",
       "show": {
         "c": "JOHN 17",
@@ -757,12 +902,22 @@
           "text": "I",
           "why": "\"I sent\" is посълахъ. мѧ is \"me\", the one who was sent."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: John 17:25 in Marianus: тꙑ мѧ посъла, second person singular aorist",
+          "King James Version, John 17:25"
+        ],
+        "date": "2026-12-24",
+        "hash": "27dd53a47a8688e8"
+      }
     },
     {
       "id": "check-longed",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Why does the old text have желааше here, and not an aorist?",
       "show": {
         "c": "LUKE 15",
@@ -789,12 +944,22 @@
           "text": "It tells what he will wish for.",
           "why": "желааше is past."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 94, p. 134: the imperfect and its endings (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 150, pp. 172-173: the aorist as the ordinary past, the imperfect for what lasted (archive.org, full text)",
+          "The data: Luke 15:16 in Marianus: желааше, imperfect, beside ἐπεθύμει"
+        ],
+        "date": "2026-12-24",
+        "hash": "50711e2d3244f99e"
+      }
     },
     {
       "id": "check-divided",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did the father do, by the words раздѣли има имѣние?",
       "show": {
         "c": "LUKE 15",
@@ -821,12 +986,22 @@
           "text": "He gathered the goods.",
           "why": "събъравъ, \"having gathered\", is in verse 13."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: Luke 15:12 in Marianus: раздѣли beside διεῖλεν, има a dual dative; събъравъ in verse 13",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. раздѣлити (archive.org, full text)"
+        ],
+        "date": "2026-12-24",
+        "hash": "b4a4fb704518dad6"
+      }
     },
     {
       "id": "check-far",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Where did the younger son go?",
       "show": {
         "c": "LUKE 15",
@@ -853,12 +1028,22 @@
           "text": "To his father's house",
           "why": "He went away from it: отиде is \"he went away\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:13 in Marianus: на странѫ далече beside εἰς χώραν μακράν; села in verse 15 beside ἀγρούς",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, s.v. далече (archive.org, full text)",
+          "King James Version, Luke 15:13"
+        ],
+        "date": "2026-12-24",
+        "hash": "2b1272949b351bbf"
+      }
     },
     {
       "id": "check-joined",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does прилѣпи сѧ say?",
       "show": {
         "c": "LUKE 15",
@@ -885,12 +1070,22 @@
           "text": "He is joining himself to someone.",
           "why": "The present would be прилѣпитъ сѧ. This is an aorist."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 92, pp. 131-133: simple aorist of consonant-stem verbs, s-aorist, bare stem in the 2nd and 3rd singular (archive.org, full text)",
+          "The data: Luke 15:15 in Marianus: прилѣпи сѧ beside ἐκολλήθη; прилѣпитъ present in Mark 10:7 and Matthew 19:5; посъла later in the verse",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. прилепитися (archive.org, full text)"
+        ],
+        "date": "2026-12-24",
+        "hash": "8062ba1551a1fd8e"
+      }
     },
     {
       "id": "check-swine",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which animals did he feed?",
       "show": {
         "c": "LUKE 15",
@@ -917,12 +1112,21 @@
           "text": "Lambs",
           "why": "\"Lambs\" is агньцѧ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Елкина, Старославянский язык (1960), § 157: the supine takes its object in the genitive (full text)",
+          "The data: Luke 15:15 in Marianus: пастъ, supine, with свинии, genitive plural, beside βόσκειν χοίρους; овьцѧ and агньцѧ in John 21"
+        ],
+        "date": "2026-12-24",
+        "hash": "ec8391d37318b4a3"
+      }
     },
     {
       "id": "check-no-one",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Who gave him anything, by the words никтоже не даꙗше?",
       "show": {
         "c": "LUKE 15",
@@ -949,7 +1153,17 @@
           "text": "The citizen",
           "why": "никтоже leaves no one out."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:16 in Marianus: никтоже не даꙗше beside οὐδεὶς ἐδίδου",
+          "The data: the table word никътоже is under L0a5d94ec9f, tagged nominative singular",
+          "King James Version, Luke 15:16"
+        ],
+        "date": "2026-12-24",
+        "hash": "fafeea0c121f277e"
+      }
     }
   ]
 }

@@ -824,45 +824,116 @@
       "t": "sound",
       "text": "The same word. The old letter ѕ, once said dz, came to be said z. Today's text keeps ѕ only where a root begins, as in ѕѣлѡ̀, \"very\", and ѕло̀, \"evil\". Here it writes з.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: today's text has ѕ in 216 places, always where a root begins, also after a prefix; old ѕ stands in мъноѕи, ноѕѣ, враѕи and others; the note's two places are Luke 15:13 мъноѕѣхъ and Luke 15:22 ноѕѣ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 30a-31b pp. 55-57 (ѕ, dz, later z) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 3 (the words with ѕ) and the introduction (azbyka.ru)",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблица 2 (з and ѕ read alike) (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "6291e357475811e9"
+      }
     },
     "yat": {
       "t": "sound",
       "text": "The same word. Today's text writes е here for the old ѣ, as it does in вре́мѧ, \"time\". Other words keep their ѣ: грѣ́хъ, \"sin\", does. Church readers say the two letters alike.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Luke 15:16 чрѣво; today's text always has е in its word for time and ѣ in грѣхъ",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблицы 1 и 2 (ѣ and е read alike) (azbyka.ru)",
+          "Изотов, Старославянский и церковнославянский языки (2001), p. 19, rule 5 (PDF, fonetika.philol.msu.ru)",
+          "Leskien, Handbuch (1922), Glossar s.v. врѣмѧ, p. 274 (archive.org, full text)"
+        ],
+        "date": "2026-12-24",
+        "hash": "12f656825107be41"
+      }
     },
     "hush": {
       "t": "sound",
       "text": "The same word. The old nasal ѧ came to be said ya, and after ж, ч, ш and щ just a. Today's text writes that а here.",
       "more": "It keeps ѧ after these letters in some endings, as in на́шѧ, \"our\", with a plural object.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (ѧ became ѧ, that is ya, and а after hushing sounds) (azbyka.ru)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, 3 (ѧ kept in the plural endings of нашъ) (azbyka.ru)",
+          "The data: Luke 15:12 чѧсть and 15:14 начѧтъ beside forms with а; today's text keeps ѧ after ш in the accusative plural of нашъ"
+        ],
+        "date": "2026-12-24",
+        "hash": "f52584fc7de09621"
+      }
     },
     "tsu": {
       "t": "sound",
       "text": "The same form. The old ц was a soft sound, and the letter ю after it shows this. Today's text always writes ꙋ after ц.",
       "more": "The scribe of Codex Marianus was of two minds: he wrote both -цю and -цоу.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 31b p. 57 (ц among the softened sounds, with ю and ꙗ written after it) (archive.org, full text)",
+          "The data: today's text has ꙋ after ц in 93 places and ю in none; Marianus has -цю 26 times and -цоу 12"
+        ],
+        "date": "2026-12-24",
+        "hash": "02b1ade249f7a07c"
+      }
     },
     "toi": {
       "t": "forms",
       "text": "Two forms of \"that\", which can also mean \"he\": the old short тъ, and today's то́й, which has the pronoun и added at the end.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 77 p. 97 (archive.org, full text)",
+          "Плетнева и Кравецкий, Церковнославянский язык, Урок 12, указательные местоимения (azbyka.ru)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47, table of the hard declension, and the note that some pronouns add the pronoun и (azbyka.ru)",
+          "The data: Luke 15:14 тъ for Greek αὐτὸς; today's text has no short form alone, and the long one 178 times"
+        ],
+        "date": "2026-12-24",
+        "hash": "0c1bdd814dee33ae"
+      }
     },
     "hat": {
       "t": "marks",
       "text": "The same form, a plural or a dual. Today's text marks it with ̑, the kamora, which it puts on some plural and dual forms to tell them from singular forms spelled alike.",
       "story": "marks",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §36 (dual and plural forms told from singular ones spelled alike) (azbyka.ru)",
+          "The data: Luke 1:53 genitive plural, 15:11 dual accusative, 15:22 dative plural, each beside an old form with the same spelling"
+        ],
+        "date": "2026-12-24",
+        "hash": "93bdc40c8bdbcac5"
+      }
     },
     "long": {
       "t": "forms",
       "text": "The same word and case, in two forms. The old one is short. Today's is long: it has the pronoun и, \"he\", added at the end.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 81 (the long form, the adjective with the pronoun и added) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 and §57 (the long endings) (azbyka.ru)",
+          "The data: Luke 15:13 живꙑ, short nominative singular masculine, beside the long form of the same participle"
+        ],
+        "date": "2026-12-24",
+        "hash": "c1abc63bd4666205"
+      }
     },
     "yerok": {
       "t": "sound",
@@ -881,6 +952,19 @@
       "t": "sound",
       "text": "The same word, \"already\", in two spellings. The old manuscripts have both юже and оуже. Today's text has only ᲂу҆жѐ, which writes ꙋ as ᲂу at the start of a word.",
       "story": "recensions",
+      "status": "draft"
+    },
+    "siya": {
+      "t": "forms",
+      "text": "Two forms of one word, \"this\" or \"these\": the old short си, and today's сїѧ, which has a longer ending.",
+      "more": "Both serve a feminine word in the singular, \"this\", and neuter words in the plural, \"these things\". Today's text marks the plural with the kamora: сїѧ̑.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "vsya": {
+      "t": "sound",
+      "text": "The same form of \"all\". Today's text leaves out the short vowel ь, which speech lost, and writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
+      "story": "sounds",
       "status": "draft"
     }
   }

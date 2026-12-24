@@ -28,6 +28,7 @@ const CHANGES = [
   ["byst", `быстъ${END}`, ["бысть"]],
   ["where", `${START}къде${END}`, ["гдѣ"]],
   ["every", `${START}вьсѣк`, ["всѧк"]],
+  ["vsya", `${START}вьсѣ${END}`, ["всѧ"]],
   ["human", `${START}чловѣ`, ["человѣ"]],
   ["tsar", `${START}цѣсар`, ["цар"]],
   ["brother", `${START}братр`, ["брат"]],
@@ -76,7 +77,6 @@ const FORMS = [
   ["toi", `${START}тъ${END}`, ["тои"]],
   ["sei", `${START}сь${END}`, ["сеи"]],
   ["siya", `${START}си${END}`, ["сиѧ"]],
-  ["vsya", `${START}вьсѣ${END}`, ["всѧ"]],
   ["imperfect", "[ѣꙗа]а(?=[шх])", ["ѧ", "а", "ѣ"]],
   ["long", `ы${END}`, ["ыи"]],
   ["ago", `(?<=[^ ])ого${END}`, ["аго"]],
@@ -89,7 +89,7 @@ const FORM_NAMES = new Set(FORMS.map((c) => c.name));
  */
 const NOTES = [
   ...[...FORM_NAMES].map((name) => [name]),
-  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"],
+  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"],
   ["tsia", ["tsia"], ["nasals", "hush"]],
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],

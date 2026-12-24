@@ -13,7 +13,16 @@
           "marianus:596845"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:11, the old words (Marianus) beside today's: every pair in the item is the same word and form, apart from accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "81a001927e942428"
+        }
       },
       {
         "n": [
@@ -23,7 +32,16 @@
           "marianus:596843"
         ],
         "is": "human",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:11, the old words (Marianus) beside today's: чловѣкъ beside a form in че-",
+            "Leskien, Handbuch (1922), Glossar s.v. чловѣкъ, p. 347 (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "9a4d509fe7354b17"
+        }
       },
       {
         "n": [
@@ -33,7 +51,17 @@
           "marianus:596846"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:11, the old words (Marianus) beside today's: дъва beside a form without ъ",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (loss of ъ and ь) (archive.org, full text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 17-18, rule 2 (PDF, fonetika.philol.msu.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "74c4303f17afb3b9"
+        }
       },
       {
         "n": [
@@ -43,7 +71,16 @@
           "marianus:596847"
         ],
         "is": "hat",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:11, the old words (Marianus) beside today's: сꙑна, dual accusative, beside the same form with the kamora; the singular genitive is spelled alike",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §36 (the kamora on dual and plural forms) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "47d015448ed13eb6"
+        }
       },
       {
         "n": [],
@@ -53,7 +90,16 @@
         "t": "text",
         "text": "господъ, \"the Lord\", names the speaker. Today's text leaves it out, and the Greek shown beside the verse has no such word. The King James Version has just \"he\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:11, the old words (Marianus) beside today's: the old text has господъ, tagged nominative; neither Greek text has a word for it",
+            "King James Version (ebible.org text), Luke 15:11 (\"And he said\")"
+          ],
+          "date": "2026-12-24",
+          "hash": "fcf69e8620e79d8a"
+        }
       },
       {
         "n": [
@@ -65,7 +111,17 @@
         "t": "words",
         "text": "Two words for \"a certain\". The old единъ is literally \"one\". Today's нѣ́кїй is \"a certain\", like the Greek τις.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:11, the old words (Marianus) beside today's: единъ beside today's other word; Greek τις",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 12, неопределённые местоимения (azbyka.ru)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, 9 (єдинъ used as an indefinite pronoun) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "4a2a33633d3a5122"
+        }
       }
     ],
     "LUKE 15.12": [
@@ -93,7 +149,16 @@
           "marianus:596865"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: every pair in the item is the same word and form, apart from accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "a67ff13db41652bf"
+        }
       },
       {
         "n": [
@@ -106,7 +171,18 @@
           "jers",
           "tsu"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: отьцю beside a form without ь and with ꙋ after ц; today's text has ю after ц nowhere",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (loss of ъ and ь) (archive.org, full text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 17-18, rule 2 (PDF, fonetika.philol.msu.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 31b p. 57 (ц a softened sound; ю and ꙗ written after it) (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "d7999780a99caaf7"
+        }
       },
       {
         "n": [
@@ -116,7 +192,17 @@
           "marianus:596855"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: отьче beside a form without ь",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (loss of ъ and ь) (archive.org, full text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 17-18, rule 2 (PDF, fonetika.philol.msu.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "7160c0adc802dfb3"
+        }
       },
       {
         "n": [
@@ -126,7 +212,16 @@
           "marianus:596858"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: достоинѫѭ beside -ꙋю",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (what replaced the old nasal letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "bee69efbb8474629"
+        }
       },
       {
         "n": [
@@ -136,7 +231,17 @@
           "marianus:596859"
         ],
         "is": "hush",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: чѧсть beside a form with а after ч",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (what replaced the old nasal letters) (azbyka.ru)",
+            "The data: today's text has а after ж, ч, ш and щ in over 3,300 places"
+          ],
+          "date": "2026-12-24",
+          "hash": "963e0e5d32f0f17c"
+        }
       },
       {
         "n": [
@@ -146,7 +251,16 @@
           "marianus:596860"
         ],
         "is": "ya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: имѣниꙗ beside a form in -ѧ, both genitive singular",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 6 (the two letters for ya by place in the word) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "6e0e2e3824824db0"
+        }
       },
       {
         "n": [
@@ -158,7 +272,17 @@
         "t": "forms",
         "text": "Two forms of \"younger\", both the nominative. The old юнѣи has no -ш-. Today's ю҆нѣ́йшїй has -ш-, which most other forms of a comparative have, and a long ending.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:12, the old words (Marianus) beside today's: юнѣи beside a form with -ѣйш-, both nominative singular masculine",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §58 (the suffix keeps ш except in the masculine nominative; short and full endings) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 69 (the comparative) (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "d6858f46cf730b35"
+        }
       }
     ],
     "LUKE 15.13": [
@@ -186,7 +310,16 @@
           "marianus:596885"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:13, the old words (Marianus) beside today's: every pair in the item is the same word and form, apart from accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "3001982b262ec748"
+        }
       },
       {
         "n": [
@@ -202,7 +335,17 @@
           "marianus:596874"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:13, the old words (Marianus) beside today's: дьнехъ, събъравъ, вьсе, мьнии beside forms with е or о or no vowel",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (loss of ъ and ь) (archive.org, full text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 17-18, rule 2 (PDF, fonetika.philol.msu.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "a330345d497aeb04"
+        }
       },
       {
         "n": [
@@ -212,7 +355,16 @@
           "marianus:596878"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:13, the old words (Marianus) beside today's: странѫ beside -ꙋ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (what replaced the old nasal letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "71aa78d9b28d81d2"
+        }
       },
       {
         "n": [
@@ -222,7 +374,17 @@
           "marianus:596886"
         ],
         "is": "long",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:13, the old words (Marianus) beside today's: живꙑ, short participle, nominative singular masculine, beside the long form",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 81 (the long form, made with the pronoun и) (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §98 (declension of the participles) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "b3c965b8396dbe5c"
+        }
       },
       {
         "n": [
@@ -232,7 +394,17 @@
           "marianus:596887"
         ],
         "is": "jersnasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:13, the old words (Marianus) beside today's: блѫдъно beside a form with ꙋ and without ъ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "53c70893d7322f3a"
+        }
       },
       {
         "n": [
@@ -245,7 +417,19 @@
           "jers",
           "dz"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:13, the old words (Marianus) beside today's: мъноѕѣхъ beside a form with о and з",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (loss of ъ and ь) (archive.org, full text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 17-18, rule 2 (PDF, fonetika.philol.msu.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 30a-31b pp. 55-57 (ѕ from г) (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, the introduction, on the spelling of the old language (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "69043da082b9d2b0"
+        }
       }
     ],
     "LUKE 15.14": [
@@ -267,7 +451,16 @@
           "marianus:596901"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: every pair in the item is the same word and form, apart from accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "a8b0b1b98ace7ce0"
+        }
       },
       {
         "n": [
@@ -277,7 +470,16 @@
           "marianus:596894"
         ],
         "is": "byst",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: бꙑстъ beside a form in -ть, 3rd person singular aorist",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §81 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "41f20e1562ce8c19"
+        }
       },
       {
         "n": [
@@ -287,7 +489,18 @@
           "marianus:596902"
         ],
         "is": "toi",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: тъ, the subject, for Greek αὐτὸς",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 77 p. 97 (archive.org, full text)",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 12, указательные местоимения (azbyka.ru)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §47, table of the hard declension (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "6460168eb0bd4a6b"
+        }
       },
       {
         "n": [
@@ -297,7 +510,16 @@
           "marianus:596903"
         ],
         "is": "hush",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: начѧтъ beside a form with а after ч",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (what replaced the old nasal letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "5bb67531157b3bb8"
+        }
       },
       {
         "n": [
@@ -309,7 +531,17 @@
         "t": "sound",
         "text": "The same form, \"having spent\", built from из-, \"out\", and жити, \"to live\". In the old spelling the з of из- and the ж after it have become -жд-. Today's text writes both letters, -зж-. It also leaves out the ъ, and writes ꙋ for ю after ш.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: иждивъшю beside изж-, dative singular of the past participle; Greek δαπανήσαντος",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §12 в (old жд in place of зж, with this very verb) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 35 (sounds where a prefix meets a stem) (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "bbf09bae6a7a8ef1"
+        }
       },
       {
         "n": [
@@ -321,7 +553,17 @@
         "t": "forms",
         "text": "\"All\" in two numbers. The old вьсѣ is plural, \"all things\", like the Greek πάντα. Today's всѐ is singular, \"all\".",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: вьсѣ, neuter plural accusative, like πάντα, beside the neuter singular",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 80 (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §48, 7 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "73a6d55315a02604"
+        }
       },
       {
         "n": [
@@ -334,7 +576,16 @@
         "t": "words",
         "text": "Two verbs built on one stem, both with сѧ, \"to be in want\": the old лишити, with и, and today's лиша́тисѧ, with а. Today's text writes сѧ and the verb as one word.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:14, the old words (Marianus) beside today's: лишити сѧ beside a verb in -а-, one word with сѧ; Greek ὑστερεῖσθαι",
+            "Срезневский, Материалы для словаря древнерусского языка, s.v. лишати, лишатися (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "4776f82cc22b0c05"
+        }
       }
     ],
     "LUKE 15.15": [
@@ -354,7 +605,16 @@
           "marianus:596921"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: every pair in the item is the same word and form, apart from accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "dbb0d112c507800d"
+        }
       },
       {
         "n": [
@@ -365,7 +625,16 @@
           "marianus:596910"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: прилѣпи сѧ, two words, beside one word in today's text",
+            "Плетнева и Кравецкий, Церковнославянский язык, the lesson on the aorist, the note that the suffix -сѧ stays at the end of the word (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "d33c9f4dfd772bcf"
+        }
       },
       {
         "n": [
@@ -375,7 +644,16 @@
           "marianus:596912"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: отъ beside the sign ot, the same preposition",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблица 2 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "4e972b29f7a5a3ab"
+        }
       },
       {
         "n": [
@@ -385,7 +663,16 @@
           "marianus:596913"
         ],
         "is": "swap",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: жителъ beside a form in -ь, both genitive plural",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "7e8455476ea386d3"
+        }
       },
       {
         "n": [
@@ -395,7 +682,16 @@
           "marianus:596914"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: тоѩ beside тоѧ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (what replaced the old nasal letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "ca1f9494661cfdaf"
+        }
       },
       {
         "n": [
@@ -405,7 +701,17 @@
           "marianus:596918"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: посъла beside a form without ъ",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 17 pp. 27-29 (loss of ъ and ь) (archive.org, full text)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 17-18, rule 2 (PDF, fonetika.philol.msu.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "614993aa51bbc913"
+        }
       },
       {
         "n": [
@@ -415,7 +721,17 @@
           "marianus:596919"
         ],
         "is": "him",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: и beside єго, the object, Greek αὐτὸν",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 (accusative єго or и) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 78 pp. 98-99 (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "2d89b11414cfa8e3"
+        }
       },
       {
         "n": [
@@ -425,7 +741,16 @@
           "marianus:596922"
         ],
         "is": "ya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: своꙗ beside своѧ, neuter plural accusative",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 6 (the two letters for ya by place in the word) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "7b45e8feea20542f"
+        }
       },
       {
         "n": [
@@ -437,7 +762,18 @@
         "t": "forms",
         "text": "Two cases of \"one\" after \"joined himself\". The old единомъ is the locative, which this verb can take without a preposition. Today's є҆ди́номꙋ is the dative, like the Greek ἑνί.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: единомъ, locative, beside a dative; Greek ἑνὶ, dative; in Matthew 19:5 and Psalm 118:31 the same verb also stands with no preposition",
+            "Елкина, Старославянский язык (1960), the section on the cases (the locative could stand without a preposition) (full text)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 77 pp. 97-98 (locative -омь, dative -омоу) (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §62 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "76b0ca270553a5b9"
+        }
       },
       {
         "n": [
@@ -450,7 +786,17 @@
         "text": "Two forms of \"to feed\". After \"sent\" the old text has the supine, пастъ, which tells the purpose. Today's text has the infinitive.",
         "more": "The supine looks like the infinitive with -тъ for -ти. Today's text no longer uses it.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: пастъ, supine, after посъла, beside the infinitive; the old texts have the supine 83 times, today's never",
+            "Елкина, Старославянский язык (1960), §157 (the supine) (full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, the syntax footnote on the old supine after verbs of motion (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "90e5f9890a0fc452"
+        }
       },
       {
         "n": [
@@ -462,7 +808,17 @@
         "t": "forms",
         "text": "Two cases of \"swine\", both plural. The object of the old supine is in the genitive, свинии. The object of today's infinitive is in the accusative, свинїѧ̑, and the kamora marks it as a plural.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:15, the old words (Marianus) beside today's: свинии, genitive plural, beside the accusative plural with the kamora",
+            "Елкина, Старославянский язык (1960), §157 (the supine takes the genitive) (full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §36 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "8056f496f5fc3c5e"
+        }
       }
     ],
     "LUKE 15.16": [
@@ -486,7 +842,16 @@
           "marianus:596941"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: every pair in the item is the same word and form, apart from accents, breathings and letter shapes",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §3 (accents and breathings) and §2 (letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "87a28272d29a4b49"
+        }
       },
       {
         "n": [
@@ -496,7 +861,17 @@
           "marianus:596927"
         ],
         "is": "imperfect",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: желааше beside a form in -аше",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §87 (the imperfect, its suffixes run together from the old -ѣах-, -аах-, -ꙗах-) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-95 pp. 134-135 (archive.org, full text)"
+          ],
+          "date": "2026-12-24",
+          "hash": "904ec8ceada6c5fb"
+        }
       },
       {
         "n": [
@@ -506,7 +881,17 @@
           "marianus:596929"
         ],
         "is": "yat",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: чрѣво beside a form with е in the root; времѧ always has е and грѣхъ always ѣ in today's text",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблицы 1 и 2 (ѣ and е read alike) (azbyka.ru)",
+            "Изотов, Старославянский и церковнославянский языки (2001), p. 19, rule 5 (PDF, fonetika.philol.msu.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "63fe9ae7bc1e3bae"
+        }
       },
       {
         "n": [
@@ -516,7 +901,16 @@
           "marianus:596931"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: отъ beside the sign ot, the same preposition",
+            "Плетнева и Кравецкий, Церковнославянский язык, Урок 1, Таблица 2 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "416f3e5d6a609b94"
+        }
       },
       {
         "n": [
@@ -528,7 +922,16 @@
           "marianus:596935"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: ѩже and свиниѩ beside ꙗ- and -ѧ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (what replaced the old nasal letters) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "db3f03ea2932bd3c"
+        }
       },
       {
         "n": [
@@ -541,7 +944,18 @@
           "imperfect",
           "nasals"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: ꙗдѣахѫ beside a form in -ѧхꙋ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §87 (the imperfect, its suffixes run together from the old -ѣах-, -аах-, -ꙗах-) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-95 pp. 134-135 (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 10 (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "746e3c83c8e208d0"
+        }
       },
       {
         "n": [
@@ -551,7 +965,16 @@
           "marianus:596940"
         ],
         "is": "ya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: даꙗше beside -ѧше",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, 6 (the two letters for ya by place in the word) (azbyka.ru)"
+          ],
+          "date": "2026-12-24",
+          "hash": "8e98eaa480f29e65"
+        }
       },
       {
         "n": [],
@@ -561,7 +984,15 @@
         "t": "text",
         "text": "The old text says \"no\" twice: никтоже, \"no one\", and then не, \"not\". It means \"no one gave\" all the same. Today's text has никто́же alone, like the Greek οὐδείς.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Luke 15:16, the old words (Marianus) beside today's: никтоже не даꙗше beside no second \"not\" in today's text; Greek οὐδεὶς ἐδίδου in both Greek texts"
+          ],
+          "date": "2026-12-24",
+          "hash": "e85b0be7b736458c"
+        }
       }
     ],
     "LUKE 15.17": [
@@ -1372,6 +1803,832 @@
         "t": "forms",
         "text": "The same form, \"they began\", made in two ways. The old начѧсѧ keeps the -с- of this past tense. Today's нача́ша has -ш-, as in the old начѧшѧ, which the manuscripts have too. It also writes а for both nasal vowels.",
         "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.25": [
+      {
+        "n": [
+          "LUKE.15.25:1",
+          "LUKE.15.25:3",
+          "LUKE.15.25:4",
+          "LUKE.15.25:5",
+          "LUKE.15.25:7",
+          "LUKE.15.25:8",
+          "LUKE.15.25:9",
+          "LUKE.15.25:13",
+          "LUKE.15.25:14",
+          "LUKE.15.25:16"
+        ],
+        "o": [
+          "marianus:597107",
+          "marianus:597109",
+          "marianus:597110",
+          "marianus:597111",
+          "marianus:597113",
+          "marianus:597115",
+          "marianus:597116",
+          "marianus:597121",
+          "marianus:597123",
+          "marianus:597125"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.25:10"
+        ],
+        "o": [
+          "marianus:597117"
+        ],
+        "is": "long",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.25:11"
+        ],
+        "o": [
+          "marianus:597118",
+          "marianus:597119"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.25:17"
+        ],
+        "o": [
+          "marianus:597126"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.25:15"
+        ],
+        "o": [
+          "marianus:597124"
+        ],
+        "t": "forms",
+        "text": "The same word, \"singing\", in two numbers. The old пѣниꙗ is plural, like ликꙑ, \"dances\", which follows it. Today's пѣ́нїе is singular, like the Greek συμφωνίας.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.26": [
+      {
+        "n": [
+          "LUKE.15.26:1",
+          "LUKE.15.26:7",
+          "LUKE.15.26:8"
+        ],
+        "o": [
+          "marianus:597128",
+          "marianus:597135",
+          "marianus:597136"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:2"
+        ],
+        "o": [
+          "marianus:597129"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:3"
+        ],
+        "o": [
+          "marianus:597130"
+        ],
+        "is": "ago",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:4"
+        ],
+        "o": [
+          "marianus:597131"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:9"
+        ],
+        "o": [
+          "marianus:597137"
+        ],
+        "is": "siya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:10"
+        ],
+        "o": [
+          "marianus:597138"
+        ],
+        "is": "sut",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:5"
+        ],
+        "o": [
+          "marianus:597132"
+        ],
+        "t": "words",
+        "text": "Two words for \"servant\". The old рабъ is the word for a slave. Today's ѻ҆́трокъ is first of all a child, and then a servant, like the Greek παῖς. Both stand in the genitive plural, \"of the servants\".",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.26:6"
+        ],
+        "o": [
+          "marianus:597134"
+        ],
+        "t": "forms",
+        "text": "The same form, the imperfect, \"he asked\". The old ending has two vowels, -ааше, and today's one, -аше. Today's text also writes о for the ъ of въ-.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.27": [
+      {
+        "n": [
+          "LUKE.15.27:1",
+          "LUKE.15.27:3",
+          "LUKE.15.27:4",
+          "LUKE.15.27:5",
+          "LUKE.15.27:7",
+          "LUKE.15.27:9",
+          "LUKE.15.27:10",
+          "LUKE.15.27:11",
+          "LUKE.15.27:12",
+          "LUKE.15.27:15"
+        ],
+        "o": [
+          "marianus:597140",
+          "marianus:597142",
+          "marianus:597143",
+          "marianus:597144",
+          "marianus:597146",
+          "marianus:597149",
+          "marianus:597150",
+          "marianus:597151",
+          "marianus:597152",
+          "marianus:597155"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:6"
+        ],
+        "o": [
+          "marianus:597145"
+        ],
+        "is": "brother",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:8"
+        ],
+        "o": [
+          "marianus:597147"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:17"
+        ],
+        "o": [
+          "marianus:597157"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:18"
+        ],
+        "o": [
+          "marianus:597158"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:13"
+        ],
+        "o": [
+          "marianus:597153"
+        ],
+        "t": "forms",
+        "text": "The same case, the object, \"calf\", in two forms. The old телецъ looks like the nominative, and so does today's word in verse 23. Here today's text has the genitive, which stands for the object when it is a living being.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:14"
+        ],
+        "o": [
+          "marianus:597154"
+        ],
+        "t": "words",
+        "text": "Two words for \"fatted\" from one root, \"to feed\", as in verse 23. The old one is built with ѣ, and today's with а and a double н. Today's also has the genitive's ending, to go with тельца̀.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.27:16"
+        ],
+        "o": [
+          "marianus:597156"
+        ],
+        "t": "sound",
+        "text": "The same form, \"whole\", \"in good health\". Today's text leaves out the ъ of съ-, and writes з for the с, as speech has it before д.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.28": [
+      {
+        "n": [
+          "LUKE.15.28:3",
+          "LUKE.15.28:7",
+          "LUKE.15.28:9"
+        ],
+        "o": [
+          "marianus:597163",
+          "marianus:597168",
+          "marianus:597170"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.28:1"
+        ],
+        "o": [
+          "marianus:597160",
+          "marianus:597162"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.28:5",
+          "LUKE.15.28:11"
+        ],
+        "o": [
+          "marianus:597165",
+          "marianus:597172"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.28:6"
+        ],
+        "o": [
+          "marianus:597166"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.28:12"
+        ],
+        "o": [
+          "marianus:597173"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.28:10"
+        ],
+        "o": [
+          "marianus:597171"
+        ],
+        "t": "sound",
+        "text": "The same form, \"having come out\", built from из-, \"out\", and шедъ. The old spelling lets the з go before the ш. Today's text writes both letters.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.29": [
+      {
+        "n": [
+          "LUKE.15.29:1",
+          "LUKE.15.29:4",
+          "LUKE.15.29:6",
+          "LUKE.15.29:7",
+          "LUKE.15.29:8",
+          "LUKE.15.29:10",
+          "LUKE.15.29:11",
+          "LUKE.15.29:12",
+          "LUKE.15.29:16",
+          "LUKE.15.29:18",
+          "LUKE.15.29:19",
+          "LUKE.15.29:20"
+        ],
+        "o": [
+          "marianus:597175",
+          "marianus:597178",
+          "marianus:597182",
+          "marianus:597183",
+          "marianus:597184",
+          "marianus:597186",
+          "marianus:597188",
+          "marianus:597189",
+          "marianus:597195",
+          "marianus:597197",
+          "marianus:597199",
+          "marianus:597200"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:3",
+          "LUKE.15.29:17",
+          "LUKE.15.29:21",
+          "LUKE.15.29:23"
+        ],
+        "o": [
+          "marianus:597177",
+          "marianus:597196",
+          "marianus:597201",
+          "marianus:597204"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:5"
+        ],
+        "o": [
+          "marianus:597179"
+        ],
+        "is": [
+          "jers",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:9"
+        ],
+        "o": [
+          "marianus:597185"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:15"
+        ],
+        "o": [
+          "marianus:597193"
+        ],
+        "is": [
+          "nasals",
+          "pre"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:24"
+        ],
+        "o": [
+          "marianus:597205"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:26"
+        ],
+        "o": [
+          "marianus:597207",
+          "marianus:597208"
+        ],
+        "is": [
+          "jers",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:597180"
+        ],
+        "t": "text",
+        "text": "The old text says \"to his father\". Today's text has \"to the father\", like the Greek shown beside the verse.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:13"
+        ],
+        "o": [
+          "marianus:597190"
+        ],
+        "t": "forms",
+        "text": "\"Commandment\" in two numbers. The old заповѣди is the genitive singular, \"thy commandment\", because the verb has \"not\" before it. Today's form is the accusative plural, \"thy commandments\", and the letter ѡ marks it as a plural. The Greek ἐντολήν is singular.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:14"
+        ],
+        "o": [
+          "marianus:597191"
+        ],
+        "t": "forms",
+        "text": "\"Thy\", in two numbers, like the word before it. The old твоеѩ is the genitive singular. Today's твоѧ̑ is the accusative plural.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:597192",
+          "marianus:597198"
+        ],
+        "t": "text",
+        "text": "Twice in this verse the old text says \"no\" two times: николиже, \"never\", and then не, \"not\". Today's text has николи́же alone, like the Greek οὐδέποτε. The meaning is the same.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:25"
+        ],
+        "o": [
+          "marianus:597206"
+        ],
+        "t": "words",
+        "text": "Two words for \"my\". The old text has моими, \"my\", like the Greek μου. Today's свои́ми is \"one's own\", which refers back to the one who acts: here \"I\", so it is \"my\" as well.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.29:27"
+        ],
+        "o": [
+          "marianus:597209"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"to be\" that say \"I might\" with the word before them. The old бимь is a form kept for this use alone. Today's бы́хъ is the aorist, \"I was\".",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.30": [
+      {
+        "n": [
+          "LUKE.15.30:1",
+          "LUKE.15.30:3",
+          "LUKE.15.30:4",
+          "LUKE.15.30:7",
+          "LUKE.15.30:8",
+          "LUKE.15.30:10",
+          "LUKE.15.30:14"
+        ],
+        "o": [
+          "marianus:597211",
+          "marianus:597213",
+          "marianus:597214",
+          "marianus:597218",
+          "marianus:597219",
+          "marianus:597221",
+          "marianus:597225"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.30:5"
+        ],
+        "o": [
+          "marianus:597215"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.30:11"
+        ],
+        "o": [
+          "marianus:597222"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.30:6"
+        ],
+        "o": [
+          "marianus:597217"
+        ],
+        "t": "forms",
+        "text": "The same participle, \"having eaten up\". The old one is short and ends in -ꙑ. Today's is long, with the pronoun и added at the end. Today's text also writes ѧ for the old ѣ, and the mark ̾ after из-.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.30:12",
+          "LUKE.15.30:13"
+        ],
+        "o": [
+          "marianus:597224"
+        ],
+        "t": "forms",
+        "text": "Two past tenses, \"thou hast killed\". The old закла is the aorist, and could as well be \"he killed\". Today's закла́лъ є҆сѝ is the perfect, and є҆сѝ, \"thou art\", leaves no doubt who is meant.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.30:15"
+        ],
+        "o": [
+          "marianus:597226"
+        ],
+        "t": "forms",
+        "text": "The same case, the object, \"calf\", in two forms. The old телецъ looks like the nominative. Today's text has the genitive, which stands for the object when it is a living being.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.30:16"
+        ],
+        "o": [
+          "marianus:597227"
+        ],
+        "t": "forms",
+        "text": "The same word, \"fatted\", in two forms, each to go with its \"calf\". The old питомꙑ looks like the nominative. Today's пито́маго is the genitive.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.31": [
+      {
+        "n": [
+          "LUKE.15.31:1",
+          "LUKE.15.31:3",
+          "LUKE.15.31:4",
+          "LUKE.15.31:6",
+          "LUKE.15.31:10",
+          "LUKE.15.31:11"
+        ],
+        "o": [
+          "marianus:597229",
+          "marianus:597231",
+          "marianus:597232",
+          "marianus:597235",
+          "marianus:597239",
+          "marianus:597241"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.31:5"
+        ],
+        "o": [
+          "marianus:597234"
+        ],
+        "is": "hush",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.31:7",
+          "LUKE.15.31:8"
+        ],
+        "o": [
+          "marianus:597236",
+          "marianus:597237"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.31:9"
+        ],
+        "o": [
+          "marianus:597238"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.31:12"
+        ],
+        "o": [
+          "marianus:597242"
+        ],
+        "is": "vsya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.31:13",
+          "LUKE.15.31:14"
+        ],
+        "o": [
+          "marianus:597243",
+          "marianus:597244"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.31:15"
+        ],
+        "o": [
+          "marianus:597245"
+        ],
+        "is": "sut",
+        "status": "draft"
+      }
+    ],
+    "LUKE 15.32": [
+      {
+        "n": [
+          "LUKE.15.32:2",
+          "LUKE.15.32:5",
+          "LUKE.15.32:7",
+          "LUKE.15.32:10",
+          "LUKE.15.32:11",
+          "LUKE.15.32:12",
+          "LUKE.15.32:15",
+          "LUKE.15.32:16"
+        ],
+        "o": [
+          "marianus:597250",
+          "marianus:597254",
+          "marianus:597256",
+          "marianus:597259",
+          "marianus:597260",
+          "marianus:597261",
+          "marianus:597264",
+          "marianus:597265"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:4"
+        ],
+        "o": [
+          "marianus:597252"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:6"
+        ],
+        "o": [
+          "marianus:597255"
+        ],
+        "is": "brother",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:8"
+        ],
+        "o": [
+          "marianus:597257"
+        ],
+        "is": "sei",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:9"
+        ],
+        "o": [
+          "marianus:597258"
+        ],
+        "is": [
+          "liquid",
+          "swap"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:17"
+        ],
+        "o": [
+          "marianus:597266",
+          "marianus:597267"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:1"
+        ],
+        "o": [
+          "marianus:597247",
+          "marianus:597248",
+          "marianus:597249"
+        ],
+        "t": "sound",
+        "text": "The same words, \"to be merry\" with \"but\" in the middle. Today's text writes the verb, же and сѧ as one word. It also has о for the ъ, which the manuscript spells ь here.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:3"
+        ],
+        "o": [
+          "marianus:597251"
+        ],
+        "t": "sound",
+        "text": "The same form, \"to rejoice\", built from въз- and the stem радов-. The old spelling has a д between the з and the р, which helped to say them together. Today's text leaves it out, and writes о for ъ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:13"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"and\" here, like the Greek shown beside the verse. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "LUKE.15.32:14"
+        ],
+        "o": [
+          "marianus:597263"
+        ],
+        "t": "sound",
+        "text": "The same form, \"lost\", as in verse 24. Today's text writes и for the old ꙑ after г. The manuscript ends the word in ь here, and in ъ there.",
+        "story": "sounds",
         "status": "draft"
       }
     ]

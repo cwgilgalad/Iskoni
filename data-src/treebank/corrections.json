@@ -230,5 +230,21 @@
   "to": "Df",
   "note": "JOHN 1.17 ѣко законъ мосѣомь данъ бꙑс, Greek ὅτι ὁ νόμος: \"for\", as where the Greek has ὅτι elsewhere, not \"as\"",
   "reported": ""
+ },
+ {
+  "token": "marianus:597124",
+  "field": "morph",
+  "from": "-s---na--i",
+  "to": "-p---na--i",
+  "note": "LUKE 15.25 слꙑша пѣниꙗ и ликꙑ: the accusative singular would be пѣниѥ; the form is the plural, like ликꙑ beside it (the Greek has συμφωνίας καὶ χορῶν)",
+  "reported": ""
+ },
+ {
+  "token": "marianus:597165",
+  "field": "morph",
+  "from": "3piia----i",
+  "to": "3siia----i",
+  "note": "LUKE 15.28 не хотѣаше вънити, Greek οὐκ ἤθελεν εἰσελθεῖν: one person, the elder son; the plural would be хотѣахѫ",
+  "reported": ""
  }
 ]
