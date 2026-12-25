@@ -411,7 +411,18 @@
         "t": "forms",
         "text": "The same participle, \"she who wiped\". The old one is short, and today's is long, like the one before it. Today's text also writes ѡ҆тер- for отьр-, with a full vowel.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 613732 beside today's word JOHN.11.2:8, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь), and sections 81-82, pp. 102-106 (short and long)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: John 11:2"
+          ],
+          "date": "2026-12-25",
+          "hash": "ee2165c85e468f94"
+        }
       },
       {
         "n": [
@@ -570,7 +581,18 @@
         "t": "forms",
         "text": "The same participle, \"saying\", for two women. The old one ends in -и, and today's in -ѣ. Today's text also writes щ for -шт-, and ю for ѭ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 613748 beside today's word JOHN.11.3:6, with the Greek",
+            "The data: today's participles in the same ending for two women at Matthew 24:41 and 27:61 and Luke 17:35",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: John 11:3"
+          ],
+          "date": "2026-12-25",
+          "hash": "a633c95a84dd75b5"
+        }
       }
     ],
     "JOHN 11.4": [
@@ -3821,7 +3843,16 @@
           "marianus:614075"
         ],
         "is": "vem",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 614075 beside today's word JOHN.11.24:4",
+            "content/differences/common.json, note vem, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "486ad2265ce61153"
+        }
       },
       {
         "n": [
@@ -3856,7 +3887,16 @@
           "vo",
           "titlo"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 614079 beside today's word JOHN.11.24:8",
+            "content/differences/common.json, notes vo, titlo, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "9c24f5f0e299c0d3"
+        }
       },
       {
         "n": [
@@ -3980,7 +4020,16 @@
           "vo",
           "titlo"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 614091 beside today's word JOHN.11.25:7",
+            "content/differences/common.json, notes vo, titlo, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "37d36ff740e6fb8c"
+        }
       },
       {
         "n": [
@@ -5355,9 +5404,9 @@
         "o": [
           "marianus:614240"
         ],
-        "t": "forms",
+        "t": "sound",
         "text": "The same participle, \"saying\", for one woman. Today's text writes щ for -шт-, and ю for ѭ.",
-        "story": "recensions",
+        "story": "sounds",
         "status": "draft"
       },
       {
@@ -6199,7 +6248,18 @@
         "t": "forms",
         "text": "The same form, \"of the blind\", in the dative, with the long ending. The old one is -ооумоу here, and today's is -омꙋ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 614316 beside today's word JOHN.11.37:12, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 81-82, pp. 102-106 (long adjectives)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (long adjectives)",
+            "King James Bible, eng-kjv2006, ebible.org: John 11:37"
+          ],
+          "date": "2026-12-25",
+          "hash": "def76d7c0e8169ef"
+        }
       }
     ],
     "JOHN 11.38": [
@@ -7099,7 +7159,16 @@
           "shta",
           "nasals"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 614416 beside today's word JOHN.11.42:11",
+            "content/differences/common.json, notes aago, shta, nasals, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "ecd322cefb3cd857"
+        }
       },
       {
         "n": [

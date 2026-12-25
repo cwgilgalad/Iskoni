@@ -1,0 +1,1894 @@
+{
+  "schema": 1,
+  "chapter": "JOHN 20",
+  "verses": {
+    "JOHN 20.1": [
+      {
+        "n": [
+          "JOHN.20.1:14",
+          "JOHN.20.1:15",
+          "JOHN.20.1:16",
+          "JOHN.20.1:17",
+          "JOHN.20.1:20"
+        ],
+        "o": [
+          "marianus:853518",
+          "marianus:853519",
+          "marianus:853520",
+          "marianus:853521",
+          "marianus:853524"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:1",
+          "JOHN.20.1:18"
+        ],
+        "o": [
+          "marianus:853506",
+          "marianus:853522"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:2"
+        ],
+        "o": [
+          "marianus:853507"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:6"
+        ],
+        "o": [
+          "marianus:853510"
+        ],
+        "is": "maria",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:8"
+        ],
+        "o": [
+          "marianus:853512"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:9"
+        ],
+        "o": [
+          "marianus:853513"
+        ],
+        "is": "joined",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:10"
+        ],
+        "o": [
+          "marianus:853514"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:12"
+        ],
+        "o": [
+          "marianus:853516"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:19"
+        ],
+        "o": [
+          "marianus:853523"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:4"
+        ],
+        "o": [],
+        "is": "ofsab",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:5"
+        ],
+        "o": [
+          "marianus:853509"
+        ],
+        "is": "sabbath",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:7"
+        ],
+        "o": [
+          "marianus:853511"
+        ],
+        "is": "magdalene",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.1:11"
+        ],
+        "o": [
+          "marianus:853515"
+        ],
+        "t": "forms",
+        "text": "The same participle, \"being\", in the dative with \"darkness\". The old form is the short one, in -и. Today's ends in -ей, as long forms do. It also has ꙋ for the nasal ѫ, and щ for -шт-.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.2": [
+      {
+        "n": [
+          "JOHN.20.2:1",
+          "JOHN.20.2:3",
+          "JOHN.20.2:7",
+          "JOHN.20.2:8",
+          "JOHN.20.2:12",
+          "JOHN.20.2:15",
+          "JOHN.20.2:16",
+          "JOHN.20.2:17",
+          "JOHN.20.2:21",
+          "JOHN.20.2:22"
+        ],
+        "o": [
+          "marianus:620325",
+          "marianus:620327",
+          "marianus:620331",
+          "marianus:620333",
+          "marianus:620338",
+          "marianus:620342",
+          "marianus:620343",
+          "marianus:620344",
+          "marianus:620348",
+          "marianus:620350"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:4"
+        ],
+        "o": [
+          "marianus:620328"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:6"
+        ],
+        "o": [
+          "marianus:620330"
+        ],
+        "is": "simon",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:11",
+          "JOHN.20.2:19"
+        ],
+        "o": [
+          "marianus:620336",
+          "marianus:620346"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:13"
+        ],
+        "o": [
+          "marianus:620339"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:14"
+        ],
+        "o": [
+          "marianus:620340"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:20"
+        ],
+        "o": [
+          "marianus:620347"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:24"
+        ],
+        "o": [
+          "marianus:620352"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:25"
+        ],
+        "o": [
+          "marianus:620353"
+        ],
+        "is": "where",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:26"
+        ],
+        "o": [
+          "marianus:620354"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:27"
+        ],
+        "o": [
+          "marianus:620355"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:2"
+        ],
+        "o": [
+          "marianus:620326"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:10"
+        ],
+        "o": [
+          "marianus:620335"
+        ],
+        "t": "forms",
+        "text": "The same form, \"to the other\", with two endings. The old one is -оумоу, and today's is -омꙋ. Today's text also writes the first оу as ꙋ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.2:18"
+        ],
+        "o": [
+          "marianus:620345"
+        ],
+        "is": "took",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.3": [
+      {
+        "n": [
+          "JOHN.20.3:3",
+          "JOHN.20.3:4",
+          "JOHN.20.3:7",
+          "JOHN.20.3:10"
+        ],
+        "o": [
+          "marianus:620359",
+          "marianus:620360",
+          "marianus:620364",
+          "marianus:620367"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.3:1"
+        ],
+        "o": [
+          "marianus:620357"
+        ],
+        "is": "izy",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.3:6"
+        ],
+        "o": [
+          "marianus:620362"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.3:9"
+        ],
+        "o": [
+          "marianus:620366"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.3:5"
+        ],
+        "o": [
+          "marianus:620361"
+        ],
+        "is": "other",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.3:8"
+        ],
+        "o": [
+          "marianus:620365"
+        ],
+        "is": "ashete",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.4": [
+      {
+        "n": [
+          "JOHN.20.4:3",
+          "JOHN.20.4:5",
+          "JOHN.20.4:8",
+          "JOHN.20.4:9",
+          "JOHN.20.4:10",
+          "JOHN.20.4:11",
+          "JOHN.20.4:15"
+        ],
+        "o": [
+          "marianus:853527",
+          "marianus:620375",
+          "marianus:620378",
+          "marianus:620379",
+          "marianus:620380",
+          "marianus:620382",
+          "marianus:620386"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:4"
+        ],
+        "o": [
+          "marianus:853528"
+        ],
+        "is": [
+          "jers",
+          "joined"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:7"
+        ],
+        "o": [
+          "marianus:620377"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:12"
+        ],
+        "o": [
+          "marianus:620383"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:13"
+        ],
+        "o": [
+          "marianus:620384"
+        ],
+        "is": "pre",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:14"
+        ],
+        "o": [
+          "marianus:620385"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:1"
+        ],
+        "o": [
+          "marianus:853525"
+        ],
+        "is": "ashete",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.4:6"
+        ],
+        "o": [
+          "marianus:620376"
+        ],
+        "is": "other",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.5": [
+      {
+        "n": [
+          "JOHN.20.5:1",
+          "JOHN.20.5:2",
+          "JOHN.20.5:3",
+          "JOHN.20.5:6"
+        ],
+        "o": [
+          "marianus:620388",
+          "marianus:620389",
+          "marianus:620390",
+          "marianus:620394"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.5:4"
+        ],
+        "o": [
+          "marianus:620391"
+        ],
+        "is": "hat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.5:5"
+        ],
+        "o": [
+          "marianus:620392"
+        ],
+        "is": [
+          "shta",
+          "hush"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.5:8"
+        ],
+        "o": [
+          "marianus:620396"
+        ],
+        "is": "jers",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.6": [
+      {
+        "n": [
+          "JOHN.20.6:4",
+          "JOHN.20.6:6",
+          "JOHN.20.6:7",
+          "JOHN.20.6:10",
+          "JOHN.20.6:11",
+          "JOHN.20.6:12"
+        ],
+        "o": [
+          "marianus:620402",
+          "marianus:620405",
+          "marianus:620407",
+          "marianus:620411",
+          "marianus:620413",
+          "marianus:620414"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:1"
+        ],
+        "o": [
+          "marianus:620398"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:3"
+        ],
+        "o": [
+          "marianus:620401"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:5"
+        ],
+        "o": [
+          "marianus:620403",
+          "marianus:620404"
+        ],
+        "is": [
+          "joined",
+          "yerok"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:8",
+          "JOHN.20.6:9"
+        ],
+        "o": [
+          "marianus:620408",
+          "marianus:620410"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:13"
+        ],
+        "o": [
+          "marianus:620415"
+        ],
+        "is": "hat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:15"
+        ],
+        "o": [
+          "marianus:620416"
+        ],
+        "is": [
+          "shta",
+          "hush"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:620400"
+        ],
+        "t": "text",
+        "text": "The old text has \"also\" here: Simon came too. Today's text leaves it out, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:620409"
+        ],
+        "t": "text",
+        "text": "The old text says that he went in \"first\". Neither today's text nor the Greek has the word.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.6:14"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text adds \"alone\", as the old text has it at [Luke 24:12](read:LUKE.24.12@marianus), where the clothes lie \"by themselves\". The Greek does not have it here.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.7": [
+      {
+        "n": [
+          "JOHN.20.7:1",
+          "JOHN.20.7:3",
+          "JOHN.20.7:4",
+          "JOHN.20.7:6",
+          "JOHN.20.7:7",
+          "JOHN.20.7:10",
+          "JOHN.20.7:13",
+          "JOHN.20.7:17"
+        ],
+        "o": [
+          "marianus:620418",
+          "marianus:620420",
+          "marianus:620421",
+          "marianus:620423",
+          "marianus:620424",
+          "marianus:620428",
+          "marianus:620432",
+          "marianus:620436"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.7:11"
+        ],
+        "o": [
+          "marianus:620429"
+        ],
+        "is": [
+          "shta",
+          "hush"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.7:12",
+          "JOHN.20.7:14"
+        ],
+        "o": [
+          "marianus:620431",
+          "marianus:620433"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.7:2"
+        ],
+        "o": [
+          "marianus:620419"
+        ],
+        "t": "sound",
+        "text": "The same word, \"the napkin\", from the Greek σουδάριον. The old text writes its first vowel ѵ, a letter kept for Greek words. Today's text writes the sound, ꙋ.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.7:16"
+        ],
+        "o": [
+          "marianus:620435"
+        ],
+        "t": "forms",
+        "text": "The same form, \"one\", in the case that follows \"in\". The old ending is -омь, and today's is -ѣмъ.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.8": [
+      {
+        "n": [
+          "JOHN.20.8:4",
+          "JOHN.20.8:10",
+          "JOHN.20.8:11",
+          "JOHN.20.8:12",
+          "JOHN.20.8:13",
+          "JOHN.20.8:14"
+        ],
+        "o": [
+          "marianus:620442",
+          "marianus:620448",
+          "marianus:620450",
+          "marianus:620451",
+          "marianus:620452",
+          "marianus:620453"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.8:1",
+          "JOHN.20.8:3",
+          "JOHN.20.8:9"
+        ],
+        "o": [
+          "marianus:620438",
+          "marianus:620440",
+          "marianus:620447"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.8:6"
+        ],
+        "o": [
+          "marianus:620444"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.8:8"
+        ],
+        "o": [
+          "marianus:620446"
+        ],
+        "is": "pre",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.8:2"
+        ],
+        "o": [
+          "marianus:620439"
+        ],
+        "is": "ubo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.8:5"
+        ],
+        "o": [
+          "marianus:620443"
+        ],
+        "is": "other",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.8:7"
+        ],
+        "o": [
+          "marianus:620445"
+        ],
+        "t": "sound",
+        "text": "The same long participle, \"which came\". The old text ends it in -ꙑ, and today's in -ый.",
+        "story": "recensions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.9": [
+      {
+        "n": [
+          "JOHN.20.9:2",
+          "JOHN.20.9:6",
+          "JOHN.20.9:8"
+        ],
+        "o": [
+          "marianus:620456",
+          "marianus:620461",
+          "marianus:620463"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.9:4"
+        ],
+        "o": [
+          "marianus:620458"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.9:7"
+        ],
+        "o": [
+          "marianus:620462"
+        ],
+        "is": "aat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.9:10"
+        ],
+        "o": [
+          "marianus:620465"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.9:5"
+        ],
+        "o": [
+          "marianus:620459"
+        ],
+        "t": "words",
+        "text": "Two words for \"the scripture\", both in the genitive. The old one is also the word for \"books\", and is plural. Today's is singular and is built on \"to write\", like the Greek γραφήν.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.9:9"
+        ],
+        "o": [
+          "marianus:620464"
+        ],
+        "t": "words",
+        "text": "Two words: the old отъ is \"from\", and today's и҆з̾ is \"out of\", like the Greek ἐκ.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.9:11"
+        ],
+        "o": [
+          "marianus:620466"
+        ],
+        "is": [
+          "jersnasals",
+          "titlo"
+        ],
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.10": [
+      {
+        "n": [
+          "JOHN.20.10:5"
+        ],
+        "o": [
+          "marianus:620472"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.10:3"
+        ],
+        "o": [
+          "marianus:620470"
+        ],
+        "is": "ki",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.10:6"
+        ],
+        "o": [
+          "marianus:620473"
+        ],
+        "is": "kamora",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.10:1"
+        ],
+        "o": [
+          "marianus:620468"
+        ],
+        "is": "osta",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.11": [
+      {
+        "n": [
+          "JOHN.20.11:4",
+          "JOHN.20.11:5",
+          "JOHN.20.11:10",
+          "JOHN.20.11:12"
+        ],
+        "o": [
+          "marianus:620478",
+          "marianus:620479",
+          "marianus:620489",
+          "marianus:620491"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.11:1"
+        ],
+        "o": [
+          "marianus:620475"
+        ],
+        "is": "maria",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.11:3"
+        ],
+        "o": [
+          "marianus:620477"
+        ],
+        "is": "ya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.11:6",
+          "JOHN.20.11:11"
+        ],
+        "o": [
+          "marianus:620480",
+          "marianus:620490"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.11:7"
+        ],
+        "o": [
+          "marianus:620481"
+        ],
+        "is": [
+          "nasals",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.11:8"
+        ],
+        "o": [
+          "marianus:620484",
+          "marianus:620485"
+        ],
+        "is": "joined",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.11:9"
+        ],
+        "o": [
+          "marianus:620486",
+          "marianus:620487"
+        ],
+        "is": [
+          "imperfect",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:620482"
+        ],
+        "is": "weep",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.12": [
+      {
+        "n": [
+          "JOHN.20.12:1",
+          "JOHN.20.12:2",
+          "JOHN.20.12:10",
+          "JOHN.20.12:11",
+          "JOHN.20.12:12",
+          "JOHN.20.12:14",
+          "JOHN.20.12:15",
+          "JOHN.20.12:17",
+          "JOHN.20.12:18",
+          "JOHN.20.12:19"
+        ],
+        "o": [
+          "marianus:620493",
+          "marianus:620494",
+          "marianus:620502",
+          "marianus:620503",
+          "marianus:620505",
+          "marianus:620507",
+          "marianus:620508",
+          "marianus:620511",
+          "marianus:620512",
+          "marianus:620513"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:3"
+        ],
+        "o": [
+          "marianus:620495"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:8"
+        ],
+        "o": [
+          "marianus:620499"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:9",
+          "JOHN.20.12:13"
+        ],
+        "o": [
+          "marianus:620501",
+          "marianus:620506"
+        ],
+        "is": "ago",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:16"
+        ],
+        "o": [
+          "marianus:620510"
+        ],
+        "is": "ide",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:20"
+        ],
+        "o": [
+          "marianus:620514"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:4"
+        ],
+        "o": [
+          "marianus:620496"
+        ],
+        "t": "sound",
+        "text": "The same word, here \"two angels\", from the Greek ἄγγελος. Both texts write it short, under a titlo. The old one sets the letter ꙉ, a soft г in Greek words, above the line. Today's writes г twice, as the Greek writes γγ.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:6"
+        ],
+        "o": [
+          "marianus:620498"
+        ],
+        "t": "forms",
+        "text": "The same word, \"white\", in two forms: the old one is short, in -ахъ, and today's is long, in -ыхъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.12:7"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text adds \"robes\". The old text says only \"in white\", like the Greek ἐν λευκοῖς.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.13": [
+      {
+        "n": [
+          "JOHN.20.13:1",
+          "JOHN.20.13:3",
+          "JOHN.20.13:4",
+          "JOHN.20.13:5",
+          "JOHN.20.13:6",
+          "JOHN.20.13:8",
+          "JOHN.20.13:9",
+          "JOHN.20.13:10",
+          "JOHN.20.13:13",
+          "JOHN.20.13:14"
+        ],
+        "o": [
+          "marianus:620516",
+          "marianus:620518",
+          "marianus:620519",
+          "marianus:620521",
+          "marianus:620522",
+          "marianus:620526",
+          "marianus:620527",
+          "marianus:620528",
+          "marianus:620531",
+          "marianus:620533"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:7"
+        ],
+        "o": [
+          "marianus:620523",
+          "marianus:620524"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:12"
+        ],
+        "o": [
+          "marianus:620530"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:16"
+        ],
+        "o": [
+          "marianus:620535"
+        ],
+        "is": "instr",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:18"
+        ],
+        "o": [
+          "marianus:620537"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:19"
+        ],
+        "o": [
+          "marianus:620538"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:2"
+        ],
+        "o": [
+          "marianus:620517"
+        ],
+        "is": "sta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:11"
+        ],
+        "o": [
+          "marianus:620529"
+        ],
+        "is": "took",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.13:17"
+        ],
+        "o": [
+          "marianus:620536"
+        ],
+        "t": "sound",
+        "text": "The same word, \"where\". This verse writes it кьде, where the old text usually has къде. Speech lost the short vowel, and к came to be said г before д. Today's text also writes ѣ at the end.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.14": [
+      {
+        "n": [
+          "JOHN.20.14:6",
+          "JOHN.20.14:7",
+          "JOHN.20.14:10",
+          "JOHN.20.14:13"
+        ],
+        "o": [
+          "marianus:620546",
+          "marianus:620547",
+          "marianus:620551",
+          "marianus:620554"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:3",
+          "JOHN.20.14:5"
+        ],
+        "o": [
+          "marianus:620541",
+          "marianus:620544"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:4"
+        ],
+        "o": [
+          "marianus:620542",
+          "marianus:620543"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:8",
+          "JOHN.20.14:14"
+        ],
+        "o": [
+          "marianus:620548",
+          "marianus:620555"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:9"
+        ],
+        "o": [
+          "marianus:620549"
+        ],
+        "is": [
+          "nasals",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:12"
+        ],
+        "o": [
+          "marianus:620553"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:15"
+        ],
+        "o": [
+          "marianus:620556"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:1"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"and\" here, like the Greek shown beside the verse. The old text goes on without it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.14:2"
+        ],
+        "o": [
+          "marianus:620540"
+        ],
+        "is": "these",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.15": [
+      {
+        "n": [
+          "JOHN.20.15:2",
+          "JOHN.20.15:4",
+          "JOHN.20.15:5",
+          "JOHN.20.15:6",
+          "JOHN.20.15:7",
+          "JOHN.20.15:9",
+          "JOHN.20.15:12",
+          "JOHN.20.15:16",
+          "JOHN.20.15:17",
+          "JOHN.20.15:19",
+          "JOHN.20.15:20",
+          "JOHN.20.15:23",
+          "JOHN.20.15:26",
+          "JOHN.20.15:27",
+          "JOHN.20.15:29",
+          "JOHN.20.15:30"
+        ],
+        "o": [
+          "marianus:620559",
+          "marianus:620561",
+          "marianus:620562",
+          "marianus:620564",
+          "marianus:620565",
+          "marianus:620568",
+          "marianus:620571",
+          "marianus:620576",
+          "marianus:620577",
+          "marianus:620580",
+          "marianus:620581",
+          "marianus:620584",
+          "marianus:620588",
+          "marianus:620589",
+          "marianus:620591",
+          "marianus:620592"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:1"
+        ],
+        "o": [
+          "marianus:620558"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:3"
+        ],
+        "o": [
+          "marianus:620560"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:8",
+          "JOHN.20.15:18"
+        ],
+        "o": [
+          "marianus:620566",
+          "marianus:620579"
+        ],
+        "is": "shta",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:11"
+        ],
+        "o": [
+          "marianus:620570"
+        ],
+        "is": [
+          "jers",
+          "shta"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:13"
+        ],
+        "o": [
+          "marianus:620572"
+        ],
+        "is": "liquid",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:14"
+        ],
+        "o": [
+          "marianus:620573"
+        ],
+        "is": "est",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:21"
+        ],
+        "o": [
+          "marianus:620582"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:25"
+        ],
+        "o": [
+          "marianus:620586"
+        ],
+        "is": "where",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:28",
+          "JOHN.20.15:32"
+        ],
+        "o": [
+          "marianus:620587",
+          "marianus:620593"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:31"
+        ],
+        "o": [
+          "marianus:620594"
+        ],
+        "is": [
+          "vo",
+          "jersnasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:620563"
+        ],
+        "is": "weep",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:15"
+        ],
+        "o": [
+          "marianus:620575"
+        ],
+        "is": "spoke",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:22"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has \"him\" here, like the Greek αὐτόν. The old text leaves it out.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.15:24"
+        ],
+        "o": [
+          "marianus:620585"
+        ],
+        "t": "forms",
+        "text": "Two forms of \"to me\": the old text has the full one here, мьнѣ, and today's text the short one, мѝ. Both texts know both forms.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.16": [
+      {
+        "n": [
+          "JOHN.20.16:2",
+          "JOHN.20.16:4",
+          "JOHN.20.16:5",
+          "JOHN.20.16:8",
+          "JOHN.20.16:9",
+          "JOHN.20.16:10",
+          "JOHN.20.16:11"
+        ],
+        "o": [
+          "marianus:620597",
+          "marianus:620599",
+          "marianus:620604",
+          "marianus:620605",
+          "marianus:620606",
+          "marianus:620609",
+          "marianus:620611"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.16:1",
+          "JOHN.20.16:13"
+        ],
+        "o": [
+          "marianus:620596",
+          "marianus:620614"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.16:3"
+        ],
+        "o": [
+          "marianus:620598"
+        ],
+        "is": [
+          "jesus",
+          "swap"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.16:7"
+        ],
+        "o": [
+          "marianus:620601",
+          "marianus:620603"
+        ],
+        "is": [
+          "jers",
+          "shta",
+          "sia"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:620608"
+        ],
+        "t": "text",
+        "text": "The old text adds \"in Hebrew\". Some Greek copies have it too. Today's text does not, like the Greek shown beside the verse.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.16:12"
+        ],
+        "o": [
+          "marianus:620612",
+          "marianus:620613"
+        ],
+        "t": "words",
+        "text": "Two verbs in \"which is to say\". The old one is \"is called\", and today's is \"is said\", like the Greek λέγεται. Today's text also writes сѧ as one word with the verb.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.17": [
+      {
+        "n": [
+          "JOHN.20.17:2",
+          "JOHN.20.17:8",
+          "JOHN.20.17:13",
+          "JOHN.20.17:14",
+          "JOHN.20.17:18",
+          "JOHN.20.17:19",
+          "JOHN.20.17:21",
+          "JOHN.20.17:25",
+          "JOHN.20.17:26",
+          "JOHN.20.17:28",
+          "JOHN.20.17:29",
+          "JOHN.20.17:31",
+          "JOHN.20.17:32",
+          "JOHN.20.17:34"
+        ],
+        "o": [
+          "marianus:620617",
+          "marianus:620626",
+          "marianus:620631",
+          "marianus:620633",
+          "marianus:620637",
+          "marianus:620638",
+          "marianus:620640",
+          "marianus:620645",
+          "marianus:620646",
+          "marianus:620648",
+          "marianus:620650",
+          "marianus:620652",
+          "marianus:620653",
+          "marianus:620655"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:1",
+          "JOHN.20.17:30",
+          "JOHN.20.17:33"
+        ],
+        "o": [
+          "marianus:620616",
+          "marianus:620651",
+          "marianus:620654"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:3"
+        ],
+        "o": [
+          "marianus:620618"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:5"
+        ],
+        "o": [
+          "marianus:620621",
+          "marianus:620622"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:6",
+          "JOHN.20.17:11",
+          "JOHN.20.17:16",
+          "JOHN.20.17:23"
+        ],
+        "o": [
+          "marianus:620623",
+          "marianus:620629",
+          "marianus:620635",
+          "marianus:620643"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:12",
+          "JOHN.20.17:24",
+          "JOHN.20.17:27"
+        ],
+        "o": [
+          "marianus:620630",
+          "marianus:620644",
+          "marianus:620647"
+        ],
+        "is": [
+          "jers",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:20"
+        ],
+        "o": [
+          "marianus:620639"
+        ],
+        "is": "tsy",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:22"
+        ],
+        "o": [
+          "marianus:620642"
+        ],
+        "is": "jersnasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:10"
+        ],
+        "o": [
+          "marianus:620628"
+        ],
+        "t": "forms",
+        "text": "The same past form, \"I went up\", made in two ways. The old one adds only -ъ to the stem. Today's has the newer ending, -охъ. Today's text has also lost the ь, and writes ы after the з.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.17:17"
+        ],
+        "o": [
+          "marianus:620636"
+        ],
+        "t": "sound",
+        "text": "The same form, \"to the brethren\". The old text has братр-, with р after т, and writes one и at the end. Today's text has no second р, and writes -їи.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "JOHN 20.18": [
+      {
+        "n": [
+          "JOHN.20.18:7",
+          "JOHN.20.18:8",
+          "JOHN.20.18:10",
+          "JOHN.20.18:12",
+          "JOHN.20.18:13"
+        ],
+        "o": [
+          "marianus:620662",
+          "marianus:620663",
+          "marianus:620666",
+          "marianus:620668",
+          "marianus:620669"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:1"
+        ],
+        "o": [
+          "marianus:620657"
+        ],
+        "is": "prii",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:3"
+        ],
+        "o": [
+          "marianus:620658"
+        ],
+        "is": "maria",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:6",
+          "JOHN.20.18:9"
+        ],
+        "o": [
+          "marianus:620661",
+          "marianus:620664"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:11"
+        ],
+        "o": [
+          "marianus:620667"
+        ],
+        "is": "siya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:2"
+        ],
+        "o": [],
+        "t": "text",
+        "text": "Today's text has же, a small \"and\", here. Neither the old text nor the Greek has it.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:4"
+        ],
+        "o": [
+          "marianus:620659"
+        ],
+        "is": "magdalene",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "JOHN.20.18:5"
+        ],
+        "o": [
+          "marianus:620660"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"to tell\", in the same participle, \"telling\". They share the root вѣд-, \"to know\".",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ]
+  }
+}

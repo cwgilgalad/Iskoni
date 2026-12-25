@@ -159,6 +159,11 @@
         "hash": "f6b7485b46fceee5"
       }
     },
+    "L0479853c94": {
+      "short": "track; after въ: behind, after",
+      "more": "In these texts the noun stands only after a preposition. With въ it is \"after\", Greek ὀπίσω: придѣта вь слѣдъ мене, \"Come ye after me\" ([Mark 1:17](read:MARK.1.17@marianus)). съ слѣда is \"from behind\" ([Luke 8:44](read:LUKE.8.44@marianus)).",
+      "status": "draft"
+    },
     "L04ff82f997": {
       "short": "to crucify",
       "more": "It renders Greek σταυρόω: тоу пропѧсѧ и, \"there they crucified him\" ([Luke 23:33](read:LUKE.23.33@marianus)), and пропьни и, \"crucify [him]\" ([John 19:6](read:JOHN.19.6@marianus)).",
@@ -221,7 +226,17 @@
     "L0649dcb48d": {
       "short": "much, many",
       "more": "The neuter of the word \"many\", used by itself: вьзлюби мъного, \"she loved much\" ([Luke 7:47](read:LUKE.7.47@marianus)). It also makes a comparison stronger: мъного паче, \"many more\" ([John 4:41](read:JOHN.4.41@marianus)). Its own comparative is \"more, greater\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: polys 35; comparative мъножѣе at Luke 11:31, 11:32 and Mark 12:43",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. мъногъ",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 7:47; John 4:41; Luke 11:31; Mark 12:43"
+        ],
+        "date": "2026-12-25",
+        "hash": "d14315dbaaf8a6db"
+      }
     },
     "L06fdd6d369": {
       "short": "to let go; to forgive",
@@ -334,7 +349,18 @@
     "L0945965531": {
       "short": "beast; cattle",
       "more": "A farm animal, and in the plural a man's cattle: на свои скотъ, \"on his own beast\" ([Luke 10:34](read:LUKE.10.34@marianus)); скоти его, \"his cattle\" ([John 4:12](read:JOHN.4.12@marianus)). In the Psalms it sometimes stands beside \"man\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: thremma 1 (John 4:12), ktenos 1 (Luke 10:34); Psalms 35:7 and 134:8 beside \"man\"",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. скотъ",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 10:34; John 4:12",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 35:7; Psalm 134:8"
+        ],
+        "date": "2026-12-25",
+        "hash": "54d78a261294e01f"
+      }
     },
     "L0983778c7c": {
       "short": "people",
@@ -400,6 +426,22 @@
     "L0b7cd30a1d": {
       "short": "spring, fountain",
       "more": "Water that comes up by itself, Greek πηγή: источьникъ живота, \"the fountain of life\" ([Psalm 35:10](read:PS.35.10@psal-sin)). Once it is said of blood: источьникъ кръве еѩ, \"the fountain of her blood\" ([Mark 5:29](read:MARK.5.29@marianus)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: pege 3; 6 places in the Psalms",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. источьникъ",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 35:10",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 5:29; John 4:14"
+        ],
+        "date": "2026-12-25",
+        "hash": "ee2e4dbfd618eded"
+      }
+    },
+    "L0b81c93b05": {
+      "short": "outside",
+      "more": "It says where someone is, Greek ἔξω: молитвѫ дѣѩ вьнѣ, \"praying without\" ([Luke 1:10](read:LUKE.1.10@marianus)). For movement, \"out\", the texts have вънъ ([John 9:34](read:JOHN.9.34@marianus)).",
       "status": "draft"
     },
     "L0be8b9005c": {
@@ -468,12 +510,32 @@
     "L0c737a1bb4": {
       "short": "Samaritan",
       "more": "A man of Samaria: самарѣнинъ же единъ, \"a certain Samaritan\" ([Luke 10:33](read:LUKE.10.33@marianus)). The plural drops -инъ: самарѣне, \"the Samaritans\" ([John 4:40](read:JOHN.4.40@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: Samarites 7; plural самарѣне",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. самарꙗнинъ",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 10:33; John 4:40"
+        ],
+        "date": "2026-12-25",
+        "hash": "c35822e9457ccc46"
+      }
     },
     "L0c8586a516": {
       "short": "to bring; to offer",
       "more": "To bring something to a place or a person: принеси рѫкѫ твоѭ, \"reach hither thy hand\" ([John 20:27](read:JOHN.20.27@marianus)). With \"gift\" it is to offer: принеси даръ твои, \"offer thy gift\" ([Matthew 5:24](read:MATT.5.24@marianus)). With \"fruit\" it is to bring forth: плодъ принесете, \"bring forth fruit\" ([John 15:16](read:JOHN.15.16@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: phero 17, prosphero 10",
+          "Срезневский, Материалы для словаря древнерусского языка, archive.org: s.v. ПРИНЕСТИ",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:27; Matthew 5:24; John 15:16"
+        ],
+        "date": "2026-12-25",
+        "hash": "f55523d3ea2b9e9a"
+      }
     },
     "L0cb0307397": {
       "short": "to justify",
@@ -508,7 +570,17 @@
     "L0cf26d7c30": {
       "short": "well",
       "more": "From the word \"good\", mostly with verbs of saying and doing: добрѣ рече, \"thou hast well said\" ([Luke 20:39](read:LUKE.20.39@marianus)); добрѣ глаголете, \"ye say well\" ([John 13:13](read:JOHN.13.13@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: kalos 13; beside verbs of saying and doing",
+          "Срезневский, Материалы для словаря древнерусского языка, archive.org: s.v. ДОБРѢ (John 13:13)",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 20:39; John 13:13"
+        ],
+        "date": "2026-12-25",
+        "hash": "ecfc30432fb8eb6c"
+      }
     },
     "L0d759a5555": {
       "short": "merciful",
@@ -527,7 +599,17 @@
     "L0dbdaf983a": {
       "short": "between, among",
       "more": "It takes the instrumental: междю нами и вами, \"between us and you\" ([Luke 16:26](read:LUKE.16.26@marianus)); междю собоѭ, \"among yourselves\" ([John 6:43](read:JOHN.6.43@marianus)). междю же симъ is \"In the mean while\" ([John 4:31](read:JOHN.4.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: metaxy 4; with the instrumental in every place",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. междоу",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 16:26; John 6:43; John 4:31"
+        ],
+        "date": "2026-12-25",
+        "hash": "3f3f6f347ee4bf32"
+      }
     },
     "L0ec415b8e9": {
       "short": "to wait for, to look for",
@@ -576,10 +658,25 @@
         "hash": "de2294551c9d4865"
       }
     },
+    "L0fa35394ea": {
+      "short": "to go up; to spring up",
+      "more": "It is ити, \"to go\", with въз-, \"up\", and renders Greek ἀναβαίνω: никтоже възиде на небо, \"no man hath ascended up to heaven\" ([John 3:13](read:JOHN.3.13@marianus)). It is also said of plants: вьзиде тръние, \"the thorns sprung up\" ([Matthew 13:7](read:MATT.13.7@marianus)).",
+      "status": "draft"
+    },
     "L0fd062b89d": {
       "short": "to rise again, to arise",
       "more": "In the Gospels it is said above all of rising from the dead, for Greek ἀνίστημι and ἐγείρω: трети день вьскрьснетъ, \"the third day he shall rise again\" ([Luke 18:33](read:LUKE.18.33@marianus)). In the Psalms it is plain \"arise\": Въскръсни господи, \"Arise, Lord\" ([Psalm 3:8](read:PS.3.8@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: anistemi 19, egeiro 5; all 15 places in the Psalms are \"arise\"",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 18:33",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 3:8, with Psalms 7:7, 9:20, 43:27, 67:2, 75:10, 81:8, 101:14 and 131:8 beside it"
+        ],
+        "date": "2026-12-25",
+        "hash": "2c31bc2e9bb8ec9b"
+      }
     },
     "L0fe50e89b6": {
       "short": "earlier than, before",
@@ -696,7 +793,19 @@
     "L1289162d87": {
       "short": "to touch",
       "more": "With сѧ, and the thing touched is in the locative: Не прикасаите сѩ хръстѣхъ, \"Touch not my anointed ones\" ([Psalm 104:15](read:PS.104.15@psal-sin)). In [John 4:9](read:JOHN.4.9@marianus) it renders another Greek verb, \"to have dealings with\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: hapto 5; with сѧ and the locative in all its places",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. касати, прикасати",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 104:15",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:9 (synchraomai)",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:9"
+        ],
+        "date": "2026-12-25",
+        "hash": "0d4b349069701478"
+      }
     },
     "L12b0a37235": {
       "short": "with иже, -ever",
@@ -795,7 +904,17 @@
     "L144c273254": {
       "short": "sixth",
       "more": "From шесть, \"six\". The sixth hour of the day was about noon: година бѣ ꙗко шестаа, \"about the sixth hour\" ([John 19:14](read:JOHN.19.14@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: hektos 11",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. шестъ, шесть",
+          "King James Bible, eng-kjv2006, ebible.org: John 19:14"
+        ],
+        "date": "2026-12-25",
+        "hash": "279544fe30d0a6fb"
+      }
     },
     "L144d3b2652": {
       "short": "to give",
@@ -1133,6 +1252,11 @@
         "hash": "a2a47f6ea807b077"
       }
     },
+    "L1f900e1f25": {
+      "short": "to go up, to rise",
+      "more": "The lasting partner of възити, for going up as something under way or repeated: въсхождѫ къ отьцю моемоу, \"I ascend unto my Father\" ([John 20:17](read:JOHN.20.17@marianus)). It is also said of plants ([Mark 4:8](read:MARK.4.8@marianus)).",
+      "status": "draft"
+    },
     "L2026f6b774": {
       "short": "for; for even",
       "more": "It gives a reason, for Greek γάρ and καὶ γάρ: ибо и сами оставлѣемъ, \"for we also forgive\" ([Luke 11:4](read:LUKE.11.4@marianus)).",
@@ -1152,7 +1276,18 @@
     "L20bc976ec6": {
       "short": "gift",
       "more": "From the root of дати, \"to give\". It is a gift from God, as in даръ божии, \"the gift of God\" ([John 4:10](read:JOHN.4.10@marianus)), or one brought to God or a king: принеси даръ твои, \"offer thy gift\" ([Matthew 5:24](read:MATT.5.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: doron 14, dorea 1 (John 4:10)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. даръ",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:10; Matthew 5:24",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 71:10"
+        ],
+        "date": "2026-12-25",
+        "hash": "a8c6dbc68cc42b95"
+      }
     },
     "L20f60f56d5": {
       "short": "from where, whence",
@@ -1368,6 +1503,11 @@
         "hash": "d7f9aa0c292b0f08"
       }
     },
+    "L2502dd7516": {
+      "short": "to tell, to declare",
+      "more": "It is вѣдѣти, \"to know\", with по- before it, and has the same endings: повѣмь вьсѣ чюдеса твоꙗ, \"I will declare all thy wonderful works\" ([Psalm 74:2](read:PS.74.2@psal-sin)). The command is повѣждь, \"tell\" ([John 20:15](read:JOHN.20.15@marianus)).",
+      "status": "draft"
+    },
     "L250318465f": {
       "short": "alive, living",
       "more": "It renders forms of Greek ζῶ, \"to live\": азъ есмъ хлѣбъ живꙑ, \"I am the living bread\" ([John 6:51](read:JOHN.6.51@marianus)), and чъто иштете живааго съ мрътвꙑими, \"Why seek ye the living among the dead?\" ([Luke 24:5](read:LUKE.24.5@marianus)).",
@@ -1475,6 +1615,11 @@
         "hash": "64ed7c9fed617b5e"
       }
     },
+    "L2871d85e4d": {
+      "short": "early, in the morning",
+      "more": "It is за with оутро, \"morning\", and renders Greek πρωΐ: заоутра радость, \"joy shall be in the morning\" ([Psalm 29:6](read:PS.29.6@psal-sin)). The edition of the Gospels prints it as two words, за оутра ([John 20:1](read:JOHN.20.1@marianus)).",
+      "status": "draft"
+    },
     "L295412ed70": {
       "short": "ship, boat",
       "more": "It renders Greek πλοῖον: вьсѣдѫ въ корабь, \"entered into a ship\" ([John 21:3](read:JOHN.21.3@marianus)).",
@@ -1521,6 +1666,11 @@
         "hash": "594acdff68c3c942"
       }
     },
+    "L2a02fd43e2": {
+      "short": "to clothe",
+      "more": "нагъ и одѣсте мѧ, \"Naked, and ye clothed me\" ([Matthew 25:36](read:MATT.25.36@marianus)). Its past passive participle, одѣнъ, is \"clothed\" ([Mark 16:5](read:MARK.16.5@marianus)). It mostly renders Greek περιβάλλω.",
+      "status": "draft"
+    },
     "L2a4177be47": {
       "short": "nation; tongue, language",
       "more": "It renders Greek ἔθνος, \"nation\", and γλῶσσα, \"tongue\": мѣсто и ѩзꙑкъ нашъ, \"our place and nation\" ([John 11:48](read:JOHN.11.48@marianus)).",
@@ -1551,6 +1701,11 @@
         "date": "2026-12-24",
         "hash": "02603d5e1a0f7c14"
       }
+    },
+    "L2b59306a6d": {
+      "short": "amazement, terror",
+      "more": "It renders Greek ἔκστασις and θάμβος: оужаснѫшѧ сѧ оужасомь велиемь, \"they were astonished with a great astonishment\" ([Mark 5:42](read:MARK.5.42@marianus)).",
+      "status": "draft"
     },
     "L2b7967f9e7": {
       "short": "asks what should be \"no\"; also \"lest\"",
@@ -1764,7 +1919,18 @@
     "L307d48e576": {
       "short": "to finish; to make perfect",
       "more": "To bring to the end: дѣло съвръшихъ, \"I have finished the work\" ([John 17:4](read:JOHN.17.4@marianus)). The last word on the cross in John is съвръши сѧ, \"It is finished\" ([John 19:30](read:JOHN.19.30@marianus)). In the Psalms it is also to make ready: Тѣло же съвръшилъ еси мнѣ, \"but a body hast thou prepared me\" ([Psalm 39:7](read:PS.39.7@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: teleioo 3, teleo 3, katartizo 2",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. съврьшити",
+          "King James Bible, eng-kjv2006, ebible.org: John 17:4; John 19:30",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 39:7"
+        ],
+        "date": "2026-12-25",
+        "hash": "319366fc03e3e20f"
+      }
     },
     "L3140f50b07": {
       "short": "to fall asleep, to sleep",
@@ -1955,6 +2121,22 @@
     "L3482095d11": {
       "short": "eternal, everlasting",
       "more": "It is made from вѣкъ, \"age\", and renders Greek αἰώνιος. In the Gospels it mostly goes with \"life\": въ животъ вѣчънꙑ, \"unto life eternal\" ([John 4:36](read:JOHN.4.36@marianus)). In the Psalms it goes with other words too: въ памѩть вѣчьнѫ, \"in everlasting remembrance\" ([Psalm 111:6](read:PS.111.6@psal-sin)).",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: aionios 30; with \"life\" in 25 of its 31 Gospel places",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. вѣчьнъ",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:36",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 111:6"
+        ],
+        "date": "2026-12-25",
+        "hash": "8b34dbc9a2287f20"
+      }
+    },
+    "L34f5911cd1": {
+      "short": "to rise (of the sun, of light)",
+      "more": "It renders Greek ἀνατέλλω: въсиꙗ слънъце, \"The sun arises\" ([Psalm 103:22](read:PS.103.22@psal-sin)). In the Psalms it is also said of truth, which has \"sprung out of the earth\" ([Psalm 84:12](read:PS.84.12@psal-sin)).",
       "status": "draft"
     },
     "L358020c548": {
@@ -2610,7 +2792,17 @@
     "L4687214e85": {
       "short": "sickness, pain, sorrow",
       "more": "In the Gospels it is most often \"sickness\": си болѣзнь нѣстъ къ съмръти, \"This sickness is not unto death\" ([John 11:4](read:JOHN.11.4@marianus)). It is also pain, for Greek ὠδῖνες, birth pains: начѧло болѣзнии, \"the beginning of sorrows\" ([Matthew 24:8](read:MATT.24.8@marianus)). The Psalms have it of pain and sorrow too: Болѣзни адовъи, \"The pangs of hell\" ([Psalm 17:6](read:PS.17.6@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: astheneia 3, malakia 2, odin 2 (Matthew 24:8, Mark 13:9); 20 places in the Psalms",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:4; Matthew 24:8",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 17:6"
+        ],
+        "date": "2026-12-25",
+        "hash": "56e953cf94779d9c"
+      }
     },
     "L468797ce9a": {
       "short": "saviour",
@@ -2986,7 +3178,17 @@
     "L4efb757428": {
       "short": "to sow; to sift",
       "more": "To sow seed, Greek σπείρω: изиде сѣѩи сѣатъ сѣмене своего, \"A sower went out to sow his seed\" ([Luke 8:5](read:LUKE.8.5@marianus)). Once it is to sift grain: да би сѣлъ ꙗко пшеницѫ, \"that he may sift [you] as wheat\" ([Luke 22:31](read:LUKE.22.31@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: speiro 40, siniazo 1 (Luke 22:31)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. сѣти, сѣꙗти",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 8:5; Luke 22:31"
+        ],
+        "date": "2026-12-25",
+        "hash": "f4eac13976f73d01"
+      }
     },
     "L4f0f073e1b": {
       "short": "with прѣжде, before",
@@ -3257,7 +3459,17 @@
     "L58415a9b02": {
       "short": "harvest; summer",
       "more": "From the verb \"to reap\": жѧтва оубо мънога, \"The harvest truly [is] great\" ([Luke 10:2](read:LUKE.10.2@marianus)). It is also the time of the harvest, summer: близъ естъ жѧтва, \"summer is near\" ([Mark 13:28](read:MARK.13.28@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: therismos 16, theros 3",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. жѧтва, жѧти",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 10:2; Mark 13:28"
+        ],
+        "date": "2026-12-25",
+        "hash": "f2946c7d80f77214"
+      }
     },
     "L5872585cc9": {
       "short": "hand",
@@ -3402,7 +3614,17 @@
     "L5c7d8a27cc": {
       "short": "it is lawful, one may; one must",
       "more": "Used only for \"it\", with an infinitive, and the person is in the dative: не достоитъ тебѣ вьзѧти одра твоего, \"it is not lawful for thee to carry [thy] bed\" ([John 5:10](read:JOHN.5.10@marianus)). There it renders Greek ἔξεστι. Sometimes it renders δεῖ, \"must\", as in достоитъ кланѣти сѧ ([John 4:24](read:JOHN.4.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: exesti 25, dei 5 (John 4:4, 4:24, Luke 2:49 among them)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. достоꙗти",
+          "King James Bible, eng-kjv2006, ebible.org: John 5:10; John 4:24"
+        ],
+        "date": "2026-12-25",
+        "hash": "c86e62c615091672"
+      }
     },
     "L5c80e30e57": {
       "short": "to lead, to bring",
@@ -3497,6 +3719,11 @@
         "date": "2026-12-23",
         "hash": "a9e73c14a0cb72d6"
       }
+    },
+    "L5e8a181535": {
+      "short": "to pass, to pass by; to be past",
+      "more": "Said of people: тѫдѣ хотѣаше минѫти, \"he was to pass that [way]\" ([Luke 19:4](read:LUKE.19.4@marianus)), and of time: година минѫ юже, \"the time is now past\" ([Matthew 14:15](read:MATT.14.15@marianus)).",
+      "status": "draft"
     },
     "L603eb74b4e": {
       "short": "seed; offspring",
@@ -3682,6 +3909,11 @@
         "date": "2026-12-22",
         "hash": "2d00b23a38e14fa3"
       }
+    },
+    "L64a548e8cb": {
+      "short": "Magdalene, woman of Magdala",
+      "more": "The second name of one of the women called Mary, for Greek Μαγδαληνή: мариꙗ магдалꙑни, \"Mary Magdalene\" ([Matthew 28:1](read:MATT.28.1@marianus)). The Greek name is made from the name of a town, Magdala.",
+      "status": "draft"
     },
     "L64d17a8c00": {
       "short": "never, at any time",
@@ -3884,7 +4116,17 @@
     "L68bf19edd8": {
       "short": "to worship, to bow down",
       "more": "With сѧ, and the one worshipped is in the dative. It is to bow low before someone: кланѣѩ сѧ емоу, \"kneeling down to him\" ([Matthew 17:14](read:MATT.17.14@marianus)). So it is to worship: достоитъ кланѣти сѧ, \"must worship\" ([John 4:24](read:JOHN.4.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: proskyneo 11, gonypeteo 1; always with сѧ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. кланꙗти",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 17:14; John 4:24"
+        ],
+        "date": "2026-12-25",
+        "hash": "d3c57e137a1936ea"
+      }
     },
     "L68f1d6df28": {
       "short": "to gladden; with сѧ, to be merry",
@@ -4104,7 +4346,17 @@
     "L6d768b1a16": {
       "short": "to reap",
       "more": "It renders Greek θερίζω, and stands against \"to sow\": жьнѭ идеже не сѣахъ, \"I reap where I sowed not\" ([Matthew 25:26](read:MATT.25.26@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: therizo 11",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. жѧти",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 25:26"
+        ],
+        "date": "2026-12-25",
+        "hash": "8e629a19e0bc1861"
+      }
     },
     "L6e565df7ec": {
       "short": "God's, of God",
@@ -4119,6 +4371,11 @@
         "date": "2026-12-22",
         "hash": "7136b2670ec1770f"
       }
+    },
+    "L6e65d42e28": {
+      "short": "sun",
+      "more": "Neuter. It renders Greek ἥλιος: слъньце помрачитъ сѧ, \"the sun shall be darkened\" ([Mark 13:24](read:MARK.13.24@marianus)).",
+      "status": "draft"
     },
     "L6e7e30f7fb": {
       "short": "to strike down, to kill",
@@ -4225,6 +4482,11 @@
         "date": "2026-12-24",
         "hash": "9ad8db3fd385861d"
       }
+    },
+    "L71aad396ae": {
+      "short": "of Jesus",
+      "more": "An adjective made from the name, for the Greek genitive Ἰησοῦ. It agrees with its noun: \"the feet of Jesus\" ([John 12:3](read:JOHN.12.3@marianus)), \"the body of Jesus\" ([John 20:12](read:JOHN.20.12@marianus)).",
+      "status": "draft"
     },
     "L7209e6a6f3": {
       "short": "time",
@@ -4483,6 +4745,11 @@
         "hash": "60064e5830def1b6"
       }
     },
+    "L7818a72ac2": {
+      "short": "but, yet, nevertheless",
+      "more": "It mostly renders Greek πλήν, and sets a limit to what was said before: обаче не моꙗ волѣ нъ твоꙗ да бѫдетъ, \"nevertheless not my will, but thine, be done\" ([Luke 22:42](read:LUKE.22.42@marianus)).",
+      "status": "draft"
+    },
     "L7927e327a2": {
       "short": "sabbath; week",
       "more": "It renders Greek σάββατον, from Hebrew: въ соботѫ, \"on the sabbath day\" ([John 19:31](read:JOHN.19.31@marianus)).",
@@ -4651,6 +4918,16 @@
         "hash": "4925f0df280ef9dc"
       }
     },
+    "L7c032ca182": {
+      "short": "white",
+      "more": "It renders Greek λευκός: ризꙑ его бꙑшѧ бѣлꙑ ꙗко свѣтъ, \"his raiment was white as the light\" ([Matthew 17:2](read:MATT.17.2@marianus)). In the plural, by itself, it can mean white clothes ([John 20:12](read:JOHN.20.12@marianus)).",
+      "status": "draft"
+    },
+    "L7c6c718582": {
+      "short": "to go in; to get into (a boat)",
+      "more": "Mostly said of getting into a boat, Greek ἐμβαίνω: вълѣзъ же въ единъ отъ корабицю, \"And he entered into one of the ships\" ([Luke 5:3](read:LUKE.5.3@marianus)). It is also said of a tomb ([Mark 16:5](read:MARK.16.5@marianus)).",
+      "status": "draft"
+    },
     "L7ce169122a": {
       "short": "to cast away; with сѧ, to deny",
       "more": "With сѧ it renders Greek ἀρνέομαι and ἀπαρνέομαι, and the one denied stands in the genitive: да отъвръжетъ сѧ себе, \"let him deny himself\" ([Luke 9:23](read:LUKE.9.23@marianus)).",
@@ -4681,10 +4958,24 @@
         "hash": "bf2f7395efc12cfb"
       }
     },
+    "L7d63ca4db9": {
+      "short": "to announce, to proclaim",
+      "more": "The lasting partner of възвѣстити: творъ же рѫкоу его възвѣштаетъ тврдъ, \"the firmament proclaims the work of his hands\" ([Psalm 18:2](read:PS.18.2@psal-sin)).",
+      "status": "draft"
+    },
     "L7d878ec23a": {
       "short": "food, meat",
       "more": "Any food. The English Bible says \"meat\" in this old, wide sense: брашъно имамъ ꙗсти, \"I have meat to eat\" ([John 4:32](read:JOHN.4.32@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: broma 5, brosis 4, trophe 1",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:32; John 4:8"
+        ],
+        "date": "2026-12-25",
+        "hash": "87a28305d12732e1"
+      }
     },
     "L7d9293b715": {
       "short": "meek, gentle",
@@ -4776,6 +5067,11 @@
         "date": "2026-12-24",
         "hash": "a1c4376dc666c58c"
       }
+    },
+    "L7f9248b9be": {
+      "short": "young man",
+      "more": "It renders Greek νεανίσκος. It is masculine, though it has the endings of a noun in -а, like жена: видѣшѧ юношѫ, \"they saw a young man\" ([Mark 16:5](read:MARK.16.5@marianus)).",
+      "status": "draft"
     },
     "L7ffa4126b2": {
       "short": "to call blessed",
@@ -5058,7 +5354,16 @@
     "L8a6dc5ed25": {
       "short": "any thing, something; what",
       "more": "The question word \"what\", used after \"if\" and in questions for \"any thing\": аште чесо просите, \"If ye shall ask any thing\" ([John 14:14](read:JOHN.14.14@marianus)). что добро is \"any good thing\" ([John 1:46](read:JOHN.1.46@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: the indefinite tis 13, the question word tis 13; after аште, еда and in questions",
+          "King James Bible, eng-kjv2006, ebible.org: John 14:14; John 1:46"
+        ],
+        "date": "2026-12-25",
+        "hash": "c8a788836cc38b89"
+      }
     },
     "L8ad7981e7f": {
       "short": "who, which, that",
@@ -5079,7 +5384,17 @@
     "L8ae50ed36d": {
       "short": "hither, to this place",
       "more": "For movement towards the speaker: приди сѣмо, \"come hither\" ([John 4:16](read:JOHN.4.16@marianus)); когда сѣмо приде, \"when camest thou hither?\" ([John 6:25](read:JOHN.6.25@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: hode 11, enthade 2",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. сѣмо",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:16; John 6:25"
+        ],
+        "date": "2026-12-25",
+        "hash": "f3b1610661e7380c"
+      }
     },
     "L8b2b5075c5": {
       "short": "devout",
@@ -5663,6 +5978,11 @@
         "hash": "92a3d27832713f84"
       }
     },
+    "L9cf664a368": {
+      "short": "right (not left)",
+      "more": "Said of a hand, an ear or a side: оухо десное, \"right ear\" ([John 18:10](read:JOHN.18.10@marianus)). The feminine is used by itself for the right hand: сѣди о деснѫѭ мене, \"Sit thou on my right hand\" ([Mark 12:36](read:MARK.12.36@marianus)).",
+      "status": "draft"
+    },
     "L9dc243305b": {
       "short": "mountain, hill",
       "more": "It renders Greek ὄρος: въ горѣ сеи, \"in this mountain\" ([John 4:20](read:JOHN.4.20@marianus)).",
@@ -5865,7 +6185,18 @@
     "La352d2bc73": {
       "short": "together",
       "more": "It renders Greek ὁμοῦ in John, and is common in the Psalms: жити братии въкоупѣ, \"for brethren to dwell together\" ([Psalm 132:1](read:PS.132.1@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: homou at John 4:36, 20:4 and 21:2; 22 places in the Psalms",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. коупъ, въкоупѣ",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 132:1",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:36"
+        ],
+        "date": "2026-12-25",
+        "hash": "0c508a31980ca0d7"
+      }
     },
     "La37fb0bb08": {
       "short": "thus, so, in this way",
@@ -5884,7 +6215,17 @@
     "La39a0aa96e": {
       "short": "to gather",
       "more": "To bring into one place: иже не събираатъ съ мноѭ растачаатъ, \"he that gathereth not with me scattereth abroad\" ([Matthew 12:30](read:MATT.12.30@marianus)). With сѧ it is said of people who come together.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: synago 10; with сѧ of people at John 18:2 and Luke 11:29",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. бьрати, събирати",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 12:30"
+        ],
+        "date": "2026-12-25",
+        "hash": "a65064b308c0b4a0"
+      }
     },
     "La3d7b8702a": {
       "short": "fire",
@@ -5905,7 +6246,17 @@
     "La3efe4f5a9": {
       "short": "labour, toil; trouble",
       "more": "Hard work, and what comes of it: въ троудꙑ ихъ, \"into their labours\" ([John 4:38](read:JOHN.4.38@marianus)). It is also trouble: не твори ми троудъ, \"Trouble me not\" ([Luke 11:7](read:LUKE.11.7@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: kopos 3; 16 places in the Psalms",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. троудъ",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:38; Luke 11:7"
+        ],
+        "date": "2026-12-25",
+        "hash": "5318e66768674a52"
+      }
     },
     "La4f4ec8cce": {
       "short": "pod of the carob tree, husk",
@@ -6031,6 +6382,11 @@
         "hash": "b81ba0b0f8ef1aed"
       }
     },
+    "La8e2af4956": {
+      "short": "to flee, to run away",
+      "more": "It renders Greek φεύγω: а наемьникъ бѣжитъ, \"The hireling fleeth\" ([John 10:13](read:JOHN.10.13@marianus)), and камо бѣжѫ, \"whither shall I flee\" ([Psalm 138:7](read:PS.138.7@psal-sin)).",
+      "status": "draft"
+    },
     "La93e80e044": {
       "short": "to humble, to abase",
       "more": "It renders Greek ταπεινόω. With сѧ: съмѣрихъ сѩ, \"I was brought low\" ([Psalm 114:5](read:PS.114.5@psal-sin)).",
@@ -6089,6 +6445,11 @@
         "date": "2026-12-22",
         "hash": "4fc09465b950b9b2"
       }
+    },
+    "Lab3f2fbe4e": {
+      "short": "to stoop and look in; to look down",
+      "more": "In the Gospels it is said at the tomb, Greek παρακύπτω: приникъ видѣ ризꙑ единꙑ лежѧштѧ, \"stooping down, he beheld the linen clothes laid by themselves\" ([Luke 24:12](read:LUKE.24.12@marianus)). In the Psalms God, or righteousness, looks down from heaven ([Psalm 13:2](read:PS.13.2@psal-sin)).",
+      "status": "draft"
     },
     "Lab68be5993": {
       "short": "way, road",
@@ -6295,7 +6656,18 @@
     "Lb19e2f8635": {
       "short": "to hold back (with не: plainly)",
       "more": "The Gospels have it with не and сѧ, \"not holding back\", and this renders Greek παρρησίᾳ, \"plainly, openly\": [John 16:25](read:JOHN.16.25@marianus), [John 7:26](read:JOHN.7.26@marianus). Without не, it is said of judges who \"accept the persons of sinners\" ([Psalm 81:2](read:PS.81.2@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: parresia 7, always with не and сѧ; Psalm 81:2 without не",
+          "Срезневский, Материалы для словаря древнерусского языка, archive.org: s.v. обиноватисѧ",
+          "King James Bible, eng-kjv2006, ebible.org: John 16:25; John 7:26",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 81:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "149c4278f5f99ee9"
+      }
     },
     "Lb1c51e2c98": {
       "short": "as much as, all that",
@@ -6359,7 +6731,17 @@
     "Lb788340d55": {
       "short": "such, of this kind",
       "more": "It points to a kind: власть такѫ, \"such power\" ([Matthew 9:8](read:MATT.9.8@marianus)); тацѣхъ бо естъ, \"for of such is\" ([Mark 10:14](read:MARK.10.14@marianus)). Its neuter can mean \"so\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: toioutos 7; тако for houtos 3",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. таковъ",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 9:8; Mark 10:14"
+        ],
+        "date": "2026-12-25",
+        "hash": "9fa041912960e2bd"
+      }
     },
     "Lb7ca2bd9d8": {
       "short": "other, remaining, the rest",
@@ -6404,6 +6786,11 @@
         "date": "2026-12-22",
         "hash": "b92e093372c7a505"
       }
+    },
+    "Lb846de85a3": {
+      "short": "back, backward",
+      "more": "It renders Greek ὀπίσω: идѫ въспѧть, \"went back\" ([John 6:66](read:JOHN.6.66@marianus)), and море видѣ и побѣже и иоръданъ възврати сѩ вьспѩть, \"The sea saw and fled: Jordan was turned back\" ([Psalm 113:3](read:PS.113.3@psal-sin)).",
+      "status": "draft"
     },
     "Lb88b3a62ce": {
       "short": "to despise",
@@ -6464,6 +6851,11 @@
         "date": "2026-12-22",
         "hash": "188caeb8fe1d12ad"
       }
+    },
+    "Lba5c3f8ced": {
+      "short": "door",
+      "more": "It renders Greek θύρα. These texts have it only in the plural, even where the Greek has one door: азъ есмъ двьри, \"I am the door\" ([John 10:9](read:JOHN.10.9@marianus)).",
+      "status": "draft"
     },
     "Lba6832410c": {
       "short": "power, strength; mighty work",
@@ -6610,7 +7002,17 @@
     "Lbd9eb4ee51": {
       "short": "to go in, to enter",
       "more": "The lasting partner of вънити, for going in as something that goes on or happens again: въходѧи двьрьми, \"he that entereth in by the door\" ([John 10:2](read:JOHN.10.2@marianus)). The place stands after въ, \"into\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: eiserchomai 15, eisporeuomai 14",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. вънити, въходити",
+          "King James Bible, eng-kjv2006, ebible.org: John 10:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "66402ca926bb97fa"
+      }
     },
     "Lbe2c81a05b": {
       "short": "division, disagreement",
@@ -7552,7 +7954,18 @@
     "Ld5a9012fa2": {
       "short": "month; moon",
       "more": "The moon, and the month that is counted by it. мѣсѧцъ шестꙑ is \"the sixth month\" ([Luke 1:36](read:LUKE.1.36@marianus)), and на новъ мѣсѩць is \"at the new moon\" ([Psalm 80:4](read:PS.80.4@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: meis 9; the moon at Matthew 17:15 and Psalm 80:4",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. мѣсѧць",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 1:36",
+          "Brenton Septuagint, eng-Brenton, ebible.org: Psalm 80:4"
+        ],
+        "date": "2026-12-25",
+        "hash": "f8bf35bb264bf47b"
+      }
     },
     "Ld7729c23eb": {
       "short": "three",
@@ -7679,6 +8092,11 @@
         "hash": "c218f62a95ccfd6c"
       }
     },
+    "Lda257f3e45": {
+      "short": "brothers, brethren",
+      "more": "A feminine noun in the singular that means several brothers together, for Greek ἀδελφοί. Its verb is plural: ни братрьꙗ бо его вѣроваахѫ вь него, \"neither did his brethren believe in him\" ([John 7:5](read:JOHN.7.5@marianus)).",
+      "status": "draft"
+    },
     "Lda365d283b": {
       "short": "already, now; with не, no more",
       "more": "It renders Greek ἤδη, and with не it renders οὐκέτι: юже нѣсмъ достоинъ, \"am no more worthy\" ([Luke 15:19](read:LUKE.15.19@marianus)).",
@@ -7696,7 +8114,7 @@
     },
     "Ldae0095b34": {
       "short": "Jacob's, of James",
-      "more": "An adjective made from the name иꙗковъ, which English writes Jacob in the Old Testament and James in the New. стоуденецъ иꙗковль is \"Jacob's well\" ([John 4:6](read:JOHN.4.6@marianus)), and братра иꙗковлѣ is \"the brother of James\" ([Mark 5:37](read:MARK.5.37@marianus)).",
+      "more": "An adjective made from the name иꙗковъ. English writes it Jacob for the patriarch, in both Testaments, and James for the men of that name around Jesus. стоуденецъ иꙗковль is \"Jacob's well\" ([John 4:6](read:JOHN.4.6@marianus)), and братра иꙗковлѣ is \"the brother of James\" ([Mark 5:37](read:MARK.5.37@marianus)).",
       "status": "draft"
     },
     "Ldb0f21c9b4": {
@@ -7846,6 +8264,11 @@
         "date": "2026-12-24",
         "hash": "b767f9bb38303bd5"
       }
+    },
+    "Le0493680ca": {
+      "short": "to be amazed, to be alarmed (with сѧ)",
+      "more": "The lasting partner of оужаснѫти: оученици же оужасаахѫ сѧ о словесехъ его, \"the disciples were astonished at his words\" ([Mark 10:24](read:MARK.10.24@marianus)).",
+      "status": "draft"
     },
     "Le1316b99c9": {
       "short": "with сѧ, to be rich",
@@ -8351,7 +8774,17 @@
     "Lef07ec74f0": {
       "short": "to marvel, to wonder",
       "more": "With сѧ, and mostly for Greek θαυμάζω: чюдишѧ сѧ вьси, \"they marvelled all\" ([Luke 1:63](read:LUKE.1.63@marianus)); да вꙑ чюдите сѧ, \"that ye may marvel\" ([John 5:20](read:JOHN.5.20@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: thaumazo 14; always with сѧ",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. чоудити",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 1:63; John 5:20"
+        ],
+        "date": "2026-12-25",
+        "hash": "2d3968b495fab43a"
+      }
     },
     "Lef0e7d2efa": {
       "short": "to inherit",
@@ -8665,7 +9098,17 @@
     "Lf75c73d35f": {
       "short": "to buy",
       "more": "It renders Greek ἀγοράζω: село коупихъ, \"I have bought a piece of ground\" ([Luke 14:18](read:LUKE.14.18@marianus)); коупимъ хлѣбꙑ, \"shall we buy bread\" ([John 6:5](read:JOHN.6.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: agorazo 18",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. коупити",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 14:18; John 6:5"
+        ],
+        "date": "2026-12-25",
+        "hash": "fbcd458e43e1bed7"
+      }
     },
     "Lf81897bc01": {
       "short": "calf",
@@ -8824,7 +9267,17 @@
     "Lfb9b06b33d": {
       "short": "to come",
       "more": "The lasting partner of прити, for coming that goes on, happens again or is a habit: тать не приходитъ нъ да оукрадетъ, \"The thief cometh not, but for to steal\" ([John 10:10](read:JOHN.10.10@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: erchomai 19",
+          "Срезневский, Материалы для словаря древнерусского языка, archive.org: s.v. ПРИХОДИТИ (John 5:7)",
+          "King James Bible, eng-kjv2006, ebible.org: John 10:10"
+        ],
+        "date": "2026-12-25",
+        "hash": "92dcabb6463b80fc"
+      }
     },
     "Lfb9dbaeb32": {
       "short": "to charge, to rebuke",

@@ -3792,7 +3792,16 @@
           "m": "3d---fg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:19, words 613997 to 614013, forms, lemmas, tags and Greek, beside today's words JOHN.11.19:1 to 16; today's word 10 is now feminine dative singular, like word 8",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:19"
+        ],
+        "date": "2026-12-25",
+        "hash": "2004c429cfc62864"
+      }
     },
     "JOHN 11.20": {
       "pairs": [
@@ -8411,7 +8420,16 @@
           "m": "-s---fapsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:40, words 614362 to 614376, forms, lemmas, tags and Greek, beside today's words JOHN.11.40:1 to 13; today's word 10 is now second person singular, like word 11",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:40"
+        ],
+        "date": "2026-12-25",
+        "hash": "2c768656604b158b"
+      }
     },
     "JOHN 11.41": {
       "pairs": [

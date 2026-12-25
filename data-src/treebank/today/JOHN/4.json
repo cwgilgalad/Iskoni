@@ -224,7 +224,18 @@
           "m": "3s---od--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 16 pairs and the tags of today's words 1-15 of JOHN.4.5, read against the Marianus words marianus:606789 to marianus:606807 with their grammar and Greek; today's words 5 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:5 (no name, but \"therefore\" and the present \"cometh\": words 1-2)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 110, item 2 (близъ as a preposition)"
+        ],
+        "date": "2026-12-25",
+        "hash": "4335e46c951be88b"
+      }
     },
     "JOHN 4.6": {
       "pairs": [
@@ -496,7 +507,18 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 19 pairs and the tags of today's words 1-19 of JOHN.4.6, read against the Marianus words marianus:606809 to marianus:606830 with their grammar and Greek; today's words 18, 19 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (the past participle)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. источьникъ, часъ"
+        ],
+        "date": "2026-12-25",
+        "hash": "d1e6672e6907c081"
+      }
     },
     "JOHN 4.7": {
       "pairs": [
@@ -669,7 +691,18 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 12 pairs and the tags of today's words 1-12 of JOHN.4.7, read against the Marianus words marianus:606832 to marianus:606843 with their grammar and Greek; today's words 5, 6 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 37 (genitive in -и) and section 47 (dative of \"she\")",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138 (the supine; the infinitive in today's word 5)"
+        ],
+        "date": "2026-12-25",
+        "hash": "48b4f84260a8bf58"
+      }
     },
     "JOHN 4.8": {
       "pairs": [
@@ -816,7 +849,18 @@
           "m": "3ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 10 pairs and the tags of today's words 1-10 of JOHN.4.8, read against the Marianus words marianus:606845 to marianus:606855 with their grammar and Greek; today's words 9 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. брашьно",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 88 (the past forms with \"had\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "0c3e0639b0981669"
+      }
     },
     "JOHN 4.9": {
       "pairs": [
@@ -1098,7 +1142,18 @@
           "m": "-p---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 20 pairs and the tags of today's words 1-19 of JOHN.4.9, read against the Marianus words marianus:606857 to marianus:606881 with their grammar and Greek; today's words 8, 15, 19 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles of \"to be\", words 8 and 15) and section 37 (the names of peoples, words 18 and 19)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:9"
+        ],
+        "date": "2026-12-25",
+        "hash": "e49d3fb71fef4339"
+      }
     },
     "JOHN 4.10": {
       "pairs": [
@@ -1523,7 +1578,18 @@
           "m": "-s---fapsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 30 pairs and the tags of today's words 1-30 of JOHN.4.10, read against the Marianus words marianus:606883 to marianus:606914 with their grammar and Greek; today's words 7, 21, 27 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 91 (the conditional: words 7, 9, 21 and 27)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138"
+        ],
+        "date": "2026-12-25",
+        "hash": "7b6c34aff6e90330"
+      }
     },
     "JOHN 4.11": {
       "pairs": [
@@ -1754,7 +1820,17 @@
           "m": "-s---fapsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 16 pairs and the tags of today's words 1-16 of JOHN.4.11, read against the Marianus words marianus:606916 to marianus:852105 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (the present, second person)"
+        ],
+        "date": "2026-12-25",
+        "hash": "503d7cc31dbd4e8c"
+      }
     },
     "JOHN 4.12": {
       "pairs": [
@@ -2083,7 +2159,18 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 23 pairs and the tags of today's words 1-23 of JOHN.4.12, read against the Marianus words marianus:606936 to marianus:606960 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (the present of \"to be\")",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. скотъ"
+        ],
+        "date": "2026-12-25",
+        "hash": "a1989935e1cda46a"
+      }
     },
     "JOHN 4.13": {
       "pairs": [
@@ -2259,7 +2346,17 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 12 pairs and the tags of today's words 1-12 of JOHN.4.13, read against the Marianus words marianus:606962 to marianus:606975 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (the present)"
+        ],
+        "date": "2026-12-25",
+        "hash": "f4dda8f980d64d8e"
+      }
     },
     "JOHN 4.14": {
       "pairs": [
@@ -2659,7 +2756,18 @@
           "m": "-s---mapwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 28 pairs and the tags of today's words 1-28 of JOHN.4.14, read against the Marianus words marianus:606977 to marianus:607009 with their grammar and Greek; today's words 13, 25 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (the participle, word 25) and section 36 (the plural, word 13)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:14"
+        ],
+        "date": "2026-12-25",
+        "hash": "fb3dbb7a9101c57a"
+      }
     },
     "JOHN 4.15": {
       "pairs": [
@@ -2890,7 +2998,18 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 16 pairs and the tags of today's words 1-16 of JOHN.4.15, read against the Marianus words marianus:607011 to marianus:607028 with their grammar and Greek; today's words 16 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (imperative) and section 80 (the present)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "ec9d5c1f6983147d"
+      }
     },
     "JOHN 4.16": {
       "pairs": [
@@ -3037,7 +3156,17 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 10 pairs and the tags of today's words 1-10 of JOHN.4.16, read against the Marianus words marianus:607030 to marianus:607041 with their grammar and Greek; today's words 6, 7 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 22 (the genitive for a person as the object: words 6 and 7) and section 93 (imperative)"
+        ],
+        "date": "2026-12-25",
+        "hash": "4e111e4afea5ffb0"
+      }
     },
     "JOHN 4.17": {
       "pairs": [
@@ -3288,7 +3417,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 17 pairs and the tags of today's words 1-18 of JOHN.4.17, read against the Marianus words marianus:607043 to marianus:607062 with their grammar and Greek; today's words 13, 14 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 88 (the perfect: words 13 and 14, the participle and \"to be\" each tagged by itself)"
+        ],
+        "date": "2026-12-25",
+        "hash": "11ff11dbdf33b6d0"
+      }
     },
     "JOHN 4.18": {
       "pairs": [
@@ -3474,7 +3613,7 @@
         "JOHN.4.18:9": {
           "l": "L73e2a80fc3",
           "p": "V-",
-          "m": "2spma----i"
+          "m": "2spia----i"
         },
         "JOHN.4.18:10": {
           "l": "L7e9ec6970a",
@@ -3645,7 +3784,17 @@
           "m": "2s---qn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 9 pairs and the tags of today's words 1-9 of JOHN.4.19, read against the Marianus words marianus:607083 to marianus:607092 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (the present)"
+        ],
+        "date": "2026-12-25",
+        "hash": "f4fd3739bf82621a"
+      }
     },
     "JOHN 4.20": {
       "pairs": [
@@ -3892,7 +4041,18 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 17 pairs and the tags of today's words 1-17 of JOHN.4.20, read against the Marianus words marianus:607094 to marianus:607113 with their grammar and Greek; today's words 12 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the aorist)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:20 (the name in the plural, word 12)"
+        ],
+        "date": "2026-12-25",
+        "hash": "2b5c8fd7a4a01b1b"
+      }
     },
     "JOHN 4.21": {
       "pairs": [
@@ -4180,7 +4340,18 @@
           "m": "-s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 20 pairs and the tags of today's words 1-20 of JOHN.4.21, read against the Marianus words marianus:607115 to marianus:607137 with their grammar and Greek; today's words 10 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, s.v. година, часъ",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (imperative)"
+        ],
+        "date": "2026-12-25",
+        "hash": "c8f99eeb06cb5c77"
+      }
     },
     "JOHN 4.22": {
       "pairs": [
@@ -4392,7 +4563,18 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 15 pairs and the tags of today's words 1-14 of JOHN.4.22, read against the Marianus words marianus:607139 to marianus:607157 with their grammar and Greek; today's words 8 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 47 (word 8: the form with о, the object; the genitive with the letter omega)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:22"
+        ],
+        "date": "2026-12-25",
+        "hash": "660c01c08b69f11e"
+      }
     },
     "JOHN 4.23": {
       "pairs": [
@@ -4681,7 +4863,18 @@
           "m": "3s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 20 pairs and the tags of today's words 1-20 of JOHN.4.23, read against the Marianus words marianus:607159 to marianus:607186 with their grammar and Greek; today's words 3, 8, 17 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (the long endings: words 8 and 17)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:23"
+        ],
+        "date": "2026-12-25",
+        "hash": "0abf73dd29a814d8"
+      }
     },
     "JOHN 4.24": {
       "pairs": [
@@ -4858,7 +5051,18 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 12 pairs and the tags of today's words 1-12 of JOHN.4.24, read against the Marianus words marianus:607188 to marianus:607202 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (the present)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:24"
+        ],
+        "date": "2026-12-25",
+        "hash": "0c0cd923f8b2afbd"
+      }
     },
     "JOHN 4.25": {
       "pairs": [
@@ -5075,7 +5279,18 @@
           "m": "-p---na--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 15 pairs and the tags of today's words 1-15 of JOHN.4.25, read against the Marianus words marianus:607204 to marianus:607220 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (the participle, word 8)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:25"
+        ],
+        "date": "2026-12-25",
+        "hash": "0e94c33598c1fd13"
+      }
     },
     "JOHN 4.26": {
       "pairs": [
@@ -5194,7 +5409,18 @@
           "m": "2s---qi--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 8 pairs and the tags of today's words 1-8 of JOHN.4.26, read against the Marianus words marianus:607222 to marianus:607230 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (the participle)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:26"
+        ],
+        "date": "2026-12-25",
+        "hash": "b3d20db418eb2edd"
+      }
     },
     "JOHN 4.27": {
       "pairs": [
@@ -5503,7 +5729,18 @@
           "m": "3s---fi--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 22 pairs and the tags of today's words 1-21 of JOHN.4.27, read against the Marianus words marianus:607232 to marianus:788708 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:27 (words 2 and 12 beside \"upon this\" and \"yet\")",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 87 (the imperfect)"
+        ],
+        "date": "2026-12-25",
+        "hash": "7bf8d22661b52fef"
+      }
     },
     "JOHN 4.28": {
       "pairs": [
@@ -5678,7 +5915,18 @@
           "m": "-p---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 12 pairs and the tags of today's words 1-12 of JOHN.4.28, read against the Marianus words marianus:607259 to marianus:607272 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the aorist)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:28"
+        ],
+        "date": "2026-12-25",
+        "hash": "3d21e664d2dec155"
+      }
     },
     "JOHN 4.29": {
       "pairs": [
@@ -5881,7 +6129,18 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 14 pairs and the tags of today's words 1-14 of JOHN.4.29, read against the Marianus words marianus:607274 to marianus:607288 with their grammar and Greek; today's words 9 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (imperative)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:29 (word 9 beside the plural \"all things that\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "c95cbfddd25311c3"
+      }
     },
     "JOHN 4.30": {
       "pairs": [
@@ -6000,7 +6259,17 @@
           "m": "3s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 8 pairs and the tags of today's words 1-8 of JOHN.4.30, read against the Marianus words marianus:607290 to marianus:607297 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the aorist) and section 87 (the imperfect)"
+        ],
+        "date": "2026-12-25",
+        "hash": "18a62954a62bd758"
+      }
     },
     "JOHN 4.31": {
       "pairs": [
@@ -6119,7 +6388,7 @@
         "JOHN.4.31:5": {
           "l": "L5c59f30e8e",
           "p": "Pp",
-          "m": "3s---ma--i"
+          "m": "3s---mg--i"
         },
         "JOHN.4.31:6": {
           "l": "L6c9e30a830",
@@ -6329,7 +6598,18 @@
           "m": "2ppia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 13 pairs and the tags of today's words 1-12 of JOHN.4.32, read against the Marianus words marianus:607311 to marianus:607324 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 103 (the present of \"to have\")",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:32"
+        ],
+        "date": "2026-12-25",
+        "hash": "7b5d3b48196e9b86"
+      }
     },
     "JOHN 4.33": {
       "pairs": [
@@ -6476,7 +6756,17 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 10 pairs and the tags of today's words 1-10 of JOHN.4.33, read against the Marianus words marianus:607326 to marianus:607336 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:33 (word 2 beside \"therefore\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "8504b0d795ae4b78"
+      }
     },
     "JOHN 4.34": {
       "pairs": [
@@ -6693,7 +6983,18 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 15 pairs and the tags of today's words 1-15 of JOHN.4.34, read against the Marianus words marianus:607338 to marianus:607354 with their grammar and Greek; today's words 14 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (word 8, the first person)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:34 (word 14, singular)"
+        ],
+        "date": "2026-12-25",
+        "hash": "035b0e67a1a73a53"
+      }
     },
     "JOHN 4.35": {
       "pairs": [
@@ -7078,7 +7379,18 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 27 pairs and the tags of today's words 1-27 of JOHN.4.35, read against the Marianus words marianus:607356 to marianus:607386 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:35",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 62 (the number four, word 7)"
+        ],
+        "date": "2026-12-25",
+        "hash": "93fda4298e714ce5"
+      }
     },
     "JOHN 4.36": {
       "pairs": [
@@ -7324,7 +7636,18 @@
           "m": "-sppamn-wi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 17 pairs and the tags of today's words 1-17 of JOHN.4.36, read against the Marianus words marianus:607388 to marianus:607407 with their grammar and Greek; today's words 6 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 80 (word 6, third person singular)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:36"
+        ],
+        "date": "2026-12-25",
+        "hash": "5e6da86a508a9d3d"
+      }
     },
     "JOHN 4.37": {
       "pairs": [
@@ -7527,7 +7850,18 @@
           "m": "-sppamn-wi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 14 pairs and the tags of today's words 1-14 of JOHN.4.37, read against the Marianus words marianus:607409 to marianus:607424 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (the long neuter ending, word 6)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:37"
+        ],
+        "date": "2026-12-25",
+        "hash": "b714ffbfec9b6649"
+      }
     },
     "JOHN 4.38": {
       "pairs": [
@@ -7760,7 +8094,19 @@
           "m": "2paia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 16 pairs and the tags of today's words 1-16 of JOHN.4.38, read against the Marianus words marianus:607426 to marianus:607445 with their grammar and Greek; today's words 4, 14 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138 (old supine, today's infinitive in word 4)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the aorist, words 8, 10 and 16)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:38 (word 14, singular)"
+        ],
+        "date": "2026-12-25",
+        "hash": "39a5cc93f655cd05"
+      }
     },
     "JOHN 4.39": {
       "pairs": [
@@ -8034,7 +8380,18 @@
           "m": "1saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 19 pairs and the tags of today's words 1-19 of JOHN.4.39, read against the Marianus words marianus:607447 to marianus:607469 with their grammar and Greek; today's words 7, 12, 13, 18 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 47 (word 7, the short accusative after a preposition) and section 98 (word 13)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:39 (words 12 and 13, genitive)"
+        ],
+        "date": "2026-12-25",
+        "hash": "924f37b44aba9dda"
+      }
     },
     "JOHN 4.40": {
       "pairs": [
@@ -8232,7 +8589,7 @@
         "JOHN.4.40:8": {
           "l": "L5c59f30e8e",
           "p": "Pp",
-          "m": "3s---ma--i"
+          "m": "3s---mg--i"
         },
         "JOHN.4.40:9": {
           "l": "L4fee4bc17f",
@@ -8385,7 +8742,18 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 7 pairs and the tags of today's words 1-7 of JOHN.4.41, read against the Marianus words marianus:607492 to marianus:607498 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:41",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the aorist)"
+        ],
+        "date": "2026-12-25",
+        "hash": "793b213d4dc9da83"
+      }
     },
     "JOHN 4.42": {
       "pairs": [
@@ -8701,7 +9069,18 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 22 pairs and the tags of today's words 1-22 of JOHN.4.42, read against the Marianus words marianus:607500 to marianus:607525 with their grammar and Greek; today's words 6, 19, 21 have a grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:42 (word 6 beside \"no longer\", word 21 beside the genitive \"of the world\")",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 130, item 6 (the dative that tells whose) and section 103 (\"we know\", word 15)"
+        ],
+        "date": "2026-12-25",
+        "hash": "b91fd92f2bd00591"
+      }
     }
   }
 }

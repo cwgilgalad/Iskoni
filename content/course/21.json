@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 21,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "\"For thou hast had five husbands\", says Jesus to the woman at the well. \"Thou hast had\" is two words, имѣла еси, and имѣла is feminine because he speaks to a woman. This chapter is about that kind of word, the **l-participle**, and the three things the old language builds with it: the **perfect**, the **pluperfect** and the **conditional**."
@@ -302,7 +302,23 @@
           "Not every word in -ла is a participle. почръпала in [John 4:11](read:JOHN.4.11@marianus) is a noun in the genitive, something \"to draw with\"."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 98, p. 136 (the participle in -лъ, its endings and its use with \"to be\")",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (the conditional and its helper)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.1, 148.2 and 148.4, p. 169 (perfect, pluperfect, conditional)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: sections 86 and 88 (the perfect took the place of the 2nd person of the aorist), 89 (pluperfect), 91 (conditional, John 4:10)",
+        "Плетнева, Кравецкий, Церковно-славянский язык, azbyka.ru: Урок 9, I (перфект); note on the 2nd person singular of the aorist",
+        "The data: all 431 l-participles in the old manuscripts counted by form and helper; every form of бꙑти, прити and вѣдѣти in the two tables; the present and conditional forms of бꙑти",
+        "The data: Marianus: John 4:8, 4:10, 4:11, 4:17, 4:18, 4:40, 7:30, 9:22, 11:21, Mark 3:6, 10:9, Matthew 12:3, 19:6, with the Greek beside them",
+        "The data: Elizabeth Bible: John 4:17, 4:40",
+        "King James Bible, eng-kjv2006, ebible.org: John 4:8, 4:10, 4:18, 4:40, 7:30, 9:22, 11:21, Mark 3:6, 10:9, Matthew 12:3, 19:6"
+      ],
+      "date": "2026-12-25",
+      "hash": "5cd7553155e31ae4"
+    }
   },
   "guide": [
     {
@@ -317,7 +333,17 @@
         "marianus:606910"
       ],
       "why": "вѣдѣла and просила are feminine: \"if thou knewest\" and \"thou wouldest have asked\" are said of the woman. далъ is masculine: \"he would have given\". би is the same in all three, so the ending of the participle helps you see who is meant.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:10 words 606889-606914 (lemma, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:10",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (the conditional and its helper)"
+        ],
+        "date": "2026-12-25",
+        "hash": "98f5540f78dfaf95"
+      }
     }
   ],
   "forms": [
@@ -370,7 +396,7 @@
     {
       "id": "find-prepared",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Which thou hast prepared before the face of all people.\" Tap the l-participle.",
       "show": {
         "c": "LUKE 2",
@@ -387,12 +413,22 @@
           "why": "еси is \"thou art\". It goes with the l-participle and says who has done it."
         }
       ],
-      "other": "That word is not an l-participle. Look for one in -лъ."
+      "other": "That word is not an l-participle. Look for one in -лъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: Luke 2:31 words 787745 and 787746",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 2:31",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.1, p. 169 (the perfect)"
+        ],
+        "date": "2026-12-25",
+        "hash": "e0e5b6c4d9824abc"
+      }
     },
     {
       "id": "find-she",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"She is come aforehand to anoint my body to the burying.\" One verb form shows by its ending that a woman has done this. Tap it.",
       "show": {
         "c": "MARK 14",
@@ -417,12 +453,22 @@
           "why": "сътвори is an aorist, \"she did\". It would be the same for a man."
         }
       ],
-      "other": "That word does not show it. Look for a word in -ла."
+      "other": "That word does not show it. Look for a word in -ла.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: Mark 14:8 words 548982-548986",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 14:8",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 98, p. 136 (the participle in -лъ, its endings and its use with \"to be\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "37ed7f6f32f50eea"
+      }
     },
     {
       "id": "type-knew",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "вѣдѣлъ би is \"he would have known\". Write the participle as it would be for \"she would have known\".",
       "about": {
         "l": "L100a6b8912",
@@ -448,12 +494,21 @@
           "why": "That is for many."
         }
       ],
-      "other": "Change only the last letter of вѣдѣлъ."
+      "other": "Change only the last letter of вѣдѣлъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the l-participles of вѣдѣти: вѣдѣлъ, вѣдѣла, вѣдѣли (Marianus, Zographensis)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 98, p. 136 (the participle in -лъ, its endings and its use with \"to be\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "fa1802fdae329b6c"
+      }
     },
     {
       "id": "type-been",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "бꙑлъ is \"been\", said of one man. Write it as it is said of several men.",
       "about": {
         "l": "L2c3ee644a1",
@@ -479,12 +534,21 @@
           "why": "That is said of one woman."
         }
       ],
-      "other": "Put the plural ending -ли in the place of -лъ."
+      "other": "Put the plural ending -ли in the place of -лъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the l-participles of бꙑти: бꙑлъ, бꙑла, бꙑли, бꙑлꙑ (Marianus, Zographensis)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 98, p. 136 (the participle in -лъ, its endings and its use with \"to be\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "e3f1008922f0c235"
+      }
     },
     {
       "id": "type-ye",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "тꙑ би просила is \"thou wouldest have asked\". Which word takes the place of би when the sense is \"ye would\"?",
       "about": {
         "l": "L2c3ee644a1",
@@ -508,12 +572,21 @@
           "why": "That is \"ye were\", an aorist."
         }
       ],
-      "other": "It begins with би-, and ends in -сте."
+      "other": "It begins with би-, and ends in -сте.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: бисте, есте and бꙑсте in the old manuscripts, with their tags",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (the conditional and its helper)"
+        ],
+        "date": "2026-12-25",
+        "hash": "9b963e2275e4410f"
+      }
     },
     {
       "id": "grammar-women",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And the women also, which came with him from Galilee…\" What form is пришълꙑ?",
       "show": {
         "c": "LUKE 23",
@@ -558,12 +631,22 @@
           },
           "why": "That would be пришъла, of one woman."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: Luke 23:55 words 603891 and 603892; пришъли and пришъла elsewhere",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 23:55",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.2, p. 169 (the pluperfect with the imperfect of \"to be\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "c3f8459e982c7248"
+      }
     },
     {
       "id": "choose-known",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does Jesus say of the people he speaks to?",
       "show": {
         "c": "MATT 12",
@@ -588,12 +671,22 @@
           "text": "They will come to know what this means",
           "why": "бисте is not a future. It is \"ye would\", and after \"if\" it is \"if ye had\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: Matthew 12:7 words 568551-568554",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 12:7",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (the conditional and its helper)"
+        ],
+        "date": "2026-12-25",
+        "hash": "be8779eb4083abdb"
+      }
     },
     {
       "id": "greek-taught",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"We have eaten and drunk in thy presence, and thou hast taught in our streets.\" Which Greek word does оучилъ answer?",
       "show": {
         "c": "LUKE 13",
@@ -617,12 +710,22 @@
           "text": "πλατείαις",
           "why": "πλατείαις is \"streets\", which in the old text is распѫтиихъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: Luke 13:26 words 595718-595729, with the Greek beside them",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 13:26",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.1, p. 169 (the perfect)"
+        ],
+        "date": "2026-12-25",
+        "hash": "5efa9a88600efe8d"
+      }
     },
     {
       "id": "translate-lost-none",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. Look for one perfect and two aorists.",
       "show": {
         "c": "JOHN 18",
@@ -630,14 +733,24 @@
         "ms": "marianus"
       },
       "model": "That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.",
-      "why": "далъ еси is the perfect, \"thou hast given\". рече, \"he spake\", and не погоубихъ, \"I have not lost\", are aorists. никогоже is \"none\"."
+      "why": "далъ еси is the perfect, \"thou hast given\". рече, \"he spake\", and не погоубихъ, \"I have not lost\", are aorists. никогоже is \"none\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 18:9 words 619036-619052",
+          "King James Bible, eng-kjv2006, ebible.org: John 18:9",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.1, p. 169 (the perfect)"
+        ],
+        "date": "2026-12-25",
+        "hash": "f2ef2c2745a56db7"
+      }
     }
   ],
   "check": [
     {
       "id": "check-sixth",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "At about what hour did Jesus sit down by the well?",
       "show": {
         "c": "JOHN 4",
@@ -664,12 +777,21 @@
           "text": "The tenth",
           "why": "\"Tenth\" begins with десѧ-."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:6 word 606830; третии and the ordinal of \"ten\" in the old manuscripts",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:6"
+        ],
+        "date": "2026-12-25",
+        "hash": "7c232a08139aa3a7"
+      }
     },
     {
       "id": "check-gone",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"For his disciples were gone away unto the city.\" What form is ошъли?",
       "show": {
         "c": "JOHN 4",
@@ -716,12 +838,22 @@
           },
           "why": "\"Having gone away\" is ошедъше."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:8 words 606848 and 606849; отидѫ (Luke 10:30, Matthew 22:5) and ошедъше (Luke 5:2)",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:8",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.2, p. 169 (the pluperfect with the imperfect of \"to be\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "0285a26213df1c8f"
+      }
     },
     {
       "id": "check-food",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did the disciples go into the city to buy?",
       "show": {
         "c": "JOHN 4",
@@ -748,12 +880,21 @@
           "text": "A garment",
           "why": "\"Garment\" is риза."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:8 word 606854; вода and риза in the old manuscripts",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:8"
+        ],
+        "date": "2026-12-25",
+        "hash": "7c889f37a985cc46"
+      }
     },
     {
       "id": "check-dealings",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does the woman say of the Jews and the Samaritans?",
       "show": {
         "c": "JOHN 4",
@@ -780,12 +921,21 @@
           "text": "The Jews do not know the Samaritans",
           "why": "\"Know\" is another verb: вѣдѧтъ is \"they know\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:9 words 606870-606881; вѣдѧтъ (John 10:4)",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:9"
+        ],
+        "date": "2026-12-25",
+        "hash": "05dbce677e47e1b3"
+      }
     },
     {
       "id": "check-knewest",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"If thou knewest the gift of God…\" What form is вѣдѣла?",
       "show": {
         "c": "JOHN 4",
@@ -832,12 +982,22 @@
           },
           "why": "\"Thou knowest\" is вѣси."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:10 word 606891; вѣдѣли and вѣси in the old manuscripts",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:10",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 98, p. 136 (the participle in -лъ, its endings and its use with \"to be\")"
+        ],
+        "date": "2026-12-25",
+        "hash": "35313d2ef29e70f8"
+      }
     },
     {
       "id": "check-gift",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does даръ mean?",
       "show": {
         "c": "JOHN 4",
@@ -864,12 +1024,21 @@
           "text": "Word",
           "why": "\"Word\" is слово."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:10 words 606892, 606893 and 606913; слово in the old manuscripts",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:10"
+        ],
+        "date": "2026-12-25",
+        "hash": "e6a06306b27c5fa4"
+      }
     },
     {
       "id": "check-had",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does Jesus say to the woman with имѣла and the word after it?",
       "show": {
         "c": "JOHN 4",
@@ -897,12 +1066,22 @@
           "text": "She hath had",
           "why": "That would have естъ in the place of еси."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:18 words 607067 and 607068, with the Greek",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:18",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.1, p. 169 (the perfect)"
+        ],
+        "date": "2026-12-25",
+        "hash": "28cd06c06adb4c37"
+      }
     },
     {
       "id": "check-marvel",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did the disciples do when they came back?",
       "show": {
         "c": "JOHN 4",
@@ -929,12 +1108,21 @@
           "text": "They were afraid",
           "why": "\"Were afraid\" is another verb: боꙗахѫ сѧ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:27 words 607239, 607240 and 788698-788708; боꙗахѫ (Mark 10:32)",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:27"
+        ],
+        "date": "2026-12-25",
+        "hash": "69180b8dc4a06582"
+      }
     },
     {
       "id": "check-harvest",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What do people say will come after four months?",
       "show": {
         "c": "JOHN 4",
@@ -961,12 +1149,21 @@
           "text": "The winter",
           "why": "\"Winter\" is зима."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:35 word 607367, John 4:38 word 607429; праздьникъ and зима in the old manuscripts",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:35"
+        ],
+        "date": "2026-12-25",
+        "hash": "45711ae94907baf4"
+      }
     },
     {
       "id": "check-reap",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I sent you to reap…\" What form is жѧтъ?",
       "show": {
         "c": "JOHN 4",
@@ -1005,7 +1202,17 @@
           },
           "why": "The present of this verb has -ьн-, as in жьнѧи, \"he that reapeth\", in verse 36."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:38 word 607429, John 4:36 words 607389 and 607407",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:38",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138 (infinitive in -ти, supine in -тъ)"
+        ],
+        "date": "2026-12-25",
+        "hash": "c7e17d74ca42fa2c"
+      }
     },
     {
       "id": "check-together",
@@ -1031,7 +1238,7 @@
         },
         {
           "text": "Greatly",
-          "why": "\"Greatly\" is зѣло."
+          "why": "\"Greatly\" is ѕѣло."
         },
         {
           "text": "Again",
@@ -1042,7 +1249,7 @@
     {
       "id": "check-tarry",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…they besought him that he would tarry with them\". What form is прѣбꙑлъ?",
       "show": {
         "c": "JOHN 4",
@@ -1087,7 +1294,17 @@
           },
           "why": "\"He shall abide\" is прѣбѫдетъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus: John 4:40 words 607480-607487; прѣбѫдетъ (John 12:46)",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:40",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (the conditional and its helper)"
+        ],
+        "date": "2026-12-25",
+        "hash": "2a8440590ea94b4d"
+      }
     }
   ]
 }

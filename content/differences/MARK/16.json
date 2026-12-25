@@ -1,0 +1,858 @@
+{
+  "schema": 1,
+  "chapter": "MARK 16",
+  "verses": {
+    "MARK 16.1": [
+      {
+        "n": [
+          "MARK.16.1:1",
+          "MARK.16.1:6",
+          "MARK.16.1:9"
+        ],
+        "o": [
+          "marianus:550977",
+          "marianus:550984",
+          "marianus:550987"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:4",
+          "MARK.16.1:7"
+        ],
+        "o": [
+          "marianus:550981",
+          "marianus:550985"
+        ],
+        "is": "maria",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:11"
+        ],
+        "o": [
+          "marianus:550990"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:14"
+        ],
+        "o": [
+          "marianus:550994"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:15"
+        ],
+        "o": [
+          "marianus:550995"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:2"
+        ],
+        "o": [
+          "marianus:550978"
+        ],
+        "t": "forms",
+        "text": "The same participle, \"past\", in the dative with \"the sabbath\". The old form is the short one, in -и. Today's ends in -ей, as long forms do. It also has ꙋ for the nasal ѫ, and has lost the short vowel ъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:3"
+        ],
+        "o": [
+          "marianus:550979"
+        ],
+        "is": "sabbath",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:5"
+        ],
+        "o": [
+          "marianus:550982"
+        ],
+        "is": "magdalene",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:8"
+        ],
+        "o": [
+          "marianus:550986"
+        ],
+        "is": [
+          "jacob",
+          "yatya"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:10"
+        ],
+        "o": [
+          "marianus:550988"
+        ],
+        "t": "forms",
+        "text": "The same name, \"Salome\". The old text keeps the end of the Greek Σαλώμη, which was said -i. Today's text gives the name the ending -їа. Its ѡ stands for the Greek ω.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:12"
+        ],
+        "o": [
+          "marianus:550991"
+        ],
+        "t": "marks",
+        "text": "The same word, \"spices\", from the Greek ἀρώματα. The old text here writes the letter ꙑ as its two parts, ъ and и. Today's text writes it ы. Today's ѡ stands for the Greek ω.",
+        "story": "alphabets",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.1:16"
+        ],
+        "o": [
+          "marianus:550996"
+        ],
+        "t": "words",
+        "text": "The old text says \"him\", like the Greek αὐτόν. Today's text names Jesus.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "MARK 16.2": [
+      {
+        "n": [
+          "MARK.16.2:1",
+          "MARK.16.2:2",
+          "MARK.16.2:10"
+        ],
+        "o": [
+          "marianus:550998",
+          "marianus:550999",
+          "marianus:551008"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:3"
+        ],
+        "o": [
+          "marianus:551000"
+        ],
+        "is": "joined",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:5"
+        ],
+        "o": [
+          "marianus:551003"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:12"
+        ],
+        "o": [
+          "marianus:551010"
+        ],
+        "is": [
+          "jers",
+          "liquid",
+          "tsu"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:4"
+        ],
+        "o": [
+          "marianus:551002"
+        ],
+        "t": "sound",
+        "text": "The same word, \"in, on\". The old text writes it with ь here, where ъ is the older spelling. Today's text has a full vowel, о.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:6"
+        ],
+        "o": [],
+        "is": "ofsab",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:7"
+        ],
+        "o": [
+          "marianus:551004"
+        ],
+        "is": "sabbath",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:8"
+        ],
+        "o": [
+          "marianus:551006"
+        ],
+        "is": [
+          "osha",
+          "prii"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.2:11"
+        ],
+        "o": [
+          "marianus:551009"
+        ],
+        "t": "sound",
+        "text": "The same participle, \"having risen\", in the dative with \"the sun\". The old spelling lets the з of въз- go before с. Today's text writes both letters. It also writes о for the first short vowel, leaves out the second, and has ѧ for ꙗ and ꙋ for ю.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "MARK 16.3": [
+      {
+        "n": [
+          "MARK.16.3:1",
+          "MARK.16.3:4",
+          "MARK.16.3:5",
+          "MARK.16.3:7",
+          "MARK.16.3:8",
+          "MARK.16.3:11"
+        ],
+        "o": [
+          "marianus:551012",
+          "marianus:551015",
+          "marianus:551017",
+          "marianus:551019",
+          "marianus:551020",
+          "marianus:551023"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.3:2"
+        ],
+        "o": [
+          "marianus:551013"
+        ],
+        "is": [
+          "imperfect",
+          "nasals"
+        ],
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.3:6"
+        ],
+        "o": [
+          "marianus:551018"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.3:9"
+        ],
+        "o": [
+          "marianus:551021"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.3:10"
+        ],
+        "o": [
+          "marianus:551022"
+        ],
+        "t": "sound",
+        "text": "The same form, \"of the doors\". Today's text has a full vowel, е, for the short vowel ь, and ends the word in -їй where the old text has -еи.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "MARK 16.4": [
+      {
+        "n": [
+          "MARK.16.4:1",
+          "MARK.16.4:4",
+          "MARK.16.4:6",
+          "MARK.16.4:7",
+          "MARK.16.4:8",
+          "MARK.16.4:11"
+        ],
+        "o": [
+          "marianus:551025",
+          "marianus:551028",
+          "marianus:551030",
+          "marianus:551031",
+          "marianus:551033",
+          "marianus:551036"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.4:3"
+        ],
+        "o": [
+          "marianus:551027"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.4:5"
+        ],
+        "o": [
+          "marianus:551029"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.4:2"
+        ],
+        "o": [
+          "marianus:551026"
+        ],
+        "t": "sound",
+        "text": "The same participle, \"having looked up\". It is built from въз-, \"up\", and a verb that begins with з. The old text writes one з for the two, and today's writes both. Today's text also has о for the first short vowel, and leaves out the other two.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.4:10"
+        ],
+        "o": [
+          "marianus:551035"
+        ],
+        "t": "sound",
+        "text": "The same word, \"great\". The old text here ends it in -еи, which other verses write -ии. Today's text ends it in -їй.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ],
+    "MARK 16.5": [
+      {
+        "n": [
+          "MARK.16.5:1",
+          "MARK.16.5:4",
+          "MARK.16.5:14"
+        ],
+        "o": [
+          "marianus:551038",
+          "marianus:551041",
+          "marianus:551052"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:3",
+          "MARK.16.5:11"
+        ],
+        "o": [
+          "marianus:551040",
+          "marianus:551049"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:5"
+        ],
+        "o": [
+          "marianus:551042"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:6",
+          "MARK.16.5:12",
+          "MARK.16.5:13"
+        ],
+        "o": [
+          "marianus:551043",
+          "marianus:551050",
+          "marianus:551051"
+        ],
+        "is": "nasals",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:2"
+        ],
+        "o": [
+          "marianus:551039"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"to go in\", in the same participle, \"having gone in\". The old one is most often said of getting into a boat. Today's is the plain word for entering.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:7"
+        ],
+        "o": [
+          "marianus:551044"
+        ],
+        "t": "forms",
+        "text": "The same participle, \"sitting\", as the object. The old form looks like the nominative. Today's is the genitive, which stands for the object when it is a person. Today's text also writes щ for -шт-.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:8",
+          "MARK.16.5:9"
+        ],
+        "o": [
+          "marianus:551045",
+          "marianus:551046"
+        ],
+        "t": "words",
+        "text": "Two ways to say \"on the right side\". The old о деснѫѭ is in the singular. Today's въ десны́хъ is in the plural, like the Greek ἐν τοῖς δεξιοῖς.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:10"
+        ],
+        "o": [
+          "marianus:551048"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"to clothe\", built alike, in the same participle, \"clothed\". The old form looks like the nominative, and today's is the genitive, as with \"sitting\" in this verse.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.5:15"
+        ],
+        "o": [
+          "marianus:551053",
+          "marianus:551054"
+        ],
+        "is": [
+          "osha",
+          "sia"
+        ],
+        "status": "draft"
+      }
+    ],
+    "MARK 16.6": [
+      {
+        "n": [
+          "MARK.16.6:1",
+          "MARK.16.6:4",
+          "MARK.16.6:8",
+          "MARK.16.6:14",
+          "MARK.16.6:15"
+        ],
+        "o": [
+          "marianus:551057",
+          "marianus:551060",
+          "marianus:551067",
+          "marianus:551075",
+          "marianus:551076"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:6"
+        ],
+        "o": [
+          "marianus:551063",
+          "marianus:551064"
+        ],
+        "is": "sia",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:7"
+        ],
+        "o": [
+          "marianus:551066"
+        ],
+        "is": "jesus",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:9"
+        ],
+        "o": [
+          "marianus:551068"
+        ],
+        "is": "yatya",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:11"
+        ],
+        "o": [
+          "marianus:551071"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:12"
+        ],
+        "o": [
+          "marianus:551072"
+        ],
+        "is": "swap",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:13"
+        ],
+        "o": [
+          "marianus:551073"
+        ],
+        "is": "here",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:3"
+        ],
+        "o": [
+          "marianus:551059"
+        ],
+        "is": "spoke",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:10"
+        ],
+        "o": [
+          "marianus:551069"
+        ],
+        "t": "words",
+        "text": "Two verbs for \"to crucify\", with two prefixes: про- in the old text and рас- in today's. The form is the same, \"which was crucified\". The old long ending is -ааго, and today's is -аго.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:16"
+        ],
+        "o": [
+          "marianus:551077"
+        ],
+        "t": "words",
+        "text": "Two words for \"the place where\". Today's is the old идеже, which this manuscript has in most other verses, as at [John 20:12](read:JOHN.20.12@marianus). Today's text writes its second vowel ѣ.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.6:17",
+          "MARK.16.6:18"
+        ],
+        "o": [
+          "marianus:551078",
+          "marianus:551079"
+        ],
+        "t": "forms",
+        "text": "The old text says \"he was laid\". Today's text says \"they laid him\", like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      }
+    ],
+    "MARK 16.7": [
+      {
+        "n": [
+          "MARK.16.7:5",
+          "MARK.16.7:6",
+          "MARK.16.7:7",
+          "MARK.16.7:8",
+          "MARK.16.7:10",
+          "MARK.16.7:12",
+          "MARK.16.7:15",
+          "MARK.16.7:16",
+          "MARK.16.7:17",
+          "MARK.16.7:18"
+        ],
+        "o": [
+          "marianus:551085",
+          "marianus:551086",
+          "marianus:551087",
+          "marianus:551089",
+          "marianus:551091",
+          "marianus:551093",
+          "marianus:551097",
+          "marianus:551098",
+          "marianus:551099",
+          "marianus:551100"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:1"
+        ],
+        "o": [
+          "marianus:551081"
+        ],
+        "is": "jers",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:4"
+        ],
+        "o": [
+          "marianus:551084"
+        ],
+        "is": "titlo",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:14"
+        ],
+        "o": [
+          "marianus:551096"
+        ],
+        "is": "him",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:2"
+        ],
+        "o": [
+          "marianus:551082"
+        ],
+        "t": "forms",
+        "text": "The same command, \"go ye\". The old ending is -ѣте, and today's is -ите.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:3"
+        ],
+        "o": [
+          "marianus:551083"
+        ],
+        "t": "forms",
+        "text": "The same command, \"tell ye\". The old ending is -ѣте. Today's is -ите, written -ыте here, because ц had become hard in speech. Today's text has also lost the short vowel ъ.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:9"
+        ],
+        "o": [
+          "marianus:551090"
+        ],
+        "is": "aat",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.7:13"
+        ],
+        "o": [
+          "marianus:551095"
+        ],
+        "is": "tamo",
+        "status": "draft"
+      }
+    ],
+    "MARK 16.8": [
+      {
+        "n": [
+          "MARK.16.8:1",
+          "MARK.16.8:5",
+          "MARK.16.8:9",
+          "MARK.16.8:10",
+          "MARK.16.8:11",
+          "MARK.16.8:12",
+          "MARK.16.8:13"
+        ],
+        "o": [
+          "marianus:551102",
+          "marianus:551106",
+          "marianus:551112",
+          "marianus:551113",
+          "marianus:551114",
+          "marianus:551115",
+          "marianus:551116"
+        ],
+        "is": "accents",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:3",
+          "MARK.16.8:15"
+        ],
+        "o": [
+          "marianus:551104",
+          "marianus:551119"
+        ],
+        "is": "sha",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:4"
+        ],
+        "o": [
+          "marianus:551105"
+        ],
+        "is": "ot",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:6"
+        ],
+        "o": [
+          "marianus:551109"
+        ],
+        "is": "imperfect",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:2"
+        ],
+        "o": [
+          "marianus:551103"
+        ],
+        "t": "sound",
+        "text": "The same participle, \"having gone out\", built from из-, \"out\", and шедъ, \"having gone\". The old spelling lets the з go before the ш. Today's text writes both letters, and leaves out the ъ after д.",
+        "story": "sounds",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:551108"
+        ],
+        "t": "text",
+        "text": "The old text has \"and\" here, before \"they trembled\". Today's text goes on without it, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:8"
+        ],
+        "o": [
+          "marianus:551111"
+        ],
+        "t": "forms",
+        "text": "The same word, \"them\", as the object. The old ѩ is its own accusative form. Today's и҆̀хъ is the genitive, which stands for the object when it is people.",
+        "story": "recensions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:14"
+        ],
+        "o": [
+          "marianus:551117"
+        ],
+        "t": "forms",
+        "text": "The same word, \"nothing\". The old text has the genitive, which goes with its \"not\". Today's text has no \"not\" here, and uses the plain form of the object.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [],
+        "o": [
+          "marianus:551118"
+        ],
+        "t": "text",
+        "text": "The old text puts \"not\" before \"they said\", though it already has \"to no one\" and \"nothing\". Today's text goes without it, like the Greek.",
+        "story": "revisions",
+        "status": "draft"
+      },
+      {
+        "n": [
+          "MARK.16.8:16"
+        ],
+        "o": [
+          "marianus:551120",
+          "marianus:551121",
+          "marianus:551122"
+        ],
+        "t": "sound",
+        "text": "The same words, \"they were afraid\" with \"for\" in the middle. Today's text writes the verb, бо and сѧ as one word. It also writes ѧ for ꙗ, and ꙋ for the nasal ѫ.",
+        "story": "sounds",
+        "status": "draft"
+      }
+    ]
+  }
+}
