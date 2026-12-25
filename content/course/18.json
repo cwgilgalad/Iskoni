@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 18,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "\"…while they communed together and reasoned, Jesus himself drew near…\" Two people do one thing, and someone else does the other. The old text puts the first part in the dative: the ones who act, and the participle that goes with them. This is called the **dative absolute**."
@@ -187,7 +187,23 @@
           "Verse 15 has и before самъ исоусъ, as the Greek has καὶ. English leaves it out."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §197 (the dative absolute: what it is, and that it stands for the Greek genitive absolute) (azbyka.ru)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms) (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119, and § 92, pp. 131-133 (the endings of the verb; the simple and the other aorists) (archive.org, full text)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 94-96, pp. 134-135 (the imperfect) (archive.org, full text)",
+        "Елкина, Старославянский язык (1960), §§ 147-149, pp. 177-185 (formation and use of the active participles) (full text)",
+        "The data: the Marianus, Zographensis and Psalterium Sinaiticum, every aorist and imperfect of the third person dual (85 of 109 aorists have -сте, one -ета; 28 of 34 imperfects -шете), and every dative of the participles in the table",
+        "The data: Luke 24:13-16, 24:18-19, 24:23, 24:32-34, Mark 6:54, Mark 14:17, Luke 15:20 and Matthew 5:42 (Marianus), the words named, their tags and the Greek of the verses",
+        "King James Version (ebible.org text), Luke 24:13-34, Mark 6:54, Mark 14:17, Luke 15:20, Matthew 5:42"
+      ],
+      "date": "2026-12-24",
+      "hash": "4a70eda962d37ba4"
+    }
   },
   "guide": [
     {

@@ -1043,7 +1043,17 @@
       "t": "sound",
       "text": "The same name, Jerusalem, written short in both texts. The dictionary form of the old word has ѥ, a letter for ye, which today's text does not use: it writes е.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the dictionary form of the name, lemma La7b70369c4, has the letter; the names at Luke 24:13, 24:18, 24:33 and 24:52 stand short in Marianus and in today's text; no word of today's text has the letter",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §2 (the alphabet, which has no such letter) (azbyka.ru)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 3, pp. 6-8 (the letters) (archive.org, full text)"
+        ],
+        "date": "2026-12-24",
+        "hash": "956f151a052f07c6"
+      }
     },
     "tsyend": {
       "t": "sound",
@@ -1082,45 +1092,122 @@
       "text": "Two small words that carry the story on. The old же is \"and\" or \"but\". Today's ᲂу҆̀бо is \"then, therefore\", like the Greek οὖν.",
       "more": "The old translation knows оубо too, but where the Greek has οὖν it has же more often.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: where the Greek of the Gospels has οὖν, the old texts have же 178 times and оубо 104 times",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §116, items 4 and 5 (the conjunctions оубо, \"therefore\", for the Greek οὖν, and же) (azbyka.ru)"
+        ],
+        "date": "2026-12-24",
+        "hash": "b7e2233cc52eba66"
+      }
     },
     "wemy": {
       "t": "forms",
       "text": "The same form, \"we\" in the present. The old ending is -мъ or -мь, and today's is -мы.",
       "more": "With these two verbs, \"to be\" and \"to know\", the old form for \"I\" can end in the same way, so есмъ is \"I am\" and \"we are\". Today's text keeps them apart: є҆́смь is \"I am\", and є҆смы̀ is \"we are\".",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 140-141 (the verbs \"to be\" and \"to know\") (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §81 and §103 (the present of \"to be\" and of \"to know\") (azbyka.ru)",
+          "The data: есмъ 80 times \"I am\" and 8 times \"we are\"; вѣмь and вѣмъ 24 times \"I know\" and 22 times \"we know\"",
+          "The data: today's text has its words for \"I am\" 101 times and \"we are\" 7 times, \"I know\" 29 times and \"we know\" 20 times, always apart"
+        ],
+        "date": "2026-12-24",
+        "hash": "5cebb027a0b1b07e"
+      }
     },
     "aat": {
       "t": "sound",
       "text": "The same form. In the old one the vowels of -ае- have become alike: -аа-. Today's has -ае-.",
       "more": "Both spellings, -аатъ and -аетъ, are common in the old manuscripts.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 133 (аѥ run together into аа, very often in the 3rd person singular in Marianus) (archive.org, full text)",
+          "The data: over all old texts 156 verb forms in -аатъ and 117 in -аетъ or -аѥтъ"
+        ],
+        "date": "2026-12-24",
+        "hash": "193df70bd7133227"
+      }
     },
     "parents": {
       "t": "sound",
       "text": "The same form, \"the parents\", in the dual: there are two of them. Today's text writes the last letter ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. родитель (dual: the parents), p. 328 (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 2 and § 3, pp. 5-8 (the Glagolitic letter for yat and ya) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §36 (the dual of masculine nouns) and §2, item 10 (azbyka.ru)",
+          "The data: the old words and today's words for the parents at John 9:18, 9:20, 9:22 and 9:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "a162bdde099ac14d"
+      }
     },
     "clay": {
       "t": "sound",
       "text": "The same word, \"clay\". The old text has the short vowel ь twice. Today's has е for the first, and ї for the second.",
       "more": "The old manuscripts also write it with е in the stem, and with и before the ending.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), p. 36 (the word with ь in Zographensis and with е in Marianus) (archive.org, full text)",
+          "Срезневский, Материалы для словаря древнерусского языка, s.v. брьниѥ, брениѥ (archive.org, full text)",
+          "The data: брьнье at John 9:11, 9:14 and 9:15, брение and бръньемь at John 9:6"
+        ],
+        "date": "2026-12-24",
+        "hash": "5bd866d58fd69265"
+      }
     },
     "isee": {
       "t": "sound",
       "text": "The same form, \"I see\". The old text has -жд-, as in the south of the Slavic lands. Today's has -ж-, as in the east. Today's ꙋ is what became of the nasal ѫ.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Елкина, Старославянский язык (1960), § 70, pp. 87-88 (d with j: жд in Old Slavonic, ж in Russian) (full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 30, 2, p. 52 (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, item 10 (ꙋ for the old ѫ) (azbyka.ru)",
+          "The data: the old verb form 6 times (John 9:25 among them) and today's 6 times"
+        ],
+        "date": "2026-12-24",
+        "hash": "64cbe497c6ee6bcc"
+      }
     },
     "rekosta": {
       "t": "forms",
       "text": "The same form, the aorist, \"they two said\". The old one has the long vowel ѣ, and loses the к of the stem before -сте. Today's keeps рек- and adds -оста.",
       "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 107, p. 142 (рѣсте beside рѣхъ and рѣшѧ) (archive.org, full text)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §86 (-оста, and both kinds of aorist of this verb) (azbyka.ru)",
+          "The data: the old form 16 times; today's form in -оста 6 times"
+        ],
+        "date": "2026-12-24",
+        "hash": "3b8f33d0e36143ac"
+      }
+    },
+    "vem": {
+      "t": "sound",
+      "text": "The same form, \"I know\". Today's text writes its ending -мъ. The old manuscripts write -мь, and often -мъ too.",
+      "story": "sounds",
       "status": "draft"
     }
   }

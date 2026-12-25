@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 19,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "\"…which is by interpretation, Sent.\" Verse 7 explains the name Siloam with one word, посъланъ. The participles of Chapter 17 say what someone does. This one says what is done to someone: he is sent, and someone else does the sending. It is called the **passive participle**."
@@ -240,7 +240,25 @@
           "видѣли in verse 8 and съложили in verse 22 are participles of another kind, with -л-. With бѣахѫ, \"were\", they say \"had seen\" and \"had agreed\". They come in Chapter 21."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+        "Елкина, Старославянский язык (1960), § 151, pp. 186-188 (the present passive participles in -м-) (full text)",
+        "Елкина, Старославянский язык (1960), § 152, pp. 188-190 (the past passive participles) (full text)",
+        "Krause and Slocum, Old Church Slavonic Online, Lesson 7, §31.2 and §32 (the past and the present passive participle) (lrc.la.utexas.edu)",
+        "Krause and Slocum, Old Church Slavonic Online, Lesson 7, §35.1 (these participles with \"to be\") (lrc.la.utexas.edu)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, §§99-101 (the passive participles, and who does it: отъ with the genitive, or the instrumental) (azbyka.ru)",
+        "Krause and Slocum, Old Church Slavonic Online, Lesson 2, the note on the agent with a passive (lrc.la.utexas.edu)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms) (archive.org, full text)",
+        "The data: all the old texts, 614 past passive forms of 187 verbs beside 116 present ones of 41 verbs, 31 of these from the verb \"to call\"; the forms of the five verbs of the two tables, with no masculine singular of видимъ and no masculine plural of видѣнъ",
+        "The data: John 9:2, 9:4, 9:7, 9:8, 9:10, 9:11, 9:18-20, 9:22 and 9:32, the old words the lesson names (Marianus) and their tags; John 1:6 in Zographensis; Matthew 10:22 in Marianus",
+        "King James Version (ebible.org text), John 9:4, 9:7, 9:8, 9:11, 9:18, 9:22, 9:32, John 1:6 and Matthew 10:22"
+      ],
+      "date": "2026-12-24",
+      "hash": "ee9595810bf764e2"
+    }
   },
   "guide": [
     {
@@ -253,7 +271,18 @@
         "marianus:760228"
       ],
       "why": "посъланъ is \"sent\", the past passive participle of посълати. It is nominative, singular and masculine, like the Greek ἀπεσταλμένος: \"one who was sent\". Verse 4 has the same verb in the active, посълавъшааго, where Jesus speaks of \"him that sent me\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "The data: John 9:7, old word 760228 (Marianus), its tag and the Greek of the verse",
+          "The data: John 9:4, old word 612206 (Marianus), the active participle of the same verb",
+          "King James Version (ebible.org text), John 9:4 and 9:7"
+        ],
+        "date": "2026-12-24",
+        "hash": "3fdbba80a7459101"
+      }
     }
   ],
   "forms": [
@@ -318,7 +347,7 @@
     {
       "id": "find-passive",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And ye shall be hated of all men for my name's sake: but he that endureth to the end shall be saved.\" Tap the two passive participles.",
       "show": {
         "c": "MATT 10",
@@ -336,12 +365,23 @@
           "why": "This one is active: \"he that endureth\" does the enduring. It is a long participle that stands as a noun."
         }
       ],
-      "other": "Look for a participle in -м- and one in -н-."
+      "other": "Look for a participle in -м- and one in -н-.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), § 151, pp. 186-188 (the present passive participles in -м-) (full text)",
+          "The data: Matthew 10:22, old words 567499, 567505 and 567510 (Marianus), their tags and the two forms of \"to be\"",
+          "King James Version (ebible.org text), Matthew 10:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "b5b7b031997f854c"
+      }
     },
     {
       "id": "type-saved",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Saved\" is съпасенъ when it is said of a man. Write it as it is said of a woman.",
       "about": {
         "l": "Leaf914fe1c",
@@ -367,12 +407,22 @@
           "why": "That is said of one man."
         }
       ],
-      "other": "Change the last letter of съпасенъ."
+      "other": "Change the last letter of съпасенъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "Елкина, Старославянский язык (1960), § 152, pp. 188-190 (the past passive participles) (full text)",
+          "The data: the Gospels, съпасена 10 times as the feminine nominative singular, съпасени of many, съпасенъ of one man"
+        ],
+        "date": "2026-12-24",
+        "hash": "18ffaa0e18b4e19a"
+      }
     },
     {
       "id": "type-condemned",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"To condemn\" is осѫдити. Write \"condemned\", said of one man.",
       "about": {
         "l": "Le1ea10117f",
@@ -398,7 +448,18 @@
           "why": "That is \"handed over\", from прѣдати."
         }
       ],
-      "other": "Put -енъ in place of -ити, and change the д."
+      "other": "Put -енъ in place of -ити, and change the д.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 30, 2, p. 52 (d with j gives жд) (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. осѫждати, осѫдити, p. 312 (archive.org, full text)",
+          "The data: the Gospels, осѫжденъ 5 times (John 3:18 and 16:11 among them), осѫдити once"
+        ],
+        "date": "2026-12-24",
+        "hash": "89ae34acefaf43b8"
+      }
     },
     {
       "id": "grammar-called",
@@ -424,7 +485,7 @@
             "mood": "participle"
           },
           "right": true,
-          "why": "-м- is the mark of the present passive participle: \"the one being called\". It goes with \"one\", the one who went."
+          "why": "-м- is the mark of the present passive participle: \"the one being called\". It goes with Judas, июда, the one who went."
         },
         {
           "text": "Past participle, nominative singular masculine",
@@ -453,7 +514,7 @@
     {
       "id": "grammar-doeth",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"For every one that doeth evil hateth the light…\" What form is дѣлаѩи?",
       "show": {
         "c": "JOHN 3",
@@ -498,12 +559,23 @@
           },
           "why": "The past participle of this verb would have -в-, as посълавъ, \"having sent\", has."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms) (archive.org, full text)",
+          "The data: John 3:20, old word 606430 (Marianus) and its tag",
+          "King James Version (ebible.org text), John 3:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "db75680af05faefe"
+      }
     },
     {
       "id": "choose-sent-me",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…I am not come of myself, but he that sent me is true…\" What do the words посълавꙑи мѧ mean?",
       "show": {
         "c": "JOHN 7",
@@ -528,12 +600,23 @@
           "text": "The one I sent",
           "why": "мѧ is \"me\", the object. \"I\" would be азъ, and the one who sends is another."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms) (archive.org, full text)",
+          "The data: John 7:28, old words 610513 and 610514 (Marianus), their tags and the Greek of the verse",
+          "King James Version (ebible.org text), John 7:28"
+        ],
+        "date": "2026-12-24",
+        "hash": "83eeab100b23db4c"
+      }
     },
     {
       "id": "greek-sent",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And they which were sent were of the Pharisees.\" Which Greek word does посълании answer?",
       "show": {
         "c": "JOHN 1",
@@ -557,12 +640,22 @@
           "text": "Φαρισαίων",
           "why": "That is \"Pharisees\". They are the ones the men came from."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "The data: John 1:24, old words 605030, 605031 and 605033 (Marianus), their tags and the Greek words they answer",
+          "King James Version (ebible.org text), John 1:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "1d77069cbbb5fc89"
+      }
     },
     {
       "id": "translate-called",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. The verse has two passive participles, and the second stands as a noun.",
       "show": {
         "c": "MATT 22",
@@ -570,14 +663,25 @@
         "ms": "marianus"
       },
       "model": "For many are called, but few are chosen.",
-      "why": "зъвани is \"called\", with сѫтъ, \"are\". изъбранꙑхъ is genitive, because мало, \"few\", takes the genitive: word for word, \"few of the chosen\"."
+      "why": "зъвани is \"called\", with сѫтъ, \"are\". изъбранꙑхъ is genitive, because мало, \"few\", takes the genitive: word for word, \"few of the chosen\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "Krause and Slocum, Old Church Slavonic Online, Lesson 7, §34 (мало with the genitive) (lrc.la.utexas.edu)",
+          "The data: Matthew 22:14, the old words (Marianus), with 576172 and 576176, their tags and the Greek of the verse",
+          "King James Version (ebible.org text), Matthew 22:14"
+        ],
+        "date": "2026-12-24",
+        "hash": "850b2ea41965e36e"
+      }
     }
   ],
   "check": [
     {
       "id": "check-blind",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What was the matter with the man, by the word слѣпа?",
       "show": {
         "c": "JOHN 9",
@@ -604,12 +708,24 @@
           "text": "He was deaf",
           "why": "\"Deaf\" is глоухъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. слѣпъ, p. 332 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. хромъ, p. 346 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. глоухъ, p. 279 (archive.org, full text)",
+          "The data: John 9:1, old word 612157 (Marianus), its tag and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:1"
+        ],
+        "date": "2026-12-24",
+        "hash": "519bfc04f83c0a7f"
+      }
     },
     {
       "id": "check-clay",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did Jesus make, by the word брение?",
       "show": {
         "c": "JOHN 9",
@@ -636,12 +752,23 @@
           "text": "A pool",
           "why": "The pool is кѫпѣль, in verse 7."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. брьниѥ, p. 269 (archive.org, full text)",
+          "The data: John 9:6, old word 612238 (Marianus), its tag and the Greek of the verse",
+          "The data: John 9:7 and 9:11, the word for the pool",
+          "King James Version (ebible.org text), John 9:6-7"
+        ],
+        "date": "2026-12-24",
+        "hash": "2bf0b46650d49ef6"
+      }
     },
     {
       "id": "check-sent",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…which is by interpretation, Sent.\" What form is посъланъ?",
       "show": {
         "c": "JOHN 9",
@@ -684,12 +811,24 @@
           },
           "why": "\"To send\" is посълати."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119, and § 92, pp. 131-133 (the endings of the verb; the aorist) (archive.org, full text)",
+          "The data: John 9:7, old word 760228 (Marianus), its tag and the Greek of the verse",
+          "The data: the Gospels, посъла as the aorist and посълати as the infinitive",
+          "King James Version (ebible.org text), John 9:7"
+        ],
+        "date": "2026-12-24",
+        "hash": "c54a4117655105b6"
+      }
     },
     {
       "id": "check-neighbours",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Who spoke, by the word сѫсѣди?",
       "show": {
         "c": "JOHN 9",
@@ -716,12 +855,24 @@
           "text": "The disciples",
           "why": "\"Disciples\" is оученици, in verse 2."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. сѫсѣдъ, p. 338 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. родитель, p. 328 (archive.org, full text)",
+          "The data: John 9:8, old word 612272 (Marianus), its tag and the Greek of the verse",
+          "The data: John 9:2 and 9:20, the words for the disciples and for the parents",
+          "King James Version (ebible.org text), John 9:2, 9:8 and 9:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "a49ed19ea314246c"
+      }
     },
     {
       "id": "check-begging",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Is not this he that sat and begged?\" What form is просѧ?",
       "show": {
         "c": "JOHN 9",
@@ -768,12 +919,24 @@
           },
           "why": "A past participle would end in -ъ, -въ or -ь here, as видѣвъ, \"having seen\", does."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the declension of the active participles) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 86-87, pp. 117-119, and § 92, pp. 131-133 (the endings of the verb; the aorist) (archive.org, full text)",
+          "The data: John 9:8, old word 612292 (Marianus), its tag, and the long form beside it",
+          "King James Version (ebible.org text), John 9:8"
+        ],
+        "date": "2026-12-24",
+        "hash": "61a385d0531c09d7"
+      }
     },
     {
       "id": "check-keepeth",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What do some say this man does not do, by the word хранитъ?",
       "show": {
         "c": "JOHN 9",
@@ -800,12 +963,22 @@
           "text": "Come from God",
           "why": "They do say that, but with нѣстъ, \"is not\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. хранити, p. 345 (archive.org, full text)",
+          "The data: John 9:16, old word 612426 (Marianus), its tag, the word не before it and the words of the others in the verse",
+          "King James Version (ebible.org text), John 9:16"
+        ],
+        "date": "2026-12-24",
+        "hash": "280b5b96762509e0"
+      }
     },
     {
       "id": "check-sight",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…the parents of him that had received his sight.\" What form is прозьрѣвъшааго?",
       "show": {
         "c": "JOHN 9",
@@ -853,12 +1026,23 @@
           },
           "why": "The present one has -шт-, not -въш-."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 97, pp. 135-136 (the past active participle) (archive.org, full text)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 81-82, pp. 102-108 (the long forms) (archive.org, full text)",
+          "The data: John 9:18, old word 612486 (Marianus), its tag and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:18"
+        ],
+        "date": "2026-12-24",
+        "hash": "3ddf5084cd533b7f"
+      }
     },
     {
       "id": "check-age",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What do the parents say of their son, by the word въздрастъ?",
       "show": {
         "c": "JOHN 9",
@@ -885,12 +1069,23 @@
           "text": "He is a sinner",
           "why": "That is грѣшьникъ. The parents don't say it."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. въздрастъ, p. 275 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. грѣшьникъ, p. 281 (archive.org, full text)",
+          "The data: John 9:21, old word 612552 (Marianus), the verb \"has\" after it and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "ffd104299bc18bef"
+      }
     },
     {
       "id": "check-putout",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What would happen to anyone who confessed Christ, by the words отълѫченъ … бѫдетъ?",
       "show": {
         "c": "JOHN 9",
@@ -917,12 +1112,22 @@
           "text": "He had been put out",
           "why": "бѫдетъ is \"shall be\", not \"was\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "The data: John 9:22, old word 612584 and 612587 (Marianus), their tags and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "25a4a445ca02586f"
+      }
     },
     {
       "id": "check-again",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How many times had they now called the man, by the word въторицеѭ?",
       "show": {
         "c": "JOHN 9",
@@ -949,12 +1154,24 @@
           "text": "One",
           "why": "\"First\" is пръвꙑ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. въторицеѭ, p. 277 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. третии, p. 340 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. прьвъ, p. 322 (archive.org, full text)",
+          "The data: John 9:24, old word 612603 (Marianus), its tag and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "115358922ad61c60"
+      }
     },
     {
       "id": "check-marvellous",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does the man call it, by the word дивъно?",
       "show": {
         "c": "JOHN 9",
@@ -981,12 +1198,23 @@
           "text": "A hidden thing",
           "why": "He is surprised. The word says nothing of hiding."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch (1922), Glossar s.v. дивьнъ, p. 283 (archive.org, full text)",
+          "Leskien, Handbuch (1922), Glossar s.v. грѣшьнъ, p. 281 (archive.org, full text)",
+          "The data: John 9:30, old word 612721 (Marianus), its tag, and the word for sinful in verse 24",
+          "King James Version (ebible.org text), John 9:30"
+        ],
+        "date": "2026-12-24",
+        "hash": "509eb8b5d754799e"
+      }
     },
     {
       "id": "check-heard",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Since the world began was it not heard…\" What form is слꙑшано?",
       "show": {
         "c": "JOHN 9",
@@ -1033,7 +1261,18 @@
           },
           "why": "\"He heard\" is слꙑша."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), § 99, pp. 136-137 (the past passive participle: -нъ, -енъ, -тъ) (archive.org, full text)",
+          "The data: John 9:32, old word 612761 (Marianus), its tag and the Greek of the verse",
+          "The data: the Gospels, слꙑша as the aorist, John 9:35 among other places",
+          "King James Version (ebible.org text), John 9:32"
+        ],
+        "date": "2026-12-24",
+        "hash": "1ea6f51884205609"
+      }
     }
   ]
 }

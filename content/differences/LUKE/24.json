@@ -214,7 +214,18 @@
           "marianus:604138"
         ],
         "is": "ye",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the dictionary form of the name, lemma La7b70369c4, has the letter; the names at Luke 24:13, 24:18, 24:33 and 24:52 stand short in Marianus and in today's text; no word of today's text has the letter",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2 (the alphabet, which has no such letter) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 3, pp. 6-8 (the letters) (archive.org, full text)",
+            "The data: Luke 24:13, old word 604138 (Marianus) written short, beside today's word 17, LUKE.24.13:17"
+          ],
+          "date": "2026-12-24",
+          "hash": "e9742add16d87c11"
+        }
       },
       {
         "n": [
@@ -334,7 +345,18 @@
         "t": "forms",
         "text": "The same participle, \"which had happened\", in the locative plural. The old long ending has two vowels, -иихъ, and today's one, -ихъ. Today's text also leaves out the ь, and writes сѧ together with the word.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92, and §§ 81-82, pp. 102-108 (the participle, and its long forms, locative plural -иихъ) (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §98 (the long forms of the participles) (azbyka.ru)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §§110-111 (prepositions and their cases) (azbyka.ru)",
+            "The data: Luke 24:14, old words 604154 and 604155 (Marianus), tagged locative plural after \"about\", beside today's word 9"
+          ],
+          "date": "2026-12-24",
+          "hash": "dc71baf7fb009774"
+        }
       }
     ],
     "LUKE 24.15": [
@@ -461,7 +483,17 @@
         "t": "words",
         "text": "Two verbs for \"reasoning\" together, both participles in the dative of two. Both have \"with\", съ- and со-, and сѧ at the end, but the verbs are not the same. Today's is \"to question\". The Greek is συζητεῖν, \"to seek together\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Miklosich, Lexicon palaeoslovenico-graeco-latinum (1862-1865), s.v. сътѧзати and въпрашати (archive.org, full text)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), §§ 69-70, pp. 87-92 (the participle in the dual) (archive.org, full text)",
+            "The data: Luke 24:15, old words 604162 and 604163 (Marianus), dative dual, beside today's word 6, and the Greek of the verse"
+          ],
+          "date": "2026-12-24",
+          "hash": "a40eb67ff7b4e968"
+        }
       },
       {
         "n": [
@@ -829,7 +861,18 @@
           "marianus:604224"
         ],
         "is": "ye",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the dictionary form of the name, lemma La7b70369c4, has the letter; the names at Luke 24:13, 24:18, 24:33 and 24:52 stand short in Marianus and in today's text; no word of today's text has the letter",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2 (the alphabet, which has no such letter) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 3, pp. 6-8 (the letters) (archive.org, full text)",
+            "The data: Luke 24:18, the old name (Marianus) written short, beside today's word 16, LUKE.24.18:16"
+          ],
+          "date": "2026-12-24",
+          "hash": "362e925f4de77cb0"
+        }
       },
       {
         "n": [
@@ -3857,7 +3900,18 @@
           "marianus:604520"
         ],
         "is": "ye",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: the dictionary form of the name, lemma La7b70369c4, has the letter; the names at Luke 24:13, 24:18, 24:33 and 24:52 stand short in Marianus and in today's text; no word of today's text has the letter",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2 (the alphabet, which has no such letter) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 3, pp. 6-8 (the letters) (archive.org, full text)",
+            "The data: Luke 24:33, old word 604520 (Marianus) written short, beside today's word 8, LUKE.24.33:8"
+          ],
+          "date": "2026-12-24",
+          "hash": "66109e40d059b520"
+        }
       },
       {
         "n": [
@@ -3917,7 +3971,17 @@
         "t": "forms",
         "text": "The same number, \"eleven\", word for word \"one on ten\". The edition of the old text prints three words, with \"one\" in the genitive, единого. Today's text writes one word, and its first part stays unchanged here.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §64 (eleven: the first part seldom changes, and it does at Mark 16:14 and Luke 24:9) (azbyka.ru)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), § 74, p. 94 (the numbers from 11 to 19: one of the words of the number, на, and десѧте) (archive.org, full text)",
+            "The data: Luke 24:33, old words 604526, 604527 and 604528 (Marianus), the first tagged genitive, beside today's word 12"
+          ],
+          "date": "2026-12-24",
+          "hash": "06ec9829fc913abc"
+        }
       }
     ],
     "LUKE 24.34": [
@@ -4034,7 +4098,17 @@
         "t": "forms",
         "text": "The same words, \"in truth\", that is, \"indeed\". The edition of the old text prints two words, and today's text has one, with о for ъ, ꙋ for ѫ, and two н for one. The old text puts them first, and today's after ꙗ҆́кѡ, \"that\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "Leskien, Handbuch (1922), Glossar s.v. истина, p. 292 (archive.org, full text)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, §2, item 10 (what today's text writes for the old nasal letters) and §109 (the spelling of adverbs) (azbyka.ru)",
+            "The data: Luke 24:34, old words 604537 and 604538 (Marianus), the first two after the participle, beside today's word 3, and the Greek of the verse"
+          ],
+          "date": "2026-12-24",
+          "hash": "ff0dda8caa1ed55f"
+        }
       },
       {
         "n": [

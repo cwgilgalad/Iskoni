@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "open": 17,
+  "open": 18,
   "parts": [{"n": 1, "title": "Letters and sounds"}, {"n": 2, "title": "Nouns and prayer"}, {"n": 3, "title": "Verbs and the Gospel story"}, {"n": 4, "title": "Psalms and longer sentences"}],
   "chapters": [
     {"n": 1, "part": 1, "title": "The alphabet: letters, names and sounds, both the old and the church pronunciation", "readings": [{"chapter": "LUKE 18", "from": 13, "to": 13, "ms": "marianus", "name": "\"God be merciful to me a sinner\", sounded out"}], "church": "Root of the Jesus Prayer"},

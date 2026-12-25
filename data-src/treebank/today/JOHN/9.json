@@ -112,7 +112,17 @@
           "m": "-s---ng--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §86 (the aorist); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:1, today's word 2, JOHN.9.1:2, nominative long form with the verb after it, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:1"
+        ],
+        "date": "2026-12-24",
+        "hash": "53cd35530bb4b761"
+      }
     },
     "JOHN 9.2": {
       "pairs": [
@@ -358,7 +368,17 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §86 (the aorist); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:2, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:2"
+        ],
+        "date": "2026-12-24",
+        "hash": "3d7e1922856d8072"
+      }
     },
     "JOHN 9.3": {
       "pairs": [
@@ -576,7 +596,17 @@
           "m": "3s---ml--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:3, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:3"
+        ],
+        "date": "2026-12-24",
+        "hash": "6fa4e5efd3399efe"
+      }
     },
     "JOHN 9.4": {
       "pairs": [
@@ -800,7 +830,17 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:4, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:4"
+        ],
+        "date": "2026-12-24",
+        "hash": "d691db21f84fef01"
+      }
     },
     "JOHN 9.5": {
       "pairs": [
@@ -905,7 +945,17 @@
           "m": "-s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §80 (the endings of the present) (azbyka.ru)",
+          "The data: John 9:5, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:5"
+        ],
+        "date": "2026-12-24",
+        "hash": "fb90da14f0cff167"
+      }
     },
     "JOHN 9.6": {
       "pairs": [
@@ -1127,7 +1177,17 @@
           "m": "-s---mdpwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §48 (the other pronouns); §86 (the aorist); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:6, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:6"
+        ],
+        "date": "2026-12-24",
+        "hash": "edc0edb5c8ae4e53"
+      }
     },
     "JOHN 9.7": {
       "pairs": [
@@ -1389,7 +1449,17 @@
           "m": "-sppamn-si"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §93 (the imperative); §§95-98 (the active participles); §§99-100 (the passive participles) (azbyka.ru)",
+          "The data: John 9:7, today's word 8, JOHN.9.7:8, feminine locative of the possessive adjective, and word 13, JOHN.9.7:13, the adverb, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:7"
+        ],
+        "date": "2026-12-24",
+        "hash": "3d3eb38c382722e9"
+      }
     },
     "JOHN 9.8": {
       "pairs": [
@@ -1662,7 +1732,17 @@
           "m": "-sppamn-wi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §87 (the imperfect); §§88-91 (the forms in -лъ); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:8, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:8"
+        ],
+        "date": "2026-12-24",
+        "hash": "c9c5cb0060c995bf"
+      }
     },
     "JOHN 9.9": {
       "pairs": [
@@ -1871,7 +1951,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:9, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:9"
+        ],
+        "date": "2026-12-24",
+        "hash": "7be3238906f9e3dc"
+      }
     },
     "JOHN 9.10": {
       "pairs": [
@@ -1977,7 +2067,17 @@
           "m": "-d---nn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §86 (the aorist); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:10, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:10"
+        ],
+        "date": "2026-12-24",
+        "hash": "12221e806599b012"
+      }
     },
     "JOHN 9.11": {
       "pairs": [
@@ -2364,7 +2464,17 @@
           "m": "1saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §86 (the aorist); §93 (the imperative); §§95-98 (the active participles); §§99-100 (the passive participles) (azbyka.ru)",
+          "The data: John 9:11, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:11"
+        ],
+        "date": "2026-12-24",
+        "hash": "ac9a5f3982ed0af5"
+      }
     },
     "JOHN 9.12": {
       "pairs": [
@@ -2497,7 +2607,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:12, today's word 2, JOHN.9.12:2, tagged as the old text's word \"then\", and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:12"
+        ],
+        "date": "2026-12-24",
+        "hash": "f9f8bb2a2f29a6bf"
+      }
     },
     "JOHN 9.13": {
       "pairs": [
@@ -2628,7 +2748,17 @@
           "m": "-s---mnpsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §86 (the aorist); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:13, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:13"
+        ],
+        "date": "2026-12-24",
+        "hash": "2aaacd100f9f80e9"
+      }
     },
     "JOHN 9.14": {
       "pairs": [
@@ -2789,7 +2919,17 @@
           "m": "-d---na--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §86 (the aorist); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:14, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:14"
+        ],
+        "date": "2026-12-24",
+        "hash": "be1e6615ade85096"
+      }
     },
     "JOHN 9.15": {
       "pairs": [
@@ -3089,7 +3229,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:15, today's words 2 and 5, JOHN.9.15:2 and :5 (\"also\"), and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:15"
+        ],
+        "date": "2026-12-24",
+        "hash": "2212bc6c246a72b3"
+      }
     },
     "JOHN 9.16": {
       "pairs": [
@@ -3488,7 +3638,17 @@
           "m": "3p---ml--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:16, today's words 2 and 5, JOHN.9.16:2 and :5 (\"certain ones\"), and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:16"
+        ],
+        "date": "2026-12-24",
+        "hash": "62a399e0e4d8eaf8"
+      }
     },
     "JOHN 9.17": {
       "pairs": [
@@ -3759,7 +3919,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:17, today's words 1 and 2, JOHN.9.17:1 (the imperfect of \"to say\") and :2, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:17"
+        ],
+        "date": "2026-12-24",
+        "hash": "c02065a6ed944870"
+      }
     },
     "JOHN 9.18": {
       "pairs": [
@@ -4004,7 +4174,17 @@
           "m": "-supamg-wi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §86 (the aorist); §87 (the imperfect); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:18, today's word 3, JOHN.9.18:3, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:18"
+        ],
+        "date": "2026-12-24",
+        "hash": "19425e86f6b92faa"
+      }
     },
     "JOHN 9.19": {
       "pairs": [
@@ -4278,7 +4458,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:19, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:19"
+        ],
+        "date": "2026-12-24",
+        "hash": "51b15cf6c6d9d900"
+      }
     },
     "JOHN 9.20": {
       "pairs": [
@@ -4524,7 +4714,17 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:20, today's word 8, JOHN.9.20:8, plural beside the old dual, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:20"
+        ],
+        "date": "2026-12-24",
+        "hash": "2d3fe6e2924b6d24"
+      }
     },
     "JOHN 9.21": {
       "pairs": [
@@ -4865,7 +5065,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §93 (the imperative) (azbyka.ru)",
+          "The data: John 9:21, today's words 6 and 14, JOHN.9.21:6 and :14, plural beside the old dual, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:21"
+        ],
+        "date": "2026-12-24",
+        "hash": "2fd8a23ce2470db6"
+      }
     },
     "JOHN 9.22": {
       "pairs": [
@@ -5178,7 +5388,17 @@
           "m": "3sfia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §81 (the future of \"to be\"); §86 (the aorist); §87 (the imperfect); §§88-91 (the forms in -лъ); §§99-100 (the passive participles) (azbyka.ru)",
+          "The data: John 9:22, today's words 7 and 12, JOHN.9.22:7 and :12 (the people named, as the old noun), and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:22"
+        ],
+        "date": "2026-12-24",
+        "hash": "b8ee7eb230e49e59"
+      }
     },
     "JOHN 9.23": {
       "pairs": [
@@ -5325,7 +5545,17 @@
           "m": "2ppma----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §93 (the imperative) (azbyka.ru)",
+          "The data: John 9:23, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:23"
+        ],
+        "date": "2026-12-24",
+        "hash": "aef3c53e9276cbc7"
+      }
     },
     "JOHN 9.24": {
       "pairs": [
@@ -5612,7 +5842,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §87 (the imperfect); §93 (the imperative) (azbyka.ru)",
+          "The data: John 9:24, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:24"
+        ],
+        "date": "2026-12-24",
+        "hash": "e5565538c08b96a0"
+      }
     },
     "JOHN 9.25": {
       "pairs": [
@@ -5871,7 +6111,17 @@
           "m": "1spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §87 (the imperfect) (azbyka.ru)",
+          "The data: John 9:25, today's word 2, JOHN.9.25:2, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:25"
+        ],
+        "date": "2026-12-24",
+        "hash": "69b92f92f71ab399"
+      }
     },
     "JOHN 9.26": {
       "pairs": [
@@ -6032,7 +6282,17 @@
           "m": "2d---na--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:26, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:26"
+        ],
+        "date": "2026-12-24",
+        "hash": "370ca780067616e4"
+      }
     },
     "JOHN 9.27": {
       "pairs": [
@@ -6295,7 +6555,17 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:27, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:27"
+        ],
+        "date": "2026-12-24",
+        "hash": "aa6691c752b88089"
+      }
     },
     "JOHN 9.28": {
       "pairs": [
@@ -6524,7 +6794,17 @@
           "m": "-p---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:28, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:28"
+        ],
+        "date": "2026-12-24",
+        "hash": "8c6d23868214b7c0"
+      }
     },
     "JOHN 9.29": {
       "pairs": [
@@ -6699,7 +6979,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:29, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:29"
+        ],
+        "date": "2026-12-24",
+        "hash": "62a4aa06c0634196"
+      }
     },
     "JOHN 9.30": {
       "pairs": [
@@ -6986,7 +7276,17 @@
           "m": "1d---na--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:30, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:30"
+        ],
+        "date": "2026-12-24",
+        "hash": "917d8c3f88cab56f"
+      }
     },
     "JOHN 9.31": {
       "pairs": [
@@ -7245,7 +7545,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present) (azbyka.ru)",
+          "The data: John 9:31, today's word 16, JOHN.9.31:16, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:31"
+        ],
+        "date": "2026-12-24",
+        "hash": "46a90efcbf47fdc9"
+      }
     },
     "JOHN 9.32": {
       "pairs": [
@@ -7392,7 +7702,17 @@
           "m": "-suppmd-si"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §§99-100 (the passive participles) (azbyka.ru)",
+          "The data: John 9:32, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:32"
+        ],
+        "date": "2026-12-24",
+        "hash": "98ec4451c1e7f792"
+      }
     },
     "JOHN 9.33": {
       "pairs": [
@@ -7567,7 +7887,17 @@
           "m": "-s---ng--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §§88-91 (the forms in -лъ) (azbyka.ru)",
+          "The data: John 9:33, today's words 3 and 10, JOHN.9.33:3 and :10 (the aorist of \"to be\", which makes the conditional), and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:33"
+        ],
+        "date": "2026-12-24",
+        "hash": "4c7d1bc804a40336"
+      }
     },
     "JOHN 9.34": {
       "pairs": [
@@ -7841,7 +8171,17 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §§88-91 (the forms in -лъ) (azbyka.ru)",
+          "The data: John 9:34, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:34"
+        ],
+        "date": "2026-12-24",
+        "hash": "2358e12b63a41d60"
+      }
     },
     "JOHN 9.35": {
       "pairs": [
@@ -8086,7 +8426,17 @@
           "m": "-s---ogpsi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §80 (the endings of the present); §86 (the aorist); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:35, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:35"
+        ],
+        "date": "2026-12-24",
+        "hash": "37da2a9a9563062f"
+      }
     },
     "JOHN 9.36": {
       "pairs": [
@@ -8260,7 +8610,17 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:36, today's word 10, JOHN.9.36:10, one verb beside the old two words, and today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:36"
+        ],
+        "date": "2026-12-24",
+        "hash": "460a9c01be8fe01b"
+      }
     },
     "JOHN 9.37": {
       "pairs": [
@@ -8461,7 +8821,17 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist); §§88-91 (the forms in -лъ); §§95-98 (the active participles) (azbyka.ru)",
+          "The data: John 9:37, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:37"
+        ],
+        "date": "2026-12-24",
+        "hash": "24536c72edeeb9c1"
+      }
     },
     "JOHN 9.38": {
       "pairs": [
@@ -8581,7 +8951,17 @@
           "m": "3s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, §§33-36 (the cases of nouns); §47 (the personal pronouns); §48 (the other pronouns); §80 (the endings of the present); §86 (the aorist) (azbyka.ru)",
+          "The data: John 9:38, today's words, all of them, beside the old words they are paired with and the Greek of the verse",
+          "King James Version (ebible.org text), John 9:38"
+        ],
+        "date": "2026-12-24",
+        "hash": "449732e9c09b1534"
+      }
     }
   }
 }
