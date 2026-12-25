@@ -201,7 +201,16 @@
           "m": "3s---fg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:1, words 613708 to 613722, forms, lemmas, tags and Greek, beside today's words JOHN.11.1:1 to 14",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:1"
+        ],
+        "date": "2026-12-25",
+        "hash": "f1140d0e8b1315bc"
+      }
     },
     "JOHN 11.2": {
       "pairs": [
@@ -430,7 +439,16 @@
           "m": "3siia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:2, words 613724 to 613740, forms, lemmas, tags and Greek, beside today's words JOHN.11.2:1 to 16",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "5aa7729224878bf5"
+      }
     },
     "JOHN 11.3": {
       "pairs": [
@@ -598,7 +616,16 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:3, words 613742 to 613754, forms, lemmas, tags and Greek, beside today's words JOHN.11.3:1 to 11",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:3"
+        ],
+        "date": "2026-12-25",
+        "hash": "acdd9c481615361d"
+      }
     },
     "JOHN 11.4": {
       "pairs": [
@@ -870,7 +897,16 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:4, words 613756 to 613776, forms, lemmas, tags and Greek, beside today's words JOHN.11.4:1 to 19",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:4"
+        ],
+        "date": "2026-12-25",
+        "hash": "fe05202d19f4da35"
+      }
     },
     "JOHN 11.5": {
       "pairs": [
@@ -1003,7 +1039,16 @@
           "m": "-s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:5, words 613778 to 613786, forms, lemmas, tags and Greek, beside today's words JOHN.11.5:1 to 9",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:5"
+        ],
+        "date": "2026-12-25",
+        "hash": "e491ea10004b54f6"
+      }
     },
     "JOHN 11.6": {
       "pairs": [
@@ -1199,7 +1244,16 @@
           "m": "-d---ma--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:6, words 613788 to 613802, forms, lemmas, tags and Greek, beside today's words JOHN.11.6:1 to 13",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:6"
+        ],
+        "date": "2026-12-25",
+        "hash": "372dc14412de62b1"
+      }
     },
     "JOHN 11.7": {
       "pairs": [
@@ -1319,7 +1373,16 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:7, words 613804 to 613813, forms, lemmas, tags and Greek, beside today's words JOHN.11.7:1 to 8",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:7"
+        ],
+        "date": "2026-12-25",
+        "hash": "67360ecf7295b3a9"
+      }
     },
     "JOHN 11.8": {
       "pairs": [
@@ -1543,7 +1606,16 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:8, words 613815 to 613833, forms, lemmas, tags and Greek, beside today's words JOHN.11.8:1 to 15",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:8"
+        ],
+        "date": "2026-12-25",
+        "hash": "6ada26cebc0d69b2"
+      }
     },
     "JOHN 11.9": {
       "pairs": [
@@ -1860,7 +1932,16 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:9, words 613835 to 613861, forms, lemmas, tags and Greek, beside today's words JOHN.11.9:1 to 22",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:9"
+        ],
+        "date": "2026-12-25",
+        "hash": "7f804550c9318596"
+      }
     },
     "JOHN 11.10": {
       "pairs": [
@@ -2034,7 +2115,16 @@
           "m": "3s---ml--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:10, words 613863 to 613876, forms, lemmas, tags and Greek, beside today's words JOHN.11.10:1 to 12",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:10"
+        ],
+        "date": "2026-12-25",
+        "hash": "de2926f1437e8f0b"
+      }
     },
     "JOHN 11.11": {
       "pairs": [
@@ -2252,7 +2342,16 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:11, words 613878 to 613895, forms, lemmas, tags and Greek, beside today's words JOHN.11.11:1 to 15",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:11"
+        ],
+        "date": "2026-12-25",
+        "hash": "33b778ab14e572ff"
+      }
     },
     "JOHN 11.12": {
       "pairs": [
@@ -2385,7 +2484,16 @@
           "m": "3sfia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:12, words 613897 to 613907, forms, lemmas, tags and Greek, beside today's words JOHN.11.12:1 to 9",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:12"
+        ],
+        "date": "2026-12-25",
+        "hash": "aa3790eda46b98d5"
+      }
     },
     "JOHN 11.13": {
       "pairs": [
@@ -2588,7 +2696,16 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:13, words 613911 to 613923, forms, lemmas, tags and Greek, beside today's words JOHN.11.13:1 to 14",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:13"
+        ],
+        "date": "2026-12-25",
+        "hash": "0b5575608bd5dfaf"
+      }
     },
     "JOHN 11.14": {
       "pairs": [
@@ -2708,7 +2825,16 @@
           "m": "3saia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:14, words 613925 to 613934, forms, lemmas, tags and Greek, beside today's words JOHN.11.14:1 to 8",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:14"
+        ],
+        "date": "2026-12-25",
+        "hash": "d1c4c474839b136a"
+      }
     },
     "JOHN 11.15": {
       "pairs": [
@@ -2913,7 +3039,16 @@
           "m": "3s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:15, words 613935 to 613952, forms, lemmas, tags and Greek, beside today's words JOHN.11.15:1 to 14",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:15"
+        ],
+        "date": "2026-12-25",
+        "hash": "f91e06ac703b8800"
+      }
     },
     "JOHN 11.16": {
       "pairs": [
@@ -3109,7 +3244,16 @@
           "m": "3s---mi--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:16, words 613954 to 613969, forms, lemmas, tags and Greek, beside today's words JOHN.11.16:1 to 13",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:16"
+        ],
+        "date": "2026-12-25",
+        "hash": "d2788efb98f5a9c8"
+      }
     },
     "JOHN 11.17": {
       "pairs": [
@@ -3278,7 +3422,16 @@
           "m": "-s---ml--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:17, words 613971 to 613983, forms, lemmas, tags and Greek, beside today's words JOHN.11.17:1 to 11",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:17"
+        ],
+        "date": "2026-12-25",
+        "hash": "2a0e597fb04a9ed5"
+      }
     },
     "JOHN 11.18": {
       "pairs": [
@@ -3399,7 +3552,16 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:18, words 613985 to 613994, forms, lemmas, tags and Greek, beside today's words JOHN.11.18:1 to 8",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:18"
+        ],
+        "date": "2026-12-25",
+        "hash": "581c4ee3dbc17084"
+      }
     },
     "JOHN 11.19": {
       "pairs": [
@@ -3597,7 +3759,7 @@
         "JOHN.11.19:10": {
           "l": "Le83091756f",
           "p": "Ne",
-          "m": "-p---fd--i"
+          "m": "-s---fd--i"
         },
         "JOHN.11.19:11": {
           "l": "L4fee4bc17f",
@@ -3824,7 +3986,16 @@
           "m": "3siia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:20, words 614015 to 614029, forms, lemmas, tags and Greek, beside today's words JOHN.11.20:1 to 13",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:20"
+        ],
+        "date": "2026-12-25",
+        "hash": "db57c270591a445f"
+      }
     },
     "JOHN 11.21": {
       "pairs": [
@@ -4053,7 +4224,16 @@
           "m": "-sspamn-si"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:21, words 614031 to 614047, forms, lemmas, tags and Greek, beside today's words JOHN.11.21:1 to 16",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:21"
+        ],
+        "date": "2026-12-25",
+        "hash": "7a57a7e5f4b32178"
+      }
     },
     "JOHN 11.22": {
       "pairs": [
@@ -4242,7 +4422,16 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:22, words 614049 to 614062, forms, lemmas, tags and Greek, beside today's words JOHN.11.22:1 to 13",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:22"
+        ],
+        "date": "2026-12-25",
+        "hash": "410c25587332141d"
+      }
     },
     "JOHN 11.23": {
       "pairs": [
@@ -4333,7 +4522,16 @@
           "m": "2s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:23, words 614064 to 614070, forms, lemmas, tags and Greek, beside today's words JOHN.11.23:1 to 6",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:23"
+        ],
+        "date": "2026-12-25",
+        "hash": "b28f258f11c83a43"
+      }
     },
     "JOHN 11.24": {
       "pairs": [
@@ -4494,7 +4692,16 @@
           "m": "-s---ma--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:24, words 614072 to 614082, forms, lemmas, tags and Greek, beside today's words JOHN.11.24:1 to 11",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:24"
+        ],
+        "date": "2026-12-25",
+        "hash": "d67813fc1323c233"
+      }
     },
     "JOHN 11.25": {
       "pairs": [
@@ -4721,7 +4928,16 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:25, words 614085 to 614100, forms, lemmas, tags and Greek, beside today's words JOHN.11.25:1 to 16",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:25"
+        ],
+        "date": "2026-12-25",
+        "hash": "10e90288c69c4aa3"
+      }
     },
     "JOHN 11.26": {
       "pairs": [
@@ -4938,7 +5154,16 @@
           "m": "-s---nd--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:26, words 614102 to 614118, forms, lemmas, tags and Greek, beside today's words JOHN.11.26:1 to 15",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:26"
+        ],
+        "date": "2026-12-25",
+        "hash": "8918049b70f9541a"
+      }
     },
     "JOHN 11.27": {
       "pairs": [
@@ -5174,7 +5399,16 @@
           "m": "-sppamn-wi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:27, words 614120 to 791365, forms, lemmas, tags and Greek, beside today's words JOHN.11.27:1 to 16",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:27"
+        ],
+        "date": "2026-12-25",
+        "hash": "a35ffa034f7cc244"
+      }
     },
     "JOHN 11.28": {
       "pairs": [
@@ -5419,7 +5653,16 @@
           "m": "2s---qa--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:28, words 614139 to 614156, forms, lemmas, tags and Greek, beside today's words JOHN.11.28:1 to 17",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:28"
+        ],
+        "date": "2026-12-25",
+        "hash": "1442d48aedcca470"
+      }
     },
     "JOHN 11.29": {
       "pairs": [
@@ -5566,7 +5809,16 @@
           "m": "3s---md--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:29, words 614158 to 614168, forms, lemmas, tags and Greek, beside today's words JOHN.11.29:1 to 10",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:29"
+        ],
+        "date": "2026-12-25",
+        "hash": "aec4ed1f401a7e9e"
+      }
     },
     "JOHN 11.30": {
       "pairs": [
@@ -5811,7 +6063,16 @@
           "m": "-s---fn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:30, words 614170 to 614188, forms, lemmas, tags and Greek, beside today's words JOHN.11.30:1 to 16",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:30"
+        ],
+        "date": "2026-12-25",
+        "hash": "dd048b78a51b9afa"
+      }
     },
     "JOHN 11.31": {
       "pairs": [
@@ -6229,7 +6490,16 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:31, words 614190 to 614223, forms, lemmas, tags and Greek, beside today's words JOHN.11.31:1 to 29",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:31"
+        ],
+        "date": "2026-12-25",
+        "hash": "f98bcafe16bbb86f"
+      }
     },
     "JOHN 11.32": {
       "pairs": [
@@ -6598,7 +6868,16 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:32, words 614225 to 614252, forms, lemmas, tags and Greek, beside today's words JOHN.11.32:1 to 26",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:32"
+        ],
+        "date": "2026-12-25",
+        "hash": "45e4246f4a729322"
+      }
     },
     "JOHN 11.33": {
       "pairs": [
@@ -6852,7 +7131,16 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:33, words 614255 to 614277, forms, lemmas, tags and Greek, beside today's words JOHN.11.33:1 to 17",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:33"
+        ],
+        "date": "2026-12-25",
+        "hash": "042920fe2feedc26"
+      }
     },
     "JOHN 11.34": {
       "pairs": [
@@ -7011,7 +7299,16 @@
           "m": "2spma----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:34, words 614278 to 614288, forms, lemmas, tags and Greek, beside today's words JOHN.11.34:1 to 11",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:34"
+        ],
+        "date": "2026-12-25",
+        "hash": "20fbab12ed060844"
+      }
     },
     "JOHN 11.35": {
       "pairs": [
@@ -7054,7 +7351,16 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:35, words 614290 to 614293, forms, lemmas, tags and Greek, beside today's words JOHN.11.35:1 to 2",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:35"
+        ],
+        "date": "2026-12-25",
+        "hash": "3a9fc306ab19093a"
+      }
     },
     "JOHN 11.36": {
       "pairs": [
@@ -7159,7 +7465,16 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:36, words 614295 to 614302, forms, lemmas, tags and Greek, beside today's words JOHN.11.36:1 to 7",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:36"
+        ],
+        "date": "2026-12-25",
+        "hash": "6658f598cd8e5c1e"
+      }
     },
     "JOHN 11.37": {
       "pairs": [
@@ -7418,7 +7733,16 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:37, words 614304 to 614323, forms, lemmas, tags and Greek, beside today's words JOHN.11.37:1 to 18",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:37"
+        ],
+        "date": "2026-12-25",
+        "hash": "f9108c0eca5fdc5c"
+      }
     },
     "JOHN 11.38": {
       "pairs": [
@@ -7663,7 +7987,16 @@
           "m": "3s---fl--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:38, words 614325 to 614342, forms, lemmas, tags and Greek, beside today's words JOHN.11.38:1 to 17",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:38"
+        ],
+        "date": "2026-12-25",
+        "hash": "6d2cbc67ab0088a3"
+      }
     },
     "JOHN 11.39": {
       "pairs": [
@@ -7880,7 +8213,16 @@
           "m": "3spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:39, words 614344 to 614360, forms, lemmas, tags and Greek, beside today's words JOHN.11.39:1 to 15",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:39"
+        ],
+        "date": "2026-12-25",
+        "hash": "60bfe3760121999b"
+      }
     },
     "JOHN 11.40": {
       "pairs": [
@@ -8051,7 +8393,7 @@
         "JOHN.11.40:10": {
           "l": "Lfe24ff71ee",
           "p": "V-",
-          "m": "2ppia----i"
+          "m": "2spia----i"
         },
         "JOHN.11.40:11": {
           "l": "Lc8e7735364",
@@ -8376,7 +8718,16 @@
           "m": "1s---qa--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:41, words 614378 to 614402, forms, lemmas, tags and Greek, beside today's words JOHN.11.41:1 to 22",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:41"
+        ],
+        "date": "2026-12-25",
+        "hash": "8338c39fb8c3b446"
+      }
     },
     "JOHN 11.42": {
       "pairs": [
@@ -8669,7 +9020,16 @@
           "m": "2spia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:42, words 614403 to 614426, forms, lemmas, tags and Greek, beside today's words JOHN.11.42:1 to 21",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:42"
+        ],
+        "date": "2026-12-25",
+        "hash": "5af5bdc1f2800f3c"
+      }
     },
     "JOHN 11.43": {
       "pairs": [
@@ -8802,7 +9162,16 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:43, words 614428 to 614438, forms, lemmas, tags and Greek, beside today's words JOHN.11.43:1 to 9",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:43"
+        ],
+        "date": "2026-12-25",
+        "hash": "ab0fbc7f41e45b47"
+      }
     },
     "JOHN 11.44": {
       "pairs": [
@@ -9111,7 +9480,16 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:44, words 614440 to 614466, forms, lemmas, tags and Greek, beside today's words JOHN.11.44:1 to 21",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:44"
+        ],
+        "date": "2026-12-25",
+        "hash": "668a201646c080d7"
+      }
     },
     "JOHN 11.45": {
       "pairs": [
@@ -9328,7 +9706,16 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:45, words 614468 to 614484, forms, lemmas, tags and Greek, beside today's words JOHN.11.45:1 to 15",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:45"
+        ],
+        "date": "2026-12-25",
+        "hash": "944a7f54a9c542d5"
+      }
     }
   }
 }

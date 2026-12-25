@@ -1,0 +1,1093 @@
+{
+  "schema": 1,
+  "n": 21,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "\"For thou hast had five husbands\", says Jesus to the woman at the well. \"Thou hast had\" is two words, имѣла еси, and имѣла is feminine because he speaks to a woman. This chapter is about that kind of word, the **l-participle**, and the three things the old language builds with it: the **perfect**, the **pluperfect** and the **conditional**."
+      },
+      {
+        "h": "The l-participle"
+      },
+      {
+        "p": "Where the infinitive has -ти, this participle mostly has -лъ: дати is \"to give\", далъ is \"given\" as in \"he has given\". But прити has пришелъ. The participle takes the short endings of an adjective, and agrees with the one who acts. It goes with a form of \"to be\", which says who that is: \"I\", \"thou\" or \"they\"."
+      },
+      {
+        "table": {
+          "caption": "The l-participle",
+          "head": [
+            "",
+            "be",
+            "come",
+            "know"
+          ],
+          "rows": [
+            [
+              "one, masculine",
+              "бꙑлъ",
+              "пришелъ",
+              "вѣдѣлъ"
+            ],
+            [
+              "one, feminine",
+              "бꙑла",
+              "пришъла",
+              "вѣдѣла"
+            ],
+            [
+              "one, neuter",
+              "бꙑло",
+              "—",
+              "—"
+            ],
+            [
+              "many, masculine",
+              "бꙑли",
+              "пришъли",
+              "вѣдѣли"
+            ],
+            [
+              "many, feminine",
+              "бꙑлꙑ",
+              "пришълꙑ",
+              "—"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "masculine",
+                  "tense": "resultative",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "feminine",
+                  "tense": "resultative",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "singular",
+                  "gender": "neuter",
+                  "tense": "resultative",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "masculine",
+                  "tense": "resultative",
+                  "mood": "participle"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "nominative",
+                  "number": "plural",
+                  "gender": "feminine",
+                  "tense": "resultative",
+                  "mood": "participle"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L2c3ee644a1"
+              },
+              {
+                "l": "L6396392630"
+              },
+              {
+                "l": "L100a6b8912"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "A dash marks a form that the app's old texts lack. In the app's grammar notes this participle is called the \"resultative\" one."
+      },
+      {
+        "h": "The perfect: \"thou hast had\""
+      },
+      {
+        "p": "With the present of \"to be\", the l-participle makes the perfect. It says that something has been done:"
+      },
+      {
+        "example": {
+          "c": "JOHN 4",
+          "from": 18,
+          "ms": "marianus",
+          "mark": [
+            "marianus:607067",
+            "marianus:607068"
+          ]
+        },
+        "note": "\"For thou hast had five husbands\". имѣла comes from имѣти, \"to have\", and еси is \"thou art\". Greek has one word here, ἔσχες."
+      },
+      {
+        "p": "The perfect and the aorist are close in sense. \"What therefore God hath joined together\" is съчеталъ естъ, a perfect, in [Mark 10:9](read:MARK.10.9@marianus), and съчета, an aorist, in [Matthew 19:6](read:MATT.19.6@marianus). The Greek has the same aorist in both."
+      },
+      {
+        "p": "Most perfects in the app's old texts have еси, \"thou\". A likely reason is that in the aorist \"thou\" and \"he\" look the same. In [John 4:17](read:JOHN.4.17@marianus) рече comes twice: first it is \"she said\", and then \"thou hast said\". For the second the Elizabeth Bible has a perfect, рекла̀ є҆сѝ, which can only be \"thou\"."
+      },
+      {
+        "h": "The pluperfect: \"were gone away\""
+      },
+      {
+        "p": "With a past of \"to be\", бѣ for one or бѣахѫ for many, it makes the pluperfect. That is for what was already done when something else took place:"
+      },
+      {
+        "example": {
+          "c": "JOHN 4",
+          "from": 8,
+          "ms": "marianus",
+          "mark": [
+            "marianus:606848",
+            "marianus:606849"
+          ]
+        },
+        "note": "\"For his disciples were gone away unto the city to buy meat.\" They had left before Jesus asked the woman for water."
+      },
+      {
+        "p": "You met one in chapter 19: сѧ бѣахѫ съложили, \"had agreed already\" ([John 9:22](read:JOHN.9.22@marianus)). For one it is бѣ: не оу бѣ пришелъ годъ его, \"his hour was not yet come\" ([John 7:30](read:JOHN.7.30@marianus))."
+      },
+      {
+        "h": "The conditional: \"would have asked\""
+      },
+      {
+        "p": "For \"would\" the old language has a set of small words used only for this. With the l-participle they make the conditional. The app's grammar notes call them \"subjunctive\"."
+      },
+      {
+        "table": {
+          "caption": "The word that goes with the l-participle",
+          "head": [
+            "",
+            "perfect",
+            "conditional"
+          ],
+          "rows": [
+            [
+              "I",
+              "есмъ, есмь",
+              "бимь, бимъ"
+            ],
+            [
+              "thou",
+              "еси",
+              "би"
+            ],
+            [
+              "he, she, it",
+              "естъ",
+              "би"
+            ],
+            [
+              "we",
+              "есмъ",
+              "бимь, бимъ"
+            ],
+            [
+              "ye",
+              "есте",
+              "бисте"
+            ],
+            [
+              "they",
+              "сѫтъ",
+              "бишѧ, бѫ"
+            ]
+          ],
+          "forms": {
+            "l": "L2c3ee644a1",
+            "rows": [
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "1st person"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "2nd person"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "1st person"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "2nd person"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "plural",
+                  "person": "3rd person"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "tense": "present",
+                  "mood": "indicative"
+                }
+              },
+              {
+                "grammar": {
+                  "mood": "subjunctive"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "example": {
+          "c": "JOHN 4",
+          "from": 10,
+          "ms": "marianus",
+          "mark": [
+            "marianus:606890",
+            "marianus:606891",
+            "marianus:606905",
+            "marianus:606906",
+            "marianus:606910",
+            "marianus:606912"
+          ]
+        },
+        "note": "\"If thou knewest the gift of God… thou wouldest have asked of him, and he would have given thee living water.\" There are three conditionals here, and the one after \"if\" is one of them."
+      },
+      {
+        "p": "The conditional does not say whether the time is now or past. аште би вѣдѣла is \"if thou knewest\", and аште би сьде бꙑлъ is \"if thou hadst been here\" ([John 11:21](read:JOHN.11.21@marianus))."
+      },
+      {
+        "p": "After да it can say what people ask for: молѣахѫ и да би прѣбꙑлъ оу нихъ, \"they besought him that he would tarry with them\" ([John 4:40](read:JOHN.4.40@marianus)). The Elizabeth Bible has дабы̀ пребы́лъ, with да and бы̀ written as one word."
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "The participle shows gender, and one or many. The person is in the other word. But би is the same for \"thou\" and \"he\", so look for тꙑ or another sign.",
+          "The two words need not stand side by side, and either can come first: in John 4:10 it is тꙑ би просила, but далъ ти би.",
+          "бѫ in the conditional is \"they would\" or \"they might\". \"They shall be\" is бѫдѫтъ. So како и бѫ погоубили is \"how they might destroy him\" ([Mark 3:6](read:MARK.3.6@marianus)).",
+          "\"To be\" can hide in \"not\": нѣсте ли чъли, \"Have ye not read\" ([Matthew 12:3](read:MATT.12.3@marianus)), has есте inside нѣсте.",
+          "Not every word in -ла is a participle. почръпала in [John 4:11](read:JOHN.4.11@marianus) is a noun in the genitive, something \"to draw with\"."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "JOHN 4",
+      "from": 5,
+      "to": 42,
+      "ms": "marianus",
+      "text": "Jesus tells the woman what she would have done if she knew who was speaking to her. Verse 10 has three l-participles, each with би. Tap all three. Whom does each one speak of?",
+      "answers": [
+        "marianus:606891",
+        "marianus:606906",
+        "marianus:606910"
+      ],
+      "why": "вѣдѣла and просила are feminine: \"if thou knewest\" and \"thou wouldest have asked\" are said of the woman. далъ is masculine: \"he would have given\". би is the same in all three, so the ending of the participle helps you see who is meant.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "JOHN 4",
+      "t": "marianus:606848"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:606836"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:606891"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:606906"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:606910"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:606912"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:607067"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:607481"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:607482"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:607283"
+    },
+    {
+      "c": "JOHN 4",
+      "t": "marianus:607429"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-prepared",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"Which thou hast prepared before the face of all people.\" Tap the l-participle.",
+      "show": {
+        "c": "LUKE 2",
+        "from": 31,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:787746"
+      ],
+      "why": "оуготовалъ, with еси, is \"thou hast prepared\".",
+      "wrong": [
+        {
+          "t": "marianus:787745",
+          "why": "еси is \"thou art\". It goes with the l-participle and says who has done it."
+        }
+      ],
+      "other": "That word is not an l-participle. Look for one in -лъ."
+    },
+    {
+      "id": "find-she",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"She is come aforehand to anoint my body to the burying.\" One verb form shows by its ending that a woman has done this. Tap it.",
+      "show": {
+        "c": "MARK 14",
+        "from": 8,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:548985"
+      ],
+      "why": "Варила ends in -ла, so it speaks of one woman. With естъ it is a perfect.",
+      "wrong": [
+        {
+          "t": "marianus:548986",
+          "why": "естъ is the same for \"he\", \"she\" and \"it\"."
+        },
+        {
+          "t": "marianus:548982",
+          "why": "си is \"this woman\". It speaks of her, but it is not a verb form."
+        },
+        {
+          "t": "marianus:548983",
+          "why": "сътвори is an aorist, \"she did\". It would be the same for a man."
+        }
+      ],
+      "other": "That word does not show it. Look for a word in -ла."
+    },
+    {
+      "id": "type-knew",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "вѣдѣлъ би is \"he would have known\". Write the participle as it would be for \"she would have known\".",
+      "about": {
+        "l": "L100a6b8912",
+        "grammar": {
+          "case": "nominative",
+          "number": "singular",
+          "gender": "feminine",
+          "tense": "resultative",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "вѣдѣла"
+      ],
+      "why": "The participle agrees with the one who knows. For one woman it ends in -ла.",
+      "wrong": [
+        {
+          "text": "вѣдѣлъ",
+          "why": "That is the masculine you started from."
+        },
+        {
+          "text": "вѣдѣли",
+          "why": "That is for many."
+        }
+      ],
+      "other": "Change only the last letter of вѣдѣлъ."
+    },
+    {
+      "id": "type-been",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "бꙑлъ is \"been\", said of one man. Write it as it is said of several men.",
+      "about": {
+        "l": "L2c3ee644a1",
+        "grammar": {
+          "case": "nominative",
+          "number": "plural",
+          "gender": "masculine",
+          "tense": "resultative",
+          "mood": "participle"
+        }
+      },
+      "answers": [
+        "бꙑли"
+      ],
+      "why": "The masculine plural ends in -ли.",
+      "wrong": [
+        {
+          "text": "бꙑлꙑ",
+          "why": "That is said of several women."
+        },
+        {
+          "text": "бꙑла",
+          "why": "That is said of one woman."
+        }
+      ],
+      "other": "Put the plural ending -ли in the place of -лъ."
+    },
+    {
+      "id": "type-ye",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "тꙑ би просила is \"thou wouldest have asked\". Which word takes the place of би when the sense is \"ye would\"?",
+      "about": {
+        "l": "L2c3ee644a1",
+        "grammar": {
+          "number": "plural",
+          "person": "2nd person",
+          "mood": "subjunctive"
+        }
+      },
+      "answers": [
+        "бисте"
+      ],
+      "why": "бисте is \"ye would\", with the -сте that many verbs have for \"ye\" in the aorist.",
+      "wrong": [
+        {
+          "text": "есте",
+          "why": "That is \"ye are\". It makes the perfect: \"ye have…\"."
+        },
+        {
+          "text": "бꙑсте",
+          "why": "That is \"ye were\", an aorist."
+        }
+      ],
+      "other": "It begins with би-, and ends in -сте."
+    },
+    {
+      "id": "grammar-women",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And the women also, which came with him from Galilee…\" What form is пришълꙑ?",
+      "show": {
+        "c": "LUKE 23",
+        "from": 55,
+        "ms": "marianus",
+        "mark": [
+          "marianus:603892"
+        ]
+      },
+      "options": [
+        {
+          "text": "Resultative participle, nominative plural feminine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "feminine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-лꙑ is for several women. With бѣахѫ it is a pluperfect: they \"had come\"."
+        },
+        {
+          "text": "Resultative participle, nominative plural masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "why": "That would be пришъли."
+        },
+        {
+          "text": "Resultative participle, nominative singular feminine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "feminine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "why": "That would be пришъла, of one woman."
+        }
+      ]
+    },
+    {
+      "id": "choose-known",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does Jesus say of the people he speaks to?",
+      "show": {
+        "c": "MATT 12",
+        "from": 7,
+        "ms": "marianus",
+        "mark": [
+          "marianus:568553",
+          "marianus:568554"
+        ]
+      },
+      "options": [
+        {
+          "text": "They did not know what this means",
+          "right": true,
+          "why": "\"If ye had known…\" бисте вѣдѣли is a conditional. It speaks of what might have been, but was not."
+        },
+        {
+          "text": "They knew what this means",
+          "why": "That would be a plain past, without бисте."
+        },
+        {
+          "text": "They will come to know what this means",
+          "why": "бисте is not a future. It is \"ye would\", and after \"if\" it is \"if ye had\"."
+        }
+      ]
+    },
+    {
+      "id": "greek-taught",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "\"We have eaten and drunk in thy presence, and thou hast taught in our streets.\" Which Greek word does оучилъ answer?",
+      "show": {
+        "c": "LUKE 13",
+        "from": 26,
+        "ms": "marianus",
+        "mark": [
+          "marianus:595728"
+        ]
+      },
+      "options": [
+        {
+          "text": "ἐδίδαξας",
+          "right": true,
+          "why": "ἐδίδαξας is one word, \"thou hast taught\", an aorist with its own ending for \"thou\". The old text has a perfect, оучилъ еси. For \"we\" it keeps the aorist: ꙗсмь, пихомъ."
+        },
+        {
+          "text": "ἐφάγομεν",
+          "why": "ἐφάγομεν is \"we have eaten\", which in the old text is ꙗсмь."
+        },
+        {
+          "text": "πλατείαις",
+          "why": "πλατείαις is \"streets\", which in the old text is распѫтиихъ."
+        }
+      ]
+    },
+    {
+      "id": "translate-lost-none",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. Look for one perfect and two aorists.",
+      "show": {
+        "c": "JOHN 18",
+        "from": 9,
+        "ms": "marianus"
+      },
+      "model": "That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.",
+      "why": "далъ еси is the perfect, \"thou hast given\". рече, \"he spake\", and не погоубихъ, \"I have not lost\", are aorists. никогоже is \"none\"."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-sixth",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "At about what hour did Jesus sit down by the well?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 6,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606830"
+        ]
+      },
+      "review": {
+        "l": "L144c273254"
+      },
+      "options": [
+        {
+          "text": "The sixth",
+          "right": true,
+          "why": "шестаа is \"sixth\"."
+        },
+        {
+          "text": "The third",
+          "why": "\"Third\" is третии."
+        },
+        {
+          "text": "The tenth",
+          "why": "\"Tenth\" begins with десѧ-."
+        }
+      ]
+    },
+    {
+      "id": "check-gone",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"For his disciples were gone away unto the city.\" What form is ошъли?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606848"
+        ]
+      },
+      "review": {
+        "c": "JOHN 4",
+        "t": "marianus:606848"
+      },
+      "options": [
+        {
+          "text": "Resultative participle, nominative plural masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-ли is for many. With бѣахѫ it is a pluperfect: they had gone before Jesus spoke to the woman."
+        },
+        {
+          "text": "Aorist, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"They went away\" is отидѫ, one word."
+        },
+        {
+          "text": "Past participle, nominative plural masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "\"Having gone away\" is ошедъше."
+        }
+      ]
+    },
+    {
+      "id": "check-food",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did the disciples go into the city to buy?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606854"
+        ]
+      },
+      "review": {
+        "l": "L7d878ec23a"
+      },
+      "options": [
+        {
+          "text": "Food",
+          "right": true,
+          "why": "брашъна is \"food\". The King James Bible has \"meat\", in the old sense of any food."
+        },
+        {
+          "text": "Water",
+          "why": "\"Water\" is вода."
+        },
+        {
+          "text": "A garment",
+          "why": "\"Garment\" is риза."
+        }
+      ]
+    },
+    {
+      "id": "check-dealings",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does the woman say of the Jews and the Samaritans?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 9,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606877"
+        ]
+      },
+      "review": {
+        "l": "L1289162d87"
+      },
+      "options": [
+        {
+          "text": "The Jews have no dealings with the Samaritans",
+          "right": true,
+          "why": "не прикасаѭтъ бо сѧ is word for word \"for they do not touch\"."
+        },
+        {
+          "text": "The Jews ask nothing of the Samaritans",
+          "why": "\"Ask\" is просиши in this verse, and there Jesus does ask."
+        },
+        {
+          "text": "The Jews do not know the Samaritans",
+          "why": "\"Know\" is another verb: вѣдѧтъ is \"they know\"."
+        }
+      ]
+    },
+    {
+      "id": "check-knewest",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"If thou knewest the gift of God…\" What form is вѣдѣла?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 10,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606891"
+        ]
+      },
+      "review": {
+        "c": "JOHN 4",
+        "t": "marianus:606891"
+      },
+      "options": [
+        {
+          "text": "Resultative participle, nominative singular feminine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "feminine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "It ends in -ла, for one woman. With би it is the conditional."
+        },
+        {
+          "text": "Resultative participle, nominative plural masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "why": "That is вѣдѣли, for many."
+        },
+        {
+          "text": "Present, 2nd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "2nd person",
+            "tense": "present"
+          },
+          "why": "\"Thou knowest\" is вѣси."
+        }
+      ]
+    },
+    {
+      "id": "check-gift",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does даръ mean?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 10,
+        "ms": "marianus",
+        "mark": [
+          "marianus:606892"
+        ]
+      },
+      "review": {
+        "l": "L20bc976ec6"
+      },
+      "options": [
+        {
+          "text": "Gift",
+          "right": true,
+          "why": "даръ божии is \"the gift of God\". It has the root of дати, \"to give\"."
+        },
+        {
+          "text": "Water",
+          "why": "\"Water\" is водѫ, near the end of the verse."
+        },
+        {
+          "text": "Word",
+          "why": "\"Word\" is слово."
+        }
+      ]
+    },
+    {
+      "id": "check-had",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does Jesus say to the woman with имѣла and the word after it?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 18,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607067"
+        ]
+      },
+      "review": {
+        "c": "JOHN 4",
+        "t": "marianus:607067"
+      },
+      "options": [
+        {
+          "text": "Thou hast had",
+          "right": true,
+          "why": "имѣла еси is a perfect: \"For thou hast had five husbands\"."
+        },
+        {
+          "text": "Thou wouldest have had",
+          "why": "That would have би in the place of еси."
+        },
+        {
+          "text": "She hath had",
+          "why": "That would have естъ in the place of еси."
+        }
+      ]
+    },
+    {
+      "id": "check-marvel",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did the disciples do when they came back?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 27,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607239"
+        ]
+      },
+      "review": {
+        "l": "Lef07ec74f0"
+      },
+      "options": [
+        {
+          "text": "They marvelled",
+          "right": true,
+          "why": "чоуждаахѫ сѧ is \"marvelled\", an imperfect."
+        },
+        {
+          "text": "They asked what he sought",
+          "why": "The verse says that no man said this: никтоже не рече."
+        },
+        {
+          "text": "They were afraid",
+          "why": "\"Were afraid\" is another verb: боꙗахѫ сѧ."
+        }
+      ]
+    },
+    {
+      "id": "check-harvest",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What do people say will come after four months?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 35,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607367"
+        ]
+      },
+      "review": {
+        "l": "L58415a9b02"
+      },
+      "options": [
+        {
+          "text": "The harvest",
+          "right": true,
+          "why": "жѧтва is \"harvest\". It has the root of жѧтъ, \"to reap\", in verse 38."
+        },
+        {
+          "text": "The feast",
+          "why": "\"Feast\" is праздьникъ."
+        },
+        {
+          "text": "The winter",
+          "why": "\"Winter\" is зима."
+        }
+      ]
+    },
+    {
+      "id": "check-reap",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"I sent you to reap…\" What form is жѧтъ?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 38,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607429"
+        ]
+      },
+      "review": {
+        "c": "JOHN 4",
+        "t": "marianus:607429"
+      },
+      "options": [
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "right": true,
+          "why": "After \"sent\" the old language says \"to\" with the supine, in -тъ. You learned this in chapter 20."
+        },
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "why": "The infinitive ends in -ти."
+        },
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "The present of this verb has -ьн-, as in жьнѧи, \"he that reapeth\", in verse 36."
+        }
+      ]
+    },
+    {
+      "id": "check-together",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "How may the sower and the reaper rejoice?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 36,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607403"
+        ]
+      },
+      "review": {
+        "l": "La352d2bc73"
+      },
+      "options": [
+        {
+          "text": "Together",
+          "right": true,
+          "why": "въкоупѣ is \"together\"."
+        },
+        {
+          "text": "Greatly",
+          "why": "\"Greatly\" is зѣло."
+        },
+        {
+          "text": "Again",
+          "why": "\"Again\" is пакꙑ."
+        }
+      ]
+    },
+    {
+      "id": "check-tarry",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…they besought him that he would tarry with them\". What form is прѣбꙑлъ?",
+      "show": {
+        "c": "JOHN 4",
+        "from": 40,
+        "ms": "marianus",
+        "mark": [
+          "marianus:607482"
+        ]
+      },
+      "review": {
+        "c": "JOHN 4",
+        "t": "marianus:607482"
+      },
+      "options": [
+        {
+          "text": "Resultative participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "resultative",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "With да би it is \"that he would tarry\", a conditional."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist is прѣбꙑстъ, \"he abode\", later in the verse."
+        },
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "\"He shall abide\" is прѣбѫдетъ."
+        }
+      ]
+    }
+  ]
+}

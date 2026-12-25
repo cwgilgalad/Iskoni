@@ -112,6 +112,24 @@ test("a scribe's marks between the words are Slavonic, as the words are", async 
   expect(outside).toEqual([]);
 });
 
+test("chapter 19's reading shows all 38 verses at 320 pixels", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto("chapter/?n=19&s=reading");
+  await page.getByRole("link", { name: "John 9:1–38" }).click();
+  // the longest reading so far: each of its verses has a row with words of the old text and of today's
+  const rows = page.locator(".passage > .row");
+  await expect(rows.first()).toBeVisible();
+  await page.getByRole("button", { name: "Today's text" }).click();
+  await page.evaluate(() => document.fonts.ready);
+  for (let v = 1; v <= 38; v++) {
+    const row = page.locator(`.passage > .row[aria-label="John 9:${v}"]`);
+    await expect(row.locator("p.old"), `verse ${v}`).toHaveText(/\p{L}/u);
+    await expect(row.locator(".today .text"), `verse ${v}`).toHaveText(/\p{L}/u);
+    expect(await row.evaluate((el) => el.scrollWidth <= el.clientWidth), `verse ${v}`).toBe(true);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+});
+
 test("a lesson's table wider than the screen can be scrolled from the keyboard", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 800 });
   await page.goto("chapter/?n=5&s=lesson");

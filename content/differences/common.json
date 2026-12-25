@@ -1208,108 +1208,325 @@
       "t": "sound",
       "text": "The same form, \"I know\". Today's text writes its ending -мъ. The old manuscripts write -мь, and often -мъ too.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: вѣмь and вѣмъ in Marianus (12 and 10 places) and Zographensis (вѣмь, 2)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 28-31, and section 143, p. 167",
+          "Read beside its pairs: JOHN 9.25 #9"
+        ],
+        "date": "2026-12-25",
+        "hash": "6794c09a65ff9bb5"
+      }
     },
     "ide": {
       "t": "sound",
       "text": "The same word, \"where\". Today's text writes its second vowel ѣ, where the old text has е.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: идеже and иде in the old manuscripts, идѣже in today's Gospels (67 places)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32",
+          "Read beside its pairs: JOHN 11.30 #5, JOHN 11.41 #2"
+        ],
+        "date": "2026-12-25",
+        "hash": "2d6a29d2a51a9f98"
+      }
     },
     "izy": {
       "t": "sound",
       "text": "The same form, \"he went out\". Where з meets и, today's text writes ы, which is what ъ and и said together became.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 25,3, p. 45, and section 81, p. 102 (ъ and и joined)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 112, and note 2 before section 6 (и after a prefix ending in a consonant)",
+          "Read beside its pairs: JOHN 11.31 #5, JOHN 11.44 #2"
+        ],
+        "date": "2026-12-25",
+        "hash": "9c2e7b64ad85a6e2"
+      }
     },
     "martha": {
       "t": "sound",
       "text": "The same name, Martha. Today's text writes ѳ, as Greek writes θ in Μάρθα. The old text has т, and in some places ъ after the р.",
       "story": "alphabets",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the name in Marianus, John 11, with the Greek beside it",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 2 (the letter fita in Greek words)",
+          "Read beside its pairs: JOHN 11.1 #3, JOHN 11.5 #4, JOHN 11.19 #6, JOHN 11.20 #2, JOHN 11.21 #2, JOHN 11.24 #2, JOHN 11.30 #7, JOHN 11.39 #4"
+        ],
+        "date": "2026-12-25",
+        "hash": "d3eb659ea2ddc3c1"
+      }
     },
     "here": {
       "t": "sound",
       "text": "The same word, \"here\". The first short vowel, ь or ъ in the old manuscripts, was lost in speech, and с beside д came to be said з. Today's text writes that з, and ends the word in -ѣ.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: съде and сьде in Marianus, Zographensis and Psalterium Sinaiticum, beside today's word",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь confused and lost)",
+          "Read beside its pairs: JOHN 11.21 #7, JOHN 11.32 #8"
+        ],
+        "date": "2026-12-25",
+        "hash": "d8b4b3466e7dff8f"
+      }
     },
     "vo": {
       "t": "sound",
       "text": "The same word. The old text writes the first part вьз- or вьс-, with ь where ъ is expected. Today's text writes a full vowel: воз- or вос-.",
       "story": "sounds",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the pairs in John 11",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 28-29 (ь written for ъ)",
+          "Read beside its pairs: JOHN 11.24 #4, JOHN 11.24 #5, JOHN 11.25 #4, JOHN 11.41 #5"
+        ],
+        "date": "2026-12-25",
+        "hash": "d63f8bb2c85ffe56"
+      }
     },
     "jews": {
       "t": "forms",
       "text": "Two endings for one form, \"the Jews\". The old word ends in -и, and today's in -є. Today's also begins with іꙋ-, as Greek does with Ἰου-, where the old text has ию-.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 67, pp. 88-89 (nouns for peoples, plural)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 37, item 6 (plural in -є)",
+          "The data: the pairs in John 11 with the Greek beside them",
+          "Read beside its pairs: JOHN 11.8 #10, JOHN 11.31 #6"
+        ],
+        "date": "2026-12-25",
+        "hash": "7df361a30619458c"
+      }
     },
     "ofjews": {
       "t": "sound",
       "text": "The same form, \"of the Jews\". Today's text begins the word with іꙋ-, as Greek does with Ἰου-, where the old text has ию-.",
       "story": "alphabets",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the pairs in John 11 with the Greek beside them",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 67, pp. 88-89",
+          "Read beside its pairs: JOHN 11.19 #8, JOHN 11.45 #9"
+        ],
+        "date": "2026-12-25",
+        "hash": "05803d001ec2cf06"
+      }
     },
     "maria": {
       "t": "sound",
       "text": "The same name, Mary. After и the old text ends it in ꙗ, said ya. Today's text has а there, as Greek has in Μαρία.",
       "story": "alphabets",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the name in Marianus, John 11, with the Greek beside it",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 2, items 6 and 10 (the letter for ya and а)",
+          "Read beside its pairs: JOHN 11.2 #8, JOHN 11.20 #9, JOHN 11.32 #11"
+        ],
+        "date": "2026-12-25",
+        "hash": "4fd1e8fe918bd4b2"
+      }
     },
     "would": {
       "t": "forms",
       "text": "The small word that makes a verb conditional, \"would\". The old би belongs to a set of forms used only for this. Today's бы̀ looks like the aorist, \"he was\".",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (the conditional forms of the verb \"to be\")",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 81 (aorist of the verb \"to be\") and section 91 (the conditional)",
+          "Read beside its pairs: JOHN 11.21 #9, JOHN 11.21 #11, JOHN 11.32 #14, JOHN 11.32 #16"
+        ],
+        "date": "2026-12-25",
+        "hash": "7ba06df7815e5eb7"
+      }
     },
     "thouart": {
       "t": "text",
       "text": "Today's text adds є҆сѝ, \"thou art\", to the conditional. The old text leaves the person to the context: its би is the same for \"thou\" and \"he\".",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 100, pp. 137-138 (one form for the second and third person)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 91 (the conditional with \"thou art\")",
+          "Read beside its pairs: JOHN 11.21 #10, JOHN 11.32 #15"
+        ],
+        "date": "2026-12-25",
+        "hash": "a3fc6f725358a82e"
+      }
     },
     "perfect": {
       "t": "forms",
       "text": "Two past tenses. The old word is the aorist, which for \"thou\" looks the same as for \"he\". Today's is the perfect, with є҆сѝ, \"thou art\", and leaves no doubt who is meant.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 92, p. 132, and section 98, p. 136",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (aorist, second and third person alike) and section 88 (the perfect)",
+          "Read beside its pairs: JOHN 11.41 #12, JOHN 11.42 #7"
+        ],
+        "date": "2026-12-25",
+        "hash": "01bd24b99860f990"
+      }
     },
     "skoro": {
       "t": "words",
       "text": "Two words for \"quickly\". The old text has ѩдро, and today's ско́рѡ. Old manuscripts know both.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: ѩдро: Marianus 5 places, Psalterium Sinaiticum 7; скоро: Marianus 3, Zographensis 1, Psalterium Sinaiticum 1",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: Glossar, both words",
+          "Read beside its pairs: JOHN 11.29 #3, JOHN 11.31 #9"
+        ],
+        "date": "2026-12-25",
+        "hash": "3f55fe0acae817c6"
+      }
     },
     "tamo": {
       "t": "words",
       "text": "Two words for \"there\", like the Greek ἐκεῖ. In old texts тамо is more often \"thither\", of going to a place.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all seven places of тамо (John 11:8, 18:3; Mark 6:33 twice; Matthew 17:20, 26:36; Psalm 121:4) go with a verb of motion, against 111 places of тоу",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 84, pp. 111-112 (adverbs of place: one for \"thither\", one for \"there\")",
+          "Read beside its pairs: JOHN 11.15 #6, JOHN 11.31 #12"
+        ],
+        "date": "2026-12-25",
+        "hash": "303411e2433edc35"
+      }
     },
     "these": {
       "t": "forms",
       "text": "Two forms of \"this\". The old се is singular. Today's сїѧ̑ is plural, \"these things\", like the Greek ταῦτα.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the pairs in John 11 with the Greek ταῦτα beside them",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 48 (the pronoun \"this\", neuter plural)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 81, pp. 102-103",
+          "Read beside its pairs: JOHN 11.28 #6, JOHN 11.43 #3"
+        ],
+        "date": "2026-12-25",
+        "hash": "5b3d0288e85e36f6"
+      }
     },
     "weep": {
       "t": "text",
       "text": "The old verb for weeping has сѧ with it. Today's text goes on without it here.",
       "story": "revisions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the old verb with сѧ in Marianus, John 11:31 and 11:33, beside today's words without it",
+          "Read beside its pairs: JOHN 11.31 #11, JOHN 11.33 #12"
+        ],
+        "date": "2026-12-25",
+        "hash": "3a17c2f29c691be9"
+      }
     },
     "longpl": {
       "t": "forms",
       "text": "The same participle, in the plural, with the long ending. The old one ends in -еи, and today's in -їи.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 70, pp. 90-91, and sections 81-82, pp. 102-106",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: sections 57 and 98 (long participle, nominative plural)",
+          "Read beside its pairs: JOHN 11.31 #8, JOHN 11.45 #10"
+        ],
+        "date": "2026-12-25",
+        "hash": "6b5cb052c0fb6693"
+      }
     },
     "aago": {
       "t": "sound",
       "text": "The same participle, in the genitive. The old long ending is -ааго, and today's is -агѡ.",
       "story": "recensions",
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 82,1, pp. 105-106 (the genitive in -ааго)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (the genitive in -агѡ)",
+          "Read beside its pairs: JOHN 11.39 #9, JOHN 11.42 #5"
+        ],
+        "date": "2026-12-25",
+        "hash": "b19e37ee833d1d87"
+      }
+    },
+    "jacob": {
+      "t": "sound",
+      "text": "The same name, Jacob, or a word made from it. Today's text begins it with іа-, as Greek does with Ἰα-, where the old text has иꙗ-. It also has ѡ, like the Greek ω, where the old text has о.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "well": {
+      "t": "words",
+      "text": "Two words for the well. The old стоуденецъ is a well. Today's и҆сто́чникъ is a spring, like the Greek πηγή.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "hour": {
+      "t": "words",
+      "text": "Two words for \"hour\", Greek ὥρα: the old година, and today's ча́съ.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "yatya": {
+      "t": "sound",
+      "text": "The same form. Today's text writes ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
+      "story": "alphabets",
+      "status": "draft"
+    },
+    "elika": {
+      "t": "forms",
+      "text": "Two forms of \"as much as\". The old one is singular, and today's is plural, like the Greek ὅσα.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "iz": {
+      "t": "marks",
+      "text": "The same word, \"out of\". Both texts leave off the ъ it once had at its end. Today's text puts the mark ̾, the erok, in its place.",
+      "story": "marks",
       "status": "draft"
     }
   }

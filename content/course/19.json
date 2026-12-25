@@ -464,7 +464,7 @@
     {
       "id": "grammar-called",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Then one of the twelve, called Judas Iscariot…\" What form is нарицаемꙑ?",
       "show": {
         "c": "MATT 26",
@@ -509,7 +509,19 @@
           },
           "why": "The long genitive ends in -аго. The one called Judas is the one who went, so the word is nominative."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: Matthew 26:14 words 851801, 851806 and 851807 (lemma, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 26:14",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 91, p. 131 (present passive participle in -мъ)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 99, pp. 136-137 (past passive participle in -нъ, -енъ, -тъ)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 82, pp. 105-106 (long forms of the adjective)"
+        ],
+        "date": "2026-12-25",
+        "hash": "75fd88e29b42cce8"
+      }
     },
     {
       "id": "grammar-doeth",

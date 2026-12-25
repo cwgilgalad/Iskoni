@@ -535,7 +535,17 @@
         "t": "sound",
         "text": "The same word, \"of God\", written short in both texts. Today's text ends it in ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 612198 beside today's word JOHN.9.3:13",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 2-3, pp. 5-8, and section 20, p. 39 (one Glagolitic letter for yat and ya)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 2, items 6 and 10 (the letter for ya)"
+          ],
+          "date": "2026-12-25",
+          "hash": "0b3018dda0f9eedb"
+        }
       }
     ],
     "JOHN 9.4": [
@@ -4687,7 +4697,18 @@
           "marianus:612637"
         ],
         "is": "vem",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 612637 beside today's word JOHN.9.25:12",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 143, p. 167 (first person singular of the verb \"to know\")",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 28-31 (hard and soft yer in the Marianus)",
+            "content/differences/common.json, note vem"
+          ],
+          "date": "2026-12-25",
+          "hash": "4782503f709dda80"
+        }
       }
     ],
     "JOHN 9.26": [
@@ -6228,7 +6249,17 @@
         "t": "sound",
         "text": "The same word, \"of God\", written short in both texts. Today's text ends it in ѧ, said ya, where the edition of the old text prints ѣ. Glagolitic has one letter for both yat and ya.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 612827 beside today's word JOHN.9.35:17",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 2-3, pp. 5-8, and section 20, p. 39 (one Glagolitic letter for yat and ya)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 2, items 6 and 10 (the letter for ya)"
+          ],
+          "date": "2026-12-25",
+          "hash": "1b57bbdf6c7c438f"
+        }
       }
     ],
     "JOHN 9.36": [

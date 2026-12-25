@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 20,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "\"Though he were dead, yet shall he live\", says Jesus to Martha. \"Yet shall he live\" is one word, оживетъ, and by its endings it is a present. This chapter shows how the old texts speak of what is to come. It also has two forms of the verb that say \"to\": the **infinitive** and the **supine**."
@@ -155,7 +155,23 @@
           "The verb \"want\" with an infinitive can be \"will\" in the King James Bible: не хощете прити is \"ye will not come\", \"you do not want to come\" ([John 5:40](read:JOHN.5.40@marianus))."
         ]
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138 (infinitive in -ти, supine in -тъ)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.3, p. 169 (future with имамь, хощѫ, начьнѫ and the infinitive)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 150.2, p. 173 (present of a perfective verb as a future)",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 146, p. 168 (aorist дастъ like the present)",
+        "Алипий (Гаманович), Грамматика церковно-славянского языка, note 45, azbyka.ru (supine after verbs of movement)",
+        "Плетнева, Кравецкий, Церковно-славянский язык, Урок 13, I, azbyka.ru (simple and compound future)",
+        "The data, Marianus: John 11:37 word 614318, Luke 24:29 words 604449 and 604452, John 4:7, 4:15, 4:38, 5:40, 11:11, 11:25, 11:31, 11:40, Luke 7:40, 9:27; the forms of the table; all infinitives and supines counted",
+        "The data, Elizabeth Bible: Luke 24:29, John 4:7, 4:15, 4:38",
+        "King James Bible, eng-kjv2006, ebible.org: John 5:40, 11:25, 11:31, 11:37, 11:40, Luke 7:40, 9:27, 24:29"
+      ],
+      "date": "2026-12-25",
+      "hash": "24a643355d3ec0d0"
+    }
   },
   "guide": [
     {
@@ -169,7 +185,16 @@
         "marianus:614077"
       ],
       "why": "вьскръснетъ and вьскрьснетъ are one form, spelled once with ъ and once with ь after р. It is a present, 3rd person singular. The verb is perfective, so its present speaks of what is to come. Greek has a future of its own here, ἀναστήσεται.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:23 word 614068, John 11:24 word 614077 (lemma, tags, Greek)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 150.2, p. 173"
+        ],
+        "date": "2026-12-25",
+        "hash": "b57e589a62315056"
+      }
     }
   ],
   "forms": [
@@ -222,7 +247,7 @@
     {
       "id": "find-pray",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Two men went up into the temple to pray.\" Tap the word for \"to pray\".",
       "show": {
         "c": "LUKE 18",
@@ -239,12 +264,22 @@
           "why": "вънидете is \"went\", the verb of going. The supine follows it."
         }
       ],
-      "other": "That word is not a supine. Look for one in -тъ."
+      "other": "That word is not a supine. Look for one in -тъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: Luke 18:10 words 598782 and 598785",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 18:10",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "5053e47e99c7771c"
+      }
     },
     {
       "id": "find-drink",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I will drink no more of the fruit of the vine.\" Tap the infinitive.",
       "show": {
         "c": "MARK 14",
@@ -261,12 +296,22 @@
           "why": "имамъ is \"I have\", a present. The infinitive leans on it."
         }
       ],
-      "other": "That word is not an infinitive. Look for one in -ти."
+      "other": "That word is not an infinitive. Look for one in -ти.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: Mark 14:25 words 549325 and 549326",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 14:25",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 148.3, p. 169"
+        ],
+        "date": "2026-12-25",
+        "hash": "fd51d9171e812bf3"
+      }
     },
     {
       "id": "type-see",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "видѣтъ is \"to see\" after a verb of going. Write \"to see\" as it stands after \"can\".",
       "about": {
         "l": "Leb67a23259",
@@ -288,12 +333,21 @@
           "why": "That is \"he sees\"."
         }
       ],
-      "other": "Change the last letter of видѣтъ."
+      "other": "Change the last letter of видѣтъ.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: видѣти, forms of the infinitive, the supine and the present in the old manuscripts",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "ea6df33fcf16ec5b"
+      }
     },
     {
       "id": "type-save",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "съпасти is \"to save\". Write it as it stands after \"is come\".",
       "about": {
         "l": "Leaf914fe1c",
@@ -315,12 +369,21 @@
           "why": "That is \"he will save\"."
         }
       ],
-      "other": "Put -тъ in the place of -ти."
+      "other": "Put -тъ in the place of -ти.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: съпасти, forms of the infinitive, the supine and the present in the old manuscripts",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "cfeb2cff871f5249"
+      }
     },
     {
       "id": "grammar-pass",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Heaven and earth shall pass away.\" What form is прѣидетъ?",
       "show": {
         "c": "MARK 13",
@@ -357,12 +420,22 @@
           },
           "why": "The supine says \"to\" after a verb of going or sending. Here nothing of the kind comes before it."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: Mark 13:31 word 548734 (lemma, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 13:31",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 150.2, p. 173"
+        ],
+        "date": "2026-12-25",
+        "hash": "1b4923e930c202f9"
+      }
     },
     {
       "id": "grammar-fish",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Peter says, \"I go a fishing\": идѫ рꙑбъ ловитъ, \"I go to catch fish\". What form is рꙑбъ?",
       "show": {
         "c": "JOHN 21",
@@ -398,12 +471,22 @@
           },
           "why": "That is рꙑбꙑ, \"of a fish\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 21:3 word 621030 and the supine beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 21:3",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, note 45, azbyka.ru (John 21:3)"
+        ],
+        "date": "2026-12-25",
+        "hash": "c8f1285a2aea7dd9"
+      }
     },
     {
       "id": "choose-go",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does Jesus ask the twelve?",
       "show": {
         "c": "JOHN 6",
@@ -428,12 +511,21 @@
           "text": "Whether they have gone",
           "why": "ити is an infinitive, \"to go\". Nothing here speaks of the past."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 6:67 words 609935 and 609936",
+          "King James Bible, eng-kjv2006, ebible.org: John 6:67"
+        ],
+        "date": "2026-12-25",
+        "hash": "47f1d3d6e39e9d6b"
+      }
     },
     {
       "id": "greek-torment",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Art thou come hither to torment us before the time?\" Which Greek word does мѫчитъ answer?",
       "show": {
         "c": "MATT 8",
@@ -457,12 +549,21 @@
           "text": "καιροῦ",
           "why": "καιροῦ is \"the time\", which in the old text is врѣмене."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: Matthew 8:29 word 566294 (lemma, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 8:29"
+        ],
+        "date": "2026-12-25",
+        "hash": "48c6d8a3cddc8677"
+      }
     },
     {
       "id": "translate-seek",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. Two of its words are supines.",
       "show": {
         "c": "LUKE 19",
@@ -470,14 +571,23 @@
         "ms": "marianus"
       },
       "model": "For the Son of man is come to seek and to save that which was lost.",
-      "why": "възискатъ is \"to seek\" and съпастъ is \"to save\", both supines after приде, \"is come\". погꙑбъшааго, \"that which was lost\", is a past participle in the genitive."
+      "why": "възискатъ is \"to seek\" and съпастъ is \"to save\", both supines after приде, \"is come\". погꙑбъшааго, \"that which was lost\", is a past participle in the genitive.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: Luke 19:10 (words, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 19:10"
+        ],
+        "date": "2026-12-25",
+        "hash": "0c41c46da9b5c823"
+      }
     }
   ],
   "check": [
     {
       "id": "check-sickness",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does болѣзнь mean?",
       "show": {
         "c": "JOHN 11",
@@ -504,12 +614,22 @@
           "text": "Glory",
           "why": "\"Glory\" is слава."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:4 words 613762, 613765 and 613768; John 11:1",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:4",
+          "content/meanings.json, L4687214e85"
+        ],
+        "date": "2026-12-25",
+        "hash": "1540dddf99d16837"
+      }
     },
     {
       "id": "check-stone",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…the Jews of late sought to stone thee.\" What form is побити?",
       "show": {
         "c": "JOHN 11",
@@ -548,12 +668,22 @@
           },
           "why": "\"They stoned\" is побишѧ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:8 words 613823 and 613826",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:8",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "f9ccf74354f15387"
+      }
     },
     {
       "id": "check-awake",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"I go, that I may awake him out of sleep.\" What form is възбоуждѫ?",
       "show": {
         "c": "JOHN 11",
@@ -592,12 +722,22 @@
           },
           "why": "The infinitive ends in -ти."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:11 words 613892, 613893, 613894",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:11",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "2bf86d07b3f8aee6"
+      }
     },
     {
       "id": "check-four",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How many days had Lazarus been in the grave?",
       "show": {
         "c": "JOHN 11",
@@ -624,12 +764,21 @@
           "text": "Five",
           "why": "\"Five\" is пѧть."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:17 words 613978 and 613979",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:17"
+        ],
+        "date": "2026-12-25",
+        "hash": "14049a6406ada589"
+      }
     },
     {
       "id": "check-met",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What did Martha do when she heard that Jesus was coming?",
       "show": {
         "c": "JOHN 11",
@@ -656,12 +805,21 @@
           "text": "She called her sister",
           "why": "That comes later, in verse 28."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:20 words 614023 and 614029; John 11:28",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:20, 11:28"
+        ],
+        "date": "2026-12-25",
+        "hash": "2fab73e0d3924a56"
+      }
     },
     {
       "id": "check-give",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"…whatsoever thou wilt ask of God, God will give\". What form is дастъ here?",
       "show": {
         "c": "JOHN 11",
@@ -702,12 +860,22 @@
           },
           "why": "\"To give\" is дати."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:22 word 614060 (lemma, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:22",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 146, p. 168 (aorist дастъ like the present)"
+        ],
+        "date": "2026-12-25",
+        "hash": "c1bf2671994b6410"
+      }
     },
     {
       "id": "check-rise",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "What does вьскръснетъ say of Lazarus?",
       "show": {
         "c": "JOHN 11",
@@ -734,12 +902,21 @@
           "text": "He shall weep",
           "why": "\"Weep\" is another verb: плачетъ, in verse 31."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:23 word 614068",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:23"
+        ],
+        "date": "2026-12-25",
+        "hash": "202f5ad54a617d97"
+      }
     },
     {
       "id": "check-resurrection",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Jesus says two things of himself in this verse. Which is вьскрѣшение?",
       "show": {
         "c": "JOHN 11",
@@ -766,12 +943,21 @@
           "text": "The light",
           "why": "\"The light\" is свѣтъ. That word is not in this verse."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:25 words 614091 and 614093",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:25"
+        ],
+        "date": "2026-12-25",
+        "hash": "62174cf30b2834c6"
+      }
     },
     {
       "id": "check-weep",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"She goeth unto the grave to weep there.\" What form is плачетъ?",
       "show": {
         "c": "JOHN 11",
@@ -812,12 +998,22 @@
           },
           "why": "The imperfect has -аше, like люблѣаше, \"loved\", in verse 36."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:31 word 614221; John 11:36 word 614301",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:31",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "2563ff08676236de"
+      }
     },
     {
       "id": "check-loose",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Lazarus comes out bound. What does раздрѣшите tell the people to do?",
       "show": {
         "c": "JOHN 11",
@@ -844,12 +1040,21 @@
           "text": "To take away the stone",
           "why": "That was the command in verse 39, възьмѣте камень."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:44 words 614460 and 614464; John 11:39 word 614346",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:39, 11:44"
+        ],
+        "date": "2026-12-25",
+        "hash": "c593e715a1265450"
+      }
     },
     {
       "id": "check-let-go",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Loose him, and let him go.\" What form is ити?",
       "show": {
         "c": "JOHN 11",
@@ -888,7 +1093,17 @@
           },
           "why": "дѣите is the command, in -ите. ити only fills it out."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data, Marianus: John 11:44 word 614466 (lemma, tags, Greek)",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:44",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 102, p. 138"
+        ],
+        "date": "2026-12-25",
+        "hash": "3fba90997be321ee"
+      }
     }
   ]
 }
