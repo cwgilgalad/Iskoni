@@ -58,6 +58,21 @@ describe("explain names the fewest shared notes that turn the old form into toda
     ["надъ", "над̾", ["yerok"]],
     ["идеже", "и҆дѣ́же", ["ide"]],
     ["юже", "ᲂу҆жѐ", ["already"]],
+    ["бꙑс", "бы́сть", ["bys"]],
+    ["иоанъ", "і҆ѡа́ннъ", ["john"]],
+    ["иоана", "і҆ѡа́нна", ["john"]],
+    ["съвѣдѣтельство", "свидѣ́тельство", ["witness", "jers"]],
+    ["иꙗковъ", "і҆а́кѡвъ", ["jacob"]],
+    ["иꙗковль", "і҆а́кѡвль", ["jacob"]],
+    ["июдеи", "і҆ꙋдє́й", ["ofjews"]], // "of the Jews"
+    ["июдеѭ", "і҆ꙋде́ю", undefined], // Judea, which that note doesn't speak of
+    ["мариꙗ", "марі́а", ["maria"]],
+    ["посълавъшааго", "посла́вшагѡ", ["aago", "jers"]],
+    ["стоѩштааго", "стоѧ́щагѡ", ["aago", "nasals", "shta"]],
+    ["самарѣнъ", "самарѧ́нъ", ["yatya"]],
+    ["кланѣти сѧ", "кла́нѧтисѧ", ["yatya", "sia"]],
+    ["кланѣатъ сѧ", "кла́нѧетсѧ", undefined], // `aat` tells of -аатъ alone
+    ["лазарѣ", "ла́зарѧ", undefined], // an ending: the word's case, not only its letter
     ["изиде", "и҆зы́де", ["izy"]],
     ["иѥроусалимъ", "і҆ерусали́мъ", ["ye"]],
     ["ѩже", "ꙗ҆̀же", ["nasals"]],

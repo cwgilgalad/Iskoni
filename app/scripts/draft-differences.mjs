@@ -26,6 +26,7 @@ const CHANGES = [
   ["est", `${START}естъ${END}`, ["есть"]],
   ["sut", `${START}сѫтъ${END}`, ["суть"]],
   ["byst", `быстъ${END}`, ["бысть"]],
+  ["bys", `${START}быс${END}`, ["бысть"]],
   ["where", `${START}къде${END}`, ["гдѣ"]],
   ["every", `${START}вьсѣк`, ["всѧк"]],
   ["vsya", `${START}вьсѣ${END}`, ["всѧ"]],
@@ -43,9 +44,16 @@ const CHANGES = [
   ["isee", `${START}виждѫ${END}`, ["вижу"]],
   ["here", `${START}с[ъь]де${END}`, ["здѣ"]],
   ["martha", `${START}маръ?т`, ["марѳ"]],
+  ["maria", `(?<=${START}мари)ꙗ${END}`, ["а"]],
+  ["john", `${START}иоан(?!н)`, ["иоанн"]],
+  ["jacob", `${START}иꙗ(?=ков)`, ["иа"]],
+  ["ofjews", `${START}июдеи${END}`, ["иудеи"]],
+  ["witness", `(?<=${START}съ)вѣ(?=дѣтел)`, ["ви"]],
   ["vo", `(?<=${START}в)ь(?=[^ ])`, ["о"]], // the scribes' вь- for въ-: with ь lost, it is told by "jers"
   ["aat", "аа(?=т)", ["ае"]],
+  ["yatya", `(?<=[лнр])ѣ(?=[^ ])`, ["ѧ"]],
   // One ending.
+  ["aago", `аа(?=го${END})`, ["а"]],
   ["instr", `мь${END}`, ["мъ"]],
   ["cy", `ци${END}`, ["цы"]],
   ["ki", `(?<=[гкх])ы${END}`, ["и"]],
@@ -96,7 +104,7 @@ const FORM_NAMES = new Set(FORMS.map((c) => c.name));
  */
 const NOTES = [
   ...[...FORM_NAMES].map((name) => [name]),
-  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"], ["parents"], ["clay"], ["isee"], ["here"], ["martha"], ["vo"], ["aat"],
+  ["ot"], ["est"], ["sut"], ["byst"], ["bys"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"], ["parents"], ["clay"], ["isee"], ["here"], ["martha"], ["maria"], ["john"], ["jacob"], ["ofjews"], ["witness"], ["vo"], ["aago"], ["yatya"], ["aat"],
   ["tsia", ["tsia"], ["nasals", "hush"]],
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],
