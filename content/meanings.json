@@ -423,6 +423,11 @@
         "hash": "abe30e1966b9e26d"
       }
     },
+    "L0b76d3239d": {
+      "short": "quickly, soon",
+      "more": "It renders Greek ταχέως: сѣдъ скоро напиши, \"sit down quickly, and write\" ([Luke 16:6](read:LUKE.16.6@marianus)). The form for comparing is скорѣе: тече скорѣе петра, \"did outrun Peter\", word for word \"ran more quickly than Peter\" ([John 20:4](read:JOHN.20.4@marianus)).",
+      "status": "draft"
+    },
     "L0b7cd30a1d": {
       "short": "spring, fountain",
       "more": "Water that comes up by itself, Greek πηγή: источьникъ живота, \"the fountain of life\" ([Psalm 35:10](read:PS.35.10@psal-sin)). Once it is said of blood: источьникъ кръве еѩ, \"the fountain of her blood\" ([Mark 5:29](read:MARK.5.29@marianus)).",
@@ -1809,6 +1814,11 @@
         "date": "2026-12-22",
         "hash": "328857ea2b88a266"
       }
+    },
+    "L2dbb85846a": {
+      "short": "in Hebrew, in the Hebrew tongue",
+      "more": "An adverb, for Greek ἑβραϊστί. The texts have it only in the Gospel of John, mostly beside a name or a word of the country: ꙗже нарицаатъ сѧ евреискꙑ витезда, \"which is called in the Hebrew tongue Bethesda\" ([John 5:2](read:JOHN.5.2@marianus)).",
+      "status": "draft"
     },
     "L2dea3349da": {
       "short": "servant, slave",
@@ -5932,6 +5942,11 @@
         "hash": "9c8ef1d025ade6f7"
       }
     },
+    "L9b3f0eaf1c": {
+      "short": "to be amazed, to be affrighted (with сѧ)",
+      "more": "It is said of people struck with wonder or fear, for Greek ἐξίστημι and ἐκθαμβέω: оужасѫ сѧ вьси, \"they were all amazed\" ([Mark 1:27](read:MARK.1.27@marianus)). It belongs with оужасъ, \"terror, amazement\".",
+      "status": "draft"
+    },
     "L9c50975d2e": {
       "short": "to make peace",
       "more": "These texts have it only in [Matthew 5:9](read:MATT.5.9@zogr): съмирѣѭштии, \"the peacemakers\", word for word \"they that make peace\", for Greek εἰρηνοποιοί.",
@@ -7244,6 +7259,11 @@
         "hash": "e2a6e5ac94a9eeff"
       }
     },
+    "Lc6f4875595": {
+      "short": "to go before, to go ahead of",
+      "more": "It renders Greek προάγω, and the person left behind is in the accusative: варѣатъ вꙑ въ галилеи, \"he goeth before you into Galilee\" ([Mark 16:7](read:MARK.16.7@marianus)). It is the lasting partner of варити, which has the same meaning.",
+      "status": "draft"
+    },
     "Lc75bb5b6d0": {
       "short": "peace",
       "more": "It renders Greek εἰρήνη: миръ мои даѭ вамъ, \"my peace I give unto you\" ([John 14:27](read:JOHN.14.27@marianus)). Another word of the same form means \"world\".",
@@ -8234,6 +8254,11 @@
         "date": "2026-12-24",
         "hash": "2168b573c66da63c"
       }
+    },
+    "Lde368f3fe1": {
+      "short": "spice, sweet spices",
+      "more": "Borrowed from Greek ἄρωμα. The texts use it in the plural, for what was brought to anoint and bury the body of Jesus: ароматꙑ ([Luke 24:1](read:LUKE.24.1@marianus)).",
+      "status": "draft"
     },
     "Lde6a336d65": {
       "short": "glory",
