@@ -1,0 +1,1095 @@
+{
+  "schema": 1,
+  "n": 22,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "The old language counts in two ways. The numbers from **one to four** agree with the thing counted, as adjectives do. From **five up**, the number is itself a noun, and the thing counted stands in the genitive plural, much as English says \"a pair **of shoes**\"."
+      },
+      {
+        "p": "To say **when** something happened, the texts often use the accusative, with въ or without it: въ третии день, \"the third day\" ([John 2:1](read:JOHN.2.1@marianus)). An event can mark the time too, in the dative absolute of [Chapter 18](chapter:18). One verse of this chapter's reading has both."
+      },
+      {
+        "example": {
+          "c": "MARK 16",
+          "from": 2,
+          "ms": "marianus",
+          "mark": [
+            "marianus:551002",
+            "marianus:551003",
+            "marianus:551004"
+          ]
+        },
+        "note": "Word for word, вь единѫ соботъ is \"on one of the sabbaths\". \"The sabbaths\" here are the week, and \"one\" is its first day. Then въсиꙗвъшю слъньцю, \"the sun having risen\", gives the hour."
+      },
+      {
+        "h": "Counting"
+      },
+      {
+        "p": "единъ, \"one\", has endings like those of тъ, \"that\": единого, единомоу, единѫ. дъва, \"two\", takes the dual of [Chapter 12](chapter:12), and its feminine and neuter form is дъвѣ or дьвѣ. три, \"three\", and четꙑре, \"four\", take the plural."
+      },
+      {
+        "table": {
+          "caption": "What stands after the number",
+          "head": [
+            "Number",
+            "Thing counted",
+            "Example"
+          ],
+          "rows": [
+            [
+              "one",
+              "the same case, singular",
+              "единого часа, \"one hour\""
+            ],
+            [
+              "two",
+              "the same case, dual",
+              "дъва дьни, \"two days\""
+            ],
+            [
+              "three, four",
+              "the same case, plural",
+              "три дьни, \"three days\""
+            ],
+            [
+              "five and up",
+              "genitive plural",
+              "шесть денъ, \"six days\""
+            ]
+          ]
+        }
+      },
+      {
+        "p": "So шесть денъ ([Luke 13:14](read:LUKE.13.14@marianus)) is word for word \"a six of days\". The number has cases of its own, and the thing counted keeps its genitive: по шести денъ, \"after six days\" ([Matthew 17:1](read:MATT.17.1@marianus))."
+      },
+      {
+        "table": {
+          "caption": "The numbers two, three and four",
+          "head": [
+            "",
+            "two",
+            "three",
+            "four"
+          ],
+          "rows": [
+            [
+              "Nominative",
+              "дъва, дьвѣ",
+              "трие",
+              "четꙑре, четꙑри"
+            ],
+            [
+              "Accusative",
+              "дъва, дьвѣ",
+              "три",
+              "четꙑри"
+            ],
+            [
+              "Genitive",
+              "дъвою",
+              "трии",
+              "четꙑръ"
+            ],
+            [
+              "Dative",
+              "дьвѣма",
+              "тремъ",
+              "четꙑремъ"
+            ],
+            [
+              "Instrumental",
+              "дъвѣма",
+              "трьми",
+              "четꙑрьми"
+            ],
+            [
+              "Locative",
+              "дъвою",
+              "трехъ",
+              "—"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "grammar": {
+                  "case": "nominative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "accusative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "genitive"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "dative"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "instrumental"
+                }
+              },
+              {
+                "grammar": {
+                  "case": "locative"
+                }
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "l": "L50fa4abc3a"
+              },
+              {
+                "l": "Ld7729c23eb"
+              },
+              {
+                "l": "L922fc24e03"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "трие and четꙑре are masculine. In the feminine and neuter the nominative is the same as the accusative. пѧть, \"five\", changes like ношть in [Chapter 9](chapter:9): пѧти in the genitive and dative, пѧтиѭ in the instrumental."
+      },
+      {
+        "h": "Above ten"
+      },
+      {
+        "p": "The numbers from eleven to nineteen are built with на десѧте, \"on ten\", and the first number decides what follows. дъва на десѧте коша, \"twelve baskets\" ([John 6:13](read:JOHN.6.13@marianus)), has the dual, and пѧть на десѧте стадии, \"fifteen furlongs\" ([John 11:18](read:JOHN.11.18@marianus)), the genitive plural. The tens count tens: пѧть десѧтъ, \"fifty\" ([Luke 16:6](read:LUKE.16.6@marianus)), is \"five tens\"."
+      },
+      {
+        "p": "The words for a hundred and a thousand are nouns as well: съто овецъ, \"an hundred sheep\" ([Luke 15:4](read:LUKE.15.4@marianus)), and пѧть тꙑсѫштъ, \"five thousand\" ([John 6:10](read:JOHN.6.10@marianus)). The scribes often write a number with letters under a titlo instead ([Chapter 2](chapter:2))."
+      },
+      {
+        "h": "Saying when"
+      },
+      {
+        "p": "\"First\", \"second\", \"third\" and the rest are adjectives, mostly with the long endings of [Chapter 11](chapter:11): пръвꙑ, въторꙑ, третии. With the case endings and a few prepositions, they place a thing in time:"
+      },
+      {
+        "ul": [
+          "**въ with the accusative**, for the day or hour of an event: въ третии день, and въ соботѫ, \"on the sabbath day\" ([John 5:16](read:JOHN.5.16@marianus)).",
+          "**The accusative alone**, for the same: третии день, \"the third day\" ([Mark 10:34](read:MARK.10.34@marianus)). It also says how long: дъва дьни, \"two days\" ([John 11:6](read:JOHN.11.6@marianus)).",
+          "**The instrumental**, in ноштиѭ, \"by night\" ([John 7:50](read:JOHN.7.50@marianus)).",
+          "**по with the locative**, \"after\": по шести денъ.",
+          "**The dative absolute**, for an event: въсиꙗвъшю слъньцю, and еште сѫшти тъмѣ, \"when it was yet dark\" ([John 20:1](read:JOHN.20.1@marianus))."
+        ]
+      },
+      {
+        "p": "The hours of the day are counted from sunrise, so година третиꙗа, \"the third hour\" ([Mark 15:25](read:MARK.15.25@marianus)), is about nine in the morning."
+      },
+      {
+        "h": "Looking back over Part III"
+      },
+      {
+        "ul": [
+          "[Chapter 13](chapter:13): the present tense, and five verbs with endings of their own.",
+          "[Chapter 14](chapter:14): the imperfect, for what was going on.",
+          "[Chapters 15 and 16](chapter:15): the aorist, for what happened; aspect, and the verbs of motion.",
+          "[Chapter 17](chapter:17): the active participles, \"seeing\" and \"having seen\".",
+          "[Chapter 18](chapter:18): the dative absolute.",
+          "[Chapter 19](chapter:19): the passive participles, and participles used as nouns.",
+          "[Chapter 20](chapter:20): the infinitive, the supine and the future.",
+          "[Chapter 21](chapter:21): the perfect, the pluperfect and the conditional."
+        ]
+      },
+      {
+        "p": "The check at the end of this chapter covers all of Part III. This reading has examples of much of it: боꙗхѫ, \"they were afraid\", is an imperfect; придѫ, \"they came\", an aorist; ишедъшѧ, \"having gone out\", an active participle; отъваленъ, \"rolled away\", a passive one; въскръснѫти, \"to rise again\", an infinitive; and еси възѧлъ, in \"if thou have borne him hence\", a perfect."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "MARK 16",
+      "from": 1,
+      "to": 8,
+      "ms": "marianus",
+      "status": "draft",
+      "text": "Verse 2 names the day, and then the hour by the sun. Tap the two words for \"the first day of the week\", and the two for \"at the rising of the sun\".",
+      "answers": [
+        "marianus:551003",
+        "marianus:551004",
+        "marianus:551009",
+        "marianus:551010"
+      ],
+      "why": "единѫ соботъ, \"one of the sabbaths\", is the day, in the accusative after вь. въсиꙗвъшю слъньцю is the hour, in the dative absolute: \"the sun having risen\"."
+    },
+    {
+      "c": "JOHN 20",
+      "from": 1,
+      "to": 18,
+      "ms": "marianus",
+      "status": "draft",
+      "text": "In verses 1 to 10 most of the verbs are aorists, one step after another. A few are imperfects, for what was so or was going on. Tap the imperfects.",
+      "answers": [
+        "marianus:620339",
+        "marianus:620365",
+        "marianus:853525",
+        "marianus:620421",
+        "marianus:620458"
+      ],
+      "why": "люблѣаше, \"loved\", бѣ, \"was\", and вѣдѣахѫ, \"they knew\", tell what was so. идѣашете and течаашете, of the two disciples, tell what was going on. In verse 4 the same verb changes: течаашете, \"they ran both together\", and then the aorist тече, for the one who did outrun Peter."
+    }
+  ],
+  "forms": [
+    {
+      "c": "MARK 16",
+      "t": "marianus:551009"
+    },
+    {
+      "c": "MARK 16",
+      "t": "marianus:551018"
+    },
+    {
+      "c": "MARK 16",
+      "t": "marianus:551029"
+    },
+    {
+      "c": "MARK 16",
+      "t": "marianus:551067"
+    },
+    {
+      "c": "MARK 16",
+      "t": "marianus:551082"
+    },
+    {
+      "c": "MARK 16",
+      "t": "marianus:551103"
+    },
+    {
+      "c": "MARK 16",
+      "t": "marianus:551120"
+    },
+    {
+      "c": "JOHN 20",
+      "t": "marianus:620365"
+    },
+    {
+      "c": "JOHN 20",
+      "t": "marianus:620458"
+    },
+    {
+      "c": "JOHN 20",
+      "t": "marianus:620466"
+    },
+    {
+      "c": "JOHN 20",
+      "t": "marianus:620468"
+    },
+    {
+      "c": "JOHN 20",
+      "t": "marianus:620589"
+    },
+    {
+      "c": "JOHN 20",
+      "t": "marianus:853515"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-counted",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"Are not five sparrows sold for two farthings?\" Tap the two words for the things counted: the sparrows and the farthings.",
+      "show": {
+        "c": "LUKE 12",
+        "from": 6,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:594152",
+        "marianus:594155"
+      ],
+      "why": "птицъ, \"sparrows\", is genitive plural after пѧть, \"five\". пѣнѧѕема, \"farthings\", is dual, in the same case as дъвѣма, \"two\".",
+      "wrong": [
+        {
+          "t": "marianus:594150",
+          "why": "пѧть is the number, \"five\"."
+        },
+        {
+          "t": "marianus:594156",
+          "why": "дъвѣма is the number, \"two\"."
+        },
+        {
+          "t": "marianus:594160",
+          "why": "едина is \"one\", in \"not one of them\"."
+        }
+      ],
+      "other": "That word is neither the sparrows nor the farthings. Look beside the two numbers."
+    },
+    {
+      "id": "grammar-loaves",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Which hath five barley loaves, and two small fishes.\" What form is хлѣбъ?",
+      "show": {
+        "c": "JOHN 6",
+        "from": 9,
+        "ms": "marianus",
+        "mark": [
+          "marianus:608807"
+        ]
+      },
+      "options": [
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "The spelling хлѣбъ could be that, for \"a loaf\", but five of them are counted here."
+        },
+        {
+          "text": "Accusative plural",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural"
+          },
+          "why": "The whole phrase is what the lad has, but after пѧть the thing counted does not follow the number's case."
+        },
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "After пѧть the thing counted is genitive plural. дьвѣ рꙑбѣ, \"two fishes\", beside it is dual."
+        }
+      ]
+    },
+    {
+      "id": "type-years",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "лѣто is \"year\". Write \"years\" as it stands after осмь, \"eight\".",
+      "about": {
+        "l": "Lb82cafc790",
+        "grammar": {
+          "case": "genitive",
+          "number": "plural"
+        }
+      },
+      "answers": [
+        "лѣтъ"
+      ],
+      "why": "From five up, the thing counted is genitive plural, and the genitive plural of лѣто ends in -ъ.",
+      "wrong": [
+        {
+          "text": "лѣта",
+          "why": "That is \"years\" after \"three\" and \"four\"."
+        },
+        {
+          "text": "лѣтѣ",
+          "why": "That is \"two years\", in the dual."
+        },
+        {
+          "text": "лѣто",
+          "why": "That is one year."
+        }
+      ],
+      "other": "Put the word in the genitive plural."
+    },
+    {
+      "id": "type-five",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "пѧть is \"five\". Write it as it stands after отъ, in \"of the five loaves\".",
+      "about": {
+        "l": "L694adbb228",
+        "grammar": {
+          "case": "genitive",
+          "number": "singular"
+        }
+      },
+      "answers": [
+        "пѧти"
+      ],
+      "why": "отъ takes the genitive, and пѧть changes for case like ношть: пѧти.",
+      "wrong": [
+        {
+          "text": "пѧть",
+          "why": "That is the nominative and the accusative."
+        },
+        {
+          "text": "пѧтиѭ",
+          "why": "That is the instrumental."
+        }
+      ],
+      "other": "Put the number itself in the genitive: it ends in -и."
+    },
+    {
+      "id": "choose-eighteen",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"Those …, upon whom the tower in Siloam fell.\" How many people is that?",
+      "show": {
+        "c": "LUKE 13",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:595248",
+          "marianus:595249",
+          "marianus:595250"
+        ]
+      },
+      "options": [
+        {
+          "text": "Eighteen",
+          "right": true,
+          "why": "осмь на десѧте is \"eight on ten\"."
+        },
+        {
+          "text": "Eighty",
+          "why": "Eighty is \"eight tens\", осмь десѧтъ, with no на."
+        },
+        {
+          "text": "Eight",
+          "why": "осмь alone is eight. на десѧте adds the ten."
+        }
+      ]
+    },
+    {
+      "id": "choose-after-six",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"And after six days Jesus taketh Peter, James, and John.\" шести is locative, after по. Why is денъ not locative too?",
+      "show": {
+        "c": "MATT 17",
+        "from": 1,
+        "ms": "marianus",
+        "mark": [
+          "marianus:572360",
+          "marianus:572361"
+        ]
+      },
+      "options": [
+        {
+          "text": "по takes the genitive when it means \"after\"",
+          "why": "по takes the locative here, and шести shows it."
+        },
+        {
+          "text": "After a number from five up, the thing counted stays in the genitive plural",
+          "right": true,
+          "why": "Whatever case the number is in, the days are \"of days\"."
+        },
+        {
+          "text": "денъ is the accusative, for how long",
+          "why": "денъ can also be an accusative, \"a day\", but one day would not go with \"six\"."
+        }
+      ]
+    },
+    {
+      "id": "greek-sixth",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "\"And in the sixth month the angel Gabriel was sent.\" Which Greek word does шестꙑ answer?",
+      "show": {
+        "c": "LUKE 1",
+        "from": 26,
+        "ms": "marianus",
+        "mark": [
+          "marianus:583371"
+        ]
+      },
+      "options": [
+        {
+          "text": "μηνὶ",
+          "why": "That is \"month\", мѣсѧцъ."
+        },
+        {
+          "text": "ἀπεστάλη",
+          "why": "That is \"was sent\", посъланъ бꙑстъ."
+        },
+        {
+          "text": "ἕκτῳ",
+          "right": true,
+          "why": "\"Sixth\". It is an adjective in both languages: ἕκτῳ goes with μηνὶ, and шестꙑ with мѣсѧцъ."
+        }
+      ]
+    },
+    {
+      "id": "grammar-by-night",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"He that came to Jesus by night.\" What form is ноштиѭ?",
+      "show": {
+        "c": "JOHN 7",
+        "from": 50,
+        "ms": "marianus",
+        "mark": [
+          "marianus:610883"
+        ]
+      },
+      "options": [
+        {
+          "text": "Instrumental singular",
+          "grammar": {
+            "case": "instrumental",
+            "number": "singular"
+          },
+          "right": true,
+          "why": "The instrumental says when, with no preposition: \"by night\"."
+        },
+        {
+          "text": "Accusative singular",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular"
+          },
+          "why": "The accusative is ношть. It also says how long, as in \"night and day\"."
+        },
+        {
+          "text": "Locative singular",
+          "grammar": {
+            "case": "locative",
+            "number": "singular"
+          },
+          "why": "The locative is ношти, and it needs a preposition."
+        }
+      ]
+    },
+    {
+      "id": "translate-third-day",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. Look for the words that say when, and for the verb \"was\".",
+      "show": {
+        "c": "JOHN 2",
+        "from": 1,
+        "ms": "marianus"
+      },
+      "model": "And the third day there was a marriage in Cana of Galilee; and the mother of Jesus was there.",
+      "why": "въ третии день is the accusative of time. бꙑстъ is the aorist, for the marriage that took place, and бѣ tells who was there."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-first-day",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Which day is this?",
+      "show": {
+        "c": "MARK 16",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:551003",
+          "marianus:551004"
+        ]
+      },
+      "review": {
+        "c": "MARK 16",
+        "t": "marianus:551003"
+      },
+      "options": [
+        {
+          "text": "The sabbath day",
+          "why": "\"On the sabbath day\" is въ соботѫ, with no number."
+        },
+        {
+          "text": "The first day of the week",
+          "right": true,
+          "why": "\"The sabbaths\" are the week, and \"one\" is its first day."
+        },
+        {
+          "text": "One sabbath out of many",
+          "why": "That is close to the words, but here соботъ is the week."
+        }
+      ]
+    },
+    {
+      "id": "check-we-know",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And we know not where they have laid him.\" What form is вѣмь?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:620352"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:620352"
+      },
+      "options": [
+        {
+          "text": "Present, 1st person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "1st person",
+            "tense": "present"
+          },
+          "right": true,
+          "why": "вѣдѣти has endings of its own in the present. This one says \"we know\"."
+        },
+        {
+          "text": "Imperfect, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "\"They knew\" is вѣдѣахѫ, in verse 9."
+        },
+        {
+          "text": "Aorist, 1st person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "1st person",
+            "tense": "aorist"
+          },
+          "why": "The aorist for \"we\" ends in -хомъ."
+        }
+      ]
+    },
+    {
+      "id": "check-fear",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"For they were afraid.\" What form is боꙗхѫ?",
+      "show": {
+        "c": "MARK 16",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:551120"
+        ]
+      },
+      "review": {
+        "c": "MARK 16",
+        "t": "marianus:551120"
+      },
+      "options": [
+        {
+          "text": "Aorist, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist here would end in -шѧ, as рѣшѧ just before it does."
+        },
+        {
+          "text": "Present, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "The present for \"they\" ends in -тъ."
+        },
+        {
+          "text": "Imperfect, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-хѫ is the ending for \"they\" in the imperfect. The fear was going on as they fled."
+        }
+      ]
+    },
+    {
+      "id": "check-two-ran",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"So they ran both together.\" What form is течаашете?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:853525"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:853525"
+      },
+      "options": [
+        {
+          "text": "Aorist, 3rd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist has no -аа-. идете, \"the two went\", in verse 10 is one."
+        },
+        {
+          "text": "Imperfect, 3rd person dual",
+          "grammar": {
+            "number": "dual",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "right": true,
+          "why": "-аа- marks the imperfect, and -шете the two who ran."
+        },
+        {
+          "text": "Imperfect, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "\"They\", of more than two, ends in -хѫ."
+        }
+      ]
+    },
+    {
+      "id": "check-ascend",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "вьзидъ and въсхождѫ are both about going up. How do they differ?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 17,
+        "ms": "marianus",
+        "mark": [
+          "marianus:620628",
+          "marianus:620642"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:620628"
+      },
+      "options": [
+        {
+          "text": "The first is an aorist, and the second is a present",
+          "right": true,
+          "why": "не оу бо вьзидъ is \"I am not yet ascended\", an aorist, and въсхождѫ is \"I ascend\"."
+        },
+        {
+          "text": "The first is \"he\", and the second is \"I\"",
+          "why": "Both are \"I\". \"He\" in this aorist ends in -е: възиде."
+        },
+        {
+          "text": "The first is an infinitive, and the second is a present",
+          "why": "The infinitive ends in -ти."
+        }
+      ]
+    },
+    {
+      "id": "check-shall-roll",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"Who shall roll us away the stone?\" отъвалитъ has the endings of the present. Why does English say \"shall\"?",
+      "show": {
+        "c": "MARK 16",
+        "from": 3,
+        "ms": "marianus",
+        "mark": [
+          "marianus:551018"
+        ]
+      },
+      "review": {
+        "c": "MARK 16",
+        "t": "marianus:551018"
+      },
+      "options": [
+        {
+          "text": "кто, \"who\", turns a present into a future",
+          "why": "кто can stand with any tense."
+        },
+        {
+          "text": "намъ, \"us\", makes it a wish",
+          "why": "намъ only says for whom the stone is to be rolled away."
+        },
+        {
+          "text": "The verb is perfective, and its present looks ahead",
+          "right": true,
+          "why": "It is \"to roll away\" once and be done, so its present tells of what is still to come."
+        }
+      ]
+    },
+    {
+      "id": "check-came-first",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"Then went in also that other disciple, which came first to the sepulchre.\" What does пришедꙑ say?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:620445"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:620445"
+      },
+      "options": [
+        {
+          "text": "\"He came\", an aorist",
+          "why": "\"He came\" is приде."
+        },
+        {
+          "text": "\"The one who came\", a long participle",
+          "right": true,
+          "why": "-шед- is \"having gone\", and the long ending -ꙑ makes it \"the one who\"."
+        },
+        {
+          "text": "\"The one who comes\", a present participle",
+          "why": "-ш- after д marks the past participle. -шед- itself is a past stem."
+        }
+      ]
+    },
+    {
+      "id": "check-rising",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"At the rising of the sun.\" What form is въсиꙗвъшю?",
+      "show": {
+        "c": "MARK 16",
+        "from": 2,
+        "ms": "marianus",
+        "mark": [
+          "marianus:551009"
+        ]
+      },
+      "review": {
+        "c": "MARK 16",
+        "t": "marianus:551009"
+      },
+      "options": [
+        {
+          "text": "Past participle, dative singular neuter",
+          "grammar": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "neuter",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-въш- marks the past participle. It is dative with слъньцю: \"the sun having risen\"."
+        },
+        {
+          "text": "Present participle, dative singular neuter",
+          "grammar": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "neuter",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "The present participle has -шт-, not -въш-."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "why": "That ends in -въ, as видѣвъ, \"having seen\", does."
+        }
+      ]
+    },
+    {
+      "id": "check-rolled",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"The stone was rolled away.\" What form is отъваленъ?",
+      "show": {
+        "c": "MARK 16",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:551029"
+        ]
+      },
+      "review": {
+        "c": "MARK 16",
+        "t": "marianus:551029"
+      },
+      "options": [
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist would say that somebody rolled the stone away. Here the verb is бѣ."
+        },
+        {
+          "text": "Past participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "past",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "-енъ marks the passive participle, \"rolled away\". It agrees with камень."
+        },
+        {
+          "text": "Present participle, nominative singular masculine",
+          "grammar": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "The present passive participle has -м-."
+        }
+      ]
+    },
+    {
+      "id": "check-rise-again",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"That he must rise again from the dead.\" What form is въскръснѫти?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 9,
+        "ms": "marianus",
+        "mark": [
+          "marianus:620466"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:620466"
+      },
+      "options": [
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "The supine ends in -тъ, and it follows a verb of going."
+        },
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "why": "\"He shall rise again\" is въскръснетъ."
+        },
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "right": true,
+          "why": "-ти marks the infinitive. It leans on подобаатъ, \"it must be\"."
+        }
+      ]
+    },
+    {
+      "id": "check-borne",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "\"If thou have borne him hence.\" Which tense is еси възѧлъ, and what does it say?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 15,
+        "ms": "marianus",
+        "mark": [
+          "marianus:620581",
+          "marianus:620582"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:620582"
+      },
+      "options": [
+        {
+          "text": "The pluperfect: he had borne him before something else happened",
+          "why": "The pluperfect has a past form of \"to be\", such as бѣ."
+        },
+        {
+          "text": "The conditional: he would have borne him",
+          "why": "The conditional has би. аште, \"if\", can stand with any tense."
+        },
+        {
+          "text": "The perfect: he has borne him, and he is gone now",
+          "right": true,
+          "why": "The present of \"to be\", еси, with the l-participle makes the perfect."
+        }
+      ]
+    },
+    {
+      "id": "check-angels",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"And seeth two angels in white sitting.\" What form is сѣдѧшта?",
+      "show": {
+        "c": "JOHN 20",
+        "from": 12,
+        "ms": "marianus",
+        "mark": [
+          "marianus:620499"
+        ]
+      },
+      "review": {
+        "c": "JOHN 20",
+        "t": "marianus:620499"
+      },
+      "options": [
+        {
+          "text": "Present participle, accusative dual masculine",
+          "grammar": {
+            "case": "accusative",
+            "number": "dual",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "right": true,
+          "why": "It agrees with дъва анꙉела, \"two angels\": two of them, seen by Mary."
+        },
+        {
+          "text": "Present participle, accusative singular masculine",
+          "grammar": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "That is сѣдѧшть, said of the young man in Mark 16:5."
+        },
+        {
+          "text": "Present participle, accusative plural masculine",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural",
+            "gender": "masculine",
+            "tense": "present",
+            "mood": "participle"
+          },
+          "why": "That is сѣдѧштѧ, said of more than two."
+        }
+      ]
+    }
+  ]
+}
