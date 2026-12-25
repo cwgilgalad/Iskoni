@@ -1,0 +1,894 @@
+{
+  "schema": 1,
+  "n": 20,
+  "lesson": {
+    "status": "draft",
+    "blocks": [
+      {
+        "p": "\"Though he were dead, yet shall he live\", says Jesus to Martha. \"Yet shall he live\" is one word, оживетъ, and by its endings it is a present. This chapter shows how the old texts speak of what is to come. It also has two forms of the verb that say \"to\": the **infinitive** and the **supine**."
+      },
+      {
+        "h": "The infinitive"
+      },
+      {
+        "p": "The infinitive ends in -ти: видѣти, \"to see\"; съпасти, \"to save\". Some verbs have -шти: решти, \"to say\". It is the same for every person, and it leans on another verb, such as \"can\", \"seek\" or \"begin\"."
+      },
+      {
+        "example": {
+          "c": "JOHN 11",
+          "from": 37,
+          "ms": "marianus",
+          "mark": [
+            "marianus:614318"
+          ]
+        },
+        "note": "\"Could not this man… have caused that even this man should not have died?\" сътворити, \"to do, to cause\", leans on не можааше, \"could not\"."
+      },
+      {
+        "h": "The supine"
+      },
+      {
+        "p": "After a verb of going or sending, the old language has another form for \"to\", the supine. It ends in -тъ. The disciples at Emmaus asked Jesus to abide with them:"
+      },
+      {
+        "example": {
+          "c": "LUKE 24",
+          "from": 29,
+          "ms": "marianus",
+          "mark": [
+            "marianus:604452"
+          ]
+        },
+        "note": "\"And he went in to tarry with them.\" облешть is the supine, after вьниде, \"went in\". This verb has -шт- where most have -т-, and the scribe wrote ь at the end instead of ъ."
+      },
+      {
+        "p": "The woman of Samaria comes почрѣтъ водꙑ, \"to draw water\" ([John 4:7](read:JOHN.4.7@marianus)). She would rather not come почръпатъ, \"to draw\" ([John 4:15](read:JOHN.4.15@marianus)). Jesus sent the disciples жѧтъ, \"to reap\" ([John 4:38](read:JOHN.4.38@marianus)). What the supine acts on is mostly in the genitive: водꙑ is \"of water\", not водѫ."
+      },
+      {
+        "table": {
+          "caption": "Infinitive, supine and present",
+          "head": [
+            "",
+            "infinitive",
+            "supine",
+            "present, \"he…\""
+          ],
+          "rows": [
+            [
+              "see",
+              "видѣти",
+              "видѣтъ",
+              "видитъ"
+            ],
+            [
+              "save",
+              "съпасти",
+              "съпастъ",
+              "съпасетъ"
+            ],
+            [
+              "take",
+              "възѧти",
+              "вьзѧтъ",
+              "възьметъ"
+            ],
+            [
+              "judge",
+              "сѫдити",
+              "сѫдитъ",
+              "сѫдитъ"
+            ],
+            [
+              "eat",
+              "ꙗсти",
+              "ꙗстъ",
+              "ꙗстъ"
+            ]
+          ],
+          "forms": {
+            "rows": [
+              {
+                "l": "Leb67a23259"
+              },
+              {
+                "l": "Leaf914fe1c"
+              },
+              {
+                "l": "L02e5768ee8"
+              },
+              {
+                "l": "Lb0c9616aa0"
+              },
+              {
+                "l": "L64a2505329"
+              }
+            ],
+            "cols": [
+              null,
+              {
+                "grammar": {
+                  "mood": "infinitive"
+                }
+              },
+              {
+                "grammar": {
+                  "mood": "supine"
+                }
+              },
+              {
+                "grammar": {
+                  "number": "singular",
+                  "person": "3rd person",
+                  "tense": "present"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "p": "This chapter's reading has three infinitives and no supine. The Elizabeth Bible has the infinitive in all four verses named here: in John 4:7 it is почерпа́ти во́дꙋ, with \"water\" in the accusative."
+      },
+      {
+        "h": "Ways to say \"shall\""
+      },
+      {
+        "p": "The old language has no future form for most verbs. Chapter 16 showed that the present of a perfective verb mostly looks ahead, and that is the usual way to say \"shall\": оживетъ, \"shall he live\" ([John 11:25](read:JOHN.11.25@marianus)); оузьриши, \"thou shouldest see\" ([John 11:40](read:JOHN.11.40@marianus)). For \"shall be\" there is бѫдетъ."
+      },
+      {
+        "p": "Another way is имѣти, \"have\", with an infinitive. It mostly comes with не, and says that a thing shall not happen: не имѫтъ въкоусити съмръти, \"shall not taste of death\" ([Luke 9:27](read:LUKE.9.27@marianus))."
+      },
+      {
+        "h": "\"That… may\""
+      },
+      {
+        "p": "The word да with a present says what an action is for: идѫ да възбоуждѫ и, \"I go, that I may awake him\" ([John 11:11](read:JOHN.11.11@marianus)). So \"to weep\" after \"goeth\" need not be a supine. In [John 11:31](read:JOHN.11.31@marianus) it is да плачетъ сѧ, like the Greek ἵνα κλαύσῃ."
+      },
+      {
+        "h": "What to watch for"
+      },
+      {
+        "ul": [
+          "The supine can look just like \"he…\" in the present, as сѫдитъ and ꙗстъ do in the table. Look for a verb of going or sending before it.",
+          "дастъ is \"he will give\" and also \"he gave\". The words around it tell you which.",
+          "имѣти keeps its own sense too: имамъ ти нѣчъто решти is \"I have somewhat to say unto thee\" ([Luke 7:40](read:LUKE.7.40@marianus)).",
+          "The verb \"want\" with an infinitive can be \"will\" in the King James Bible: не хощете прити is \"ye will not come\", \"you do not want to come\" ([John 5:40](read:JOHN.5.40@marianus))."
+        ]
+      }
+    ]
+  },
+  "guide": [
+    {
+      "c": "JOHN 11",
+      "from": 1,
+      "to": 45,
+      "ms": "marianus",
+      "text": "In verse 23 Jesus makes Martha a promise, and in verse 24 she says it back to him. Tap the word for \"shall rise again\" in each verse. What form is it?",
+      "answers": [
+        "marianus:614068",
+        "marianus:614077"
+      ],
+      "why": "вьскръснетъ and вьскрьснетъ are one form, spelled once with ъ and once with ь after р. It is a present, 3rd person singular. The verb is perfective, so its present speaks of what is to come. Greek has a future of its own here, ἀναστήσεται.",
+      "status": "draft"
+    }
+  ],
+  "forms": [
+    {
+      "c": "JOHN 11",
+      "t": "marianus:613826"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:613894"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:613967"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614060"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614068"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614100"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614221"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614318"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614374"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614460"
+    },
+    {
+      "c": "JOHN 11",
+      "t": "marianus:614466"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "find-pray",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"Two men went up into the temple to pray.\" Tap the word for \"to pray\".",
+      "show": {
+        "c": "LUKE 18",
+        "from": 10,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:598785"
+      ],
+      "why": "помолитъ, with сѧ, is \"to pray\". It is the supine, because the two men went up in order to pray.",
+      "wrong": [
+        {
+          "t": "marianus:598782",
+          "why": "вънидете is \"went\", the verb of going. The supine follows it."
+        }
+      ],
+      "other": "That word is not a supine. Look for one in -тъ."
+    },
+    {
+      "id": "find-drink",
+      "kind": "find",
+      "status": "draft",
+      "prompt": "\"I will drink no more of the fruit of the vine.\" Tap the infinitive.",
+      "show": {
+        "c": "MARK 14",
+        "from": 25,
+        "ms": "marianus"
+      },
+      "answers": [
+        "marianus:549326"
+      ],
+      "why": "пити is \"to drink\", with the -ти of the infinitive. With не имамъ it says \"I shall not drink\".",
+      "wrong": [
+        {
+          "t": "marianus:549325",
+          "why": "имамъ is \"I have\", a present. The infinitive leans on it."
+        }
+      ],
+      "other": "That word is not an infinitive. Look for one in -ти."
+    },
+    {
+      "id": "type-see",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "видѣтъ is \"to see\" after a verb of going. Write \"to see\" as it stands after \"can\".",
+      "about": {
+        "l": "Leb67a23259",
+        "grammar": {
+          "mood": "infinitive"
+        }
+      },
+      "answers": [
+        "видѣти"
+      ],
+      "why": "After \"can\" the old language has the infinitive, and it ends in -ти.",
+      "wrong": [
+        {
+          "text": "видѣтъ",
+          "why": "That is the supine, for use after a verb of going or sending."
+        },
+        {
+          "text": "видитъ",
+          "why": "That is \"he sees\"."
+        }
+      ],
+      "other": "Change the last letter of видѣтъ."
+    },
+    {
+      "id": "type-save",
+      "kind": "type",
+      "status": "draft",
+      "prompt": "съпасти is \"to save\". Write it as it stands after \"is come\".",
+      "about": {
+        "l": "Leaf914fe1c",
+        "grammar": {
+          "mood": "supine"
+        }
+      },
+      "answers": [
+        "съпастъ"
+      ],
+      "why": "After a verb of coming the old language has the supine, and it ends in -тъ.",
+      "wrong": [
+        {
+          "text": "съпасти",
+          "why": "That is the infinitive you started from."
+        },
+        {
+          "text": "съпасетъ",
+          "why": "That is \"he will save\"."
+        }
+      ],
+      "other": "Put -тъ in the place of -ти."
+    },
+    {
+      "id": "grammar-pass",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Heaven and earth shall pass away.\" What form is прѣидетъ?",
+      "show": {
+        "c": "MARK 13",
+        "from": 31,
+        "ms": "marianus",
+        "mark": [
+          "marianus:548734"
+        ]
+      },
+      "options": [
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "right": true,
+          "why": "The present of a perfective verb looks ahead: \"shall pass away\". It is singular, though heaven and earth are two."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"Passed\" is прѣиде, without -тъ."
+        },
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "The supine says \"to\" after a verb of going or sending. Here nothing of the kind comes before it."
+        }
+      ]
+    },
+    {
+      "id": "grammar-fish",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "Peter says, \"I go a fishing\": идѫ рꙑбъ ловитъ, \"I go to catch fish\". What form is рꙑбъ?",
+      "show": {
+        "c": "JOHN 21",
+        "from": 3,
+        "ms": "marianus",
+        "mark": [
+          "marianus:621030"
+        ]
+      },
+      "options": [
+        {
+          "text": "Genitive plural",
+          "grammar": {
+            "case": "genitive",
+            "number": "plural"
+          },
+          "right": true,
+          "why": "What the supine acts on is mostly in the genitive. This noun has no ending but -ъ in the genitive plural."
+        },
+        {
+          "text": "Accusative plural",
+          "grammar": {
+            "case": "accusative",
+            "number": "plural"
+          },
+          "why": "That would be рꙑбꙑ. After the supine ловитъ the noun is in the genitive."
+        },
+        {
+          "text": "Genitive singular",
+          "grammar": {
+            "case": "genitive",
+            "number": "singular"
+          },
+          "why": "That is рꙑбꙑ, \"of a fish\"."
+        }
+      ]
+    },
+    {
+      "id": "choose-go",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does Jesus ask the twelve?",
+      "show": {
+        "c": "JOHN 6",
+        "from": 67,
+        "ms": "marianus",
+        "mark": [
+          "marianus:609935",
+          "marianus:609936"
+        ]
+      },
+      "options": [
+        {
+          "text": "Whether they want to go",
+          "right": true,
+          "why": "хоштете ити is \"you want to go\". The King James Bible has \"Will ye also go away?\", with \"will\" in that sense."
+        },
+        {
+          "text": "Whether they are able to go",
+          "why": "\"Can\" is another verb, мошти. хоштете speaks of what they want."
+        },
+        {
+          "text": "Whether they have gone",
+          "why": "ити is an infinitive, \"to go\". Nothing here speaks of the past."
+        }
+      ]
+    },
+    {
+      "id": "greek-torment",
+      "kind": "greek",
+      "status": "draft",
+      "prompt": "\"Art thou come hither to torment us before the time?\" Which Greek word does мѫчитъ answer?",
+      "show": {
+        "c": "MATT 8",
+        "from": 29,
+        "ms": "marianus",
+        "mark": [
+          "marianus:566294"
+        ]
+      },
+      "options": [
+        {
+          "text": "βασανίσαι",
+          "right": true,
+          "why": "βασανίσαι is the Greek infinitive, \"to torment\". After \"art thou come\" the old text has the supine."
+        },
+        {
+          "text": "ἦλθες",
+          "why": "ἦλθες is \"art thou come\", the verb of going that calls for the supine."
+        },
+        {
+          "text": "καιροῦ",
+          "why": "καιροῦ is \"the time\", which in the old text is врѣмене."
+        }
+      ]
+    },
+    {
+      "id": "translate-seek",
+      "kind": "translate",
+      "status": "draft",
+      "prompt": "Put it into English. Two of its words are supines.",
+      "show": {
+        "c": "LUKE 19",
+        "from": 10,
+        "ms": "marianus"
+      },
+      "model": "For the Son of man is come to seek and to save that which was lost.",
+      "why": "възискатъ is \"to seek\" and съпастъ is \"to save\", both supines after приде, \"is come\". погꙑбъшааго, \"that which was lost\", is a past participle in the genitive."
+    }
+  ],
+  "check": [
+    {
+      "id": "check-sickness",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does болѣзнь mean?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 4,
+        "ms": "marianus",
+        "mark": [
+          "marianus:613762"
+        ]
+      },
+      "review": {
+        "l": "L4687214e85"
+      },
+      "options": [
+        {
+          "text": "Sickness",
+          "right": true,
+          "why": "\"This sickness is not unto death.\" болѧ, \"sick\", in verse 1 has the same root."
+        },
+        {
+          "text": "Death",
+          "why": "\"Death\" is съмръти in this verse."
+        },
+        {
+          "text": "Glory",
+          "why": "\"Glory\" is слава."
+        }
+      ]
+    },
+    {
+      "id": "check-stone",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…the Jews of late sought to stone thee.\" What form is побити?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 8,
+        "ms": "marianus",
+        "mark": [
+          "marianus:613826"
+        ]
+      },
+      "review": {
+        "c": "JOHN 11",
+        "t": "marianus:613826"
+      },
+      "options": [
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "right": true,
+          "why": "-ти is the ending of the infinitive. It leans on искаахѫ, \"sought\"."
+        },
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "The supine ends in -тъ, and follows a verb of going or sending."
+        },
+        {
+          "text": "Aorist, 3rd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "\"They stoned\" is побишѧ."
+        }
+      ]
+    },
+    {
+      "id": "check-awake",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"I go, that I may awake him out of sleep.\" What form is възбоуждѫ?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 11,
+        "ms": "marianus",
+        "mark": [
+          "marianus:613894"
+        ]
+      },
+      "review": {
+        "c": "JOHN 11",
+        "t": "marianus:613894"
+      },
+      "options": [
+        {
+          "text": "Present, 1st person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "1st person",
+            "tense": "present"
+          },
+          "right": true,
+          "why": "-ѫ is \"I\". With да before it, the present says what he goes for."
+        },
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "A supine could follow идѫ, but it would end in -тъ and have no да."
+        },
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "why": "The infinitive ends in -ти."
+        }
+      ]
+    },
+    {
+      "id": "check-four",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "How many days had Lazarus been in the grave?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 17,
+        "ms": "marianus",
+        "mark": [
+          "marianus:613978"
+        ]
+      },
+      "review": {
+        "l": "L922fc24e03"
+      },
+      "options": [
+        {
+          "text": "Four",
+          "right": true,
+          "why": "четꙑри is \"four\", and дьни is \"days\"."
+        },
+        {
+          "text": "Three",
+          "why": "\"Three\" is три."
+        },
+        {
+          "text": "Five",
+          "why": "\"Five\" is пѧть."
+        }
+      ]
+    },
+    {
+      "id": "check-met",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What did Martha do when she heard that Jesus was coming?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 20,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614023"
+        ]
+      },
+      "review": {
+        "l": "Ldc9404ca95"
+      },
+      "options": [
+        {
+          "text": "She met him",
+          "right": true,
+          "why": "сърѣте is \"met\", the aorist of сърѣсти."
+        },
+        {
+          "text": "She sat in the house",
+          "why": "That is сѣдѣаше, and it is said of Mary."
+        },
+        {
+          "text": "She called her sister",
+          "why": "That comes later, in verse 28."
+        }
+      ]
+    },
+    {
+      "id": "check-give",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"…whatsoever thou wilt ask of God, God will give\". What form is дастъ here?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 22,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614060"
+        ]
+      },
+      "review": {
+        "c": "JOHN 11",
+        "t": "marianus:614060"
+      },
+      "options": [
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "right": true,
+          "why": "The present of this verb looks ahead, \"will give\", like the Greek future δώσει."
+        },
+        {
+          "text": "Aorist, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "aorist"
+          },
+          "why": "The aorist \"gave\" looks the same. But Martha speaks of what Jesus may yet ask, so the giving is still to come."
+        },
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "why": "\"To give\" is дати."
+        }
+      ]
+    },
+    {
+      "id": "check-rise",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "What does вьскръснетъ say of Lazarus?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 23,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614068"
+        ]
+      },
+      "review": {
+        "l": "L0fd062b89d"
+      },
+      "options": [
+        {
+          "text": "He shall rise again",
+          "right": true,
+          "why": "The present of this perfective verb looks ahead."
+        },
+        {
+          "text": "He has fallen asleep",
+          "why": "\"Sleepeth\" in verse 11 is оусъпе."
+        },
+        {
+          "text": "He shall weep",
+          "why": "\"Weep\" is another verb: плачетъ, in verse 31."
+        }
+      ]
+    },
+    {
+      "id": "check-resurrection",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Jesus says two things of himself in this verse. Which is вьскрѣшение?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 25,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614091"
+        ]
+      },
+      "review": {
+        "l": "L00e40b260b"
+      },
+      "options": [
+        {
+          "text": "The resurrection",
+          "right": true,
+          "why": "It has the root of the verb \"to rise again\"."
+        },
+        {
+          "text": "The life",
+          "why": "\"The life\" is животъ."
+        },
+        {
+          "text": "The light",
+          "why": "\"The light\" is свѣтъ. That word is not in this verse."
+        }
+      ]
+    },
+    {
+      "id": "check-weep",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"She goeth unto the grave to weep there.\" What form is плачетъ?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 31,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614221"
+        ]
+      },
+      "review": {
+        "c": "JOHN 11",
+        "t": "marianus:614221"
+      },
+      "options": [
+        {
+          "text": "Present, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "present"
+          },
+          "right": true,
+          "why": "да with a present says what she goes for: \"that she may weep\"."
+        },
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "It has the -тъ of a supine, and it follows \"goeth\". But да stands before it, and да takes a present."
+        },
+        {
+          "text": "Imperfect, 3rd person singular",
+          "grammar": {
+            "number": "singular",
+            "person": "3rd person",
+            "tense": "imperfect"
+          },
+          "why": "The imperfect has -аше, like люблѣаше, \"loved\", in verse 36."
+        }
+      ]
+    },
+    {
+      "id": "check-loose",
+      "kind": "choose",
+      "status": "draft",
+      "prompt": "Lazarus comes out bound. What does раздрѣшите tell the people to do?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 44,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614460"
+        ]
+      },
+      "review": {
+        "l": "L3f48fab1ad"
+      },
+      "options": [
+        {
+          "text": "To loose him",
+          "right": true,
+          "why": "раздрѣшите и is \"Loose him\"."
+        },
+        {
+          "text": "To let him go",
+          "why": "That is what follows: не дѣите его ити."
+        },
+        {
+          "text": "To take away the stone",
+          "why": "That was the command in verse 39, възьмѣте камень."
+        }
+      ]
+    },
+    {
+      "id": "check-let-go",
+      "kind": "grammar",
+      "status": "draft",
+      "prompt": "\"Loose him, and let him go.\" What form is ити?",
+      "show": {
+        "c": "JOHN 11",
+        "from": 44,
+        "ms": "marianus",
+        "mark": [
+          "marianus:614466"
+        ]
+      },
+      "review": {
+        "c": "JOHN 11",
+        "t": "marianus:614466"
+      },
+      "options": [
+        {
+          "text": "Infinitive",
+          "grammar": {
+            "mood": "infinitive"
+          },
+          "right": true,
+          "why": "ити is \"to go\". It leans on не дѣите, \"let\"."
+        },
+        {
+          "text": "Supine",
+          "grammar": {
+            "mood": "supine"
+          },
+          "why": "The supine ends in -тъ, and follows a verb of going or sending."
+        },
+        {
+          "text": "Imperative, 2nd person plural",
+          "grammar": {
+            "number": "plural",
+            "person": "2nd person",
+            "mood": "imperative"
+          },
+          "why": "дѣите is the command, in -ите. ити only fills it out."
+        }
+      ]
+    }
+  ]
+}

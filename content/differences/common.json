@@ -1209,6 +1209,108 @@
       "text": "The same form, \"I know\". Today's text writes its ending -мъ. The old manuscripts write -мь, and often -мъ too.",
       "story": "sounds",
       "status": "draft"
+    },
+    "ide": {
+      "t": "sound",
+      "text": "The same word, \"where\". Today's text writes its second vowel ѣ, where the old text has е.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "izy": {
+      "t": "sound",
+      "text": "The same form, \"he went out\". Where з meets и, today's text writes ы, which is what ъ and и said together became.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "martha": {
+      "t": "sound",
+      "text": "The same name, Martha. Today's text writes ѳ, as Greek writes θ in Μάρθα. The old text has т, and in some places ъ after the р.",
+      "story": "alphabets",
+      "status": "draft"
+    },
+    "here": {
+      "t": "sound",
+      "text": "The same word, \"here\". The first short vowel, ь or ъ in the old manuscripts, was lost in speech, and с beside д came to be said з. Today's text writes that з, and ends the word in -ѣ.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "vo": {
+      "t": "sound",
+      "text": "The same word. The old text writes the first part вьз- or вьс-, with ь where ъ is expected. Today's text writes a full vowel: воз- or вос-.",
+      "story": "sounds",
+      "status": "draft"
+    },
+    "jews": {
+      "t": "forms",
+      "text": "Two endings for one form, \"the Jews\". The old word ends in -и, and today's in -є. Today's also begins with іꙋ-, as Greek does with Ἰου-, where the old text has ию-.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "ofjews": {
+      "t": "sound",
+      "text": "The same form, \"of the Jews\". Today's text begins the word with іꙋ-, as Greek does with Ἰου-, where the old text has ию-.",
+      "story": "alphabets",
+      "status": "draft"
+    },
+    "maria": {
+      "t": "sound",
+      "text": "The same name, Mary. After и the old text ends it in ꙗ, said ya. Today's text has а there, as Greek has in Μαρία.",
+      "story": "alphabets",
+      "status": "draft"
+    },
+    "would": {
+      "t": "forms",
+      "text": "The small word that makes a verb conditional, \"would\". The old би belongs to a set of forms used only for this. Today's бы̀ looks like the aorist, \"he was\".",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "thouart": {
+      "t": "text",
+      "text": "Today's text adds є҆сѝ, \"thou art\", to the conditional. The old text leaves the person to the context: its би is the same for \"thou\" and \"he\".",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "perfect": {
+      "t": "forms",
+      "text": "Two past tenses. The old word is the aorist, which for \"thou\" looks the same as for \"he\". Today's is the perfect, with є҆сѝ, \"thou art\", and leaves no doubt who is meant.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "skoro": {
+      "t": "words",
+      "text": "Two words for \"quickly\". The old text has ѩдро, and today's ско́рѡ. Old manuscripts know both.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "tamo": {
+      "t": "words",
+      "text": "Two words for \"there\", like the Greek ἐκεῖ. In old texts тамо is more often \"thither\", of going to a place.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "these": {
+      "t": "forms",
+      "text": "Two forms of \"this\". The old се is singular. Today's сїѧ̑ is plural, \"these things\", like the Greek ταῦτα.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "weep": {
+      "t": "text",
+      "text": "The old verb for weeping has сѧ with it. Today's text goes on without it here.",
+      "story": "revisions",
+      "status": "draft"
+    },
+    "longpl": {
+      "t": "forms",
+      "text": "The same participle, in the plural, with the long ending. The old one ends in -еи, and today's in -їи.",
+      "story": "recensions",
+      "status": "draft"
+    },
+    "aago": {
+      "t": "sound",
+      "text": "The same participle, in the genitive. The old long ending is -ааго, and today's is -агѡ.",
+      "story": "recensions",
+      "status": "draft"
     }
   }
 }
