@@ -41,6 +41,9 @@ const CHANGES = [
   ["parents", `${START}родителѣ${END}`, ["родителѧ"]],
   ["clay", `${START}брьнье${END}`, ["брение"]],
   ["isee", `${START}виждѫ${END}`, ["вижу"]],
+  ["here", `${START}с[ъь]де${END}`, ["здѣ"]],
+  ["martha", `${START}маръ?т`, ["марѳ"]],
+  ["vo", `(?<=${START}в)ь(?=[^ ])`, ["о"]], // the scribes' вь- for въ-: with ь lost, it is told by "jers"
   ["aat", "аа(?=т)", ["ае"]],
   // One ending.
   ["instr", `мь${END}`, ["мъ"]],
@@ -93,7 +96,7 @@ const FORM_NAMES = new Set(FORMS.map((c) => c.name));
  */
 const NOTES = [
   ...[...FORM_NAMES].map((name) => [name]),
-  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"], ["parents"], ["clay"], ["isee"], ["aat"],
+  ["ot"], ["est"], ["sut"], ["byst"], ["where"], ["every"], ["vsya"], ["human"], ["tsar"], ["brother"], ["angel"], ["jesus"], ["ide"], ["already"], ["prii"], ["izy"], ["parents"], ["clay"], ["isee"], ["here"], ["martha"], ["vo"], ["aat"],
   ["tsia", ["tsia"], ["nasals", "hush"]],
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],
