@@ -14,6 +14,7 @@ describe("explain names the fewest shared notes that turn the old form into toda
   test.each<[string, string, string[] | undefined]>([
     ["доухомь", "дꙋ́хомъ", ["instr"]],
     ["соботѣ", "сꙋббѡ́тѣ", ["sabbath"]],
+    ["въскръснѫти", "воскреснꙋ́ти", ["jersnasals"]],
     ["дроугꙑ", "дрꙋгі́й", ["other"]],
     ["вѣмь", "вѣ́мъ", ["vem"]], // a verb: `instr` is for nouns
     ["имамь", "и҆́мамъ", undefined],
