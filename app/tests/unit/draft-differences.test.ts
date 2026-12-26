@@ -13,6 +13,11 @@ import { hasData } from "./helpers";
 describe("explain names the fewest shared notes that turn the old form into today's", () => {
   test.each<[string, string, string[] | undefined]>([
     ["доухомь", "дꙋ́хомъ", ["instr"]],
+    ["соботѣ", "сꙋббѡ́тѣ", ["sabbath"]],
+    ["дроугꙑ", "дрꙋгі́й", ["other"]],
+    ["вѣмь", "вѣ́мъ", ["vem"]], // a verb: `instr` is for nouns
+    ["имамь", "и҆́мамъ", undefined],
+    ["рьци", "рцы̀", undefined], // "say", where `tsy` is for plurals
     ["нъ", "но", ["jers"]],
     ["сътвори", "сотворѝ", ["jers"]],
     ["бѫдѫтъ", "бꙋ́дꙋтъ", ["nasals"]],

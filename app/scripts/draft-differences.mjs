@@ -49,13 +49,16 @@ const CHANGES = [
   ["jacob", `${START}иꙗ(?=ков)`, ["иа"]],
   ["ofjews", `${START}июдеи${END}`, ["иудеи"]],
   ["witness", `(?<=${START}съ)вѣ(?=дѣтел)`, ["ви"]],
+  ["sabbath", `${START}собот`, ["суббот"]],
+  ["other", `${START}другы${END}`, ["другии"]],
   ["vo", `(?<=${START}в)ь(?=[^ ])`, ["о"]], // the scribes' вь- for въ-: with ь lost, it is told by "jers"
   ["aat", "аа(?=т)", ["ае"]],
   ["yatya", `(?<=[лнр])ѣ(?=[^ ])`, ["ѧ"]],
   // One ending.
   ["aago", `аа(?=го${END})`, ["а"]],
-  ["instr", `мь${END}`, ["мъ"]],
-  ["cy", `ци${END}`, ["цы"]],
+  ["vem", `${START}вѣмь${END}`, ["вѣмъ"]],
+  ["instr", `(?<!а|${START}(?:по)?вѣ)мь${END}`, ["мъ"]], // not имамь or вѣмь, which are verbs
+  ["cy", `(?<!${START}рь)ци${END}`, ["цы"]], // not рьци, "say"
   ["ki", `(?<=[гкх])ы${END}`, ["и"]],
   ["sha", `(?<=ш)ѧ${END}`, ["а"]],
   // A letter or two, anywhere.
@@ -109,7 +112,7 @@ const NOTES = [
   ["tsy", ["cy", "jers"]],
   ["tsyend", ["cy"]],
   ["jersnasals", ["jers", "nasals"]],
-  ["jers"], ["nasals"], ["liquid"], ["pre"], ["yat"], ["ya"], ["shta"], ["hush"], ["tsu"], ["dz"], ["ye"], ["swap"], ["instr"], ["ki"], ["sha"],
+  ["jers"], ["nasals"], ["liquid"], ["pre"], ["yat"], ["ya"], ["shta"], ["hush"], ["tsu"], ["dz"], ["ye"], ["swap"], ["sabbath"], ["other"], ["vem"], ["instr"], ["ki"], ["sha"],
   ["joined"], ["yerok"], ["sia"],
 ].map(([id, tells = [id], also = []]) => ({ id, tells, all: [...tells, ...also] }));
 
