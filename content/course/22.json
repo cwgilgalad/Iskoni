@@ -2,7 +2,7 @@
   "schema": 1,
   "n": 22,
   "lesson": {
-    "status": "draft",
+    "status": "ai-checked",
     "blocks": [
       {
         "p": "The old language counts in two ways. The numbers from **one to four** agree with the thing counted, as adjectives do. From **five up**, the number is itself a noun, and the thing counted stands in the genitive plural, much as English says \"a pair **of shoes**\"."
@@ -207,7 +207,21 @@
       {
         "p": "The check at the end of this chapter covers all of Part III. This reading has examples of much of it: боꙗхѫ, \"they were afraid\", is an imperfect; придѫ, \"they came\", an aorist; ишедъшѧ, \"having gone out\", an active participle; отъваленъ, \"rolled away\", a passive one; въскръснѫти, \"to rise again\", an infinitive; and еси възѧлъ, in \"if thou have borne him hence\", a perfect."
       }
-    ]
+    ],
+    "checked": {
+      "by": "ai",
+      "refs": [
+        "The data: every place the lesson quotes or links, read in the Marianus with its tags and Greek, among them Mark 16:2, John 2:1, 5:16, 6:10, 6:13, 7:50, 11:6, 11:18, 20:1, Luke 13:14, 15:4, 16:6, Matthew 17:1, Mark 10:34 and 15:25",
+        "The data: all forms of the words for one to ten, a hundred, a thousand and the ordinals in the old texts, read beside the two tables",
+        "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 71-74a, pp. 93-95 (the numbers and what stands after them, the ordinals), and sections 75-77, pp. 95-97 (one and two with pronoun endings, the dual of two)",
+        "King James Bible, eng-kjv2006, ebible.org: the verses quoted in English",
+        "Easton's Bible Dictionary (1897) and Smith's Bible Dictionary, biblestudytools.com/dictionary/hour: entry Hour (twelve hours from sunrise to sunset)",
+        "Cambridge Bible for Schools and Colleges, Expositor's Greek Testament and Pulpit Commentary, biblehub.com/commentaries/mark/15-25.htm: on Mark 15:25 (the third hour as nine o'clock)",
+        "content/course/9.json and 11.json to 21.json, read beside the closing list and the links to earlier chapters"
+      ],
+      "date": "2026-12-26",
+      "hash": "fc254275ec0d2563"
+    }
   },
   "guide": [
     {
@@ -731,7 +745,7 @@
     {
       "id": "check-we-know",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And we know not where they have laid him.\" What form is вѣмь?",
       "show": {
         "c": "JOHN 20",
@@ -774,7 +788,20 @@
           },
           "why": "The aorist for \"we\" ends in -омъ, as in видѣхомъ, \"we saw\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:620352, first person plural of the present, with the Greek, and the third person plural of the imperfect in John 20:9",
+          "The data: all first person plurals of the aorist in the old texts, with видѣхомъ 10 times in the Marianus",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 92, pp. 131-132 (the first person plural of the aorist in -омъ)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:2",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:2",
+          "content/course/15.json, the lesson's tables of the aorist, read beside the item"
+        ],
+        "date": "2026-12-26",
+        "hash": "5ae62961ea0a0f02"
+      }
     },
     {
       "id": "check-fear",
@@ -984,7 +1011,7 @@
     {
       "id": "check-came-first",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Then went in also that other disciple, which came first to the sepulchre.\" What does пришедꙑ say?",
       "show": {
         "c": "JOHN 20",
@@ -1012,7 +1039,17 @@
           "text": "\"The one who comes\", a present participle",
           "why": "-шед- is a past stem, \"having gone\". \"He that cometh\" is грѧдꙑи, from another stem."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: marianus:620445 пришедꙑ, past active participle, long nominative singular masculine, with the Greek; приде in John 20:2 and 20:4; грѧдꙑи seven times in the Marianus, among them John 3:31",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 69, pp. 87-88 (the active participles), section 81, pp. 102-107 (the long endings), and section 109, p. 142 (-шед- in the past participle of \"go\")",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:8 and 3:31"
+        ],
+        "date": "2026-12-26",
+        "hash": "4fa1108ff6d7b3d4"
+      }
     },
     {
       "id": "check-rising",

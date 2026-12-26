@@ -800,7 +800,19 @@
         "t": "forms",
         "text": "The same participle, \"sitting\", as the object. The old form is the accusative. Today's is the genitive, which stands for the object when it is a person. Today's text also writes щ for -шт-.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:551044 сѣдѧшть, accusative singular masculine, and today's word 7 of MARK.16.5, genitive singular masculine, with the Greek accusative",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 22 (the accusative of living beings like the genitive) and section 98 (the participle, accusative and genitive)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 36, p. 65 (the genitive for the object when it is a person) and section 69, pp. 87-88 (the accusative of the participle)",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:5",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:5"
+          ],
+          "date": "2026-12-26",
+          "hash": "b01d6e96e3d9eb0e"
+        }
       },
       {
         "n": [
@@ -1263,7 +1275,20 @@
         "t": "sound",
         "text": "The same form, \"goeth before\". The old text has -ѣа- where today's has -ѧе-: its second vowel has become like the first.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:551090 варѣатъ and today's word 9 of MARK.16.7, both third person singular of the present, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 23,2, p. 43, and section 133 (the second vowel becomes like the first, common in the Marianus in this person)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 82 (the present)",
+            "content/differences/JOHN/4.json, John 4:24 #6, the same change in the same words",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:7",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:7"
+          ],
+          "date": "2026-12-26",
+          "hash": "dde0637167f84455"
+        }
       },
       {
         "n": [

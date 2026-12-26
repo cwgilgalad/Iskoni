@@ -1662,7 +1662,20 @@
       "t": "forms",
       "text": "The same form, \"they took\", made in two ways. The old one keeps the -с- of this past tense. Today's взѧ́ша has -ш-, as in вьзѧшѧ, which old manuscripts have too. It also has а for the last nasal vowel, and has lost the short vowel after в.",
       "story": "recensions",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: the forms of the verb in the third person plural of the aorist: with -с- eight times in the Marianus beside John 20:2, and with -ш- in Marianus Matthew 25:3 and Luke 9:17 and in Zographensis Matthew 15:37, Mark 6:29 and 6:43",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 92, pp. 131-132, section 107, pp. 140-142, and section 112, pp. 144-145 (the older -с- and the newer -х- and -ш- in verbs of this kind; the Marianus keeps -с- nearly always)",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the third person plural in -ша) and section 10 (the lost short vowels)",
+          "The data: the two pairs that use the note, John 20:2 (marianus:620345, today's word 18) and John 20:13",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:2 and 20:13",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:2 and 20:13"
+        ],
+        "date": "2026-12-26",
+        "hash": "6551b70318dd8a54"
+      }
     },
     "ofsab": {
       "t": "text",

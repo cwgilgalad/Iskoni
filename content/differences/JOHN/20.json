@@ -428,7 +428,19 @@
         "t": "forms",
         "text": "The same verb, \"know\", in two numbers. The old вѣмь is \"we know\" here, like the Greek οἴδαμεν. Today's вѣ́мъ is \"I know\". The old вѣмь can mean that as well, as it does in verse 13.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:620352, first person plural, and marianus:620535 (John 20:13), first person singular, the same spelling вѣмь, with the Greek; today's word 24 of JOHN.20.2, first person singular",
+            "The data: вѣмь as \"we know\" 14 times and as \"I know\" 12 times in the Marianus",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 103 (first person singular in -мъ, first person plural in -мы) and section 175 (the singular in John 20:13)",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:2 and 20:13",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:2 and 20:13"
+          ],
+          "date": "2026-12-26",
+          "hash": "1611268792e747e2"
+        }
       },
       {
         "n": [
@@ -538,7 +550,20 @@
           "marianus:620345"
         ],
         "is": "took",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:620345 and today's word 18 of JOHN.20.2, both third person plural of the aorist, with the Greek",
+            "The common note took, checked on its own in this round",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 92, pp. 131-132, section 107, pp. 140-142, and section 112, pp. 144-145 (the older -с- and the newer -х- and -ш- in verbs of this kind; the Marianus keeps -с- nearly always)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (the third person plural in -ша) and section 10 (the lost short vowels)",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:2",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:2"
+          ],
+          "date": "2026-12-26",
+          "hash": "95de2926c5b5ae81"
+        }
       }
     ],
     "JOHN 20.3": [
@@ -2105,7 +2130,20 @@
           "marianus:620535"
         ],
         "is": "vem",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:620535 and today's word 16 of JOHN.20.13, both first person singular of the present, with the Greek",
+            "The data: \"I know\" in the old texts, вѣмъ 10 times and вѣмь 12 times in the Marianus, вѣмь twice in Zographensis",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-30, and section 24, p. 46 (the endings -мь and -мъ written for each other)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 103 (the first person singular of this verb in -мъ) and section 175, which quotes John 20:13",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:13",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:13"
+          ],
+          "date": "2026-12-26",
+          "hash": "25a9631dea6a129a"
+        }
       },
       {
         "n": [
@@ -3042,7 +3080,18 @@
         "t": "sound",
         "text": "The same command, \"say\", to one person. Today's text writes ы after ц, because ц had become hard in speech. It has also lost the short vowel ь.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:620639 рьци and today's word 20 of JOHN.20.17, both second person singular of the imperative, with the Greek",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 8 (ц, once soft, now written with ы), section 10 (the lost short vowels) and section 93 (the imperative of this verb)",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:17",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:17"
+          ],
+          "date": "2026-12-26",
+          "hash": "0f88080e606b5782"
+        }
       },
       {
         "n": [
