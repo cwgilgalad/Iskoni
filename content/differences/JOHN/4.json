@@ -1985,7 +1985,19 @@
         "t": "sound",
         "text": "The same form, the long \"everlasting\". The old text ends it in -ꙑ, and today's in -ый. Today's text also leaves out the short vowel ъ before н.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:607009 вѣчънꙑ and today's word 28 of JOHN.4.14, both the long accusative singular masculine, with the Greek",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (the long adjective, accusative singular masculine in -ый) and section 10 (the lost short vowels)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 24, p. 46, and section 81, pp. 106-107 (the long ending -ꙑ beside -ꙑи), and section 17, pp. 27-30",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:14",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:14"
+          ],
+          "date": "2026-12-26",
+          "hash": "91d7861040ee33d3"
+        }
       },
       {
         "n": [
@@ -5615,7 +5627,19 @@
         "t": "sound",
         "text": "The same form, the long \"eternal\", as in verse 14. The old text ends it in -ꙑ, and today's in -ый. Today's text also leaves out the short vowel ъ before н.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:607398 вѣчънꙑ and today's word 10 of JOHN.4.36, both the long accusative singular masculine, with the Greek; the same spelling in verse 14, marianus:607009",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (the long adjective, accusative singular masculine in -ый) and section 10 (the lost short vowels)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 24, p. 46, and section 81, pp. 106-107 (the long ending -ꙑ beside -ꙑи), and section 17, pp. 27-30",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:36",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:36"
+          ],
+          "date": "2026-12-26",
+          "hash": "2dbf4afcda38a89d"
+        }
       },
       {
         "n": [
@@ -6581,7 +6605,19 @@
         "t": "forms",
         "text": "The same form, the imperfect, \"they said\". The old text writes it short, under a titlo; read in full it is глаголаахѫ. Today's has one а before the ending, and ꙋ for the nasal ѫ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: marianus:607502, written short under a titlo, and today's word 3 of JOHN.4.42, both third person plural of the imperfect; the full spelling глаголаахѫ in marianus:551013 (Mark 16:3)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 94-96, pp. 134-135 (the imperfect in -аахъ, and the later form with one а)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 87 (verbs in -а- add only -х- in the imperfect, third person plural in -хꙋ)",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:42",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:42"
+          ],
+          "date": "2026-12-26",
+          "hash": "0bde65058ced06f2"
+        }
       },
       {
         "n": [

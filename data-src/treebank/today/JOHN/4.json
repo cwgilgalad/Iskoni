@@ -691,7 +691,18 @@
           "m": "--pna----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all the pairs and the tags of today's words 1-12 of JOHN.4.7, read against the Marianus words marianus:606832 to marianus:606843 with their grammar and Greek; today's words 5 and 6 have a word or grammar of their own, today's word 8 has no old word beside it, and the pair of word 4 is of the type forms",
+          "The data: the difference items of the verse, read beside the pair types",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:7",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 39 (words 4 and 6, the genitive and the accusative of nouns in -а and -ѧ), section 47 (word 8, the pronoun) and section 86 (the aorist)"
+        ],
+        "date": "2026-12-26",
+        "hash": "8ea301426d2c3919"
+      }
     },
     "JOHN 4.8": {
       "pairs": [
@@ -2745,7 +2756,18 @@
           "m": "-s---mapwi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all the pairs and the tags of today's words 1-28 of JOHN.4.14, read against the Marianus words marianus:606977 to marianus:607009 with their grammar and Greek; today's words 13 and 25 have a word or grammar of their own, and the pair of word 28 is of the type sound",
+          "The data: the difference items of the verse, read beside the pair types",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:14",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 34 (word 13, the accusative plural), section 57 (word 28, the long accusative singular masculine) and section 98 (word 25, the long participle)"
+        ],
+        "date": "2026-12-26",
+        "hash": "a232c155b07768b8"
+      }
     },
     "JOHN 4.15": {
       "pairs": [
@@ -6119,7 +6141,18 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all the pairs and the tags of today's words 1-14 of JOHN.4.29, read against the Marianus words marianus:607274 to marianus:607288 with their grammar and Greek; today's word 9 has grammar of its own, and the pair of word 1 is of the type forms",
+          "The data: the difference items of the verse, read beside the pair types",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:29",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (word 1, the imperative) and section 86 (words 6 and 10, the aorist)"
+        ],
+        "date": "2026-12-26",
+        "hash": "2a947e4dd6e0e62e"
+      }
     },
     "JOHN 4.30": {
       "pairs": [
@@ -7370,7 +7403,19 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all the pairs and the tags of today's words 1-27 of JOHN.4.35, read against the Marianus words marianus:607356 to marianus:607386 with their grammar and Greek; the pair of word 8 is of the type sound, both words nominative plural after the number four",
+          "The data: the difference items of the verse, read beside the pair types",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:35",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 8 (word 8, ы after ц) and section 93 (word 16, the imperative)",
+          "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 71-74a, pp. 93-95 (the number four agrees with the thing counted)"
+        ],
+        "date": "2026-12-26",
+        "hash": "276d65e2760d07ef"
+      }
     },
     "JOHN 4.36": {
       "pairs": [
@@ -7616,7 +7661,18 @@
           "m": "-sppamn-wi"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all the pairs and the tags of today's words 1-17 of JOHN.4.36, read against the Marianus words marianus:607388 to marianus:607407 with their grammar and Greek; today's word 6 has grammar of its own, third person singular of the present, and the pair of word 10 is of the type sound",
+          "The data: the difference items of the verse, read beside the pair types",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:36",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (word 10, the long accusative singular masculine), section 82 (word 6, the present) and section 98 (words 2, 13 and 17, participles)"
+        ],
+        "date": "2026-12-26",
+        "hash": "534abab8b348638d"
+      }
     },
     "JOHN 4.37": {
       "pairs": [
