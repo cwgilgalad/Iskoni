@@ -6,8 +6,9 @@ import { cards } from "./idb";
 
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
 
-// axe takes several seconds over a chapter's words, and Firefox and WebKit take longer
-test.describe.configure({ timeout: 60_000 });
+// axe takes several seconds over a chapter's words, and Firefox and WebKit take longer: 25 seconds on a slow laptop
+// with nothing else running, and over 60 beside other tests
+test.describe.configure({ timeout: 120_000 });
 
 /** What axe finds on the page as it stands, one line for each rule broken, naming where. */
 async function violations(page: Page): Promise<string[]> {
