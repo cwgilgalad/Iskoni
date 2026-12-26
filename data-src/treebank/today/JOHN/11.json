@@ -6877,7 +6877,19 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all the pairs and the tags of today's words 1-26 of JOHN.11.32, read against the Marianus words marianus:614225 to marianus:614252 with their grammar and Greek; today's words 9, 18 and 23 have grammar of their own, today's word 19 has no old word beside it, and the pair of word 14 is of the type sound",
+          "The data: the difference items of the verse, read beside the pair types",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 11:32",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 22 and section 47 (word 9, the genitive for the object), section 86 (aorist) and section 98 (words 8 and 14, participles)",
+          "King James Bible, eng-kjv2006, ebible.org: John 11:32"
+        ],
+        "date": "2026-12-26",
+        "hash": "6632ff63a42fe60a"
+      }
     },
     "JOHN 11.33": {
       "pairs": [
