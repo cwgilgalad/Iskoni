@@ -15,7 +15,16 @@
           "marianus:550987"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 550977, 550984, 550987 beside today's words MARK.16.1:1, 6, 9",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "313c9ce367dd9ab2"
+        }
       },
       {
         "n": [
@@ -27,7 +36,16 @@
           "marianus:550985"
         ],
         "is": "maria",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 550981, 550985 beside today's words MARK.16.1:4, 7",
+            "content/differences/common.json, note maria, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "07f8a2cabcc07976"
+        }
       },
       {
         "n": [
@@ -37,7 +55,16 @@
           "marianus:550990"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550990 beside today's word MARK.16.1:11",
+            "content/differences/common.json, note sha, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "03823ab212214879"
+        }
       },
       {
         "n": [
@@ -47,7 +74,16 @@
           "marianus:550994"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550994 beside today's word MARK.16.1:14",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "45fe2f21b7588638"
+        }
       },
       {
         "n": [
@@ -57,7 +93,16 @@
           "marianus:550995"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550995 beside today's word MARK.16.1:15",
+            "content/differences/common.json, note nasals, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "50ce9f8fe385ed5a"
+        }
       },
       {
         "n": [
@@ -69,7 +114,19 @@
         "t": "forms",
         "text": "The same participle, \"past\", in the dative with \"the sabbath\". The old form is the short one, in -и. Today's ends in -ей, as long forms do. It also has ꙋ for the nasal ѫ, and has lost the short vowel ъ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550978 beside today's word MARK.16.1:2, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:1",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles, short and long)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 69, p. 88 (past participle, short forms)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:1"
+          ],
+          "date": "2026-12-25",
+          "hash": "ad15153430e74383"
+        }
       },
       {
         "n": [
@@ -79,7 +136,16 @@
           "marianus:550979"
         ],
         "is": "sabbath",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550979 beside today's word MARK.16.1:3",
+            "content/differences/common.json, note sabbath, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "adcb8edab9ce4a81"
+        }
       },
       {
         "n": [
@@ -89,7 +155,16 @@
           "marianus:550982"
         ],
         "is": "magdalene",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550982 beside today's word MARK.16.1:5",
+            "content/differences/common.json, note magdalene, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "4af69ba862500e84"
+        }
       },
       {
         "n": [
@@ -102,7 +177,16 @@
           "jacob",
           "yatya"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550986 beside today's word MARK.16.1:8",
+            "content/differences/common.json, notes jacob, yatya, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "438762ae87f91b85"
+        }
       },
       {
         "n": [
@@ -114,7 +198,18 @@
         "t": "forms",
         "text": "The same name, \"Salome\". The old text keeps the end of the Greek Σαλώμη, which was said -i. Today's text gives the name the ending -їа. Its ѡ stands for the Greek ω.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550988 beside today's word MARK.16.1:10, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:1",
+            "The data: the only place of the name in the Marianus, tagged as a name without endings",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:1"
+          ],
+          "date": "2026-12-25",
+          "hash": "7b16e2dbf0bc8710"
+        }
       },
       {
         "n": [
@@ -126,7 +221,18 @@
         "t": "marks",
         "text": "The same word, \"spices\", from the Greek ἀρώματα. The old text here writes the letter ꙑ as its two parts, ъ and и. Today's text writes it ы. Today's ѡ stands for the Greek ω.",
         "story": "alphabets",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550991 beside today's word MARK.16.1:12, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:1",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 2 (letters)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:1"
+          ],
+          "date": "2026-12-25",
+          "hash": "8847f87b76bbdbe5"
+        }
       },
       {
         "n": [
@@ -138,7 +244,17 @@
         "t": "words",
         "text": "The old text says \"him\", like the Greek αὐτόν. Today's text names Jesus.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 550996 beside today's word MARK.16.1:16, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:1",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:1"
+          ],
+          "date": "2026-12-25",
+          "hash": "dd48cfd3bf99f68f"
+        }
       }
     ],
     "MARK 16.2": [
@@ -154,7 +270,16 @@
           "marianus:551008"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 550998, 550999, 551008 beside today's words MARK.16.2:1, 2, 10",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "95b4056f10c1bd5d"
+        }
       },
       {
         "n": [
@@ -164,7 +289,16 @@
           "marianus:551000"
         ],
         "is": "joined",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551000 beside today's word MARK.16.2:3",
+            "content/differences/common.json, note joined, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "8293eab4789cc3fe"
+        }
       },
       {
         "n": [
@@ -174,7 +308,16 @@
           "marianus:551003"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551003 beside today's word MARK.16.2:5",
+            "content/differences/common.json, note nasals, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "bb8f1b65ec0dbbf5"
+        }
       },
       {
         "n": [
@@ -188,7 +331,16 @@
           "liquid",
           "tsu"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551010 beside today's word MARK.16.2:12",
+            "content/differences/common.json, notes jers, liquid, tsu, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "fd985f88fdc09b12"
+        }
       },
       {
         "n": [
@@ -200,7 +352,18 @@
         "t": "sound",
         "text": "The same word, \"in, on\". The old text writes it with ь here, where ъ is the older spelling. Today's text has a full vowel, о.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551002 beside today's word MARK.16.2:4, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "The data: въ and вь in every place of the preposition in the Marianus",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:2"
+          ],
+          "date": "2026-12-25",
+          "hash": "4b92707069188cb9"
+        }
       },
       {
         "n": [
@@ -208,7 +371,16 @@
         ],
         "o": [],
         "is": "ofsab",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word MARK.16.2:6",
+            "content/differences/common.json, note ofsab, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "a7b6d7da03348b54"
+        }
       },
       {
         "n": [
@@ -218,7 +390,16 @@
           "marianus:551004"
         ],
         "is": "sabbath",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551004 beside today's word MARK.16.2:7",
+            "content/differences/common.json, note sabbath, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "de1c46a5c141ea9a"
+        }
       },
       {
         "n": [
@@ -231,7 +412,16 @@
           "osha",
           "prii"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551006 beside today's word MARK.16.2:8",
+            "content/differences/common.json, notes osha, prii, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "e92e88f4e73c167f"
+        }
       },
       {
         "n": [
@@ -243,7 +433,20 @@
         "t": "sound",
         "text": "The same participle, \"having risen\", in the dative with \"the sun\". The old spelling lets the з of въз- go before с. Today's text writes both letters. It also writes о for the first short vowel, leaves out the second, and has ѧ for ꙗ and ꙋ for ю.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551009 beside today's word MARK.16.2:11, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:2",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 35, items 2 and 6, pp. 62-63 (z of a prefix lost before z, s and sh)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:2"
+          ],
+          "date": "2026-12-25",
+          "hash": "3b8a88baf71b99ed"
+        }
       }
     ],
     "MARK 16.3": [
@@ -265,7 +468,16 @@
           "marianus:551023"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551012, 551015, 551017, 551019, 551020, 551023 beside today's words MARK.16.3:1, 4, 5, 7, 8, 11",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "c230bf38cdec6b84"
+        }
       },
       {
         "n": [
@@ -278,7 +490,16 @@
           "imperfect",
           "nasals"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551013 beside today's word MARK.16.3:2",
+            "content/differences/common.json, notes imperfect, nasals, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "0261bfd243d4eb7c"
+        }
       },
       {
         "n": [
@@ -288,7 +509,16 @@
           "marianus:551018"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551018 beside today's word MARK.16.3:6",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "b6384a58f4985ce0"
+        }
       },
       {
         "n": [
@@ -298,7 +528,16 @@
           "marianus:551021"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551021 beside today's word MARK.16.3:9",
+            "content/differences/common.json, note ot, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "020e8207cdb0795f"
+        }
       },
       {
         "n": [
@@ -310,7 +549,19 @@
         "t": "sound",
         "text": "The same form, \"of the doors\". Today's text has a full vowel, е, for the short vowel ь, and ends the word in -їй where the old text has -еи.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551022 beside today's word MARK.16.3:10, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: двьрь",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 37 (genitive plural in -їй)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:3"
+          ],
+          "date": "2026-12-25",
+          "hash": "03650b06a76176c4"
+        }
       }
     ],
     "MARK 16.4": [
@@ -332,7 +583,16 @@
           "marianus:551036"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551025, 551028, 551030, 551031, 551033, 551036 beside today's words MARK.16.4:1, 4, 6, 7, 8, 11",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "f92b20894e35525f"
+        }
       },
       {
         "n": [
@@ -342,7 +602,16 @@
           "marianus:551027"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551027 beside today's word MARK.16.4:3",
+            "content/differences/common.json, note sha, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "b9fde6a6ff1430b5"
+        }
       },
       {
         "n": [
@@ -352,7 +621,16 @@
           "marianus:551029"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551029 beside today's word MARK.16.4:5",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "7133cc2e7260e8fd"
+        }
       },
       {
         "n": [
@@ -364,7 +642,19 @@
         "t": "sound",
         "text": "The same participle, \"having looked up\". It is built from въз-, \"up\", and a verb that begins with з. The old text writes one з for the two, and today's writes both. Today's text also has о for the first short vowel, and leaves out the other two.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551026 beside today's word MARK.16.4:2, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:4",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:4"
+          ],
+          "date": "2026-12-25",
+          "hash": "a29521ca5acabc12"
+        }
       },
       {
         "n": [
@@ -376,7 +666,18 @@
         "t": "sound",
         "text": "The same word, \"great\". The old text here ends it in -еи, which other verses write -ии. Today's text ends it in -їй.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551035 beside today's word MARK.16.4:10, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:4",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: велии, with -еи twice and with -ии in the other places of the Marianus",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:4"
+          ],
+          "date": "2026-12-25",
+          "hash": "759dc533295dda95"
+        }
       }
     ],
     "MARK 16.5": [
@@ -392,7 +693,16 @@
           "marianus:551052"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551038, 551041, 551052 beside today's words MARK.16.5:1, 4, 14",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "86f19f0fec36f860"
+        }
       },
       {
         "n": [
@@ -404,7 +714,16 @@
           "marianus:551049"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551040, 551049 beside today's words MARK.16.5:3, 11",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "7dbc6360219bf972"
+        }
       },
       {
         "n": [
@@ -414,7 +733,16 @@
           "marianus:551042"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551042 beside today's word MARK.16.5:5",
+            "content/differences/common.json, note sha, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "43eee3a336a14990"
+        }
       },
       {
         "n": [
@@ -428,7 +756,16 @@
           "marianus:551051"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551043, 551050, 551051 beside today's words MARK.16.5:6, 12, 13",
+            "content/differences/common.json, note nasals, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "9c393ce5b9b7198e"
+        }
       },
       {
         "n": [
@@ -440,7 +777,18 @@
         "t": "words",
         "text": "Two verbs for \"to go in\", in the same participle, \"having gone in\". The old one is most often said of getting into a boat. Today's is the plain word for entering.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551039 beside today's word MARK.16.5:2, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:5",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: вълѣсти, 17 places in the Marianus, 14 of them of a boat",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:5"
+          ],
+          "date": "2026-12-25",
+          "hash": "9a7a9cde54156e67"
+        }
       },
       {
         "n": [
@@ -450,7 +798,7 @@
           "marianus:551044"
         ],
         "t": "forms",
-        "text": "The same participle, \"sitting\", as the object. The old form looks like the nominative. Today's is the genitive, which stands for the object when it is a person. Today's text also writes щ for -шт-.",
+        "text": "The same participle, \"sitting\", as the object. The old form is the accusative. Today's is the genitive, which stands for the object when it is a person. Today's text also writes щ for -шт-.",
         "story": "recensions",
         "status": "draft"
       },
@@ -466,7 +814,19 @@
         "t": "words",
         "text": "Two ways to say \"on the right side\". The old о деснѫѭ is in the singular. Today's въ десны́хъ is in the plural, like the Greek ἐν τοῖς δεξιοῖς.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551045, 551046 beside today's words MARK.16.5:8, 9, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:5",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 81, pp. 102-104 (the long feminine forms)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (long adjectives)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:5"
+          ],
+          "date": "2026-12-25",
+          "hash": "d81d63d00ccf7c08"
+        }
       },
       {
         "n": [
@@ -478,7 +838,19 @@
         "t": "words",
         "text": "Two verbs for \"to clothe\", built alike, in the same participle, \"clothed\". The old form looks like the nominative, and today's is the genitive, as with \"sitting\" in this verse.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551048 beside today's word MARK.16.5:10, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:5",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: одѣти, with the nominative of the same participle at Mark 14:51",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 100 (passive participles)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:5"
+          ],
+          "date": "2026-12-25",
+          "hash": "9bc2f86d8ba7b9e5"
+        }
       },
       {
         "n": [
@@ -492,7 +864,16 @@
           "osha",
           "sia"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551053, 551054 beside today's word MARK.16.5:15",
+            "content/differences/common.json, notes osha, sia, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "8a98ddc466b4d4b9"
+        }
       }
     ],
     "MARK 16.6": [
@@ -512,7 +893,16 @@
           "marianus:551076"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551057, 551060, 551067, 551075, 551076 beside today's words MARK.16.6:1, 4, 8, 14, 15",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "ada374a287fff6b2"
+        }
       },
       {
         "n": [
@@ -523,7 +913,16 @@
           "marianus:551064"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551063, 551064 beside today's word MARK.16.6:6",
+            "content/differences/common.json, note sia, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "63fb22dcc013be93"
+        }
       },
       {
         "n": [
@@ -533,7 +932,16 @@
           "marianus:551066"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551066 beside today's word MARK.16.6:7",
+            "content/differences/common.json, note jesus, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "db5b5165587eb5b8"
+        }
       },
       {
         "n": [
@@ -543,7 +951,16 @@
           "marianus:551068"
         ],
         "is": "yatya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551068 beside today's word MARK.16.6:9",
+            "content/differences/common.json, note yatya, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "c8f5079cc3ba9b21"
+        }
       },
       {
         "n": [
@@ -553,7 +970,16 @@
           "marianus:551071"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551071 beside today's word MARK.16.6:11",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "6461128a17003306"
+        }
       },
       {
         "n": [
@@ -563,7 +989,16 @@
           "marianus:551072"
         ],
         "is": "swap",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551072 beside today's word MARK.16.6:12",
+            "content/differences/common.json, note swap, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "b5fe42ff8b361f7d"
+        }
       },
       {
         "n": [
@@ -573,7 +1008,16 @@
           "marianus:551073"
         ],
         "is": "here",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551073 beside today's word MARK.16.6:13",
+            "content/differences/common.json, note here, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "6eb484182ede4711"
+        }
       },
       {
         "n": [
@@ -583,7 +1027,16 @@
           "marianus:551059"
         ],
         "is": "spoke",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551059 beside today's word MARK.16.6:3",
+            "content/differences/common.json, note spoke, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "e5268dc7e696daf6"
+        }
       },
       {
         "n": [
@@ -595,7 +1048,19 @@
         "t": "words",
         "text": "Two verbs for \"to crucify\", with two prefixes: про- in the old text and рас- in today's. The form is the same, \"which was crucified\". The old long ending is -ааго, and today's is -аго.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551069 beside today's word MARK.16.6:10, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:6",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: пропѧти and распѧти",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (long endings)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:6"
+          ],
+          "date": "2026-12-25",
+          "hash": "b09ac84f4c7e2378"
+        }
       },
       {
         "n": [
@@ -607,7 +1072,18 @@
         "t": "words",
         "text": "Two words for \"the place where\". Today's is the old идеже, which this manuscript has in most other verses, as at [John 20:12](read:JOHN.20.12@marianus). Today's text writes its second vowel ѣ.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551077 beside today's word MARK.16.6:16, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:6",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: иде, 2 places in the Marianus, and идеже, 50 places",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:6"
+          ],
+          "date": "2026-12-25",
+          "hash": "800e61a755d3614b"
+        }
       },
       {
         "n": [
@@ -621,7 +1097,18 @@
         "t": "forms",
         "text": "The old text says \"he was laid\". Today's text says \"they laid him\", like the Greek.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551078, 551079 beside today's words MARK.16.6:17, 18, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:6",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (aorist)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:6"
+          ],
+          "date": "2026-12-25",
+          "hash": "dc37497d092e517b"
+        }
       }
     ],
     "MARK 16.7": [
@@ -651,7 +1138,16 @@
           "marianus:551100"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551085, 551086, 551087, 551089, 551091, 551093, 551097, 551098, 551099, 551100 beside today's words MARK.16.7:5, 6, 7, 8, 10, 12, 15, 16, 17, 18",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "bbfcb1f70e1ab0d1"
+        }
       },
       {
         "n": [
@@ -661,7 +1157,16 @@
           "marianus:551081"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551081 beside today's word MARK.16.7:1",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "2d30f7ed9cba662d"
+        }
       },
       {
         "n": [
@@ -671,7 +1176,16 @@
           "marianus:551084"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551084 beside today's word MARK.16.7:4",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "9fa87d9391ed5d19"
+        }
       },
       {
         "n": [
@@ -681,7 +1195,16 @@
           "marianus:551096"
         ],
         "is": "him",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551096 beside today's word MARK.16.7:14",
+            "content/differences/common.json, note him, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "8d8531a589dd8547"
+        }
       },
       {
         "n": [
@@ -693,7 +1216,18 @@
         "t": "forms",
         "text": "The same command, \"go ye\". The old ending is -ѣте, and today's is -ите.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551082 beside today's word MARK.16.7:2, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 91, pp. 130-131 (imperative)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (imperative)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:7"
+          ],
+          "date": "2026-12-25",
+          "hash": "92a8131721967c43"
+        }
       },
       {
         "n": [
@@ -705,7 +1239,19 @@
         "t": "forms",
         "text": "The same command, \"tell ye\". The old ending is -ѣте. Today's is -ите, written -ыте here, because ц had become hard in speech. Today's text has also lost the short vowel ъ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551083 beside today's word MARK.16.7:3, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 91, pp. 130-131 (imperative)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (imperative)",
+            "content/differences/common.json, note tsyend (the same change after ц)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:7"
+          ],
+          "date": "2026-12-25",
+          "hash": "5008517ea915efe1"
+        }
       },
       {
         "n": [
@@ -714,7 +1260,9 @@
         "o": [
           "marianus:551090"
         ],
-        "is": "aat",
+        "t": "sound",
+        "text": "The same form, \"goeth before\". The old text has -ѣа- where today's has -ѧе-: its second vowel has become like the first.",
+        "story": "sounds",
         "status": "draft"
       },
       {
@@ -725,7 +1273,16 @@
           "marianus:551095"
         ],
         "is": "tamo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551095 beside today's word MARK.16.7:13",
+            "content/differences/common.json, note tamo, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "7f4d80e77eb87e17"
+        }
       }
     ],
     "MARK 16.8": [
@@ -749,7 +1306,16 @@
           "marianus:551116"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551102, 551106, 551112, 551113, 551114, 551115, 551116 beside today's words MARK.16.8:1, 5, 9, 10, 11, 12, 13",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "19a366f1aa0db141"
+        }
       },
       {
         "n": [
@@ -761,7 +1327,16 @@
           "marianus:551119"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551104, 551119 beside today's words MARK.16.8:3, 15",
+            "content/differences/common.json, note sha, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "918d1362661188a6"
+        }
       },
       {
         "n": [
@@ -771,7 +1346,16 @@
           "marianus:551105"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551105 beside today's word MARK.16.8:4",
+            "content/differences/common.json, note ot, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "0454388ca8d318eb"
+        }
       },
       {
         "n": [
@@ -781,7 +1365,16 @@
           "marianus:551109"
         ],
         "is": "imperfect",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551109 beside today's word MARK.16.8:6",
+            "content/differences/common.json, note imperfect, read beside the pair"
+          ],
+          "date": "2026-12-25",
+          "hash": "41af41c3c9dd25ec"
+        }
       },
       {
         "n": [
@@ -793,7 +1386,19 @@
         "t": "sound",
         "text": "The same participle, \"having gone out\", built from из-, \"out\", and шедъ, \"having gone\". The old spelling lets the з go before the ш. Today's text writes both letters, and leaves out the ъ after д.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551103 beside today's word MARK.16.8:2, with the Greek",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 35, items 2 and 6, pp. 62-63 (z of a prefix lost before z, s and sh)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:8"
+          ],
+          "date": "2026-12-25",
+          "hash": "3f5cc4c23594dbe1"
+        }
       },
       {
         "n": [],
@@ -803,7 +1408,17 @@
         "t": "text",
         "text": "The old text has \"and\" here, before \"they trembled\". Today's text goes on without it, like the Greek.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551108, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:8"
+          ],
+          "date": "2026-12-25",
+          "hash": "1b1552566c57bdbc"
+        }
       },
       {
         "n": [
@@ -815,7 +1430,18 @@
         "t": "forms",
         "text": "The same word, \"them\", as the object. The old ѩ is its own accusative form. Today's и҆̀хъ is the genitive, which stands for the object when it is people.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551111 beside today's word MARK.16.8:8, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 47 (pronouns) and section 22 (the genitive for persons)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:8"
+          ],
+          "date": "2026-12-25",
+          "hash": "7b3f3724fe29624b"
+        }
       },
       {
         "n": [
@@ -827,7 +1453,19 @@
         "t": "forms",
         "text": "The same word, \"nothing\". The old text has the genitive, which goes with its \"not\". Today's text has no \"not\" here, and uses the plain form of the object.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551117 beside today's word MARK.16.8:14, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 133 (the genitive with a denied verb) and section 152, item 3 (this verse, with no second \"not\")",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: ничьтоже",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:8"
+          ],
+          "date": "2026-12-25",
+          "hash": "2f06e1aa7fd2f160"
+        }
       },
       {
         "n": [],
@@ -837,7 +1475,18 @@
         "t": "text",
         "text": "The old text puts \"not\" before \"they said\", though it already has \"to no one\" and \"nothing\". Today's text goes without it, like the Greek.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 551118, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 152, item 3 (quotes this verse)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:8"
+          ],
+          "date": "2026-12-25",
+          "hash": "abbf72f12c9914ff"
+        }
       },
       {
         "n": [
@@ -851,7 +1500,18 @@
         "t": "sound",
         "text": "The same words, \"they were afraid\" with \"for\" in the middle. Today's text writes the verb, бо and сѧ as one word. It also writes ѧ for ꙗ, and ꙋ for the nasal ѫ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 551120, 551121, 551122 beside today's word MARK.16.8:16, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 87 (imperfect)",
+            "King James Bible, eng-kjv2006, ebible.org: Mark 16:8"
+          ],
+          "date": "2026-12-25",
+          "hash": "a7362b3d5423df80"
+        }
       }
     ]
   }

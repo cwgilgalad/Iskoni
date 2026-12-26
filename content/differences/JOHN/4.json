@@ -641,7 +641,20 @@
         "t": "forms",
         "text": "The same form, \"of Samaria\", in the genitive. The old ending is -ѩ, and today's is -и.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 606835 beside today's word JOHN.4.7:4, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:7",
+            "The data: John 11:1 #5, the checked note on the same change of ending",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 58-60, pp. 78-80 (the soft declension in -a)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 37 (declension)",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:7"
+          ],
+          "date": "2026-12-26",
+          "hash": "d9741eaff5fc1ca1"
+        }
       },
       {
         "n": [
@@ -927,7 +940,20 @@
         "t": "sound",
         "text": "The same words, \"have dealings\" with \"for\" in the middle. Today's text writes the verb, бо and сѧ as one word. It also writes ю for the old ѭ, and leaves out the short vowel ъ after т.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 606877, 606878, 606879 beside today's word JOHN.4.9:17, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:9",
+            "The Elizabeth Bible: John 4:9, the verb, бо and сѧ written as one word",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: sections 2-3, pp. 5-8 (the nasal letters)",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:9"
+          ],
+          "date": "2026-12-26",
+          "hash": "c0de3a790d1ca12e"
+        }
       },
       {
         "n": [],
@@ -1660,7 +1686,18 @@
           "marianus:606952"
         ],
         "is": "iz",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 606952 beside today's word JOHN.4.12:15",
+            "content/differences/common.json, note iz, read beside the pair",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:12",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 3 (the marks)"
+          ],
+          "date": "2026-12-26",
+          "hash": "dab0b1e9020ca3bf"
+        }
       }
     ],
     "JOHN 4.13": [
@@ -1945,9 +1982,9 @@
         "o": [
           "marianus:607009"
         ],
-        "t": "forms",
+        "t": "sound",
         "text": "The same form, the long \"everlasting\". The old text ends it in -ꙑ, and today's in -ый. Today's text also leaves out the short vowel ъ before н.",
-        "story": "recensions",
+        "story": "sounds",
         "status": "draft"
       },
       {
@@ -2298,7 +2335,19 @@
         "t": "forms",
         "text": "The same word, \"husband\", as the object. The old form looks like the nominative. Today's мꙋ́жа is the genitive, which stands for the object when it is a person. Today's ꙋ is what became of the nasal ѫ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 607036 beside today's word JOHN.4.16:6, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:16",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 22 (the genitive for persons) and sections 36 and 48 (nouns, possessive pronouns)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 37 (declension)",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:16"
+          ],
+          "date": "2026-12-26",
+          "hash": "490f016ce5e67920"
+        }
       },
       {
         "n": [
@@ -2310,7 +2359,19 @@
         "t": "forms",
         "text": "The same word, \"thy\", with \"husband\", so its form changes in the same way: the old one looks like the nominative, and today's is the genitive.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 607037 beside today's word JOHN.4.16:7, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:16",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 22 (the genitive for persons) and sections 36 and 48 (nouns, possessive pronouns)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 37 (declension)",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:16"
+          ],
+          "date": "2026-12-26",
+          "hash": "aee00fb5ed9c8896"
+        }
       }
     ],
     "JOHN 4.17": [
@@ -3111,7 +3172,19 @@
         "t": "sound",
         "text": "The same word, \"salvation\", written short under a titlo in both texts. In full the old one is съпасение; today's has lost the short vowel ъ, as speech did.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 607154 beside today's word JOHN.4.22:11, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:22",
+            "The data: the word in full, съпасение, in the Marianus at Luke 1:71, 2:30 and 3:6; Luke 1:47 #5, the checked note on the same change",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:22"
+          ],
+          "date": "2026-12-26",
+          "hash": "dc84d696fc58052a"
+        }
       },
       {
         "n": [
@@ -4628,7 +4701,18 @@
           "marianus:607292"
         ],
         "is": "iz",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 607292 beside today's word JOHN.4.30:3",
+            "content/differences/common.json, note iz, read beside the pair",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:30",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 3 (the marks)"
+          ],
+          "date": "2026-12-26",
+          "hash": "b2fbcee7462cee13"
+        }
       }
     ],
     "JOHN 4.31": [
@@ -5408,7 +5492,20 @@
         "t": "sound",
         "text": "The same plural, \"months\". Today's text writes it short, under a titlo, and ends it in -ы: ц had become hard in speech.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 607363 beside today's word JOHN.4.35:8, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:35",
+            "The data: the word in all its places, with -ц- before the ending; Luke 2:15 #6, the checked note on the same change",
+            "content/differences/common.json, note tsyend",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 36 (the plural ending after a hushing consonant)",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:35"
+          ],
+          "date": "2026-12-26",
+          "hash": "2b813b964125435e"
+        }
       },
       {
         "n": [
@@ -5515,9 +5612,9 @@
         "o": [
           "marianus:607398"
         ],
-        "t": "forms",
+        "t": "sound",
         "text": "The same form, the long \"eternal\", as in verse 14. The old text ends it in -ꙑ, and today's in -ый. Today's text also leaves out the short vowel ъ before н.",
-        "story": "recensions",
+        "story": "sounds",
         "status": "draft"
       },
       {
@@ -5906,7 +6003,20 @@
         "t": "forms",
         "text": "The same tense, the aorist, \"ye entered\", made in two ways. The old one adds -ете to the stem, so it looks just like the present. Today's has the newer ending, -осте.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 607445 beside today's word JOHN.4.38:16, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 4:38",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 92, pp. 131-132, and section 107 (the simple aorist)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (aorist)",
+            "The data: Luke 18:10 #3, the checked note on the same verb; the aorists beside it in this verse, words 607434 and 607438",
+            "King James Bible, eng-kjv2006, ebible.org: John 4:38"
+          ],
+          "date": "2026-12-26",
+          "hash": "59f349197233497b"
+        }
       }
     ],
     "JOHN 4.39": [
@@ -6468,9 +6578,9 @@
         "o": [
           "marianus:607502"
         ],
-        "t": "sound",
+        "t": "forms",
         "text": "The same form, the imperfect, \"they said\". The old text writes it short, under a titlo; read in full it is глаголаахѫ. Today's has one а before the ending, and ꙋ for the nasal ѫ.",
-        "story": "sounds",
+        "story": "recensions",
         "status": "draft"
       },
       {

@@ -162,7 +162,18 @@
     "L0479853c94": {
       "short": "track; after въ: behind, after",
       "more": "In these texts the noun stands only after a preposition. With въ it is \"after\", Greek ὀπίσω: придѣта вь слѣдъ мене, \"Come ye after me\" ([Mark 1:17](read:MARK.1.17@marianus)). съ слѣда is \"from behind\" ([Luke 8:44](read:LUKE.8.44@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 28, zogr 7), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 1:17",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 8:44",
+          "The data: all 35 places of this word, each after a preposition"
+        ],
+        "date": "2026-12-25",
+        "hash": "ecde944702e6ac8f"
+      }
     },
     "L04ff82f997": {
       "short": "to crucify",
@@ -426,7 +437,17 @@
     "L0b76d3239d": {
       "short": "quickly, soon",
       "more": "It renders Greek ταχέως: сѣдъ скоро напиши, \"sit down quickly, and write\" ([Luke 16:6](read:LUKE.16.6@marianus)). The form for comparing is скорѣе: тече скорѣе петра, \"did outrun Peter\", word for word \"ran more quickly than Peter\" ([John 20:4](read:JOHN.20.4@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 4, zogr 1, psal-sin 1), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 16:6",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:4"
+        ],
+        "date": "2026-12-25",
+        "hash": "5c361a5655afd5e4"
+      }
     },
     "L0b7cd30a1d": {
       "short": "spring, fountain",
@@ -447,7 +468,18 @@
     "L0b81c93b05": {
       "short": "outside",
       "more": "It says where someone is, Greek ἔξω: молитвѫ дѣѩ вьнѣ, \"praying without\" ([Luke 1:10](read:LUKE.1.10@marianus)). For movement, \"out\", the texts have вънъ ([John 9:34](read:JOHN.9.34@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (zogr 4, marianus 11), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 1:10",
+          "King James Bible, eng-kjv2006, ebible.org: John 9:34",
+          "The data: all 15 places of this word beside the 29 of the word for \"out\""
+        ],
+        "date": "2026-12-25",
+        "hash": "87bf142144db9934"
+      }
     },
     "L0be8b9005c": {
       "short": "clay, mud",
@@ -666,7 +698,17 @@
     "L0fa35394ea": {
       "short": "to go up; to spring up",
       "more": "It is ити, \"to go\", with въз-, \"up\", and renders Greek ἀναβαίνω: никтоже възиде на небо, \"no man hath ascended up to heaven\" ([John 3:13](read:JOHN.3.13@marianus)). It is also said of plants: вьзиде тръние, \"the thorns sprung up\" ([Matthew 13:7](read:MATT.13.7@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 17, zogr 3, psal-sin 11), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 3:13",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 13:7"
+        ],
+        "date": "2026-12-25",
+        "hash": "1c4cfa4b72b7e4ed"
+      }
     },
     "L0fd062b89d": {
       "short": "to rise again, to arise",
@@ -1260,7 +1302,17 @@
     "L1f900e1f25": {
       "short": "to go up, to rise",
       "more": "The lasting partner of the verb in възиде, \"ascended\", for going up as something under way or repeated: въсхождѫ къ отьцю моемоу, \"I ascend unto my Father\" ([John 20:17](read:JOHN.20.17@marianus)). It is also said of plants ([Mark 4:8](read:MARK.4.8@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 12, psal-sin 3), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:17",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 4:8"
+        ],
+        "date": "2026-12-25",
+        "hash": "cabd3831f68156d4"
+      }
     },
     "L2026f6b774": {
       "short": "for; for even",
@@ -1511,7 +1563,17 @@
     "L2502dd7516": {
       "short": "to tell, to declare",
       "more": "It is вѣдѣти, \"to know\", with по- before it, and has the same endings: повѣмь вьсѣ чюдеса твоꙗ, \"I will declare all thy wonderful works\" ([Psalm 74:2](read:PS.74.2@psal-sin)). The command is повѣждь, \"tell\" ([John 20:15](read:JOHN.20.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 14, zogr 2, psal-sin 16), with the Greek beside it",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 74:2",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:15"
+        ],
+        "date": "2026-12-25",
+        "hash": "58c26ef281ea7372"
+      }
     },
     "L250318465f": {
       "short": "alive, living",
@@ -1623,7 +1685,17 @@
     "L2871d85e4d": {
       "short": "early, in the morning",
       "more": "It is за with оутро, \"morning\", and renders Greek πρωΐ: заоутра радость, \"joy shall be in the morning\" ([Psalm 29:6](read:PS.29.6@psal-sin)). The edition of the Gospels prints it as two words, за оутра ([John 20:1](read:JOHN.20.1@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (zogr 1, marianus 3, psal-sin 2), with the Greek beside it",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 29:6",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:1"
+        ],
+        "date": "2026-12-25",
+        "hash": "2a53b0982fd763a4"
+      }
     },
     "L295412ed70": {
       "short": "ship, boat",
@@ -1674,7 +1746,17 @@
     "L2a02fd43e2": {
       "short": "to clothe",
       "more": "нагъ и одѣсте мѧ, \"Naked, and ye clothed me\" ([Matthew 25:36](read:MATT.25.36@marianus)). Its past passive participle, одѣнъ, is \"clothed\" ([Mark 16:5](read:MARK.16.5@marianus)). It mostly renders Greek περιβάλλω.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 8, zogr 2, psal-sin 3), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 25:36",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 16:5"
+        ],
+        "date": "2026-12-25",
+        "hash": "ed436b2fd673c409"
+      }
     },
     "L2a4177be47": {
       "short": "nation; tongue, language",
@@ -1710,7 +1792,16 @@
     "L2b59306a6d": {
       "short": "amazement, terror",
       "more": "It renders Greek ἔκστασις and θάμβος: оужаснѫшѧ сѧ оужасомь велиемь, \"they were astonished with a great astonishment\" ([Mark 5:42](read:MARK.5.42@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 4, zogr 1, psal-sin 3), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 5:42"
+        ],
+        "date": "2026-12-25",
+        "hash": "627d4df20fcedb6d"
+      }
     },
     "L2b7967f9e7": {
       "short": "asks what should be \"no\"; also \"lest\"",
@@ -1818,7 +1909,16 @@
     "L2dbb85846a": {
       "short": "in Hebrew, in the Hebrew tongue",
       "more": "An adverb, for Greek ἑβραϊστί. The texts have it only in the Gospel of John, mostly beside a name or a word of the country: ꙗже нарицаатъ сѧ евреискꙑ витезда, \"which is called in the Hebrew tongue Bethesda\" ([John 5:2](read:JOHN.5.2@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 5), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 5:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "7d4093c0ee55363b"
+      }
     },
     "L2dea3349da": {
       "short": "servant, slave",
@@ -2147,7 +2247,17 @@
     "L34f5911cd1": {
       "short": "to rise (of the sun, of light)",
       "more": "It renders Greek ἀνατέλλω: въсиꙗ слънъце, \"The sun arises\" ([Psalm 103:22](read:PS.103.22@psal-sin)). In the Psalms it is also said of truth, which has \"sprung out of the earth\" ([Psalm 84:12](read:PS.84.12@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 3, zogr 2, psal-sin 4), with the Greek beside it",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 103:22",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 84:12"
+        ],
+        "date": "2026-12-25",
+        "hash": "a80bd618b7f93904"
+      }
     },
     "L358020c548": {
       "short": "dance; company of dancers or singers",
@@ -3733,7 +3843,17 @@
     "L5e8a181535": {
       "short": "to pass, to pass by; to be past",
       "more": "Said of people: тѫдѣ хотѣаше минѫти, \"he was to pass that [way]\" ([Luke 19:4](read:LUKE.19.4@marianus)), and of time: година минѫ юже, \"the time is now past\" ([Matthew 14:15](read:MATT.14.15@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 10, zogr 4), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 19:4",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 14:15"
+        ],
+        "date": "2026-12-25",
+        "hash": "2691a69136a771a8"
+      }
     },
     "L603eb74b4e": {
       "short": "seed; offspring",
@@ -3923,7 +4043,18 @@
     "L64a548e8cb": {
       "short": "Magdalene, woman of Magdala",
       "more": "The second name of one of the women called Mary, for Greek Μαγδαληνή: мариꙗ магдалꙑни, \"Mary Magdalene\" ([Matthew 28:1](read:MATT.28.1@marianus)). The Greek name is made from the name of a town, Magdala.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 12), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 28:1",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 15:39 (the town)",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, the entry Magdalyni"
+        ],
+        "date": "2026-12-25",
+        "hash": "58ce27cdf08fe189"
+      }
     },
     "L64d17a8c00": {
       "short": "never, at any time",
@@ -4385,7 +4516,16 @@
     "L6e65d42e28": {
       "short": "sun",
       "more": "Neuter. It renders Greek ἥλιος: слъньце помрачитъ сѧ, \"the sun shall be darkened\" ([Mark 13:24](read:MARK.13.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 12, zogr 2, psal-sin 13), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 13:24"
+        ],
+        "date": "2026-12-25",
+        "hash": "7cab8adf6bbd0425"
+      }
     },
     "L6e7e30f7fb": {
       "short": "to strike down, to kill",
@@ -4496,7 +4636,17 @@
     "L71aad396ae": {
       "short": "of Jesus",
       "more": "An adjective made from the name, for the Greek genitive Ἰησοῦ. It agrees with its noun: \"the feet of Jesus\" ([John 12:3](read:JOHN.12.3@marianus)), \"the body of Jesus\" ([John 20:12](read:JOHN.20.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 24, zogr 2), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 12:3",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:12"
+        ],
+        "date": "2026-12-25",
+        "hash": "c712a20e8aa0aeee"
+      }
     },
     "L7209e6a6f3": {
       "short": "time",
@@ -4758,7 +4908,17 @@
     "L7818a72ac2": {
       "short": "but, yet, nevertheless",
       "more": "It mostly renders Greek πλήν, and sets a limit to what was said before: обаче не моꙗ волѣ нъ твоꙗ да бѫдетъ, \"nevertheless not my will, but thine, be done\" ([Luke 22:42](read:LUKE.22.42@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 21, zogr 2, psal-sin 13), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 22:42",
+          "Sreznevsky, Materialy, the entry for this word"
+        ],
+        "date": "2026-12-25",
+        "hash": "19a9ad64e1ce3e6b"
+      }
     },
     "L7927e327a2": {
       "short": "sabbath; week",
@@ -4931,12 +5091,32 @@
     "L7c032ca182": {
       "short": "white",
       "more": "It renders Greek λευκός: ризꙑ его бꙑшѧ бѣлꙑ ꙗко свѣтъ, \"his raiment was white as the light\" ([Matthew 17:2](read:MATT.17.2@marianus)). In the plural, by itself, it can mean white clothes ([John 20:12](read:JOHN.20.12@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 6, zogr 1), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Matthew 17:2",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:12"
+        ],
+        "date": "2026-12-25",
+        "hash": "2f05a7ff594d07cf"
+      }
     },
     "L7c6c718582": {
       "short": "to go in; to get into (a boat)",
       "more": "Mostly said of getting into a boat, Greek ἐμβαίνω: вълѣзъ же въ единъ отъ корабицю, \"And he entered into one of the ships\" ([Luke 5:3](read:LUKE.5.3@marianus)). It is also said of a tomb ([Mark 16:5](read:MARK.16.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 17, zogr 4), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 5:3",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 16:5"
+        ],
+        "date": "2026-12-25",
+        "hash": "445c11f033f1eaf7"
+      }
     },
     "L7ce169122a": {
       "short": "to cast away; with сѧ, to deny",
@@ -4971,7 +5151,16 @@
     "L7d63ca4db9": {
       "short": "to announce, to proclaim",
       "more": "The lasting partner of възвѣстити: творъ же рѫкоу его възвѣштаетъ тврдъ, \"the firmament proclaims the work of his hands\" ([Psalm 18:2](read:PS.18.2@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 2, psal-sin 6), with the Greek beside it",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 18:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "02723057dcd5eaeb"
+      }
     },
     "L7d878ec23a": {
       "short": "food, meat",
@@ -5081,7 +5270,17 @@
     "L7f9248b9be": {
       "short": "young man",
       "more": "It renders Greek νεανίσκος. It is masculine, though it has the endings of a noun in -а, like жена: видѣшѧ юношѫ, \"they saw a young man\" ([Mark 16:5](read:MARK.16.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 6, zogr 2, psal-sin 3), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 16:5",
+          "Sreznevsky, Materialy, the entry for this word"
+        ],
+        "date": "2026-12-25",
+        "hash": "a7d79a1a12aae9ae"
+      }
     },
     "L7ffa4126b2": {
       "short": "to call blessed",
@@ -5945,7 +6144,16 @@
     "L9b3f0eaf1c": {
       "short": "to be amazed, to be affrighted (with сѧ)",
       "more": "It is said of people struck with wonder or fear, for Greek ἐξίστημι and ἐκθαμβέω: оужасѫ сѧ вьси, \"they were all amazed\" ([Mark 1:27](read:MARK.1.27@marianus)). It belongs with оужасъ, \"terror, amazement\".",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 5, zogr 1), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 1:27"
+        ],
+        "date": "2026-12-25",
+        "hash": "6a3a7a418bb0e28c"
+      }
     },
     "L9c50975d2e": {
       "short": "to make peace",
@@ -5996,7 +6204,17 @@
     "L9cf664a368": {
       "short": "right (not left)",
       "more": "Said of a hand, an ear or a side: оухо десное, \"right ear\" ([John 18:10](read:JOHN.18.10@marianus)). The feminine is used by itself for the right hand: сѣди о деснѫѭ мене, \"Sit thou on my right hand\" ([Mark 12:36](read:MARK.12.36@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 25, zogr 6, psal-sin 10), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 18:10",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 12:36"
+        ],
+        "date": "2026-12-25",
+        "hash": "39c84634273b2431"
+      }
     },
     "L9dc243305b": {
       "short": "mountain, hill",
@@ -6400,7 +6618,17 @@
     "La8e2af4956": {
       "short": "to flee, to run away",
       "more": "It renders Greek φεύγω: а наемьникъ бѣжитъ, \"The hireling fleeth\" ([John 10:13](read:JOHN.10.13@marianus)), and камо бѣжѫ, \"whither shall I flee\" ([Psalm 138:7](read:PS.138.7@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 10, zogr 4, psal-sin 4), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 10:13",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 138:7"
+        ],
+        "date": "2026-12-25",
+        "hash": "ae0fa243b89b08f0"
+      }
     },
     "La93e80e044": {
       "short": "to humble, to abase",
@@ -6464,7 +6692,17 @@
     "Lab3f2fbe4e": {
       "short": "to stoop and look in; to look down",
       "more": "In the Gospels it is said at the tomb, Greek παρακύπτω: приникъ видѣ ризꙑ единꙑ лежѧштѧ, \"stooping down, he beheld the linen clothes laid by themselves\" ([Luke 24:12](read:LUKE.24.12@marianus)). In the Psalms God, or righteousness, looks down from heaven ([Psalm 13:2](read:PS.13.2@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 3, psal-sin 4), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 24:12",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 13:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "29b32e7be8d2d61c"
+      }
     },
     "Lab68be5993": {
       "short": "way, road",
@@ -6805,7 +7043,17 @@
     "Lb846de85a3": {
       "short": "back, backward",
       "more": "It renders Greek ὀπίσω: идѫ въспѧть, \"went back\" ([John 6:66](read:JOHN.6.66@marianus)), and море видѣ и побѣже и иоръданъ възврати сѩ вьспѩть, \"The sea saw and fled: Jordan was turned back\" ([Psalm 113:3](read:PS.113.3@psal-sin)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 7, psal-sin 12), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 6:66",
+          "Brenton Septuagint in English, eng-Brenton, ebible.org: Psalm 113:3"
+        ],
+        "date": "2026-12-25",
+        "hash": "2abd48f07730393f"
+      }
     },
     "Lb88b3a62ce": {
       "short": "to despise",
@@ -6870,7 +7118,18 @@
     "Lba5c3f8ced": {
       "short": "door",
       "more": "It renders Greek θύρα. These texts have it only in the plural, even where the Greek has one door: азъ есмъ двьри, \"I am the door\" ([John 10:9](read:JOHN.10.9@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 20, zogr 3, psal-sin 3), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 10:9",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, the entry for this word",
+          "The data: all 26 places of this word, every one of them tagged plural"
+        ],
+        "date": "2026-12-25",
+        "hash": "87f79cb3c6870839"
+      }
     },
     "Lba6832410c": {
       "short": "power, strength; mighty work",
@@ -7262,7 +7521,17 @@
     "Lc6f4875595": {
       "short": "to go before, to go ahead of",
       "more": "It renders Greek προάγω, and the person left behind is in the accusative: варѣатъ вꙑ въ галилеи, \"he goeth before you into Galilee\" ([Mark 16:7](read:MARK.16.7@marianus)). It is the lasting partner of варити, which has the same meaning.",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 5), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 16:7",
+          "The data: the word for \"go before\" in Mark 14:28, 6:45 and Matthew 17:25, 14:22 beside this one"
+        ],
+        "date": "2026-12-25",
+        "hash": "75c47c94cd946784"
+      }
     },
     "Lc75bb5b6d0": {
       "short": "peace",
@@ -8115,7 +8384,17 @@
     "Lda257f3e45": {
       "short": "brothers, brethren",
       "more": "A feminine noun in the singular that means several brothers together, for Greek ἀδελφοί. Its verb is plural: ни братрьꙗ бо его вѣроваахѫ вь него, \"neither did his brethren believe in him\" ([John 7:5](read:JOHN.7.5@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 31, zogr 5, psal-sin 6), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 7:5",
+          "The data: all 42 places of this word, with the verb beside it"
+        ],
+        "date": "2026-12-25",
+        "hash": "14d6c4c0ab265eae"
+      }
     },
     "Lda365d283b": {
       "short": "already, now; with не, no more",
@@ -8135,7 +8414,17 @@
     "Ldae0095b34": {
       "short": "Jacob's, of James",
       "more": "An adjective made from the name иꙗковъ. English writes it Jacob for the patriarch, in both Testaments, and James for the men of that name around Jesus. стоуденецъ иꙗковль is \"Jacob's well\" ([John 4:6](read:JOHN.4.6@marianus)), and братра иꙗковлѣ is \"the brother of James\" ([Mark 5:37](read:MARK.5.37@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 11, zogr 2, psal-sin 22), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:6",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 5:37"
+        ],
+        "date": "2026-12-25",
+        "hash": "71d4b17ea33485e4"
+      }
     },
     "Ldb0f21c9b4": {
       "short": "an object of pity",
@@ -8258,7 +8547,17 @@
     "Lde368f3fe1": {
       "short": "spice, sweet spices",
       "more": "Borrowed from Greek ἄρωμα. The texts use it in the plural, for what was brought to anoint and bury the body of Jesus: ароматꙑ ([Luke 24:1](read:LUKE.24.1@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 4), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Luke 24:1",
+          "Sreznevsky, Materialy, the entry for this word (John 19:40)"
+        ],
+        "date": "2026-12-25",
+        "hash": "cd4cd6337213e968"
+      }
     },
     "Lde6a336d65": {
       "short": "glory",
@@ -8293,7 +8592,17 @@
     "Le0493680ca": {
       "short": "to be amazed, to be alarmed (with сѧ)",
       "more": "The lasting partner of the verb in оужасѫ сѧ, \"they were affrighted\": оученици же оужасаахѫ сѧ о словесехъ его, \"the disciples were astonished at his words\" ([Mark 10:24](read:MARK.10.24@marianus)).",
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: every place of this word in the app (marianus 9, zogr 2), with the Greek beside it",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 10:24",
+          "Miklosich, Lexicon palaeoslovenico-graeco-latinum, the entry for this word"
+        ],
+        "date": "2026-12-25",
+        "hash": "e701e28c8baea296"
+      }
     },
     "Le1316b99c9": {
       "short": "with сѧ, to be rich",

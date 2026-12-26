@@ -231,7 +231,18 @@
           "m": "-s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 16 pairs and the tags of today's words 1-16 of MARK.16.1, read against the Marianus words marianus:550977 to marianus:550996 with their grammar and Greek; today's words 2, 10, 16 have a word or grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:1",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (word 2, the long participle, dative of the feminine) and section 22 (word 16, the genitive for a person as the object)"
+        ],
+        "date": "2026-12-25",
+        "hash": "3c7b47bac500873a"
+      }
     },
     "MARK 16.2": {
       "pairs": [
@@ -404,7 +415,18 @@
           "m": "-s---nd--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 12 pairs and the tags of today's words 1-12 of MARK.16.2, read against the Marianus words marianus:550998 to marianus:551010 with their grammar and Greek; today's words 6 have a word or grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:2",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (the participle, word 11)"
+        ],
+        "date": "2026-12-25",
+        "hash": "c1559468fdc8a5a6"
+      }
     },
     "MARK 16.3": {
       "pairs": [
@@ -565,7 +587,18 @@
           "m": "-s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 11 pairs and the tags of today's words 1-11 of MARK.16.3, read against the Marianus words marianus:551012 to marianus:551023 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:3",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 36 (declension)"
+        ],
+        "date": "2026-12-25",
+        "hash": "ce24922fc4c14ccf"
+      }
     },
     "MARK 16.4": {
       "pairs": [
@@ -726,7 +759,18 @@
           "m": "---------n"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 11 pairs and the tags of today's words 1-11 of MARK.16.4, read against the Marianus words marianus:551025 to marianus:551036 with their grammar and Greek",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:4",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (the participle, word 2) and section 100 (word 6)"
+        ],
+        "date": "2026-12-25",
+        "hash": "9e96e5ebd6c66496"
+      }
     },
     "MARK 16.5": {
       "pairs": [
@@ -937,7 +981,18 @@
           "m": "3paia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 14 pairs and the tags of today's words 1-15 of MARK.16.5, read against the Marianus words marianus:551038 to marianus:551054 with their grammar and Greek; today's words 2, 7, 8, 9, 10 have a word or grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:5",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (words 2 and 7), section 57 (word 9, the plural after a preposition) and section 100 (word 10)"
+        ],
+        "date": "2026-12-25",
+        "hash": "b1875630e3987b0c"
+      }
     },
     "MARK 16.6": {
       "pairs": [
@@ -1190,7 +1245,18 @@
           "m": "3s---mg--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 17 pairs and the tags of today's words 1-18 of MARK.16.6, read against the Marianus words marianus:551057 to marianus:551079 with their grammar and Greek; today's words 3, 10, 16, 17, 18 have a word or grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:6",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 100 (word 10), section 86 (the aorist, words 3 and 17) and section 47 (word 18, the genitive as the object)"
+        ],
+        "date": "2026-12-25",
+        "hash": "ab555eef361ff9f5"
+      }
     },
     "MARK 16.7": {
       "pairs": [
@@ -1449,7 +1515,18 @@
           "m": "2p---qd--i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 18 pairs and the tags of today's words 1-18 of MARK.16.7, read against the Marianus words marianus:551081 to marianus:551100 with their grammar and Greek; today's words 13, 14 have a word or grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:7",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 93 (imperative, words 2 and 3) and section 47 (word 14, the genitive as the object)"
+        ],
+        "date": "2026-12-25",
+        "hash": "5a6f6302690877c3"
+      }
     },
     "MARK 16.8": {
       "pairs": [
@@ -1696,7 +1773,18 @@
           "m": "3piia----i"
         }
       },
-      "status": "draft"
+      "status": "ai-checked",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: all 18 pairs and the tags of today's words 1-16 of MARK.16.8, read against the Marianus words marianus:551102 to marianus:551122 with their grammar and Greek; today's words 8, 14 have a word or grammar of their own",
+          "The data: treebank/lexicon.json, the dictionary words the tags name",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+          "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 47 (word 8, the genitive as the object) and section 98 (word 2)"
+        ],
+        "date": "2026-12-25",
+        "hash": "b2363afcc1e9463d"
+      }
     }
   }
 }

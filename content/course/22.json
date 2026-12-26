@@ -8,7 +8,7 @@
         "p": "The old language counts in two ways. The numbers from **one to four** agree with the thing counted, as adjectives do. From **five up**, the number is itself a noun, and the thing counted stands in the genitive plural, much as English says \"a pair **of shoes**\"."
       },
       {
-        "p": "To say **when** something happened, the texts often use the accusative, with въ or without it: въ третии день, \"the third day\" ([John 2:1](read:JOHN.2.1@marianus)). An event can mark the time too, in the dative absolute of [Chapter 18](chapter:18). One verse of this chapter's reading has both."
+        "p": "To say **when** something happened, the texts often use the accusative, with въ or without it: въ третии день, \"the third day\" ([John 2:1](read:JOHN.2.1@marianus)). An event can mark the time too, in the dative absolute of [Chapter 18](chapter:18). Two verses of this chapter's reading have both."
       },
       {
         "example": {
@@ -27,7 +27,7 @@
         "h": "Counting"
       },
       {
-        "p": "единъ, \"one\", has endings like those of тъ, \"that\": единого, единомоу, единѫ. дъва, \"two\", takes the dual of [Chapter 12](chapter:12), and its feminine and neuter form is дъвѣ or дьвѣ. три, \"three\", and четꙑре, \"four\", take the plural."
+        "p": "единъ, \"one\", has endings like those of тъ, \"that\": единого, единомоу, единѫ. дъва, \"two\", takes the dual of [Chapter 12](chapter:12), and its feminine and neuter form is дъвѣ or дьвѣ. The scribes write ъ or ь in дъвѣма too. три, \"three\", and четꙑре, \"four\", take the plural."
       },
       {
         "table": {
@@ -94,7 +94,7 @@
             ],
             [
               "Dative",
-              "дьвѣма",
+              "дъвѣма",
               "тремъ",
               "четꙑремъ"
             ],
@@ -215,7 +215,7 @@
       "from": 1,
       "to": 8,
       "ms": "marianus",
-      "status": "draft",
+      "status": "ai-checked",
       "text": "Verse 2 names the day, and then the hour by the sun. Tap the two words for \"the first day of the week\", and the two for \"at the rising of the sun\".",
       "answers": [
         "marianus:551003",
@@ -223,14 +223,25 @@
         "marianus:551009",
         "marianus:551010"
       ],
-      "why": "единѫ соботъ, \"one of the sabbaths\", is the day, in the accusative after вь. въсиꙗвъшю слъньцю is the hour, in the dative absolute: \"the sun having risen\"."
+      "why": "единѫ соботъ, \"one of the sabbaths\", is the day, in the accusative after вь. въсиꙗвъшю слъньцю is the hour, in the dative absolute: \"the sun having risen\".",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 551002 to 551010, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:2",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 16:2",
+          "content/course/18.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "416f03f9fe642520"
+      }
     },
     {
       "c": "JOHN 20",
       "from": 1,
       "to": 18,
       "ms": "marianus",
-      "status": "draft",
+      "status": "ai-checked",
       "text": "In verses 1 to 10 most of the verbs are aorists, one step after another. A few are imperfects, for what was so or was going on. Tap the imperfects.",
       "answers": [
         "marianus:620339",
@@ -239,7 +250,18 @@
         "marianus:620421",
         "marianus:620458"
       ],
-      "why": "люблѣаше, \"loved\", бѣ, \"was\", and вѣдѣахѫ, \"they knew\", tell what was so. идѣашете and течаашете, of the two disciples, tell what was going on. In verse 4 the same verb changes: течаашете, \"they ran both together\", and then the aorist тече, for the one who did outrun Peter."
+      "why": "люблѣаше, \"loved\", бѣ, \"was\", and вѣдѣахѫ, \"they knew\", tell what was so. идѣашете and течаашете, of the two disciples, tell what was going on. In verse 4 the same verb changes: течаашете, \"they ran both together\", and then the aorist тече, for the one who did outrun Peter.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus every verb of John 20:1-10 (620330 to 620480), with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:1-10",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:1-10",
+          "content/course/14.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "19e464d06e62e1a9"
+      }
     }
   ],
   "forms": [
@@ -300,7 +322,7 @@
     {
       "id": "find-counted",
       "kind": "find",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Are not five sparrows sold for two farthings?\" Tap the two words for the things counted: the sparrows and the farthings.",
       "show": {
         "c": "LUKE 12",
@@ -326,12 +348,21 @@
           "why": "едина is \"one\", in \"not one of them\"."
         }
       ],
-      "other": "That word is neither the sparrows nor the farthings. Look beside the two numbers."
+      "other": "That word is neither the sparrows nor the farthings. Look beside the two numbers.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus the words of the verse shown, with their tags and the Greek",
+          "Leskien, Handbuch (1922), §§71-74a pp. 93-95"
+        ],
+        "date": "2026-12-25",
+        "hash": "ab1576fcb0426dc9"
+      }
     },
     {
       "id": "grammar-loaves",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Which hath five barley loaves, and two small fishes.\" What form is хлѣбъ?",
       "show": {
         "c": "JOHN 6",
@@ -367,12 +398,22 @@
           "right": true,
           "why": "After пѧть the thing counted is genitive plural. дьвѣ рꙑбѣ, \"two fishes\", beside it is dual."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus the words of the verse shown, with their tags and the Greek",
+          "Leskien, Handbuch (1922), §§71-74a pp. 93-95",
+          "content/course/12.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "2bbca9a46c068df9"
+      }
     },
     {
       "id": "type-years",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "лѣто is \"year\". Write \"years\" as it stands after осмь, \"eight\".",
       "about": {
         "l": "Lb82cafc790",
@@ -399,12 +440,21 @@
           "why": "That is one year."
         }
       ],
-      "other": "Put the word in the genitive plural."
+      "other": "Put the word in the genitive plural.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: forms of the word Lb82cafc790 in Marianus, Zographensis and the Psalter",
+          "Leskien, Handbuch (1922), §§71-74a pp. 93-95"
+        ],
+        "date": "2026-12-25",
+        "hash": "c32be863176a1f26"
+      }
     },
     {
       "id": "type-five",
       "kind": "type",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "пѧть is \"five\". Write it as it stands after отъ, in \"of the five loaves\".",
       "about": {
         "l": "L694adbb228",
@@ -427,12 +477,22 @@
           "why": "That is the instrumental."
         }
       ],
-      "other": "Put the number itself in the genitive: it ends in -и."
+      "other": "Put the number itself in the genitive: it ends in -и.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus John 6:13, the genitive after five",
+          "Leskien, Handbuch (1922), §§71-74a pp. 93-95",
+          "content/course/9.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "ac573ee72a031c02"
+      }
     },
     {
       "id": "choose-eighteen",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Those …, upon whom the tower in Siloam fell.\" How many people is that?",
       "show": {
         "c": "LUKE 13",
@@ -458,12 +518,21 @@
           "text": "Eight",
           "why": "осмь alone is eight. на десѧте adds the ten."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus the words of the verse shown, with their tags and the Greek",
+          "Leskien, Handbuch (1922), §74a p. 95"
+        ],
+        "date": "2026-12-25",
+        "hash": "5145dd3177ac73e4"
+      }
     },
     {
       "id": "choose-after-six",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And after six days Jesus taketh Peter, James, and John.\" шести is locative, after по. Why is денъ not locative too?",
       "show": {
         "c": "MATT 17",
@@ -488,12 +557,22 @@
           "text": "денъ is the accusative, for how long",
           "why": "денъ can also be an accusative, \"a day\", but one day would not go with \"six\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 572359 to 572361 (Matthew 17:1)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Matthew 17:1",
+          "Leskien, Handbuch (1922), §§71-74a pp. 93-95"
+        ],
+        "date": "2026-12-25",
+        "hash": "3cf2e8dac983bd64"
+      }
     },
     {
       "id": "greek-sixth",
       "kind": "greek",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And in the sixth month the angel Gabriel was sent.\" Which Greek word does шестꙑ answer?",
       "show": {
         "c": "LUKE 1",
@@ -517,12 +596,22 @@
           "right": true,
           "why": "\"Sixth\". It is an adjective in both languages: ἕκτῳ goes with μηνὶ, and шестꙑ with мѣсѧцъ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus the words of the verse shown, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: the verse shown",
+          "Leskien, Handbuch (1922), §74a p. 95"
+        ],
+        "date": "2026-12-25",
+        "hash": "cd865e7fc950366a"
+      }
     },
     {
       "id": "grammar-by-night",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"He that came to Jesus by night.\" What form is ноштиѭ?",
       "show": {
         "c": "JOHN 7",
@@ -558,12 +647,22 @@
           },
           "why": "The locative is ношти, and it needs a preposition."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus John 7:50, noun in the instrumental",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 7:50",
+          "King James Bible, eng-kjv2006, ebible.org: John 7:50"
+        ],
+        "date": "2026-12-25",
+        "hash": "749cb48bfc8f1574"
+      }
     },
     {
       "id": "translate-third-day",
       "kind": "translate",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Put it into English. Look for the words that say when, and for the verb \"was\".",
       "show": {
         "c": "JOHN 2",
@@ -571,14 +670,24 @@
         "ms": "marianus"
       },
       "model": "And the third day there was a marriage in Cana of Galilee; and the mother of Jesus was there.",
-      "why": "въ третии день is the accusative of time. бꙑстъ is the aorist, for the marriage that took place, and бѣ tells who was there."
+      "why": "въ третии день is the accusative of time. бꙑстъ is the aorist, for the marriage that took place, and бѣ tells who was there.",
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus the words of the verse shown, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: the verse shown",
+          "King James Bible, eng-kjv2006, ebible.org: the verse shown"
+        ],
+        "date": "2026-12-25",
+        "hash": "ba6e8453d8fe8413"
+      }
     }
   ],
   "check": [
     {
       "id": "check-first-day",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "Which day is this?",
       "show": {
         "c": "MARK 16",
@@ -607,7 +716,17 @@
           "text": "One sabbath out of many",
           "why": "That is close to the words, but here соботъ is the week."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 551002 to 551004, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:2",
+          "King James Bible, eng-kjv2006, ebible.org: Mark 16:2"
+        ],
+        "date": "2026-12-25",
+        "hash": "9d94dde79f5587dd"
+      }
     },
     {
       "id": "check-we-know",
@@ -653,14 +772,14 @@
             "person": "1st person",
             "tense": "aorist"
           },
-          "why": "The aorist for \"we\" ends in -хомъ."
+          "why": "The aorist for \"we\" ends in -омъ, as in видѣхомъ, \"we saw\"."
         }
       ]
     },
     {
       "id": "check-fear",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"For they were afraid.\" What form is боꙗхѫ?",
       "show": {
         "c": "MARK 16",
@@ -703,12 +822,22 @@
           "right": true,
           "why": "-хѫ is the ending for \"they\" in the imperfect. The fear was going on as they fled."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 551120, 551117, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:8",
+          "content/course/14.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "27978427202f0211"
+      }
     },
     {
       "id": "check-two-ran",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"So they ran both together.\" What form is течаашете?",
       "show": {
         "c": "JOHN 20",
@@ -751,12 +880,23 @@
           },
           "why": "\"They\", of more than two, ends in -хѫ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 853525, with their tags and the Greek",
+          "The data: Marianus John 20:10, aorist dual",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:4",
+          "content/course/14.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "ccdbd1314b64fbd8"
+      }
     },
     {
       "id": "check-ascend",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "вьзидъ and въсхождѫ are both about going up. How do they differ?",
       "show": {
         "c": "JOHN 20",
@@ -785,12 +925,23 @@
           "text": "The first is an infinitive, and the second is a present",
           "why": "The infinitive ends in -ти."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 620628, 620642, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:17",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:17",
+          "content/course/15.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "862f5a1fc7527a34"
+      }
     },
     {
       "id": "check-shall-roll",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"Who shall roll us away the stone?\" отъвалитъ has the endings of the present. Why does English say \"shall\"?",
       "show": {
         "c": "MARK 16",
@@ -818,7 +969,17 @@
           "right": true,
           "why": "It is \"to roll away\" once and be done, so its present tells of what is still to come."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 551018, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:3",
+          "content/course/16.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "1566d2770a861b45"
+      }
     },
     {
       "id": "check-came-first",
@@ -849,14 +1010,14 @@
         },
         {
           "text": "\"The one who comes\", a present participle",
-          "why": "-ш- after д marks the past participle. -шед- itself is a past stem."
+          "why": "-шед- is a past stem, \"having gone\". \"He that cometh\" is грѧдꙑи, from another stem."
         }
       ]
     },
     {
       "id": "check-rising",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"At the rising of the sun.\" What form is въсиꙗвъшю?",
       "show": {
         "c": "MARK 16",
@@ -905,12 +1066,22 @@
           },
           "why": "That ends in -въ, as видѣвъ, \"having seen\", does."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 551009, 551010, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:2",
+          "content/course/17.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "2168c6a3b0f3d956"
+      }
     },
     {
       "id": "check-rolled",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"The stone was rolled away.\" What form is отъваленъ?",
       "show": {
         "c": "MARK 16",
@@ -957,12 +1128,22 @@
           },
           "why": "The present passive participle has -м-."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 551027 to 551029, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: Mark 16:4",
+          "content/course/19.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "dc0ad30a91052260"
+      }
     },
     {
       "id": "check-rise-again",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"That he must rise again from the dead.\" What form is въскръснѫти?",
       "show": {
         "c": "JOHN 20",
@@ -1001,12 +1182,22 @@
           "right": true,
           "why": "-ти marks the infinitive. It leans on подобаатъ, \"it must be\"."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 620464, 620466, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:9",
+          "content/course/20.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "9b523bd4da1517c8"
+      }
     },
     {
       "id": "check-borne",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"If thou have borne him hence.\" Which tense is еси възѧлъ, and what does it say?",
       "show": {
         "c": "JOHN 20",
@@ -1035,12 +1226,23 @@
           "right": true,
           "why": "The present of \"to be\", еси, with the l-participle makes the perfect."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 620581, 620582, with their tags and the Greek",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:15",
+          "King James Bible, eng-kjv2006, ebible.org: John 20:15",
+          "content/course/21.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "941134055dd8e96b"
+      }
     },
     {
       "id": "check-angels",
       "kind": "grammar",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "\"And seeth two angels in white sitting.\" What form is сѣдѧшта?",
       "show": {
         "c": "JOHN 20",
@@ -1089,7 +1291,18 @@
           },
           "why": "That is сѣдѧштѧ, said of more than two."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: Marianus 620497 to 620499, with their tags and the Greek",
+          "The data: Marianus 551044 (Mark 16:5)",
+          "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:12",
+          "content/course/17.json, the lesson, read beside the item"
+        ],
+        "date": "2026-12-25",
+        "hash": "4b00f3778ee2501c"
+      }
     }
   ]
 }

@@ -5407,7 +5407,21 @@
         "t": "sound",
         "text": "The same participle, \"saying\", for one woman. Today's text writes щ for -шт-, and ю for ѭ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 614240 beside today's word JOHN.11.32:14, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 11:32",
+            "The data: the same participle in the Marianus, short at Luke 1:24 and John 11:3, and with глагол- in full at John 9:19 and Luke 1:66",
+            "The data: John 9:19 #3 and Luke 24:29 #3, checked notes on the same participle",
+            "content/differences/common.json, notes nasals and shta",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 69, p. 88 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: John 11:32"
+          ],
+          "date": "2026-12-26",
+          "hash": "e74cbbf17b98fffb"
+        }
       },
       {
         "n": [

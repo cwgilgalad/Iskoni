@@ -19,7 +19,16 @@
           "marianus:853524"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 853518, 853519, 853520, 853521, 853524 beside today's words JOHN.20.1:14, 15, 16, 17, 20",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "b12cde94d3d4d480"
+        }
       },
       {
         "n": [
@@ -31,7 +40,16 @@
           "marianus:853522"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 853506, 853522 beside today's words JOHN.20.1:1, 18",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "99e2313a2266cc42"
+        }
       },
       {
         "n": [
@@ -41,7 +59,16 @@
           "marianus:853507"
         ],
         "is": "nasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853507 beside today's word JOHN.20.1:2",
+            "content/differences/common.json, note nasals, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "e5fc0123195feae0"
+        }
       },
       {
         "n": [
@@ -51,7 +78,16 @@
           "marianus:853510"
         ],
         "is": "maria",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853510 beside today's word JOHN.20.1:6",
+            "content/differences/common.json, note maria, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "09735c8d77f4dffa"
+        }
       },
       {
         "n": [
@@ -61,7 +97,16 @@
           "marianus:853512"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853512 beside today's word JOHN.20.1:8",
+            "content/differences/common.json, note prii, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "600880d7473e7256"
+        }
       },
       {
         "n": [
@@ -71,7 +116,16 @@
           "marianus:853513"
         ],
         "is": "joined",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853513 beside today's word JOHN.20.1:9",
+            "content/differences/common.json, note joined, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "4baccd24f7e3e51a"
+        }
       },
       {
         "n": [
@@ -81,7 +135,16 @@
           "marianus:853514"
         ],
         "is": "shta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853514 beside today's word JOHN.20.1:10",
+            "content/differences/common.json, note shta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "57f08e689c26a8cd"
+        }
       },
       {
         "n": [
@@ -91,7 +154,16 @@
           "marianus:853516"
         ],
         "is": "swap",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853516 beside today's word JOHN.20.1:12",
+            "content/differences/common.json, note swap, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "903fd981c1af00f4"
+        }
       },
       {
         "n": [
@@ -101,7 +173,16 @@
           "marianus:853523"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853523 beside today's word JOHN.20.1:19",
+            "content/differences/common.json, note ot, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "3428d4117e1bf61e"
+        }
       },
       {
         "n": [
@@ -109,7 +190,16 @@
         ],
         "o": [],
         "is": "ofsab",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word JOHN.20.1:4",
+            "content/differences/common.json, note ofsab, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "d4294d1b6e02c929"
+        }
       },
       {
         "n": [
@@ -119,7 +209,16 @@
           "marianus:853509"
         ],
         "is": "sabbath",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853509 beside today's word JOHN.20.1:5",
+            "content/differences/common.json, note sabbath, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "4473a2c82809a193"
+        }
       },
       {
         "n": [
@@ -129,7 +228,16 @@
           "marianus:853511"
         ],
         "is": "magdalene",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853511 beside today's word JOHN.20.1:7",
+            "content/differences/common.json, note magdalene, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "e640c36c4cc39805"
+        }
       },
       {
         "n": [
@@ -141,7 +249,19 @@
         "t": "forms",
         "text": "The same participle, \"being\", in the dative with \"darkness\". The old form is the short one, in -и. Today's ends in -ей, as long forms do. It also has ꙋ for the nasal ѫ, and щ for -шт-.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853515 beside today's word JOHN.20.1:11, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:1",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 69, p. 88 (participles, short forms) and section 81, pp. 102-104 (long forms)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles, short and long)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:1"
+          ],
+          "date": "2026-12-26",
+          "hash": "ca904b5a976071ab"
+        }
       }
     ],
     "JOHN 20.2": [
@@ -171,7 +291,16 @@
           "marianus:620350"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620325, 620327, 620331, 620333, 620338, 620342, 620343, 620344, 620348, 620350 beside today's words JOHN.20.2:1, 3, 7, 8, 12, 15, 16, 17, 21, 22",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "ee62013fc604a203"
+        }
       },
       {
         "n": [
@@ -181,7 +310,16 @@
           "marianus:620328"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620328 beside today's word JOHN.20.2:4",
+            "content/differences/common.json, note prii, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "eeef648037d757f8"
+        }
       },
       {
         "n": [
@@ -191,7 +329,16 @@
           "marianus:620330"
         ],
         "is": "simon",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620330 beside today's word JOHN.20.2:6",
+            "content/differences/common.json, note simon, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2c5c94812db21ec1"
+        }
       },
       {
         "n": [
@@ -203,7 +350,16 @@
           "marianus:620346"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620336, 620346 beside today's words JOHN.20.2:11, 19",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "9bf672bc2348c0b1"
+        }
       },
       {
         "n": [
@@ -213,7 +369,16 @@
           "marianus:620339"
         ],
         "is": "imperfect",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620339 beside today's word JOHN.20.2:13",
+            "content/differences/common.json, note imperfect, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "61aae44b749171ec"
+        }
       },
       {
         "n": [
@@ -223,7 +388,16 @@
           "marianus:620340"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620340 beside today's word JOHN.20.2:14",
+            "content/differences/common.json, note jesus, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "f769aedf7bff3601"
+        }
       },
       {
         "n": [
@@ -233,7 +407,16 @@
           "marianus:620347"
         ],
         "is": "ot",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620347 beside today's word JOHN.20.2:20",
+            "content/differences/common.json, note ot, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2f38cca9c9658c4f"
+        }
       },
       {
         "n": [
@@ -242,7 +425,9 @@
         "o": [
           "marianus:620352"
         ],
-        "is": "instr",
+        "t": "forms",
+        "text": "The same verb, \"know\", in two numbers. The old вѣмь is \"we know\" here, like the Greek οἴδαμεν. Today's вѣ́мъ is \"I know\". The old вѣмь can mean that as well, as it does in verse 13.",
+        "story": "revisions",
         "status": "draft"
       },
       {
@@ -253,7 +438,16 @@
           "marianus:620353"
         ],
         "is": "where",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620353 beside today's word JOHN.20.2:25",
+            "content/differences/common.json, note where, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "577980e2f0a94644"
+        }
       },
       {
         "n": [
@@ -263,7 +457,16 @@
           "marianus:620354"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620354 beside today's word JOHN.20.2:26",
+            "content/differences/common.json, note sha, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "5269388083653def"
+        }
       },
       {
         "n": [
@@ -273,7 +476,16 @@
           "marianus:620355"
         ],
         "is": "him",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620355 beside today's word JOHN.20.2:27",
+            "content/differences/common.json, note him, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "64c73a6d08d18445"
+        }
       },
       {
         "n": [
@@ -283,7 +495,16 @@
           "marianus:620326"
         ],
         "is": "ubo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620326 beside today's word JOHN.20.2:2",
+            "content/differences/common.json, note ubo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "4789e598c8201df2"
+        }
       },
       {
         "n": [
@@ -295,7 +516,19 @@
         "t": "forms",
         "text": "The same form, \"to the other\", with two endings. The old one is -оумоу, and today's is -омꙋ. Today's text also writes the first оу as ꙋ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620335 beside today's word JOHN.20.2:10, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:2",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 81, pp. 102-104 (long endings)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 57 (long adjectives)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:2"
+          ],
+          "date": "2026-12-26",
+          "hash": "3266346157c827b1"
+        }
       },
       {
         "n": [
@@ -323,7 +556,16 @@
           "marianus:620367"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620359, 620360, 620364, 620367 beside today's words JOHN.20.3:3, 4, 7, 10",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "4d347cbe7cb7e96a"
+        }
       },
       {
         "n": [
@@ -333,7 +575,16 @@
           "marianus:620357"
         ],
         "is": "izy",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620357 beside today's word JOHN.20.3:1",
+            "content/differences/common.json, note izy, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2049700d6732f772"
+        }
       },
       {
         "n": [
@@ -343,7 +594,16 @@
           "marianus:620362"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620362 beside today's word JOHN.20.3:6",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "b27eb8de26196f4a"
+        }
       },
       {
         "n": [
@@ -353,7 +613,16 @@
           "marianus:620366"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620366 beside today's word JOHN.20.3:9",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "46927e853fea93f0"
+        }
       },
       {
         "n": [
@@ -363,7 +632,16 @@
           "marianus:620361"
         ],
         "is": "other",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620361 beside today's word JOHN.20.3:5",
+            "content/differences/common.json, note other, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "e3c98f07c1f39702"
+        }
       },
       {
         "n": [
@@ -373,7 +651,16 @@
           "marianus:620365"
         ],
         "is": "ashete",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620365 beside today's word JOHN.20.3:8",
+            "content/differences/common.json, note ashete, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "6f1c567002cbb3dc"
+        }
       }
     ],
     "JOHN 20.4": [
@@ -397,7 +684,16 @@
           "marianus:620386"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 853527, 620375, 620378, 620379, 620380, 620382, 620386 beside today's words JOHN.20.4:3, 5, 8, 9, 10, 11, 15",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "736216286615685d"
+        }
       },
       {
         "n": [
@@ -410,7 +706,16 @@
           "jers",
           "joined"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853528 beside today's word JOHN.20.4:4",
+            "content/differences/common.json, notes jers, joined, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "0c714ea92f057569"
+        }
       },
       {
         "n": [
@@ -420,7 +725,16 @@
           "marianus:620377"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620377 beside today's word JOHN.20.4:7",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "b4f6fa732daec0b9"
+        }
       },
       {
         "n": [
@@ -430,7 +744,16 @@
           "marianus:620383"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620383 beside today's word JOHN.20.4:12",
+            "content/differences/common.json, note prii, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "a0fd445469de05f0"
+        }
       },
       {
         "n": [
@@ -440,7 +763,16 @@
           "marianus:620384"
         ],
         "is": "pre",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620384 beside today's word JOHN.20.4:13",
+            "content/differences/common.json, note pre, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "999f5e63eb6a8cef"
+        }
       },
       {
         "n": [
@@ -450,7 +782,16 @@
           "marianus:620385"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620385 beside today's word JOHN.20.4:14",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "409c447fff260fed"
+        }
       },
       {
         "n": [
@@ -460,7 +801,16 @@
           "marianus:853525"
         ],
         "is": "ashete",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 853525 beside today's word JOHN.20.4:1",
+            "content/differences/common.json, note ashete, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "1f3534492672861f"
+        }
       },
       {
         "n": [
@@ -470,7 +820,16 @@
           "marianus:620376"
         ],
         "is": "other",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620376 beside today's word JOHN.20.4:6",
+            "content/differences/common.json, note other, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2eb6c600ebf6b8d2"
+        }
       }
     ],
     "JOHN 20.5": [
@@ -488,7 +847,16 @@
           "marianus:620394"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620388, 620389, 620390, 620394 beside today's words JOHN.20.5:1, 2, 3, 6",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "0c180f010344445f"
+        }
       },
       {
         "n": [
@@ -498,7 +866,16 @@
           "marianus:620391"
         ],
         "is": "hat",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620391 beside today's word JOHN.20.5:4",
+            "content/differences/common.json, note hat, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "a7253ad571237ba6"
+        }
       },
       {
         "n": [
@@ -511,7 +888,16 @@
           "shta",
           "hush"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620392 beside today's word JOHN.20.5:5",
+            "content/differences/common.json, notes shta, hush, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "ef6b23c2e3e15f17"
+        }
       },
       {
         "n": [
@@ -521,7 +907,16 @@
           "marianus:620396"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620396 beside today's word JOHN.20.5:8",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "4e6c5b6a48bd2bd0"
+        }
       }
     ],
     "JOHN 20.6": [
@@ -543,7 +938,16 @@
           "marianus:620414"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620402, 620405, 620407, 620411, 620413, 620414 beside today's words JOHN.20.6:4, 6, 7, 10, 11, 12",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "84fb0974fc23eef7"
+        }
       },
       {
         "n": [
@@ -553,7 +957,16 @@
           "marianus:620398"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620398 beside today's word JOHN.20.6:1",
+            "content/differences/common.json, note prii, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "c56c6ad6421e44b4"
+        }
       },
       {
         "n": [
@@ -563,7 +976,16 @@
           "marianus:620401"
         ],
         "is": "swap",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620401 beside today's word JOHN.20.6:3",
+            "content/differences/common.json, note swap, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "6b83c185921bef8d"
+        }
       },
       {
         "n": [
@@ -577,7 +999,16 @@
           "joined",
           "yerok"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620403, 620404 beside today's word JOHN.20.6:5",
+            "content/differences/common.json, notes joined, yerok, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "1f50d6f780f7603e"
+        }
       },
       {
         "n": [
@@ -589,7 +1020,16 @@
           "marianus:620410"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620408, 620410 beside today's words JOHN.20.6:8, 9",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "f041de1a64e6da7c"
+        }
       },
       {
         "n": [
@@ -599,7 +1039,16 @@
           "marianus:620415"
         ],
         "is": "hat",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620415 beside today's word JOHN.20.6:13",
+            "content/differences/common.json, note hat, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "1a08596f6c761b0f"
+        }
       },
       {
         "n": [
@@ -612,7 +1061,16 @@
           "shta",
           "hush"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620416 beside today's word JOHN.20.6:15",
+            "content/differences/common.json, notes shta, hush, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "5673d92ec5b2d01b"
+        }
       },
       {
         "n": [],
@@ -622,7 +1080,18 @@
         "t": "text",
         "text": "The old text has \"also\" here: Simon came too. Today's text leaves it out, like the Greek.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620400, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:6",
+            "The data: и in the Marianus with no Greek word beside it",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:6"
+          ],
+          "date": "2026-12-26",
+          "hash": "64496028288e301c"
+        }
       },
       {
         "n": [],
@@ -632,7 +1101,18 @@
         "t": "text",
         "text": "The old text says that he went in \"first\". Neither today's text nor the Greek has the word.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620409, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:6",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: прѣжде, here with no Greek word beside it",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:6"
+          ],
+          "date": "2026-12-26",
+          "hash": "ab69003d7e98794b"
+        }
       },
       {
         "n": [
@@ -642,7 +1122,19 @@
         "t": "text",
         "text": "Today's text adds \"alone\", as the old text has it at [Luke 24:12](read:LUKE.24.12@marianus), where the clothes lie \"by themselves\". The Greek does not have it here.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word JOHN.20.6:14, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:6",
+            "The data: Luke 24:12 in the Marianus, with the same word in the same place",
+            "King James Bible, eng-kjv2006, ebible.org: Luke 24:12",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:6"
+          ],
+          "date": "2026-12-26",
+          "hash": "d35a93e55ce58f4a"
+        }
       }
     ],
     "JOHN 20.7": [
@@ -668,7 +1160,16 @@
           "marianus:620436"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620418, 620420, 620421, 620423, 620424, 620428, 620432, 620436 beside today's words JOHN.20.7:1, 3, 4, 6, 7, 10, 13, 17",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "952c48992226e556"
+        }
       },
       {
         "n": [
@@ -681,7 +1182,16 @@
           "shta",
           "hush"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620429 beside today's word JOHN.20.7:11",
+            "content/differences/common.json, notes shta, hush, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "ba8c4ac91723a436"
+        }
       },
       {
         "n": [
@@ -693,7 +1203,16 @@
           "marianus:620433"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620431, 620433 beside today's words JOHN.20.7:12, 14",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "3202d9eb026e4335"
+        }
       },
       {
         "n": [
@@ -705,7 +1224,18 @@
         "t": "sound",
         "text": "The same word, \"the napkin\", from the Greek σουδάριον. The old text writes its first vowel ѵ, a letter kept for Greek words. Today's text writes the sound, ꙋ.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620419 beside today's word JOHN.20.7:2, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:7",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 2, item 9 (ѵ in foreign words)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:7"
+          ],
+          "date": "2026-12-26",
+          "hash": "d3549f28d287cc3c"
+        }
       },
       {
         "n": [
@@ -717,7 +1247,19 @@
         "t": "forms",
         "text": "The same form, \"one\", in the case that follows \"in\". The old ending is -омь, and today's is -ѣмъ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620435 beside today's word JOHN.20.7:16, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:7",
+            "The Elizabeth Bible: the same ending after a preposition at Luke 4:4, 5:12, 12:52, 13:10, 15:7 and 17:34",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 48 and the table of the numeral \"one\"",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:7"
+          ],
+          "date": "2026-12-26",
+          "hash": "b79936f3217b8641"
+        }
       }
     ],
     "JOHN 20.8": [
@@ -739,7 +1281,16 @@
           "marianus:620453"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620442, 620448, 620450, 620451, 620452, 620453 beside today's words JOHN.20.8:4, 10, 11, 12, 13, 14",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "e26a3aa249fa6a4f"
+        }
       },
       {
         "n": [
@@ -753,7 +1304,16 @@
           "marianus:620447"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620438, 620440, 620447 beside today's words JOHN.20.8:1, 3, 9",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "dab868bfa53c2ec7"
+        }
       },
       {
         "n": [
@@ -763,7 +1323,16 @@
           "marianus:620444"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620444 beside today's word JOHN.20.8:6",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "76d1ca75dba50579"
+        }
       },
       {
         "n": [
@@ -773,7 +1342,16 @@
           "marianus:620446"
         ],
         "is": "pre",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620446 beside today's word JOHN.20.8:8",
+            "content/differences/common.json, note pre, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "fee1c13fd5b0c947"
+        }
       },
       {
         "n": [
@@ -783,7 +1361,16 @@
           "marianus:620439"
         ],
         "is": "ubo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620439 beside today's word JOHN.20.8:2",
+            "content/differences/common.json, note ubo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "5cb476bd3148cf64"
+        }
       },
       {
         "n": [
@@ -793,7 +1380,16 @@
           "marianus:620443"
         ],
         "is": "other",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620443 beside today's word JOHN.20.8:5",
+            "content/differences/common.json, note other, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "868fcc42fca716aa"
+        }
       },
       {
         "n": [
@@ -805,7 +1401,19 @@
         "t": "sound",
         "text": "The same long participle, \"which came\". The old text ends it in -ꙑ, and today's in -ый.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620445 beside today's word JOHN.20.8:7, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:8",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 81, pp. 102-104 (long forms)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 98 (participles)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:8"
+          ],
+          "date": "2026-12-26",
+          "hash": "22a4694c98c2c39c"
+        }
       }
     ],
     "JOHN 20.9": [
@@ -821,7 +1429,16 @@
           "marianus:620463"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620456, 620461, 620463 beside today's words JOHN.20.9:2, 6, 8",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "8062ceeb70ba5787"
+        }
       },
       {
         "n": [
@@ -834,7 +1451,16 @@
           "imperfect",
           "nasals"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620458 beside today's word JOHN.20.9:4",
+            "content/differences/common.json, notes imperfect, nasals, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "30323ba0ec939770"
+        }
       },
       {
         "n": [
@@ -844,7 +1470,16 @@
           "marianus:620462"
         ],
         "is": "aat",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620462 beside today's word JOHN.20.9:7",
+            "content/differences/common.json, note aat, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "546c276f407b3df3"
+        }
       },
       {
         "n": [
@@ -854,7 +1489,16 @@
           "marianus:620465"
         ],
         "is": "liquid",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620465 beside today's word JOHN.20.9:10",
+            "content/differences/common.json, note liquid, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "f1f41dbe33bffc0d"
+        }
       },
       {
         "n": [
@@ -866,7 +1510,19 @@
         "t": "words",
         "text": "Two words for \"the scripture\", both in the genitive. The old one is also the word for \"books\", and is plural. Today's is singular and is built on \"to write\", like the Greek γραφήν.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620459 beside today's word JOHN.20.9:5, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:9",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: кънигꙑ, for \"book\" and for \"scripture\"",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 133 (the genitive with a denied verb)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:9"
+          ],
+          "date": "2026-12-26",
+          "hash": "6ec9c951fab8c36a"
+        }
       },
       {
         "n": [
@@ -878,7 +1534,18 @@
         "t": "words",
         "text": "Two words: the old отъ is \"from\", and today's и҆з̾ is \"out of\", like the Greek ἐκ.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620464 beside today's word JOHN.20.9:9, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:9",
+            "The data: отъ and из with their Greek in the Marianus",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:9"
+          ],
+          "date": "2026-12-26",
+          "hash": "882e61717c482d62"
+        }
       },
       {
         "n": [
@@ -891,7 +1558,16 @@
           "jersnasals",
           "titlo"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620466 beside today's word JOHN.20.9:11",
+            "content/differences/common.json, notes jersnasals, titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "a5024238bbcbd373"
+        }
       }
     ],
     "JOHN 20.10": [
@@ -903,7 +1579,16 @@
           "marianus:620472"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620472 beside today's word JOHN.20.10:5",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "0ebf2658c7f54194"
+        }
       },
       {
         "n": [
@@ -913,7 +1598,16 @@
           "marianus:620470"
         ],
         "is": "ki",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620470 beside today's word JOHN.20.10:3",
+            "content/differences/common.json, note ki, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2122a574e7a0f3e4"
+        }
       },
       {
         "n": [
@@ -923,7 +1617,16 @@
           "marianus:620473"
         ],
         "is": "kamora",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620473 beside today's word JOHN.20.10:6",
+            "content/differences/common.json, note kamora, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "43d5fda7805f9d0e"
+        }
       },
       {
         "n": [
@@ -933,7 +1636,16 @@
           "marianus:620468"
         ],
         "is": "osta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620468 beside today's word JOHN.20.10:1",
+            "content/differences/common.json, note osta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "548eeb38eb654bde"
+        }
       }
     ],
     "JOHN 20.11": [
@@ -951,7 +1663,16 @@
           "marianus:620491"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620478, 620479, 620489, 620491 beside today's words JOHN.20.11:4, 5, 10, 12",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "9a75941f7e8dfb30"
+        }
       },
       {
         "n": [
@@ -961,7 +1682,16 @@
           "marianus:620475"
         ],
         "is": "maria",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620475 beside today's word JOHN.20.11:1",
+            "content/differences/common.json, note maria, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "b8dfff1ddfb7f489"
+        }
       },
       {
         "n": [
@@ -971,7 +1701,16 @@
           "marianus:620477"
         ],
         "is": "ya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620477 beside today's word JOHN.20.11:3",
+            "content/differences/common.json, note ya, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "97064ebb347a084f"
+        }
       },
       {
         "n": [
@@ -983,7 +1722,16 @@
           "marianus:620490"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620480, 620490 beside today's words JOHN.20.11:6, 11",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "70122efaac9488bc"
+        }
       },
       {
         "n": [
@@ -996,7 +1744,16 @@
           "nasals",
           "shta"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620481 beside today's word JOHN.20.11:7",
+            "content/differences/common.json, notes nasals, shta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "296fd47a57f97aeb"
+        }
       },
       {
         "n": [
@@ -1007,7 +1764,16 @@
           "marianus:620485"
         ],
         "is": "joined",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620484, 620485 beside today's word JOHN.20.11:8",
+            "content/differences/common.json, note joined, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "11e3acf5bece676f"
+        }
       },
       {
         "n": [
@@ -1021,7 +1787,16 @@
           "imperfect",
           "sia"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620486, 620487 beside today's word JOHN.20.11:9",
+            "content/differences/common.json, notes imperfect, sia, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2e09d4920a8871ba"
+        }
       },
       {
         "n": [],
@@ -1029,7 +1804,16 @@
           "marianus:620482"
         ],
         "is": "weep",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620482",
+            "content/differences/common.json, note weep, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "3f667c389c76d01b"
+        }
       }
     ],
     "JOHN 20.12": [
@@ -1059,7 +1843,16 @@
           "marianus:620513"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620493, 620494, 620502, 620503, 620505, 620507, 620508, 620511, 620512, 620513 beside today's words JOHN.20.12:1, 2, 10, 11, 12, 14, 15, 17, 18, 19",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2741725afc6a1097"
+        }
       },
       {
         "n": [
@@ -1069,7 +1862,16 @@
           "marianus:620495"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620495 beside today's word JOHN.20.12:3",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "e765346b821adffb"
+        }
       },
       {
         "n": [
@@ -1079,7 +1881,16 @@
           "marianus:620499"
         ],
         "is": "shta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620499 beside today's word JOHN.20.12:8",
+            "content/differences/common.json, note shta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "1f6c199945692b79"
+        }
       },
       {
         "n": [
@@ -1091,7 +1902,16 @@
           "marianus:620506"
         ],
         "is": "ago",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620501, 620506 beside today's words JOHN.20.12:9, 13",
+            "content/differences/common.json, note ago, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "cd452fa55c611039"
+        }
       },
       {
         "n": [
@@ -1101,7 +1921,16 @@
           "marianus:620510"
         ],
         "is": "ide",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620510 beside today's word JOHN.20.12:16",
+            "content/differences/common.json, note ide, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "83e47952d3924fd2"
+        }
       },
       {
         "n": [
@@ -1111,7 +1940,16 @@
           "marianus:620514"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620514 beside today's word JOHN.20.12:20",
+            "content/differences/common.json, note jesus, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "56abfda8fce7cddb"
+        }
       },
       {
         "n": [
@@ -1123,7 +1961,19 @@
         "t": "sound",
         "text": "The same word, here \"two angels\", from the Greek ἄγγελος. Both texts write it short, under a titlo. The old one sets the letter ꙉ, a soft г in Greek words, above the line. Today's writes г twice, as the Greek writes γγ.",
         "story": "alphabets",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620496 beside today's word JOHN.20.12:4, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:12",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: ангелъ",
+            "content/differences/common.json, note angel (ꙉ for a soft г in Greek words)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:12"
+          ],
+          "date": "2026-12-26",
+          "hash": "2f95fd2ef5da97e7"
+        }
       },
       {
         "n": [
@@ -1135,7 +1985,19 @@
         "t": "forms",
         "text": "The same word, \"white\", in two forms: the old one is short, in -ахъ, and today's is long, in -ыхъ.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620498 beside today's word JOHN.20.12:6, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:12",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: sections 53, 55 and 57 (the endings of the plural)",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 81, pp. 102-104 (long forms)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:12"
+          ],
+          "date": "2026-12-26",
+          "hash": "7810c32cbada317e"
+        }
       },
       {
         "n": [
@@ -1145,7 +2007,17 @@
         "t": "text",
         "text": "Today's text adds \"robes\". The old text says only \"in white\", like the Greek ἐν λευκοῖς.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word JOHN.20.12:7, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:12",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:12"
+          ],
+          "date": "2026-12-26",
+          "hash": "281167f0dd378add"
+        }
       }
     ],
     "JOHN 20.13": [
@@ -1175,7 +2047,16 @@
           "marianus:620533"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620516, 620518, 620519, 620521, 620522, 620526, 620527, 620528, 620531, 620533 beside today's words JOHN.20.13:1, 3, 4, 5, 6, 8, 9, 10, 13, 14",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "f9f5e0d676eef4c2"
+        }
       },
       {
         "n": [
@@ -1186,7 +2067,16 @@
           "marianus:620524"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620523, 620524 beside today's word JOHN.20.13:7",
+            "content/differences/common.json, note sia, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "196ab81cbe10e6dd"
+        }
       },
       {
         "n": [
@@ -1196,7 +2086,16 @@
           "marianus:620530"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620530 beside today's word JOHN.20.13:12",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "77089eb51afed6fd"
+        }
       },
       {
         "n": [
@@ -1205,7 +2104,7 @@
         "o": [
           "marianus:620535"
         ],
-        "is": "instr",
+        "is": "vem",
         "status": "draft"
       },
       {
@@ -1216,7 +2115,16 @@
           "marianus:620537"
         ],
         "is": "sha",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620537 beside today's word JOHN.20.13:18",
+            "content/differences/common.json, note sha, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "07c7bd7a9c0d9e20"
+        }
       },
       {
         "n": [
@@ -1226,7 +2134,16 @@
           "marianus:620538"
         ],
         "is": "him",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620538 beside today's word JOHN.20.13:19",
+            "content/differences/common.json, note him, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "a974cf4c4ed982c8"
+        }
       },
       {
         "n": [
@@ -1236,7 +2153,16 @@
           "marianus:620517"
         ],
         "is": "sta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620517 beside today's word JOHN.20.13:2",
+            "content/differences/common.json, note sta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "33c2a4d630eb5c27"
+        }
       },
       {
         "n": [
@@ -1246,7 +2172,16 @@
           "marianus:620529"
         ],
         "is": "took",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620529 beside today's word JOHN.20.13:11",
+            "content/differences/common.json, note took, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "9220fa6609840973"
+        }
       },
       {
         "n": [
@@ -1258,7 +2193,19 @@
         "t": "sound",
         "text": "The same word, \"where\". This verse writes it кьде, where the old text usually has къде. Speech lost the short vowel, and к came to be said г before д. Today's text also writes ѣ at the end.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620536 beside today's word JOHN.20.13:17, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:13",
+            "The data: къде 20 times and кьде 3 times in the Marianus",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 17, pp. 27-32 (ъ and ь)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:13"
+          ],
+          "date": "2026-12-26",
+          "hash": "a0991e0264f87ee4"
+        }
       }
     ],
     "JOHN 20.14": [
@@ -1276,7 +2223,16 @@
           "marianus:620554"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620546, 620547, 620551, 620554 beside today's words JOHN.20.14:6, 7, 10, 13",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "a660a7cd1d3b65dd"
+        }
       },
       {
         "n": [
@@ -1288,7 +2244,16 @@
           "marianus:620544"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620541, 620544 beside today's words JOHN.20.14:3, 5",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "def9fdcc0f244c3e"
+        }
       },
       {
         "n": [
@@ -1299,7 +2264,16 @@
           "marianus:620543"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620542, 620543 beside today's word JOHN.20.14:4",
+            "content/differences/common.json, note sia, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "2ce75d097d440eef"
+        }
       },
       {
         "n": [
@@ -1311,7 +2285,16 @@
           "marianus:620555"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620548, 620555 beside today's words JOHN.20.14:8, 14",
+            "content/differences/common.json, note jesus, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "0a733af84ba5502f"
+        }
       },
       {
         "n": [
@@ -1324,7 +2307,16 @@
           "nasals",
           "shta"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620549 beside today's word JOHN.20.14:9",
+            "content/differences/common.json, notes nasals, shta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "fccece2dd0e4a773"
+        }
       },
       {
         "n": [
@@ -1334,7 +2326,16 @@
           "marianus:620553"
         ],
         "is": "imperfect",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620553 beside today's word JOHN.20.14:12",
+            "content/differences/common.json, note imperfect, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "c3380bc93bcc268d"
+        }
       },
       {
         "n": [
@@ -1344,7 +2345,16 @@
           "marianus:620556"
         ],
         "is": "est",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620556 beside today's word JOHN.20.14:15",
+            "content/differences/common.json, note est, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "0d286a9b08f43f12"
+        }
       },
       {
         "n": [
@@ -1354,7 +2364,17 @@
         "t": "text",
         "text": "Today's text has \"and\" here, like the Greek shown beside the verse. The old text goes on without it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word JOHN.20.14:1, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:14",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:14"
+          ],
+          "date": "2026-12-26",
+          "hash": "98ca250aa34e2736"
+        }
       },
       {
         "n": [
@@ -1364,7 +2384,16 @@
           "marianus:620540"
         ],
         "is": "these",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620540 beside today's word JOHN.20.14:2",
+            "content/differences/common.json, note these, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "8d7e78dc527398a7"
+        }
       }
     ],
     "JOHN 20.15": [
@@ -1406,7 +2435,16 @@
           "marianus:620592"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620559, 620561, 620562, 620564, 620565, 620568, 620571, 620576, 620577, 620580, 620581, 620584, 620588, 620589, 620591, 620592 beside today's words JOHN.20.15:2, 4, 5, 6, 7, 9, 12, 16, 17, 19, 20, 23, 26, 27, 29, 30",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "4303bfc8e7db20fb"
+        }
       },
       {
         "n": [
@@ -1416,7 +2454,16 @@
           "marianus:620558"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620558 beside today's word JOHN.20.15:1",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "1e7054a94388c092"
+        }
       },
       {
         "n": [
@@ -1426,7 +2473,16 @@
           "marianus:620560"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620560 beside today's word JOHN.20.15:3",
+            "content/differences/common.json, note jesus, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "b65ad4438564481a"
+        }
       },
       {
         "n": [
@@ -1438,7 +2494,16 @@
           "marianus:620579"
         ],
         "is": "shta",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620566, 620579 beside today's words JOHN.20.15:8, 18",
+            "content/differences/common.json, note shta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "3dfc63c15e8b7c65"
+        }
       },
       {
         "n": [
@@ -1451,7 +2516,16 @@
           "jers",
           "shta"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620570 beside today's word JOHN.20.15:11",
+            "content/differences/common.json, notes jers, shta, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "3cd027056c07fc82"
+        }
       },
       {
         "n": [
@@ -1461,7 +2535,16 @@
           "marianus:620572"
         ],
         "is": "liquid",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620572 beside today's word JOHN.20.15:13",
+            "content/differences/common.json, note liquid, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "0b880f146a1786c8"
+        }
       },
       {
         "n": [
@@ -1471,7 +2554,16 @@
           "marianus:620573"
         ],
         "is": "est",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620573 beside today's word JOHN.20.15:14",
+            "content/differences/common.json, note est, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "47d43ec674d0cecb"
+        }
       },
       {
         "n": [
@@ -1481,7 +2573,16 @@
           "marianus:620582"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620582 beside today's word JOHN.20.15:21",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "6de9eb213dfc0f5f"
+        }
       },
       {
         "n": [
@@ -1491,7 +2592,16 @@
           "marianus:620586"
         ],
         "is": "where",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620586 beside today's word JOHN.20.15:25",
+            "content/differences/common.json, note where, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "ca24a4f900536af5"
+        }
       },
       {
         "n": [
@@ -1503,7 +2613,16 @@
           "marianus:620593"
         ],
         "is": "him",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620587, 620593 beside today's words JOHN.20.15:28, 32",
+            "content/differences/common.json, note him, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "a6c30560e52f9d3e"
+        }
       },
       {
         "n": [
@@ -1516,7 +2635,16 @@
           "vo",
           "jersnasals"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620594 beside today's word JOHN.20.15:31",
+            "content/differences/common.json, notes vo, jersnasals, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "8a769d172cd1ad80"
+        }
       },
       {
         "n": [],
@@ -1524,7 +2652,16 @@
           "marianus:620563"
         ],
         "is": "weep",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620563",
+            "content/differences/common.json, note weep, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "fa6ab2c48bbdefb7"
+        }
       },
       {
         "n": [
@@ -1534,7 +2671,17 @@
           "marianus:620575"
         ],
         "is": "spoke",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620575 beside today's word JOHN.20.15:15",
+            "content/differences/common.json, note spoke, read beside the pair",
+            "The data: the Greek verb beside every рече and глагола in the Marianus: the past form of the Greek mostly beside the first, the present form beside the second, and the present here"
+          ],
+          "date": "2026-12-26",
+          "hash": "512350c33c027464"
+        }
       },
       {
         "n": [
@@ -1544,7 +2691,17 @@
         "t": "text",
         "text": "Today's text has \"him\" here, like the Greek αὐτόν. The old text leaves it out.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word JOHN.20.15:22, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:15",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:15"
+          ],
+          "date": "2026-12-26",
+          "hash": "2760251d7161ff35"
+        }
       },
       {
         "n": [
@@ -1556,7 +2713,19 @@
         "t": "forms",
         "text": "Two forms of \"to me\": the old text has the full one here, мьнѣ, and today's text the short one, мѝ. Both texts know both forms.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620585 beside today's word JOHN.20.15:24, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:15",
+            "The data: ми 57 times and мьнѣ, in all its spellings, 148 times in the Marianus; the Elizabeth Bible, Gospels and Psalms: 167 and 241 times",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 47 (pronouns)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:15"
+          ],
+          "date": "2026-12-26",
+          "hash": "b548c10a5850aaa8"
+        }
       }
     ],
     "JOHN 20.16": [
@@ -1580,7 +2749,16 @@
           "marianus:620611"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620597, 620599, 620604, 620605, 620606, 620609, 620611 beside today's words JOHN.20.16:2, 4, 5, 8, 9, 10, 11",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "6998145cbaff026c"
+        }
       },
       {
         "n": [
@@ -1592,7 +2770,16 @@
           "marianus:620614"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620596, 620614 beside today's words JOHN.20.16:1, 13",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "5732a374431a679f"
+        }
       },
       {
         "n": [
@@ -1605,7 +2792,16 @@
           "jesus",
           "swap"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620598 beside today's word JOHN.20.16:3",
+            "content/differences/common.json, notes jesus, swap, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "3f073bc1cd539132"
+        }
       },
       {
         "n": [
@@ -1620,7 +2816,16 @@
           "shta",
           "sia"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620601, 620603 beside today's word JOHN.20.16:7",
+            "content/differences/common.json, notes jers, shta, sia, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "00b39b5fd9224169"
+        }
       },
       {
         "n": [],
@@ -1630,7 +2835,18 @@
         "t": "text",
         "text": "The old text adds \"in Hebrew\". Some Greek copies have it too. Today's text does not, like the Greek shown beside the verse.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620608, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:16",
+            "The data: the Greek beside the Marianus, which has the word for \"in Hebrew\", where the Textus Receptus has nothing",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:16"
+          ],
+          "date": "2026-12-26",
+          "hash": "5cfc047906732b84"
+        }
       },
       {
         "n": [
@@ -1643,7 +2859,18 @@
         "t": "words",
         "text": "Two verbs in \"which is to say\". The old one is \"is called\", and today's is \"is said\", like the Greek λέγεται. Today's text also writes сѧ as one word with the verb.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620612, 620613 beside today's word JOHN.20.16:12, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:16",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: нарещи and глаголати",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:16"
+          ],
+          "date": "2026-12-26",
+          "hash": "6d14d7bd10ce3be7"
+        }
       }
     ],
     "JOHN 20.17": [
@@ -1681,7 +2908,16 @@
           "marianus:620655"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620617, 620626, 620631, 620633, 620637, 620638, 620640, 620645, 620646, 620648, 620650, 620652, 620653, 620655 beside today's words JOHN.20.17:2, 8, 13, 14, 18, 19, 21, 25, 26, 28, 29, 31, 32, 34",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "fca25c373c757dba"
+        }
       },
       {
         "n": [
@@ -1695,7 +2931,16 @@
           "marianus:620654"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620616, 620651, 620654 beside today's words JOHN.20.17:1, 30, 33",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "e1aa04a578a5e1a7"
+        }
       },
       {
         "n": [
@@ -1705,7 +2950,16 @@
           "marianus:620618"
         ],
         "is": "jesus",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620618 beside today's word JOHN.20.17:3",
+            "content/differences/common.json, note jesus, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "f335b78308d68e13"
+        }
       },
       {
         "n": [
@@ -1716,7 +2970,16 @@
           "marianus:620622"
         ],
         "is": "sia",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620621, 620622 beside today's word JOHN.20.17:5",
+            "content/differences/common.json, note sia, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "1bacaa54330af677"
+        }
       },
       {
         "n": [
@@ -1732,7 +2995,16 @@
           "marianus:620643"
         ],
         "is": "jers",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620623, 620629, 620635, 620643 beside today's words JOHN.20.17:6, 11, 16, 23",
+            "content/differences/common.json, note jers, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "6e43b5a02eb2c542"
+        }
       },
       {
         "n": [
@@ -1749,7 +3021,16 @@
           "jers",
           "tsu"
         ],
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620630, 620644, 620647 beside today's words JOHN.20.17:12, 24, 27",
+            "content/differences/common.json, notes jers, tsu, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "08e2040c8960b395"
+        }
       },
       {
         "n": [
@@ -1758,7 +3039,9 @@
         "o": [
           "marianus:620639"
         ],
-        "is": "tsy",
+        "t": "sound",
+        "text": "The same command, \"say\", to one person. Today's text writes ы after ц, because ц had become hard in speech. It has also lost the short vowel ь.",
+        "story": "sounds",
         "status": "draft"
       },
       {
@@ -1769,7 +3052,16 @@
           "marianus:620642"
         ],
         "is": "jersnasals",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620642 beside today's word JOHN.20.17:22",
+            "content/differences/common.json, note jersnasals, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "261c7a534fcc6a25"
+        }
       },
       {
         "n": [
@@ -1781,7 +3073,19 @@
         "t": "forms",
         "text": "The same past form, \"I went up\", made in two ways. The old one adds only -ъ to the stem. Today's has the newer ending, -охъ. Today's text has also lost the ь, and writes ы after the з.",
         "story": "recensions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620628 beside today's word JOHN.20.17:10, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:17",
+            "Leskien, Handbuch der altbulgarischen Sprache (1922), archive.org handbuchderaltb00leskuoft: section 92, I and II B (the simple aorist and the aorist in -o-)",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 86 (aorist)",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:17"
+          ],
+          "date": "2026-12-26",
+          "hash": "ac26f230cc215f86"
+        }
       },
       {
         "n": [
@@ -1793,7 +3097,19 @@
         "t": "sound",
         "text": "The same form, \"to the brethren\". The old text has братр-, with р after т, and writes one и at the end. Today's text has no second р, and writes -їи.",
         "story": "sounds",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620636 beside today's word JOHN.20.17:17, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:17",
+            "The data, all places of the word in Marianus, Zographensis and Psalterium Sinaiticum with the Greek beside them: братриꙗ",
+            "Алипий (Гаманович), Грамматика церковно-славянского языка, azbyka.ru: section 40 and its note on the collective \"brethren\"",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:17"
+          ],
+          "date": "2026-12-26",
+          "hash": "51d5170105241513"
+        }
       }
     ],
     "JOHN 20.18": [
@@ -1813,7 +3129,16 @@
           "marianus:620669"
         ],
         "is": "accents",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620662, 620663, 620666, 620668, 620669 beside today's words JOHN.20.18:7, 8, 10, 12, 13",
+            "content/differences/common.json, note accents, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "76a6658eb5df7432"
+        }
       },
       {
         "n": [
@@ -1823,7 +3148,16 @@
           "marianus:620657"
         ],
         "is": "prii",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620657 beside today's word JOHN.20.18:1",
+            "content/differences/common.json, note prii, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "989bb46da20bb06f"
+        }
       },
       {
         "n": [
@@ -1833,7 +3167,16 @@
           "marianus:620658"
         ],
         "is": "maria",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620658 beside today's word JOHN.20.18:3",
+            "content/differences/common.json, note maria, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "435d3ef03710339c"
+        }
       },
       {
         "n": [
@@ -1845,7 +3188,16 @@
           "marianus:620664"
         ],
         "is": "titlo",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus words 620661, 620664 beside today's words JOHN.20.18:6, 9",
+            "content/differences/common.json, note titlo, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "f70e41afb8efec87"
+        }
       },
       {
         "n": [
@@ -1855,7 +3207,16 @@
           "marianus:620667"
         ],
         "is": "siya",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620667 beside today's word JOHN.20.18:11",
+            "content/differences/common.json, note siya, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "ded5948c1bd686b1"
+        }
       },
       {
         "n": [
@@ -1865,7 +3226,17 @@
         "t": "text",
         "text": "Today's text has же, a small \"and\", here. Neither the old text nor the Greek has it.",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: today's word JOHN.20.18:2, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:18",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:18"
+          ],
+          "date": "2026-12-26",
+          "hash": "df1e52557fbdcac5"
+        }
       },
       {
         "n": [
@@ -1875,7 +3246,16 @@
           "marianus:620659"
         ],
         "is": "magdalene",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620659 beside today's word JOHN.20.18:4",
+            "content/differences/common.json, note magdalene, read beside the pair"
+          ],
+          "date": "2026-12-26",
+          "hash": "680cf8e958ddc365"
+        }
       },
       {
         "n": [
@@ -1887,7 +3267,19 @@
         "t": "words",
         "text": "Two verbs for \"to tell\", in the same participle, \"telling\". They share the root вѣд-, \"to know\".",
         "story": "revisions",
-        "status": "draft"
+        "status": "ai-checked",
+        "checked": {
+          "by": "ai",
+          "refs": [
+            "The data: Marianus word 620660 beside today's word JOHN.20.18:5, with the Greek",
+            "Greek New Testament, Textus Receptus, grctr, ebible.org: John 20:18",
+            "Дьяченко, Полный церковно-славянский словарь, the article on \"to know\" (the root вѣд-)",
+            "en.wiktionary.org, Reconstruction:Proto-Slavic, the noun \"news\" (from the verb \"to know\")",
+            "King James Bible, eng-kjv2006, ebible.org: John 20:18"
+          ],
+          "date": "2026-12-26",
+          "hash": "5039e4a339126fea"
+        }
       }
     ]
   }

@@ -1217,7 +1217,7 @@
     {
       "id": "check-together",
       "kind": "choose",
-      "status": "draft",
+      "status": "ai-checked",
       "prompt": "How may the sower and the reaper rejoice?",
       "show": {
         "c": "JOHN 4",
@@ -1244,7 +1244,18 @@
           "text": "Again",
           "why": "\"Again\" is пакꙑ."
         }
-      ]
+      ],
+      "checked": {
+        "by": "ai",
+        "refs": [
+          "The data: John 4:36 in the Marianus, word marianus:607403, tagged as an adverb, with the Greek for \"together\" beside it",
+          "King James Bible, eng-kjv2006, ebible.org: John 4:36 (\"may rejoice together\")",
+          "The data: all 28 places of the word in Marianus and Psalterium Sinaiticum, and content/meanings.json, \"together\"",
+          "content/meanings.json: ѕѣло, \"very, greatly\", and пакꙑ, \"again\", with their places in the Marianus beside the Greek"
+        ],
+        "date": "2026-12-26",
+        "hash": "a2074bd811442335"
+      }
     },
     {
       "id": "check-tarry",

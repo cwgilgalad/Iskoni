@@ -6636,7 +6636,7 @@
           "n": [
             "JOHN.11.32:14"
           ],
-          "t": "forms"
+          "t": "sound"
         },
         {
           "o": [
@@ -6877,16 +6877,7 @@
           "m": "-s---mn--i"
         }
       },
-      "status": "ai-checked",
-      "checked": {
-        "by": "ai",
-        "refs": [
-          "The data, Marianus: John 11:32, words 614225 to 614252, forms, lemmas, tags and Greek, beside today's words JOHN.11.32:1 to 26",
-          "King James Bible, eng-kjv2006, ebible.org: John 11:32"
-        ],
-        "date": "2026-12-25",
-        "hash": "45e4246f4a729322"
-      }
+      "status": "draft"
     },
     "JOHN 11.33": {
       "pairs": [
